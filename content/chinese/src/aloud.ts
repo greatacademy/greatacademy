@@ -103,10 +103,14 @@ export function heardPinyin(word: string): string {
 /** PINYIN is a word of letters, with tone marks or a tone number: pinyin, or letters of the alphabet. */
 const PINYIN = /[A-Za-zÀ-ɏ]+[1-5]?/gu;
 
-/** speakable is a paragraph of Markdown as it is read aloud: without its marks, the pinyin over its characters or its drawings. */
+/**
+ * speakable is a paragraph of Markdown as it is read aloud: without its marks, the pinyin over its characters or its
+ * drawings; the cells of a table are parted as words are.
+ */
 export function speakable(paragraph: string): string {
   return plainOf(paragraph)
     .replace(/\{\{figure \d+\}\}/gu, "")
+    .replace(/<\/t[dh]>/gu, " ")
     .replace(/<[^>]*>/gu, "")
     .replace(/\$[^$]*\$/gu, "")
     .replace(/^\s*(?:[-*+]|\d+\.)\s+/gmu, "")

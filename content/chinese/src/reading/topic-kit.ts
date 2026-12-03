@@ -540,6 +540,40 @@ const shownOf = (p: Piece, q: Question): string => {
   return p.title === "" ? body : `${p.title}\n\n${body}`;
 };
 
+/** CELL parts the columns of a line of a timetable, a calendar or a list of duties: a full-width space. */
+const CELL = "　";
+
+/**
+ * tableOf sets a text of the words around us as a table when it is one, as a timetable or a calendar is printed: two
+ * lines or more of two columns or more, parted by full-width spaces, with nothing but lines of one column after them,
+ * such as how often a bus comes, which span their rows. A first line without digits over lines that all have them, as
+ * 车次　开车时间 over the trains, heads the columns; the text gives no other header. Its cells end in a space, so that it
+ * is read aloud as its lines were. Any other text, such as a sign whose line holds two notices, gives undefined.
+ */
+export function tableOf(body: string): string | undefined {
+  const rows = body.split("\n").map((line) => line.split(CELL).filter((cell) => cell.trim() !== ""));
+  const columns = rows.findIndex((r) => r.length < 2);
+  const lines = columns < 0 ? rows : rows.slice(0, columns);
+  if (lines.length < 2 || rows.slice(lines.length).some((r) => r.length !== 1)) return undefined;
+  const width = Math.max(...lines.map((r) => r.length));
+  const headed =
+    lines.length > 2 &&
+    lines[0]!.length === width &&
+    !/\d/u.test(lines[0]!.join("")) &&
+    lines.slice(1).every((r) => /\d/u.test(r.join("")));
+  const row = (r: readonly string[], tag: "td" | "th") =>
+    r
+      .map((c, i) => (i === r.length - 1 && r.length < width ? `<${tag} colspan="${width - i}">${c}</${tag}>` : `<${tag}>${c}</${tag}>`))
+      .join("");
+  return `<table class="lines">${rows.map((r, i) => `<tr>${row(r, headed && i === 0 ? "th" : "td")}</tr>`).join("")}</table>`;
+}
+
+/** signOf is a text of the words around us as a problem shows it: a table under its title in bold when it is one. */
+const signOf = (p: Piece, q: Question): string => {
+  const table = tableOf(bodyFor(p.body, q));
+  return table && p.title !== "" ? `**${p.title}**\n\n${table}` : shownOf(p, q);
+};
+
 /** asked are the questions of one knowledge point across pieces, each with its piece, in turn. */
 function asked(pieces: readonly Piece[], k: number): readonly (readonly [Piece, Question])[] {
   const out = pieces.flatMap((p) => (p.questions[k] ?? []).map((q) => [p, q] as const));
@@ -709,7 +743,7 @@ export function pieceGenerator(
     );
     const speech = bodyFor(piece.body, q);
     return {
-      prompt: joinText([q.ask, same(quote(talk ? `${piece.title}：${LISTEN}` : shownOf(piece, q)))]),
+      prompt: joinText([q.ask, same(quote(talk ? `${piece.title}：${LISTEN}` : kind === SIGN ? signOf(piece, q) : shownOf(piece, q)))]),
       ...(talk && { listen: [heardTalk(speech)] }),
       answer: { checker: "choice", expected: answer, input: { kind: "choice", options: options.map((o) => same(o)) } },
       solution: talk ? heardSolution(solution, speech) : solution,

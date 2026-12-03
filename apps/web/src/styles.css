@@ -157,6 +157,21 @@ body > .ML__keyboard.is-visible.ga-hiding > .MLK__backdrop {
   border-left: 3px solid var(--color-line);
   padding-left: 0.75em;
 }
+/* A table, as of a timetable or of the weather: ruled and tight, wider only when its cells need it. */
+.prose-ga table {
+  border-collapse: collapse;
+  margin-top: 0.5em;
+}
+.prose-ga th,
+.prose-ga td {
+  border: 1px solid var(--color-line);
+  padding: 0.3em 0.9em;
+  text-align: left;
+}
+.prose-ga th {
+  background: var(--color-surface);
+  font-weight: 600;
+}
 .prose-ga ul {
   list-style: disc;
   padding-left: 1.25em;
