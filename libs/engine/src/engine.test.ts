@@ -1,7 +1,14 @@
 import { createRng } from "@ga/content";
 import { describe, expect, it } from "vitest";
 
-import { answerDiagnostic, finishDiagnostic, nextDiagnosticTopic, startDiagnostic } from "./diagnostic.ts";
+import {
+  answerDiagnostic,
+  diagnosticLength,
+  diagnosticPool,
+  finishDiagnostic,
+  nextDiagnosticTopic,
+  startDiagnostic,
+} from "./diagnostic.ts";
 import { applyEvent, type EngineEvent, replay } from "./events.ts";
 import { applyRepetition, credited, earlyFactor } from "./fire.ts";
 import { ctx, graph, planner } from "./fixture.test-util.ts";
@@ -193,14 +200,14 @@ describe("supplemental diagnostic", () => {
 describe("diagnostic", () => {
   const candidates = ["a", "b", "c", "d", "e", "f", "g", "s"];
   const place = (knows: Set<string>) => {
-    let d = startDiagnostic(candidates);
+    let d = startDiagnostic(planner, candidates);
     for (let t = nextDiagnosticTopic(graph, d); t; t = nextDiagnosticTopic(graph, d)) d = answerDiagnostic(graph, d, t, knows.has(t));
     return { d, placement: finishDiagnostic(planner, d) };
   };
-  it("places a learner with few questions by searching the chain", () => {
+  it("places a learner with fewer questions than topics by searching the chain", () => {
     const { d, placement } = place(new Set(["a", "b", "c", "d"]));
     expect(placement.known).toEqual(["a", "b", "c", "d"]);
-    expect(d.asked.length).toBeLessThanOrEqual(5);
+    expect(d.asked.length).toBeLessThanOrEqual(6);
   });
   it("places a beginner and an expert", () => {
     expect(place(new Set()).placement.known).toEqual([]);
@@ -212,9 +219,65 @@ describe("diagnostic", () => {
     expect(placement.tested).toEqual(placement.known.filter((t) => correct.includes(t)));
   });
 
+  it("asks from a pool that covers every topic within reach", () => {
+    // On the chain a to g, a, d and g leave no topic more than three edges from a question on each side.
+    expect(diagnosticPool(graph, candidates, 3, planner.scope.modules)).toEqual(["a", "d", "g"]);
+    expect(diagnosticPool(graph, candidates, 1, planner.scope.modules).length).toBeGreaterThan(3);
+    const d = startDiagnostic(planner, candidates);
+    expect(d.pool).toEqual(["a", "d", "g"]);
+    expect(d.maxQuestions).toBe(candidates.length);
+  });
+  it("lasts as long as the pool, within the bounds", () => {
+    expect(diagnosticLength(p, 500, 45)).toBe(45);
+    expect(diagnosticLength(p, 500, 5)).toBe(p.diagnosticMinQuestions);
+    expect(diagnosticLength(p, 500, 200)).toBe(p.diagnosticMaxQuestions);
+    expect(diagnosticLength(p, 8, 3)).toBe(8);
+  });
+  it("weighs the answers, and places conditionally what some answer was against", () => {
+    let d = startDiagnostic(planner, candidates);
+    d = answerDiagnostic(graph, d, "e", false);
+    expect(d.unknown).toEqual(["e", "f", "g"]);
+    // g right conflicts with e wrong: g keeps its own answer, but conditionally; f, between them, has one answer for and
+    // one against, and stays to teach.
+    d = answerDiagnostic(graph, d, "g", true);
+    expect(d.known).toEqual(["a", "b", "c", "d", "g"]);
+    expect(d.unknown).toEqual(["e", "f"]);
+    expect(d.conditional).toEqual(["g"]);
+    expect(finishDiagnostic(planner, d).conditional).toEqual(["g", "s"]);
+  });
+  it("credits the other leaves of a module from a leaf answered correctly, conditionally", () => {
+    // g and s are the leaves of the fixture's one module; s is not below g, so g says nothing of it directly.
+    const d = answerDiagnostic(graph, startDiagnostic(planner, candidates), "g", true);
+    expect(d.known).not.toContain("s");
+    const placement = finishDiagnostic(planner, d);
+    expect(placement.known).toContain("s");
+    expect(placement.conditional).toEqual(["s"]);
+    const wrong = answerDiagnostic(graph, d, "s", false);
+    expect(finishDiagnostic(planner, wrong).known).not.toContain("s");
+  });
+  it("teaches a conditional topic again when its first review fails, and keeps it when it passes", () => {
+    const placed = applyEvent(ctx, initialState, {
+      type: "placed",
+      at: T0,
+      course: "course",
+      known: ["a", "s"],
+      tested: ["a"],
+      conditional: ["s"],
+    });
+    expect(placed.topics.s).toMatchObject({ learned: true, placed: true, conditional: true });
+    const failed = applyEvent(ctx, placed, { type: "review", at: T0 + DAY, topic: "s", correct: 1, total: 4, passed: false });
+    expect(failed.topics.s).toMatchObject({ learned: true, reteach: true });
+    expect(failed.topics.s?.conditional).toBeUndefined();
+    expect(frontier(planner, failed)[0]).toBe("s");
+    const passed = applyEvent(ctx, placed, { type: "review", at: T0 + DAY, topic: "s", correct: 3, total: 3, passed: true });
+    expect(passed.topics.s?.conditional).toBeUndefined();
+    expect(passed.topics.s?.reteach).toBeUndefined();
+  });
+
   describe("foundations left unresolved", () => {
-    // a to e are foundations and f, g and s the course; the answers are given directly, as a broad graph leaves many topics open.
-    const scoped = { ...planner, scope: { ...planner.scope, inCourse: new Set(["f", "g", "s"]) } };
+    // a to e are foundations and f, g and s the course; the answers are given directly, as a broad graph leaves many topics
+    // open. The course has no modules here, so that no leaf credits another.
+    const scoped = { ...planner, scope: { ...planner.scope, inCourse: new Set(["f", "g", "s"]), modules: [] } };
     const finish = (answers: boolean[], known: string[] = [], unknown: string[] = []) => {
       const asked = answers.map((correct) => ({ topic: "a", correct }));
       return finishDiagnostic(scoped, { candidates, known, unknown, asked, maxQuestions: 30 });

@@ -3,7 +3,7 @@ import { createRng, generateProblem } from "@ga/content";
 import { compileMath } from "@ga/content-math";
 import { type Db, events, getSession, learnerFor, loadState } from "@ga/db";
 import { createTestDb, createUser } from "@ga/db/testing";
-import { applyEvent, DAY, diagnosticLength, initialState, type LearnerState, replay } from "@ga/engine";
+import { applyEvent, DAY, defaultParams, initialState, type LearnerState, replay } from "@ga/engine";
 import { CatalogService } from "@ga/proto/catalog/v1/catalog_pb";
 import { LearningService, type Session, TopicStatus } from "@ga/proto/learning/v1/learning_pb";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
@@ -210,7 +210,9 @@ describe("LearningService", () => {
     const task = other.tasks[0]?.kind;
     const { topics, assumed } = (await registry.course("prealgebra"))!.planner.scope;
     const open = topics.filter((t) => !knows.has(t) && !assumed.has(t));
-    expect(task?.case === "diagnostic" && task.value.maxQuestions).toBe(diagnosticLength(open.length));
+    const max = task?.case === "diagnostic" ? task.value.maxQuestions : 0;
+    expect(max).toBeGreaterThanOrEqual(Math.min(open.length, defaultParams.diagnosticMinQuestions));
+    expect(max).toBeLessThanOrEqual(open.length);
     await learning.skipDiagnostic({ courseId: "prealgebra" });
     expect((await learning.getDashboard({ courseId: "prealgebra" })).diagnosed).toBe(true);
     // One course of a subject is current; progress stays with the subject.

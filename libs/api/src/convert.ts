@@ -3,7 +3,7 @@ import type { Figure, InputSpec, KnowledgePointLesson, PassageView, Problem, Pro
 import { MAX_SPEECH_SECONDS } from "@ga/content";
 import {
   diagnosticCandidates,
-  diagnosticLength,
+  diagnosticStart,
   homeCourse,
   kpAnswers,
   kpNeeded,
@@ -152,7 +152,10 @@ export function taskMessage(c: CourseEntry, task: Task, state: LearnerState): Me
       const supplemental = task.supplemental === true;
       const candidates = supplemental ? supplementalCandidates(c.planner, state) : diagnosticCandidates(c.planner, state);
       return {
-        kind: { case: "diagnostic", value: { maxQuestions: diagnosticLength(candidates.length), supplemental, topics: candidates.length } },
+        kind: {
+          case: "diagnostic",
+          value: { maxQuestions: diagnosticStart(c.planner, state, candidates).maxQuestions, supplemental, topics: candidates.length },
+        },
       };
     }
     case "lesson": {

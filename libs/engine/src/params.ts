@@ -27,6 +27,14 @@ export interface Params {
   readonly placedRepNum: number;
   /** supplementalMinTopics is how many gaps below what a diagnosed learner knows call for a supplemental diagnostic. */
   readonly supplementalMinTopics: number;
+  /**
+   * diagnosticMinQuestions and diagnosticMaxQuestions bound the length of a diagnostic, the size of its pool, as Math
+   * Academy's 20 to 60 questions.
+   */
+  readonly diagnosticMinQuestions: number;
+  readonly diagnosticMaxQuestions: number;
+  /** diagnosticReach is how many prerequisite edges away a question of the diagnostic's pool covers a topic. */
+  readonly diagnosticReach: number;
   /** inferFoundationsMinAnswers is the fewest answers on foundations from which a diagnostic may infer the foundations it did not resolve. */
   readonly inferFoundationsMinAnswers: number;
   /** inferFoundationsRate is the fraction of those answers that must be correct for it to place them as known. */
@@ -134,6 +142,9 @@ export const defaultParams: Params = {
   maxSpeed: 1.5,
   placedRepNum: 1,
   supplementalMinTopics: 2,
+  diagnosticMinQuestions: 20,
+  diagnosticMaxQuestions: 60,
+  diagnosticReach: 3,
   inferFoundationsMinAnswers: 8,
   inferFoundationsRate: 0.85,
   adviceMinTopics: 5,

@@ -6,6 +6,8 @@ export interface TopicState {
   readonly learned: boolean;
   /** placed marks topics learned through the diagnostic rather than a lesson. */
   readonly placed?: boolean;
+  /** conditional marks a topic the diagnostic placed on evidence partly against it: it is taught again if its first review fails. */
+  readonly conditional?: boolean;
   /** learnedAt is when the topic was learned. */
   readonly learnedAt?: number;
   /** repNum is the (fractional) number of successful spaced repetitions. */

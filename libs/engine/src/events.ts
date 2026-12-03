@@ -21,6 +21,8 @@ export type TaskEvent =
       readonly supplemental?: boolean;
       /** checked lists the topics the diagnostic was about, placed or not, which no supplemental diagnostic asks again. */
       readonly checked?: readonly string[];
+      /** conditional are the known topics placed only conditionally: taught again at their first failed review. */
+      readonly conditional?: readonly string[];
     }
   /** lesson ends a lesson, passed or failed. */
   | {
@@ -129,9 +131,11 @@ function applyTask(ctx: EngineContext, state: LearnerState, e: TaskEvent): Learn
       const diagnosed = state.diagnosed.includes(e.course) ? state.diagnosed : [...state.diagnosed, e.course];
       const supplemented = e.checked ? [...new Set([...(state.supplemented ?? []), ...e.checked])] : state.supplemented;
       let next: LearnerState = { ...state, diagnosed, ...(supplemented && { supplemented }) };
+      const conditional = new Set(e.conditional ?? []);
       for (const t of e.known) {
         if (next.topics[t]?.learned || !g.graph.topics.has(t)) continue;
-        next = setTopic(next, t, newTopicState(e.at, p.placedRepNum + (tested.has(t) ? 0.5 : 0), 1, true));
+        const s = newTopicState(e.at, p.placedRepNum + (tested.has(t) ? 0.5 : 0), 1, true);
+        next = setTopic(next, t, conditional.has(t) ? { ...s, conditional: true } : s);
       }
       return next;
     }
@@ -196,6 +200,12 @@ function applyTask(ctx: EngineContext, state: LearnerState, e: TaskEvent): Learn
         const { remedialMisses: _, ...rest } = r;
         reviewed = setTopic(reviewed, e.topic, misses > 0 ? { ...rest, remedialMisses: misses } : rest);
         if (misses >= p.reteachAfterFailures) reviewed = reteach(reviewed, [e.topic]);
+      }
+      // A topic placed conditionally holds once a review of it passes, and falls back to a lesson when one fails.
+      if (prev.conditional) {
+        const { conditional: _, ...held } = reviewed.topics[e.topic]!;
+        reviewed = setTopic(reviewed, e.topic, held);
+        if (!reviewPassed(e)) reviewed = reteach(reviewed, [e.topic]);
       }
       // A review of a topic missed on the last quiz is its follow-up, passed or not.
       const quiz = state.lastQuiz;

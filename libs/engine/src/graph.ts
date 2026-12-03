@@ -69,6 +69,8 @@ export interface CourseScope {
   readonly assumed: ReadonlySet<string>;
   /** passages are the passages of the course's reading units, in reading order. */
   readonly passages: readonly string[];
+  /** modules are the course's topics by module, in order; the diagnostic credits a module's leaves from one another. */
+  readonly modules?: readonly (readonly string[])[];
 }
 
 /** courseScope derives the scope of a compiled course. */
@@ -81,5 +83,13 @@ export function courseScope(g: EngineGraph, course: CompiledCourse): CourseScope
   const passages = (course.def.reading ?? []).flatMap((unit) =>
     [...g.graph.passages.values()].filter((p) => p.unit === unit).map((p) => p.id),
   );
-  return { course: course.def.id, topics: [...course.foundations, ...course.topics], inCourse: new Set(course.topics), assumed, passages };
+  const modules = course.def.units.flatMap((u) => u.modules.map((m) => m.topics));
+  return {
+    course: course.def.id,
+    topics: [...course.foundations, ...course.topics],
+    inCourse: new Set(course.topics),
+    assumed,
+    passages,
+    modules,
+  };
 }

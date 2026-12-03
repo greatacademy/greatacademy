@@ -209,7 +209,7 @@ export function diagnosticStart(pl: Planner, state: LearnerState, candidates: re
     else if (state.topics[t]?.failedAt !== undefined) missed++;
   }
   const topics = candidates.filter((t) => !pl.scope.inCourse.has(t));
-  return startDiagnostic(candidates, { topics, evidence: { known, missed }, minAnswers: pl.params.inferFoundationsMinAnswers });
+  return startDiagnostic(pl, candidates, { topics, evidence: { known, missed }, minAnswers: pl.params.inferFoundationsMinAnswers });
 }
 
 /** diagnosticDue tells whether the course's diagnostic is still to be offered: not yet taken or skipped, with topics left to place. */
