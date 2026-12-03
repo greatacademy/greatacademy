@@ -312,7 +312,7 @@ const en = {
       description:
         "Adaptive Chinese for native speakers, heritage learners and learners of Chinese: grade courses from grade 1 to senior high school, nine levels, and HSK 1 to 7–9.",
       question: {
-        prompt: "Which character fills the gap? The options are alike in form.\n\n这对双胞胎长得太像了，我分＿不出谁是哥哥。",
+        prompt: "Choose the character for the gap: 这对双胞胎长得太像了，我分＿不出谁是哥哥。",
         options: ["辨", "辩", "辫", "瓣"],
         correct: 0,
         why: [
@@ -593,7 +593,7 @@ const zh: LandingText = {
       title: "语文，从一年级到 HSK",
       description: "面向母语者、华裔家庭孩子和中文学习者的自适应语文：从小学一年级到高中的年级课程、九个级别，以及 HSK 1 到 7–9 级。",
       question: {
-        prompt: "选字填空，下面几个字字形相近。\n\n这对双胞胎长得太像了，我分＿不出谁是哥哥。",
+        prompt: "选字填空：这对双胞胎长得太像了，我分＿不出谁是哥哥。",
         options: ["辨", "辩", "辫", "瓣"],
         correct: 0,
         why: [
