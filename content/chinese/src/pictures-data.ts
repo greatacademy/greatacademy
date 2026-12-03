@@ -6420,6 +6420,18 @@ export const notDrawn: readonly string[] = [
   "兵役",
   "服役",
   "劳役",
+  "颁布",
+  "颁发",
+  "变法",
+  "宣言",
+  "宗旨",
+  "主旨",
+  "起义",
+  "摄政",
+  "复辟",
+  "铭文",
+  "铭刻",
+  "铭记",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
