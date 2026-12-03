@@ -309,11 +309,34 @@ describe("events", () => {
     const elsewhere = applyEvent(ctx, reviewed, lesson(T0 + 3 * DAY, 1));
     expect(elsewhere.topics.c!.failures).toBe(1);
     expect(elsewhere.topics.b!.reteach).toBeUndefined();
-    const reviewedAgain = applyEvent(ctx, elsewhere, { type: "review", at: T0 + 4 * DAY, topic: "b", correct: 3, total: 3, passed: true });
-    const twice = applyEvent(ctx, reviewedAgain, lesson(T0 + 5 * DAY, 1));
+    // A key prerequisite whose review failed since the run began is not shown to be held: it is taught again.
+    const missedAgain = applyEvent(ctx, elsewhere, { type: "review", at: T0 + 4 * DAY, topic: "b", correct: 1, total: 3, passed: false });
+    const twice = applyEvent(ctx, missedAgain, lesson(T0 + 5 * DAY, 1));
     expect(twice.topics.c!.failures).toBe(2);
     expect(twice.topics.b!.reteach).toBe(true);
     expect(frontier(planner, twice)[0]).toBe("b");
+  });
+  it("does not teach again a key prerequisite passed in a review since the run of failures began", () => {
+    const s0 = learnedState(["a", "b"]);
+    const lesson = (at: number): EngineEvent => ({ type: "lesson", at, topic: "c", passed: false, asked: 4, correct: 1, kp: 1 });
+    const once = applyEvent(ctx, s0, lesson(T0 + DAY));
+    const reviewed = applyEvent(ctx, once, { type: "review", at: T0 + 2 * DAY, topic: "b", correct: 3, total: 3, passed: true });
+    expect(reviewed.topics.b!.passedAt).toBe(T0 + 2 * DAY);
+    // The gap is in the knowledge point itself: nothing is taught again, and c is tried once more.
+    const twice = applyEvent(ctx, reviewed, lesson(T0 + 3 * DAY));
+    expect(twice.topics.c!.failures).toBe(2);
+    expect(twice.topics.b!.reteach).toBeUndefined();
+    // A review passed before the run began does not count.
+    const before = applyEvent(ctx, s0, { type: "review", at: T0, topic: "b", correct: 3, total: 3, passed: true });
+    const missed = applyEvent(ctx, applyEvent(ctx, before, lesson(T0 + DAY)), {
+      type: "review",
+      at: T0 + 2 * DAY,
+      topic: "b",
+      correct: 1,
+      total: 3,
+      passed: false,
+    });
+    expect(applyEvent(ctx, missed, lesson(T0 + 3 * DAY)).topics.b!.reteach).toBe(true);
   });
   it("sets a lesson failed three times at one knowledge point aside until two other lessons are learned", () => {
     const s0 = learnedState(["a", "b"]);

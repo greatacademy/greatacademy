@@ -152,9 +152,14 @@ function applyTask(ctx: EngineContext, state: LearnerState, e: TaskEvent): Learn
         const failures = again ? (failed.failures ?? 1) + 1 : 1;
         const at = e.kp === undefined ? {} : { failedKp: e.kp, failures };
         let next = setTopic(state, e.topic, { ...failed, failedAt: e.at, ...at });
-        // Failing at the same knowledge point again shows its key prerequisites are not held: they are taught again, once;
-        // later failures there go back to remedial reviews.
-        if (failures === p.reteachAfterFailures) next = reteach(next, remedialSet(g, e.topic, e.kp));
+        // Failing at the same knowledge point again shows that its key prerequisites may not be held: those not passed in
+        // a review since the run of failures began are taught again, once; later failures there go back to remedial
+        // reviews. One passed meanwhile is held, and the gap is in the knowledge point itself, which setting aside meets.
+        if (failures === p.reteachAfterFailures) {
+          const began = again ? (failed.failedAt ?? e.at) : e.at;
+          const unheld = remedialSet(g, e.topic, e.kp).filter((k) => (next.topics[k]?.passedAt ?? -Infinity) < began);
+          next = reteach(next, unheld);
+        }
         return { ...next, xp, reviewsSinceLesson: 0 };
       }
       if (prev?.learned) {
@@ -177,8 +182,9 @@ function applyTask(ctx: EngineContext, state: LearnerState, e: TaskEvent): Learn
       const s = after.topics[e.topic]!;
       const speed = clampSpeed(p, 0.8 * s.speed + 0.2 * (0.5 + e.correct / e.total));
       const reviewsSinceLesson = state.reviewsSinceLesson + 1;
+      const passedAt = reviewPassed(e) ? { passedAt: e.at } : {};
       let reviewed: LearnerState = {
-        ...setTopic(after, e.topic, { ...s, speed, explicitReviews: s.explicitReviews + 1 }),
+        ...setTopic(after, e.topic, { ...s, speed, explicitReviews: s.explicitReviews + 1, ...passedAt }),
         xp,
         reviewsSinceLesson,
       };
