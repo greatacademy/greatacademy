@@ -7,13 +7,13 @@ import { Spinner } from "../components/ui.tsx";
 import { subjectIds } from "../lib/catalog-figures.ts";
 import { useI18n } from "../lib/i18n.tsx";
 import { landingText, useLandingText } from "../lib/landing-text.ts";
-import { getLocale } from "../lib/locale.ts";
+import { pageLocale } from "../lib/locale.ts";
 import { SubjectMark, useCatalog } from "../lib/subject.tsx";
 
 export const Route = createFileRoute("/subjects/$subject")({
-  loader: async ({ params }) => {
+  loader: async ({ params, location }) => {
     if (!subjectIds.includes(params.subject)) throw notFound();
-    return { locale: await getLocale() };
+    return { locale: await pageLocale(location) };
   },
   staleTime: Number.POSITIVE_INFINITY,
   head: ({ params, loaderData }) => {
@@ -27,7 +27,6 @@ export const Route = createFileRoute("/subjects/$subject")({
         { property: "og:title", content: title },
         { property: "og:description", content: pitch.description },
       ],
-      links: [{ rel: "canonical", href: `https://greatacademy.dev/subjects/${params.subject}` }],
     };
   },
   component: SubjectPage,

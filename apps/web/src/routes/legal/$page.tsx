@@ -1,11 +1,26 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, notFound } from "@tanstack/react-router";
 
 import { EndBand, LandingFooter } from "../../components/Landing.tsx";
 import { NotFoundNote } from "../../components/LoadError.tsx";
 import { useI18n } from "../../lib/i18n.tsx";
-import { legalPage } from "../../lib/legal.ts";
+import { LEGAL_PAGES, legalPage } from "../../lib/legal.ts";
+import { pageLocale } from "../../lib/locale.ts";
 
-export const Route = createFileRoute("/legal/$page")({ component: Legal });
+export const Route = createFileRoute("/legal/$page")({
+  loader: async ({ params, location }) => {
+    if (!LEGAL_PAGES.some((p) => p === params.page)) throw notFound();
+    return { locale: await pageLocale(location) };
+  },
+  head: ({ params, loaderData }) => {
+    const content = legalPage(params.page, loaderData?.locale ?? "en");
+    return {
+      meta: content
+        ? [{ title: `${content.title} · Great Academy` }, { name: "description", content: content.intro }]
+        : [{ title: "Great Academy" }],
+    };
+  },
+  component: Legal,
+});
 
 function Legal() {
   const { page } = Route.useParams();

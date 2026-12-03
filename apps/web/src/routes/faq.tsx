@@ -3,13 +3,13 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 
 import { inner } from "../components/Landing.tsx";
 import { PageEnd, pageMeta } from "../components/Pages.tsx";
-import { getLocale } from "../lib/locale.ts";
+import { pageLocale } from "../lib/locale.ts";
 import { pagesText, usePagesText } from "../lib/pages-text.ts";
 
 export const Route = createFileRoute("/faq")({
-  loader: async () => ({ locale: await getLocale() }),
+  loader: async ({ location }) => ({ locale: await pageLocale(location) }),
   staleTime: Number.POSITIVE_INFINITY,
-  head: ({ loaderData }) => pageMeta("/faq", pagesText(loaderData?.locale ?? "en").faq),
+  head: ({ loaderData }) => pageMeta(pagesText(loaderData?.locale ?? "en").faq),
   component: FaqPage,
 });
 

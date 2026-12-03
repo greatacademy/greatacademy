@@ -13,12 +13,12 @@ import { Logo } from "../../components/Logo.tsx";
 import { docs, i18n, source } from "../../lib/docs.ts";
 import { useI18n } from "../../lib/i18n.tsx";
 import { useLandingText } from "../../lib/landing-text.ts";
-import { getLocale, type Locale } from "../../lib/locale.ts";
+import { type Locale, pageLocale } from "../../lib/locale.ts";
 import { usePagesText } from "../../lib/pages-text.ts";
 
 export const Route = createFileRoute("/docs/$")({
-  loader: async ({ params }) => {
-    const lang = await getLocale();
+  loader: async ({ params, location }) => {
+    const lang = await pageLocale(location);
     const data = await page({ data: { slugs: params._splat?.split("/").filter(Boolean) ?? [], lang } });
     await docs.getPage(data.path)?.preload();
     return data;
@@ -65,12 +65,12 @@ function Docs() {
   const router = useRouter();
   const loaded = Route.useLoaderData();
   const data = useFumadocsLoader(loaded);
-  // The page and its tree are loaded in a language; when the visitor switches, the cookie is already set, so loading
-  // again gives them in the new one.
+  // The page and its tree are loaded in the address's language; should the two ever differ, loading
+  // again gives them in the page's.
   useEffect(() => {
     if (loaded.lang !== locale) void router.invalidate();
   }, [loaded.lang, locale, router]);
-  // fumadocs' language menu switches the site's language, kept as the other pages keep it, at the same address.
+  // fumadocs' language menu switches the site's language as the other public pages do, going to the other address.
   const i18nProps = {
     ...i18nProvider(translations, locale),
     locales: localeNames,

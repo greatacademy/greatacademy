@@ -10,7 +10,8 @@ import { keepAppearanceCurrent, publicAppearanceScript, showPublicPage } from ".
 import { useSession } from "../lib/auth.ts";
 import { catalogSeed } from "../lib/catalog-seed.ts";
 import { I18nProvider } from "../lib/i18n.tsx";
-import { getLocale } from "../lib/locale.ts";
+import { pageLocale } from "../lib/locale.ts";
+import { alternateLinks } from "../lib/locale-path.ts";
 import { shouldRetry } from "../lib/rpc.ts";
 import { sidebarScript } from "../lib/sidebar.ts";
 import { SubjectStyles } from "../lib/subject.tsx";
@@ -60,11 +61,11 @@ const CATALOG_PAGES = /^\/(?:|courses(?:\/[^/]+)?|subjects\/[^/]+|approach|adult
 
 export const Route = createRootRoute({
   loader: async ({ location }) => {
-    const [locale, catalog] = await Promise.all([getLocale(), CATALOG_PAGES.test(location.pathname) ? catalogSeed() : undefined]);
+    const [locale, catalog] = await Promise.all([pageLocale(location), CATALOG_PAGES.test(location.pathname) ? catalogSeed() : undefined]);
     return { locale, catalog };
   },
   staleTime: Number.POSITIVE_INFINITY,
-  head: ({ loaderData }) => ({
+  head: ({ loaderData, matches }) => ({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
@@ -82,6 +83,8 @@ export const Route = createRootRoute({
       { rel: "stylesheet", href: css },
       { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" },
       { rel: "apple-touch-icon", href: "/apple-touch-icon.png" },
+      // A public page's canonical address and its address in each language.
+      ...alternateLinks(matches.at(-1)?.pathname ?? "/", loaderData?.locale ?? "en"),
     ],
     scripts: [
       { children: publicAppearanceScript() },

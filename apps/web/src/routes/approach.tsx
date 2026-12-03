@@ -17,11 +17,11 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { EndBand, inner, LandingFooter, Section, StartLink } from "../components/Landing.tsx";
 import { BeliefArt, FoundationArt, IdeaArt } from "../components/SiteArt.tsx";
 import { useLandingText } from "../lib/landing-text.ts";
-import { getLocale } from "../lib/locale.ts";
+import { pageLocale } from "../lib/locale.ts";
 import { siteText, useSiteText } from "../lib/site-text.ts";
 
 export const Route = createFileRoute("/approach")({
-  loader: async () => ({ locale: await getLocale() }),
+  loader: async ({ location }) => ({ locale: await pageLocale(location) }),
   staleTime: Number.POSITIVE_INFINITY,
   head: ({ loaderData }) => {
     const t = siteText(loaderData?.locale ?? "en").about;
@@ -33,7 +33,6 @@ export const Route = createFileRoute("/approach")({
         { property: "og:title", content: title },
         { property: "og:description", content: t.description },
       ],
-      links: [{ rel: "canonical", href: "https://greatacademy.dev/approach" }],
     };
   },
   component: ApproachPage,

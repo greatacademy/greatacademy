@@ -6,11 +6,11 @@ import { EndBand, inner, LandingFooter } from "../../components/Landing.tsx";
 import { postsIn, slugOf } from "../../lib/blog.ts";
 import { BLOG_CATEGORIES } from "../../lib/docs.ts";
 import { useI18n } from "../../lib/i18n.tsx";
-import { getLocale } from "../../lib/locale.ts";
+import { pageLocale } from "../../lib/locale.ts";
 import { siteText, useSiteText } from "../../lib/site-text.ts";
 
 export const Route = createFileRoute("/blog/")({
-  loader: async () => ({ locale: await getLocale() }),
+  loader: async ({ location }) => ({ locale: await pageLocale(location) }),
   staleTime: Number.POSITIVE_INFINITY,
   head: ({ loaderData }) => {
     const t = siteText(loaderData?.locale ?? "en").blog;
@@ -22,7 +22,6 @@ export const Route = createFileRoute("/blog/")({
         { property: "og:title", content: title },
         { property: "og:description", content: t.description },
       ],
-      links: [{ rel: "canonical", href: "https://greatacademy.dev/blog" }],
     };
   },
   component: BlogPage,

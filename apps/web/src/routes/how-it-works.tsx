@@ -20,13 +20,13 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { Section } from "../components/Landing.tsx";
 import { Cards, PageEnd, PageHero, pageMeta, Steps } from "../components/Pages.tsx";
 import { CurveArt, GraphArt, LoopArt } from "../components/SiteArt.tsx";
-import { getLocale } from "../lib/locale.ts";
+import { pageLocale } from "../lib/locale.ts";
 import { pagesText, usePagesText } from "../lib/pages-text.ts";
 
 export const Route = createFileRoute("/how-it-works")({
-  loader: async () => ({ locale: await getLocale() }),
+  loader: async ({ location }) => ({ locale: await pageLocale(location) }),
   staleTime: Number.POSITIVE_INFINITY,
-  head: ({ loaderData }) => pageMeta("/how-it-works", pagesText(loaderData?.locale ?? "en").howItWorks),
+  head: ({ loaderData }) => pageMeta(pagesText(loaderData?.locale ?? "en").howItWorks),
   component: HowItWorksPage,
 });
 

@@ -4,8 +4,8 @@ import type { ReactNode } from "react";
 import type { Card, PageHead } from "../lib/pages-text.ts";
 import { EndBand, inner, LandingFooter, StartLink } from "./Landing.tsx";
 
-/** pageMeta is the head of an explaining page: its title, description and canonical address. */
-export function pageMeta(path: string, t: Pick<PageHead, "title" | "description">) {
+/** pageMeta is the head of an explaining page: its title and description; the root adds its addresses. */
+export function pageMeta(t: Pick<PageHead, "title" | "description">) {
   const title = `${t.title} · Great Academy`;
   return {
     meta: [
@@ -14,7 +14,6 @@ export function pageMeta(path: string, t: Pick<PageHead, "title" | "description"
       { property: "og:title", content: title },
       { property: "og:description", content: t.description },
     ],
-    links: [{ rel: "canonical", href: `https://greatacademy.dev${path}` }],
   };
 }
 

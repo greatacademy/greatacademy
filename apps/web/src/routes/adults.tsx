@@ -4,14 +4,14 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { Faq, Section } from "../components/Landing.tsx";
 import { Cards, PageEnd, PageHero, pageMeta } from "../components/Pages.tsx";
 import { PathArt } from "../components/SiteArt.tsx";
-import { getLocale } from "../lib/locale.ts";
+import { pageLocale } from "../lib/locale.ts";
 import { pagesText, usePagesText } from "../lib/pages-text.ts";
 import { SubjectMark, useCatalog } from "../lib/subject.tsx";
 
 export const Route = createFileRoute("/adults")({
-  loader: async () => ({ locale: await getLocale() }),
+  loader: async ({ location }) => ({ locale: await pageLocale(location) }),
   staleTime: Number.POSITIVE_INFINITY,
-  head: ({ loaderData }) => pageMeta("/adults", pagesText(loaderData?.locale ?? "en").adults),
+  head: ({ loaderData }) => pageMeta(pagesText(loaderData?.locale ?? "en").adults),
   component: AdultsPage,
 });
 

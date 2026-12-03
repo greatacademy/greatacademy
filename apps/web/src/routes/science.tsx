@@ -4,13 +4,13 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { Section } from "../components/Landing.tsx";
 import { PageEnd, PageHero, pageMeta } from "../components/Pages.tsx";
 import { IdeaArt } from "../components/SiteArt.tsx";
-import { getLocale } from "../lib/locale.ts";
+import { pageLocale } from "../lib/locale.ts";
 import { pagesText, usePagesText } from "../lib/pages-text.ts";
 
 export const Route = createFileRoute("/science")({
-  loader: async () => ({ locale: await getLocale() }),
+  loader: async ({ location }) => ({ locale: await pageLocale(location) }),
   staleTime: Number.POSITIVE_INFINITY,
-  head: ({ loaderData }) => pageMeta("/science", pagesText(loaderData?.locale ?? "en").science),
+  head: ({ loaderData }) => pageMeta(pagesText(loaderData?.locale ?? "en").science),
   component: SciencePage,
 });
 

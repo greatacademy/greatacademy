@@ -7,12 +7,12 @@ import { PostByline, PostCard, PostCover } from "../../components/Blog.tsx";
 import { EndBand, LandingFooter } from "../../components/Landing.tsx";
 import { postIn, postsIn, slugOf } from "../../lib/blog.ts";
 import { useI18n } from "../../lib/i18n.tsx";
-import { getLocale } from "../../lib/locale.ts";
+import { pageLocale } from "../../lib/locale.ts";
 import { useSiteText } from "../../lib/site-text.ts";
 
 export const Route = createFileRoute("/blog/$slug")({
-  loader: async ({ params }) => {
-    const locale = await getLocale();
+  loader: async ({ params, location }) => {
+    const locale = await pageLocale(location);
     const post = postIn(params.slug, locale);
     if (!post) throw notFound();
     await post.preload();
@@ -31,7 +31,6 @@ export const Route = createFileRoute("/blog/$slug")({
         { property: "og:description", content: loaderData.description },
         { property: "article:published_time", content: loaderData.date },
       ],
-      links: [{ rel: "canonical", href: `https://greatacademy.dev/blog/${params.slug}` }],
     };
   },
   component: PostPage,

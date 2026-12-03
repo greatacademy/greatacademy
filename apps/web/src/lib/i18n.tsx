@@ -1,6 +1,8 @@
-import { createContext, type ReactNode, useCallback, useContext, useMemo, useState } from "react";
+import { useRouter } from "@tanstack/react-router";
+import { createContext, type ReactNode, useCallback, useContext, useEffect, useMemo, useState } from "react";
 
 import { LOCALE_COOKIE, type Locale } from "./locale.ts";
+import { localizedPath, pathLocale, routerLanguage } from "./locale-path.ts";
 
 /**
  * Localized is a content text as it comes over the wire: one string per locale, recordings of some read aloud, and the
@@ -1301,14 +1303,39 @@ interface I18n {
 
 const I18nContext = createContext<I18n | null>(null);
 
+/** rememberLocale keeps a language in the browser's cookie, which decides the language of an account's pages. */
+function rememberLocale(l: Locale) {
+  // biome-ignore lint/suspicious/noDocumentCookie: the Cookie Store API is not available in every supported browser
+  document.cookie = `${LOCALE_COOKIE}=${l}; path=/; max-age=31536000; samesite=lax`;
+}
+
+/**
+ * I18nProvider holds the page's language. A public page's language is its address's, and choosing the other opens the
+ * page at its address in that language; an account's pages change in place. Either way the choice is remembered.
+ */
 export function I18nProvider({ initial, children }: { initial: Locale; children: ReactNode }) {
   const [locale, setState] = useState<Locale>(initial);
-  const setLocale = useCallback((l: Locale) => {
-    setState(l);
-    // biome-ignore lint/suspicious/noDocumentCookie: the Cookie Store API is not available in every supported browser
-    document.cookie = `${LOCALE_COOKIE}=${l}; path=/; max-age=31536000; samesite=lax`;
-    document.documentElement.lang = l;
-  }, []);
+  const router = useRouter();
+  // The router writes links in the page's language (src/router.tsx).
+  const language = routerLanguage.get(router);
+  if (language) language.zh = locale === "zh-CN";
+  const setLocale = useCallback(
+    (l: Locale) => {
+      rememberLocale(l);
+      const { location } = router.state;
+      if (pathLocale(location.pathname).locale) {
+        window.location.assign(`${localizedPath(location.pathname, l)}${location.searchStr}${location.hash ? `#${location.hash}` : ""}`);
+        return;
+      }
+      setState(l);
+      document.documentElement.lang = l;
+    },
+    [router],
+  );
+  // The language last read is the one remembered, so that the next visit and the account's pages keep to it.
+  useEffect(() => {
+    if (!document.cookie.split("; ").includes(`${LOCALE_COOKIE}=${locale}`)) rememberLocale(locale);
+  }, [locale]);
   const value = useMemo<I18n>(
     () => ({
       locale,

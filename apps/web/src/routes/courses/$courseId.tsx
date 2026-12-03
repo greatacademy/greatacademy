@@ -10,6 +10,7 @@ import { buttonClass, Card, Spinner } from "../../components/ui.tsx";
 import { useSession } from "../../lib/auth.ts";
 import { courseSeed } from "../../lib/catalog-seed.ts";
 import { useI18n } from "../../lib/i18n.tsx";
+import { localizedPath, SITE } from "../../lib/locale-path.ts";
 import { catalog, learning, timeZone } from "../../lib/rpc.ts";
 import { SubjectChip, useSubjectOfCourse } from "../../lib/subject.tsx";
 
@@ -37,7 +38,7 @@ export const Route = createFileRoute("/courses/$courseId")({
     const pick = (t: { values: Record<string, string> } | undefined) => t?.values[locale] ?? t?.values.en ?? "";
     const title = `${pick(course.title)} · ${pick(course.subjectTitle)} · Great Academy`;
     const description = plain(pick(course.description)).slice(0, 300);
-    const url = `https://greatacademy.dev/courses/${params.courseId}`;
+    const url = `${SITE}${localizedPath(`/courses/${params.courseId}`, zh ? "zh-CN" : "en")}`;
     return {
       meta: [
         { title },
@@ -45,7 +46,6 @@ export const Route = createFileRoute("/courses/$courseId")({
         { property: "og:title", content: title },
         { property: "og:description", content: description },
       ],
-      links: [{ rel: "canonical", href: url }],
       scripts: [
         {
           type: "application/ld+json",

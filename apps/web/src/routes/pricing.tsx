@@ -1,11 +1,11 @@
 import { createFileRoute } from "@tanstack/react-router";
 
 import { EndBand, Faq, inner, LandingFooter, PricingPlans } from "../components/Landing.tsx";
-import { getLocale } from "../lib/locale.ts";
+import { pageLocale } from "../lib/locale.ts";
 import { siteText, useSiteText } from "../lib/site-text.ts";
 
 export const Route = createFileRoute("/pricing")({
-  loader: async () => ({ locale: await getLocale() }),
+  loader: async ({ location }) => ({ locale: await pageLocale(location) }),
   staleTime: Number.POSITIVE_INFINITY,
   head: ({ loaderData }) => {
     const t = siteText(loaderData?.locale ?? "en").pricing;
@@ -17,7 +17,6 @@ export const Route = createFileRoute("/pricing")({
         { property: "og:title", content: title },
         { property: "og:description", content: t.description },
       ],
-      links: [{ rel: "canonical", href: "https://greatacademy.dev/pricing" }],
     };
   },
   component: PricingPage,

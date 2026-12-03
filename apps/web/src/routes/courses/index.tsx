@@ -4,14 +4,14 @@ import { useEffect, useState } from "react";
 import { CourseCatalog } from "../../components/CourseCatalog.tsx";
 import { CourseRoadmap } from "../../components/CourseRoadmap.tsx";
 import { useI18n } from "../../lib/i18n.tsx";
-import { getLocale } from "../../lib/locale.ts";
+import { pageLocale } from "../../lib/locale.ts";
 import { siteText } from "../../lib/site-text.ts";
 import { rememberedSubject, SubjectMark, useSubjects } from "../../lib/subject.tsx";
 
 export const Route = createFileRoute("/courses/")({
   validateSearch: (search: Record<string, unknown>): { subject?: string } =>
     typeof search.subject === "string" && search.subject ? { subject: search.subject } : {},
-  loader: async () => ({ locale: await getLocale() }),
+  loader: async ({ location }) => ({ locale: await pageLocale(location) }),
   staleTime: Number.POSITIVE_INFINITY,
   head: ({ loaderData }) => {
     const t = siteText(loaderData?.locale ?? "en").courses;
@@ -23,7 +23,6 @@ export const Route = createFileRoute("/courses/")({
         { property: "og:title", content: title },
         { property: "og:description", content: t.description },
       ],
-      links: [{ rel: "canonical", href: "https://greatacademy.dev/courses" }],
     };
   },
   component: Courses,

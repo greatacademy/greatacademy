@@ -19,13 +19,13 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { Section } from "../components/Landing.tsx";
 import { Cards, PageEnd, PageHero, pageMeta } from "../components/Pages.tsx";
 import { FamilyArt } from "../components/SiteArt.tsx";
-import { getLocale } from "../lib/locale.ts";
+import { pageLocale } from "../lib/locale.ts";
 import { pagesText, usePagesText } from "../lib/pages-text.ts";
 
 export const Route = createFileRoute("/families")({
-  loader: async () => ({ locale: await getLocale() }),
+  loader: async ({ location }) => ({ locale: await pageLocale(location) }),
   staleTime: Number.POSITIVE_INFINITY,
-  head: ({ loaderData }) => pageMeta("/families", pagesText(loaderData?.locale ?? "en").families),
+  head: ({ loaderData }) => pageMeta(pagesText(loaderData?.locale ?? "en").families),
   component: FamiliesPage,
 });
 
