@@ -4846,6 +4846,19 @@ export const notDrawn: readonly string[] = [
   "验证",
   "地理",
   "图表",
+  "变量",
+  "秦",
+  "窟",
+  "凰",
+  "悠",
+  "儒",
+  "楷",
+  "圣",
+  "煌",
+  "莫",
+  "宏",
+  "筝",
+  "杰",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
