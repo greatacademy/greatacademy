@@ -1,5 +1,5 @@
 import { zhCN } from "@fumadocs/language/zh-cn";
-import { createFileRoute, notFound } from "@tanstack/react-router";
+import { createFileRoute, notFound, useRouter } from "@tanstack/react-router";
 import { createServerFn } from "@tanstack/react-start";
 import { useFumadocsLoader } from "fumadocs-core/source/client";
 import { i18nProvider, uiTranslations } from "fumadocs-ui/i18n";
@@ -7,7 +7,7 @@ import { DocsLayout } from "fumadocs-ui/layouts/docs";
 import { DocsBody, DocsDescription, DocsPage, DocsTitle } from "fumadocs-ui/layouts/docs/page";
 import defaultMdxComponents from "fumadocs-ui/mdx";
 import { RootProvider } from "fumadocs-ui/provider/tanstack";
-import { Suspense, use } from "react";
+import { Suspense, use, useEffect } from "react";
 
 import { Logo } from "../../components/Logo.tsx";
 import { docs, i18n, source } from "../../lib/docs.ts";
@@ -39,6 +39,7 @@ const page = createServerFn({ method: "GET" })
     if (!p) throw notFound();
     return {
       path: p.path,
+      lang,
       title: p.data.title,
       description: p.data.description,
       pageTree: await source.serializePageTree(source.getPageTree(lang)),
@@ -61,7 +62,14 @@ function Docs() {
   const { locale, setLocale } = useI18n();
   const t = useLandingText();
   const pt = usePagesText().nav;
-  const data = useFumadocsLoader(Route.useLoaderData());
+  const router = useRouter();
+  const loaded = Route.useLoaderData();
+  const data = useFumadocsLoader(loaded);
+  // The page and its tree are loaded in a language; when the visitor switches, the cookie is already set, so loading
+  // again gives them in the new one.
+  useEffect(() => {
+    if (loaded.lang !== locale) void router.invalidate();
+  }, [loaded.lang, locale, router]);
   // fumadocs' language menu switches the site's language, kept as the other pages keep it, at the same address.
   const i18nProps = {
     ...i18nProvider(translations, locale),
