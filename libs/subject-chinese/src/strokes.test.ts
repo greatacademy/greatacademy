@@ -146,6 +146,21 @@ describe("strokes", () => {
     expect(strokeFault([SAN[0]!, SAN[2]!, SAN[1]!], SAN, MEMORY_TOLERANCE)).toEqual({ kind: "order", stroke: 2, standard: 3 });
   });
 
+  it("takes a stroke for another only when it is clearly nearer that one than its own", () => {
+    // The middle stroke of 三 written low and long, a little nearer the last stroke than its own: still the middle one.
+    const low: Stroke = [
+      [260, 660],
+      [780, 660],
+    ];
+    expect(strokeFault([SAN[0]!, low, SAN[2]!], SAN, MEMORY_TOLERANCE)).toBeUndefined();
+    // Written lower still, it is clearly the last stroke, written out of order.
+    const lower: Stroke = [
+      [240, 700],
+      [800, 700],
+    ];
+    expect(strokeFault([SAN[0]!, lower, SAN[2]!], SAN, MEMORY_TOLERANCE)).toEqual({ kind: "order", stroke: 2, standard: 3 });
+  });
+
   it("treats two drawings as the same mistake when the same thing is wrong", () => {
     const e = { medians: SHI as never };
     const backward = formatStrokes([SHI[0]!, [...SHI[1]!].reverse()]);

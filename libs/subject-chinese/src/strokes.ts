@@ -29,6 +29,12 @@ export const TOLERANCE = 0.11;
 export const MEMORY_TOLERANCE = 0.18;
 
 /**
+ * ORDER_MARGIN is how much nearer another stroke's median a loosely written stroke must be, as a share of how far it is
+ * from its own, to be taken for that stroke written out of order.
+ */
+export const ORDER_MARGIN = 2 / 3;
+
+/**
  * END_TOLERANCE is how far the ends of a stroke may be from those of its median, as a share of the pad's side: at least
  * this, and half again the tolerance of the stroke as a whole.
  */
@@ -131,15 +137,15 @@ export function strokeFault(drawn: readonly Stroke[], standard: readonly Stroke[
   for (let i = 0; i < placed.length; i++) {
     const s = placed[i]!;
     if (fits(s, standard[i]!, Math.min(tolerance, TOLERANCE))) continue;
+    // A stroke is another's, written out of order, when it fits that one and is clearly nearer it than its own. Only a
+    // little nearer is a stroke of its own written large or off its place, as a hand from memory does.
+    const own = strayed(s, standard[i]!);
+    const other = standard.findIndex((m, j) => j !== i && strayed(s, m) < ORDER_MARGIN * own && fits(s, m, tolerance));
     if (fits(s, standard[i]!, tolerance)) {
-      // A stroke only loosely near its own median that is nearer another's is that other stroke, written out of order.
-      const own = strayed(s, standard[i]!);
-      const nearer = standard.findIndex((m, j) => j !== i && strayed(s, m) < own && fits(s, m, tolerance));
-      if (nearer < 0) continue;
-      return { kind: "order", stroke: i + 1, standard: nearer + 1 };
+      if (other < 0) continue;
+      return { kind: "order", stroke: i + 1, standard: other + 1 };
     }
     if (fits(reversed(s), standard[i]!, tolerance)) return { kind: "direction", stroke: i + 1 };
-    const other = standard.findIndex((m, j) => j !== i && fits(s, m, tolerance));
     if (other >= 0) return { kind: "order", stroke: i + 1, standard: other + 1 };
     return { kind: "shape", stroke: i + 1 };
   }
