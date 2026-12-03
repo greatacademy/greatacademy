@@ -4688,6 +4688,18 @@ export const notDrawn: readonly string[] = [
   "致富",
   "特产",
   "噪音",
+  "宁静",
+  "安宁",
+  "宁可",
+  "空闲",
+  "休闲",
+  "闲聊",
+  "农闲",
+  "通勤",
+  "上班族",
+  "早高峰",
+  "超车",
+  "超过",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
