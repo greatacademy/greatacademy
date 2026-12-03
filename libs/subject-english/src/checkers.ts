@@ -63,9 +63,9 @@ export const sentenceExactChecker: Checker = sentenceChecker("sentence", (s) => 
 /** sentencePatternChecker accepts the sentences matching any listed pattern (see expandPattern), exact in capitals and punctuation. */
 export const sentencePatternChecker: Checker = sentenceChecker("sentence-pattern", expandPattern);
 
-/** normalizeWord lowercases a typed word and removes the spaces around it. */
+/** normalizeWord lowercases a typed word, removes the spaces around it and keeps one space between the words of a spelling such as *kung fu*. */
 function normalizeWord(s: string): string {
-  return s.normalize("NFKC").replace(/’/g, "'").trim().toLowerCase();
+  return s.normalize("NFKC").replace(/’/g, "'").trim().replace(/\s+/gu, " ").toLowerCase();
 }
 
 /** wordFormChecker accepts any listed word, spelled exactly but in either case; expected is an array of words. */

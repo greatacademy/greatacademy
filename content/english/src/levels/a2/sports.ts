@@ -12,8 +12,8 @@ const sports = vocabularyTopic({
   id: "a2-words-sports",
   title: t("Sports", "体育运动"),
   summary: t(
-    "Tennis, volleyball, badminton, ping-pong and baseball; skating and skiing; races, matches, players, coaches and scores.",
-    "网球、排球、羽毛球、乒乓球和棒球；滑冰和滑雪；比赛、选手、教练和比分。",
+    "Tennis, volleyball, badminton, ping-pong and baseball; kung fu; skating and skiing; races, matches, players, coaches and scores.",
+    "网球、排球、羽毛球、乒乓球和棒球；功夫；滑冰和滑雪；比赛、选手、教练和比分。",
   ),
   intro: t(
     "At the sports center, some children play **tennis** and **badminton**, a team plays **volleyball**, and the **coach** writes the **score** on the board. These words help you name sports and talk about games and races.",
@@ -48,6 +48,13 @@ const sports = vocabularyTopic({
       "棒球",
       "In {baseball}, you hit the ball and then run around the field. | He wears the cap of his {baseball} team, which plays with bats and four bases. | {Baseball}, with its bats and four bases, is very popular in Japan and the US.|Tennis Ping-pong",
       "tennis ping-pong",
+    ),
+    word(
+      "kung~fu",
+      "a Chinese fighting art in which you train your body to kick, hit and move well",
+      "功夫；中国武术",
+      "My cousin learns {kung fu} at a club, and now she can kick very high. | Bruce Lee was a film star, famous around the world for his {kung fu}. | At the Shaolin Temple in Henan, people have practiced {kung fu} for hundreds of years.",
+      "tennis badminton",
     ),
     word(
       "skate skates skated skating",
@@ -119,6 +126,7 @@ const sports = vocabularyTopic({
       volleyball|two teams on a beach hitting a big ball with their hands;six players on a court;a big ball hit over a net with the hands|in volleyball, teams hit a big ball with their hands; in tennis, players use rackets|volleyball 是两队用手击大球；tennis 用球拍|tennis=tennis is played with rackets by two or four players, not by teams of six hitting a big ball with their hands=tennis 是两人或四人用球拍打，不是六人一队用手击大球;badminton=badminton is played with rackets and a shuttlecock, not by teams hitting a big ball with their hands=badminton 用球拍打羽毛球，不是两队用手击大球|vol · ley · ball|volley + ball, one word, with a double l twice|volley + ball 合成一个词，两处双写 l
       badminton|a light little thing over a net, popular in China;hitting a shuttlecock, not a ball;wind blowing a light shuttlecock away|in badminton you hit a shuttlecock; in tennis you hit a ball|badminton 打羽毛球；tennis 打网球|tennis/Tennis=tennis uses a ball, not a shuttlecock with feathers=tennis 打的是球，不是带羽毛的羽毛球;volleyball/Volleyball=volleyball uses a big ball hit with the hands, not a light shuttlecock=volleyball 用手击大球，不是打轻轻的羽毛球|bad · min · ton|bad + min + ton|bad + min + ton
       baseball|hitting with a bat and running around four bases;the cap of a team with bats and bases;bats and bases popular in Japan and the US|in baseball you hit with a bat and run around bases; in tennis you hit with a racket over a net|baseball 用球棒击球、绕垒跑；tennis 用球拍隔网击球|tennis/Tennis=tennis is played with rackets over a net, not with a bat and four bases=tennis 隔网用球拍打，没有球棒，也没有四个垒;ping-pong/Ping-pong=ping-pong is played on a table, with no bases to run around=ping-pong 在桌上打，没有要绕着跑的垒|base · ball|base + ball, one word|base + ball，合成一个词
+      kung fu|kicking very high after learning at a club;Bruce Lee, a film star famous around the world;practice at the Shaolin Temple in Henan|kung fu is a Chinese fighting art you train your body for; tennis and badminton are games with rackets|kung fu 是锻炼身体的中国武术；tennis 和 badminton 是用球拍的球类运动|tennis=tennis is a game with rackets and a ball, not a Chinese fighting art that teaches you to kick=tennis 是用球拍和球的运动，不是教你踢腿的中国武术;badminton=badminton is a game with rackets and a shuttlecock, not a fighting art=badminton 是用球拍打羽毛球的运动，不是武术|kung · fu|two words, *kung* and *fu*, with a space between them|两个词 *kung* 和 *fu*，中间有空格
       skate|a frozen lake and shoes with blades;going backwards on an ice rink;new ones with pink wheels|you skate on blades or wheels; you ski on long boards on snow|skate 是穿冰刀或轮子滑；ski 是踩长板在雪上滑|ski/skiing/skis=ski means moving over snow on two long boards, not on blades or wheels=ski 是踩两块长板在雪上滑，不是穿冰刀或轮子;race/racing/races=race means trying to be the fastest, not moving on blades or wheels=race 是比谁最快，不是穿冰刀或轮子滑|skate|drop the e before -ing: *skating*|加 -ing 时去掉 e：*skating*
       ski|two long boards down snowy mountains;falling on a snowy hill on new boards;needing a lot of snow|you ski on long boards on snow; you skate on blades or wheels|ski 是踩长板在雪上滑；skate 是穿冰刀或轮子滑|skate/skating/skated=skate means moving on blades or wheels, not on two long boards on snow=skate 是穿冰刀或轮子滑，不是踩两块长板在雪上滑;race/racing/raced=race means trying to be the fastest, not moving on long boards=race 是比谁最快，不是踩长板滑行|ski|*skiing* has a double i, and the past is *skied*|*skiing* 有两个 i，过去式是 *skied*
       race|Anna being the fastest;horses at two o'clock;coming last but finishing|a race is about who is the fastest; a match is two sides playing against each other|race 比谁最快；match 是两方对抗|match=match is a game between two players or teams, not a competition to see who is the fastest=match 是两名选手或两支队伍之间的比赛，不是比谁最快;score=score is the number of points, not a competition you can win or finish=score 是得分数，不是可以赢或跑完的比赛|race|a that says its name, and -ce said like s|a 读字母本音，-ce 读作 s

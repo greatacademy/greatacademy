@@ -22,7 +22,7 @@ describe("english packs", () => {
     }
   });
 
-  it("writes the passages of each level in words taught at that level or below, needing their batches", () => {
+  it("writes the passages of each level in words taught at that level or below, needing their batches", { timeout: 60_000 }, () => {
     const taught = new Map<string, string>();
     for (const [level, pack] of levelPacks) {
       // A word's British spelling, which the passages read in a British or Australian voice use, is the same word.

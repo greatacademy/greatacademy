@@ -55,6 +55,8 @@ describe("word-form", () => {
     expect(correct("word-form", ["careless"], " Careless ")).toBe(true);
     expect(correct("word-form", ["careless"], "carless")).toBe(false);
     expect(correct("word-form", ["careless"], "care less")).toBe(false);
+    expect(correct("word-form", ["kung fu"], " Kung  fu ")).toBe(true);
+    expect(correct("word-form", ["kung fu"], "kungfu")).toBe(false);
   });
 });
 

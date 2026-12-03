@@ -46,13 +46,13 @@ const gap = "___";
  * word builds a WordDef. spellings lists the headword first and then its forms, separated by spaces. sentences are
  * separated by ` | `; in each, `{form}` marks the word, and `|w1 w2` right after the sentence replaces the confusions
  * as its wrong fillers, for a sentence that needs another form or other words. A sentence that starts with the word
- * capitalizes its fillers.
+ * capitalizes its fillers. A spelling of two words, such as *kung fu*, joins them with `~` in each of these lists.
  */
 export function word(spellings: string, en: string, zh: string, sentences: string, confusions: string, alike = ""): WordDef {
-  const all = spellings.split(" ").filter((s) => s !== "");
+  const all = listed(spellings);
   const head = all[0] ?? "";
   const known = new Set(all.map((s) => s.toLowerCase()));
-  const defaultWrong = confusions.split(" ").filter((s) => s !== "");
+  const defaultWrong = listed(confusions);
   const parsed = sentences.split(" | ").map((raw): WordSentence => {
     const bar = raw.indexOf("|");
     const sentence = (bar < 0 ? raw : raw.slice(0, bar)).trim();
@@ -62,9 +62,7 @@ export function word(spellings: string, en: string, zh: string, sentences: strin
     const answer = mark[1] ?? "";
     if (!known.has(answer.toLowerCase())) throw new Error(`${head}: ${answer} is not one of its spellings`);
     const atStart = mark.index === 0;
-    const wrong = (fillers === undefined ? defaultWrong : fillers.split(" ").filter((s) => s !== "")).map((w) =>
-      atStart ? capitalize(w) : w,
-    );
+    const wrong = (fillers === undefined ? defaultWrong : listed(fillers)).map((w) => (atStart ? capitalize(w) : w));
     if (wrong.length < 2) throw new Error(`${head}: fewer than two wrong fillers in "${sentence}"`);
     if (wrong.some((w) => w.toLowerCase() === answer.toLowerCase())) throw new Error(`${head}: a filler is the answer in "${sentence}"`);
     const before = sentence.slice(0, mark.index);
@@ -78,9 +76,16 @@ export function word(spellings: string, en: string, zh: string, sentences: strin
     meaning: t(en, zh),
     sentences: parsed,
     confusions: defaultWrong,
-    alike: alike.split(" ").filter((s) => s !== ""),
+    alike: listed(alike),
   };
 }
+
+/** listed reads a list of words separated by spaces, in which `~` joins the words of one spelling, as in `kung~fu`. */
+const listed = (list: string): string[] =>
+  list
+    .split(" ")
+    .filter((s) => s !== "")
+    .map((s) => s.replaceAll("~", " "));
 
 /** VocabularySpec is what a vocabulary topic is made of. */
 export interface VocabularySpec {
