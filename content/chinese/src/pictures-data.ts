@@ -6008,6 +6008,19 @@ export const notDrawn: readonly string[] = [
   "抽筋",
   "伤筋动骨",
   "干咳",
+  "化痰",
+  "止咳",
+  "喘气",
+  "呼吸道",
+  "气喘",
+  "湿疹",
+  "水痘",
+  "麻疹",
+  "皮肤科",
+  "干呕",
+  "腹泻",
+  "肠炎",
+  "泻药",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
