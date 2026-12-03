@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 
-import { EndBand, LandingFooter, StickyStart } from "../../components/Landing.tsx";
+import { EndBand, LandingFooter } from "../../components/Landing.tsx";
 import { NotFoundNote } from "../../components/LoadError.tsx";
 import { useI18n } from "../../lib/i18n.tsx";
 import { legalPage } from "../../lib/legal.ts";
@@ -38,7 +38,6 @@ function Legal() {
       </article>
       <EndBand />
       <LandingFooter />
-      <StickyStart />
     </>
   );
 }

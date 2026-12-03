@@ -30,7 +30,7 @@ import { SubjectMark, useCatalog } from "../lib/subject.tsx";
 import { GuardianPreview, PlacementArt, ProductPreview, QuizArt, ReviewArt, StepsArt } from "./LandingArt.tsx";
 import { Logo } from "./Logo.tsx";
 import { Markdown } from "./Markdown.tsx";
-import { TimeArt } from "./SiteArt.tsx";
+import { QuestionArt, TimeArt } from "./SiteArt.tsx";
 import { Button, buttonClass } from "./ui.tsx";
 
 /** inner is the width of a landing page's content. */
@@ -490,21 +490,26 @@ export function PricingPlans() {
   );
 }
 
-/** Faq lists questions and their answers, each opening in place: the landing page's own unless given. */
+/** Faq lists questions and their answers, each opening in place, beside a picture on wide screens: the landing page's own unless given. */
 export function Faq({ title, items }: { title?: string; items?: readonly { q: string; a: string }[] }) {
   const t = useLandingText();
   return (
     <Section id="faq" title={title ?? t.faqTitle}>
-      <div className="max-w-3xl divide-y divide-line border-y border-line">
-        {(items ?? t.faq).map((item) => (
-          <details key={item.q} className="group py-4">
-            <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-medium [&::-webkit-details-marker]:hidden">
-              {item.q}
-              <CaretDown size={16} className="shrink-0 text-muted transition group-open:rotate-180" />
-            </summary>
-            <p className="mt-2 text-muted">{item.a}</p>
-          </details>
-        ))}
+      <div className="grid items-start gap-12 lg:grid-cols-[1fr_1.7fr]">
+        <div className="hidden self-center lg:block">
+          <QuestionArt />
+        </div>
+        <div className="max-w-3xl divide-y divide-line border-y border-line">
+          {(items ?? t.faq).map((item) => (
+            <details key={item.q} className="group py-4">
+              <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-medium [&::-webkit-details-marker]:hidden">
+                {item.q}
+                <CaretDown size={16} className="shrink-0 text-muted transition group-open:rotate-180" />
+              </summary>
+              <p className="mt-2 text-muted">{item.a}</p>
+            </details>
+          ))}
+        </div>
       </div>
     </Section>
   );
@@ -542,7 +547,7 @@ export function LandingFooter() {
   const head = "mb-3 text-sm font-semibold text-ink";
   const link = "text-sm text-muted transition hover:text-ink";
   return (
-    <footer className="border-t border-line pb-24 sm:pb-0">
+    <footer className="border-t border-line">
       <div className={`${inner} grid grid-cols-2 gap-8 py-12 sm:grid-cols-3 lg:grid-cols-[1.5fr_1fr_1fr_1fr_1fr]`}>
         <div className="col-span-2 space-y-3 sm:col-span-3 lg:col-span-1">
           <span className="flex items-center gap-2 font-semibold text-ink">
@@ -634,23 +639,6 @@ export function LandingFooter() {
   );
 }
 
-/** StickyStart keeps the main action at the foot of a phone's screen while a visitor reads, signed out only. */
-export function StickyStart() {
-  const t = useLandingText();
-  const { data: session } = useSession();
-  if (session) return null;
-  return (
-    <div className="fixed inset-x-0 bottom-0 z-20 border-t border-line bg-page/95 px-4 py-3 backdrop-blur sm:hidden">
-      <div className="flex items-center gap-3">
-        <p className="min-w-0 flex-1 text-sm font-medium">{t.endTitle}</p>
-        <Link to="/sign-up" className={buttonClass("primary", "shrink-0")}>
-          {t.nav.start}
-        </Link>
-      </div>
-    </div>
-  );
-}
-
 /** Landing introduces Great Academy to someone who has not used it, and lets them try it before signing up. */
 export function Landing() {
   const t = useLandingText();
@@ -723,7 +711,6 @@ export function Landing() {
 
       <EndBand />
       <LandingFooter />
-      <StickyStart />
     </>
   );
 }

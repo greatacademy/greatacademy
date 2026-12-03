@@ -4,7 +4,7 @@ import defaultMdxComponents from "fumadocs-ui/mdx";
 import { Suspense } from "react";
 
 import { PostByline, PostCard, PostCover } from "../../components/Blog.tsx";
-import { EndBand, LandingFooter, StickyStart } from "../../components/Landing.tsx";
+import { EndBand, LandingFooter } from "../../components/Landing.tsx";
 import { postIn, postsIn, slugOf } from "../../lib/blog.ts";
 import { useI18n } from "../../lib/i18n.tsx";
 import { getLocale } from "../../lib/locale.ts";
@@ -84,7 +84,6 @@ function PostPage() {
       )}
       <EndBand />
       <LandingFooter />
-      <StickyStart />
     </>
   );
 }

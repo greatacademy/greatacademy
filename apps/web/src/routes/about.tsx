@@ -14,7 +14,7 @@ import {
 } from "@phosphor-icons/react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 
-import { EndBand, inner, LandingFooter, Section, StartLink, StickyStart } from "../components/Landing.tsx";
+import { EndBand, inner, LandingFooter, Section, StartLink } from "../components/Landing.tsx";
 import { BeliefArt, FoundationArt, IdeaArt } from "../components/SiteArt.tsx";
 import { useLandingText } from "../lib/landing-text.ts";
 import { getLocale } from "../lib/locale.ts";
@@ -153,7 +153,6 @@ function AboutPage() {
 
       <EndBand />
       <LandingFooter />
-      <StickyStart />
     </>
   );
 }

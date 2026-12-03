@@ -2,7 +2,7 @@ import type { Icon } from "@phosphor-icons/react";
 import type { ReactNode } from "react";
 
 import type { Card, PageHead } from "../lib/pages-text.ts";
-import { EndBand, inner, LandingFooter, StartLink, StickyStart } from "./Landing.tsx";
+import { EndBand, inner, LandingFooter, StartLink } from "./Landing.tsx";
 
 /** pageMeta is the head of an explaining page: its title, description and canonical address. */
 export function pageMeta(path: string, t: Pick<PageHead, "title" | "description">) {
@@ -82,7 +82,6 @@ export function PageEnd() {
     <>
       <EndBand />
       <LandingFooter />
-      <StickyStart />
     </>
   );
 }

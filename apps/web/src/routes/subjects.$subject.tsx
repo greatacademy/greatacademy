@@ -1,18 +1,7 @@
 import { ArrowRight, Check, ShieldCheck } from "@phosphor-icons/react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 
-import {
-  EndBand,
-  HowSteps,
-  inner,
-  LandingFooter,
-  pitchOf,
-  Section,
-  Shelves,
-  StartLink,
-  StickyStart,
-  TryCard,
-} from "../components/Landing.tsx";
+import { EndBand, HowSteps, inner, LandingFooter, pitchOf, Section, Shelves, StartLink, TryCard } from "../components/Landing.tsx";
 import { NotFoundNote } from "../components/LoadError.tsx";
 import { Spinner } from "../components/ui.tsx";
 import { useI18n } from "../lib/i18n.tsx";
@@ -106,7 +95,6 @@ function SubjectPage() {
 
       <EndBand />
       <LandingFooter />
-      <StickyStart />
     </div>
   );
 }

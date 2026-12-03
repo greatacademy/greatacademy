@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 
-import { EndBand, Faq, inner, LandingFooter, PricingPlans, StickyStart } from "../components/Landing.tsx";
+import { EndBand, Faq, inner, LandingFooter, PricingPlans } from "../components/Landing.tsx";
 import { getLocale } from "../lib/locale.ts";
 import { siteText, useSiteText } from "../lib/site-text.ts";
 
@@ -42,7 +42,6 @@ function PricingPage() {
       <Faq title={t.faqTitle} items={t.faq} />
       <EndBand />
       <LandingFooter />
-      <StickyStart />
     </>
   );
 }

@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
 
 import { PostByline, PostCard, PostCover } from "../../components/Blog.tsx";
-import { EndBand, inner, LandingFooter, StickyStart } from "../../components/Landing.tsx";
+import { EndBand, inner, LandingFooter } from "../../components/Landing.tsx";
 import { postsIn, slugOf } from "../../lib/blog.ts";
 import { BLOG_CATEGORIES } from "../../lib/docs.ts";
 import { useI18n } from "../../lib/i18n.tsx";
@@ -110,7 +110,6 @@ function BlogPage() {
 
       <EndBand />
       <LandingFooter />
-      <StickyStart />
     </>
   );
 }

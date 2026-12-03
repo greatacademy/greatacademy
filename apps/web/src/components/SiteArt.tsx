@@ -569,3 +569,42 @@ export function FamilyArt() {
     </svg>
   );
 }
+
+/** QuestionArt draws a question asked and answered: a bubble with a question mark, an answer beside it, a check on it. */
+export function QuestionArt() {
+  return (
+    <svg viewBox="0 0 360 320" className="h-auto w-full max-w-sm" aria-hidden="true">
+      <circle cx="286" cy="70" r="46" className="fill-accent-soft" />
+      <path
+        d="M40 40 h160 a20 20 0 0 1 20 20 v80 a20 20 0 0 1 -20 20 h-112 l-28 26 v-26 h-20 a20 20 0 0 1 -20 -20 v-80 a20 20 0 0 1 20 -20 z"
+        strokeWidth="2"
+        className="fill-surface stroke-line"
+      />
+      <text x="120" y="122" textAnchor="middle" className="fill-accent text-[64px] font-semibold">
+        ?
+      </text>
+      <path
+        d="M160 156 h140 a20 20 0 0 1 20 20 v76 a20 20 0 0 1 -20 20 h-20 v26 l-28 -26 h-92 a20 20 0 0 1 -20 -20 v-76 a20 20 0 0 1 20 -20 z"
+        strokeWidth="2"
+        className="fill-accent-soft stroke-accent"
+      />
+      <rect x="180" y="184" width="112" height="10" rx="5" className="fill-accent-fill" />
+      <rect x="180" y="206" width="92" height="10" rx="5" className="fill-accent-fill/45" />
+      <rect x="180" y="228" width="104" height="10" rx="5" className="fill-accent-fill/45" />
+      <circle cx="318" cy="160" r="18" className="fill-good" />
+      <path d="M309 160 l6 6 l12 -13" fill="none" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round" className="stroke-white" />
+      {(
+        [
+          [252, 34],
+          [330, 108],
+        ] as const
+      ).map(([x, y]) => (
+        <path
+          key={`${x}-${y}`}
+          d={`M${x} ${y - 8} l2.5 5.5 l5.5 2.5 l-5.5 2.5 l-2.5 5.5 l-2.5 -5.5 l-5.5 -2.5 l5.5 -2.5 z`}
+          className="fill-accent"
+        />
+      ))}
+    </svg>
+  );
+}
