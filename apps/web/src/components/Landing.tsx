@@ -495,11 +495,11 @@ export function Faq({ title, items }: { title?: string; items?: readonly { q: st
   const t = useLandingText();
   return (
     <Section id="faq" title={title ?? t.faqTitle}>
-      <div className="grid items-start gap-12 lg:grid-cols-[1fr_1.7fr]">
-        <div className="hidden self-center lg:block">
+      <div className="grid items-start gap-10 md:grid-cols-[1fr_1.8fr] lg:gap-12">
+        <div className="hidden self-center md:block">
           <QuestionArt />
         </div>
-        <div className="max-w-3xl divide-y divide-line border-y border-line">
+        <div className="divide-y divide-line border-y border-line">
           {(items ?? t.faq).map((item) => (
             <details key={item.q} className="group py-4">
               <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-medium [&::-webkit-details-marker]:hidden">
