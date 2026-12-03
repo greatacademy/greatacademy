@@ -813,6 +813,11 @@ describe("what the math field writes for ordinary keystrokes", () => {
     accepts(intervalChecker, { set: "[1,2]" }, ["\\left\\lbrack1,2\\right\\rbrack"]);
     accepts(intervalChecker, { set: "[1,2)" }, ["\\left\\lbrack1,2\\right)"]);
     accepts(intervalChecker, { set: "(1,2]" }, ["\\left(1,2\\right\\rbrack"]);
+    // A bracket typed to close what another opened ends with an empty delimiter.
+    accepts(intervalChecker, { set: "(-4,0]\\cup(3,9]" }, ["\\left(-4,0]\\right.\\cup\\left(3,9]\\right."]);
+    accepts(intervalChecker, { set: "[2,5)" }, ["\\left\\lbrack2,5)\\right."]);
+    accepts(pointChecker, { values: ["1", "2"] }, ["\\left.\\left(1,2\\right)\\right."]);
+    expect(intervalChecker.check({ set: "(-4,0]\\cup(3,9]" }, "\\left(-4,0\\right)\\cup\\left(3,9]\\right.").correct).toBe(false);
     accepts(solutionsChecker, { values: ["1", "2"] }, ["\\left\\lbrace1,2\\right\\rbrace", "\\lbrace1,2\\rbrace"]);
     accepts(solutionsChecker, { values: [] }, ["\\left\\lbrace\\right\\rbrace", "empty", "none", "nosolution"]);
   });

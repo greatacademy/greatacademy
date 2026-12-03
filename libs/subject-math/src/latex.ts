@@ -132,11 +132,13 @@ const sqrtShort = new RegExp(String.raw`\\sqrt\s*${shortArg}`, "g");
 /**
  * mathfieldForms rewrites what the math field writes for ordinary keystrokes
  * into the forms the parser reads: "1/2" gives \frac12, "[" gives \lbrack, "{"
- * gives \lbrace, and names it does not know whole come out split, as in
- * cs\operatorname{\mathrm{ch}} for "csch".
+ * gives \lbrace, a bracket that closes what another opened, as "(3, 9]", gives
+ * \left(3,9]\right. with an empty delimiter, and names it does not know whole
+ * come out split, as in cs\operatorname{\mathrm{ch}} for "csch".
  */
 function mathfieldForms(s: string): string {
   return s
+    .replace(/\\(?:left|right)\./g, "")
     .replace(/\\lbrace(?![a-zA-Z])/g, "\\{")
     .replace(/\\rbrace(?![a-zA-Z])/g, "\\}")
     .replace(/\\lbrack(?![a-zA-Z])/g, "[")
