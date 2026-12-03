@@ -28,9 +28,21 @@ export function rememberSubject(id: string) {
   }
 }
 
-/** useCatalog reads the subjects and courses on offer, shared by every page. */
+const noSubscribe = () => () => {};
+
+/**
+ * useCatalog reads the subjects and courses on offer, shared by every page. While a server-rendered page hydrates it
+ * reports the catalog still loading, as the server rendered it, even when another part of the page has already fetched
+ * it: a part that hydrates late, such as a lazily loaded page, then matches the server's markup and fills in just after.
+ */
 export function useCatalog() {
-  return useQuery({ queryKey: ["courses"], queryFn: () => catalog.listCourses({}), staleTime: 5 * 60_000 });
+  const query = useQuery({ queryKey: ["courses"], queryFn: () => catalog.listCourses({}), staleTime: 5 * 60_000 });
+  const hydrated = useSyncExternalStore(
+    noSubscribe,
+    () => true,
+    () => false,
+  );
+  return hydrated ? query : ({ ...query, data: undefined, isPending: true, isSuccess: false, status: "pending" } as typeof query);
 }
 
 /** useProfile reads the signed-in learner's current courses, one per subject, the one most recently worked in first. */
