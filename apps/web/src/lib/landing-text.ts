@@ -40,11 +40,11 @@ const en = {
     start: "Get started",
     goToLearning: "Go to my learning",
   },
-  eyebrow: "AI-native learning · from first grade to university",
-  title: "Master the fundamentals fast. Then go beyond what AI can do.",
-  body: "When AI can answer anything, what you truly know is what lets you go further. Great Academy finds out what you, or your child, already know, teaches the next step in small pieces, and brings each topic back just before it would be forgotten: no time on what is known, no busywork, nothing lost.",
+  eyebrow: "Adaptive learning · for children and adults · first grade to university",
+  title: "Learn faster. Remember what you learn.",
+  body: "Great Academy finds out what you, or your child, already know, teaches the next step in small pieces, and brings each topic back just before it would be forgotten. No time on what is known, no busywork, nothing lost: the fundamentals learned quickly, and time left to go further.",
   seeHow: "See how it works",
-  promise: "For learners on their own, homeschooling families, and pupils alongside school",
+  promise: "For children and adults: learning on your own, homeschooling, or alongside school",
   facts: "In English and 简体中文 · In any browser, on a computer, tablet or phone",
   stats: (courses: number, subjects: number) => [
     { value: courses.toLocaleString("en"), label: "courses, from first grade to university" },
@@ -69,13 +69,17 @@ const en = {
     "Each subject has its own courses, progress and goals, and every grade course follows the curriculum of its grade, so a learner can step back into class at any time.",
   moreSubjects:
     "More subjects are on the way. Each new one is taught the same way: placed by a diagnostic, taught in small steps, and reviewed before it fades.",
-  audienceTitle: "Learning for the age of AI",
+  audienceTitle: "Learn more in less time",
   audienceIntro:
-    "AI can now answer almost any question. That makes the fundamentals more valuable, not less: they are what lets a learner judge an answer, ask a better question and build what no AI builds alone. Great Academy uses AI to do what a great tutor does, so the fundamentals are learned quickly and kept: know exactly what each learner knows, teach the next step, and make it last. The time saved is time to explore.",
+    "Much of the time spent studying is lost: on what is already known, on what is not yet within reach, and on what is forgotten a week later. Great Academy spends each minute where it counts, for every learner, so the fundamentals everything else rests on are learned quickly and kept. The time saved is yours: go further in the subject, take up another, or explore something of your own.",
   audiences: [
     {
       title: "Learning on your own",
       body: "Start in the right place, go at your own pace, and see how far you have come and when you will finish. No class to keep up with, and none to wait for.",
+    },
+    {
+      title: "Adults, learning again",
+      body: "Refresh what you once knew or learn what you never did: school mathematics before university courses, English for an exam or for work, Chinese from the first characters. What you remember is skipped, so no time goes to it.",
     },
     {
       title: "Homeschooling",
@@ -86,6 +90,13 @@ const en = {
       body: "Grade courses follow the curriculum of their grade, so practice at home matches class. Gaps from earlier years are found and filled first, to catch up or to get ahead.",
     },
   ],
+  time: {
+    usual: "The usual way through a subject",
+    ga: "The same subject on Great Academy",
+    legend: ["New learning", "Review", "Already known", "Not yet within reach", "Forgotten, learned again", "Time to go further"],
+    label:
+      "Two ways through the same subject: the usual one spends time on what is already known, out of reach or forgotten; Great Academy's spends it on new learning and short reviews, and leaves time to go further.",
+  },
   readApproach: "Read about our approach",
   explore: (subject: string) => `Explore ${subject}`,
   courseCount: (n: number) => (n === 1 ? "1 course" : `${n} courses`),
@@ -178,8 +189,12 @@ const en = {
   faqTitle: "Questions",
   faq: [
     {
-      q: "Which course should my child start with?",
-      a: "Choose the course of their grade, or the one you want them to finish. The diagnostic finds what they already know, including gaps from earlier grades, and the course fills those gaps first.",
+      q: "Which course should I start with?",
+      a: "For a child, choose the course of their grade, or the one you want them to finish; for yourself, the course you want to master. The diagnostic finds what is already known, including gaps from earlier courses, and the course fills those gaps first.",
+    },
+    {
+      q: "Is it for adults too?",
+      a: "Yes. Adults sign up for themselves and learn on the same courses, from school mathematics to university courses, English for exams and work, and Chinese from the first characters. The diagnostic skips what you remember and finds what you have forgotten, so the time goes where it is needed.",
     },
     {
       q: "Does it follow what school teaches?",
@@ -227,7 +242,6 @@ const en = {
     terms: "Terms",
     refunds: "Refunds",
     privacy: "Privacy",
-    appearance: "Appearance",
     signIn: "Sign in",
     moreSoon: "More on the way",
   },
@@ -298,16 +312,17 @@ const en = {
       description:
         "Adaptive Chinese for native speakers, heritage learners and learners of Chinese: grade courses from grade 1 to senior high school, nine levels, and HSK 1 to 7–9.",
       question: {
-        prompt: "Which character means *mountain*?",
-        options: ["山", "水", "火", "田"],
+        prompt: "Which character fills the gap? The options are alike in form.\n\n你能分＿出这两个字的不同吗？",
+        options: ["辨", "辩", "辫", "瓣"],
         correct: 0,
         why: [
-          "山 (shān) draws three peaks rising from the ground.",
-          "水 (shuǐ) means water: a stream with drops on both sides.",
-          "火 (huǒ) means fire: flames rising.",
-          "田 (tián) means field: plots divided by paths.",
+          "辨 has a dot and a stroke in the middle: to tell apart. That is what the sentence needs.",
+          "辩 has 言 in the middle: to argue. That does not fit the sentence, which needs 分辨, to tell apart.",
+          "辫 has 纟 in the middle: a plait. That does not fit the sentence, which needs 分辨, to tell apart.",
+          "瓣 has 瓜 in the middle: a petal or a segment. That does not fit the sentence, which needs 分辨, to tell apart.",
         ],
-        solution: "山 (shān), *mountain*, began as a picture of three peaks.",
+        solution:
+          "The gap must mean *to tell apart*: 分辨. 辨, with a dot and a stroke in the middle, means just that: 你能分辨出这两个字的不同吗？",
       },
     },
   } satisfies Record<string, SubjectPitch>,
@@ -330,11 +345,11 @@ const zh: LandingText = {
     start: "开始学习",
     goToLearning: "进入我的学习",
   },
-  eyebrow: "AI 原生的学习方式 · 从小学一年级到大学",
-  title: "快速掌握基础知识，去探索 AI 之外的世界。",
-  body: "当 AI 什么都能回答，自己真正掌握的知识，才是走得更远的底气。Great Academy 先弄清你或孩子已经会什么，再把下一步拆成小块来教，并在快要忘记之前安排复习：不在已会的内容上花时间，没有无用功，学过的不会丢。",
+  eyebrow: "自适应学习 · 孩子和成年人都适用 · 从小学一年级到大学",
+  title: "学得更快，记得更牢。",
+  body: "Great Academy 先弄清你或孩子已经会什么，再把下一步拆成小块来教，并在快要忘记之前安排复习。不在已会的内容上花时间，没有无用功，学过的不会丢：快速掌握基础知识，留出时间走得更远。",
   seeHow: "了解学习方式",
-  promise: "适合自学的人、在家上学的家庭，也能配合学校的学习",
+  promise: "孩子和成年人都适用：自学、在家上学，或配合学校",
   facts: "支持 English 和简体中文 · 电脑、平板和手机的浏览器都能用",
   stats: (courses, subjects) => [
     { value: courses.toLocaleString("zh-CN"), label: "门课程，从小学一年级到大学" },
@@ -357,13 +372,17 @@ const zh: LandingText = {
   subjectsTitle: "数学、英语、语文，更多学科陆续加入",
   subjectsIntro: "每个学科有自己的课程、进度和目标；每门年级课程都遵循本年级的课程标准，学习者随时可以回到学校的进度。",
   moreSubjects: "更多学科正在陆续加入。每个新学科都用同样的方式来教：先诊断找到起点，再小步教学，在遗忘之前安排复习。",
-  audienceTitle: "为 AI 时代而设计的学习",
+  audienceTitle: "用更少的时间，学会更多",
   audienceIntro:
-    "如今 AI 几乎能回答任何问题。正因如此，基础知识不是更不重要，而是更重要了：有了它，学习者才能判断答案、提出更好的问题，做出 AI 独自做不出的东西。Great Academy 用 AI 去做一位好导师会做的事，让基础知识学得快、留得住：准确知道每位学习者会什么，教下一步，并让学到的东西长久保持。省下的时间，就是去探索的时间。",
+    "很多学习时间都浪费掉了：花在已经会的内容上，花在还够不着的内容上，花在一周后就忘掉的内容上。Great Academy 为每位学习者把每一分钟都用在刀刃上，让一切所依赖的基础知识学得快、留得住。省下的时间由你支配：在这个学科走得更远，开始另一个学科，或者去探索自己感兴趣的东西。",
   audiences: [
     {
       title: "自学",
       body: "从合适的地方开始，按自己的节奏学，随时看到学了多少、预计什么时候学完。不用追赶班级，也不用等别人。",
+    },
+    {
+      title: "成年人重新学习",
+      body: "复习曾经学过的，或者学从没学过的：先补中学数学再学大学课程，为考试或工作学英语，从第一批汉字学起中文。记得的内容直接跳过，不在上面花时间。",
     },
     {
       title: "在家上学",
@@ -374,6 +393,13 @@ const zh: LandingText = {
       body: "年级课程遵循本年级的课程标准，在家的练习和课堂内容一致。先找出并补上以前年级留下的漏洞，再追上或超前。",
     },
   ],
+  time: {
+    usual: "通常学完一个学科",
+    ga: "在 Great Academy 学同一个学科",
+    legend: ["新内容", "复习", "已经会的", "还够不着的", "忘了又重学", "留出来走得更远的时间"],
+    label:
+      "同一个学科的两种学法：通常的学法把时间花在已经会的、还够不着的和忘掉的内容上；Great Academy 只花在新内容和简短的复习上，留出时间走得更远。",
+  },
   readApproach: "了解我们的理念",
   explore: (subject) => `了解${subject}`,
   courseCount: (n) => `${n} 门课程`,
@@ -459,8 +485,12 @@ const zh: LandingText = {
   faqTitle: "常见问题",
   faq: [
     {
-      q: "孩子应该从哪门课开始？",
-      a: "选择孩子所在年级的课程，或者你希望孩子学完的那门课。诊断会找出孩子已经掌握的内容，包括前面年级留下的漏洞，课程会先补上这些漏洞。",
+      q: "应该从哪门课开始？",
+      a: "孩子可以选所在年级的课程，或者你希望孩子学完的那门课；你自己学，就选想要掌握的那门课。诊断会找出已经掌握的内容，包括前面课程留下的漏洞，课程会先补上这些漏洞。",
+    },
+    {
+      q: "成年人也能用吗？",
+      a: "能。成年人为自己注册，学的是同样的课程：从中学数学到大学课程，为考试和工作学的英语，从第一批汉字学起的中文。诊断会跳过你还记得的内容，找出已经忘掉的内容，让时间花在需要的地方。",
     },
     {
       q: "和学校教的一致吗？",
@@ -508,7 +538,6 @@ const zh: LandingText = {
     terms: "条款",
     refunds: "退款",
     privacy: "隐私",
-    appearance: "外观",
     signIn: "登录",
     moreSoon: "更多学科陆续加入",
   },
@@ -564,16 +593,16 @@ const zh: LandingText = {
       title: "语文，从一年级到 HSK",
       description: "面向母语者、华裔家庭孩子和中文学习者的自适应语文：从小学一年级到高中的年级课程、九个级别，以及 HSK 1 到 7–9 级。",
       question: {
-        prompt: "哪个字的意思是“山”？",
-        options: ["山", "水", "火", "田"],
+        prompt: "选字填空，下面几个字字形相近。\n\n你能分＿出这两个字的不同吗？",
+        options: ["辨", "辩", "辫", "瓣"],
         correct: 0,
         why: [
-          "“山”（shān）画的是从地面升起的三座山峰。",
-          "“水”（shuǐ）是水：中间一道水流，两边是水滴。",
-          "“火”（huǒ）是火：向上升起的火苗。",
-          "“田”（tián）是田地：被小路分开的一块块地。",
+          "“辨”中间是点撇，意思是分清楚，正是这个词要的意思。",
+          "“辩”中间是言，意思是用话争论，放进句子里讲不通，这里要的是“分辨”。",
+          "“辫”中间是绞丝，意思是编起来的头发，放进句子里讲不通，这里要的是“分辨”。",
+          "“瓣”中间是瓜，意思是花或果实的一片，放进句子里讲不通，这里要的是“分辨”。",
         ],
-        solution: "“山”（shān）最初就是三座山峰的图画。",
+        solution: "空里要的是“分清楚”的意思，也就是“分辨”。“辨”中间是点撇，意思是分清楚：你能分辨出这两个字的不同吗？",
       },
     },
   },

@@ -1,4 +1,3 @@
-import { appearanceScript } from "@ga/design";
 import { AccessStatus } from "@ga/proto/privacy/v1/privacy_pb";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { createRootRoute, HeadContent, Outlet, Scripts, useNavigate, useRouterState } from "@tanstack/react-router";
@@ -7,7 +6,7 @@ import { type ReactNode, useEffect, useState } from "react";
 import { Header } from "../components/Header.tsx";
 import { NotFoundNote } from "../components/LoadError.tsx";
 import { useAccess } from "../lib/access.ts";
-import { keepAppearanceCurrent } from "../lib/appearance.ts";
+import { keepAppearanceCurrent, publicAppearanceScript, showPublicPage } from "../lib/appearance.ts";
 import { useSession } from "../lib/auth.ts";
 import { I18nProvider } from "../lib/i18n.tsx";
 import { getLocale } from "../lib/locale.ts";
@@ -17,8 +16,8 @@ import { SubjectStyles } from "../lib/subject.tsx";
 import css from "../styles.css?url";
 
 const descriptions = {
-  en: "AI-native learning from first grade to university, for self-study, homeschooling and alongside school: mathematics, English and Chinese, with more subjects on the way. Master the fundamentals fast, starting where you are, and keep them, so there is time to explore beyond what AI can do.",
-  zh: "从小学一年级到大学的 AI 原生学习，适合自学、在家上学，也能配合学校：数学、英语、语文，更多学科陆续加入。从真实水平开始，快速掌握基础知识并长久留住，腾出时间去探索 AI 之外的世界。",
+  en: "Learn faster and remember what you learn, from first grade to university, for children and adults: on your own, homeschooling or alongside school. Mathematics, English and Chinese, with more subjects on the way. Start where you are, learn in small steps, and review just before you would forget.",
+  zh: "学得更快，记得更牢：从小学一年级到大学，孩子和成年人都适用，自学、在家上学或配合学校。数学、英语、语文，更多学科陆续加入。从真实水平开始，小步学习，在快要忘记之前复习。",
 };
 
 /** organization describes Great Academy to search engines, as structured data. */
@@ -55,7 +54,11 @@ export const Route = createRootRoute({
       { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" },
       { rel: "apple-touch-icon", href: "/apple-touch-icon.png" },
     ],
-    scripts: [{ children: appearanceScript() }, { children: sidebarScript() }, { type: "application/ld+json", children: organization }],
+    scripts: [
+      { children: publicAppearanceScript() },
+      { children: sidebarScript() },
+      { type: "application/ld+json", children: organization },
+    ],
   }),
   shellComponent: Shell,
   component: Root,
@@ -64,9 +67,17 @@ export const Route = createRootRoute({
 
 function Shell({ children }: { children: ReactNode }) {
   const { locale } = Route.useLoaderData();
+  // A public page is marked before the head script runs, which then takes only light or dark from this browser's
+  // appearance; / is public to a visitor without the session cookie. Root keeps the mark current as the visitor moves.
+  const publicPage = useRouterState({
+    select: (s) =>
+      s.matches.some(
+        (r) => MARKETING_ROUTES.includes(r.routeId) || r.routeId === "/docs/$" || (r.routeId === "/" && r.loaderData !== true),
+      ),
+  });
   return (
     // The head script sets the appearance attributes before React hydrates.
-    <html lang={locale} suppressHydrationWarning>
+    <html lang={locale} data-public={publicPage ? "" : undefined} suppressHydrationWarning>
       <head>
         <HeadContent />
       </head>
@@ -108,11 +119,11 @@ function Root() {
   // missing session cookie.
   const signedInHint = useRouterState({ select: (s) => s.matches.find((r) => r.routeId === "/")?.loaderData });
   const index = useRouterState({ select: (s) => s.matches.some((r) => r.routeId === "/") });
-  const brand = landing || (index && !session && (!isPending || signedInHint !== true));
+  // The documentation has fumadocs' own layout, with its own bar (routes/docs/$.tsx), and the landing pages' colors.
+  const docs = useRouterState({ select: (s) => s.matches.some((r) => r.routeId === "/docs/$") });
+  const brand = landing || docs || (index && !session && (!isPending || signedInHint !== true));
   // A task fills the screen: no header and no sidebar, only its own bar with the way out (docs/experience.md §3).
   const task = useRouterState({ select: (s) => s.matches.some((r) => r.routeId === "/session/$sessionId") });
-  // The documentation has fumadocs' own layout, with its own bar (routes/docs/$.tsx).
-  const docs = useRouterState({ select: (s) => s.matches.some((r) => r.routeId === "/docs/$") });
   // The page leaves room for the sidebar only once it is drawn, which waits for the session: room left empty would push
   // the page, and its "Loading…", off center.
   const sidebar = !!session && !landing && !task && !docs;
@@ -120,6 +131,7 @@ function Root() {
     () => new QueryClient({ defaultOptions: { queries: { staleTime: 10_000, retry: shouldRetry, refetchOnWindowFocus: false } } }),
   );
   useEffect(keepAppearanceCurrent, []);
+  useEffect(() => showPublicPage(brand), [brand]);
   return (
     <QueryClientProvider client={queryClient}>
       <I18nProvider initial={locale}>

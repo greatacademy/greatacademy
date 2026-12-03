@@ -2,6 +2,7 @@ import type { Subject } from "@ga/proto/catalog/v1/catalog_pb";
 import {
   ArrowRight,
   Bell,
+  Briefcase,
   CaretDown,
   ChalkboardTeacher,
   Check,
@@ -28,6 +29,7 @@ import { SubjectMark, useCatalog } from "../lib/subject.tsx";
 import { GuardianPreview, PlacementArt, ProductPreview, QuizArt, ReviewArt, StepsArt } from "./LandingArt.tsx";
 import { Logo } from "./Logo.tsx";
 import { Markdown } from "./Markdown.tsx";
+import { TimeArt } from "./SiteArt.tsx";
 import { Button, buttonClass } from "./ui.tsx";
 
 /** inner is the width of a landing page's content. */
@@ -280,14 +282,15 @@ function SubjectCards({ subjects }: { subjects: readonly Subject[] }) {
   );
 }
 
-/** AudienceSection says why Great Academy exists in the age of AI, and whom it serves. */
+/** AudienceSection says how Great Academy saves a learner's time, and whom it serves, children and adults. */
 function AudienceSection() {
   const t = useLandingText();
-  const icons: readonly Icon[] = [Student, HouseLine, ChalkboardTeacher];
+  const icons: readonly Icon[] = [Student, Briefcase, HouseLine, ChalkboardTeacher];
   return (
     <Section id="why" title={t.audienceTitle} intro={t.audienceIntro}>
       <div className="space-y-8">
-        <div className="grid gap-5 md:grid-cols-3">
+        <TimeArt text={t.time} />
+        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {t.audiences.map((a, i) => {
             const AudienceIcon = icons[i] ?? Student;
             return (
@@ -324,7 +327,7 @@ export function HowSteps() {
             </div>
             <div className="space-y-2">
               <div className="flex items-center gap-3">
-                <span className="flex size-7 items-center justify-center rounded-full bg-accent text-sm font-semibold text-on-accent">
+                <span className="flex size-7 items-center justify-center rounded-full bg-accent-fill text-sm font-semibold text-on-accent-fill">
                   {i + 1}
                 </span>
                 <h3 className="text-lg font-semibold">{step.title}</h3>
@@ -596,11 +599,6 @@ export function LandingFooter() {
             <li>
               <Link to="/docs/$" params={{ _splat: "" }} className={link}>
                 {t.nav.docs}
-              </Link>
-            </li>
-            <li>
-              <Link to="/settings/appearance" className={link}>
-                {t.footer.appearance}
               </Link>
             </li>
             {!session && (

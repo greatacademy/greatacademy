@@ -11,18 +11,19 @@ const en = {
   about: {
     title: "Our approach",
     description:
-      "Why Great Academy exists, what AI-native learning means, and the principles every course is built on: for self-learners, homeschooling families and pupils alongside school.",
+      "Why Great Academy exists, how it helps people learn faster, and the principles every course is built on: for children and adults, on their own, at home or alongside school.",
     eyebrow: "Our approach",
-    heading: "Master the fundamentals fast, then go beyond AI",
-    lead: "Machines now write essays and solve equations in seconds. Many parents and learners ask what is still worth learning, and how. Our answer: the fundamentals, learned quickly and kept for good. They are what lets you judge what an AI tells you, ask what it cannot, and explore what lies beyond it. Great Academy exists to make that kind of learning possible for everyone, at home, alone or alongside school.",
+    heading: "Learn faster, and remember for good",
+    lead: "Most people can learn far more, and far faster, than school or study on their own usually allows. The time goes to what is already known, to what is out of reach, and to what is forgotten a week later. Great Academy exists to spend every minute of learning where it counts, for children and adults alike, so the fundamentals are learned quickly and kept, and there is time to go further.",
     visionTitle: "What we believe",
     vision: [
-      "Understanding is not outsourced. A learner who knows algebra, reads closely and writes clearly can judge what an AI tells them, ask it better questions and build on its answers. A learner who does not can only accept them.",
+      "The fundamentals carry everything else. Algebra, close reading and clear writing open every later subject, and no tool replaces knowing them: tools, AI among them, reward those who do.",
       "Everyone can learn far more than they do, when teaching meets them where they are. The obstacle is rarely ability. It is a missing prerequisite nobody noticed, a pace that is too fast or too slow, and practice that stops before anything is remembered.",
-      "Good tutoring has always worked this way, and it has always been scarce. AI can make it plentiful, if it is used to teach rather than to answer.",
+      "Good tutoring has always worked this way, and it has always been scarce. Software can make it plentiful, for a child in first grade and for an adult coming back to a subject.",
     ],
-    nativeTitle: "AI-native, not AI-answered",
-    nativeIntro: "In Great Academy, AI is the part of a tutor that pays attention: it never does the learning for the learner.",
+    nativeTitle: "A tutor's attention, for every learner",
+    nativeIntro:
+      "Great Academy does what a good tutor does: it pays attention, with AI where it helps. It never does the learning for the learner.",
     native: [
       {
         title: "It knows what each learner knows",
@@ -80,11 +81,12 @@ const en = {
     ] satisfies Principle[],
     forTitle: "For every way of learning",
     forIntro:
-      "The same courses serve learners whatever their school life looks like. Guardians see the progress and set the goals; learners do the learning.",
+      "Children and adults learn on the same courses, whatever their school life looks like. Guardians see a child's progress and set the goals; learners do the learning.",
     researchTitle: "On whose shoulders",
+    researchIdeas: ["Mastery learning", "Spaced repetition", "Retrieval practice", "Interleaving"],
     research: [
-      "Mastery learning, spaced repetition, retrieval practice and interleaving are among the best-tested ideas in the science of learning. Math Academy showed that they can run an entire mathematics curriculum, adaptively, for each student, and much of how our courses decide what comes next follows the path it opened.",
-      "We take that approach further: to every subject, starting with mathematics, English and Chinese; to learners in two languages; to the youngest grades as well as university; and with AI that can read what a learner writes. One way of learning, as subjects keep being added.",
+      "Mastery learning, spaced repetition, retrieval practice and interleaving are among the best-tested ideas in the science of learning. Math Academy showed that they can run an entire mathematics curriculum, adaptively, for each student, adults learning university mathematics among them, and much of how our courses decide what comes next follows the path it opened.",
+      "We take that approach further: to every subject, starting with mathematics, English and Chinese; to learners in two languages; to the youngest grades, to university and to adults; and with AI that can read what a learner writes. One way of learning, as subjects keep being added.",
     ],
     notTitle: "What we will not do",
     not: [
@@ -148,19 +150,18 @@ export type SiteText = typeof en;
 const zh: SiteText = {
   about: {
     title: "我们的理念",
-    description:
-      "Great Academy 为什么存在，AI 原生的学习意味着什么，以及每门课程所依据的原则：面向自学的人、在家上学的家庭，以及在学校之外补充学习的学生。",
+    description: "Great Academy 为什么存在，它如何帮人学得更快，以及每门课程所依据的原则：孩子和成年人都适用，自学、在家上学或配合学校。",
     eyebrow: "我们的理念",
-    heading: "快速掌握基础，再走到 AI 之外",
-    lead: "如今机器几秒钟就能写出作文、解出方程。很多家长和学习者都在问：还有什么值得学？该怎么学？我们的回答是：基础知识——学得快，并且长久留住。有了它，你才能判断 AI 说得对不对，问出它答不了的问题，去探索它之外的世界。Great Academy 的使命，就是让每个人都能这样学习：在家、独自，或者配合学校。",
+    heading: "学得更快，记得长久",
+    lead: "大多数人能学会的东西，比学校或自学通常允许的多得多，也快得多。时间都花在了已经会的内容、还够不着的内容，以及一周后就忘掉的内容上。Great Academy 的使命，就是把每一分钟的学习都用在刀刃上，孩子和成年人都一样：让基础知识学得快、留得住，并留出时间走得更远。",
     visionTitle: "我们相信",
     vision: [
-      "理解无法外包。懂代数、会细读、能清楚表达的学习者，能判断 AI 说得对不对，能向它提出更好的问题，并在它的回答之上继续前进；不懂的人，只能照单全收。",
+      "基础知识承载着其他一切。代数、细读和清楚地表达，打开之后每一个学科的大门；任何工具都替代不了掌握它们——包括 AI 在内的工具，只会奖励已经掌握的人。",
       "只要教学从学习者所在的位置出发，每个人都能学会比现在多得多的东西。障碍很少是能力，而是没人发现的前置知识缺口、太快或太慢的进度，以及还没记住就停下的练习。",
-      "好的一对一辅导一直是这样教的，也一直稀缺。只要 AI 用来教，而不是用来给答案，它就能让这样的辅导变得人人可得。",
+      "好的一对一辅导一直是这样教的，也一直稀缺。软件能让这样的辅导变得人人可得：无论是一年级的孩子，还是重新学习一个学科的成年人。",
     ],
-    nativeTitle: "AI 原生，而不是 AI 代答",
-    nativeIntro: "在 Great Academy，AI 是导师身上负责“留心”的那一部分：它从不替学习者学习。",
+    nativeTitle: "像导师一样，关注每一位学习者",
+    nativeIntro: "Great Academy 做的是一位好导师会做的事：留心每一位学习者，并在有帮助的地方用上 AI。它从不替学习者学习。",
     native: [
       {
         title: "它知道每位学习者会什么",
@@ -217,11 +218,12 @@ const zh: SiteText = {
       },
     ],
     forTitle: "适合每一种学习方式",
-    forIntro: "无论学习者的学校生活是什么样子，用的都是同样的课程。监护人看得见进度、定得了目标；学习交给学习者自己。",
+    forIntro: "孩子和成年人学的是同样的课程，无论学校生活是什么样子。监护人看得见孩子的进度、定得了目标；学习交给学习者自己。",
     researchTitle: "站在谁的肩膀上",
+    researchIdeas: ["掌握学习", "间隔重复", "提取练习", "交错练习"],
     research: [
-      "掌握学习、间隔重复、提取练习和交错练习，是学习科学中经过最多检验的几个理念。Math Academy 证明了它们可以自适应地支撑一整套数学课程、照顾到每一位学生；我们的课程决定“下一步学什么”的方式，很大程度上沿着它开辟的道路。",
-      "我们把这种方式走得更远：用于每一个学科，从数学、英语和语文开始；面向两种语言的学习者；从小学低年级一直到大学；并借助能读懂学习者所写内容的 AI。同一种学法，学科还在不断增加。",
+      "掌握学习、间隔重复、提取练习和交错练习，是学习科学中经过最多检验的几个理念。Math Academy 证明了它们可以自适应地支撑一整套数学课程、照顾到每一位学生，其中也包括学习大学数学的成年人；我们的课程决定“下一步学什么”的方式，很大程度上沿着它开辟的道路。",
+      "我们把这种方式走得更远：用于每一个学科，从数学、英语和语文开始；面向两种语言的学习者；从小学低年级到大学，也面向成年人；并借助能读懂学习者所写内容的 AI。同一种学法，学科还在不断增加。",
     ],
     notTitle: "我们不会做的事",
     not: [
