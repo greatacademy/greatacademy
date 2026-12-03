@@ -1,5 +1,5 @@
 import { type Mark, type Step, type StepGroup, type StepTarget, sameTarget } from "@ga/design";
-import { View } from "nsh";
+import { computed, effect, platform, Scroll, type ScrollRef, signal, untracked, View } from "nsh";
 
 import { m } from "../lib/i18n.ts";
 import { colors } from "../lib/ui.tsx";
@@ -71,71 +71,175 @@ export function StepArrow(props: { back?: boolean; label: string; onPress?: () =
   );
 }
 
+/** SEGMENT is the narrowest a segment gets, in points, so that it still reads; a session of more steps scrolls. */
+const SEGMENT = 10;
+
+/** FADE is how wide the edge a bar can scroll toward fades, about two segments. */
+const FADE = 28;
+
 /**
  * StepsBar is a session's steps as a row of segments, as on the web: a group per knowledge point in a lesson, each
- * step gone through opening to look back at, the step looked at ringed, and the arrows moving one step back or on.
- * Its segments are thin, as the web's are, so that a short one still reads as a bar.
+ * step gone through opening to look back at, and the step looked at ringed. A segment is never narrower than SEGMENT; a
+ * session of more steps than the bar holds, as a diagnostic of sixty questions, scrolls sideways, by a swipe or the
+ * arrows, which are on only toward a way it can go. The edge it can scroll toward fades, the step looked at is kept in
+ * view, and on a desktop a thin bar shows under the pointer, over the row, so that nothing moves; a phone, which swipes,
+ * has none.
  */
-export function StepsBar(props: {
-  groups: readonly StepGroup[];
-  looking: StepTarget;
-  onOpen: (target: StepTarget) => void;
-  onPrevious?: () => void;
-  onNext?: () => void;
-}) {
+export function StepsBar(props: { groups: readonly StepGroup[]; looking: StepTarget; onOpen: (target: StepTarget) => void }) {
+  let scroller: ScrollRef | undefined;
+  const offset = signal(0);
+  const viewport = signal(0);
+  const content = signal(0);
+  // Where each group starts in the row, and each step in its group, from their layouts, to scroll a step into view.
+  const groupAt = signal<Record<number, number>>({});
+  const stepAt = signal<Record<string, { x: number; width: number }>>({});
+  const canBack = computed(() => offset() > 1);
+  const canOn = computed(() => offset() + viewport() < content() - 1);
+  const page = (way: -1 | 1) => {
+    const to = offset() + way * Math.max(viewport() - 2 * FADE, FADE);
+    scroller?.scrollTo({ x: Math.max(0, Math.min(to, content() - viewport())), animated: true });
+  };
+  // The step looked at, or the one asked now, scrolls into view clear of the fading edges.
+  let shown = false;
+  effect(() => {
+    const groups = labeled(props.groups);
+    let key: string | undefined;
+    for (const [gi, g] of groups.entries())
+      for (const [si, { step }] of g.steps.entries()) {
+        const ringed = step.target && sameTarget(step.target, props.looking);
+        if (ringed || (!key && step.marks.includes("current"))) key = `${gi}:${si}`;
+      }
+    const at = key ? stepAt()[key] : undefined;
+    const group = key ? groupAt()[Number(key.split(":")[0])] : undefined;
+    const width = viewport();
+    if (!at || group === undefined || width <= 0) return;
+    const left = group + at.x;
+    const right = left + at.width;
+    const now = untracked(offset);
+    const to = left < now + FADE ? left - FADE : right > now + width - FADE ? right - width + FADE : now;
+    if (to !== now) scroller?.scrollTo({ x: Math.max(0, Math.min(to, untracked(content) - width)), animated: shown });
+    shown = true;
+  });
+  const fade = (side: "left" | "right") => {
+    const page = colors().page;
+    return `linear-gradient(${side === "left" ? 90 : 270}deg, ${page}, color-mix(in srgb, ${page} 0%, transparent))`;
+  };
   return (
     <View role="navigation" accessibilityLabel={m().stepsBar} style={{ alignItems: "center", flexDirection: "row", gap: 2 }}>
-      <StepArrow back label={m().previousStep} onPress={props.onPrevious} />
-      <View style={{ alignItems: "center", flex: 1, flexDirection: "row", gap: 8 }}>
-        <Each of={labeled(props.groups)}>
-          {(group) => (
-            <View
-              role="group"
-              accessibilityLabel={
-                group().knowledgePoint !== undefined ? m().step((group().knowledgePoint ?? 0) + 1, props.groups.length) : m().stepsBar
-              }
-              style={{ alignItems: "center", flexBasis: 0, flexDirection: "row", flexGrow: group().steps.length, gap: 3 }}
-            >
-              <Each of={group().steps}>
-                {(entry) => {
-                  const { step, name } = entry();
-                  const open = step.target;
-                  // A function, so that the ring follows the step looked at as the arrows move it.
-                  const ringed = () => !!open && sameTarget(open, props.looking);
-                  const now = step.marks.includes("current");
-                  return (
-                    <View
-                      role={open ? "button" : "none"}
-                      accessibilityLabel={open ? name : `${name} · ${m().stepFuture}`}
-                      accessibilityState={{ current: ringed() ? "step" : false, disabled: !open }}
-                      onPress={() => open && props.onOpen(open)}
-                      style={{ flexBasis: 0, flexGrow: 1, height: 24, justifyContent: "center", minWidth: 6 }}
-                    >
-                      <View
-                        style={{
-                          borderColor: colors().ink,
-                          borderRadius: 5,
-                          borderWidth: ringed() ? 2 : 0,
-                          flexDirection: "row",
-                          gap: 1,
-                          height: ringed() ? 10 : now ? 8 : 6,
-                          opacity: step.kind === "question" ? 1 : 0.8,
-                          overflow: "hidden",
-                        }}
-                      >
-                        <Each of={[...step.marks]}>
-                          {(mark) => <View style={{ backgroundColor: tone(mark()).color, flex: 1, opacity: tone(mark()).opacity }} />}
-                        </Each>
-                      </View>
-                    </View>
-                  );
-                }}
-              </Each>
-            </View>
-          )}
-        </Each>
+      <StepArrow back label={m().scrollStepsBack} onPress={canBack() ? () => page(-1) : undefined} />
+      <View style={{ flex: 1, height: 24 }}>
+        <Scroll
+          ref={(node) => (scroller = node)}
+          horizontal
+          bounces={false}
+          scrollEventThrottle={16}
+          onLayout={({ bounds }) => viewport.set(bounds.size.width)}
+          onScroll={(e) => {
+            offset.set(e.offset.x);
+            viewport.set(e.size.width);
+            content.set(e.contentSize.width);
+          }}
+          scrollbar={
+            platform.desktop
+              ? {
+                  mode: "hover",
+                  motion: { enter: 150, exit: 300 },
+                  horizontal: {
+                    style: { bottom: 0, height: 6, left: 0, position: "absolute", right: 0 },
+                    thumbStyle: { backgroundColor: colors().muted, borderRadius: 2, height: 3, opacity: 0.5 },
+                  },
+                }
+              : false
+          }
+          contentStyle={{ flexGrow: 1 }}
+          style={{ flex: 1 }}
+        >
+          <View
+            onLayout={({ bounds }) => content.set(bounds.size.width)}
+            style={{ alignItems: "center", flexDirection: "row", flexGrow: 1, gap: 8, height: 24 }}
+          >
+            <Each of={labeled(props.groups).map((group, index) => ({ group, index }))}>
+              {(entry) => {
+                const { group, index: gi } = entry();
+                return (
+                  <View
+                    role="group"
+                    accessibilityLabel={
+                      group.knowledgePoint !== undefined ? m().step(group.knowledgePoint + 1, props.groups.length) : m().stepsBar
+                    }
+                    onLayout={({ bounds }) => groupAt.set({ ...untracked(groupAt), [gi]: bounds.origin.x })}
+                    style={{ alignItems: "center", flexBasis: 0, flexDirection: "row", flexGrow: group.steps.length, gap: 3 }}
+                  >
+                    <Each of={group.steps.map((s, si) => ({ ...s, si }))}>
+                      {(item) => {
+                        const { step, name, si } = item();
+                        const open = step.target;
+                        // A function, so that the ring follows the step looked at.
+                        const ringed = () => !!open && sameTarget(open, props.looking);
+                        const now = step.marks.includes("current");
+                        return (
+                          <View
+                            role={open ? "button" : "none"}
+                            accessibilityLabel={open ? name : `${name} · ${m().stepFuture}`}
+                            accessibilityState={{ current: ringed() ? "step" : false, disabled: !open }}
+                            onPress={() => open && props.onOpen(open)}
+                            onLayout={({ bounds }) =>
+                              stepAt.set({ ...untracked(stepAt), [`${gi}:${si}`]: { x: bounds.origin.x, width: bounds.size.width } })
+                            }
+                            style={{ flexBasis: 0, flexGrow: 1, height: 24, justifyContent: "center", minWidth: SEGMENT }}
+                          >
+                            <View
+                              style={{
+                                borderColor: colors().ink,
+                                borderRadius: 5,
+                                borderWidth: ringed() ? 2 : 0,
+                                flexDirection: "row",
+                                gap: 1,
+                                height: ringed() ? 10 : now ? 8 : 6,
+                                opacity: step.kind === "question" ? 1 : 0.8,
+                                overflow: "hidden",
+                              }}
+                            >
+                              <Each of={[...step.marks]}>
+                                {(mark) => <View style={{ backgroundColor: tone(mark()).color, flex: 1, opacity: tone(mark()).opacity }} />}
+                              </Each>
+                            </View>
+                          </View>
+                        );
+                      }}
+                    </Each>
+                  </View>
+                );
+              }}
+            </Each>
+          </View>
+        </Scroll>
+        <View
+          style={{
+            backgroundImage: fade("left"),
+            height: 24,
+            left: 0,
+            opacity: canBack() ? 1 : 0,
+            pointerEvents: "none",
+            position: "absolute",
+            top: 0,
+            width: FADE,
+          }}
+        />
+        <View
+          style={{
+            backgroundImage: fade("right"),
+            height: 24,
+            opacity: canOn() ? 1 : 0,
+            pointerEvents: "none",
+            position: "absolute",
+            right: 0,
+            top: 0,
+            width: FADE,
+          }}
+        />
       </View>
-      <StepArrow label={m().nextStep} onPress={props.onNext} />
+      <StepArrow label={m().scrollStepsOn} onPress={canOn() ? () => page(1) : undefined} />
     </View>
   );
 }

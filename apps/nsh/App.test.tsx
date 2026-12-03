@@ -446,8 +446,8 @@ test("studies a lesson from the course list to its result", async () => {
   // The explanation and the worked example are steps of their own; the example shows its solution at once.
   await app.press("role:button[Continue]");
   await app.waitFor("text:Four splits in two.");
-  // A step gone through opens again from the bar, read only, and the way back returns to the step now.
-  await app.press("role:button[Previous step]");
+  // A step gone through opens again from its segment of the bar, read only, and the way back returns to the step now.
+  await app.press("role:button[Explanation]");
   await app.waitFor("text:Even numbers split in two.");
   await app.press("role:button[Back to where you are]");
   await app.waitFor("text:Four splits in two.");
