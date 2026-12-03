@@ -5689,6 +5689,23 @@ export const notDrawn: readonly string[] = [
   "上课铃",
   "走读",
   "住校",
+  "作业本",
+  "练习册",
+  "班长",
+  "学习委员",
+  "课代表",
+  "同窗",
+  "学长",
+  "学妹",
+  "班风",
+  "三好学生",
+  "尖子生",
+  "后进生",
+  "温习",
+  "巩固",
+  "钻研",
+  "探究",
+  "死记硬背",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
