@@ -45,6 +45,12 @@ const MARKETING_ROUTES = [
   "/legal/$page",
 ];
 
+/**
+ * AUTH_ROUTES are the pages of signing up and in, which a visitor reaches from the landing pages: they keep the app's
+ * layout but wear the landing pages' colors.
+ */
+const AUTH_ROUTES = ["/sign-in", "/sign-up", "/forgot-password", "/reset-password"];
+
 export const Route = createRootRoute({
   loader: async () => ({ locale: await getLocale() }),
   staleTime: Number.POSITIVE_INFINITY,
@@ -85,7 +91,11 @@ function Shell({ children }: { children: ReactNode }) {
   const publicPage = useRouterState({
     select: (s) =>
       s.matches.some(
-        (r) => MARKETING_ROUTES.includes(r.routeId) || r.routeId === "/docs/$" || (r.routeId === "/" && r.loaderData !== true),
+        (r) =>
+          MARKETING_ROUTES.includes(r.routeId) ||
+          AUTH_ROUTES.includes(r.routeId) ||
+          r.routeId === "/docs/$" ||
+          (r.routeId === "/" && r.loaderData !== true),
       ),
   });
   return (
@@ -134,7 +144,9 @@ function Root() {
   const index = useRouterState({ select: (s) => s.matches.some((r) => r.routeId === "/") });
   // The documentation has fumadocs' own layout, with its own bar (routes/docs/$.tsx), and the landing pages' colors.
   const docs = useRouterState({ select: (s) => s.matches.some((r) => r.routeId === "/docs/$") });
-  const brand = landing || docs || (index && !session && (!isPending || signedInHint !== true));
+  const marketing = landing || (index && !session && (!isPending || signedInHint !== true));
+  const auth = useRouterState({ select: (s) => s.matches.some((r) => AUTH_ROUTES.includes(r.routeId)) });
+  const brand = marketing || docs || auth;
   // A task fills the screen: no header and no sidebar, only its own bar with the way out (docs/experience.md §3).
   const task = useRouterState({ select: (s) => s.matches.some((r) => r.routeId === "/session/$sessionId") });
   // The page leaves room for the sidebar only once it is drawn, which waits for the session: room left empty would push
@@ -152,7 +164,7 @@ function Root() {
         <SubjectStyles />
         {/* The wrapper only carries the landing pages' colors to the header and the page; it lays nothing out. */}
         <div className={brand ? "brand contents" : "contents"}>
-          {!task && !docs && <Header sidebar={sidebar} marketing={brand} />}
+          {!task && !docs && <Header sidebar={sidebar} marketing={marketing} />}
           <div className={sidebar ? "lg:pl-[var(--sidebar-width,200px)]" : ""}>
             <main
               className={
