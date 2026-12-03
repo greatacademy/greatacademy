@@ -5340,6 +5340,23 @@ export const notDrawn: readonly string[] = [
   "江南",
   "边疆",
   "省会",
+  "面积",
+  "泰山",
+  "旅行社",
+  "行程",
+  "攻略",
+  "路线",
+  "目的地",
+  "跟团游",
+  "自助游",
+  "自驾游",
+  "名胜古迹",
+  "中转",
+  "转机",
+  "改签",
+  "退票",
+  "途经",
+  "路程",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
