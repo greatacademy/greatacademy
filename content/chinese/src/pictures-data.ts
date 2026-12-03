@@ -5324,6 +5324,22 @@ export const notDrawn: readonly string[] = [
   "上岸",
   "停泊",
   "海南岛",
+  "内陆",
+  "大洋",
+  "季风",
+  "降水",
+  "极夜",
+  "冻土",
+  "雪线",
+  "地势",
+  "西北",
+  "西南",
+  "东南",
+  "华北",
+  "华南",
+  "江南",
+  "边疆",
+  "省会",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
