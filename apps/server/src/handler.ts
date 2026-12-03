@@ -48,6 +48,7 @@ import { emailSender, type SendEmail } from "./email.ts";
 import { r2Forms } from "./forms.ts";
 import { readWebhook, stripePayments, WebhookError } from "./stripe.ts";
 import { alarmEmail, billingEmail, privacyEmail, requestLocale } from "./templates.ts";
+import { logUnexpected } from "./unexpected.ts";
 
 /** RPC_PREFIX is where the Connect services are mounted. */
 export const RPC_PREFIX = "/api/rpc";
@@ -121,7 +122,7 @@ export function createApi(services: Services): Api {
   const { config, db, registry, payments, notify, forms } = services;
   const billing = payments !== undefined;
   const judging = config.aiKeysSecret ? { judging: { aiKeysSecret: config.aiKeysSecret } } : {};
-  const router = createConnectRouter();
+  const router = createConnectRouter({ interceptors: [logUnexpected] });
   router.service(CatalogService, catalogService(registry));
   router.service(AccountService, accountService({ registry, now: Date.now }));
   router.service(
