@@ -6163,6 +6163,17 @@ export const notDrawn: readonly string[] = [
   "共生",
   "沼气",
   "险滩",
+  "海洋生物",
+  "白化",
+  "礁盘",
+  "涝灾",
+  "洪涝",
+  "旱涝",
+  "内涝",
+  "排涝",
+  "枯水期",
+  "水位",
+  "旱灾",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
