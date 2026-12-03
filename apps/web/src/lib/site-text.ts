@@ -13,8 +13,8 @@ const en = {
     description:
       "Why Great Academy exists, what AI-native learning means, and the principles every course is built on: for self-learners, homeschooling families and pupils alongside school.",
     eyebrow: "Our approach",
-    heading: "Learning that holds up in the age of AI",
-    lead: "Machines now write essays and solve equations in seconds. Many parents and learners ask what is still worth learning, and how. Our answer: more than ever, the knowledge you carry in your own head, built properly and kept for good. Great Academy exists to make that kind of learning possible for everyone, at home, alone or alongside school.",
+    heading: "Master the fundamentals fast, then go beyond AI",
+    lead: "Machines now write essays and solve equations in seconds. Many parents and learners ask what is still worth learning, and how. Our answer: the fundamentals, learned quickly and kept for good. They are what lets you judge what an AI tells you, ask what it cannot, and explore what lies beyond it. Great Academy exists to make that kind of learning possible for everyone, at home, alone or alongside school.",
     visionTitle: "What we believe",
     vision: [
       "Understanding is not outsourced. A learner who knows algebra, reads closely and writes clearly can judge what an AI tells them, ask it better questions and build on its answers. A learner who does not can only accept them.",
@@ -151,8 +151,8 @@ const zh: SiteText = {
     description:
       "Great Academy 为什么存在，AI 原生的学习意味着什么，以及每门课程所依据的原则：面向自学的人、在家上学的家庭，以及在学校之外补充学习的学生。",
     eyebrow: "我们的理念",
-    heading: "在 AI 时代依然站得住的学习",
-    lead: "如今机器几秒钟就能写出作文、解出方程。很多家长和学习者都在问：还有什么值得学？该怎么学？我们的回答是：比以往任何时候都更值得学的，是装在自己头脑里的知识——扎实地建立起来，并且长久地留下来。Great Academy 的使命，就是让每个人都能这样学习：在家、独自，或者配合学校。",
+    heading: "快速掌握基础，再走到 AI 之外",
+    lead: "如今机器几秒钟就能写出作文、解出方程。很多家长和学习者都在问：还有什么值得学？该怎么学？我们的回答是：基础知识——学得快，并且长久留住。有了它，你才能判断 AI 说得对不对，问出它答不了的问题，去探索它之外的世界。Great Academy 的使命，就是让每个人都能这样学习：在家、独自，或者配合学校。",
     visionTitle: "我们相信",
     vision: [
       "理解无法外包。懂代数、会细读、能清楚表达的学习者，能判断 AI 说得对不对，能向它提出更好的问题，并在它的回答之上继续前进；不懂的人，只能照单全收。",

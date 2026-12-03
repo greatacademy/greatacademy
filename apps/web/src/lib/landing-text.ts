@@ -41,8 +41,8 @@ const en = {
     goToLearning: "Go to my learning",
   },
   eyebrow: "AI-native learning · from first grade to university",
-  title: "Learn what you are ready for. Keep what you learn.",
-  body: "When AI can answer anything, what you truly know and can do yourself matters more than ever. Great Academy finds out what you, or your child, already know, teaches the next step in small pieces, and brings each topic back just before it would be forgotten.",
+  title: "Master the fundamentals fast. Then go beyond what AI can do.",
+  body: "When AI can answer anything, what you truly know is what lets you go further. Great Academy finds out what you, or your child, already know, teaches the next step in small pieces, and brings each topic back just before it would be forgotten: no time on what is known, no busywork, nothing lost.",
   seeHow: "See how it works",
   promise: "For learners on their own, homeschooling families, and pupils alongside school",
   facts: "In English and 简体中文 · In any browser, on a computer, tablet or phone",
@@ -71,7 +71,7 @@ const en = {
     "More subjects are on the way. Each new one is taught the same way: placed by a diagnostic, taught in small steps, and reviewed before it fades.",
   audienceTitle: "Learning for the age of AI",
   audienceIntro:
-    "AI can now answer almost any question. That makes it more important, not less, that a learner understands and remembers for themselves. Great Academy uses AI to do what a great tutor does: know exactly what each learner knows, teach the next step, and make it last.",
+    "AI can now answer almost any question. That makes the fundamentals more valuable, not less: they are what lets a learner judge an answer, ask a better question and build what no AI builds alone. Great Academy uses AI to do what a great tutor does, so the fundamentals are learned quickly and kept: know exactly what each learner knows, teach the next step, and make it last. The time saved is time to explore.",
   audiences: [
     {
       title: "Learning on your own",
@@ -331,8 +331,8 @@ const zh: LandingText = {
     goToLearning: "进入我的学习",
   },
   eyebrow: "AI 原生的学习方式 · 从小学一年级到大学",
-  title: "学你正好能学的，记住你学过的。",
-  body: "当 AI 什么都能回答，自己真正懂了什么、会做什么，比以往任何时候都更重要。Great Academy 先弄清你或孩子已经会什么，再把下一步拆成小块来教，并在快要忘记之前安排复习。",
+  title: "快速掌握基础知识，去探索 AI 之外的世界。",
+  body: "当 AI 什么都能回答，自己真正掌握的知识，才是走得更远的底气。Great Academy 先弄清你或孩子已经会什么，再把下一步拆成小块来教，并在快要忘记之前安排复习：不在已会的内容上花时间，没有无用功，学过的不会丢。",
   seeHow: "了解学习方式",
   promise: "适合自学的人、在家上学的家庭，也能配合学校的学习",
   facts: "支持 English 和简体中文 · 电脑、平板和手机的浏览器都能用",
@@ -359,7 +359,7 @@ const zh: LandingText = {
   moreSubjects: "更多学科正在陆续加入。每个新学科都用同样的方式来教：先诊断找到起点，再小步教学，在遗忘之前安排复习。",
   audienceTitle: "为 AI 时代而设计的学习",
   audienceIntro:
-    "如今 AI 几乎能回答任何问题。正因如此，学习者自己真正理解、真正记住，变得更加重要。Great Academy 用 AI 去做一位好导师会做的事：准确知道每位学习者会什么，教下一步，并让学到的东西留得住。",
+    "如今 AI 几乎能回答任何问题。正因如此，基础知识不是更不重要，而是更重要了：有了它，学习者才能判断答案、提出更好的问题，做出 AI 独自做不出的东西。Great Academy 用 AI 去做一位好导师会做的事，让基础知识学得快、留得住：准确知道每位学习者会什么，教下一步，并让学到的东西长久保持。省下的时间，就是去探索的时间。",
   audiences: [
     {
       title: "自学",

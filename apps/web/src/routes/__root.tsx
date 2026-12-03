@@ -17,8 +17,8 @@ import { SubjectStyles } from "../lib/subject.tsx";
 import css from "../styles.css?url";
 
 const descriptions = {
-  en: "AI-native learning from first grade to university, for self-study, homeschooling and alongside school: mathematics, English and Chinese, with more subjects on the way. Start where you are, learn in small steps, and review just before you would forget.",
-  zh: "从小学一年级到大学的 AI 原生学习，适合自学、在家上学，也能配合学校：数学、英语、语文，更多学科陆续加入。从真实水平开始，小步学习，在快要忘记之前复习。",
+  en: "AI-native learning from first grade to university, for self-study, homeschooling and alongside school: mathematics, English and Chinese, with more subjects on the way. Master the fundamentals fast, starting where you are, and keep them, so there is time to explore beyond what AI can do.",
+  zh: "从小学一年级到大学的 AI 原生学习，适合自学、在家上学，也能配合学校：数学、英语、语文，更多学科陆续加入。从真实水平开始，快速掌握基础知识并长久留住，腾出时间去探索 AI 之外的世界。",
 };
 
 /** organization describes Great Academy to search engines, as structured data. */
@@ -31,7 +31,7 @@ const organization = JSON.stringify({
 });
 
 /** MARKETING_ROUTES are the pages that introduce Great Academy: edge to edge, in the logo's colors, without a sidebar. */
-const MARKETING_ROUTES = ["/landing", "/subjects/$subject", "/about", "/pricing", "/blog/", "/blog/$slug"];
+const MARKETING_ROUTES = ["/landing", "/subjects/$subject", "/about", "/pricing", "/blog/", "/blog/$slug", "/legal/$page"];
 
 export const Route = createRootRoute({
   loader: async () => ({ locale: await getLocale() }),
