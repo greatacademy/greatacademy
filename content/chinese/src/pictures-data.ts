@@ -5236,6 +5236,21 @@ export const notDrawn: readonly string[] = [
   "乐队",
   "伴奏",
   "演奏家",
+  "乐谱",
+  "音符",
+  "旋律",
+  "谱曲",
+  "排练",
+  "彩排",
+  "谢幕",
+  "后台",
+  "登台",
+  "亮相",
+  "灯光",
+  "道具",
+  "节目单",
+  "配角",
+  "扮演",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
