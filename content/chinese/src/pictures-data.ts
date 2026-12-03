@@ -4596,6 +4596,22 @@ export const notDrawn: readonly string[] = [
   "姑姑",
   "舅舅",
   "婶婶",
+  "嫂子",
+  "姑父",
+  "舅妈",
+  "表哥",
+  "堂哥",
+  "丈夫",
+  "媳妇",
+  "婆婆",
+  "公婆",
+  "婆家",
+  "娘家",
+  "老伴",
+  "再婚",
+  "长辈",
+  "祖辈",
+  "晚辈",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
