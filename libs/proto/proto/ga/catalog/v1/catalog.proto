@@ -28,6 +28,11 @@ message Subject {
   ga.common.v1.Text title = 2;
   string mark = 3;
   int32 hue = 4;
+  // topic_count counts the subject's topics, each once however many courses
+  // hold it.
+  int32 topic_count = 5;
+  // knowledge_point_count counts the knowledge points of those topics.
+  int32 knowledge_point_count = 6;
 }
 
 message GetCourseRequest {

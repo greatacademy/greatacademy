@@ -72,6 +72,21 @@ export declare type Subject = Message<"ga.catalog.v1.Subject"> & {
    * @generated from field: int32 hue = 4;
    */
   hue: number;
+
+  /**
+   * topic_count counts the subject's topics, each once however many courses
+   * hold it.
+   *
+   * @generated from field: int32 topic_count = 5;
+   */
+  topicCount: number;
+
+  /**
+   * knowledge_point_count counts the knowledge points of those topics.
+   *
+   * @generated from field: int32 knowledge_point_count = 6;
+   */
+  knowledgePointCount: number;
 };
 
 /**

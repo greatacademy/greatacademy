@@ -81,7 +81,14 @@ export function catalogService(registry: Registry): ServiceImpl<typeof CatalogSe
     listCourses() {
       return {
         courses: registry.listings.flatMap((s) => s.courses.map((c) => courseMessage(s, c))),
-        subjects: registry.listings.map((s) => ({ id: s.id, title: text(s.title), mark: s.mark, hue: s.hue })),
+        subjects: registry.listings.map((s) => ({
+          id: s.id,
+          title: text(s.title),
+          mark: s.mark,
+          hue: s.hue,
+          topicCount: s.topicCount,
+          knowledgePointCount: s.knowledgePointCount,
+        })),
       };
     },
     async getCourse(req) {
