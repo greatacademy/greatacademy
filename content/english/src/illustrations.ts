@@ -27,6 +27,14 @@ export const illustrations: readonly string[] = [
   "reading-stories-and-fables",
   "reading-the-world-of-music",
   "reading-weather-and-climate",
+  "word-bag",
+  "word-cap",
+  "word-cat",
+  "word-fan",
+  "word-hat",
+  "word-map",
+  "word-pan",
+  "word-van",
 ];
 
 const known = new Set(illustrations);
