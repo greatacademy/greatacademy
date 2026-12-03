@@ -318,7 +318,10 @@ function Plans() {
           {wallet ? t.agreeNoRenewal : t.agreeRenewal}
         </Statement>
         <Statement checked={refund} onChange={setRefund}>
-          {refundable ? t.agreeRefund : t.agreeNoRefund}
+          {refundable ? t.agreeRefund : t.agreeNoRefund}{" "}
+          <Link to="/legal/$page" params={{ page: "refunds" }} target="_blank" className="text-accent">
+            {t.refundPolicy}
+          </Link>
         </Statement>
         {start.isError && <ErrorNote message={errorText(start.error, locale, m.error)} />}
         <Button disabled={!ready || start.isPending} onClick={() => scope && start.mutate(scope)}>

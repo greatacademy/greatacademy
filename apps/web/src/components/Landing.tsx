@@ -253,6 +253,12 @@ export function Landing() {
         <span className="flex gap-4">
           <Link to="/courses">{m.courses}</Link>
           <Link to="/settings/appearance">{m.appearance}</Link>
+          <Link to="/legal/$page" params={{ page: "terms" }}>
+            {locale === "zh-CN" ? "条款" : "Terms"}
+          </Link>
+          <Link to="/legal/$page" params={{ page: "refunds" }}>
+            {locale === "zh-CN" ? "退款" : "Refunds"}
+          </Link>
           <Link to="/legal/$page" params={{ page: "privacy" }}>
             {locale === "zh-CN" ? "隐私" : "Privacy"}
           </Link>

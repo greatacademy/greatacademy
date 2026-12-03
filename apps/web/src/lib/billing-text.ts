@@ -41,6 +41,7 @@ const en = {
   agreeNoRefund:
     "I ask for the plan to start now, and I understand that I lose any legal right to withdraw once it starts. This payment cannot be refunded.",
   terms: "Terms of Service",
+  refundPolicy: "Refund Policy",
   toPayment: "Continue to payment",
   billingOff: "Plans aren't needed here: billing is off on this server, so anyone can study.",
   teenTitle: "Ask a parent or guardian",
@@ -120,6 +121,7 @@ const zh: typeof en = {
   agreeRefund: "我要求方案立即开始，并知道开始后即放弃法律规定的撤回权（如适用）。只有我的第一笔付款且为月付时，可以在 30 天内退款。",
   agreeNoRefund: "我要求方案立即开始，并知道开始后即放弃法律规定的撤回权（如适用）。这笔付款不能退款。",
   terms: "服务条款",
+  refundPolicy: "退款政策",
   toPayment: "前往付款",
   billingOff: "这里不需要方案：此服务器未开启计费，所有人都可以学习。",
   teenTitle: "请让家长或监护人购买",

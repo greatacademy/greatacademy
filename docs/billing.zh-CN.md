@@ -107,6 +107,6 @@ API 服务器从环境变量读取以下密钥（`apps/server/src/config.ts`）�
 | `APPLE_IAP_ISSUER_ID` | 与密钥一起显示的 issuer id |
 | `APPLE_IAP_KEY` | 密钥的 `.p8` 文件内容 |
 
-端点监听 `checkout.session.completed`、`checkout.session.async_payment_succeeded`、`invoice.paid`、`customer.subscription.updated` 和 `customer.subscription.deleted`。客户门户允许更换银行卡和查看发票；取消和退款通过“设置”进行，以保证 30 天规则。设置 `STRIPE_WALLET` 之前，先在账户的支付方式中开通支付宝和微信支付。服务条款在 `/legal/terms`。删除账号会立即结束其付费的银行卡方案。
+端点监听 `checkout.session.completed`、`checkout.session.async_payment_succeeded`、`invoice.paid`、`customer.subscription.updated` 和 `customer.subscription.deleted`。客户门户允许更换银行卡和查看发票；取消和退款通过“设置”进行，以保证 30 天规则。设置 `STRIPE_WALLET` 之前，先在账户的支付方式中开通支付宝和微信支付。服务条款在 `/legal/terms`；退款政策在 `/legal/refunds`，它用同一份文本重述服务条款的退款规则；网站底部链接这两页，这是支付服务商的要求。删除账号会立即结束其付费的银行卡方案。
 
 在 App Store Connect 中：签署付费应用协议并填写银行和税务信息；为 `dev.greatacademy.app` 创建应用记录；按 §1 的价格创建订阅群组及其六个产品；创建内购密钥；并把生产和沙盒环境的 App Store 服务器通知 V2 地址设为 `https://greatacademy.dev/api/apple`。沙盒测试员在登录沙盒账号的设备上购买。
