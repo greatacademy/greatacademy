@@ -6122,6 +6122,13 @@ export const notDrawn: readonly string[] = [
   "中成药",
   "殖",
   "濒",
+  "涝",
+  "沃",
+  "垦",
+  "蚀",
+  "焚",
+  "栖息地",
+  "生态系统",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
