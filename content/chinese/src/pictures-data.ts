@@ -4808,6 +4808,11 @@ export const notDrawn: readonly string[] = [
   "磁力",
   "毫米",
   "厘米",
+  "毫升",
+  "误差",
+  "精确",
+  "刻度",
+  "产卵",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
