@@ -6281,6 +6281,22 @@ export const notDrawn: readonly string[] = [
   "铸造",
   "弧线",
   "弧形",
+  "凹凸不平",
+  "半径",
+  "直径",
+  "周长",
+  "圆周率",
+  "口径",
+  "途径",
+  "径直",
+  "柱形",
+  "圆锥形",
+  "边缘",
+  "绝缘",
+  "半导体",
+  "电路",
+  "电压",
+  "短路",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
