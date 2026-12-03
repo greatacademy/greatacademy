@@ -1,4 +1,4 @@
-import { cjkEmphasis } from "@ga/design";
+import { cjkEmphasis, quoteLines } from "@ga/design";
 import katex from "katex";
 import { Marked, type Token } from "marked";
 import markedKatex from "marked-katex-extension";
@@ -24,8 +24,9 @@ export function breakableTex(tex: string): string {
 
 // Content is Markdown with TeX between $…$ and $$…$$ (docs/content.md §2).
 // nonStandard lets inline math touch CJK text and punctuation without spaces, and
-// cjkEmphasis reads *emphasis* and **strong** in Chinese, or around a lone mark, wherever they stand.
-const marked = new Marked(markedKatex({ throwOnError: false, nonStandard: true }), {
+// cjkEmphasis reads *emphasis* and **strong** in Chinese, or around a lone mark, wherever they stand; quoteLines keeps
+// the lines of a quoted verse, timetable or notice.
+const marked = new Marked(markedKatex({ throwOnError: false, nonStandard: true }), quoteLines(), {
   extensions: [
     cjkEmphasis<Token>(),
     {

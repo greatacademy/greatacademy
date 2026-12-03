@@ -2,7 +2,7 @@ import { Marked, type Token } from "marked";
 import markedKatex from "marked-katex-extension";
 import { describe, expect, it } from "vitest";
 
-import { cjkEmphasis } from "./markdown.ts";
+import { cjkEmphasis, quoteLineBreaks, quoteLines } from "./markdown.ts";
 
 // Set up as on the web and in the apps.
 const marked = new Marked(markedKatex({ throwOnError: false, nonStandard: true }), {
@@ -60,5 +60,24 @@ describe("cjkEmphasis", () => {
 
   it("leaves runs with spaces at the edges or line breaks to CommonMark", () => {
     for (const source of ["** 注意。**速度", "**注意\n。**速度"]) expect(inline(source)).toBe(plain.parseInline(source));
+  });
+});
+
+describe("quoteLines", () => {
+  const quoted = new Marked(quoteLines());
+  const bare = new Marked();
+
+  it("keeps each line of a quoted timetable or verse on a line of its own", () => {
+    expect(quoted.parse("美术课是第几节？\n\n> 星期四的课程表\n>\n> 第一节　语文\n> 第二节　语文\n> 第三节　数学")).toBe(
+      "<p>美术课是第几节？</p>\n<blockquote>\n<p>星期四的课程表</p>\n<p>第一节　语文<br>第二节　语文<br>第三节　数学</p>\n</blockquote>\n",
+    );
+  });
+
+  it("leaves lists and tables in a quote, and lines outside quotes, as they were", () => {
+    expect(quoteLineBreaks("a\nb")).toBe("a\nb");
+    expect(quoteLineBreaks("> 一行\n>\n> 另一段")).toBe("> 一行\n>\n> 另一段");
+    expect(quoted.parse("> - 1783: a balloon\n> - 1903: a plane")).toBe(bare.parse("> - 1783: a balloon\n> - 1903: a plane"));
+    expect(quoted.parse("> | a | b |\n> | --- | --- |\n> | 1 | 2 |")).toBe(bare.parse("> | a | b |\n> | --- | --- |\n> | 1 | 2 |"));
+    expect(quoted.parse("$a > b$ and\n> c")).toBe(bare.parse("$a > b$ and\n> c"));
   });
 });

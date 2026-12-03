@@ -77,3 +77,33 @@ export function cjkEmphasis<T extends { type: string; raw: string }>(): CjkEmpha
     },
   };
 }
+
+// A quoted text keeps its lines: a verse, a timetable, a notice, a letter's closing, or a title above its text. CommonMark
+// joins the lines of a paragraph into one, so each line of a block quote that another line of its paragraph follows is
+// ended with a hard break. Lists, tables and headings in a quote are blocks of their own and keep their lines already.
+const quoteLine = /^ {0,3}>.*\S/u;
+// A line of a quote that starts a block, or a row of a table, which a hard break would not join.
+const quoteBlock = /^ {0,3}> ?\s*(?:[-*+]\s|\d+[.)]\s|\||#)/u;
+
+/** quoteLineBreaks ends each line of a block quote that another line of it follows with a hard break, so that it keeps its lines. */
+export function quoteLineBreaks(markdown: string): string {
+  if (!markdown.includes(">")) return markdown;
+  const lines = markdown.split("\n");
+  return lines
+    .map((line, i) => {
+      const next = lines[i + 1];
+      const joined = quoteLine.test(line) && next !== undefined && quoteLine.test(next) && !quoteBlock.test(next);
+      return joined && !line.trimEnd().endsWith("|") ? `${line.trimEnd()}  ` : line;
+    })
+    .join("\n");
+}
+
+/** QuoteLinesExtension is a marked extension of hooks alone; pass it to `new Marked` or `marked.use`. */
+export interface QuoteLinesExtension {
+  hooks: { preprocess(markdown: string): string };
+}
+
+/** quoteLines is a marked extension that keeps the lines of a block quote, with quoteLineBreaks. */
+export function quoteLines(): QuoteLinesExtension {
+  return { hooks: { preprocess: quoteLineBreaks } };
+}

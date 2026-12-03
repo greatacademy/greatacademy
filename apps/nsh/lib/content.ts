@@ -1,4 +1,4 @@
-import { cjkEmphasis } from "@ga/design";
+import { cjkEmphasis, quoteLines } from "@ga/design";
 import type { Figure } from "@ga/proto/common/v1/figure_pb";
 import katex from "katex";
 import { Marked, type Token } from "marked";
@@ -8,7 +8,7 @@ import { tx } from "./i18n.ts";
 import { SITE_URL } from "./rpc.ts";
 
 // Content is Markdown with TeX between $…$ and $$…$$ (docs/content.md §2), set up as on the web.
-const marked = new Marked(markedKatex({ throwOnError: false, nonStandard: true }), {
+const marked = new Marked(markedKatex({ throwOnError: false, nonStandard: true }), quoteLines(), {
   extensions: [cjkEmphasis<Token>()],
 });
 
