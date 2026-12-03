@@ -4727,6 +4727,19 @@ export const notDrawn: readonly string[] = [
   "药剂师",
   "细菌",
   "血液",
+  "按时",
+  "剂量",
+  "消炎",
+  "汗水",
+  "扭伤",
+  "慢跑",
+  "作息",
+  "早睡早起",
+  "生物钟",
+  "久坐",
+  "近视",
+  "视力",
+  "护眼",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
