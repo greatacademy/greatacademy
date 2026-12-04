@@ -413,7 +413,7 @@ function StepsFlow({
   return (
     <div className="space-y-5">
       <SessionBar subject={subject}>
-        <StepsBar groups={groups} looking={looking} onOpen={open} />
+        <StepsBar groups={groups} looking={looking} onOpen={open} onPrevious={previous} onNext={next} />
       </SessionBar>
       {header}
       {viewing && (

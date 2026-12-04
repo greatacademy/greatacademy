@@ -22,18 +22,22 @@ const fade = 32;
  * StepsBar is a session's steps as a row of segments, a group per knowledge point in a lesson: each step gone through
  * opens to look back at, and the step looked at is ringed, inside its segment, with no gap, as in the app. A segment is
  * never narrower than it reads; a session of more steps than the bar holds, as a diagnostic of sixty questions, scrolls
- * sideways, by a swipe, a wheel or the arrows, which are on only toward a way it can go. The edge it can scroll toward
- * fades, and the step looked at is kept in view.
+ * sideways, by a swipe or the wheel, up and down turned sideways. The edge it can scroll toward fades, and the step
+ * looked at is kept in view. The arrows move one step back or on.
  */
 export function StepsBar({
   groups,
   looking,
   onOpen,
+  onPrevious,
+  onNext,
 }: {
   groups: readonly StepGroup[];
   /** looking is the step shown now. */
   looking: StepTarget;
   onOpen(target: StepTarget): void;
+  onPrevious?: () => void;
+  onNext?: () => void;
 }) {
   const { m } = useI18n();
   const scroller = useRef<HTMLDivElement>(null);
@@ -71,10 +75,21 @@ export function StepsBar({
     shown.current = true;
     measure();
   }, [looking, groups]);
-  const page = (way: -1 | 1) => {
+  // A wheel turned up or down scrolls the row sideways while it can go that way; at its ends the page scrolls on.
+  useEffect(() => {
     const el = scroller.current;
-    if (el) el.scrollBy({ left: way * Math.max(el.clientWidth - 2 * fade, fade), behavior: "smooth" });
-  };
+    if (!el) return;
+    const wheel = (e: WheelEvent) => {
+      if (e.ctrlKey || Math.abs(e.deltaY) <= Math.abs(e.deltaX)) return;
+      const by = e.deltaMode === 1 ? e.deltaY * 16 : e.deltaMode === 2 ? e.deltaY * el.clientWidth : e.deltaY;
+      const room = by < 0 ? el.scrollLeft : el.scrollWidth - el.clientWidth - el.scrollLeft;
+      if (room <= 1) return;
+      e.preventDefault();
+      el.scrollLeft += by;
+    };
+    el.addEventListener("wheel", wheel, { passive: false });
+    return () => el.removeEventListener("wheel", wheel);
+  }, []);
   const arrow = "flex size-8 shrink-0 items-center justify-center rounded-full text-muted hover:bg-line/50 disabled:opacity-30";
   let question = 0;
   const label = (step: Step) => {
@@ -85,7 +100,7 @@ export function StepsBar({
   };
   return (
     <nav aria-label={m.stepsBar} className="flex items-center gap-1">
-      <button type="button" className={arrow} onClick={() => page(-1)} disabled={!edges.left} aria-label={m.scrollStepsBack}>
+      <button type="button" className={arrow} onClick={onPrevious} disabled={!onPrevious} aria-label={m.previousStep}>
         <CaretLeft size={18} weight="bold" />
       </button>
       <div className="relative min-w-0 flex-1">
@@ -150,7 +165,7 @@ export function StepsBar({
           style={{ top: gutter }}
         />
       </div>
-      <button type="button" className={arrow} onClick={() => page(1)} disabled={!edges.right} aria-label={m.scrollStepsOn}>
+      <button type="button" className={arrow} onClick={onNext} disabled={!onNext} aria-label={m.nextStep}>
         <CaretRight size={18} weight="bold" />
       </button>
     </nav>
