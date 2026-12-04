@@ -4,6 +4,7 @@ import { createRootRoute, HeadContent, Outlet, Scripts, useNavigate, useRouterSt
 import { type ReactNode, useEffect, useState } from "react";
 
 import { Header } from "../components/Header.tsx";
+import { ContactLine } from "../components/Landing.tsx";
 import { NotFoundNote } from "../components/LoadError.tsx";
 import { useAccess } from "../lib/access.ts";
 import { keepAppearanceCurrent, publicAppearanceScript, showPublicPage } from "../lib/appearance.ts";
@@ -191,6 +192,8 @@ function Root() {
               }
             >
               <Outlet />
+              {/* Signing up and in has no footer, so customer support's address is given below the form. */}
+              {auth && <ContactLine className="mt-10 text-center" />}
             </main>
           </div>
         </div>

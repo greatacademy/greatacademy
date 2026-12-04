@@ -9,6 +9,7 @@ import defaultMdxComponents from "fumadocs-ui/mdx";
 import { RootProvider } from "fumadocs-ui/provider/tanstack";
 import { Suspense, use, useEffect } from "react";
 
+import { ContactLine } from "../../components/Landing.tsx";
 import { Logo } from "../../components/Logo.tsx";
 import { docs, i18n, source } from "../../lib/docs.ts";
 import { useI18n } from "../../lib/i18n.tsx";
@@ -119,6 +120,7 @@ function Content({ path }: { path: string }) {
       <DocsBody>
         <MDX components={defaultMdxComponents} />
       </DocsBody>
+      <ContactLine className="mt-8 border-t border-fd-border pt-6" />
     </DocsPage>
   );
 }

@@ -27,6 +27,7 @@ import { dollars } from "../lib/billing-text.ts";
 import { catalogFigures } from "../lib/catalog-figures.ts";
 import { useI18n } from "../lib/i18n.tsx";
 import { type SubjectPitch, type TryQuestion, useLandingText } from "../lib/landing-text.ts";
+import { ADDRESS, OPERATOR_EN, PRIVACY, SUPPORT } from "../lib/legal.ts";
 import { usePagesText } from "../lib/pages-text.ts";
 import { billing } from "../lib/rpc.ts";
 import { SubjectMark, useCatalog } from "../lib/subject.tsx";
@@ -635,7 +636,10 @@ export function EndBand() {
   );
 }
 
-/** LandingFooter links the subjects, the catalog, the pages that explain Great Academy, and the legal pages. */
+/**
+ * LandingFooter links the subjects, the catalog, the pages that explain Great Academy and the legal pages, and gives the
+ * email addresses of customer support and of privacy questions, with the operator and its mailing address.
+ */
 export function LandingFooter() {
   const t = useLandingText();
   const { m, tx } = useI18n();
@@ -646,7 +650,7 @@ export function LandingFooter() {
   const link = "text-sm text-muted transition hover:text-ink";
   return (
     <footer className="border-t border-line">
-      <div className={`${inner} grid grid-cols-2 gap-8 py-12 sm:grid-cols-3 lg:grid-cols-[1.5fr_1fr_1fr_1fr_1fr]`}>
+      <div className={`${inner} grid grid-cols-2 gap-8 py-12 sm:grid-cols-3 lg:grid-cols-[1.5fr_1fr_1fr_1fr_1fr_1.2fr]`}>
         <div className="col-span-2 space-y-3 sm:col-span-3 lg:col-span-1">
           <span className="flex items-center gap-2 font-semibold text-ink">
             <Logo size={24} /> Great Academy
@@ -731,9 +735,45 @@ export function LandingFooter() {
             ))}
           </ul>
         </nav>
+        <div className="col-span-2 sm:col-span-1">
+          <div className={head}>{t.footer.contact}</div>
+          <ul className="space-y-2">
+            <li>
+              <div className="text-xs text-muted/80">{t.footer.support}</div>
+              <a href={`mailto:${SUPPORT}`} className={`${link} break-all`}>
+                {SUPPORT}
+              </a>
+            </li>
+            <li>
+              <div className="text-xs text-muted/80">{t.footer.privacyContact}</div>
+              <a href={`mailto:${PRIVACY}`} className={`${link} break-all`}>
+                {PRIVACY}
+              </a>
+            </li>
+          </ul>
+        </div>
       </div>
-      <div className={`${inner} border-t border-line py-6 text-xs text-muted`}>© Great Academy</div>
+      <div className={`${inner} flex flex-wrap gap-x-4 gap-y-1 border-t border-line py-6 text-xs text-muted`}>
+        <span>© {OPERATOR_EN}</span>
+        <span>{ADDRESS}</span>
+        <a href={`mailto:${SUPPORT}`} className="transition hover:text-ink">
+          {SUPPORT}
+        </a>
+      </div>
     </footer>
+  );
+}
+
+/** ContactLine gives the email address of customer support, on the pages without the footer: the documentation and signing in. */
+export function ContactLine({ className = "" }: { className?: string }) {
+  const t = useLandingText();
+  return (
+    <p className={`text-sm text-muted ${className}`}>
+      {t.footer.contactLine}{" "}
+      <a href={`mailto:${SUPPORT}`} className="font-medium text-accent hover:underline">
+        {SUPPORT}
+      </a>
+    </p>
   );
 }
 

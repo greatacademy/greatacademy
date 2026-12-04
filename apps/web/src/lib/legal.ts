@@ -23,13 +23,14 @@ const versionEn = "Version of December 2026. We will tell you before a change th
 const versionZh = "2026 年 12 月版。影响到你的修改生效之前，我们会先通知你。";
 
 /** OPERATOR_EN is the company that develops and operates Great Academy, one of its products. */
-const OPERATOR_EN = "CaredMore Inc.";
+export const OPERATOR_EN = "CaredMore Inc.";
 const OPERATOR_ZH = "CaredMore Inc.";
 /** ADDRESS is the operator's mailing address. */
-const ADDRESS = "1111B S Governors Ave STE 39022, Dover, DE 19904, USA";
-/** SUPPORT and PRIVACY are the contact addresses. */
-const SUPPORT = "support@greatacademy.dev";
-const PRIVACY = "privacy@greatacademy.dev";
+export const ADDRESS = "1111B S Governors Ave STE 39022, Dover, DE 19904, USA";
+/** SUPPORT is the email address of customer support, shown in the footer of every public page. */
+export const SUPPORT = "support@greatacademy.dev";
+/** PRIVACY is the email address for questions about personal data. */
+export const PRIVACY = "privacy@greatacademy.dev";
 
 /** REFUNDS_EN are the refund rules, the same in the Terms and on the refund policy page. */
 const REFUNDS_EN: readonly string[] = [
