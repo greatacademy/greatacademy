@@ -409,6 +409,8 @@ E10.1 到 E10.7 完成；逐门走查所有课程，每门至少一节课和十�
 
 每门新课程都按 E10.8 的方式走查，并重新计算目录的数字（`audit:figures`）。
 
+**已完成的部分。** E11.1 中已有课程的部分：每个级别的标题标明学段，考试课程放在“国内考试”和“国际考试”两个书架上；尚待建立的课程的路线和 `buildsOn` 随课程一起加入。E11.2：四份词表放在 `content/english/data/word-lists` 中并记入 `SOURCES.md`，`content/english/scripts/word-candidates.ts --level c1` 为 C1 提出 2,314 个词，`--level c2` 为 C2 提出 663 个词。
+
 ## 9. 贯穿所有阶段
 
 ### 9.1 测试

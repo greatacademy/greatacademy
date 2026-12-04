@@ -409,6 +409,8 @@ The courses set out for every kind of learner, as [the design §6.7](english-cur
 
 Each new course is walked as in E10.8, and the catalog's figures are run again (`audit:figures`).
 
+**Built so far.** E11.1 for the courses that exist: each level's title names its stage, and the exam courses stand on the shelves Exams in China and International Exams; the routes and the `buildsOn` of courses still to come are added with them. E11.2: the four lists are in `content/english/data/word-lists`, recorded in `SOURCES.md`, and `content/english/scripts/word-candidates.ts --level c1` proposes 2,314 words for C1 and `--level c2` 663 for C2.
+
 ## 9. Across All Stages
 
 ### 9.1 Testing
