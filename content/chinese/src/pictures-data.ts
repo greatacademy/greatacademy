@@ -7618,6 +7618,13 @@ export const notDrawn: readonly string[] = [
   "磷",
   "钾",
   "颗粒无收",
+  "菇农",
+  "农机",
+  "亩产",
+  "良田",
+  "收成",
+  "歉收",
+  "秋收",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
