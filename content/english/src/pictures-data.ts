@@ -171,6 +171,20 @@ export const notDrawn: readonly string[] = [
   "eastern",
   "western",
   "central",
+  "dynasty",
+  "linen",
+  "civilization",
+  "kingdom",
+  "century",
+  "decade",
+  "era",
+  "ancient",
+  "period",
+  "former",
+  "recent",
+  "modern",
+  "previous",
+  "generation",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
