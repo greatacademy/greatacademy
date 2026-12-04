@@ -13,6 +13,7 @@ import { privacy, SITE_URL } from "../lib/rpc.ts";
 import { Action, ConfirmField, colors, ErrorNote, Field, FormPage, headerStyle, Muted, Quiet, Title } from "../lib/ui.tsx";
 import { AgeForm } from "./AgeForm.tsx";
 import { Header } from "./Header.tsx";
+import { createTurnstile } from "./Turnstile.tsx";
 
 // Remembers on this device when sign-up last stopped, so that trying again within a day does not change the answer.
 // It holds the time only, never an answer.
@@ -120,6 +121,7 @@ function AccountForm(props: { age: AgeAnswer; parent: boolean; onBack: () => voi
   const confirm = signal("");
   const busy = signal(false);
   const error = signal("");
+  const check = createTurnstile();
   const complete = () =>
     name().trim() !== "" && username().trim().length >= 3 && email().includes("@") && password().length >= 8 && confirm() === password();
 
@@ -129,9 +131,10 @@ function AccountForm(props: { age: AgeAnswer; parent: boolean; onBack: () => voi
     try {
       // A parent or guardian goes on to their learners once the account may study.
       if (props.parent) afterSignUp.set({ name: "learners" });
-      await signUp(name().trim(), username().trim(), email(), password(), props.age);
+      await signUp(name().trim(), username().trim(), email(), password(), props.age, check.token());
     } catch (e) {
       afterSignUp.set(null);
+      check.reset();
       error.set(errorText(e));
     } finally {
       busy.set(false);
@@ -153,10 +156,11 @@ function AccountForm(props: { age: AgeAnswer; parent: boolean; onBack: () => voi
         hint={m().passwordHint}
       />
       <ConfirmField value={confirm()} password={password()} onChange={(v) => confirm.set(v)} />
+      <check.Box />
       <If when={error()}>
         <ErrorNote message={error()} />
       </If>
-      <Action label={m().signUp} disabled={busy() || !complete()} onPress={submit} />
+      <Action label={m().signUp} disabled={busy() || !complete() || !check.ready()} onPress={submit} />
       <View style={{ alignItems: "center", flexDirection: "row", flexWrap: "wrap", gap: 6, justifyContent: "center" }}>
         <Muted>{m().signUpNotice}</Muted>
         <Link href={`${SITE_URL}/legal/privacy`}>

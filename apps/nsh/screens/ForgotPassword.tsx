@@ -6,6 +6,7 @@ import { errorText, m } from "../lib/i18n.ts";
 import { nav } from "../lib/nav.ts";
 import { Action, Card, colors, ErrorNote, Field, FormPage, headerStyle, Muted, Title } from "../lib/ui.tsx";
 import { Header } from "./Header.tsx";
+import { createTurnstile } from "./Turnstile.tsx";
 
 /** ForgotPassword sends a link to choose a new password; the link opens on the web, and then the app signs in with it. */
 export function ForgotPassword() {
@@ -13,14 +14,16 @@ export function ForgotPassword() {
   const busy = signal(false);
   const sent = signal(false);
   const error = signal("");
+  const check = createTurnstile();
 
   async function submit() {
     busy.set(true);
     error.set("");
     try {
-      await requestPasswordReset(email());
+      await requestPasswordReset(email(), check.token());
       sent.set(true);
     } catch (e) {
+      check.reset();
       error.set(errorText(e));
     } finally {
       busy.set(false);
@@ -36,10 +39,11 @@ export function ForgotPassword() {
             <>
               <Muted>{m().forgotBody}</Muted>
               <Field label={m().email} value={email()} onChange={(v) => email.set(v)} keyboardType="email-address" autoComplete="email" />
+              <check.Box />
               <If when={error()}>
                 <ErrorNote message={error()} />
               </If>
-              <Action label={m().sendLink} disabled={busy() || !email().includes("@")} onPress={() => void submit()} />
+              <Action label={m().sendLink} disabled={busy() || !email().includes("@") || !check.ready()} onPress={() => void submit()} />
             </>
           }
         >

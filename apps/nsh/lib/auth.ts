@@ -23,17 +23,19 @@ export class AuthError extends Error {
   }
 }
 
-async function post(path: string, body: unknown): Promise<Response> {
+/** post calls the account service; captcha is the Turnstile token that sign-in, sign-up and password reset ask for. */
+async function post(path: string, body: unknown, captcha?: string): Promise<Response> {
   // better-auth checks Origin once a request carries a cookie, which the platform's network stack may add.
   // Accept-Language picks the language of the email better-auth sends, such as the link to reset a password.
   const headers: Record<string, string> = { "Content-Type": "application/json", Origin: SITE_URL, "Accept-Language": language() };
   const current = token();
   if (current) headers.Authorization = `Bearer ${current}`;
+  if (captcha) headers["x-captcha-response"] = captcha;
   return netFetch(`${SITE_URL}/api/auth${path}`, { method: "POST", headers, body: JSON.stringify(body) });
 }
 
-async function startSession(path: string, body: unknown): Promise<void> {
-  const response = await post(path, body);
+async function startSession(path: string, body: unknown, captcha: string): Promise<void> {
+  const response = await post(path, body, captcha);
   const data = (await response.json().catch(() => ({}))) as { code?: string; message?: string };
   if (!response.ok) throw new AuthError(data.code ?? "", data.message ?? "");
   const issued = response.headers.get("set-auth-token");
@@ -41,12 +43,12 @@ async function startSession(path: string, body: unknown): Promise<void> {
   setToken(issued);
 }
 
-/** signIn starts a session with an email address or a username. */
-export function signIn(login: string, password: string): Promise<void> {
+/** signIn starts a session with an email address or a username, given a Turnstile token (screens/Turnstile.tsx). */
+export function signIn(login: string, password: string, captcha: string): Promise<void> {
   const name = login.trim();
   return name.includes("@")
-    ? startSession("/sign-in/email", { email: name, password })
-    : startSession("/sign-in/username", { username: name, password });
+    ? startSession("/sign-in/email", { email: name, password }, captcha)
+    : startSession("/sign-in/username", { username: name, password }, captcha);
 }
 
 // While sign-up stores the age answer, the new account's access waits, since it would still say to answer.
@@ -54,21 +56,28 @@ const settingUp = signal(false);
 
 /**
  * signUp creates an account with a name and a username, starts its session and stores the age answer; if that fails,
- * the account answers again on the age page.
+ * the account answers again on the age page. It takes a Turnstile token, as signIn does.
  */
-export async function signUp(name: string, username: string, email: string, password: string, age: AgeAnswer): Promise<void> {
+export async function signUp(
+  name: string,
+  username: string,
+  email: string,
+  password: string,
+  age: AgeAnswer,
+  captcha: string,
+): Promise<void> {
   settingUp.set(true);
   try {
-    await startSession("/sign-up/email", { name, username, displayUsername: username, email: email.trim(), password });
+    await startSession("/sign-up/email", { name, username, displayUsername: username, email: email.trim(), password }, captcha);
     await privacy.setAge(age).catch(() => undefined);
   } finally {
     settingUp.set(false);
   }
 }
 
-/** requestPasswordReset asks for an email with a link to choose a new password, which opens on the web. */
-export async function requestPasswordReset(email: string): Promise<void> {
-  const response = await post("/request-password-reset", { email: email.trim(), redirectTo: `${SITE_URL}/reset-password` });
+/** requestPasswordReset asks for an email with a link to choose a new password, which opens on the web; it takes a Turnstile token. */
+export async function requestPasswordReset(email: string, captcha: string): Promise<void> {
+  const response = await post("/request-password-reset", { email: email.trim(), redirectTo: `${SITE_URL}/reset-password` }, captcha);
   if (!response.ok) {
     const data = (await response.json().catch(() => ({}))) as { code?: string; message?: string };
     throw new AuthError(data.code ?? "", data.message ?? "");
