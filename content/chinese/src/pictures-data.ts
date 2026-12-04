@@ -7985,6 +7985,22 @@ export const notDrawn: readonly string[] = [
   "刨根问底",
   "船舵",
   "方向舵",
+  "承重",
+  "封顶",
+  "抗震",
+  "拱形",
+  "穿梭",
+  "活字印刷",
+  "水车",
+  "地动仪",
+  "马力",
+  "燃烧室",
+  "油门",
+  "镀金",
+  "镀银",
+  "电镀",
+  "涂层",
+  "防锈",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
