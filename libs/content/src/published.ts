@@ -5,7 +5,7 @@
 import type { SubjectDef } from "./types.ts";
 
 /** IdKind is a kind of id that learner state names. */
-export type IdKind = "course" | "topic" | "passage" | "conversation";
+export type IdKind = "course" | "topic" | "passage" | "conversation" | "item";
 
 /** PublishedIds are the ids of a subject that learner state names, by kind, and each topic's knowledge points. */
 export interface PublishedIds {
@@ -13,9 +13,9 @@ export interface PublishedIds {
   readonly points: ReadonlyMap<string, ReadonlySet<string>>;
 }
 
-const KINDS: readonly IdKind[] = ["course", "topic", "passage", "conversation"];
+const KINDS: readonly IdKind[] = ["course", "topic", "passage", "conversation", "item"];
 
-/** subjectIds are the ids a subject defines that learner state names: courses, topics, knowledge points, passages and conversations. */
+/** subjectIds are the ids a subject defines that learner state names: courses, topics, knowledge points, passages, conversations and items. */
 export function subjectIds(subject: SubjectDef): PublishedIds {
   return {
     ids: new Map<IdKind, ReadonlySet<string>>([
@@ -23,6 +23,7 @@ export function subjectIds(subject: SubjectDef): PublishedIds {
       ["topic", new Set(subject.topics.map((t) => t.id))],
       ["passage", new Set((subject.reading ?? []).flatMap((u) => u.passages.map((p) => p.id)))],
       ["conversation", new Set((subject.conversations ?? []).map((c) => c.id))],
+      ["item", new Set((subject.items?.() ?? []).map((i) => i.id))],
     ]),
     points: new Map(subject.topics.map((t) => [t.id, new Set(t.knowledgePoints.map((k) => k.id))])),
   };

@@ -468,6 +468,69 @@ export interface LexiconEntry {
   readonly topic?: string;
 }
 
+/** ItemKind is what an item kept by heart is: a character, a word or idiom, or a text to recite (docs/by-heart.md §2). */
+export type ItemKind = "character" | "word" | "text";
+
+/** ITEM_KINDS lists the kinds of item. */
+export const ITEM_KINDS: readonly ItemKind[] = ["character", "word", "text"];
+
+/** Face is a side an item is asked from: to know it on meeting it, to bring it back from a cue, or to give it whole. */
+export type Face = "recognize" | "recall" | "produce";
+
+/** FACES lists the faces from easiest to hardest. */
+export const FACES: readonly Face[] = ["recognize", "recall", "produce"];
+
+/**
+ * ItemFaceDef is one face of an item: a knowledge point's generator held to the item, by the seeds at which it asks
+ * the item. A generator that walks through its bank by seed (Rng.cycle) asks the item at its places in the bank and,
+ * with `period` the bank's length, at those places plus every multiple of the period; without a period the seeds given
+ * are all there are. Without seeds every seed asks the item, as when the knowledge point has no other.
+ */
+export interface ItemFaceDef {
+  readonly face: Face;
+  /** topic teaches the face: the face is open once the topic is learned. */
+  readonly topic: string;
+  /** kp is the id of the knowledge point of that topic whose generator asks it. */
+  readonly kp: string;
+  /** seeds are seeds at which the generator asks the item. */
+  readonly seeds?: readonly number[];
+  /** period, added any number of times to a seed, gives another seed that asks the item. */
+  readonly period?: number;
+  /**
+   * questions is how many problems one asking of the face holds, 1 when absent: a text's lines are several. With
+   * `inOrder`, they are the seeds in their order, as the lines of a text from the first to the last.
+   */
+  readonly questions?: number;
+  readonly inOrder?: boolean;
+}
+
+/** ItemCard is what an item shows when looked at whole. */
+export interface ItemCard {
+  /** text is the item itself: the character, the word, or the title of the text. */
+  readonly text: string;
+  /** reading is how it is read, such as its pinyin or its phonetic spelling. */
+  readonly reading?: string;
+  /** gloss is its meaning in a line, or a text's author. */
+  readonly gloss?: Text;
+  /** details is the rest, as Markdown: words that use a character, sentences of a word, the lines of a text. */
+  readonly details?: Text;
+  /** picture is the path of its illustration, as a problem's. */
+  readonly picture?: string;
+  /** audio are recordings of it, as a problem's `listen`; say is text for the device's voice, in the language taught. */
+  readonly audio?: readonly string[];
+  readonly say?: string;
+}
+
+/** ItemDef is one thing kept by heart after its topics have taught it. */
+export interface ItemDef {
+  /** id is unique among the subject's items, in kebab case, and never changes once published. */
+  readonly id: string;
+  readonly kind: ItemKind;
+  readonly card: ItemCard;
+  /** faces are the ways it is asked, at most one of each. */
+  readonly faces: readonly ItemFaceDef[];
+}
+
 /** Verdict is a checker's judgment of a response. */
 export interface Verdict {
   readonly correct: boolean;
@@ -509,6 +572,8 @@ export interface SubjectDef {
   readonly words?: (body: string, known: readonly string[]) => readonly string[];
   /** conversations are the subject's spoken conversations. */
   readonly conversations?: readonly ConversationDef[];
+  /** items are the things the subject has kept by heart (docs/by-heart.md), listed when asked for, since they are many. */
+  readonly items?: () => readonly ItemDef[];
   /** strands are the kinds of topic the subject has; when given, every topic names one. */
   readonly strands?: readonly StrandDef[];
   /**

@@ -8,6 +8,7 @@ import { askChildRecordings, forChildren } from "./child.ts";
 import { chineseConversations } from "./conversations.ts";
 import { chineseCourses } from "./courses.ts";
 import { idiomLexicon } from "./idioms/index.ts";
+import { chineseItems } from "./items.ts";
 import { withOpenings } from "./opening.ts";
 import { withCovers, withTopicPictures } from "./pictures.ts";
 import { withNestedQuotes } from "./quotes.ts";
@@ -50,6 +51,7 @@ export const chinese: SubjectDef = {
   lexicon,
   reading: withCovers(coreShardReading),
   conversations: chineseConversations,
+  items: chineseItems,
   words: segmenter(lexicon.flatMap((e) => [e.word, ...(e.forms ?? [])])),
   strands: [
     { id: "pinyin", title: t("Pinyin", "拼音") },

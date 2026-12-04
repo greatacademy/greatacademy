@@ -13,13 +13,19 @@ import { gradeFivePassages, gradeFourPassages, gradeSixPassages, gradeThreePassa
 import { seniorRequiredPassages, seniorSelectivePassages } from "./senior.ts";
 import { seniorClassicalDrills } from "./senior-drills.ts";
 
+/** RecitedPassage is a recited passage's topic with the passage itself, as a recited poem's (GradePoem). */
+export interface RecitedPassage extends GradeTopic {
+  readonly poem: Poem;
+}
+
 /**
  * grade chains a grade's passages; pool holds the passages whose lines are offered against each one's, by default those
  * of its grade, and for primary school all of its few passages, since a grade may have only one.
  */
-function grade(n: number, passages: readonly Poem[], pool: readonly Poem[] = passages): readonly GradeTopic[] {
+function grade(n: number, passages: readonly Poem[], pool: readonly Poem[] = passages): readonly RecitedPassage[] {
   return passages.map((passage, i) => ({
     grade: n,
+    poem: passage,
     topic: poemTopic(
       passage,
       i === 0 ? [] : [passages[i - 1]!.id],
@@ -32,7 +38,7 @@ function grade(n: number, passages: readonly Poem[], pool: readonly Poem[] = pas
 const PRIMARY = [...gradeThreePassages, ...gradeFourPassages, ...gradeFivePassages, ...gradeSixPassages];
 
 /** classicalPassages are the recited classical passages of grades 3 to 9 and senior secondary school, in order. */
-export const classicalPassages: readonly GradeTopic[] = [
+export const classicalPassages: readonly RecitedPassage[] = [
   ...grade(3, gradeThreePassages, PRIMARY),
   ...grade(4, gradeFourPassages, PRIMARY),
   ...grade(5, gradeFivePassages, PRIMARY),

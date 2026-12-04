@@ -3,10 +3,10 @@ import { describe, expect, it } from "vitest";
 import { CompileError, compileSubject } from "./compile.ts";
 import { explanationParts, type Figure, figureIssue, plottedPoints } from "./figure.ts";
 import { readManifest, subjectListing, subjectManifest } from "./manifest.ts";
-import { MAX_TALK_SECONDS, sampleGenerators, viewOf } from "./problems.ts";
+import { generateProblem, itemProblems, MAX_TALK_SECONDS, sampleGenerators, viewOf } from "./problems.ts";
 import { topicSource } from "./source.ts";
 import { same, t } from "./text.ts";
-import type { CourseDef, Problem, SubjectDef, TopicDef, UnitDef } from "./types.ts";
+import type { CourseDef, ItemDef, Problem, SubjectDef, TopicDef, UnitDef } from "./types.ts";
 
 const problem = (n: number): Problem => ({
   prompt: same(`What is $${n}$?`),
@@ -710,5 +710,52 @@ describe("strands and themed units", () => {
     ["a unit's reading the course does not offer", withUnit({ reading: ["water"] }), "reading unit water is not offered"],
   ])("rejects %s", (_, def, message) => {
     expect(errors(def).join()).toContain(message);
+  });
+});
+
+describe("items kept by heart", () => {
+  // A topic whose one knowledge point walks through a bank of four by seed: slot i asks the number i.
+  const bank = topic("bank", {
+    knowledgePoints: [
+      { id: "kp", title: t("Step", "步骤"), explanation: t("Explain", "讲解"), generate: (rng) => problem(rng.cycle([0, 1, 2, 3])) },
+    ],
+  });
+  const item = (id: string, faces: ItemDef["faces"]): ItemDef => ({ id, kind: "word", card: { text: id }, faces });
+  const withItems = (items: ItemDef[]): SubjectDef => ({ ...subject([bank], [course(["bank"])]), items: () => items });
+
+  it("indexes the items by id and by the topics that teach them", () => {
+    const two = item("two", [{ face: "recall", topic: "bank", kp: "kp", seeds: [2], period: 4 }]);
+    const compiled = compileSubject(withItems([two]));
+    expect(compiled.items.get("two")).toBe(two);
+    expect(compiled.itemsOf.get("bank")).toEqual([two]);
+    expect(compileSubject(subject([bank], [course(["bank"])])).items.size).toBe(0);
+  });
+
+  it("asks an item at the seeds its slots and period give", () => {
+    const compiled = compileSubject(
+      withItems([
+        item("two", [{ face: "recall", topic: "bank", kp: "kp", seeds: [2], period: 4 }]),
+        item("all", [{ face: "produce", topic: "bank", kp: "kp", seeds: [0, 1, 2, 3], period: 4, questions: 4, inOrder: true }]),
+      ]),
+    );
+    for (let n = 0; n < 50; n++) {
+      const [ref] = itemProblems(compiled, { item: "two", face: "recall", n });
+      expect(generateProblem(compiled, ref!).canonical).toBe("2");
+    }
+    const asked = itemProblems(compiled, { item: "all", face: "produce", n: 3 }).map((ref) => generateProblem(compiled, ref).canonical);
+    expect(asked).toEqual(["0", "1", "2", "3"]);
+    expect(() => itemProblems(compiled, { item: "two", face: "produce", n: 0 })).toThrow("no face");
+  });
+
+  it("rejects a face that names no knowledge point, a repeated id and slots beyond the period", () => {
+    const face = { face: "recall", topic: "bank", kp: "kp" } as const;
+    expect(errors(withItems([item("a", [{ ...face, kp: "none" }])]))).toEqual(["item a › recall: topic bank has no knowledge point none"]);
+    expect(errors(withItems([item("a", [{ ...face, topic: "none" }])]))).toEqual(["item a › recall: topic none does not exist"]);
+    expect(errors(withItems([item("a", [face]), item("a", [face])]))).toEqual(["item a: duplicate item id"]);
+    expect(errors(withItems([item("a", [{ ...face, seeds: [4], period: 4 }])]))).toEqual([
+      "item a › recall: every seed must lie below the period",
+    ]);
+    expect(errors(withItems([item("a", [])]))).toEqual(["item a: an item needs at least one face"]);
+    expect(errors(withItems([item("a", [face, face])]))).toEqual(["item a › recall: an item has at most one of each face"]);
   });
 });

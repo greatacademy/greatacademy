@@ -9,6 +9,8 @@ import { isText, locales } from "./text.ts";
 import {
   DIFFICULTIES,
   type Difficulty,
+  type Face,
+  type ItemFaceDef,
   type KnowledgePointDef,
   type PlotGrid,
   type Problem,
@@ -88,6 +90,40 @@ function answerShown(p: ProblemPart, locale: Locale): string {
 export function generateAt(kp: KnowledgePointDef, seed: number, difficulty: Difficulty | undefined): Problem {
   if (!kp.tiered || !difficulty) return kp.generate(createRng(seed));
   return { ...kp.generate(createRng(seed), difficulty), difficulty };
+}
+
+/** ItemRef identifies one asking of an item: its face and a number that picks among the problems that ask it. */
+export interface ItemRef {
+  readonly item: string;
+  readonly face: Face;
+  /** n is any non-negative integer; consecutive n walk through the item's slots, then through its bank again. */
+  readonly n: number;
+}
+
+/**
+ * itemSeed is the n-th seed at which a face's knowledge point asks the item: its seeds in turn, then again with the
+ * period added, so that a generator walking through its bank by seed (Rng.cycle) lands on the item each time. Without
+ * seeds every seed asks it.
+ */
+export function itemSeed(face: ItemFaceDef, n: number): number {
+  if (face.seeds === undefined) return n;
+  return face.seeds[n % face.seeds.length]! + (face.period ?? 0) * Math.floor(n / face.seeds.length);
+}
+
+/** itemProblems are the problems one asking of an item's face holds: one, or the face's questions, in order of its seeds when it says so. */
+export function itemProblems(subject: CompiledSubject, ref: ItemRef): ProblemRef[] {
+  const item = subject.items.get(ref.item);
+  const face = item?.faces.find((f) => f.face === ref.face);
+  if (!item || !face) throw new Error(`item ${ref.item} has no face ${ref.face}`);
+  const kp = subject.topics.get(face.topic)?.knowledgePoints.findIndex((k) => k.id === face.kp) ?? -1;
+  if (kp < 0) throw new Error(`item ${ref.item}: no knowledge point ${face.kp}`);
+  const count = face.questions ?? 1;
+  const seeds = face.seeds?.length ?? 1;
+  return Array.from({ length: count }, (_, q) => {
+    // In order, question q is seed q of round n; otherwise the questions are consecutive askings from n on.
+    const n = face.inOrder ? q + seeds * ref.n : ref.n + q;
+    return { topic: face.topic, kp, seed: itemSeed(face, n) };
+  });
 }
 
 /** generateProblem generates the problem of ref. */

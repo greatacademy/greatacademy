@@ -3,7 +3,17 @@ import { figureIssue, placementIssue } from "./figure.ts";
 import { bodyWords, lexiconIndex } from "./passages.ts";
 import type { Text } from "./text.ts";
 import { isText, locales, sayIssue } from "./text.ts";
-import type { CourseDef, CriterionSpec, KnowledgePointDef, SequenceDef, SubjectDef, TopicDef } from "./types.ts";
+import {
+  type CourseDef,
+  type CriterionSpec,
+  FACES,
+  ITEM_KINDS,
+  type ItemDef,
+  type KnowledgePointDef,
+  type SequenceDef,
+  type SubjectDef,
+  type TopicDef,
+} from "./types.ts";
 
 /** Issue is a problem the compiler found in a subject's content. */
 export interface Issue {
@@ -93,6 +103,9 @@ export interface CompiledSubject {
   readonly courses: ReadonlyMap<string, CompiledCourse>;
   readonly checkers: CheckerRegistry;
   readonly warnings: readonly Issue[];
+  /** items are the subject's items by id, in the order declared; itemsOf lists each topic's, those a face of which it teaches. */
+  readonly items: ReadonlyMap<string, ItemDef>;
+  readonly itemsOf: ReadonlyMap<string, readonly ItemDef[]>;
 }
 
 /** CompileError reports every error the compiler found. */
@@ -532,6 +545,42 @@ export function compileSubject(def: SubjectDef): CompiledSubject {
     });
   }
 
+  // Items kept by heart: each face names a knowledge point, and its seeds lie within its period.
+  const items = new Map<string, ItemDef>();
+  const itemsOf = new Map<string, ItemDef[]>();
+  for (const item of def.items?.() ?? []) {
+    const path = `item ${item.id}`;
+    if (!idPattern.test(item.id)) error(path, "id must be kebab case");
+    if (items.has(item.id)) error(path, "duplicate item id");
+    items.set(item.id, item);
+    if (!ITEM_KINDS.includes(item.kind)) error(path, `unknown kind ${item.kind}`);
+    if (item.card.text.trim() === "") error(path, "an item needs its text");
+    if (item.card.gloss !== undefined) text(`${path} › gloss`, item.card.gloss);
+    if (item.card.details !== undefined) text(`${path} › details`, item.card.details);
+    if (item.faces.length === 0) error(path, "an item needs at least one face");
+    const seen = new Set<string>();
+    for (const f of item.faces) {
+      const fPath = `${path} › ${f.face}`;
+      if (!FACES.includes(f.face)) error(fPath, "unknown face");
+      if (seen.has(f.face)) error(fPath, "an item has at most one of each face");
+      seen.add(f.face);
+      const topic = topics.get(f.topic);
+      if (!topic) error(fPath, `topic ${f.topic} does not exist`);
+      else if (!topic.knowledgePoints.some((k) => k.id === f.kp)) error(fPath, `topic ${f.topic} has no knowledge point ${f.kp}`);
+      if (f.period !== undefined && f.seeds === undefined) error(fPath, "a period needs seeds");
+      if (f.period !== undefined && !(Number.isInteger(f.period) && f.period > 0)) error(fPath, "period must be a positive integer");
+      if (f.seeds !== undefined) {
+        if (f.seeds.length === 0) error(fPath, "seeds must not be empty");
+        if (f.seeds.some((s) => !Number.isInteger(s) || s < 0)) error(fPath, "every seed must be a non-negative integer");
+        if (f.period !== undefined && f.seeds.some((s) => s >= f.period!)) error(fPath, "every seed must lie below the period");
+      }
+      if (f.questions !== undefined && !(Number.isInteger(f.questions) && f.questions > 0))
+        error(fPath, "questions must be a positive integer");
+      if (f.inOrder && (f.seeds === undefined || (f.questions ?? 1) > f.seeds.length)) error(fPath, "questions in order need a seed each");
+      if (topic && !itemsOf.get(f.topic)?.includes(item)) itemsOf.set(f.topic, [...(itemsOf.get(f.topic) ?? []), item]);
+    }
+  }
+
   if (issues.some((i) => i.severity === "error")) throw new CompileError(issues);
 
   const dependents = new Map<string, string[]>(order.order.map((id) => [id, []]));
@@ -564,6 +613,8 @@ export function compileSubject(def: SubjectDef): CompiledSubject {
     courses,
     checkers: checkers!,
     warnings: issues.filter((i) => i.severity === "warning"),
+    items,
+    itemsOf,
   };
 }
 
