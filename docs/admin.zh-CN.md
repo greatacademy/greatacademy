@@ -21,6 +21,7 @@
 - **每个 `AdminService` 调用都在服务端检查角色。** 页面只是隐藏服务端本来就会拒绝的内容。已登录的非管理员看到的是未找到页面，所以后台透露的信息不超过这份文档。
 - **未成年人不能成为管理员。** 只有成年人年龄段的账号才符合条件。
 - **管理命令行** 经浏览器确认后以管理员身份登录，只能访问 `AdminService`（第 8 节）。
+- **前面有 Cloudflare Access。** 在边缘，网站和 API 主机（`api.greatacademy.dev`）上的 `/admin` 和 `AdminService` 只放行两种请求：用 Cloudflare 发送的一次性验证码证明自己是管理员邮箱的人（有效 24 小时），或带着命令行服务令牌的请求。之后服务端照样检查角色。菜单以整页加载打开 `/admin`，让边缘看到这次访问并设置 cookie，后台的调用随后带上它。添加管理员时，也要把其邮箱加进 Access 策略。
 
 ## 3. 页面
 
@@ -124,6 +125,7 @@
 
 - **登录** 采用设备授权流程（RFC 8628，better-auth 的 `deviceAuthorization` 插件）。`ga-admin login` 取得一个验证码，并在网站上打开 `/device?user_code=…`；已登录的管理员在那里批准或拒绝。只有管理员能查询、批准或拒绝验证码，插件只接受客户端 `ga-admin-cli`。每个验证码 10 分钟内有效，命令行每 5 秒查询一次。
 - **令牌** 是服务端在 `set-auth-token` 响应头中返回的签名令牌；不带签名的会话令牌会被拒绝。它保存在 `XDG_CONFIG_HOME` 或 `~/.config` 下的 `greatacademy/admin.json`，只有所有者可读。`ga-admin logout` 登出。
+- **Access 服务令牌** 让命令行通过 Cloudflare Access：每次调用都带上 `CF-Access-Client-Id` 和 `CF-Access-Client-Secret`，两个环境变量 `GA_ACCESS_CLIENT_ID` 和 `GA_ACCESS_CLIENT_SECRET` 都设置时取自它们，否则取自凭据旁的 `greatacademy/access.json`，按 API 地址存放，只有所有者可读。令牌在 Cloudflare Zero Trust 中创建，有效一年，从不提交；本地 API 服务器不需要它。
 - **会话** 标明了客户端，从登录起 30 天有效，无论使用多频繁都不延长，并且只能访问 `AdminService`：其他服务一律返回 401。每次调用仍然检查管理员角色，所以移除一位管理员也就结束了他的命令行访问。
 - **留痕。** 批准验证码（`cli.approve`）、每次登录（`cli.login`）和在后台登出（`cli.revoke`）都记入修改日志，“命令行会话”页面列出仍有效的会话。
 

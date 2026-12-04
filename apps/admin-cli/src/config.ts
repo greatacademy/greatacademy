@@ -59,3 +59,35 @@ export function setCredential(path: string, api: string, credential: Credential 
   else delete file[key];
   writeCredentials(path, file);
 }
+
+/**
+ * AccessToken is a Cloudflare Access service token, which the edge asks of every call of the admin service before it
+ * reaches the API server (docs/admin.md §8). Its secret is never printed.
+ */
+export interface AccessToken {
+  readonly client_id: string;
+  readonly client_secret: string;
+}
+
+/** accessPath is the file of Access service tokens, keyed by API URL: greatacademy/access.json beside the credentials. */
+export function accessPath(env: Readonly<Record<string, string | undefined>>, home: string): string {
+  return join(dirname(configPath(env, home)), "access.json");
+}
+
+/**
+ * accessToken is the Access service token of an API URL: GA_ACCESS_CLIENT_ID and GA_ACCESS_CLIENT_SECRET when both are
+ * set, else the one stored in the file; none when neither has one, as for a local API server.
+ */
+export function accessToken(env: Readonly<Record<string, string | undefined>>, path: string, api: string): AccessToken | undefined {
+  if (env.GA_ACCESS_CLIENT_ID && env.GA_ACCESS_CLIENT_SECRET)
+    return { client_id: env.GA_ACCESS_CLIENT_ID, client_secret: env.GA_ACCESS_CLIENT_SECRET };
+  if (!existsSync(path)) return undefined;
+  try {
+    const entry: unknown = (JSON.parse(readFileSync(path, "utf8")) as Record<string, unknown>)[normalizeApi(api)];
+    if (!entry || typeof entry !== "object") return undefined;
+    const { client_id, client_secret } = entry as Record<string, unknown>;
+    return typeof client_id === "string" && typeof client_secret === "string" ? { client_id, client_secret } : undefined;
+  } catch {
+    return undefined;
+  }
+}

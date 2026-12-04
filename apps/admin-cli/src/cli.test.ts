@@ -153,6 +153,18 @@ describe("signed-in commands", () => {
     expect(JSON.parse(f.out[0]!)).toEqual({ user_id: "u1", email: "boss@example.com", api: API, expires_at: "2026-12-30T00:00:00.000Z" });
   });
 
+  it("sends the Access service token from the environment when there is one", async () => {
+    signIn();
+    const access = { ...env, GA_ACCESS_CLIENT_ID: "id.access", GA_ACCESS_CLIENT_SECRET: "secret" };
+    const f = fakeIo({ [`${RPC}/WhoAmI`]: () => json({ userId: "u1", email: "boss@example.com" }) }, { env: access });
+    expect(await run(["whoami"], f.io)).toBe(EXIT.ok);
+    expect(f.calls[0]!.headers.get("cf-access-client-id")).toBe("id.access");
+    expect(f.calls[0]!.headers.get("cf-access-client-secret")).toBe("secret");
+    const plain = fakeIo({ [`${RPC}/WhoAmI`]: () => json({ userId: "u1", email: "boss@example.com" }) }, { env });
+    expect(await run(["whoami"], plain.io)).toBe(EXIT.ok);
+    expect(plain.calls[0]!.headers.has("cf-access-client-id")).toBe(false);
+  });
+
   it("reports list sends the filters and prints JSONL with the next cursor", async () => {
     signIn();
     const f = fakeIo(

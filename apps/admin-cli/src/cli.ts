@@ -16,7 +16,16 @@ import {
 
 import { type Parsed, parseCommandLine, parseInteger, parseSince } from "./args.ts";
 import { type LoginIo, pollForToken, requestDeviceCode, SESSION_LIFE, signOut } from "./auth.ts";
-import { type Credential, configPath, getCredential, resolveApi, setCredential } from "./config.ts";
+import {
+  type AccessToken,
+  accessPath,
+  accessToken,
+  type Credential,
+  configPath,
+  getCredential,
+  resolveApi,
+  setCredential,
+} from "./config.ts";
 import { authError, CliError, EXIT, type ExitCode, toCliError, usageError } from "./errors.ts";
 import { type Printed, plain, render, renderError } from "./output.ts";
 import { findRepoRoot, findSources, idOfTarget } from "./source.ts";
@@ -42,16 +51,25 @@ interface Context {
   readonly io: Io;
   readonly api: string;
   readonly config: string;
+  /** access is the Access service token sent with calls of the admin service, if any. */
+  readonly access: AccessToken | undefined;
   /** admin returns a client signed in with the stored token, failing when there is none or it has expired. */
   readonly admin: () => Admin;
   /** emit prints one JSON line at once, ahead of the result. */
   readonly emit: (value: unknown) => void;
 }
 
-/** adminClient makes a client of the admin service at an API URL sending a bearer token. */
-export function adminClient(fetch: typeof globalThis.fetch, api: string, token: string): Admin {
+/**
+ * adminClient makes a client of the admin service at an API URL sending a bearer token and, where the edge asks for one,
+ * a Cloudflare Access service token.
+ */
+export function adminClient(fetch: typeof globalThis.fetch, api: string, token: string, access?: AccessToken): Admin {
   const bearer: Interceptor = (next) => (req) => {
     req.header.set("authorization", `Bearer ${token}`);
+    if (access) {
+      req.header.set("cf-access-client-id", access.client_id);
+      req.header.set("cf-access-client-secret", access.client_secret);
+    }
     return next(req);
   };
   return createClient(AdminService, createConnectTransport({ baseUrl: `${api}/api/rpc`, fetch, interceptors: [bearer] }));
@@ -145,7 +163,7 @@ const HANDLERS: Record<string, Handler> = {
     const token = await pollForToken(io, api, code);
     const expires_at = isoIn(io, SESSION_LIFE);
     setCredential(ctx.config, api, { token, email: "", expires_at });
-    const me = await call(adminClient(io.fetch, api, token).whoAmI({}), true);
+    const me = await call(adminClient(io.fetch, api, token, ctx.access).whoAmI({}), true);
     setCredential(ctx.config, api, { token, email: me.email, expires_at });
     return object({ ok: true, email: me.email, expires_at });
   },
@@ -321,12 +339,14 @@ export async function run(argv: readonly string[], io: Io): Promise<ExitCode> {
     }
     const api = resolveApi(parsed.api, io.env);
     const config = configPath(io.env, io.home);
+    const access = accessToken(io.env, accessPath(io.env, io.home), api);
     const ctx: Context = {
       parsed,
       io,
       api,
       config,
-      admin: () => adminClient(io.fetch, api, storedCredential(io, config, api).token),
+      access,
+      admin: () => adminClient(io.fetch, api, storedCredential(io, config, api).token, access),
       emit: (value) => io.stdout(JSON.stringify(value)),
     };
     const handler = HANDLERS[parsed.command];

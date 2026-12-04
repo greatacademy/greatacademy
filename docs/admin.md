@@ -21,6 +21,7 @@ A platform administrator is a row in `platform_admin`. It is separate from guard
 - **Every `AdminService` call checks the role on the server.** The pages only hide what the server would refuse. A signed-in non-administrator sees a not-found page, so the console's existence reveals nothing more than this document does.
 - **Minors cannot be administrators.** Only an account in the adult band qualifies.
 - **The admin command line** signs in as an administrator through the browser and reaches `AdminService` only (§8).
+- **Cloudflare Access stands in front.** At the edge, `/admin` and `AdminService` on both the site and the API host (`api.greatacademy.dev`) let through only a person who proves the administrators' email address with a one-time code Cloudflare sends, for 24 hours, or a request carrying the command line's service token. The role is still checked on the server behind it. The menu opens `/admin` as a full page load, so the edge sees it and sets its cookie, which the console's calls then carry. Adding an administrator also means adding their email address to the Access policy.
 
 ## 3. Pages
 
@@ -124,6 +125,7 @@ The console's Reports page handles one report at a time. Fixing many is a job fo
 
 - **Signing in** follows the device authorization grant (RFC 8628, better-auth's `deviceAuthorization` plugin). `ga-admin login` gets a code and opens `/device?user_code=…` on the site; an administrator signed in there approves or denies it. Only an administrator may look up, approve or deny a code, and the plugin accepts only the client `ga-admin-cli`. Each code lasts 10 minutes and the command line polls every 5 seconds.
 - **The token** is the signed one the server returns in the `set-auth-token` header; the bare session token is refused. It is stored in `greatacademy/admin.json` under `XDG_CONFIG_HOME` or `~/.config`, readable by its owner only. `ga-admin logout` signs it out.
+- **The Access service token** gets the command line past Cloudflare Access: it sends `CF-Access-Client-Id` and `CF-Access-Client-Secret` with every call, taken from `GA_ACCESS_CLIENT_ID` and `GA_ACCESS_CLIENT_SECRET` when both are set, else from `greatacademy/access.json` beside the credentials, keyed by API URL and readable by its owner only. The token is made in Cloudflare Zero Trust, lasts a year, and is never committed; a local API server needs none.
 - **The session** is marked with its client, lasts 30 days from the sign-in however often it is used, and reaches `AdminService` alone: any other service answers 401. Every call still checks the administrator role, so removing an administrator ends their command line's access too.
 - **Watching.** Approving a code (`cli.approve`), each sign-in (`cli.login`) and each sign-out from the console (`cli.revoke`) are in the change log, and the Command-line sessions page lists the sessions alive.
 

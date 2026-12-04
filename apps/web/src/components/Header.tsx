@@ -392,7 +392,9 @@ function AccountMenu({ children, up }: { children: ReactNode; up?: boolean }) {
               {m.settings}
             </Menu.Item>
             {access?.admin && (
-              <Menu.Item className={menuItem} onClick={() => navigate({ to: "/admin" })}>
+              // A full load, not a client-side step: Cloudflare Access guards /admin at the edge and sets its cookie there,
+              // which the admin pages' calls then carry (docs/admin.md §2).
+              <Menu.Item className={menuItem} onClick={() => window.location.assign("/admin")}>
                 {m.navAdmin}
               </Menu.Item>
             )}

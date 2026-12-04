@@ -1,9 +1,9 @@
-import { mkdtempSync, readFileSync, rmSync, statSync } from "node:fs";
+import { mkdtempSync, readFileSync, rmSync, statSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 
-import { configPath, DEFAULT_API, getCredential, readCredentials, resolveApi, setCredential } from "./config.ts";
+import { accessPath, accessToken, configPath, DEFAULT_API, getCredential, readCredentials, resolveApi, setCredential } from "./config.ts";
 
 let dir: string;
 beforeEach(() => {
@@ -43,5 +43,29 @@ describe("credentials", () => {
 
   it("are empty when the file is missing or broken", () => {
     expect(readCredentials(join(dir, "missing.json"))).toEqual({});
+  });
+});
+
+describe("accessToken", () => {
+  const api = "https://greatacademy.dev";
+  const stored = { client_id: "file.access", client_secret: "file-secret" };
+
+  it("takes the environment first, then the file, and none without either", () => {
+    const path = accessPath({ XDG_CONFIG_HOME: dir }, "/home");
+    expect(path).toBe(join(dir, "greatacademy", "access.json"));
+    expect(accessToken({}, path, api)).toBeUndefined();
+    writeFileSync(join(dir, "access.json"), JSON.stringify({ [api]: stored }));
+    const file = join(dir, "access.json");
+    expect(accessToken({}, file, `${api}/`)).toEqual(stored);
+    expect(accessToken({}, file, "http://localhost:4701")).toBeUndefined();
+    const env = { GA_ACCESS_CLIENT_ID: "env.access", GA_ACCESS_CLIENT_SECRET: "env-secret" };
+    expect(accessToken(env, file, api)).toEqual({ client_id: "env.access", client_secret: "env-secret" });
+    expect(accessToken({ GA_ACCESS_CLIENT_ID: "env.access" }, file, api)).toEqual(stored);
+  });
+
+  it("is none when the file is broken", () => {
+    const file = join(dir, "access.json");
+    writeFileSync(file, "{");
+    expect(accessToken({}, file, api)).toBeUndefined();
   });
 });
