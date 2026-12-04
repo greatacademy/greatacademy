@@ -10228,6 +10228,16 @@ export const notDrawn: readonly string[] = [
   "应急避难所",
   "社区中心",
   "蜡",
+  "绵",
+  "酿",
+  "牡",
+  "蜡像",
+  "石蜡",
+  "蜂蜡",
+  "蜡黄",
+  "烛光",
+  "染料",
+  "浸透",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
