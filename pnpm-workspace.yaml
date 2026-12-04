@@ -19,3 +19,12 @@ minimumReleaseAgeExclude:
   - cf@1.0.0-beta.25
   - miniflare@5.20261023.2-beta
 savePrefix: ''
+# rate-limiter-flexible's Drizzle stores import drizzle-orm without declaring it, under a name built at run time that
+# bundlers cannot see: the extension declares it, and the patch imports it by its literal name, so the API server's
+# bundle includes it.
+packageExtensions:
+  rate-limiter-flexible@11.6.2:
+    peerDependencies:
+      drizzle-orm: '*'
+patchedDependencies:
+  rate-limiter-flexible@11.6.2: patches/rate-limiter-flexible@11.6.2.patch

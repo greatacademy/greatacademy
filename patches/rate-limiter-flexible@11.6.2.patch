@@ -1,0 +1,63 @@
+diff --git a/lib/RateLimiterDrizzle.js b/lib/RateLimiterDrizzle.js
+index aacc601c71bf66261f0bd7aea69457297384efb2..ac8e8ddf691a2bbdd1527a7648128f7b4e7fd344 100644
+--- a/lib/RateLimiterDrizzle.js
++++ b/lib/RateLimiterDrizzle.js
+@@ -14,10 +14,14 @@ async function loadDrizzleOperators() {
+ 
+   const requiredOperators = ['and', 'or', 'gt', 'lt', 'eq', 'isNull', 'sql'];
+ 
+-  // Use dynamic import to prevent static analysis tools from detecting the import
+-  function getPackageName() {
+-    return ['drizzle', 'orm'].join('-');
++  // Literal specifiers, so that bundlers find drizzle-orm, a peer dependency.
++  let mainModule;
++  try {
++    mainModule = await import('drizzle-orm');
++  } catch (error) {
++    throw new RateLimiterDrizzleError(error.message || 'Failed to import drizzle-orm package.');
+   }
++  const sqlModule = await import('drizzle-orm/sql').catch(() => null);
+ 
+   const collectModuleLayers = (mod) => {
+     const layers = [];
+@@ -33,22 +37,6 @@ async function loadDrizzleOperators() {
+     return layers;
+   };
+ 
+-  const importModule = async (specifier, { optional = false } = {}) => {
+-    try {
+-      return await import(/* @vite-ignore */ specifier);
+-    } catch (error) {
+-      if (optional) {
+-        return null;
+-      }
+-      throw new RateLimiterDrizzleError(
+-        error.message || 'Failed to import drizzle-orm package.'
+-      );
+-    }
+-  };
+-
+-  const mainModule = await importModule(`${getPackageName()}`);
+-  const sqlModule = await importModule(`${getPackageName()}/sql`, { optional: true });
+-
+   const mainCandidates = collectModuleLayers(mainModule);
+   const sqlCandidates = sqlModule ? collectModuleLayers(sqlModule) : [];
+   const resolvedOperators = {};
+diff --git a/lib/RateLimiterDrizzleNonAtomic.js b/lib/RateLimiterDrizzleNonAtomic.js
+index 06131a3783b28699fad44b30bbc191e908f34117..65534ca0352e99f2bc9dac2baec4886b4bd0dd49 100644
+--- a/lib/RateLimiterDrizzleNonAtomic.js
++++ b/lib/RateLimiterDrizzleNonAtomic.js
+@@ -13,11 +13,8 @@ async function getDrizzleOperators() {
+   if (drizzleOperators) return drizzleOperators;
+ 
+   try {
+-    // Use dynamic import to prevent static analysis tools from detecting the import
+-    function getPackageName() {
+-      return ['drizzle', 'orm'].join('-');
+-    }
+-    const drizzleOrm = await import(`${getPackageName()}`);
++    // A literal specifier, so that bundlers find drizzle-orm, a peer dependency.
++    const drizzleOrm = await import('drizzle-orm');
+     const { and, or, gt, lt, eq, isNull, sql } = drizzleOrm.default || drizzleOrm;
+     drizzleOperators = { and, or, gt, lt, eq, isNull, sql };
+     return drizzleOperators;

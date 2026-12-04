@@ -46,6 +46,7 @@ import { CLI_SESSION_LIFE, childAccounts, createAuth } from "./auth.ts";
 import type { Config } from "./config.ts";
 import { emailSender, type SendEmail } from "./email.ts";
 import { r2Forms } from "./forms.ts";
+import { rpcLimit, rpcLimitKey } from "./limits.ts";
 import { readWebhook, stripePayments, WebhookError } from "./stripe.ts";
 import { alarmEmail, billingEmail, privacyEmail, requestLocale } from "./templates.ts";
 import { logUnexpected } from "./unexpected.ts";
@@ -155,6 +156,7 @@ export function createApi(services: Services): Api {
   };
   const auth = createAuth(db, config.authSecret, config.siteUrl, services.mail, endPlans, config.otherOrigins, config.turnstileSecret);
   const accounts = childAccounts(auth, db);
+  const limit = rpcLimit(db);
 
   return async (request) => {
     const { pathname } = new URL(request.url);
@@ -172,6 +174,10 @@ export function createApi(services: Services): Api {
       const expired = new Date(session.session.createdAt).getTime() + CLI_SESSION_LIFE < Date.now();
       if (expired || !pathname.startsWith(`${RPC_PREFIX}/${AdminService.typeName}/`)) return unauthenticated(expired);
     }
+    // Each learner, or each address before signing in, has RPC_REQUESTS a minute, counted across the pods.
+    const limitKey = rpcLimitKey(session?.user.id, request.headers);
+    const refusal = limitKey && (await limit(limitKey));
+    if (refusal) return refusal;
     // The language a person uses is the one their scheduled email is written in.
     const locale = requestLocale(request.headers);
     if (session && locale && session.user.locale !== locale) await setUserLocale(db, session.user.id, locale);

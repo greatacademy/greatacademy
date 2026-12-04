@@ -1,4 +1,4 @@
-import { boolean, integer, pgTable, text, timestamp } from "drizzle-orm/pg-core";
+import { bigint, boolean, integer, pgTable, text, timestamp } from "drizzle-orm/pg-core";
 
 // The tables of better-auth's core schema. Property names are the field names
 // better-auth expects; column names are snake case.
@@ -92,4 +92,25 @@ export const deviceCode = pgTable("device_code", {
   scope: text("scope"),
   createdAt: createdAt(),
   updatedAt: updatedAt(),
+});
+
+/**
+ * rateLimit is better-auth's count of requests to the account service by address and path, kept in the database so
+ * that every pod of the API server counts the same requests; lastRequest is in milliseconds since the epoch.
+ */
+export const rateLimit = pgTable("rate_limit", {
+  id: text("id").primaryKey(),
+  key: text("key").notNull().unique(),
+  count: integer("count").notNull(),
+  lastRequest: bigint("last_request", { mode: "number" }).notNull(),
+});
+
+/**
+ * requestLimit is rate-limiter-flexible's count of the requests to the Connect services of one learner, or of one address
+ * before signing in: points requests in the window that ends at expire (apps/server's limits.ts).
+ */
+export const requestLimit = pgTable("request_limit", {
+  key: text("key").primaryKey(),
+  points: integer("points").notNull(),
+  expire: timestamp("expire", { withTimezone: true }),
 });

@@ -175,6 +175,7 @@ API 服务器（`apps/server`）用 `src/handler.ts` 应答 `/api` 和 `/voice/v
   - `mise run k8s:push` 打包服务器，构建并推送两个镜像，再把 `deploy/k8s` 固定到它们的 digest；`mise run k8s:check` 校验清单，不接触集群。[deploy/k8s](../deploy/k8s/README.zh-CN.md) 说明集群、Secret 和每一步。
   - 监护人的签字表格存放在 R2 存储桶 `ga-guardian-forms` 中，服务器通过 R2 的 S3 API（aws4fetch）、用只限于该存储桶的账户令牌访问。邮件经 Cloudflare Email Service 的 REST API 或 Resend 发送。
   - **Cloudflare 边缘**，区域 `greatacademy.dev`，免费方案：一条限流规则在某个地址 10 秒内向登录、注册或重置密码发出超过 8 个请求时，封锁它 10 秒，在 better-auth 自己的限制之前生效；为训练 AI 模型收集文本的爬虫被拦截；Smart Tiered Cache 从离源站最近的数据中心取静态文件；根域名的 DMARC 报告发给 Cloudflare。Cloudflare Turnstile 保护登录、注册和重置密码：账号服务在这四个路径上要求 `x-captcha-response` 中的令牌（`apps/server/src/auth.ts` 的 `TURNSTILE_ENDPOINTS`，配合 `TURNSTILE_SECRET_KEY`），并连同学习者的地址交给 Cloudflare 核验；网页在表单中显示验证组件，应用在网站源上的 web view 中显示它（`apps/nsh/screens/Turnstile.tsx`），脚本无法绕过。只有正式网站要求验证：开发服务器没有密钥，客户端只在连接 `greatacademy.dev` 时显示验证组件。Cloudflare Access 保护 `greatacademy.dev/admin` 和两个主机上的 `AdminService`（`greatacademy.dev/api/rpc/ga.admin.v1.AdminService` 以及 `api.greatacademy.dev` 上的同一路径），其他人在服务器检查角色之前就被边缘拒绝（[管理后台](admin.zh-CN.md) 第 2 节）。
+  - **API 服务器中的限流**，计数存在 PostgreSQL 中，让每个 Pod 数的是同一批请求。正式环境中，账号服务按地址和路径使用 better-auth 的限制，计数在它的表 `rate_limit` 中（`apps/server/src/auth.ts` 的 `AUTH_RATE_LIMIT`）：登录、注册以及修改密码或邮箱 10 秒内 3 次，发送邮件每分钟 3 次，其他路径 10 秒内 100 次；读取会话不计数。Connect 服务允许每个已登录的学习者、或登录前的每个地址每分钟 300 个请求，由 rate-limiter-flexible 的 `RateLimiterDrizzle` 在表 `request_limit` 中计数，超出时返回 429 `resource_exhausted` 和 `Retry-After`（`apps/server/src/limits.ts`）；没有地址的请求只会到达 Cloudflare 之外的服务器（如开发环境），不计数。这个库导入 drizzle-orm 却没有声明它，而且模块名在运行时才拼出来，打包时看不到：`pnpm-workspace.yaml` 把它声明为 peer 依赖（`packageExtensions`），`patches/rate-limiter-flexible@11.6.2.patch` 改为按字面名导入，于是 rolldown 会把它打包进去。文本评判和口语时长仍各有按学习者计的配额（[管理后台](admin.zh-CN.md) 第 5 节）。
 - **区域。** 无论学习者在哪个市场，数据都留在美国西部：
   - PostgreSQL、API 服务器和语音服务运行在 Hetzner Cloud 位于俄勒冈州 Hillsboro 的机房（`hil`）的同一个 Kubernetes 集群上，备份也留在美国。
   - PostgreSQL 是 `cnpg-system` 中共享的 CloudNativePG 集群 `pg-cluster` 里的数据库 `greatacademy`。API 服务器在集群内部用 postgres.js 直接连接它，因此数据库没有公网端口。每个 API pod 维持一个最多 10 个连接、由其请求共用的连接池，每个任务最多 2 个，因为集群由其他项目共用。
@@ -220,6 +221,7 @@ API 服务器（`apps/server`）用 `src/handler.ts` 应答 `/api` 和 `/voice/v
 | `consent`、`guardian_verification` | 按学习者和范围只追加的同意记录；谁证明了自己是监护人，表格的键只在等待决定时保留 |
 | `content_report` | 学习者对内容某一步的报告：这一步的地址、问题种类、说明、当时显示的内容、构建版本，以及处理结果；账号删除后保留，但不再关联学习者 |
 | `device_code` | 等待批准的管理命令行登录验证码（better-auth）；由它创建的会话用 `session.client` 标明 |
+| `rate_limit`、`request_limit` | 请求计数，让 API 服务器的每个 Pod 数的是同一批请求：`rate_limit` 属于 better-auth，按地址和路径计数；`request_limit` 属于 rate-limiter-flexible，按学习者或地址为 Connect 服务计数（第 6 节） |
 | `platform_admin`、`market_launch`、`admin_log` | 后台角色、各市场的开关及签字人、只追加的修改日志 |
 | `judgment` | 每篇交给模型的文本：按键（`id@version`）列出的标准、状态、带引用的判定结果、分数、模型、提示词版本、token、成本、尝试次数和最近一次失败的原因，从不保存供应商的报错内容 |
 | `ai_provider`、`ai_route`、`calibration`、`vendor_check`、`notice` | 带加密密钥和预算的 AI 供应商、按用途和对象的路由、通过的校准、供应商登记表和通知版本 |

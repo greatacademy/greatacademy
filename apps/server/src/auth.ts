@@ -29,6 +29,13 @@ const DEVICE_REVIEW = new Set(["/device", "/device/approve", "/device/deny"]);
  */
 export const TURNSTILE_ENDPOINTS = ["/sign-in/email", "/sign-in/username", "/sign-up/email", "/request-password-reset"];
 
+/**
+ * AUTH_RATE_LIMIT is better-auth's rate limit, on in production: each address and path has its limits (sign-in and
+ * sign-up 3 in 10 seconds, emails 3 a minute, the rest 100 in 10 seconds), counted in the database's rate_limit table so
+ * that every pod counts the same requests. Reading the session, which pages do all the time, is not counted.
+ */
+export const AUTH_RATE_LIMIT = { storage: "database", customRules: { "/get-session": false } } as const;
+
 /** emailLocale is the language of an email a person asked for: that of their request, else the one they last used, else English. */
 const emailLocale = (request: Request | undefined, stored: unknown): Locale =>
   requestLocale(request?.headers) ?? (stored === "zh-CN" || stored === "en" ? stored : "en");
@@ -46,6 +53,8 @@ const emailLocale = (request: Request | undefined, stored: unknown): Locale =>
  *
  * The API is served under the site's own /api, so its cookies are the site's. The learner's address is the one
  * Cloudflare's edge saw.
+ *
+ * In production every path but the session's has better-auth's rate limit by address, counted in the database.
  *
  * Given turnstileSecret, the paths of TURNSTILE_ENDPOINTS ask for a Turnstile token, checked with Cloudflare along with
  * the learner's address; a missing token is a 400 and a failed one a 403.
@@ -70,6 +79,7 @@ export function createAuth(
     advanced: {
       ipAddress: { ipAddressHeaders: ["cf-connecting-ip"] },
     },
+    rateLimit: AUTH_RATE_LIMIT,
     secret,
     database: drizzleAdapter(db, { provider: "pg", schema }),
     emailAndPassword: {
