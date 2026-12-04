@@ -36,6 +36,7 @@ export const PRIVACY = "privacy@greatacademy.dev";
 const REFUNDS_EN: readonly string[] = [
   "Every subject can be tried free before paying: its diagnostic and its first new topics, with their reviews and quizzes. So, except as below or where the law of your country requires otherwise, payments are not refunded, in full or in part, except as credit toward an upgrade.",
   "A plan starts as soon as it is paid, at your request. Where the law lets you give up a period to withdraw from a digital service that starts at once, you agree when you pay that the plan starts at once and that the period ends then. Nothing here limits a right the law does not allow you to give up.",
+  "If we stop offering Great Academy, or end an account that has not broken these terms, we refund the unused part of the plans it paid for on the web, worked out as for an upgrade.",
   `Brazil: under Article 49 of the Consumer Protection Code, you may cancel any purchase made online within 7 days of buying it, without a reason, and get all of it back. Write to ${SUPPORT}. Nothing above about giving up a withdrawal period applies in Brazil.`,
   "Australia: our services come with guarantees that cannot be excluded under the Australian Consumer Law. For a major failure you may cancel and get a refund for the unused part, or compensation for the drop in value.",
   "South Korea: where Article 17 of the Act on Consumer Protection in Electronic Commerce gives you 7 days to withdraw and none of its exceptions applies, you may withdraw and get a refund as that act provides.",
@@ -46,6 +47,7 @@ const REFUNDS_EN: readonly string[] = [
 const REFUNDS_ZH: readonly string[] = [
   "每个学科都可以在付款前免费试用：它的入学诊断和最初的若干新主题，以及它们的复习和小测。因此，除下文所述或你所在国家法律另有规定外，付款一律不退款，也不按比例退款；升级时的抵扣除外。",
   "方案应你的要求在付款后立即开始。若法律允许你放弃对立即开始的数字服务的撤回期限，你在付款时同意方案立即开始，该期限随之结束。本条不限制任何依法不得放弃的权利。",
+  "如果我们停止提供 Great Academy，或终止一个没有违反本条款的账号，我们会退还它在网页上付费的方案尚未使用的部分，按升级的方式计算。",
   `巴西：依据《消费者保护法典》第 49 条，你可以在任何一次在线购买后 7 天内无理由取消并获得全额退款，请写信至 ${SUPPORT}。上述放弃撤回期限的约定不适用于巴西。`,
   "澳大利亚：我们的服务附带《澳大利亚消费者法》规定的、不可排除的保障。服务出现重大故障时，你可以取消并就未使用的部分获得退款，或就价值减损获得补偿。",
   "韩国：如《电子商务消费者保护法》第 17 条给予你 7 天撤回期，且不属于其例外情形，你可以依该法撤回并获得退款。",
@@ -116,6 +118,16 @@ const en: Record<LegalPageName, LegalPage> = {
         items: [
           "The courses belong to the operator and those who license them to it, and are for the covered learner's own study, not for business. You may not copy, resell or scrape them, or use them to train a model.",
           "What a learner writes or says stays theirs. You let us use it only as far as we need to teach, grade, review and keep it as the privacy notice says.",
+        ],
+      },
+      {
+        heading: "Term and termination",
+        items: [
+          "These terms apply from when an account is created until it is deleted, by its holder or by us. You may end them at any time by deleting your account in Settings.",
+          "If an account breaks these terms, for example by copying, reselling or scraping the courses, using them to train a model, or using Great Academy against the law, we may, according to how serious the breach is and whether it is repeated: warn the account holder; limit features, such as how much can be loaded or the AI features; suspend the account; or end it.",
+          `Before we suspend or end an account we email its holder the reason and give them 14 days to reply, unless the breach is serious, such as scraping at scale, or the law does not let us tell them. For a learner under 18 we also tell the guardian who added them, if there is one. You can write to ${SUPPORT} to dispute a decision.`,
+          "An account suspended or ended for breaking these terms gets no refund for the time left on its plans, except where the law of your country requires one. A plan bought in the App Store is refunded only by Apple.",
+          "Ending an account does not take away the rights of the privacy notice, such as getting a copy of your data, and the sections on the use of the courses and on liability continue to apply after it ends.",
         ],
       },
       {
@@ -453,6 +465,16 @@ const zh: Record<LegalPageName, LegalPage> = {
         items: [
           "课程归运营者及其许可方所有，仅供方案所覆盖的学习者个人学习，不得用于商业。不得复制、转售、抓取课程，或用它训练模型。",
           "学习者写下或说出的内容仍归学习者所有。你只许可我们在教学、判分、复核和按隐私声明保存所需的范围内使用。",
+        ],
+      },
+      {
+        heading: "期限与终止",
+        items: [
+          "本条款自账号创建时起适用，直到账号被其持有人或我们删除。你可以随时在“设置”中删除账号来终止本条款。",
+          "如果账号违反本条款，例如复制、转售、抓取课程，用课程训练模型，或违法使用 Great Academy，我们可以根据违约的严重程度和是否反复发生，采取以下措施：警告账号持有人；限制功能，例如可加载的数量或 AI 功能；暂停账号；或终止账号。",
+          `暂停或终止账号之前，我们会通过邮件告知持有人原因，并给予 14 天答复，除非违约情节严重（例如大规模抓取），或法律不允许我们告知。对未满 18 岁的学习者，如有添加他们的监护人，我们也会通知监护人。对决定有异议，可以写信至 ${SUPPORT}。`,
+          "因违反本条款而被暂停或终止的账号，其方案剩余时间不予退款，你所在国家法律要求退款的除外。在 App Store 购买的方案只能由 Apple 退款。",
+          "终止账号不影响隐私声明中的权利，例如获取你的数据副本；关于课程使用和责任的条款在终止后继续有效。",
         ],
       },
       {
