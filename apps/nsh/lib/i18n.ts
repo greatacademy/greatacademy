@@ -404,6 +404,7 @@ const messages = {
     profile: "Profile",
     sendLink: "Send the link",
     checkFailed: "The security check did not load. Check your connection and try again.",
+    tooManyTries: "Too many tries. Wait a minute and try again.",
     signOutTitle: "Sign out on this device?",
     theme: "Theme",
     navMore: "More",
@@ -1020,6 +1021,7 @@ const messages = {
     profile: "个人资料",
     sendLink: "发送链接",
     checkFailed: "安全验证没有加载出来。请检查网络后重试。",
+    tooManyTries: "尝试次数太多了，请稍等一分钟再试。",
     signOutTitle: "在这台设备上退出登录？",
     theme: "主题",
     navMore: "更多",
@@ -1291,6 +1293,7 @@ const authMessages = {
   USERNAME_TOO_SHORT: "usernameInvalid",
   USERNAME_TOO_LONG: "usernameInvalid",
   INVALID_PASSWORD: "badPassword",
+  TOO_MANY_REQUESTS: "tooManyTries",
 } as const;
 
 /** errorText words a failed call for the person who made it. */
@@ -1303,6 +1306,7 @@ export function errorText(error: unknown): string {
   if (failureOf(error) === "plan") return m().noPlanBody;
   const raw = ConnectError.from(error).rawMessage;
   if (raw === "too many texts in a minute; wait a moment") return m().judgingRate;
+  if (raw === "too many requests; wait a moment") return m().tooManyTries;
   if (raw === "today's texts are used up; come back tomorrow") return m().judgingDaily;
   if (raw === "today's speaking time is used up; come back tomorrow") return m().speechDailyUsed;
   if (raw === "this month's speaking time is used up; it comes back day by day") return m().speechMonthlyUsed;

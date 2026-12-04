@@ -34,10 +34,15 @@ async function post(path: string, body: unknown, captcha?: string): Promise<Resp
   return netFetch(`${SITE_URL}/api/auth${path}`, { method: "POST", headers, body: JSON.stringify(body) });
 }
 
+/** refusal is the AuthError of a response the account service refused; its rate limit answers 429 without a code. */
+async function refusal(response: Response): Promise<AuthError> {
+  const data = (await response.json().catch(() => ({}))) as { code?: string; message?: string };
+  return new AuthError(data.code ?? (response.status === 429 ? "TOO_MANY_REQUESTS" : ""), data.message ?? "");
+}
+
 async function startSession(path: string, body: unknown, captcha: string): Promise<void> {
   const response = await post(path, body, captcha);
-  const data = (await response.json().catch(() => ({}))) as { code?: string; message?: string };
-  if (!response.ok) throw new AuthError(data.code ?? "", data.message ?? "");
+  if (!response.ok) throw await refusal(response);
   const issued = response.headers.get("set-auth-token");
   if (!issued) throw new AuthError("", "no session token");
   setToken(issued);
@@ -78,19 +83,13 @@ export async function signUp(
 /** requestPasswordReset asks for an email with a link to choose a new password, which opens on the web; it takes a Turnstile token. */
 export async function requestPasswordReset(email: string, captcha: string): Promise<void> {
   const response = await post("/request-password-reset", { email: email.trim(), redirectTo: `${SITE_URL}/reset-password` }, captcha);
-  if (!response.ok) {
-    const data = (await response.json().catch(() => ({}))) as { code?: string; message?: string };
-    throw new AuthError(data.code ?? "", data.message ?? "");
-  }
+  if (!response.ok) throw await refusal(response);
 }
 
 /** deleteAccount deletes the signed-in account for good, once its password is confirmed, and signs out on the device. */
 export async function deleteAccount(password: string): Promise<void> {
   const response = await post("/delete-user", { password });
-  if (!response.ok) {
-    const data = (await response.json().catch(() => ({}))) as { code?: string; message?: string };
-    throw new AuthError(data.code ?? "", data.message ?? "");
-  }
+  if (!response.ok) throw await refusal(response);
   setToken(null);
 }
 
@@ -136,10 +135,7 @@ export const sessionUser = resource(
 
 async function call(path: string, body: unknown): Promise<Response> {
   const response = await post(path, body);
-  if (!response.ok) {
-    const data = (await response.json().catch(() => ({}))) as { code?: string; message?: string };
-    throw new AuthError(data.code ?? "", data.message ?? "");
-  }
+  if (!response.ok) throw await refusal(response);
   return response;
 }
 
