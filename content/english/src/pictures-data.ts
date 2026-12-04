@@ -206,6 +206,16 @@ export const notDrawn: readonly string[] = [
   "position",
   "magnetic",
   "attract",
+  "iron",
+  "steel",
+  "field",
+  "invisible",
+  "depend",
+  "prevent",
+  "allow",
+  "rhythm",
+  "melody",
+  "tempo",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
