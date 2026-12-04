@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { type FormEvent, useState } from "react";
 
 import { field } from "../components/AuthForm.tsx";
+import { useTurnstile } from "../components/Turnstile.tsx";
 import { Button, Card, ErrorNote } from "../components/ui.tsx";
 import { authClient } from "../lib/auth.ts";
 import { useSignedOutOnly } from "../lib/hooks.ts";
@@ -18,12 +19,18 @@ function ForgotPassword() {
   const { m } = useI18n();
   const [state, setState] = useState<"idle" | "busy" | "sent" | "failed">("idle");
   const show = useSignedOutOnly(Route.useLoaderData());
+  const check = useTurnstile();
 
   async function submit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
     setState("busy");
     const email = String(new FormData(e.currentTarget).get("email"));
-    const res = await authClient.requestPasswordReset({ email, redirectTo: `${window.location.origin}/reset-password` });
+    const res = await authClient.requestPasswordReset({
+      email,
+      redirectTo: `${window.location.origin}/reset-password`,
+      fetchOptions: { headers: check.headers },
+    });
+    if (res.error) check.reset();
     setState(res.error ? "failed" : "sent");
   }
 
@@ -40,8 +47,9 @@ function ForgotPassword() {
             <span>{m.email}</span>
             <input name="email" type="email" required autoComplete="email" className={field} />
           </label>
+          {check.box}
           {state === "failed" && <ErrorNote message={m.error} />}
-          <Button type="submit" disabled={state === "busy"} className="w-full py-2.5">
+          <Button type="submit" disabled={state === "busy" || !check.ready} className="w-full py-2.5">
             {m.sendLink}
           </Button>
         </form>

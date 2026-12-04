@@ -8,6 +8,7 @@ import { nextPath } from "../lib/hooks.ts";
 import { useI18n } from "../lib/i18n.tsx";
 import { usePrivacyText } from "../lib/privacy-text.ts";
 import { forgetShownSubject } from "../lib/subject.tsx";
+import { useTurnstile } from "./Turnstile.tsx";
 import { Button, Card, ErrorNote } from "./ui.tsx";
 
 /** field styles a form input. */
@@ -132,6 +133,7 @@ export function AuthForm({
   const { refetch: refetchSession } = useSession();
   const [error, setError] = useState<string>();
   const [busy, setBusy] = useState(false);
+  const check = useTurnstile();
 
   async function submit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -141,6 +143,7 @@ export function AuthForm({
     setBusy(true);
     setError(undefined);
     const username = String(form.get("username") ?? "").trim();
+    const fetchOptions = { headers: check.headers };
     const res =
       mode === "sign-up"
         ? await authClient.signUp.email({
@@ -150,12 +153,14 @@ export function AuthForm({
             username,
             displayUsername: username,
             callbackURL: `${window.location.origin}/`,
+            fetchOptions,
           })
         : email.includes("@")
-          ? await authClient.signIn.email({ email, password })
-          : await authClient.signIn.username({ username: email.trim(), password });
+          ? await authClient.signIn.email({ email, password, fetchOptions })
+          : await authClient.signIn.username({ username: email.trim(), password, fetchOptions });
     if (res.error) {
       setBusy(false);
+      check.reset();
       const known = usernameErrors[res.error.code ?? ""];
       setError(known ? m[known] : (res.error.message ?? m.error));
       return;
@@ -213,8 +218,9 @@ export function AuthForm({
             {m.forgotPassword}
           </Link>
         )}
+        {check.box}
         {error && <ErrorNote message={error} />}
-        <Button type="submit" disabled={busy} className="w-full py-2.5">
+        <Button type="submit" disabled={busy || !check.ready} className="w-full py-2.5">
           {title}
         </Button>
       </form>
