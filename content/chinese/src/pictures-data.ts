@@ -7610,6 +7610,10 @@ export const notDrawn: readonly string[] = [
   "期刊",
   "专著",
   "参考文献",
+  "抄袭",
+  "学术不端",
+  "亩",
+  "畜",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
