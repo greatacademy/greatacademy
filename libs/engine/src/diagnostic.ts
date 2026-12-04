@@ -51,6 +51,8 @@ export interface FoundationInference {
 export interface FoundationEvidence {
   readonly known: number;
   readonly missed: number;
+  /** missedTopics are the foundations counted in missed, so that each counts only against what comes after it; absent in diagnostics begun before it. */
+  readonly missedTopics?: readonly string[];
 }
 
 /** diagnosticLength is the most questions a diagnostic asks of a pool of the given size over n topics: the pool, within the bounds, and never more than n. */
@@ -304,10 +306,12 @@ export interface Placement {
 /**
  * finishDiagnostic ends a diagnostic. A leaf of a module answered correctly credits the other leaves of its module
  * left unresolved, and their unresolved ancestors, conditionally. Course topics still unresolved are treated as not
- * known: placement errs on the side of teaching. Foundations left unresolved are placed as known only when the
- * evidence on foundations shows the learner has them: the answers on foundations, with the foundations the state
- * showed known as right and those it showed failed as wrong, at least inferFoundationsMinAnswers of them, of which at
- * least inferFoundationsRate are right.
+ * known: placement errs on the side of teaching. A foundation left unresolved is placed as known only when the
+ * evidence on foundations shows the learner has it: the answers on foundations, with the foundations the state showed
+ * known as right and those it showed failed as wrong, at least inferFoundationsMinAnswers of them, of which at least
+ * inferFoundationsRate are right. Every right answer counts for every foundation; a wrong one counts only against the
+ * foundations at or after its own in teaching order, since a gap in a later year says nothing against an earlier one.
+ * A foundation answered wrongly is never placed; one doubted only through a topic below it is placed conditionally.
  */
 export function finishDiagnostic(pl: Planner, d: DiagnosticProgress): Placement {
   const { inCourse } = pl.scope;
@@ -315,9 +319,20 @@ export function finishDiagnostic(pl: Planner, d: DiagnosticProgress): Placement 
   const correct = new Set(d.asked.filter((a) => a.correct).map((a) => a.topic));
   const foundationAnswers = d.asked.filter((a) => !inCourse.has(a.topic));
   const evidence = d.evidence ?? { known: 0, missed: 0 };
-  const pieces = foundationAnswers.length + evidence.known + evidence.missed;
   const right = foundationAnswers.filter((a) => a.correct).length + evidence.known;
-  const inferred = pieces >= pl.params.inferFoundationsMinAnswers && right >= pl.params.inferFoundationsRate * pieces;
+  // Where each piece of evidence against the foundations lies in teaching order. A miss the state showed without
+  // naming its topic counts against every foundation, as it did before the topics were kept.
+  const order = new Map(pl.scope.topics.map((t, i) => [t, i]));
+  const unnamed = evidence.missed - (evidence.missedTopics?.length ?? 0);
+  const wrongAt = [...foundationAnswers.filter((a) => !a.correct).map((a) => a.topic), ...(evidence.missedTopics ?? [])].map(
+    (t) => order.get(t) ?? -1,
+  );
+  const inferred = (t: string): boolean => {
+    const at = order.get(t) ?? Number.POSITIVE_INFINITY;
+    const wrong = unnamed + wrongAt.filter((w) => w <= at).length;
+    const pieces = right + wrong;
+    return pieces >= pl.params.inferFoundationsMinAnswers && right >= pl.params.inferFoundationsRate * pieces;
+  };
   const known = new Set(d.known);
   const unknown = new Set(d.unknown);
   const conditional = new Set(d.conditional ?? []);
@@ -333,8 +348,14 @@ export function finishDiagnostic(pl: Planner, d: DiagnosticProgress): Placement 
       }
     }
   }
-  const placed = d.candidates.filter((t) => known.has(t) || (inferred && !inCourse.has(t) && !unknown.has(t)));
   const missed = d.asked.filter((a) => !a.correct).map((a) => a.topic);
+  const direct = new Set(missed);
+  const placed = d.candidates.filter((t) => {
+    if (known.has(t)) return true;
+    if (inCourse.has(t) || direct.has(t) || !inferred(t)) return false;
+    if (unknown.has(t)) conditional.add(t);
+    return true;
+  });
   const cond = placed.filter((t) => conditional.has(t));
   return {
     known: placed,

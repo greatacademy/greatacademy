@@ -23,6 +23,7 @@ import {
   retakeEvent,
   reviewOutcome,
   startLesson,
+  supplementalCandidates,
 } from "@ga/engine";
 
 /** Student describes a simulated learner. */
@@ -162,12 +163,17 @@ export function simulate(
       const task = nextTasks(pl, state, now, 6)[0];
       if (!task) break;
       if (task.kind === "diagnostic") {
-        let d = diagnosticStart(pl, state, diagnosticCandidates(pl, state));
+        // As the API's runner does: a supplemental diagnostic asks only about the gaps, and the event lists what was asked about.
+        const supplemental = task.supplemental === true;
+        let d = diagnosticStart(pl, state, supplemental ? supplementalCandidates(pl, state) : diagnosticCandidates(pl, state));
         for (let t = nextDiagnosticTopic(graph, d); t; t = nextDiagnosticTopic(graph, d))
           d = answerDiagnostic(graph, d, t, rng.bool(knows.has(t) || state.topics[t]?.learned ? diagnostic.known : diagnostic.unknown));
         const placement = finishDiagnostic(pl, d);
-        against = new Set(placement.missed.flatMap((t) => [t, ...(graph.descendants.get(t) ?? [])]));
-        record({ type: "placed", at: now, course: courseId, ...placement });
+        against = new Set([
+          ...(supplemental ? (against ?? []) : []),
+          ...placement.missed.flatMap((t) => [t, ...(graph.descendants.get(t) ?? [])]),
+        ]);
+        record({ type: "placed", at: now, course: courseId, ...placement, ...(supplemental && { supplemental }), checked: d.candidates });
       } else if (task.kind === "lesson") {
         const kpCount = graph.graph.topics.get(task.topic)!.knowledgePoints.length;
         const again = state.topics[task.topic]?.learned === true;

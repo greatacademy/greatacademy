@@ -75,7 +75,8 @@ export function setAside(pl: Planner, state: LearnerState, t: string): boolean {
 /**
  * frontier lists the topics the learner can learn next, in teaching order:
  * first the learned topics to be taught again, then those not yet learned
- * with every prerequisite known, and last those set aside (setAside). A topic
+ * with every prerequisite known, the course's own before its foundations,
+ * and last those set aside (setAside). A topic
  * whose lesson was failed waits until each of its key prerequisites has been
  * reviewed, or taught again, since.
  */
@@ -83,7 +84,11 @@ export function frontier(pl: Planner, state: LearnerState): string[] {
   const again = pl.scope.topics.filter((t) => reteaching(pl, state, t));
   const open = pl.scope.topics.filter((t) => unlocked(pl, state, t) && pendingRemedial(pl, state, t).length === 0);
   const aside = open.filter((t) => setAside(pl, state, t));
-  return [...again, ...open.filter((t) => !aside.includes(t)), ...aside];
+  const ready = open.filter((t) => !aside.includes(t));
+  // The course's own topics come before its foundations still open: a gap is filled when it is all that is left to
+  // learn, which is when it blocks the course, and the learner meets the course they were placed in first.
+  const { inCourse } = pl.scope;
+  return [...again, ...ready.filter((t) => inCourse.has(t)), ...ready.filter((t) => !inCourse.has(t)), ...aside];
 }
 
 /**
@@ -202,14 +207,15 @@ export function diagnosticCandidates(pl: Planner, state: LearnerState): string[]
  */
 export function diagnosticStart(pl: Planner, state: LearnerState, candidates: readonly string[]): DiagnosticProgress {
   let known = 0;
-  let missed = 0;
+  const missedTopics: string[] = [];
   for (const t of pl.scope.topics) {
     if (pl.scope.inCourse.has(t)) continue;
     if (isKnown(pl, state, t)) known++;
-    else if (state.topics[t]?.failedAt !== undefined) missed++;
+    else if (state.topics[t]?.failedAt !== undefined) missedTopics.push(t);
   }
   const topics = candidates.filter((t) => !pl.scope.inCourse.has(t));
-  return startDiagnostic(pl, candidates, { topics, evidence: { known, missed }, minAnswers: pl.params.inferFoundationsMinAnswers });
+  const evidence = { known, missed: missedTopics.length, missedTopics };
+  return startDiagnostic(pl, candidates, { topics, evidence, minAnswers: pl.params.inferFoundationsMinAnswers });
 }
 
 /** diagnosticDue tells whether the course's diagnostic is still to be offered: not yet taken or skipped, with topics left to place. */

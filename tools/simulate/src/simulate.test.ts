@@ -175,15 +175,15 @@ describe("what a learner meets", () => {
     expect(all(placed, "unfoundedFoundationLessons")).toBe(0);
   });
 
-  it("a careless student who knows the foundations is taught at most as many of them as today", { timeout: 240_000 }, () => {
+  it("a careless student who knows the foundations starts with the course, not with foundations", { timeout: 240_000 }, () => {
     // Four answers in five right on what is known, in the diagnostic, with and without a retake on the third day.
     const careless = { ability: 0.85, xpPerDay: 30, knows: foundations, diagnostic: { known: 0.8, unknown: 0.05 } };
     const once = Array.from({ length: 6 }, (_, i) => simulate(subject, "algebra-i", careless, i + 1, 30));
     const again = Array.from({ length: 6 }, (_, i) => simulate(subject, "algebra-i", { ...careless, retakeOn: 2 }, i + 1, 30));
-    // Open: up to 14 lessons on foundations no answer spoke against, and up to 42 lessons on foundations before the first
-    // of the course.
-    expect(most(once, "unfoundedFoundationLessons")).toBeLessThanOrEqual(14);
-    expect(most(again, "unfoundedFoundationLessons")).toBeLessThanOrEqual(10);
-    expect(Math.max(...once.map((r) => r.foundationLessons))).toBeLessThanOrEqual(42);
+    // In the first month none is taught a foundation no answer spoke against, and each starts with the course itself.
+    for (const students of [once, again]) {
+      expect(most(students, "unfoundedFoundationLessons")).toBe(0);
+      expect(Math.max(...students.map((r) => r.foundationLessons))).toBe(0);
+    }
   });
 });

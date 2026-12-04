@@ -286,7 +286,8 @@ describe("diagnostic", () => {
     const right = (n: number) => Array.from({ length: n }, () => true);
 
     it("are placed when the answers on foundations are mostly correct", () => {
-      expect(finish([...right(6), ...right(6), false]).known).toEqual(["a", "b", "c", "d", "e"]);
+      // The one wrong answer was on a, which is therefore taught.
+      expect(finish([...right(6), ...right(6), false]).known).toEqual(["b", "c", "d", "e"]);
     });
     it("stay to teach below the rate", () => {
       expect(finish([...right(5), false, false, false, false, false]).known).toEqual([]);
@@ -294,8 +295,25 @@ describe("diagnostic", () => {
     it("stay to teach on too few answers", () => {
       expect(finish(right(7)).known).toEqual([]);
     });
-    it("never include what an answer showed is not known", () => {
-      expect(finish(right(8), [], ["d", "e"]).known).toEqual(["a", "b", "c"]);
+    it("are placed conditionally when an answer spoke against them only through a topic below, never when answered wrongly", () => {
+      const doubted = finish(right(8), [], ["d", "e"]);
+      expect(doubted.known).toEqual(["a", "b", "c", "d", "e"]);
+      expect(doubted.conditional).toEqual(["d", "e"]);
+      const asked = [...right(11).map((correct) => ({ topic: "a", correct })), { topic: "d", correct: false }];
+      const missed = finishDiagnostic(scoped, { candidates, known: [], unknown: ["d", "e"], asked, maxQuestions: 30 });
+      expect(missed.known).toEqual(["a", "b", "c", "e"]);
+      expect(missed.conditional).toEqual(["e"]);
+    });
+    it("count a wrong answer only against the foundations at or after its own", () => {
+      // Eight right and two wrong on d: 8 of 10 is short of the rate for d and e, while a to c, before d, have eight
+      // right and nothing against them.
+      const asked = [
+        ...right(8).map((correct) => ({ topic: "a", correct })),
+        { topic: "d", correct: false },
+        { topic: "d", correct: false },
+      ];
+      const placement = finishDiagnostic(scoped, { candidates, known: [], unknown: [], asked, maxQuestions: 30 });
+      expect(placement.known).toEqual(["a", "b", "c"]);
     });
     it("never include course topics, and do not count as tested", () => {
       const placement = finish(right(8), ["f"]);
@@ -369,6 +387,12 @@ describe("events", () => {
     expect(s.topics.c).toMatchObject({ learned: true, repNum: 0, speed: 1.5, last: T0 + 5 * DAY });
     expect(s.topics.b!.repNum).toBeCloseTo(1);
     expect(s.xp).toBe(14);
+  });
+  it("lists the course's own topics before its foundations still open", () => {
+    // With a to e as foundations and a to c known, d is an open foundation and s, which needs only a, is of the course.
+    const scoped = { ...planner, scope: { ...planner.scope, inCourse: new Set(["f", "g", "s"]) } };
+    expect(frontier(scoped, learnedState(["a", "b", "c"]))).toEqual(["s", "d"]);
+    expect(frontier(planner, learnedState(["a", "b", "c"]))).toEqual(["d", "s"]);
   });
   it("blocks a failed lesson until its key prerequisites are reviewed", () => {
     const s0 = learnedState(["a", "b"]);
