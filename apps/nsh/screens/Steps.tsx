@@ -1,5 +1,5 @@
 import { type Mark, type Step, type StepGroup, type StepTarget, sameTarget } from "@ga/design";
-import { computed, effect, platform, Scroll, type ScrollRef, signal, untracked, View } from "nsh";
+import { computed, effect, platform, Scroll, type ScrollRef, signal, untracked, View, type WheelEvent } from "nsh";
 
 import { m } from "../lib/i18n.ts";
 import { colors } from "../lib/ui.tsx";
@@ -77,15 +77,24 @@ const SEGMENT = 10;
 /** FADE is how wide the edge a bar can scroll toward fades, about two segments. */
 const FADE = 28;
 
+/** LINE is how far a notch of a mouse wheel, reported in lines, moves the bar, in points. */
+const LINE = 40;
+
 /**
  * StepsBar is a session's steps as a row of segments, as on the web: a group per knowledge point in a lesson, each
  * step gone through opening to look back at, and the step looked at ringed. A segment is never narrower than SEGMENT; a
- * session of more steps than the bar holds, as a diagnostic of sixty questions, scrolls sideways, by a swipe or the
- * arrows, which are on only toward a way it can go. The edge it can scroll toward fades, the step looked at is kept in
+ * session of more steps than the bar holds, as a diagnostic of sixty questions, scrolls sideways, by a swipe or, on a
+ * desktop, the wheel, up and down turned sideways. The edge it can scroll toward fades, the step looked at is kept in
  * view, and on a desktop a thin bar shows under the pointer, over the row, so that nothing moves; a phone, which swipes,
- * has none.
+ * has none. The arrows move one step back or on.
  */
-export function StepsBar(props: { groups: readonly StepGroup[]; looking: StepTarget; onOpen: (target: StepTarget) => void }) {
+export function StepsBar(props: {
+  groups: readonly StepGroup[];
+  looking: StepTarget;
+  onOpen: (target: StepTarget) => void;
+  onPrevious?: () => void;
+  onNext?: () => void;
+}) {
   let scroller: ScrollRef | undefined;
   const offset = signal(0);
   const viewport = signal(0);
@@ -95,9 +104,11 @@ export function StepsBar(props: { groups: readonly StepGroup[]; looking: StepTar
   const stepAt = signal<Record<string, { x: number; width: number }>>({});
   const canBack = computed(() => offset() > 1);
   const canOn = computed(() => offset() + viewport() < content() - 1);
-  const page = (way: -1 | 1) => {
-    const to = offset() + way * Math.max(viewport() - 2 * FADE, FADE);
-    scroller?.scrollTo({ x: Math.max(0, Math.min(to, content() - viewport())), animated: true });
+  // On a desktop the row takes the wheel while it can scroll, a wheel turned up or down moving it sideways.
+  const wheel = (e: WheelEvent) => {
+    const d = Math.abs(e.delta.x) > Math.abs(e.delta.y) ? e.delta.x : e.delta.y;
+    const by = e.deltaMode === "lines" ? d * LINE : d;
+    scroller?.scrollTo({ x: Math.max(0, Math.min(offset() + by, content() - viewport())), animated: false });
   };
   // The step looked at, or the one asked now, scrolls into view clear of the fading edges.
   let shown = false;
@@ -126,7 +137,7 @@ export function StepsBar(props: { groups: readonly StepGroup[]; looking: StepTar
   };
   return (
     <View role="navigation" accessibilityLabel={m().stepsBar} style={{ alignItems: "center", flexDirection: "row", gap: 2 }}>
-      <StepArrow back label={m().scrollStepsBack} onPress={canBack() ? () => page(-1) : undefined} />
+      <StepArrow back label={m().previousStep} onPress={props.onPrevious} />
       <View style={{ flex: 1, height: 24 }}>
         <Scroll
           ref={(node) => (scroller = node)}
@@ -156,6 +167,7 @@ export function StepsBar(props: { groups: readonly StepGroup[]; looking: StepTar
         >
           <View
             onLayout={({ bounds }) => content.set(bounds.size.width)}
+            onWheel={platform.desktop && (canBack() || canOn()) ? wheel : undefined}
             style={{ alignItems: "center", flexDirection: "row", flexGrow: 1, gap: 8, height: 24 }}
           >
             <Each of={labeled(props.groups).map((group, index) => ({ group, index }))}>
@@ -239,7 +251,7 @@ export function StepsBar(props: { groups: readonly StepGroup[]; looking: StepTar
           }}
         />
       </View>
-      <StepArrow label={m().scrollStepsOn} onPress={canOn() ? () => page(1) : undefined} />
+      <StepArrow label={m().nextStep} onPress={props.onNext} />
     </View>
   );
 }

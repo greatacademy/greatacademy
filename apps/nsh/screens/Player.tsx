@@ -628,7 +628,13 @@ function StepsFlow(props: {
   return (
     <>
       <FocusBar onClose={props.onClose}>
-        <StepsBar groups={groups()} looking={looking()} onOpen={open} />
+        <StepsBar
+          groups={groups()}
+          looking={looking()}
+          onOpen={open}
+          onPrevious={at() > 0 ? previous : undefined}
+          onNext={at() >= 0 && at() < targets().length - 1 ? next : undefined}
+        />
       </FocusBar>
       {/* A step looked back at replaces the view, keyed so that each opens afresh. */}
       <Each of={viewing() ? [viewing() as StepTarget] : []} key={(t) => JSON.stringify(t)}>
