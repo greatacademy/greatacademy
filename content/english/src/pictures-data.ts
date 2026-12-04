@@ -133,6 +133,15 @@ export const notDrawn: readonly string[] = [
   "pollen",
   "fertile",
   "nectar",
+  "harvest",
+  "develop",
+  "increase",
+  "decrease",
+  "expand",
+  "shrink",
+  "transform",
+  "mature",
+  "flourish",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
