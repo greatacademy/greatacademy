@@ -2,7 +2,7 @@ import { fromJsonString } from "@bufbuild/protobuf";
 import { ListPlansResponseSchema } from "@ga/proto/billing/v1/billing_pb";
 import { createFileRoute } from "@tanstack/react-router";
 
-import { EndBand, Faq, inner, LandingFooter, PricingPlans } from "../components/Landing.tsx";
+import { EndBand, Faq, inner, LandingFooter, PlanTable, PricingPlans } from "../components/Landing.tsx";
 import { plansSeed } from "../lib/catalog-seed.ts";
 import { type Locale, pageLocale } from "../lib/locale.ts";
 import { localizedPath, SITE } from "../lib/locale-path.ts";
@@ -46,6 +46,7 @@ function PricingPage() {
             <p className="text-lg text-pretty text-muted">{t.lead}</p>
           </div>
           <PricingPlans seed={Route.useLoaderData().plans} />
+          <PlanTable seed={Route.useLoaderData().plans} />
         </div>
       </section>
       <Faq title={t.faqTitle} items={t.faq} />

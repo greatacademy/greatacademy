@@ -518,6 +518,76 @@ export function PricingPlans({ seed }: { seed?: string }) {
   );
 }
 
+/**
+ * PlanTable compares the free part and the two plans row by row, below the cards of the pricing page, at the prices the
+ * server states (docs/billing.md §1, §3, §5).
+ */
+export function PlanTable({ seed }: { seed?: string }) {
+  const t = useLandingText();
+  const c = t.compare;
+  const prices = usePrices(seed);
+  const both = (month: number, year: number) => (prices ? c.perMonthYear(dollars(month), dollars(year)) : "—");
+  const cell = (v: string | boolean) =>
+    v === true ? (
+      <>
+        <Check size={18} weight="bold" className="text-accent" aria-hidden />
+        <span className="sr-only">{c.yes}</span>
+      </>
+    ) : v === false ? (
+      <>
+        <span aria-hidden>—</span>
+        <span className="sr-only">{c.no}</span>
+      </>
+    ) : (
+      v
+    );
+  const rows: { label: string; free: string | boolean; one: string | boolean; all: string | boolean }[] = [
+    {
+      label: c.price,
+      free: t.freePrice,
+      one: both(prices?.subjectMonth ?? 0, prices?.subjectYear ?? 0),
+      all: both(prices?.allMonth ?? 0, prices?.allYear ?? 0),
+    },
+    ...c.rows,
+  ];
+  return (
+    <div className="max-w-5xl space-y-4">
+      <h2 className="text-2xl font-semibold tracking-tight">{c.title}</h2>
+      <div className="overflow-x-auto rounded-2xl border border-line bg-surface shadow-card">
+        <table className="w-full min-w-[40rem] text-left text-sm">
+          <thead>
+            <tr className="border-b border-line">
+              <th scope="col" className="w-1/4 px-4 py-3 font-medium text-muted">
+                {c.feature}
+              </th>
+              {[t.free, t.oneSubject, t.allSubjects].map((name) => (
+                <th key={name} scope="col" className="w-1/4 px-4 py-3 font-semibold">
+                  {name}
+                </th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {rows.map((r) => (
+              <tr key={r.label} className="border-b border-line last:border-0">
+                <th scope="row" className="px-4 py-3 align-top font-medium">
+                  {r.label}
+                </th>
+                {[r.free, r.one, r.all].map((v, i) => (
+                  // biome-ignore lint/suspicious/noArrayIndexKey: the three columns are fixed.
+                  <td key={i} className="px-4 py-3 align-top text-muted">
+                    {cell(v)}
+                  </td>
+                ))}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  );
+}
+
 /** Faq lists questions and their answers, each opening in place, beside a picture on wide screens: the landing page's own unless given. */
 export function Faq({ title, items }: { title?: string; items?: readonly { q: string; a: string }[] }) {
   const t = useLandingText();
