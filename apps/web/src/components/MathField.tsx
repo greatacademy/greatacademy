@@ -1,8 +1,9 @@
 import { MATH_KEYBOARD_LAYOUTS, MATH_MODE_SPACE } from "@ga/design";
 import type { MathfieldElement, VirtualKeyboardLayout } from "mathlive";
 import { useEffect, useRef, useState } from "react";
+import { useI18n } from "../lib/i18n.tsx";
 import { pasteThroughClipboardApi, slideKeyboardAway } from "../lib/keyboard.ts";
-import { checkKey } from "../lib/keys.ts";
+import { checkKey, keyboardKey, keyboardKeyLabel } from "../lib/keys.ts";
 
 declare module "react" {
   namespace JSX {
@@ -21,7 +22,7 @@ let loading: Promise<unknown> | undefined;
  * loadMathLive registers <math-field> in the browser, once. MathLive's own
  * fonts and sounds are off: KaTeX's stylesheet already provides the fonts. Its
  * virtual keyboard has the app's layers (MATH_KEYBOARD_LAYOUTS), slides away as
- * it hides, as it slides in as it shows, and its paste key pastes.
+ * it hides, as it slides in as it shows, and its paste key pastes. Ctrl or ⌘ with K shows or hides it (toggleKeyboard).
  */
 function loadMathLive() {
   loading ??= import("mathlive").then(({ MathfieldElement }) => {
@@ -30,8 +31,29 @@ function loadMathLive() {
     window.mathVirtualKeyboard.layouts = MATH_KEYBOARD_LAYOUTS as unknown as VirtualKeyboardLayout[];
     slideKeyboardAway(window.mathVirtualKeyboard as unknown as Parameters<typeof slideKeyboardAway>[0]);
     pasteThroughClipboardApi(document);
+    window.addEventListener("keydown", toggleKeyboard, { capture: true });
   });
   return loading;
+}
+
+/**
+ * toggleKeyboard shows or hides the math keyboard on Ctrl or ⌘ with K: it hides the keyboard shown, or shows it for the
+ * math field being typed in, else for the first on the page that takes an answer, which it focuses.
+ */
+function toggleKeyboard(e: KeyboardEvent) {
+  if (!keyboardKey(e)) return;
+  const fields = [...document.querySelectorAll<MathfieldElement>("math-field")].filter((f) => !f.disabled && !f.readOnly);
+  const keyboard = window.mathVirtualKeyboard;
+  if (!keyboard.visible && fields.length === 0) return;
+  e.preventDefault();
+  e.stopPropagation();
+  if (keyboard.visible) {
+    keyboard.hide();
+    return;
+  }
+  const field = fields.find((f) => f === document.activeElement || f.contains(document.activeElement)) ?? fields[0];
+  field?.focus();
+  keyboard.show();
 }
 
 /**
@@ -52,6 +74,7 @@ export function MathField({
   disabled?: boolean;
   label: string;
 }) {
+  const { m } = useI18n();
   const ref = useRef<MathfieldElement>(null);
   const [ready, setReady] = useState(false);
   const handlers = useRef({ onChange, onSubmit });
@@ -95,6 +118,17 @@ export function MathField({
   useEffect(() => {
     if (ready && ref.current) ref.current.disabled = !!disabled;
   }, [ready, disabled]);
+
+  // The field's keyboard button gets the app's tooltip, in the page's language and with the keys that press it, in
+  // place of MathLive's own English one, which it draws from data-tooltip.
+  const toggleTip = m.toggleKeyboard(keyboardKeyLabel());
+  useEffect(() => {
+    const button = ready ? ref.current?.shadowRoot?.querySelector('[part="virtual-keyboard-toggle"]') : null;
+    if (!button) return;
+    button.removeAttribute("data-l10n-tooltip");
+    button.setAttribute("data-tooltip", toggleTip);
+    button.setAttribute("aria-label", toggleTip);
+  }, [ready, toggleTip]);
 
   return (
     <math-field

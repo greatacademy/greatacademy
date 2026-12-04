@@ -51,7 +51,7 @@ import { Burst, Button, buttonClass, Card, ErrorNote, Ring, Spinner, useCountUp 
 import { JudgedFeedback, WritingFlow } from "../../components/WritingFlow.tsx";
 import { useRequireSession } from "../../lib/hooks.ts";
 import { useI18n } from "../../lib/i18n.tsx";
-import { checkKeyLabel } from "../../lib/keys.ts";
+import { checkKey, checkKeyLabel, skipKey, skipKeyLabel } from "../../lib/keys.ts";
 import { isMovedOn, learning } from "../../lib/rpc.ts";
 import { SubjectMark, useShowSubject, useSubjectOfCourse } from "../../lib/subject.tsx";
 
@@ -482,6 +482,26 @@ function CheckKeyHint() {
   return <kbd className="ml-1 hidden font-sans text-xs opacity-70 sm:inline">{checkKeyLabel()}</kbd>;
 }
 
+/** SkipKeyHint shows on "I don't know" the keys that press it: Ctrl or ⌘ with Shift and Enter. */
+function SkipKeyHint() {
+  return <kbd className="ml-1 hidden font-sans text-xs opacity-70 sm:inline">{skipKeyLabel()}</kbd>;
+}
+
+/** useSkipKey says "I don't know" with Ctrl or ⌘, Shift and Enter, while it can be said. */
+function useSkipKey(onSkip: (() => void) | undefined) {
+  const skip = useRef(onSkip);
+  skip.current = onSkip;
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (!skipKey(e) || !skip.current) return;
+      e.preventDefault();
+      skip.current();
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, []);
+}
+
 /** ExampleCard is a knowledge point's worked example, its solution shown in full. */
 function ExampleCard({ intro }: { intro: KnowledgePointIntro }) {
   const { m, tx } = useI18n();
@@ -621,8 +641,9 @@ function LiveVerdict({
   const here = useRef<HTMLDivElement>(null);
   useEffect(() => {
     here.current?.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    // Return, or Ctrl or ⌘ with Return as for checking, continues; Shift with them says "I don't know" and does not.
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Enter") {
+      if ((e.key === "Enter" && !e.ctrlKey && !e.metaKey && !e.shiftKey && !e.altKey) || checkKey(e)) {
         e.preventDefault();
         onContinue();
       }
@@ -653,6 +674,7 @@ function LiveVerdict({
         )}
         <Button onClick={onContinue} className="px-6">
           {m.next} <ArrowRight size={16} />
+          <CheckKeyHint />
         </Button>
       </div>
     </div>
@@ -765,6 +787,9 @@ function QuestionFlow({
   const canSubmit = response.trim() !== "" && !submit.isPending && !answered;
   const send = () => canSubmit && submit.mutate(false);
   const problem = question.problem;
+  // "I don't know" is offered for every answer but a spoken one.
+  const canSkip = question.canSkip && !answered && !submit.isPending && problem?.input?.kind.case !== "speech";
+  useSkipKey(canSkip ? () => submit.mutate(true) : undefined);
   const scenario = (problem?.parts ?? 0) > 1 ? problem?.scenario : undefined;
   const label = question.lesson && <div className="text-xs font-medium tracking-wide text-muted uppercase">{m.practice}</div>;
   const above = (
@@ -848,6 +873,7 @@ function QuestionFlow({
             {question.canSkip && (
               <Button variant="secondary" onClick={() => submit.mutate(true)} disabled={submit.isPending}>
                 {m.dontKnow}
+                <SkipKeyHint />
               </Button>
             )}
           </div>
