@@ -59,7 +59,7 @@ One topic per word would multiply the graph by tens of thousands. Instead:
 - A topic is a **batch of 8 to 12 words** related by root or meaning, within the existing granularity rules.
 - A review samples words from its batch, so the engine does not change.
 - Instruction concentrates on words useful across subjects, the second of the three tiers of Beck, McKeown and Kucan. Domain terms are taught inside the knowledge units that need them.
-- If the pilot shows that words within a batch are forgotten at very different rates, the engine gains a word-level memory state. That is a later decision, made from data.
+- Each word is also kept one by one, with a memory of its own, in [By Heart](by-heart.md), designed and not yet built. The batch stays the unit that is taught.
 
 ## 5. Reading Volume and Knowledge
 

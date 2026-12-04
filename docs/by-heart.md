@@ -1,0 +1,126 @@
+# By Heart
+
+> English | [简体中文](by-heart.zh-CN.md)
+
+This document designs **By Heart**: how a learner keeps what a subject asks to be known outright, the characters, the words and the texts recited, after its lessons have taught them. It is designed and not yet built; [By Heart Development Plan](by-heart-development-plan.md) says in what order it is built. It adds to [Learning Engine](learning-engine.md) and [Content](content.md) and changes neither's rules for topics.
+
+## 1. Why
+
+Most of what the engine teaches is skill: a topic is learned by solving, and solving a later topic practices the earlier ones, which is where the engine's efficiency comes from ([Learning Engine §4](learning-engine.md#4-repetitions-and-fire)). Some of a language is not like that. A character, a word, a poem is known or not, one by one; knowing 花 does nothing for 草, and no later topic recites an earlier poem. The research notes foresaw it: such material is "close to flashcards" ([The Math Academy Way §9](the-math-academy-way.md#9-implications-for-great-academy)).
+
+Today these are taught in batches, each batch a topic: twelve characters to recognize, ten to write, eight to twelve words, one text to recite. The engine remembers the batch. A review of a batch asks three to five questions, so most of its items are not asked; a learner who forgets two characters of twelve is seen to hold the batch or to have lost it, and neither is true. Recited texts encompass nothing and are encompassed by nothing, so every review of one is explicit.
+
+By Heart gives each of these its own memory, and the learner a short, pleasant way to keep them.
+
+**The name.** In Chinese it is 积累, the curriculum standard's own word for what a learner gathers and keeps (积累与运用, 日积月累). What is kept is an **item**, 条目, so that "knowledge point" keeps its meaning.
+
+## 2. Items
+
+An **item** is one thing known by heart: a character, a word or idiom, or a text to recite. A subject declares its items; mathematics has none.
+
+| Field | Meaning |
+| :--- | :--- |
+| `id` | Kebab case, unique in the subject, never changed once published, as a topic's id |
+| `kind` | `character`, `word` or `text` |
+| `faces` | The ways it is asked, each naming the topic and knowledge point that teach it |
+| What it shows | Its text, reading, meaning, sentences, picture and recordings, as its topics already hold them |
+
+**Faces.** An item is asked from three sides, easier to harder:
+
+| Face | Asks | Character | Word | Text |
+| :--- | :--- | :--- | :--- | :--- |
+| `recognize` | To know it on meeting it | Its reading, from its form | Its meaning, or the word for a picture or a recording | Which line has a meaning; which is written right |
+| `recall` | To bring it back from a cue | Its form among near ones, from its reading and a word | The word for a meaning, typed or spelled | The next line, the line before, the rest of a half line |
+| `produce` | To give it whole | Written by hand from memory | Written by hand or spelled with nothing shown | Every line in order, typed; later aloud |
+
+A face is a knowledge point's generator held to one item, so its problems, checkers, wrong answers and feedback are the ones the lessons use, and nothing is written twice. Each face belongs to the topic that teaches it: a character's `recognize` to its recognition batch, its `produce` to its writing batch, often a different grade.
+
+**Open items.** A face is **open** once its topic is learned, in a lesson or by a diagnostic; an item is open when any face is. By Heart teaches nothing: what is not yet taught is not asked.
+
+The compiler lists the items in the compiled subject and rejects an item whose face names no knowledge point, or two items with one id. Each content package records its item ids beside its topic ids ([Content §7](content.md#7-the-compiler)).
+
+## 3. Memory
+
+Each open item has its own memory, apart from its topics'. Items are independent of one another, which is the case the Free Spaced Repetition Scheduler is made for ([FSRS](fsrs.md)); the reasons that keep it from topics, the knowledge graph and FIRe, do not hold here.
+
+| Field | Meaning |
+| :--- | :--- |
+| `stability` | The days after which the chance of recall falls to 90% |
+| `difficulty` | From 1 to 10 |
+| `last` | When it was last asked and graded |
+| `lapses` | How often it was forgotten after being held |
+
+The chance of recall falls with time by FSRS's power curve; stability and difficulty are updated by FSRS-6's rules with its published default parameters, implemented in `libs/engine` as pure functions. An item is **due** when its chance of recall falls to `recallRetention`. An item never asked is due as soon as it opens.
+
+**The grade** is read from the answer, never asked of the learner, as everywhere in the product:
+
+| Answer | Grade |
+| :--- | :--- |
+| Wrong, or "I don't know" | Again |
+| Right after a hint, or slower than the face's `recallSlowSeconds` | Hard |
+| Right on `produce` within `recallFastSeconds` | Easy |
+| Otherwise right | Good |
+
+Only an item's first answer in a session is graded.
+
+**The face asked** follows the memory: `recognize` while stability is under `recallRecognizeDays`, `recall` under `recallProduceDays`, `produce` after, each only if open; a harder face not yet open leaves the hardest open one. So an item is first met the easy way and is in the end asked whole, and a choice among four, which can be passed by elimination, is never what shows that an item is held.
+
+These values come from FSRS's defaults and our judgment. Roadmap P10 fits them to real answers, and since the state is a fold over events, a change applies to every learner by replaying.
+
+## 4. A session
+
+A By Heart session is short and is always the learner's choice.
+
+- **What it holds.** Up to `recallSessionItems` due items, those likeliest forgotten first, mixed across kinds.
+- **An answer.** The verdict comes at once, with the whole item: its picture, its recording played, its meaning and sentences, a character's stroke order, a line's neighbors. This is where the pictures and recordings already made are used, and where new ones go.
+- **A miss.** An item answered wrongly comes back `recallRetryAfter` items later on another face, up to `recallRetries` times, ungraded: the session ends with it said right, and the memory keeps the first answer.
+- **A text** is one item. Its `recall` asks a few of its lines, its `produce` all of them; the grade is Again when under half are right, Hard when not all are.
+- **The end.** How many were held, which were missed, and when the next are due.
+
+Nothing here is timed against the learner, and nothing is lost by stopping: the answers given are kept.
+
+## 5. With the rest of the engine
+
+- **Events.** A session ends as one `recall` event: each item, its face and its grade. Item memory is a fold over these events as topic memory is over the others ([Learning Engine §1](learning-engine.md#1-state-and-events)).
+- **Credit to topics.** A session gives each topic implicit credit of `recallCredit` × the share of that topic's items answered right in it, under the conditions of other implicit credit ([Learning Engine §4](learning-engine.md#4-repetitions-and-fire)). A learner who keeps their items thereby has fewer reviews of the batches. A miss neither credits nor penalizes a topic: it is one item's lapse, and the item's own memory answers for it.
+- **Not a task.** By Heart is not among the tasks the engine offers, never precedes or replaces a lesson or a review, is not quizzed or asked by a diagnostic, and no course's completion or promotion waits for it. The engine still chooses what is learned; By Heart only keeps it.
+- **XP.** A session earns one XP for each `recallItemsPerXp` items first answered right, while By Heart's XP is below `recallXpShare` of the subject's; above that a session runs and earns nothing. The rule for blown-off tasks applies ([Learning Engine §10](learning-engine.md#10-xp)).
+
+## 6. Parameters
+
+| Parameter | Value | Rationale |
+| :--- | :--- | :--- |
+| `recallRetention` | 0.9 | FSRS's default; an item is asked while it is still likely held |
+| `recallRecognizeDays`, `recallProduceDays` | 2, 21 | An item just met is recognized; one held three weeks is asked whole |
+| `recallSlowSeconds`, `recallFastSeconds` | 10 (25 on `produce`), 8 | A known item comes quickly; writing takes longer |
+| `recallSessionItems` | 20 | About five minutes |
+| `recallRetryAfter`, `recallRetries` | 4, 2 | Far enough not to be an echo, near enough to mend |
+| `recallCredit` | 0.25 | As reading: lighter than a review |
+| `recallItemsPerXp`, `recallXpShare` | 4, 0.2 | XP is minutes of work; a fifth of the XP at most, so that keeping never crowds out learning |
+
+## 7. What the learner sees
+
+A subject with items has a fourth page, **By Heart** (积累), beside Learn, Progress and Course ([Experience §3](experience.md#3-pages-of-a-subject)):
+
+- how many items are due, and a button to begin;
+- what has been gathered, by kind: characters, words, texts, each item lit by how firmly it is held, to open and look at whole, with its picture and recording;
+- how many are held, and how many are due in the coming week.
+
+Learn shows a card for By Heart, after the tasks and marked optional, when at least `recallOfferDue` (10) items are due. A guardian sees the counts with the rest of the learner's progress.
+
+## 8. Subjects
+
+**Chinese.** Characters, one item each, with `recognize` and `recall` from the recognition batches and `produce` from the writing batches; the words and idioms of the native courses and the words of the levels; the recited texts. The standard's lists decide what is an item, as they decide the batches ([Chinese Curriculum](chinese-curriculum.md)).
+
+**English.** The words of the level courses and of the native courses. No standard the subject follows lists texts to learn by heart, so it has none; rhymes may be added if one does.
+
+**What is still to be made**, none of it needed to begin:
+
+- recordings for the words of the native Chinese grades from the third on, and pictures for them;
+- phonetic spellings for English words;
+- reciting aloud, as a spoken `produce`, under the rules for spoken answers;
+- the recited texts the standard asks for and the courses do not yet hold ([Chinese Curriculum §18](chinese-curriculum.md)).
+
+## 9. Checks
+
+`tools/simulate` runs students who use By Heart and who do not, and counts, beside what it counts already ([Field Notes §4](engine-field-notes.md#4-what-the-simulator-sees)): the reviews of batches saved, the items due each day, and what a learner should never meet here, an item asked that was never taught, the same item graded twice in a day, or a day's due items beyond what a session holds for a learner who comes every day.

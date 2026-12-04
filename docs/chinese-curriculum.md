@@ -243,7 +243,7 @@ The core stays subject-agnostic, but three of its assumptions are English's.
 - **Characters as data.** A subject may define characters, as English defines a lexicon: form, readings, components, strokes, tier and levels. The compiler checks that a batch's components are taught before it.
 - **New inputs.** `strokes` and `pinyin` join the input kinds, with their checkers in `libs/subject-chinese` and their pads in the apps.
 
-Everything else is reused: `t(en, zh)` with Chinese being learned written in both locales the same, item banks, passages, recordings, judged writing, conversations and the voice service. The engine needs no change: character and word batches are topics, and if the pilot shows that characters within a batch are forgotten at very different rates, the engine gains item-level memory then, as was decided for English words.
+Everything else is reused: `t(en, zh)` with Chinese being learned written in both locales the same, item banks, passages, recordings, judged writing, conversations and the voice service. The engine needs no change: character and word batches are topics, and each character, word and recited text is also kept one by one, with a memory of its own, in [By Heart](by-heart.md), designed and not yet built.
 
 ## 13. Sources of Content and Rights
 
