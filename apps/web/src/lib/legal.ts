@@ -26,7 +26,7 @@ const versionZh = "2026 年 12 月版。影响到你的修改生效之前，我�
 export const OPERATOR_EN = "CaredMore Inc.";
 const OPERATOR_ZH = "CaredMore Inc.";
 /** ADDRESS is the operator's mailing address. */
-export const ADDRESS = "1111B S Governors Ave STE 39022, Dover, DE 19904, USA";
+const ADDRESS = "1111B S Governors Ave STE 39022, Dover, DE 19904, USA";
 /** SUPPORT is the email address of customer support, shown in the footer of every public page. */
 export const SUPPORT = "support@greatacademy.dev";
 /** PRIVACY is the email address for questions about personal data. */

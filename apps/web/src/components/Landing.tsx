@@ -27,7 +27,7 @@ import { dollars } from "../lib/billing-text.ts";
 import { catalogFigures } from "../lib/catalog-figures.ts";
 import { useI18n } from "../lib/i18n.tsx";
 import { type SubjectPitch, type TryQuestion, useLandingText } from "../lib/landing-text.ts";
-import { ADDRESS, OPERATOR_EN, PRIVACY, SUPPORT } from "../lib/legal.ts";
+import { OPERATOR_EN, PRIVACY, SUPPORT } from "../lib/legal.ts";
 import { usePagesText } from "../lib/pages-text.ts";
 import { billing } from "../lib/rpc.ts";
 import { SubjectMark, useCatalog } from "../lib/subject.tsx";
@@ -638,7 +638,7 @@ export function EndBand() {
 
 /**
  * LandingFooter links the subjects, the catalog, the pages that explain Great Academy and the legal pages, and gives the
- * email addresses of customer support and of privacy questions, with the operator and its mailing address.
+ * email addresses of customer support and of privacy questions, with the operator.
  */
 export function LandingFooter() {
   const t = useLandingText();
@@ -755,7 +755,6 @@ export function LandingFooter() {
       </div>
       <div className={`${inner} flex flex-wrap gap-x-4 gap-y-1 border-t border-line py-6 text-xs text-muted`}>
         <span>© {OPERATOR_EN}</span>
-        <span>{ADDRESS}</span>
         <a href={`mailto:${SUPPORT}`} className="transition hover:text-ink">
           {SUPPORT}
         </a>
