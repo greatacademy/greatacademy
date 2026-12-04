@@ -10,7 +10,7 @@ This is the data protection impact assessment of Great Academy for learners unde
 
 | | |
 | :--- | :--- |
-| Controller | CaredMore Inc., a Delaware company, [registered postal address] |
+| Controller | CaredMore Inc., a Delaware company; mailing address 1111B S Governors Ave STE 39022, Dover, DE 19904, USA |
 | Assessed by | [name], with the help of an AI agent working in the repository |
 | Approved by | [the operator's highest authority, and the privacy officer] |
 | Covers | Accounts, consent, study, AI-judged writing (`writing`), recorded speech (`speech`), conversation (`conversation`), research recordings (`research`), billing and the admin console, for children and teens in the markets of [Minors' Data](minors-data.md) §4 |
