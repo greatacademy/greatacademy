@@ -452,14 +452,12 @@ async function disputeEvidence(db: Db, p: PaymentRow, plan: PlanRow, site: strin
   const what = plan.scope === ALL_SUBJECTS ? "all subjects" : `the subject ${plan.scope}`;
   const renews = plan.account === "card";
   const agreed = await latestLog(db, plan.payerId, AGREED_ACTION, plan.createdAt);
-  const statements = agreed ? (JSON.parse(agreed.detail) as { statements?: string[]; version?: string; refunds?: string }) : undefined;
-  // Payers who agreed before refunds ended (no "refunds" in the log) were told their first monthly payment could be refunded.
-  const noRefunds = statements?.refunds === "none";
+  const statements = agreed ? (JSON.parse(agreed.detail) as { statements?: string[]; version?: string }) : undefined;
   const minutes = plan.learnerId ? Math.round((await studiedMs(db, plan.learnerId, p.paidAt)) / 60_000) : 0;
   const reminded = !p.first && plan.remindedFor !== null && Math.abs(plan.remindedFor.getTime() - p.paidAt.getTime()) < 3 * DAY;
   const lines = [
     agreed && statements
-      ? `Before paying, on ${agreed.at.toISOString()}, the payer ticked these statements on our plans page (texts of version ${statements.version ?? ""}): ${(statements.statements ?? []).join(", ")}. "terms" is agreement to the Terms of Service; "renewal" that the plan renews until cancelled online; ${noRefunds ? '"refund" that the plan starts at once, which ends any right to withdraw, and that payments are not refunded except where the law requires.' : '"refund" that only a first monthly payment can be refunded, within 30 days.'}`
+      ? `Before paying, on ${agreed.at.toISOString()}, the payer ticked these statements on our plans page (texts of version ${statements.version ?? ""}): ${(statements.statements ?? []).join(", ")}. "terms" is agreement to the Terms of Service; "renewal" that the plan renews until cancelled online; "refund" that the plan starts at once, which ends any right to withdraw, and that payments are not refunded except where the law requires.`
       : "",
     p.first
       ? "This was the plan's first payment, made by the payer on Stripe Checkout."
@@ -476,9 +474,7 @@ async function disputeEvidence(db: Db, p: PaymentRow, plan: PlanRow, site: strin
         ? `After this payment, from ${day(p.paidAt)}, the learner covered by the plan studied for ${minutes} minutes in the account.`
         : "",
     cancellationPolicy: `Terms of Service, ${site}/legal/terms, agreed before paying: a card plan renews at the end of each period until cancelled online under Settings; cancelling stops renewal and the plan lasts to the end of the paid period. We email 7 days before a monthly plan renews and 30 days before a yearly one, saying how to cancel.`,
-    refundPolicy: noRefunds
-      ? `Refund policy, ${site}/legal/refunds, agreed before paying: every subject can be tried free before paying, and payments are not refunded, except where the law requires.`
-      : `Refund policy, ${site}/legal/refunds, agreed before paying: an account's first payment, if it buys a month, can be refunded in full from Settings within 30 days; yearly payments and renewals are not refunded, except where the law requires.`,
+    refundPolicy: `Refund policy, ${site}/legal/refunds, agreed before paying: every subject can be tried free before paying, and payments are not refunded, except where the law requires.`,
     uncategorized: lines.filter(Boolean).join(" "),
   };
 }
@@ -693,7 +689,6 @@ export function billingService(deps: BillingDeps): ServiceImpl<typeof BillingSer
       });
       await recordAgreement(db, userId, deps.now(), {
         statements: method === "card" ? ["terms", "renewal", "refund"] : ["terms", "refund"],
-        refunds: "none",
         scope: req.scope,
         interval,
         method,

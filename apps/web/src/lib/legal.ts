@@ -32,7 +32,6 @@ const PRIVACY = "privacy@greatacademy.dev";
 /** REFUNDS_EN are the refund rules, the same in the Terms and on the refund policy page. */
 const REFUNDS_EN: readonly string[] = [
   "Every subject can be tried free before paying: its diagnostic and its first new topics, with their reviews and quizzes. So, except as below or where the law of your country requires otherwise, payments are not refunded, in full or in part, except as credit toward an upgrade.",
-  `An account's first payment, if made before 3 December 2026 and for a month, keeps the refund the earlier terms gave it: it can be refunded in full within 30 days of that payment. Write to ${SUPPORT}.`,
   "A plan starts as soon as it is paid, at your request. Where the law lets you give up a period to withdraw from a digital service that starts at once, you agree when you pay that the plan starts at once and that the period ends then. Nothing here limits a right the law does not allow you to give up.",
   `Brazil: under Article 49 of the Consumer Protection Code, you may cancel any purchase made online within 7 days of buying it, without a reason, and get all of it back. Write to ${SUPPORT}. Nothing above about giving up a withdrawal period applies in Brazil.`,
   "Australia: our services come with guarantees that cannot be excluded under the Australian Consumer Law. For a major failure you may cancel and get a refund for the unused part, or compensation for the drop in value.",
@@ -43,7 +42,6 @@ const REFUNDS_EN: readonly string[] = [
 /** REFUNDS_ZH are the refund rules in Chinese, the same in the Terms and on the refund policy page. */
 const REFUNDS_ZH: readonly string[] = [
   "每个学科都可以在付款前免费试用：它的入学诊断和最初的若干新主题，以及它们的复习和小测。因此，除下文所述或你所在国家法律另有规定外，付款一律不退款，也不按比例退款；升级时的抵扣除外。",
-  `账号的第一笔付款如果在 2026 年 12 月 3 日之前、购买的是一个月，仍享有旧条款给予的退款：可以在付款后 30 天内全额退款，请写信至 ${SUPPORT}。`,
   "方案应你的要求在付款后立即开始。若法律允许你放弃对立即开始的数字服务的撤回期限，你在付款时同意方案立即开始，该期限随之结束。本条不限制任何依法不得放弃的权利。",
   `巴西：依据《消费者保护法典》第 49 条，你可以在任何一次在线购买后 7 天内无理由取消并获得全额退款，请写信至 ${SUPPORT}。上述放弃撤回期限的约定不适用于巴西。`,
   "澳大利亚：我们的服务附带《澳大利亚消费者法》规定的、不可排除的保障。服务出现重大故障时，你可以取消并就未使用的部分获得退款，或就价值减损获得补偿。",
