@@ -7977,6 +7977,14 @@ export const notDrawn: readonly string[] = [
   "环绕",
   "围绕",
   "绕道",
+  "刀刃",
+  "刀柄",
+  "锯齿",
+  "迎刃而解",
+  "游刃有余",
+  "刨根问底",
+  "船舵",
+  "方向舵",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
