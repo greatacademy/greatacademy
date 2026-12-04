@@ -190,6 +190,7 @@ const messages = {
         ? `${due} items you have learned are due. A few minutes keeps them.`
         : `${fresh} items you have learned are waiting to be kept.`,
     byHeartAgain: "Once more",
+    byHeartDone: "Kept for today",
     itemCharacters: "Characters",
     itemWords: "Words",
     itemTexts: "Texts",
@@ -839,6 +840,7 @@ const messages = {
     byHeartCard: (due: number, fresh: number) =>
       due > 0 ? `有 ${due} 个学过的条目到期了，花几分钟把它们留住。` : `有 ${fresh} 个学过的条目等着记牢。`,
     byHeartAgain: "再来一次",
+    byHeartDone: "今天的积累完成了",
     itemCharacters: "字",
     itemWords: "词",
     itemTexts: "篇目",

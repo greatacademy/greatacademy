@@ -1234,13 +1234,15 @@ function ResultView({ session, result, learner, fresh }: { session: Session; res
   const headline =
     kind === "diagnostic"
       ? m.placedResult(result.placed)
-      : kind === "lesson"
-        ? result.passed
-          ? m.lessonPassed
-          : m.failed
-        : result.passed
-          ? m.passed
-          : m.failed;
+      : kind === "recall"
+        ? m.byHeartDone
+        : kind === "lesson"
+          ? result.passed
+            ? m.lessonPassed
+            : m.failed
+          : result.passed
+            ? m.passed
+            : m.failed;
   const total = result.asked + result.unanswered;
   return (
     <div className="space-y-4">

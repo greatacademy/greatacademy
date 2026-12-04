@@ -1309,11 +1309,13 @@ function ResultView(props: { session: Session; result: Result; subject: Subject 
   const headline =
     kind === "diagnostic"
       ? m().placedResult(result.placed)
-      : kind === "lesson" && result.passed
-        ? m().lessonPassed
-        : result.passed
-          ? m().passed
-          : m().failed;
+      : kind === "recall"
+        ? m().byHeartDone
+        : kind === "lesson" && result.passed
+          ? m().lessonPassed
+          : result.passed
+            ? m().passed
+            : m().failed;
   const itemPlace = (item: ResultItem): ReportPlace => ({
     courseId: props.session.courseId,
     sessionId: props.session.id,
