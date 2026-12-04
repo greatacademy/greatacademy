@@ -2,6 +2,7 @@ import type { MessageInitShape } from "@bufbuild/protobuf";
 import type { Figure, InputSpec, KnowledgePointLesson, PassageView, Problem, ProblemRef, Sound, Text } from "@ga/content";
 import { MAX_SPEECH_SECONDS } from "@ga/content";
 import {
+  diagnosticBound,
   diagnosticCandidates,
   diagnosticStart,
   homeCourse,
@@ -154,7 +155,7 @@ export function taskMessage(c: CourseEntry, task: Task, state: LearnerState): Me
       return {
         kind: {
           case: "diagnostic",
-          value: { maxQuestions: diagnosticStart(c.planner, state, candidates).maxQuestions, supplemental, topics: candidates.length },
+          value: { maxQuestions: diagnosticBound(diagnosticStart(c.planner, state, candidates)), supplemental, topics: candidates.length },
         },
       };
     }

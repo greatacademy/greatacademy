@@ -243,11 +243,17 @@ export function supplementalDue(pl: Planner, state: LearnerState): boolean {
 }
 
 /**
- * retakeEvent is the event that starts a course's diagnostic over at time at: it forgets the course's topics that a
- * diagnostic placed, so they are asked again, and keeps those taught in lessons.
+ * retakeEvent is the event that starts a course's diagnostic over at time at: it forgets the topics of the course's scope
+ * that its own diagnostic placed, so they are asked again. It keeps those taught in lessons, and those another course's
+ * diagnostic placed: retaking one course's diagnostic measures that course again, not the earlier ones. A topic placed
+ * before the course was recorded counts as the course's own.
  */
 export function retakeEvent(pl: Planner, state: LearnerState, at: number): Extract<EngineEvent, { type: "retake" }> {
-  const forgotten = pl.scope.topics.filter((t) => state.topics[t]?.placed === true);
+  const course = pl.scope.course;
+  const forgotten = pl.scope.topics.filter((t) => {
+    const s = state.topics[t];
+    return s?.placed === true && (s.placedIn === undefined || s.placedIn === course);
+  });
   return { type: "retake", at, course: pl.scope.course, forgotten };
 }
 

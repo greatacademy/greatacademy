@@ -3,6 +3,7 @@ import { describe, expect, it } from "vitest";
 
 import {
   answerDiagnostic,
+  diagnosticBound,
   diagnosticLength,
   diagnosticPool,
   finishDiagnostic,
@@ -325,6 +326,29 @@ describe("diagnostic", () => {
       );
       expect(plenty.foundationQuestions).toBeUndefined();
     });
+    it("are asked about after the other questions while the evidence falls short but could still reach the rate", () => {
+      const infer = { minAnswers: 8, rate: 0.85, more: 4 };
+      const foundations = ["a", "b", "c", "d", "e"];
+      // The one question of its length goes to a course topic, answered wrongly.
+      const at = (evidence: { known: number; missed: number }) =>
+        answerDiagnostic(
+          graph,
+          { candidates, known: [], unknown: [], asked: [], maxQuestions: 1, foundations, evidence, infer },
+          "g",
+          false,
+        );
+      // Six of seven right, short of the eight pieces needed: one more question, and the next right answer infers them.
+      const short = at({ known: 6, missed: 1 });
+      const more = nextDiagnosticTopic(graph, short);
+      expect(foundations).toContain(more);
+      expect(diagnosticBound(short)).toBe(5);
+      expect(nextDiagnosticTopic(graph, answerDiagnostic(graph, short, "a", true))).toBeUndefined();
+      // Two of five right cannot reach the rate in four more questions.
+      expect(nextDiagnosticTopic(graph, at({ known: 2, missed: 3 }))).toBeUndefined();
+      // A diagnostic begun before stops at its length.
+      const { infer: _, ...before } = short;
+      expect(nextDiagnosticTopic(graph, before)).toBeUndefined();
+    });
     it("do not count answers on course topics", () => {
       const asked = right(8).map((correct) => ({ topic: "g", correct }));
       expect(finishDiagnostic(scoped, { candidates, known: [], unknown: [], asked, maxQuestions: 30 }).known).toEqual([]);
@@ -506,6 +530,15 @@ describe("starting over", () => {
     expect(diagnosticDue(planner, s)).toBe(true);
     expect(nextTasks(planner, s, T0 + 3 * DAY)).toEqual([{ kind: "diagnostic" }]);
     expect([s.xp, s.xpAtLastQuiz, s.quizzes, s.read]).toEqual([before.xp, before.xpAtLastQuiz, before.quizzes, before.read]);
+  });
+  it("keeps on a retake what another course's diagnostic placed", () => {
+    const earlier = applyEvent(ctx, before, { type: "placed", at: T0 + 2 * DAY, course: "earlier", known: ["d"], tested: [] });
+    expect(earlier.topics.d).toMatchObject({ placed: true, placedIn: "earlier" });
+    expect(retakeEvent(planner, earlier, T0 + 3 * DAY).forgotten).toEqual(["a", "b"]);
+    // A topic placed before the course was recorded counts as the course's own.
+    const { placedIn: _, ...unrecorded } = earlier.topics.d!;
+    const legacy = { ...earlier, topics: { ...earlier.topics, d: unrecorded } };
+    expect(retakeEvent(planner, legacy, T0 + 3 * DAY).forgotten).toEqual(["a", "b", "d"]);
   });
   it("resets the subject's knowledge and keeps the record of work", () => {
     const s = applyEvent(ctx, { ...before, blowOffs: 2 }, { type: "reset", at: T0 + 3 * DAY });

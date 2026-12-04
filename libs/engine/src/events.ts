@@ -79,8 +79,8 @@ export type TaskEvent =
  */
 export type StartOverEvent =
   /**
-   * retake forgets the topics of a course that only a diagnostic placed, so the course's diagnostic is offered again;
-   * topics taught in lessons stay. See retakeEvent.
+   * retake forgets the topics of a course's scope that its own diagnostic placed, so the diagnostic is offered again;
+   * topics taught in lessons, or placed by another course's diagnostic, stay. See retakeEvent.
    */
   | { readonly type: "retake"; readonly at: number; readonly course: string; readonly forgotten: readonly string[] }
   /** reset forgets every topic of the subject and every diagnostic, as if the learner had just started. */
@@ -109,7 +109,7 @@ export function applyEvent(ctx: EngineContext, state: LearnerState, e: EngineEve
 }
 
 /**
- * startOver applies a retake or a reset. A retake forgets the topics of the course that only the diagnostic placed; a
+ * startOver applies a retake or a reset. A retake forgets the topics its event names, those the course's own diagnostic placed; a
  * reset forgets every topic. Either way the next task of the course is its diagnostic again.
  */
 function startOver(state: LearnerState, e: StartOverEvent): LearnerState {
@@ -134,7 +134,7 @@ function applyTask(ctx: EngineContext, state: LearnerState, e: TaskEvent): Learn
       const conditional = new Set(e.conditional ?? []);
       for (const t of e.known) {
         if (next.topics[t]?.learned || !g.graph.topics.has(t)) continue;
-        const s = newTopicState(e.at, p.placedRepNum + (tested.has(t) ? 0.5 : 0), 1, true);
+        const s = { ...newTopicState(e.at, p.placedRepNum + (tested.has(t) ? 0.5 : 0), 1, true), placedIn: e.course };
         next = setTopic(next, t, conditional.has(t) ? { ...s, conditional: true } : s);
       }
       return next;

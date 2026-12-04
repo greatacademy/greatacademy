@@ -6,6 +6,8 @@ export interface TopicState {
   readonly learned: boolean;
   /** placed marks topics learned through the diagnostic rather than a lesson. */
   readonly placed?: boolean;
+  /** placedIn is the course whose diagnostic placed the topic; absent for topics placed before it was kept. */
+  readonly placedIn?: string;
   /** conditional marks a topic the diagnostic placed on evidence partly against it: it is taught again if its first review fails. */
   readonly conditional?: boolean;
   /** learnedAt is when the topic was learned. */

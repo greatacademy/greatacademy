@@ -29,6 +29,19 @@ export interface DiagnosticProgress {
   readonly foundationQuestions?: number;
   /** evidence is what the learner's state showed of the course's foundations when the diagnostic began. */
   readonly evidence?: FoundationEvidence;
+  /** infer is how the foundations left unresolved are inferred, and how many more questions on them may follow the others; absent in diagnostics begun before it. */
+  readonly infer?: FoundationInference;
+}
+
+/**
+ * FoundationInference is the rule that places the foundations a diagnostic left unresolved: at least minAnswers pieces of
+ * evidence, of which at least rate are right. When the questions run out and the evidence falls short of the rule but
+ * could still reach it, up to more questions on foundations follow.
+ */
+export interface FoundationInference {
+  readonly minAnswers: number;
+  readonly rate: number;
+  readonly more: number;
 }
 
 /**
@@ -163,7 +176,38 @@ export function startDiagnostic(
     foundations: foundations.topics,
     foundationQuestions: questions,
     evidence: foundations.evidence,
+    infer: { minAnswers: foundations.minAnswers, rate: pl.params.inferFoundationsRate, more: pl.params.inferFoundationsMoreQuestions },
   };
+}
+
+/** diagnosticBound is the most questions a diagnostic may ask: its length and the questions on foundations that may follow. */
+export function diagnosticBound(d: DiagnosticProgress): number {
+  return Math.min(d.candidates.length, d.maxQuestions + (d.infer?.more ?? 0));
+}
+
+/** foundationTally counts the evidence on foundations: the answers on them and what the state showed when it began. */
+function foundationTally(d: DiagnosticProgress): { pieces: number; right: number } {
+  const foundations = new Set(d.foundations ?? []);
+  const answers = d.asked.filter((a) => foundations.has(a.topic));
+  const evidence = d.evidence ?? { known: 0, missed: 0 };
+  return {
+    pieces: answers.length + evidence.known + evidence.missed,
+    right: answers.filter((a) => a.correct).length + evidence.known,
+  };
+}
+
+/**
+ * moreOnFoundations tells whether a diagnostic whose questions ran out asks one more on foundations: while the evidence
+ * does not yet let it infer them, but would if every question left were answered right. Evidence just short of the rate
+ * then decides by more answers rather than by one slip either way.
+ */
+function moreOnFoundations(d: DiagnosticProgress): boolean {
+  if (!d.infer) return false;
+  const left = diagnosticBound(d) - d.asked.length;
+  if (left <= 0) return false;
+  const { pieces, right } = foundationTally(d);
+  if (pieces >= d.infer.minAnswers && right >= d.infer.rate * pieces) return false;
+  return right + left >= d.infer.rate * (pieces + left);
 }
 
 function unresolved(d: DiagnosticProgress): string[] {
@@ -177,18 +221,21 @@ function unresolved(d: DiagnosticProgress): string[] {
  * a binary search over what is still open. Whichever the answer, it resolves much, and a question halfway up what is
  * open is answered right about half the time, whatever the learner's level. Ties go to the question that resolves
  * more in all, then to the earlier in teaching order. The questions owed to foundations are asked last, among the
- * foundations still open. It returns undefined when the diagnostic is over.
+ * foundations still open, and so are those that may follow the others (moreOnFoundations). It returns undefined when
+ * the diagnostic is over.
  */
 export function nextDiagnosticTopic(g: EngineGraph, d: DiagnosticProgress): string | undefined {
   const open = unresolved(d);
-  if (open.length === 0 || d.asked.length >= d.maxQuestions) return undefined;
+  if (open.length === 0) return undefined;
   const openSet = new Set(open);
   const foundations = new Set(d.foundations ?? []);
-  const owed = (d.foundationQuestions ?? 0) - d.asked.filter((a) => foundations.has(a.topic)).length;
   const openFoundations = open.filter((t) => foundations.has(t));
+  const over = d.asked.length >= d.maxQuestions;
+  if (over && (openFoundations.length === 0 || !moreOnFoundations(d))) return undefined;
+  const owed = (d.foundationQuestions ?? 0) - d.asked.filter((a) => foundations.has(a.topic)).length;
   const openPool = (d.pool ?? []).filter((t) => openSet.has(t));
   const choices =
-    owed > 0 && owed >= d.maxQuestions - d.asked.length && openFoundations.length > 0
+    over || (owed > 0 && owed >= d.maxQuestions - d.asked.length && openFoundations.length > 0)
       ? openFoundations
       : openPool.length > 0
         ? openPool

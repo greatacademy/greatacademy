@@ -39,6 +39,11 @@ export interface Params {
   readonly inferFoundationsMinAnswers: number;
   /** inferFoundationsRate is the fraction of those answers that must be correct for it to place them as known. */
   readonly inferFoundationsRate: number;
+  /**
+   * inferFoundationsMoreQuestions is how many questions on foundations may follow a diagnostic's others while the
+   * evidence falls short of inferring the foundations but could still reach it.
+   */
+  readonly inferFoundationsMoreQuestions: number;
   /** adviceMinTopics is the fewest topics of an earlier course a diagnostic must have resolved before it may point the learner to that course. */
   readonly adviceMinTopics: number;
   /** adviceWeakShare is the share of that XP the answers showed unknown that makes an earlier course the better start. */
@@ -147,6 +152,7 @@ export const defaultParams: Params = {
   diagnosticReach: 3,
   inferFoundationsMinAnswers: 8,
   inferFoundationsRate: 0.85,
+  inferFoundationsMoreQuestions: 12,
   adviceMinTopics: 5,
   adviceWeakShare: 0.3,
   adviceAheadShare: 0.8,
