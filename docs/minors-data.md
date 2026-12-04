@@ -246,7 +246,7 @@ Korea lists student evaluation as high-impact. The same logic is why AI that sco
 - **Staff access.** Least privilege, approval and logs, as China's Art. 36 requires and which we apply everywhere. An annual internal audit.
 - **Representatives.** Brazil requires one. Korea's privacy act and others are to be confirmed. Each is a contract, not code.
 - **Published pages.** Privacy notice, children's notice, retention policy, vendor list with countries, and a contact, in each market's languages. A child-friendly way to ask and complain, as Australia's draft requires.
-- **The legal entity.** Which company contracts with learners decides the vendor terms, the transfer rules and who is responsible. This is undecided.
+- **The legal entity.** Which company contracts with learners decides the vendor terms, the transfer rules and who is responsible. It is CaredMore Inc., a Delaware company, which develops and operates Great Academy and is the data controller.
 
 ## 12. Vendors
 
