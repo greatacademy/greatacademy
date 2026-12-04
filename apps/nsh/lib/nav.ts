@@ -12,6 +12,7 @@ export type Route =
   | { name: "map"; courseId: string; learnerId?: string }
   | { name: "graph"; courseId: string; learnerId?: string }
   | { name: "history"; courseId: string; learnerId?: string }
+  | { name: "by-heart"; courseId: string }
   | { name: "session"; sessionId: string; learnerId?: string }
   | { name: "talk"; courseId: string; conversationId: string }
   | { name: "sign-in" }

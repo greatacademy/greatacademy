@@ -4,6 +4,7 @@ import {
   type AnsweredPart,
   type AnsweredQuestion,
   type Feedback,
+  type ItemView,
   type KnowledgePointIntro,
   type Passage,
   type ProblemView,
@@ -40,6 +41,7 @@ import { SubjectMark, usePlace } from "../lib/subject.tsx";
 import { Action, Card, colors, ErrorNote, headerStyle, Icon, Loaded, Muted, Quiet, Ring } from "../lib/ui.tsx";
 import { AnswerInput, AnswerText, Prompt } from "./Answer.tsx";
 import { Illustration } from "./Illustration.tsx";
+import { ItemCard } from "./ItemCard.tsx";
 import { Listen } from "./Listen.tsx";
 import { blurMathField, MathKeyboard, mathKeyboardHeight } from "./MathKeyboard.tsx";
 import { type ReportPlace, ReportProblem } from "./ReportProblem.tsx";
@@ -50,8 +52,9 @@ import { StepArrow, StepsBar } from "./Steps.tsx";
 import { describeTask, TaskKindChip } from "./TaskCard.tsx";
 import { JudgedFeedback, WritingFlow } from "./Writing.tsx";
 
-type Answered = { feedback: Feedback; next: Session; response: string };
-type OnAnswered = (feedback: Feedback | undefined, next: Session, response: string) => void;
+/** Answered is an answer judged at once, with its verdict and, in a By Heart session, the item its asking was about. */
+type Answered = { feedback: Feedback; next: Session; response: string; item?: ItemView };
+type OnAnswered = (feedback: Feedback | undefined, next: Session, response: string, item?: ItemView) => void;
 
 function taskLabel(session: Session): string {
   switch (session.task?.kind.case) {
@@ -759,8 +762,8 @@ function QuestionFlow(props: {
   let scroll: ScrollRef | undefined;
   // Far enough down to show what was added below, the verdict or the math keyboard; the view stops at the end.
   const toEnd = () => setTimeout(() => scroll?.scrollTo({ y: 100_000, animated: true }), 50);
-  const answered: OnAnswered = (feedback, next, given) => {
-    props.onAnswered(feedback, next, given);
+  const answered: OnAnswered = (feedback, next, given, item) => {
+    props.onAnswered(feedback, next, given, item);
     if (feedback) toEnd();
   };
   // timeUp sends what is written when a quiz's time runs out, even nothing, and the quiz ends.
@@ -775,7 +778,7 @@ function QuestionFlow(props: {
         response: skip ? "" : response(),
         skip,
       });
-      if (result.session) answered(result.feedback, result.session, skip ? "" : response());
+      if (result.session) answered(result.feedback, result.session, skip ? "" : response(), result.item);
     } catch (e) {
       // The question was answered, or the session ended, on another device: what the session is now is shown instead.
       const now = isMovedOn(e) ? await learning.getSession({ id: props.session.id }).catch(() => undefined) : undefined;
@@ -874,6 +877,8 @@ function QuestionFlow(props: {
             {(shown) => (
               <View style={{ borderColor: colors().line, borderTopWidth: 1, gap: 12, paddingTop: 12 }}>
                 <VerdictBody feedback={shown().feedback} problem={problem} live />
+                {/* A By Heart asking that this answer ended shows its item whole. */}
+                <If when={shown().item}>{(item) => <ItemCard item={item()} />}</If>
                 {/* The way on ends the card, in the flow of its content, as on the web. */}
                 <Actions end>
                   <View style={{ minWidth: 120 }}>
@@ -1564,8 +1569,8 @@ export function Player(props: { sessionId: string; learnerId?: string }) {
                           session={current()}
                           question={question}
                           answered={answered}
-                          onAnswered={(feedback, next, response) => {
-                            if (feedback) answered.set({ feedback, next, response });
+                          onAnswered={(feedback, next, response, item) => {
+                            if (feedback) answered.set({ feedback, next, response, ...(item && { item }) });
                             else latest.set(next);
                           }}
                           onContinue={() => {

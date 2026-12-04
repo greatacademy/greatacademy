@@ -15,6 +15,7 @@ import { barSpace, barsAway, colors, followPalette, OfflineNote, tabsShown } fro
 import { Access } from "./screens/Access.tsx";
 import { Goals, League, Password, Profile } from "./screens/Account.tsx";
 import { Age } from "./screens/Age.tsx";
+import { ByHeart } from "./screens/ByHeart.tsx";
 import { ChooseCourse } from "./screens/ChooseCourse.tsx";
 import { CourseMap } from "./screens/CourseMap.tsx";
 import { CourseOutline } from "./screens/CourseOutline.tsx";
@@ -141,6 +142,8 @@ function App() {
               return <TopicGraph courseId={route.courseId} learnerId={route.learnerId} />;
             case "history":
               return <History courseId={route.courseId} learnerId={route.learnerId} />;
+            case "by-heart":
+              return <ByHeart courseId={route.courseId} />;
             case "session":
               return <Player sessionId={route.sessionId} learnerId={route.learnerId} />;
             case "talk":

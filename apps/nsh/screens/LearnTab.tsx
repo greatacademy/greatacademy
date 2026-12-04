@@ -432,6 +432,33 @@ function Today(props: {
               <View style={{ marginTop: 44 }}>
                 <RecentSteps courseId={d().courseId} learnerId={props.place.learnerId} visible={props.visible} />
               </View>
+              {/* By Heart is the learner's choice, after the tasks: its card opens the page once there is something to keep. */}
+              <If when={!guarded() && d().active?.task?.kind.case !== "recall" ? d().byHeart : undefined}>
+                {(kept) => (
+                  <If when={kept().session > 0}>
+                    <View
+                      role="button"
+                      accessibilityLabel={m().byHeart}
+                      onPress={() => nav.push({ name: "by-heart", courseId: d().courseId })}
+                      style={{
+                        backgroundColor: colors().surface,
+                        borderColor: colors().line,
+                        borderRadius: 14,
+                        borderWidth: 1,
+                        gap: 4,
+                        marginTop: 16,
+                        padding: 14,
+                      }}
+                    >
+                      <View style={{ alignItems: "center", flexDirection: "row", gap: 8 }}>
+                        <Text style={{ color: colors().ink, fontSize: 16, fontWeight: "600" }}>{m().byHeart}</Text>
+                        <Muted>{m().byHeartOptional}</Muted>
+                      </View>
+                      <Muted>{m().byHeartCard(kept().due, kept().session - kept().due)}</Muted>
+                    </View>
+                  </If>
+                )}
+              </If>
               {/* Essays and conversations are the learner's own words, not opened to a guardian. */}
               <If when={!guarded()}>
                 <Essays essays={d().essays} />
