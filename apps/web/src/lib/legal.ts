@@ -22,9 +22,9 @@ export type LegalPageName = (typeof LEGAL_PAGES)[number];
 const versionEn = "Version of December 2026. We will tell you before a change that affects you takes effect.";
 const versionZh = "2026 年 12 月版。影响到你的修改生效之前，我们会先通知你。";
 
-/** OPERATOR_EN is the operator; its legal name and postal address are added here once the legal entity exists. */
-const OPERATOR_EN = "the Great Academy team";
-const OPERATOR_ZH = "Great Academy 团队";
+/** OPERATOR_EN is the company that develops and operates Great Academy, one of its products. */
+const OPERATOR_EN = "CaredMore Inc.";
+const OPERATOR_ZH = "CaredMore Inc.";
 /** SUPPORT and PRIVACY are the contact addresses. */
 const SUPPORT = "support@greatacademy.dev";
 const PRIVACY = "privacy@greatacademy.dev";
@@ -57,7 +57,7 @@ const en: Record<LegalPageName, LegalPage> = {
       {
         heading: "Who provides the service and where",
         paragraphs: [
-          `Great Academy is provided by ${OPERATOR_EN}, contact ${SUPPORT}.`,
+          `Great Academy is developed and operated by ${OPERATOR_EN}, a company incorporated in Delaware, United States. For support, contact ${SUPPORT}.`,
           "It is offered only in the markets where it has launched. It is not offered to minors in mainland China, nor to minors in any market not opened to them.",
         ],
       },
@@ -168,7 +168,7 @@ const en: Record<LegalPageName, LegalPage> = {
       {
         heading: "Who we are",
         items: [
-          `Controller of your data: ${OPERATOR_EN}.`,
+          `${OPERATOR_EN} is the data controller for personal data processed in connection with Great Academy. For privacy inquiries, contact ${PRIVACY}.`,
           `Privacy contact and data protection officer: our privacy lead, ${PRIVACY}.`,
           "You can write to us first, and you may always complain to your data protection authority, such as the FTC or your state's attorney general in the United States, the OPC or Quebec's CAI in Canada, the OAIC in Australia, the PDPC in Singapore, the PPC in Japan, the PIPC in Korea, Taiwan's authority for personal data, the PCPD in Hong Kong, or the ANPD in Brazil.",
         ],
@@ -396,7 +396,7 @@ const zh: Record<LegalPageName, LegalPage> = {
       {
         heading: "谁提供服务，在哪里提供",
         paragraphs: [
-          `Great Academy 由 ${OPERATOR_ZH}提供，联系邮箱 ${SUPPORT}。`,
+          `Great Academy 由在美国特拉华州注册成立的公司 ${OPERATOR_ZH} 开发和运营。客服联系邮箱：${SUPPORT}。`,
           "本服务只在已开放的市场提供。本服务不向中国大陆的未成年人提供，也不在未向未成年人开放的市场向未成年人提供。",
         ],
       },
@@ -501,7 +501,7 @@ const zh: Record<LegalPageName, LegalPage> = {
       {
         heading: "我们是谁",
         items: [
-          `你的数据的控制者：${OPERATOR_ZH}。`,
+          `${OPERATOR_ZH} 是与 Great Academy 相关的个人数据处理的数据控制者。隐私问题请联系 ${PRIVACY}。`,
           `隐私联系人与数据保护官：我们的隐私负责人，${PRIVACY}。`,
           "你可以先联系我们，也随时有权向所在地的数据保护机构投诉，例如美国的 FTC 或州总检察长、加拿大的 OPC 或魁北克 CAI、澳大利亚的 OAIC、新加坡的 PDPC、日本的个人信息保护委员会、韩国的个人信息保护委员会、台湾的个人资料主管机关、香港的个人资料私隐专员公署，或巴西的 ANPD。",
         ],
