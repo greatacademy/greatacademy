@@ -7103,6 +7103,23 @@ export const notDrawn: readonly string[] = [
   "治安",
   "公安",
   "巡逻",
+  "刑警",
+  "超速",
+  "交通规则",
+  "检察院",
+  "法警",
+  "牢记",
+  "遵纪守法",
+  "服兵役",
+  "法治",
+  "普法",
+  "法律援助",
+  "社会保障",
+  "养老金",
+  "低保",
+  "监护人",
+  "缩",
+  "溃",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
