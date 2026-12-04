@@ -1,0 +1,1 @@
+ALTER TABLE "learner_state" ADD COLUMN "items" jsonb;

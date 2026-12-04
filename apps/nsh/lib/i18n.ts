@@ -169,6 +169,8 @@ const messages = {
     partOf: (i: number, n: number) => `Part ${i} of ${n}`,
     reference: "Reference",
     referenceNote: (share: number) => `Look at the lesson; a right answer after it earns ${Math.round(share * 100)}% of the credit.`,
+    byHeart: "By Heart",
+    byHeartBody: (n: number) => `${n} ${n === 1 ? "item" : "items"} you have learned, asked one by one to keep them.`,
     reading: "Reading",
     readingBody: (words: number, questions: number) =>
       `${words} words, then ${questions} question${questions === 1 ? "" : "s"} on what you read.`,
@@ -793,6 +795,8 @@ const messages = {
     partOf: (i: number, n: number) => `第 ${i} 问，共 ${n} 问`,
     reference: "参考",
     referenceNote: (share: number) => `查看这一步的课程内容；之后答对只计 ${Math.round(share * 100)}% 的分数。`,
+    byHeart: "积累",
+    byHeartBody: (n: number) => `${n} 个学过的条目，逐个提问，帮你记牢。`,
     reading: "阅读",
     readingBody: (words: number, questions: number) => `${words} 个词的文章，读后回答 ${questions} 道题。`,
     resume: "继续",

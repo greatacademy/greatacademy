@@ -20,6 +20,7 @@ import {
   type EngineContext,
   type EngineGraph,
   engineGraph,
+  engineItems,
   type Params,
   type Planner,
 } from "@ga/engine";
@@ -115,7 +116,7 @@ export class Registry {
 /** read indexes a subject's catalog for the services: its graph, its courses' scopes and how its courses relate. */
 function read(subject: SubjectCatalog, source: SubjectGateway, params: Params): SubjectEntry {
   const graph: EngineGraph = engineGraph(subject.graph);
-  const ctx = { params, graph };
+  const ctx = { params, graph, ...(subject.items.size > 0 && { items: engineItems(subject) }) };
   const index = courseIndex(subject.courses, subject.sequences);
   const courses = new Map<string, CourseEntry>();
   for (const [id, course] of subject.courses) {

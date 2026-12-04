@@ -2,6 +2,7 @@ import { applyRepetition, credited } from "./fire.ts";
 import { type EngineGraph, remedialSet } from "./graph.ts";
 import { lessonSpeed } from "./lesson.ts";
 import type { Params } from "./params.ts";
+import { applyRecall, type EngineItems, type RecallResult, type RecallState, recallShares } from "./recall.ts";
 import { creditedCorrect, reviewPassed, reviewResult } from "./review.ts";
 import { clampSpeed, heldSince, type LearnerState, newTopicState, type TopicState } from "./state.ts";
 import { eventXp, nextBlowOffs, readingPassed } from "./xp.ts";
@@ -71,6 +72,14 @@ export type TaskEvent =
       readonly retake?: boolean;
       /** blownOff marks a task rushed through rather than attempted; see isBlownOff. */
       readonly blownOff?: boolean;
+    }
+  /** recall ends a By Heart session: each item's first answer, by the face asked and the grade read from it (recall.ts). */
+  | {
+      readonly type: "recall";
+      readonly at: number;
+      readonly results: readonly RecallResult[];
+      /** blownOff marks a session rushed through rather than attempted; see isBlownOff. */
+      readonly blownOff?: boolean;
     };
 
 /**
@@ -96,6 +105,22 @@ export type EngineEvent = TaskEvent | StartOverEvent;
 export interface EngineContext {
   readonly params: Params;
   readonly graph: EngineGraph;
+  /** items are the subject's items kept by heart; absent for a subject without any. */
+  readonly items?: EngineItems;
+}
+
+/**
+ * applyRecallEvent folds one event into the item state: a `recall` event grades its items, and every other event
+ * leaves them as they are. Starting a subject over keeps the memory of its items; they are asked again once their
+ * topics are learned again.
+ */
+export function applyRecallEvent(ctx: EngineContext, recall: RecallState, e: EngineEvent): RecallState {
+  return e.type === "recall" ? applyRecall(ctx.params, recall, e.at, e.results) : recall;
+}
+
+/** replayRecall folds a whole event log into the item state. */
+export function replayRecall(ctx: EngineContext, events: readonly EngineEvent[], initial: RecallState): RecallState {
+  return events.reduce((s, e) => applyRecallEvent(ctx, s, e), initial);
 }
 
 function setTopic(state: LearnerState, id: string, s: TopicState): LearnerState {
@@ -226,6 +251,19 @@ function applyTask(ctx: EngineContext, state: LearnerState, e: TaskEvent): Learn
         }
       }
       return { ...state, topics, xp, read, readingXp };
+    }
+    case "recall": {
+      const recallXp = (state.recallXp ?? 0) + Math.max(0, xp - state.xp);
+      const topics: Record<string, TopicState> = { ...state.topics };
+      // Items answered right are light practice of the topics that teach them, in the share of each topic's items; a
+      // miss is one item's lapse, which its own memory answers for.
+      if (ctx.items && !e.blownOff) {
+        for (const [topic, share] of recallShares(ctx.items, e.results)) {
+          const s = topics[topic];
+          if (s?.learned && s.speed >= 1) topics[topic] = credited(p, s, p.recallCredit * share, e.at);
+        }
+      }
+      return { ...state, topics, xp, recallXp };
     }
     case "quiz": {
       let next = state;

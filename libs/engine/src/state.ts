@@ -64,6 +64,8 @@ export interface LearnerState {
   readonly read?: readonly string[];
   /** readingXp is the XP earned by reading; absent until the first passage. */
   readonly readingXp?: number;
+  /** recallXp is the XP earned in By Heart sessions; absent until the first. */
+  readonly recallXp?: number;
   /** lastQuiz is the last quiz taken; absent until the first. */
   readonly lastQuiz?: LastQuiz;
   /** supplemented lists the topics a diagnostic was about since they were recorded, which no supplemental diagnostic asks again. */

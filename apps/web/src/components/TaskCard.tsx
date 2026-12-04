@@ -9,6 +9,7 @@ import {
   Circle,
   Compass,
   Exam,
+  Heart,
   type Icon,
 } from "@phosphor-icons/react";
 import { type ReactNode, useState } from "react";
@@ -18,7 +19,7 @@ import { Markdown } from "./Markdown.tsx";
 import { Button } from "./ui.tsx";
 
 /** TaskKind is a kind of task, as the dashboard offers it and a session runs it. */
-export type TaskKind = "diagnostic" | "lesson" | "review" | "reading" | "quiz";
+export type TaskKind = "diagnostic" | "lesson" | "review" | "reading" | "quiz" | "recall";
 
 /** taskTone is the colors that mark a kind of task wherever it is named: its chip, its icon and its place on the path. */
 export const taskTone: Record<TaskKind, string> = {
@@ -27,6 +28,7 @@ export const taskTone: Record<TaskKind, string> = {
   review: "bg-warn-soft text-warn",
   reading: "bg-accent-soft text-accent",
   quiz: "bg-good-soft text-good",
+  recall: "bg-subject-soft text-on-subject-soft",
 };
 
 /** taskIcon is the icon of a kind of task. */
@@ -36,6 +38,7 @@ export const taskIcon: Record<TaskKind, Icon> = {
   review: ArrowsClockwise,
   reading: Article,
   quiz: Exam,
+  recall: Heart,
 };
 
 /** TaskKindChip names a kind of task in its colors, with its icon. */
@@ -163,6 +166,11 @@ export function TaskCard({
       title = k.value.retake ? m.quizRetake : m.quiz;
       detail = k.value.retake ? m.quizRetakeBody(k.value.questions) : m.quizBody(k.value.questions, k.value.minutes);
       xp = k.value.xp;
+      break;
+    case "recall":
+      label = m.byHeart;
+      title = m.byHeart;
+      detail = m.byHeartBody(k.value.items);
       break;
   }
   return (

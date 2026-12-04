@@ -1,6 +1,6 @@
 import type { CompiledCourse, CompiledSubject, Graph, GraphPassage, GraphTopic, WeightedEdge } from "./compile.ts";
 import type { Text } from "./text.ts";
-import type { ConversationDef, CourseDef, CriterionSpec, SequenceDef } from "./types.ts";
+import type { ConversationDef, CourseDef, CriterionSpec, ItemDef, SequenceDef } from "./types.ts";
 
 /** ManifestTopic is what serving a subject needs of a topic without its generators. */
 export interface ManifestTopic extends GraphTopic {
@@ -42,6 +42,8 @@ export interface SubjectManifest {
   readonly conversations?: readonly ConversationDef[];
   /** sequences are the routes through the subject's courses. */
   readonly sequences?: readonly SequenceDef[];
+  /** items are the subject's items kept by heart, whole: they are plain data. */
+  readonly items?: readonly ItemDef[];
 }
 
 /** CourseListing is what a list of courses shows of a course. */
@@ -85,6 +87,8 @@ export interface SubjectCatalog {
   readonly conversations: ReadonlyMap<string, ConversationDef>;
   /** sequences are the routes through the subject's courses. */
   readonly sequences: readonly SequenceDef[];
+  /** items are the subject's items kept by heart, by id in the order declared. */
+  readonly items: ReadonlyMap<string, ItemDef>;
 }
 
 /** subjectManifest writes a compiled subject as a manifest. */
@@ -115,6 +119,7 @@ export function subjectManifest(subject: CompiledSubject): SubjectManifest {
     })),
     ...(subject.def.conversations?.length && { conversations: subject.def.conversations }),
     ...(subject.def.sequences?.length && { sequences: subject.def.sequences }),
+    ...(subject.items.size > 0 && { items: [...subject.items.values()] }),
   };
 }
 
@@ -175,5 +180,6 @@ export function readManifest(manifest: SubjectManifest): SubjectCatalog {
     courses: new Map(manifest.courses.map((c) => [c.def.id, { ...c, masteryFloor: new Set(c.masteryFloor) }])),
     conversations: new Map((manifest.conversations ?? []).map((c) => [c.id, c])),
     sequences: manifest.sequences ?? [],
+    items: new Map((manifest.items ?? []).map((i) => [i.id, i])),
   };
 }

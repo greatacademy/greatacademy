@@ -1,4 +1,4 @@
-import type { EngineEvent, LearnerState } from "@ga/engine";
+import type { EngineEvent, LearnerState, RecallState } from "@ga/engine";
 import { sql } from "drizzle-orm";
 import {
   bigint,
@@ -139,6 +139,8 @@ export const learnerState = pgTable(
     subjectId: text("subject_id").notNull(),
     seq: integer("seq").notNull(),
     state: jsonb("state").notNull().$type<LearnerState>(),
+    /** items is the fold of the same events into the memory of the subject's items kept by heart; null until the first is kept. */
+    items: jsonb("items").$type<RecallState>(),
     updatedAt: at("updated_at").notNull().defaultNow(),
   },
   (t) => [primaryKey({ columns: [t.learnerId, t.subjectId] })],

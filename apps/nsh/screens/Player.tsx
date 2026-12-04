@@ -564,7 +564,8 @@ function StepsFlow(props: {
   const groups = computed(() => {
     const pending = props.answered();
     return sessionSteps({
-      kind: task?.case ?? "diagnostic",
+      // A By Heart session shows its steps as a review does: a segment a question, judged at once.
+      kind: task?.case === "recall" ? "review" : (task?.case ?? "diagnostic"),
       index: question.index,
       total: task?.case === "diagnostic" ? task.value.maxQuestions : question.total,
       ...(lesson && {

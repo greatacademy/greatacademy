@@ -8,6 +8,7 @@ export * from "./graph.ts";
 export * from "./league.ts";
 export * from "./lesson.ts";
 export * from "./params.ts";
+export * from "./recall.ts";
 export * from "./review.ts";
 export * from "./state.ts";
 export * from "./tasks.ts";

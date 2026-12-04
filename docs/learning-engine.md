@@ -23,6 +23,7 @@ state = replay(ctx, events, initialState);   // applyEvent, one event at a time
 | `review` | A review ends | Topic, correct answers, questions, whether it passed, the correct answers given after the reference, whether it was blown off |
 | `quiz` | A quiz ends | One result per question, by topic, and whether it was late; whether it was a retake, whether it was blown off |
 | `reading` | A passage's check ends | Passage, correct answers, questions, whether it was blown off |
+| `recall` | A By Heart session ends ([By Heart](by-heart.md)) | Each item's first answer: the face asked and the grade read from it; whether it was blown off |
 | `retake` | The supervisor retakes a course's diagnostic (§9) | The course; the topics forgotten |
 | `reset` | The supervisor resets the subject's knowledge profile (§9) | — |
 
@@ -104,6 +105,8 @@ A check that shows understanding (at least half right) gives each topic of the p
 2. The rest are covered greedily, as a set cover: each step chooses the learned topic whose repetition repairs the most uncovered due topics (itself and the due topics it encompasses with weight ≥ 0.5), preferring a topic that is itself due, then the more advanced one.
 
 One review of an advanced topic thereby replaces several reviews of the simpler topics inside it.
+
+**Kept by heart.** A topic whose items are all kept in By Heart, fewer than half of them due, is not offered for review: its items are asked one by one instead ([By Heart §5](by-heart.md#5-with-the-rest-of-the-engine)). A `recall` event also gives its topics implicit credit, and folds into the memory of the items, a second state beside the learner's.
 
 ## 6. Lessons and Reviews
 

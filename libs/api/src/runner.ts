@@ -1,5 +1,6 @@
-import { hashSeed, type Judged, type Problem, type ProblemRef, type Rng, type Verdict } from "@ga/content";
+import { hashSeed, itemProblems, type Judged, type Problem, type ProblemRef, type Rng, type Verdict } from "@ga/content";
 import {
+  type Asking,
   answerDiagnostic,
   answerLesson,
   type DiagnosticProgress,
@@ -14,10 +15,16 @@ import {
   type LessonProgress,
   lessonDifficulty,
   nextDiagnosticTopic,
+  openFaces,
+  otherFace,
   quizDifficulty,
   quizPlan,
   quizTimeLimitMs,
+  type RecallResult,
+  type RecallState,
   readingPassed,
+  recallGrade,
+  recallPlan,
   reviewDifficulty,
   reviewOutcome,
   reviewPlan,
@@ -150,7 +157,23 @@ export type RunState =
       readonly diagnostic: DiagnosticProgress;
       /** supplemental marks a diagnostic of the gaps below what the learner knows. */
       readonly supplemental?: boolean;
+    })
+  | (RunBase & {
+      readonly kind: "recall";
+      /** steps are the askings of the session, in order; a missed item's return is added after those then left. */
+      readonly steps: readonly RecallStep[];
+      /** at is the step asked now. */
+      readonly at: number;
+      /** results are the items' first answers, by the grade read from each. */
+      readonly results: readonly RecallResult[];
     });
+
+/** RecallStep is one asking of an item in a By Heart session: its face and the problems that ask it. */
+export interface RecallStep extends Asking {
+  readonly refs: readonly ProblemRef[];
+  /** retry counts the returns of a missed item before this one; absent on its first asking, which alone is graded. */
+  readonly retry?: number;
+}
 
 /**
  * newSeed draws a seed for a problem instance. Further questions of the same
@@ -260,7 +283,45 @@ export function startRun(c: CourseEntry, task: Task, state: LearnerState, now: n
       if (!first) throw new Error("the course has nothing to diagnose");
       return { kind: "diagnostic", diagnostic, ...(supplemental && { supplemental }), ...served, current: diagnosticRef(c, first, rng) };
     }
+    case "recall":
+      throw new Error("a By Heart session starts from the learner's items (startRecall)");
   }
+}
+
+/** recallStep makes an asking into a step, with the problems that ask it. */
+function recallStep(c: CourseEntry, asking: Asking, retry?: number): RecallStep {
+  return { ...asking, refs: itemProblems(c.subject, asking), ...(retry !== undefined && { retry }) };
+}
+
+/** startRecall begins a By Heart session over what the learner's items call for now; undefined when nothing is to be asked. */
+export function startRecall(c: CourseEntry, state: LearnerState, recall: RecallState, now: number): RunState | undefined {
+  if (!c.ctx.items) return undefined;
+  const steps = recallPlan({ params: c.ctx.params, items: c.ctx.items }, state, recall, now).map((a) => recallStep(c, a));
+  const first = steps[0];
+  if (!first) return undefined;
+  return { kind: "recall", steps, at: 0, results: [], asked: [], servedAt: now, current: first.refs[0]! };
+}
+
+/** recallAsked counts the questions of the current step of a By Heart session answered so far. */
+function recallAsked(run: Extract<RunState, { kind: "recall" }>): number {
+  const before = run.steps.slice(0, run.at).reduce((n, s) => n + s.refs.length, 0);
+  return run.asked.length - before;
+}
+
+/** recallEvent is the event of a By Heart session with the results it has; a session left early keeps the answers given. */
+export function recallEvent(run: Extract<RunState, { kind: "recall" }>, now: number): TaskEvent {
+  return { type: "recall", at: now, results: run.results };
+}
+
+/** closeRecall ends a By Heart session, finished or left, with what it graded. */
+export function closeRecall(
+  c: CourseEntry,
+  run: Extract<RunState, { kind: "recall" }>,
+  state: LearnerState,
+  now: number,
+): { readonly run: RunState; readonly event: TaskEvent } {
+  const right = run.results.filter((r) => r.grade > 1).length;
+  return closeRun(c, state, run, recallEvent(run, now), right * 2 >= run.results.length);
 }
 
 /** Answered is the outcome of answering the current question of a run. */
@@ -456,6 +517,39 @@ async function advance(
         skipped,
       };
     }
+    case "recall": {
+      const step = run.steps[run.at]!;
+      const done = asked.length - run.steps.slice(0, run.at).reduce((n, s) => n + s.refs.length, 0);
+      // A step of several questions, as a text's lines, asks the next of them.
+      if (done < step.refs.length) return { run: { ...run, asked, servedAt: now, current: step.refs[done]! }, problem, verdict, skipped };
+      const answers = asked.slice(asked.length - step.refs.length);
+      const rightCount = answers.filter((a) => a.correct).length;
+      const grade = recallGrade(c.ctx.params, {
+        face: step.face,
+        right: rightCount,
+        total: answers.length,
+        hinted: answers.some((a) => a.referenced),
+        ms: answers.reduce((total, a) => total + a.elapsedMs, 0),
+      });
+      // Only an item's first asking is graded; a miss comes back later on another face, to end the session said right.
+      const results = step.retry === undefined ? [...run.results, { item: step.item, face: step.face, grade }] : run.results;
+      const tries = step.retry ?? 0;
+      let steps = run.steps;
+      const item = c.ctx.items?.byId.get(step.item);
+      if (grade === 1 && tries < c.ctx.params.recallRetries && item) {
+        const back = recallStep(
+          c,
+          { item: step.item, face: otherFace(step.face, openFaces(state, item)), n: step.n + tries + 1 },
+          tries + 1,
+        );
+        const where = Math.min(steps.length, run.at + 1 + c.ctx.params.recallRetryAfter);
+        steps = [...steps.slice(0, where), back, ...steps.slice(where)];
+      }
+      const next = { ...run, steps, results, asked, at: run.at + 1 };
+      const following = steps[run.at + 1];
+      if (!following) return { ...closeRecall(c, next, state, now), problem, verdict, skipped };
+      return { run: { ...next, servedAt: now, current: following.refs[0]! }, problem, verdict, skipped };
+    }
     case "diagnostic": {
       const diagnostic = answerDiagnostic(c.ctx.graph, run.diagnostic, ref.topic, ok);
       const next = { ...run, diagnostic, asked };
@@ -495,6 +589,8 @@ export function runTask(run: RunState): Task {
       return { kind: "reading", passage: run.passage };
     case "diagnostic":
       return { kind: "diagnostic", ...(run.supplemental && { supplemental: true }) };
+    case "recall":
+      return { kind: "recall", items: run.steps.filter((s) => s.retry === undefined).length };
   }
 }
 

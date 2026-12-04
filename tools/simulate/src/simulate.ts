@@ -3,6 +3,8 @@ import {
   answerDiagnostic,
   answerLesson,
   applyEvent,
+  applyRecallEvent,
+  chanceNow,
   courseScope,
   DAY,
   defaultParams,
@@ -10,16 +12,25 @@ import {
   diagnosticStart,
   type EngineEvent,
   engineGraph,
+  engineItems,
   finishDiagnostic,
+  initialRecall,
   initialState,
+  keptTopics,
   type LearnerState,
   memory,
   newTopicState,
   nextDiagnosticTopic,
   nextTasks,
+  openFaces,
   type Params,
   type Planner,
   quizPlan,
+  type RecallResult,
+  type RecallState,
+  recallFullXp,
+  recallPlan,
+  recallSummary,
   retakeEvent,
   reviewOutcome,
   startLesson,
@@ -48,6 +59,23 @@ export interface Student {
   readonly retakeOn?: number;
   /** absent is a stretch of days without study: from the study day `from`, for `days` days. */
   readonly absent?: { readonly from: number; readonly days: number };
+  /** byHeart is how many By Heart sessions the student does each study day, before the tasks; none when absent. */
+  readonly byHeart?: number;
+}
+
+/** ByHeart counts a student's By Heart sessions and what a learner should never meet in them (docs/by-heart.md §9). */
+export interface ByHeart {
+  readonly sessions: number;
+  /** graded counts the items graded; kept, the items ever asked; held, those stable enough to be given whole. */
+  readonly graded: number;
+  readonly kept: number;
+  readonly held: number;
+  /** mostDue is the most items due at the start of a study day. */
+  readonly mostDue: number;
+  /** untaught counts items asked whose topics were not learned; twice, items graded again within the gap; beyond, the days whose due items exceeded what the day's sessions hold. Each is 0 for an engine that never does it. */
+  readonly untaught: number;
+  readonly twice: number;
+  readonly beyond: number;
 }
 
 /**
@@ -92,6 +120,8 @@ export interface Report {
   /** firstQuizPlaced counts the topics of the first quiz that a diagnostic placed. */
   readonly firstQuizPlaced: number;
   readonly experience: Experience;
+  /** byHeart is absent for a student who does no By Heart sessions. */
+  readonly byHeart?: ByHeart;
 }
 
 /**
@@ -114,7 +144,11 @@ export function simulate(
   const course = subject.courses.get(courseId);
   if (!course) throw new Error(`unknown course ${courseId}`);
   const pl: Planner = { params, graph, scope: courseScope(graph, course) };
-  const ctx = { params, graph };
+  const items = engineItems(subject);
+  const ctx = { params, graph, items };
+  const rc = { params, items };
+  let recall: RecallState = initialRecall;
+  const kept = { sessions: 0, graded: 0, mostDue: 0, untaught: 0, twice: 0, beyond: 0 };
   const rng: Rng = createRng(seed);
   const knows = new Set([...(student.knows ?? []), ...(student.learned ?? [])]);
   const start = Date.UTC(2026, 0, 5, 16);
@@ -144,7 +178,30 @@ export function simulate(
   };
   const diagnostic = student.diagnostic ?? { known: 0.95, unknown: 0.05 };
   const record = (e: EngineEvent) => {
+    recall = applyRecallEvent(ctx, recall, e);
     state = applyEvent(ctx, state, e);
+  };
+  /**
+   * byHeart runs one By Heart session: an item asked before is recalled with the chance its memory gives, scaled by
+   * ability, and a new one as a lesson's question is answered. It returns the minutes it took beyond the XP it earned.
+   */
+  const byHeart = (now: number): number => {
+    const plan = recallPlan(rc, state, recall, now);
+    if (plan.length === 0) return 0;
+    const results: RecallResult[] = plan.map((a) => {
+      const item = items.byId.get(a.item)!;
+      if (openFaces(state, item).length === 0) kept.untaught++;
+      const m = recall.items[a.item];
+      if (m && now - m.last < params.recallMinGapHours * (DAY / 24)) kept.twice++;
+      // An item asked before is recalled as its memory says, a weaker student forgetting a little more; a new one, as a lesson's question.
+      const right = rng.bool(m ? chanceNow(params, m, now) ** (1 / student.ability) : student.ability);
+      return { item: a.item, face: a.face, grade: right ? 3 : 1 };
+    });
+    const before = state.xp;
+    record({ type: "recall", at: now, results });
+    kept.sessions++;
+    kept.graded += results.length;
+    return plan.length / params.recallItemsPerXp - (state.xp - before);
   };
   const chance = (topic: string, now: number) => {
     const s = state.topics[topic];
@@ -157,10 +214,17 @@ export function simulate(
     let now = start + (day + away) * DAY;
     today = new Map();
     if (day === student.retakeOn) record(retakeEvent(pl, state, now));
-    const xpGoal = state.xp + student.xpPerDay;
+    let xpGoal = state.xp + student.xpPerDay;
+    if (student.byHeart) {
+      const due = recallSummary(rc, state, recall, now).due;
+      kept.mostDue = Math.max(kept.mostDue, due);
+      if (due > student.byHeart * params.recallSessionItems) kept.beyond++;
+      // A session takes its minutes from the day whether or not it earns XP.
+      for (let i = 0; i < student.byHeart; i++) xpGoal -= byHeart(now + i * 60_000);
+    }
     let guard = 0;
     while (state.xp < xpGoal && guard++ < 50) {
-      const task = nextTasks(pl, state, now, 6)[0];
+      const task = nextTasks(pl, state, now, 6, student.byHeart ? keptTopics(rc, state, recall, now) : undefined)[0];
       if (!task) break;
       if (task.kind === "diagnostic") {
         // As the API's runner does: a supplemental diagnostic asks only about the gaps, and the event lists what was asked about.
@@ -218,7 +282,8 @@ export function simulate(
         }
         reviews++;
         favor.set(task.topic, outcome === "passed");
-        if (nextTasks(pl, state, now, 6).some((x) => x.kind === "lesson")) met.reviewsInARow = Math.max(met.reviewsInARow, ++reviewRun);
+        if (nextTasks(pl, state, now, 6, student.byHeart ? keptTopics(rc, state, recall, now) : undefined).some((x) => x.kind === "lesson"))
+          met.reviewsInARow = Math.max(met.reviewsInARow, ++reviewRun);
         record({ type: "review", at: now, topic: task.topic, correct, total, passed: outcome === "passed" });
       } else if (task.kind === "reading") {
         // Reading comprehension follows ability; the student has met the words, so memory does not lower it.
@@ -256,6 +321,13 @@ export function simulate(
       foundationLessons,
       firstQuizPlaced: firstQuizPlaced ?? 0,
       experience: { ...met },
+      ...(student.byHeart && {
+        byHeart: {
+          ...kept,
+          kept: Object.keys(recall.items).length,
+          held: Object.values(recall.items).filter((m) => m.stability >= params.recallProduceDays).length,
+        },
+      }),
     };
   }
 }

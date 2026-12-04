@@ -1,4 +1,4 @@
-import type { EngineEvent, LearnerState } from "@ga/engine";
+import { type EngineEvent, initialRecall, type LearnerState, type RecallState } from "@ga/engine";
 import { and, asc, desc, eq, gte, inArray, isNotNull, isNull, ne, or, sql, sum } from "drizzle-orm";
 
 import type { Db } from "./db.ts";
@@ -159,16 +159,20 @@ export async function placedEvent(
 export interface StoredState {
   readonly seq: number;
   readonly state: LearnerState;
+  /** items is the learner's memory of the subject's items kept by heart. */
+  readonly items: RecallState;
 }
 
 /** loadState reads the state snapshot; `lock` locks it until the transaction ends, serializing writers. */
 export async function loadState(db: Db, learnerId: string, subjectId: string, initial: LearnerState, lock = false): Promise<StoredState> {
   const q = db
-    .select({ seq: learnerState.seq, state: learnerState.state })
+    .select({ seq: learnerState.seq, state: learnerState.state, items: learnerState.items })
     .from(learnerState)
     .where(and(eq(learnerState.learnerId, learnerId), eq(learnerState.subjectId, subjectId)));
   const [row] = lock ? await q.for("update") : await q;
-  return row ? { seq: row.seq, state: { ...initial, ...row.state } } : { seq: 0, state: initial };
+  return row
+    ? { seq: row.seq, state: { ...initial, ...row.state }, items: row.items ?? initialRecall }
+    : { seq: 0, state: initial, items: initialRecall };
 }
 
 /** NewEvent is an event to append with the state that results from it. */
@@ -180,6 +184,8 @@ export interface NewEvent {
   readonly event: EngineEvent;
   readonly xp: number;
   readonly state: LearnerState;
+  /** items is the item state after the event; given only when the event changed it. */
+  readonly items?: RecallState;
   readonly courseId?: string;
   readonly sessionId?: string;
 }
@@ -200,8 +206,18 @@ export async function appendEvent(db: Db, e: NewEvent): Promise<void> {
   });
   await db
     .insert(learnerState)
-    .values({ learnerId: e.learnerId, subjectId: e.subjectId, seq: e.seq, state: e.state, updatedAt: at })
-    .onConflictDoUpdate({ target: [learnerState.learnerId, learnerState.subjectId], set: { seq: e.seq, state: e.state, updatedAt: at } });
+    .values({
+      learnerId: e.learnerId,
+      subjectId: e.subjectId,
+      seq: e.seq,
+      state: e.state,
+      ...(e.items && { items: e.items }),
+      updatedAt: at,
+    })
+    .onConflictDoUpdate({
+      target: [learnerState.learnerId, learnerState.subjectId],
+      set: { seq: e.seq, state: e.state, ...(e.items && { items: e.items }), updatedAt: at },
+    });
 }
 
 /** events reads a learner's event log in a subject, in order. */

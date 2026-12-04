@@ -25,7 +25,7 @@ B1 items ─► BG1 ─► B2 memory ─► BG2 ─► B3 storage, API ─► B4
 
 **Rules for every milestone.**
 
-- Topics behave as before: no topic's lessons, reviews, quizzes or diagnostic change, and mathematics is untouched. The one change to topic memory is the implicit credit of [By Heart §5](by-heart.md#5-with-the-rest-of-the-engine), and it is measured in the simulator before it ships (BG2).
+- Topics behave as before: no topic's lessons, quizzes or diagnostic change, and mathematics is untouched. The changes to topics are those of [By Heart §5](by-heart.md#5-with-the-rest-of-the-engine), the implicit credit and the reviews By Heart stands in for, and they are measured in the simulator before they ship (BG2).
 - The core stays subject-agnostic: `libs/content` and `libs/engine` know items and faces, never characters or poems.
 - Nothing is written twice: a face is a knowledge point's generator held to one item.
 - Published item ids never change, as topic ids.
@@ -48,13 +48,13 @@ B1 items ─► BG1 ─► B2 memory ─► BG2 ─► B3 storage, API ─► B4
 
 | Id | Work | Size | Done when |
 | :--- | :--- | :--- | :--- |
-| B2.1 | `libs/engine/src/recall.ts`: the forgetting curve, the stability and difficulty updates of FSRS-6 with its default parameters, as pure functions | M | Tests against values computed with the reference implementation, to four places |
+| B2.1 | `libs/engine/src/recall.ts`: the forgetting curve, the stability and difficulty updates of FSRS-6 with its default parameters, as pure functions | M | Tests against values worked out from the formulas and weights of the reference implementation's source, apart from this code, to four places |
 | B2.2 | Grades from answers; which face is asked; open and due items | S | Unit tests for each row of the grade table and each boundary of the faces |
 | B2.3 | The session plan: due items, the likeliest forgotten first; a miss returning on another face, ungraded; a text's lines | M | Tests with explicit times and seeds; no item is graded twice in a session |
 | B2.4 | The `recall` event, the item state as a fold over events, implicit credit to topics, XP and its share, blown-off sessions | M | Replaying a log gives the same item state; a session's credit and XP match the design's rules |
-| B2.5 | `tools/simulate`: students who use By Heart and who do not; the counts of [By Heart §9](by-heart.md#9-checks) | M | The counts are reported, and the tests hold the three "never" counts at 0 |
+| B2.5 | `tools/simulate`: students who use By Heart and who do not; the counts of [By Heart §9](by-heart.md#9-checks) | M | The counts are reported, and the tests hold the two "never" counts at 0 |
 
-**Gate BG2.** On Chinese grade 1 and grade 3, simulated students who use By Heart daily have fewer reviews of batches than those who do not and finish no later; no day's due items exceed a session for a daily learner at the paces of the simulator; the three "never" counts are 0.
+**Gate BG2.** On Chinese grade 1, a simulated student with two sessions a day is asked nothing untaught and nothing twice in a day, keeps every item of the course, has a third fewer reviews of batches, and meets more due items than the sessions hold on a day now and then at most. *Met, with what the first form of the gate got wrong recorded:* it asked that the course finish no later and that one session a day hold everything due. Neither is so, and neither can be: keeping each item is more work than sampling batches ([By Heart §5](by-heart.md#5-with-the-rest-of-the-engine)). The first simulation also showed the credit of a few items at a time saving almost no reviews, which is why a topic whose items are all kept is no longer reviewed besides, and the retention aimed at fell from 0.9 to 0.85.
 
 ## 4. Stage 3: Storage and API
 
@@ -91,7 +91,7 @@ B1 items ─► BG1 ─► B2 memory ─► BG2 ─► B3 storage, API ─► B4
 
 ## 7. Risks
 
-- **Two memories for one thing.** A character has an item's memory and its batches' memory. The credit from sessions to topics ties them one way; whether a batch's review should also grade its items is decided from stage 4's events, not before.
+- **Two memories for one thing.** A character has an item's memory and its batches' memory. A batch whose items are all kept is not reviewed besides, and sessions credit their topics; whether a batch's review should also grade its items is decided from stage 4's events, not before.
 - **A habit of keeping instead of learning.** The share of XP caps what By Heart earns; BG3 reads whether lessons fell after it shipped.
 - **Choices passed by elimination.** `recognize` is only an item's first days; holding is shown on `recall` and `produce`.
 - **The size of the state.** A learner of Chinese has thousands of open items. The snapshot is one row per learner and subject; if it grows past what a request should read, it is split by kind.

@@ -234,6 +234,8 @@ function taskTitle(
       return { label: m.reading, title: <Markdown source={tx(k.value.title)} inline /> };
     case "quiz":
       return { label: m.quiz, title: k.value.retake ? m.quizRetake : m.quiz };
+    case "recall":
+      return { label: m.byHeart, title: m.byHeart };
     default:
       return { label: m.diagnostic, title: k?.case === "diagnostic" && k.value.supplemental ? m.supplemental : m.diagnostic };
   }
@@ -329,7 +331,8 @@ function StepsFlow({
   const [stage, setStage] = useState<Stage>(intro ? "intro" : "question");
   const [viewing, setViewing] = useState<StepTarget>();
   const task = session.task?.kind;
-  const kind = task?.case ?? "diagnostic";
+  // A By Heart session shows its steps as a review does: a segment a question, judged at once.
+  const kind = task?.case === "recall" ? "review" : (task?.case ?? "diagnostic");
   const parts = (question.problem?.parts ?? 0) > 1 ? (question.problem?.parts ?? 1) : 1;
   const groups = sessionSteps({
     kind,

@@ -15,7 +15,9 @@ export type Task =
   | { readonly kind: "review"; readonly topic: string; readonly covers: readonly string[] }
   /** retake marks the last quiz taken again with new questions, once its follow-up reviews are done. */
   | { readonly kind: "quiz"; readonly retake?: true }
-  | { readonly kind: "reading"; readonly passage: string };
+  | { readonly kind: "reading"; readonly passage: string }
+  /** recall is a By Heart session over so many items (recall.ts): the learner's own choice, never among the tasks nextTasks offers. */
+  | { readonly kind: "recall"; readonly items: number };
 
 /** Planner bundles what task selection needs. */
 export interface Planner {
@@ -135,11 +137,14 @@ function spokenTopic(pl: Planner, t: string): boolean {
   return pl.graph.graph.topics.get(t)?.spoken !== undefined;
 }
 
-/** dueTopics lists the learned topics in scope due for review at now, most forgotten first; an essay is never due. */
-export function dueTopics(pl: Planner, state: LearnerState, now: number): string[] {
+/**
+ * dueTopics lists the learned topics in scope due for review at now, most forgotten first; an essay is never due, nor
+ * is a topic of `kept`, those By Heart keeps in place of their reviews (keptTopics).
+ */
+export function dueTopics(pl: Planner, state: LearnerState, now: number, kept?: ReadonlySet<string>): string[] {
   const p = pl.params;
   return pl.scope.topics
-    .filter((t) => !pl.scope.assumed.has(t) && !essayTopic(pl, t) && state.topics[t] && isDue(p, state.topics[t]!, now))
+    .filter((t) => !pl.scope.assumed.has(t) && !essayTopic(pl, t) && !kept?.has(t) && state.topics[t] && isDue(p, state.topics[t]!, now))
     .sort((a, b) => memory(p, state.topics[a]!, now) - memory(p, state.topics[b]!, now));
 }
 
@@ -308,7 +313,7 @@ export function readingDue(pl: Planner, state: LearnerState): boolean {
  * first, so that a learner who always takes the first task is not held in
  * reviews that keep coming due.
  */
-export function nextTasks(pl: Planner, state: LearnerState, now: number, limit = 6): Task[] {
+export function nextTasks(pl: Planner, state: LearnerState, now: number, limit = 6, kept?: ReadonlySet<string>): Task[] {
   if (diagnosticDue(pl, state)) return [{ kind: "diagnostic" }];
   const tasks: Task[] = [];
   if (supplementalDue(pl, state)) tasks.push({ kind: "diagnostic", supplemental: true });
@@ -317,7 +322,7 @@ export function nextTasks(pl: Planner, state: LearnerState, now: number, limit =
   if (passage) tasks.push({ kind: "reading", passage });
   const retake = quizRetakeDue(pl, state);
   const room = limit - tasks.length - (retake ? 1 : 0);
-  const due = dueTopics(pl, state, now);
+  const due = dueTopics(pl, state, now, kept);
   const lessonsAvailable = frontier(pl, state);
   const minLessons = Math.min(lessonsAvailable.length, Math.ceil(room * pl.params.minLessonShare));
   const lessonsFirst = lessonsAvailable.slice(0, Math.max(minLessons, room));

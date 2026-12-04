@@ -58,6 +58,8 @@ const messages = {
     lessonAgain: "Lesson again",
     lessonAgainBody: "A lesson that builds on this topic showed it needs teaching again.",
     review: "Review",
+    byHeart: "By Heart",
+    byHeartBody: (n: number) => `${n} ${n === 1 ? "item" : "items"} you have learned, asked one by one to keep them.`,
     reading: "Reading",
     readingBody: (words: number, questions: number) =>
       `${words} words, then ${questions} question${questions === 1 ? "" : "s"} on what you read.`,
@@ -709,6 +711,8 @@ const messages = {
     lessonAgain: "重新学习",
     lessonAgainBody: "依赖这个知识点的课程显示它需要重新讲授。",
     review: "复习",
+    byHeart: "积累",
+    byHeartBody: (n: number) => `${n} 个学过的条目，逐个提问，帮你记牢。`,
     reading: "阅读",
     readingBody: (words: number, questions: number) => `${words} 个词的文章，读后回答 ${questions} 道题。`,
     quiz: "测验",

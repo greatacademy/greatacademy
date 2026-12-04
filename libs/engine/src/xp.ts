@@ -1,5 +1,6 @@
 import type { EngineContext, EngineEvent, TaskEvent } from "./events.ts";
 import type { Params } from "./params.ts";
+import { recallFullXp } from "./recall.ts";
 import { creditedCorrect, reviewPassed } from "./review.ts";
 import type { LearnerState } from "./state.ts";
 
@@ -22,6 +23,8 @@ export function fullXp(ctx: EngineContext, e: TaskEvent): number {
       return ctx.params.quizXp;
     case "reading":
       return ctx.graph.graph.passages.get(e.passage)?.xp ?? 0;
+    case "recall":
+      return recallFullXp(ctx.params, e.results);
   }
 }
 
@@ -53,6 +56,9 @@ function earnedXp(ctx: EngineContext, state: LearnerState, e: TaskEvent): number
       return e.correct === e.total && !e.referenced ? full + p.xpPerfectBonus : Math.round((full * creditedCorrect(p, e)) / e.total);
     case "reading":
       return readingPassed(e) ? full : Math.round(full * p.readingFailedXpShare);
+    case "recall":
+      // By Heart earns while its XP is below its share of the subject's, so that keeping never crowds out learning.
+      return (state.recallXp ?? 0) < p.recallXpShare * state.xp ? full : 0;
     case "quiz": {
       const n = e.results.length;
       const correct = e.results.filter((r) => r.correct).length;
@@ -98,6 +104,8 @@ function taskPassed(e: Exclude<TaskEvent, { type: "placed" }>): boolean {
       return e.results.filter((r) => r.correct).length * 2 >= e.results.length;
     case "reading":
       return readingPassed(e);
+    case "recall":
+      return e.results.filter((r) => r.grade > 1).length * 2 >= e.results.length;
   }
 }
 

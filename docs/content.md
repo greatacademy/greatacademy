@@ -187,6 +187,7 @@ const prealgebra: CourseDef = {
 | Checks | Severity |
 | :--- | :--- |
 | A subject's mark has one or two characters and its hue is at least 0 and below 360 | Error |
+| An item kept by heart ([By Heart §2](by-heart.md#2-items)) has a kebab-case id unique in the subject, a text, at least one face and at most one of each; each face names a knowledge point of an existing topic, and its seeds are non-negative and below its period | Error |
 | Ids are kebab case and unique; texts are non-empty in every locale; `xp > 0`; at least one knowledge point; the diagnostic knowledge point exists | Error |
 | Prerequisites exist, are not the topic itself, are not repeated, and form no cycle | Error |
 | A prerequisite implied by another prerequisite | Warning |

@@ -187,3 +187,23 @@ describe("what a learner meets", () => {
     }
   });
 });
+
+// By Heart (docs/by-heart.md §9): what a learner should never meet in it, and what it does to the reviews of batches.
+describe("students who keep their items by heart", () => {
+  it("are asked nothing untaught and nothing twice in a day, and review fewer batches", { timeout: 600_000 }, () => {
+    const chinese = compileChinese();
+    const student = { ability: 0.85, xpPerDay: 30 };
+    const run = (byHeart?: number) => simulate(chinese, "chinese-grade-1", { ...student, ...(byHeart && { byHeart }) }, 1, 60);
+    const without = run();
+    const twice = run(2);
+    expect(without.byHeart).toBeUndefined();
+    expect(twice.byHeart).toMatchObject({ untaught: 0, twice: 0 });
+    // Two sessions a day hold what falls due, but for a day now and then.
+    expect(twice.byHeart!.beyond).toBeLessThanOrEqual(2);
+    expect(twice.byHeart!.kept).toBeGreaterThan(300);
+    // Its minutes come out of the day, so fewer lessons are learned in the same days, with fewer reviews for each.
+    expect(twice.reviewsPerTopic).toBeLessThan(without.reviewsPerTopic);
+    const once = run(1);
+    expect(once.byHeart).toMatchObject({ untaught: 0, twice: 0 });
+  });
+});

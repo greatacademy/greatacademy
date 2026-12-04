@@ -14,11 +14,18 @@ import { Action, colors, Icon, Muted, Quiet } from "../lib/ui.tsx";
 import { Rich } from "./Rich.tsx";
 
 /** TaskKind is the kind of a task, as its proto names it. */
-export type TaskKind = "diagnostic" | "lesson" | "review" | "reading" | "quiz";
+export type TaskKind = "diagnostic" | "lesson" | "review" | "reading" | "quiz" | "recall";
 
 /** taskIcon is the icon of a kind of task, on its chip and its place on the Learn page's path, as on the web. */
 export function taskIcon(kind: TaskKind): ImageAsset {
-  return { diagnostic: magnifyingGlass, lesson: bookOpen, review: arrowCounterClockwise, reading: listBullets, quiz: calendarCheck }[kind];
+  return {
+    diagnostic: magnifyingGlass,
+    lesson: bookOpen,
+    review: arrowCounterClockwise,
+    reading: listBullets,
+    quiz: calendarCheck,
+    recall: checkCircle,
+  }[kind];
 }
 
 /** taskTone colors a kind of task, as on the web: a lesson the accent, a review amber, a quiz green, the diagnostic neutral. */
@@ -78,6 +85,8 @@ export function describeTask(task: Task): { label: string; title: string; detail
     }
     case "reading":
       return { label: m().reading, title: tx(k.value.title), detail: m().readingBody(k.value.words, k.value.questions), xp: k.value.xp };
+    case "recall":
+      return { label: m().byHeart, title: m().byHeart, detail: m().byHeartBody(k.value.items), xp: 0 };
     case "quiz":
       return {
         label: m().quiz,

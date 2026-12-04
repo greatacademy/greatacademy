@@ -1,5 +1,5 @@
 import { appendEvent, type Db, loadState, recordAnswer, type SessionRow, updateSession } from "@ga/db";
-import { applyEvent, type EngineEvent, initialState } from "@ga/engine";
+import { applyEvent, applyRecallEvent, type EngineEvent, initialState } from "@ga/engine";
 
 import { joinLeague } from "./league.ts";
 import type { CourseEntry } from "./registry.ts";
@@ -14,6 +14,7 @@ export function learnerState(db: Db, learnerId: string, c: CourseEntry, lock = f
 export async function appendTo(db: Db, learnerId: string, c: CourseEntry, e: EngineEvent, sessionId?: string) {
   const stored = await learnerState(db, learnerId, c, true);
   const next = applyEvent(c.ctx, stored.state, e);
+  const items = applyRecallEvent(c.ctx, stored.items, e);
   await appendEvent(db, {
     learnerId,
     subjectId: c.subject.def.id,
@@ -21,6 +22,7 @@ export async function appendTo(db: Db, learnerId: string, c: CourseEntry, e: Eng
     event: e,
     xp: next.xp - stored.state.xp,
     state: next,
+    ...(items !== stored.items && { items }),
     courseId: c.id,
     ...(sessionId && { sessionId }),
   });

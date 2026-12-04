@@ -44,6 +44,32 @@ export interface Params {
    * evidence falls short of inferring the foundations but could still reach it.
    */
   readonly inferFoundationsMoreQuestions: number;
+  /** recallWeights are the 21 weights of FSRS-6 that item memory is updated by (docs/by-heart.md §3). */
+  readonly recallWeights: readonly number[];
+  /** recallRetention is the chance of recall at which an item falls due. */
+  readonly recallRetention: number;
+  /** recallMinGapHours is the least time between two gradings of an item. */
+  readonly recallMinGapHours: number;
+  /** recallRecognizeDays and recallProduceDays are the stabilities below which an item is recognized, then recalled; at the second and beyond it is given whole. */
+  readonly recallRecognizeDays: number;
+  readonly recallProduceDays: number;
+  /** recallSlowSeconds and recallSlowProduceSeconds are the seconds a question beyond which a right answer is hard; recallFastSeconds, those within which an item given whole is easy. */
+  readonly recallSlowSeconds: number;
+  readonly recallSlowProduceSeconds: number;
+  readonly recallFastSeconds: number;
+  /** recallSessionItems is the most items a By Heart session holds; recallNewPerSession, the most of them never asked before. */
+  readonly recallSessionItems: number;
+  readonly recallNewPerSession: number;
+  /** recallRetryAfter is how many items later a missed item comes back in its session; recallRetries, how often at most. */
+  readonly recallRetryAfter: number;
+  readonly recallRetries: number;
+  /** recallCredit is the implicit credit a session gives a topic all of whose items it answered right. */
+  readonly recallCredit: number;
+  /** recallItemsPerXp is how many items first answered right earn one XP; recallXpShare, the share of the subject's XP beyond which By Heart earns none. */
+  readonly recallItemsPerXp: number;
+  readonly recallXpShare: number;
+  /** recallOfferDue is how many due items put By Heart's card on the Learn page. */
+  readonly recallOfferDue: number;
   /** adviceMinTopics is the fewest topics of an earlier course a diagnostic must have resolved before it may point the learner to that course. */
   readonly adviceMinTopics: number;
   /** adviceWeakShare is the share of that XP the answers showed unknown that makes an earlier course the better start. */
@@ -153,6 +179,25 @@ export const defaultParams: Params = {
   inferFoundationsMinAnswers: 8,
   inferFoundationsRate: 0.85,
   inferFoundationsMoreQuestions: 12,
+  recallWeights: [
+    0.212, 1.2931, 2.3065, 8.2956, 6.4133, 0.8334, 3.0194, 0.001, 1.8722, 0.1666, 0.796, 1.4835, 0.0614, 0.2629, 1.6483, 0.6014, 1.8729,
+    0.5425, 0.0912, 0.0658, 0.1542,
+  ],
+  recallRetention: 0.85,
+  recallMinGapHours: 12,
+  recallRecognizeDays: 2,
+  recallProduceDays: 21,
+  recallSlowSeconds: 10,
+  recallSlowProduceSeconds: 25,
+  recallFastSeconds: 8,
+  recallSessionItems: 20,
+  recallNewPerSession: 8,
+  recallRetryAfter: 4,
+  recallRetries: 2,
+  recallCredit: 1,
+  recallItemsPerXp: 4,
+  recallXpShare: 0.2,
+  recallOfferDue: 10,
   adviceMinTopics: 5,
   adviceWeakShare: 0.3,
   adviceAheadShare: 0.8,

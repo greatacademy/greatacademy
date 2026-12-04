@@ -1,16 +1,22 @@
 import type { MessageInitShape } from "@bufbuild/protobuf";
-import type { Figure, InputSpec, KnowledgePointLesson, PassageView, Problem, ProblemRef, Sound, Text } from "@ga/content";
+import type { Figure, InputSpec, ItemDef, KnowledgePointLesson, PassageView, Problem, ProblemRef, Sound, Text } from "@ga/content";
 import { MAX_SPEECH_SECONDS } from "@ga/content";
 import {
   diagnosticBound,
   diagnosticCandidates,
   diagnosticStart,
   homeCourse,
+  type ItemMemory,
+  isRecallDue,
   kpAnswers,
   kpNeeded,
   type LearnerState,
   pendingRemedial,
   quizTimeLimitMs,
+  type RecallState,
+  recallDueAt,
+  recallPlan,
+  recallSummary,
   reviewXp,
   supplementalCandidates,
   type Task,
@@ -19,8 +25,11 @@ import type { FigureSchema } from "@ga/proto/common/v1/figure_pb";
 import type { TextSchema } from "@ga/proto/common/v1/text_pb";
 import type {
   AnsweredPartSchema,
+  ByHeartSchema,
   FeedbackSchema,
   InputSchema,
+  ItemEntrySchema,
+  ItemViewSchema,
   KnowledgePointIntroSchema,
   PassageSchema,
   ProblemViewSchema,
@@ -31,7 +40,7 @@ import type {
   TaskSchema,
   TrailSchema,
 } from "@ga/proto/learning/v1/learning_pb";
-import { TopicStatus } from "@ga/proto/learning/v1/learning_pb";
+import { ItemFace, ItemKind, ItemStanding, TopicStatus } from "@ga/proto/learning/v1/learning_pb";
 
 import type { CourseEntry } from "./registry.ts";
 import { type Asked, canSkip, type PartAnswer, questionIndex, quizRun, type RunState, runTask } from "./runner.ts";
@@ -197,6 +206,8 @@ export function taskMessage(c: CourseEntry, task: Task, state: LearnerState): Me
         },
       };
     }
+    case "recall":
+      return { kind: { case: "recall", value: { items: task.items } } };
     case "quiz": {
       const learned = c.planner.scope.topics.filter((id) => state.topics[id]?.learned).length;
       const p = c.ctx.params;
@@ -254,9 +265,67 @@ function reviewTotal(c: CourseEntry, run: RunState): number {
   return run.asked.length + Math.max(1, c.ctx.params.reviewPass - correct);
 }
 
-/** answersAtOnce tells whether a run's answers get feedback at once: lessons, reviews and reading. */
+/** answersAtOnce tells whether a run's answers get feedback at once: lessons, reviews, reading and By Heart. */
 export function answersAtOnce(run: RunState): boolean {
-  return run.kind === "lesson" || run.kind === "review" || run.kind === "reading";
+  return run.kind === "lesson" || run.kind === "review" || run.kind === "reading" || run.kind === "recall";
+}
+
+const ITEM_KINDS = { character: ItemKind.CHARACTER, word: ItemKind.WORD, text: ItemKind.TEXT } as const;
+const ITEM_FACES = { recognize: ItemFace.RECOGNIZE, recall: ItemFace.RECALL, produce: ItemFace.PRODUCE } as const;
+
+/** itemStanding is how firmly an item is held: never asked, kept, or stable enough to be given whole. */
+function itemStanding(c: CourseEntry, m: ItemMemory | undefined): ItemStanding {
+  if (!m) return ItemStanding.FRESH;
+  return m.stability >= c.ctx.params.recallProduceDays ? ItemStanding.HELD : ItemStanding.KEPT;
+}
+
+/** itemEntry is an open item as the collection lists it. */
+export function itemEntry(c: CourseEntry, item: ItemDef, m: ItemMemory | undefined, now: number): MessageInitShape<typeof ItemEntrySchema> {
+  return {
+    id: item.id,
+    kind: ITEM_KINDS[item.kind],
+    text: item.card.text,
+    reading: item.card.reading ?? "",
+    standing: itemStanding(c, m),
+    due: m ? isRecallDue(c.ctx.params, m, now) : false,
+    dueAt: BigInt(m ? Math.round(recallDueAt(c.ctx.params, m)) : 0),
+  };
+}
+
+/** itemView is an item whole, to look at: its card, with its picture and recordings, and how it is held. */
+export function itemView(c: CourseEntry, item: ItemDef, m: ItemMemory | undefined): MessageInitShape<typeof ItemViewSchema> {
+  const { card } = item;
+  return {
+    id: item.id,
+    kind: ITEM_KINDS[item.kind],
+    text: card.text,
+    reading: card.reading ?? "",
+    ...(card.gloss && { gloss: text(card.gloss) }),
+    ...(card.details && { details: text(card.details) }),
+    picture: card.picture ?? "",
+    audio: [...(card.audio ?? [])],
+    say: card.say ?? "",
+    standing: itemStanding(c, m),
+    dueAt: BigInt(m ? Math.round(recallDueAt(c.ctx.params, m)) : 0),
+  };
+}
+
+/** byHeartMessage counts a learner's items for the dashboard and the By Heart page; undefined in a subject without items. */
+export function byHeartMessage(
+  c: CourseEntry,
+  state: LearnerState,
+  recall: RecallState,
+  now: number,
+): MessageInitShape<typeof ByHeartSchema> | undefined {
+  if (!c.ctx.items) return undefined;
+  const rc = { params: c.ctx.params, items: c.ctx.items };
+  const summary = recallSummary(rc, state, recall, now);
+  return {
+    ...summary,
+    week: [...summary.week],
+    session: recallPlan(rc, state, recall, now).length,
+    offered: summary.due >= c.ctx.params.recallOfferDue,
+  };
 }
 
 /**
@@ -359,7 +428,15 @@ async function question(
     earlier,
     canSkip: canSkip(run),
     total:
-      run.kind === "review" ? reviewTotal(c, run) : run.kind === "quiz" ? run.topics.length : run.kind === "reading" ? run.questions : 0,
+      run.kind === "review"
+        ? reviewTotal(c, run)
+        : run.kind === "quiz"
+          ? run.topics.length
+          : run.kind === "reading"
+            ? run.questions
+            : run.kind === "recall"
+              ? run.steps.reduce((n, step) => n + step.refs.length, 0)
+              : 0,
     attempt: run.attempt ?? 0,
     deadline: BigInt(run.kind === "quiz" ? (run.deadline ?? 0) : 0),
     essay: run.kind === "lesson" && run.lesson.essay === true,
@@ -370,6 +447,22 @@ async function question(
       judging: { response: run.pending.response, delayed: judging?.delayed ?? false, failed: judging?.failed ?? false },
     }),
   };
+  if (run.kind === "recall") {
+    const step = run.steps[run.at]!;
+    const before = run.steps.slice(0, run.at).reduce((n, s) => n + s.refs.length, 0);
+    return {
+      ...q,
+      recall: {
+        step: run.at,
+        steps: run.steps.length,
+        kind: ITEM_KINDS[c.ctx.items?.byId.get(step.item)?.kind ?? "word"],
+        face: ITEM_FACES[step.face],
+        again: step.retry !== undefined,
+        question: run.asked.length - before,
+        questions: step.refs.length,
+      },
+    };
+  }
   if (run.kind === "reading") {
     const passage = await c.source.passage(run.passage);
     return {

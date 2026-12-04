@@ -614,6 +614,13 @@ export declare type GetDashboardResponse = Message<"ga.learning.v1.GetDashboardR
    * @generated from field: optional ga.learning.v1.FreeAllowance free = 21;
    */
   free?: FreeAllowance | undefined;
+
+  /**
+   * by_heart counts the learner's items kept by heart; unset in a subject without items.
+   *
+   * @generated from field: optional ga.learning.v1.ByHeart by_heart = 22;
+   */
+  byHeart?: ByHeart | undefined;
 };
 
 /**
@@ -621,6 +628,315 @@ export declare type GetDashboardResponse = Message<"ga.learning.v1.GetDashboardR
  * Use `create(GetDashboardResponseSchema)` to create a new message.
  */
 export declare const GetDashboardResponseSchema: GenMessage<GetDashboardResponse>;
+
+/**
+ * ByHeart counts a learner's items kept by heart in a subject.
+ *
+ * @generated from message ga.learning.v1.ByHeart
+ */
+export declare type ByHeart = Message<"ga.learning.v1.ByHeart"> & {
+  /**
+   * due are the items asked before that are due now; fresh, the open items never asked.
+   *
+   * @generated from field: int32 due = 1;
+   */
+  due: number;
+
+  /**
+   * @generated from field: int32 fresh = 2;
+   */
+  fresh: number;
+
+  /**
+   * kept are the open items asked before; held, those of them stable enough to be given whole.
+   *
+   * @generated from field: int32 kept = 3;
+   */
+  kept: number;
+
+  /**
+   * @generated from field: int32 held = 4;
+   */
+  held: number;
+
+  /**
+   * week counts the items falling due on each of the seven days from now.
+   *
+   * @generated from field: repeated int32 week = 5;
+   */
+  week: number[];
+
+  /**
+   * session is how many items a session started now would hold; 0 when nothing is to be asked.
+   *
+   * @generated from field: int32 session = 6;
+   */
+  session: number;
+
+  /**
+   * offered is true when enough items are due for the Learn page to show By Heart's card.
+   *
+   * @generated from field: bool offered = 7;
+   */
+  offered: boolean;
+};
+
+/**
+ * Describes the message ga.learning.v1.ByHeart.
+ * Use `create(ByHeartSchema)` to create a new message.
+ */
+export declare const ByHeartSchema: GenMessage<ByHeart>;
+
+/**
+ * ItemEntry is an open item in the collection.
+ *
+ * @generated from message ga.learning.v1.ItemEntry
+ */
+export declare type ItemEntry = Message<"ga.learning.v1.ItemEntry"> & {
+  /**
+   * @generated from field: string id = 1;
+   */
+  id: string;
+
+  /**
+   * @generated from field: ga.learning.v1.ItemKind kind = 2;
+   */
+  kind: ItemKind;
+
+  /**
+   * text is the item itself: the character, the word, or the title of the text.
+   *
+   * @generated from field: string text = 3;
+   */
+  text: string;
+
+  /**
+   * @generated from field: string reading = 4;
+   */
+  reading: string;
+
+  /**
+   * @generated from field: ga.learning.v1.ItemStanding standing = 5;
+   */
+  standing: ItemStanding;
+
+  /**
+   * @generated from field: bool due = 6;
+   */
+  due: boolean;
+
+  /**
+   * due_at is when it falls due, in milliseconds since the epoch; 0 when never asked.
+   *
+   * @generated from field: int64 due_at = 7;
+   */
+  dueAt: bigint;
+};
+
+/**
+ * Describes the message ga.learning.v1.ItemEntry.
+ * Use `create(ItemEntrySchema)` to create a new message.
+ */
+export declare const ItemEntrySchema: GenMessage<ItemEntry>;
+
+/**
+ * ItemView is an item looked at whole.
+ *
+ * @generated from message ga.learning.v1.ItemView
+ */
+export declare type ItemView = Message<"ga.learning.v1.ItemView"> & {
+  /**
+   * @generated from field: string id = 1;
+   */
+  id: string;
+
+  /**
+   * @generated from field: ga.learning.v1.ItemKind kind = 2;
+   */
+  kind: ItemKind;
+
+  /**
+   * @generated from field: string text = 3;
+   */
+  text: string;
+
+  /**
+   * @generated from field: string reading = 4;
+   */
+  reading: string;
+
+  /**
+   * gloss is its meaning in a line, or a text's author; details the rest, as Markdown.
+   *
+   * @generated from field: optional ga.common.v1.Text gloss = 5;
+   */
+  gloss?: Text | undefined;
+
+  /**
+   * @generated from field: optional ga.common.v1.Text details = 6;
+   */
+  details?: Text | undefined;
+
+  /**
+   * picture is the path of its illustration from the site's root, without an extension; empty when it has none.
+   *
+   * @generated from field: string picture = 7;
+   */
+  picture: string;
+
+  /**
+   * audio are recordings of it; say is text for the device's voice when there is none.
+   *
+   * @generated from field: repeated string audio = 8;
+   */
+  audio: string[];
+
+  /**
+   * @generated from field: string say = 9;
+   */
+  say: string;
+
+  /**
+   * @generated from field: ga.learning.v1.ItemStanding standing = 10;
+   */
+  standing: ItemStanding;
+
+  /**
+   * @generated from field: int64 due_at = 11;
+   */
+  dueAt: bigint;
+};
+
+/**
+ * Describes the message ga.learning.v1.ItemView.
+ * Use `create(ItemViewSchema)` to create a new message.
+ */
+export declare const ItemViewSchema: GenMessage<ItemView>;
+
+/**
+ * @generated from message ga.learning.v1.GetByHeartRequest
+ */
+export declare type GetByHeartRequest = Message<"ga.learning.v1.GetByHeartRequest"> & {
+  /**
+   * @generated from field: string course_id = 1;
+   */
+  courseId: string;
+
+  /**
+   * learner_id, when set, reads a learner the caller is a guardian of instead of the caller.
+   *
+   * @generated from field: string learner_id = 2;
+   */
+  learnerId: string;
+};
+
+/**
+ * Describes the message ga.learning.v1.GetByHeartRequest.
+ * Use `create(GetByHeartRequestSchema)` to create a new message.
+ */
+export declare const GetByHeartRequestSchema: GenMessage<GetByHeartRequest>;
+
+/**
+ * @generated from message ga.learning.v1.GetByHeartResponse
+ */
+export declare type GetByHeartResponse = Message<"ga.learning.v1.GetByHeartResponse"> & {
+  /**
+   * @generated from field: ga.learning.v1.ByHeart summary = 1;
+   */
+  summary?: ByHeart | undefined;
+
+  /**
+   * items are the learner's open items, in the order the subject declares them.
+   *
+   * @generated from field: repeated ga.learning.v1.ItemEntry items = 2;
+   */
+  items: ItemEntry[];
+};
+
+/**
+ * Describes the message ga.learning.v1.GetByHeartResponse.
+ * Use `create(GetByHeartResponseSchema)` to create a new message.
+ */
+export declare const GetByHeartResponseSchema: GenMessage<GetByHeartResponse>;
+
+/**
+ * @generated from message ga.learning.v1.GetItemRequest
+ */
+export declare type GetItemRequest = Message<"ga.learning.v1.GetItemRequest"> & {
+  /**
+   * @generated from field: string course_id = 1;
+   */
+  courseId: string;
+
+  /**
+   * @generated from field: string item_id = 2;
+   */
+  itemId: string;
+
+  /**
+   * @generated from field: string learner_id = 3;
+   */
+  learnerId: string;
+};
+
+/**
+ * Describes the message ga.learning.v1.GetItemRequest.
+ * Use `create(GetItemRequestSchema)` to create a new message.
+ */
+export declare const GetItemRequestSchema: GenMessage<GetItemRequest>;
+
+/**
+ * @generated from message ga.learning.v1.GetItemResponse
+ */
+export declare type GetItemResponse = Message<"ga.learning.v1.GetItemResponse"> & {
+  /**
+   * @generated from field: ga.learning.v1.ItemView item = 1;
+   */
+  item?: ItemView | undefined;
+};
+
+/**
+ * Describes the message ga.learning.v1.GetItemResponse.
+ * Use `create(GetItemResponseSchema)` to create a new message.
+ */
+export declare const GetItemResponseSchema: GenMessage<GetItemResponse>;
+
+/**
+ * @generated from message ga.learning.v1.StartByHeartRequest
+ */
+export declare type StartByHeartRequest = Message<"ga.learning.v1.StartByHeartRequest"> & {
+  /**
+   * @generated from field: string course_id = 1;
+   */
+  courseId: string;
+
+  /**
+   * @generated from field: string time_zone = 2;
+   */
+  timeZone: string;
+};
+
+/**
+ * Describes the message ga.learning.v1.StartByHeartRequest.
+ * Use `create(StartByHeartRequestSchema)` to create a new message.
+ */
+export declare const StartByHeartRequestSchema: GenMessage<StartByHeartRequest>;
+
+/**
+ * @generated from message ga.learning.v1.StartByHeartResponse
+ */
+export declare type StartByHeartResponse = Message<"ga.learning.v1.StartByHeartResponse"> & {
+  /**
+   * @generated from field: ga.learning.v1.Session session = 1;
+   */
+  session?: Session | undefined;
+};
+
+/**
+ * Describes the message ga.learning.v1.StartByHeartResponse.
+ * Use `create(StartByHeartResponseSchema)` to create a new message.
+ */
+export declare const StartByHeartResponseSchema: GenMessage<StartByHeartResponse>;
 
 /**
  * FreeAllowance is what a learner without a plan may still learn in a subject: the diagnostic, reviews and quizzes
@@ -726,6 +1042,12 @@ export declare type Task = Message<"ga.learning.v1.Task"> & {
      */
     value: ReadingTask;
     case: "reading";
+  } | {
+    /**
+     * @generated from field: ga.learning.v1.RecallTask recall = 6;
+     */
+    value: RecallTask;
+    case: "recall";
   } | { case: undefined; value?: undefined };
 };
 
@@ -734,6 +1056,26 @@ export declare type Task = Message<"ga.learning.v1.Task"> & {
  * Use `create(TaskSchema)` to create a new message.
  */
 export declare const TaskSchema: GenMessage<Task>;
+
+/**
+ * RecallTask is a By Heart session: never among the tasks offered, it is what its session carries out.
+ *
+ * @generated from message ga.learning.v1.RecallTask
+ */
+export declare type RecallTask = Message<"ga.learning.v1.RecallTask"> & {
+  /**
+   * items is how many items the session asks, the returns of missed ones not counted.
+   *
+   * @generated from field: int32 items = 1;
+   */
+  items: number;
+};
+
+/**
+ * Describes the message ga.learning.v1.RecallTask.
+ * Use `create(RecallTaskSchema)` to create a new message.
+ */
+export declare const RecallTaskSchema: GenMessage<RecallTask>;
 
 /**
  * @generated from message ga.learning.v1.DiagnosticTask
@@ -1687,6 +2029,13 @@ export declare type Question = Message<"ga.learning.v1.Question"> & {
    * @generated from field: string saved = 18;
    */
   saved: string;
+
+  /**
+   * recall is set in a By Heart session: the item asked now.
+   *
+   * @generated from field: optional ga.learning.v1.RecallStep recall = 19;
+   */
+  recall?: RecallStep | undefined;
 };
 
 /**
@@ -1694,6 +2043,60 @@ export declare type Question = Message<"ga.learning.v1.Question"> & {
  * Use `create(QuestionSchema)` to create a new message.
  */
 export declare const QuestionSchema: GenMessage<Question>;
+
+/**
+ * RecallStep is where a By Heart session is: the asking of one item.
+ *
+ * @generated from message ga.learning.v1.RecallStep
+ */
+export declare type RecallStep = Message<"ga.learning.v1.RecallStep"> & {
+  /**
+   * step numbers the askings from 0, and steps counts them, the returns of missed items included.
+   *
+   * @generated from field: int32 step = 1;
+   */
+  step: number;
+
+  /**
+   * @generated from field: int32 steps = 2;
+   */
+  steps: number;
+
+  /**
+   * @generated from field: ga.learning.v1.ItemKind kind = 3;
+   */
+  kind: ItemKind;
+
+  /**
+   * @generated from field: ga.learning.v1.ItemFace face = 4;
+   */
+  face: ItemFace;
+
+  /**
+   * again is true when the item was missed earlier in the session and has come back.
+   *
+   * @generated from field: bool again = 5;
+   */
+  again: boolean;
+
+  /**
+   * question numbers the questions of this asking from 0, and questions counts them: a text's lines are several.
+   *
+   * @generated from field: int32 question = 6;
+   */
+  question: number;
+
+  /**
+   * @generated from field: int32 questions = 7;
+   */
+  questions: number;
+};
+
+/**
+ * Describes the message ga.learning.v1.RecallStep.
+ * Use `create(RecallStepSchema)` to create a new message.
+ */
+export declare const RecallStepSchema: GenMessage<RecallStep>;
 
 /**
  * QuizSheet is the questions of a quiz, as the learner moves among them.
@@ -2673,6 +3076,13 @@ export declare type SubmitAnswerResponse = Message<"ga.learning.v1.SubmitAnswerR
    * @generated from field: optional ga.common.v1.Text record_again = 4;
    */
   recordAgain?: Text | undefined;
+
+  /**
+   * item is, in a By Heart session, the item just asked, whole, once its asking is over.
+   *
+   * @generated from field: optional ga.learning.v1.ItemView item = 5;
+   */
+  item?: ItemView | undefined;
 };
 
 /**
@@ -3571,6 +3981,106 @@ export declare type DismissFixedReportsResponse = Message<"ga.learning.v1.Dismis
 export declare const DismissFixedReportsResponseSchema: GenMessage<DismissFixedReportsResponse>;
 
 /**
+ * @generated from enum ga.learning.v1.ItemKind
+ */
+export enum ItemKind {
+  /**
+   * @generated from enum value: ITEM_KIND_UNSPECIFIED = 0;
+   */
+  UNSPECIFIED = 0,
+
+  /**
+   * @generated from enum value: ITEM_KIND_CHARACTER = 1;
+   */
+  CHARACTER = 1,
+
+  /**
+   * @generated from enum value: ITEM_KIND_WORD = 2;
+   */
+  WORD = 2,
+
+  /**
+   * @generated from enum value: ITEM_KIND_TEXT = 3;
+   */
+  TEXT = 3,
+}
+
+/**
+ * Describes the enum ga.learning.v1.ItemKind.
+ */
+export declare const ItemKindSchema: GenEnum<ItemKind>;
+
+/**
+ * ItemStanding is how firmly an open item is held.
+ *
+ * @generated from enum ga.learning.v1.ItemStanding
+ */
+export enum ItemStanding {
+  /**
+   * @generated from enum value: ITEM_STANDING_UNSPECIFIED = 0;
+   */
+  UNSPECIFIED = 0,
+
+  /**
+   * FRESH is open and never asked.
+   *
+   * @generated from enum value: ITEM_STANDING_FRESH = 1;
+   */
+  FRESH = 1,
+
+  /**
+   * KEPT has been asked and is still settling.
+   *
+   * @generated from enum value: ITEM_STANDING_KEPT = 2;
+   */
+  KEPT = 2,
+
+  /**
+   * HELD is stable enough to be given whole.
+   *
+   * @generated from enum value: ITEM_STANDING_HELD = 3;
+   */
+  HELD = 3,
+}
+
+/**
+ * Describes the enum ga.learning.v1.ItemStanding.
+ */
+export declare const ItemStandingSchema: GenEnum<ItemStanding>;
+
+/**
+ * ItemFace is the side an item is asked from.
+ *
+ * @generated from enum ga.learning.v1.ItemFace
+ */
+export enum ItemFace {
+  /**
+   * @generated from enum value: ITEM_FACE_UNSPECIFIED = 0;
+   */
+  UNSPECIFIED = 0,
+
+  /**
+   * @generated from enum value: ITEM_FACE_RECOGNIZE = 1;
+   */
+  RECOGNIZE = 1,
+
+  /**
+   * @generated from enum value: ITEM_FACE_RECALL = 2;
+   */
+  RECALL = 2,
+
+  /**
+   * @generated from enum value: ITEM_FACE_PRODUCE = 3;
+   */
+  PRODUCE = 3,
+}
+
+/**
+ * Describes the enum ga.learning.v1.ItemFace.
+ */
+export declare const ItemFaceSchema: GenEnum<ItemFace>;
+
+/**
  * TopicStatus is a learner's standing on a topic.
  *
  * @generated from enum ga.learning.v1.TopicStatus
@@ -3905,6 +4415,38 @@ export declare const LearningService: GenService<{
     methodKind: "unary";
     input: typeof DismissFixedReportsRequestSchema;
     output: typeof DismissFixedReportsResponseSchema;
+  },
+  /**
+   * GetByHeart reads a learner's items kept by heart in the subject of their current course (docs/by-heart.md): the
+   * counts, and the open items by kind.
+   *
+   * @generated from rpc ga.learning.v1.LearningService.GetByHeart
+   */
+  getByHeart: {
+    methodKind: "unary";
+    input: typeof GetByHeartRequestSchema;
+    output: typeof GetByHeartResponseSchema;
+  },
+  /**
+   * GetItem reads one open item whole, to look at.
+   *
+   * @generated from rpc ga.learning.v1.LearningService.GetItem
+   */
+  getItem: {
+    methodKind: "unary";
+    input: typeof GetItemRequestSchema;
+    output: typeof GetItemResponseSchema;
+  },
+  /**
+   * StartByHeart starts a By Heart session over the items due and a few never asked, or resumes the one in progress.
+   * It is refused while a task is in progress.
+   *
+   * @generated from rpc ga.learning.v1.LearningService.StartByHeart
+   */
+  startByHeart: {
+    methodKind: "unary";
+    input: typeof StartByHeartRequestSchema;
+    output: typeof StartByHeartResponseSchema;
   },
 }>;
 

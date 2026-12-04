@@ -78,6 +78,14 @@ service LearningService {
   rpc ListFixedReports(ListFixedReportsRequest) returns (ListFixedReportsResponse);
   // DismissFixedReports records that the learner saw the news that their reports were fixed.
   rpc DismissFixedReports(DismissFixedReportsRequest) returns (DismissFixedReportsResponse);
+  // GetByHeart reads a learner's items kept by heart in the subject of their current course (docs/by-heart.md): the
+  // counts, and the open items by kind.
+  rpc GetByHeart(GetByHeartRequest) returns (GetByHeartResponse);
+  // GetItem reads one open item whole, to look at.
+  rpc GetItem(GetItemRequest) returns (GetItemResponse);
+  // StartByHeart starts a By Heart session over the items due and a few never asked, or resumes the one in progress.
+  // It is refused while a task is in progress.
+  rpc StartByHeart(StartByHeartRequest) returns (StartByHeartResponse);
 }
 
 message GetProfileRequest {
@@ -242,6 +250,112 @@ message GetDashboardResponse {
   string promoted_from = 20;
   // free is set while billing is on and no plan covers the subject: the learner studies its free part (docs/billing.md §1).
   optional FreeAllowance free = 21;
+  // by_heart counts the learner's items kept by heart; unset in a subject without items.
+  optional ByHeart by_heart = 22;
+}
+
+// ByHeart counts a learner's items kept by heart in a subject.
+message ByHeart {
+  // due are the items asked before that are due now; fresh, the open items never asked.
+  int32 due = 1;
+  int32 fresh = 2;
+  // kept are the open items asked before; held, those of them stable enough to be given whole.
+  int32 kept = 3;
+  int32 held = 4;
+  // week counts the items falling due on each of the seven days from now.
+  repeated int32 week = 5;
+  // session is how many items a session started now would hold; 0 when nothing is to be asked.
+  int32 session = 6;
+  // offered is true when enough items are due for the Learn page to show By Heart's card.
+  bool offered = 7;
+}
+
+enum ItemKind {
+  ITEM_KIND_UNSPECIFIED = 0;
+  ITEM_KIND_CHARACTER = 1;
+  ITEM_KIND_WORD = 2;
+  ITEM_KIND_TEXT = 3;
+}
+
+// ItemStanding is how firmly an open item is held.
+enum ItemStanding {
+  ITEM_STANDING_UNSPECIFIED = 0;
+  // FRESH is open and never asked.
+  ITEM_STANDING_FRESH = 1;
+  // KEPT has been asked and is still settling.
+  ITEM_STANDING_KEPT = 2;
+  // HELD is stable enough to be given whole.
+  ITEM_STANDING_HELD = 3;
+}
+
+// ItemFace is the side an item is asked from.
+enum ItemFace {
+  ITEM_FACE_UNSPECIFIED = 0;
+  ITEM_FACE_RECOGNIZE = 1;
+  ITEM_FACE_RECALL = 2;
+  ITEM_FACE_PRODUCE = 3;
+}
+
+// ItemEntry is an open item in the collection.
+message ItemEntry {
+  string id = 1;
+  ItemKind kind = 2;
+  // text is the item itself: the character, the word, or the title of the text.
+  string text = 3;
+  string reading = 4;
+  ItemStanding standing = 5;
+  bool due = 6;
+  // due_at is when it falls due, in milliseconds since the epoch; 0 when never asked.
+  int64 due_at = 7;
+}
+
+// ItemView is an item looked at whole.
+message ItemView {
+  string id = 1;
+  ItemKind kind = 2;
+  string text = 3;
+  string reading = 4;
+  // gloss is its meaning in a line, or a text's author; details the rest, as Markdown.
+  optional ga.common.v1.Text gloss = 5;
+  optional ga.common.v1.Text details = 6;
+  // picture is the path of its illustration from the site's root, without an extension; empty when it has none.
+  string picture = 7;
+  // audio are recordings of it; say is text for the device's voice when there is none.
+  repeated string audio = 8;
+  string say = 9;
+  ItemStanding standing = 10;
+  int64 due_at = 11;
+}
+
+message GetByHeartRequest {
+  string course_id = 1;
+  // learner_id, when set, reads a learner the caller is a guardian of instead of the caller.
+  string learner_id = 2;
+}
+
+message GetByHeartResponse {
+  ByHeart summary = 1;
+  // items are the learner's open items, in the order the subject declares them.
+  repeated ItemEntry items = 2;
+}
+
+message GetItemRequest {
+  string course_id = 1;
+  string item_id = 2;
+  string learner_id = 3;
+}
+
+message GetItemResponse {
+  ItemView item = 1;
+}
+
+message StartByHeartRequest {
+  string course_id = 1;
+  string time_zone = 2;
+}
+
+message StartByHeartResponse {
+  Session session = 1;
 }
 
 // FreeAllowance is what a learner without a plan may still learn in a subject: the diagnostic, reviews and quizzes
@@ -271,7 +385,14 @@ message Task {
     ReviewTask review = 3;
     QuizTask quiz = 4;
     ReadingTask reading = 5;
+    RecallTask recall = 6;
   }
+}
+
+// RecallTask is a By Heart session: never among the tasks offered, it is what its session carries out.
+message RecallTask {
+  // items is how many items the session asks, the returns of missed ones not counted.
+  int32 items = 1;
 }
 
 message DiagnosticTask {
@@ -553,6 +674,22 @@ message Question {
   // saved is the response saved to the open question of a quiz, which may still be changed, or the kept draft of an
   // essay; empty when none was.
   string saved = 18;
+  // recall is set in a By Heart session: the item asked now.
+  optional RecallStep recall = 19;
+}
+
+// RecallStep is where a By Heart session is: the asking of one item.
+message RecallStep {
+  // step numbers the askings from 0, and steps counts them, the returns of missed items included.
+  int32 step = 1;
+  int32 steps = 2;
+  ItemKind kind = 3;
+  ItemFace face = 4;
+  // again is true when the item was missed earlier in the session and has come back.
+  bool again = 5;
+  // question numbers the questions of this asking from 0, and questions counts them: a text's lines are several.
+  int32 question = 6;
+  int32 questions = 7;
 }
 
 // QuizSheet is the questions of a quiz, as the learner moves among them.
@@ -829,6 +966,8 @@ message SubmitAnswerResponse {
   // record_again asks for another recording of a spoken answer, saying why, such as nothing being heard; the
   // recording counted nothing.
   optional ga.common.v1.Text record_again = 4;
+  // item is, in a By Heart session, the item just asked, whole, once its asking is over.
+  optional ItemView item = 5;
 }
 
 message GetJudgmentRequest {

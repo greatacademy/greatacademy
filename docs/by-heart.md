@@ -50,7 +50,7 @@ Each open item has its own memory, apart from its topics'. Items are independent
 | `last` | When it was last asked and graded |
 | `lapses` | How often it was forgotten after being held |
 
-The chance of recall falls with time by FSRS's power curve; stability and difficulty are updated by FSRS-6's rules with its published default parameters, implemented in `libs/engine` as pure functions. An item is **due** when its chance of recall falls to `recallRetention`. An item never asked is due as soon as it opens.
+The chance of recall falls with time by FSRS's power curve; stability and difficulty are updated by FSRS-6's rules with its published default parameters (`recallWeights`), implemented in `libs/engine/src/recall.ts` as pure functions over time in days, fractions included. An item asked before is **due** when its chance of recall falls to `recallRetention`, and never within `recallMinGapHours` of its last grading, so that no item is graded twice in a day. An item never asked is **fresh**: it is not due, and enters a few at a time (§4).
 
 **The grade** is read from the answer, never asked of the learner, as everywhere in the product:
 
@@ -71,7 +71,7 @@ These values come from FSRS's defaults and our judgment. Roadmap P10 fits them t
 
 A By Heart session is short and is always the learner's choice.
 
-- **What it holds.** Up to `recallSessionItems` due items, those likeliest forgotten first, mixed across kinds.
+- **What it holds.** Up to `recallSessionItems` items: the due ones, those likeliest forgotten first, then up to `recallNewPerSession` fresh ones while there is room, those lessons taught before those a diagnostic placed, in the order learned. A learner placed past a thousand characters is so not met with a thousand due.
 - **An answer.** The verdict comes at once, with the whole item: its picture, its recording played, its meaning and sentences, a character's stroke order, a line's neighbors. This is where the pictures and recordings already made are used, and where new ones go.
 - **A miss.** An item answered wrongly comes back `recallRetryAfter` items later on another face, up to `recallRetries` times, ungraded: the session ends with it said right, and the memory keeps the first answer.
 - **A text** is one item. Its `recall` asks a few of its lines, its `produce` all of them; the grade is Again when under half are right, Hard when not all are.
@@ -82,20 +82,24 @@ Nothing here is timed against the learner, and nothing is lost by stopping: the 
 ## 5. With the rest of the engine
 
 - **Events.** A session ends as one `recall` event: each item, its face and its grade. Item memory is a fold over these events as topic memory is over the others ([Learning Engine §1](learning-engine.md#1-state-and-events)).
-- **Credit to topics.** A session gives each topic implicit credit of `recallCredit` × the share of that topic's items answered right in it, under the conditions of other implicit credit ([Learning Engine §4](learning-engine.md#4-repetitions-and-fire)). A learner who keeps their items thereby has fewer reviews of the batches. A miss neither credits nor penalizes a topic: it is one item's lapse, and the item's own memory answers for it.
-- **Not a task.** By Heart is not among the tasks the engine offers, never precedes or replaces a lesson or a review, is not quizzed or asked by a diagnostic, and no course's completion or promotion waits for it. The engine still chooses what is learned; By Heart only keeps it.
+- **Credit to topics.** A session gives each topic implicit credit of `recallCredit` × the share of that topic's items answered right in it, under the conditions of other implicit credit ([Learning Engine §4](learning-engine.md#4-repetitions-and-fire)): every item of a batch right is one repetition of the batch. A miss neither credits nor penalizes a topic: it is one item's lapse, and the item's own memory answers for it.
+- **In place of reviews.** Credit a few items at a time mostly arrives early and counts for little, so it does not by itself spare a batch its reviews. A topic is therefore **kept**, and not offered for review, while every one of its items has been asked and fewer than half of them are due: each item is then asked on its own schedule, from harder faces than a review's few questions, and a review of the batch would say nothing more. A learner who stops coming lets the items fall due, and the topic's reviews return. Remedial reviews, quizzes and the diagnostic are unchanged.
+- **Not a task.** By Heart is not among the tasks the engine offers, never precedes a lesson, is not quizzed or asked by a diagnostic, and no course's completion or promotion waits for it. The engine still chooses what is learned; By Heart only keeps it. One session runs at a time: By Heart does not start while a task is in progress, and a session in progress gives way to a task, ending with the answers it has.
+- **What it costs.** Keeping every item is more work than reviewing batches, which sample. Simulated on Chinese grade 1 at 30 XP a day, about 800 items, one session a day keeps half of them and leaves more due than a session holds on one day in eight; two sessions, about ten minutes, keep them all, with a third fewer reviews of batches, and the course takes about a tenth longer. That is the price of knowing each character rather than most of each batch, and why By Heart is the learner's choice.
 - **XP.** A session earns one XP for each `recallItemsPerXp` items first answered right, while By Heart's XP is below `recallXpShare` of the subject's; above that a session runs and earns nothing. The rule for blown-off tasks applies ([Learning Engine §10](learning-engine.md#10-xp)).
 
 ## 6. Parameters
 
 | Parameter | Value | Rationale |
 | :--- | :--- | :--- |
-| `recallRetention` | 0.9 | FSRS's default; an item is asked while it is still likely held |
+| `recallRetention` | 0.85 | The low end of what FSRS recommends: at 0.9 a course's items are more than two sessions a day hold; at 0.85 they fit, and four answers in five are still right |
+| `recallMinGapHours` | 12 | No item is graded twice in a day; a miss is mended within its session, ungraded |
+| `recallNewPerSession` | 8 | About a lesson's items a day, so that fresh items do not crowd out due ones |
 | `recallRecognizeDays`, `recallProduceDays` | 2, 21 | An item just met is recognized; one held three weeks is asked whole |
-| `recallSlowSeconds`, `recallFastSeconds` | 10 (25 on `produce`), 8 | A known item comes quickly; writing takes longer |
+| `recallSlowSeconds`, `recallSlowProduceSeconds`, `recallFastSeconds` | 10, 25, 8 | A known item comes quickly; writing takes longer |
 | `recallSessionItems` | 20 | About five minutes |
 | `recallRetryAfter`, `recallRetries` | 4, 2 | Far enough not to be an echo, near enough to mend |
-| `recallCredit` | 0.25 | As reading: lighter than a review |
+| `recallCredit` | 1 | Every item of a batch answered right, each on a harder face than a review asks, is a repetition of the batch |
 | `recallItemsPerXp`, `recallXpShare` | 4, 0.2 | XP is minutes of work; a fifth of the XP at most, so that keeping never crowds out learning |
 
 ## 7. What the learner sees
@@ -123,4 +127,4 @@ Learn shows a card for By Heart, after the tasks and marked optional, when at le
 
 ## 9. Checks
 
-`tools/simulate` runs students who use By Heart and who do not, and counts, beside what it counts already ([Field Notes §4](engine-field-notes.md#4-what-the-simulator-sees)): the reviews of batches saved, the items due each day, and what a learner should never meet here, an item asked that was never taught, the same item graded twice in a day, or a day's due items beyond what a session holds for a learner who comes every day.
+`tools/simulate` runs students who use By Heart and who do not, and counts, beside what it counts already ([Field Notes §4](engine-field-notes.md#4-what-the-simulator-sees)): the reviews of batches saved, the items kept and held, the most items due on a day, and what a learner should never meet here: an item asked that was never taught, and the same item graded twice in a day. It also counts the days whose due items were more than the day's sessions hold, which two sessions a day keep to a day now and then.

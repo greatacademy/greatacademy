@@ -10,6 +10,7 @@ import {
   DIFFICULTIES,
   type Difficulty,
   type Face,
+  type ItemDef,
   type ItemFaceDef,
   type KnowledgePointDef,
   type PlotGrid,
@@ -110,8 +111,14 @@ export function itemSeed(face: ItemFaceDef, n: number): number {
   return face.seeds[n % face.seeds.length]! + (face.period ?? 0) * Math.floor(n / face.seeds.length);
 }
 
+/** ItemSource is what finding an item's problems needs of a subject, compiled or read from its manifest. */
+export interface ItemSource {
+  readonly items: ReadonlyMap<string, ItemDef>;
+  readonly topics: ReadonlyMap<string, { readonly knowledgePoints: readonly { readonly id: string }[] }>;
+}
+
 /** itemProblems are the problems one asking of an item's face holds: one, or the face's questions, in order of its seeds when it says so. */
-export function itemProblems(subject: CompiledSubject, ref: ItemRef): ProblemRef[] {
+export function itemProblems(subject: ItemSource, ref: ItemRef): ProblemRef[] {
   const item = subject.items.get(ref.item);
   const face = item?.faces.find((f) => f.face === ref.face);
   if (!item || !face) throw new Error(`item ${ref.item} has no face ${ref.face}`);
