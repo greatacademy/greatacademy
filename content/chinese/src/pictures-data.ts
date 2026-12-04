@@ -7683,6 +7683,21 @@ export const notDrawn: readonly string[] = [
   "合作社",
   "家庭农场",
   "种粮大户",
+  "瘟",
+  "疟",
+  "痢",
+  "霍",
+  "疮",
+  "瘫",
+  "痪",
+  "痊",
+  "恙",
+  "瘾",
+  "唾",
+  "嚏",
+  "腺",
+  "颊",
+  "僵",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
