@@ -302,6 +302,27 @@ describe("judged writing", () => {
     expect(await topics()).toEqual(["basics", "paragraphs"]);
   });
 
+  it("leaves out judged topics, and new topics past the allowance, on the free part of a subject", async () => {
+    await addRoutes();
+    const free = (freeLessons: number) => {
+      const auth: Interceptor = (next) => (req) => {
+        req.contextValues.set(dbKey, db);
+        req.contextValues.set(userIdKey, "u1");
+        return next(req);
+      };
+      const service = learningService({ registry, now: () => now, seed: () => 1, billing: true, freeLessons });
+      const transport = createRouterTransport((router) => router.service(LearningService, service), { router: { interceptors: [auth] } });
+      return createClient(LearningService, transport);
+    };
+    const topics = (await free(1).getCourseProgress({ courseId: COURSE })).topics.map((x) => x.topicId);
+    expect(topics).toEqual(["basics"]);
+    const lessons = async (n: number) =>
+      (await free(n).getDashboard({ courseId: COURSE, timeZone: "UTC" })).tasks.filter((x) => x.kind.case === "lesson").length;
+    expect(await lessons(1)).toBeGreaterThan(0);
+    expect(await lessons(0)).toBe(0);
+    expect((await free(0).getDashboard({ courseId: COURSE, timeZone: "UTC" })).free).toMatchObject({ lessons: 0, lessonsLeft: 0 });
+  });
+
   it("counts the same topics on the profile as on the dashboard, with or without a route", async () => {
     const totals = async () => [
       (await learning.getProfile({ timeZone: "UTC" })).enrollments.find((x) => x.courseId === COURSE)?.stats?.total,

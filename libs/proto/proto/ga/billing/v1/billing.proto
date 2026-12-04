@@ -5,7 +5,7 @@ package ga.billing.v1;
 import "ga/common/v1/text.proto";
 
 // BillingService sells plans, a subject or all of them by the month or the
-// year, and lets the adult who pays cancel or refund them; see docs/billing.md.
+// year, and lets the adult who pays cancel them; see docs/billing.md.
 service BillingService {
   // ListPlans lists what can be bought, with prices.
   rpc ListPlans(ListPlansRequest) returns (ListPlansResponse);
@@ -17,8 +17,6 @@ service BillingService {
   rpc ListSubscriptions(ListSubscriptionsRequest) returns (ListSubscriptionsResponse);
   // CancelSubscription stops a card plan from renewing, or lets it renew again.
   rpc CancelSubscription(CancelSubscriptionRequest) returns (CancelSubscriptionResponse);
-  // RefundSubscription refunds the payer's first payment, if monthly, within 30 days and ends the plan.
-  rpc RefundSubscription(RefundSubscriptionRequest) returns (RefundSubscriptionResponse);
   // OpenPortal opens Stripe's customer portal, where the payer changes the card and sees receipts.
   rpc OpenPortal(OpenPortalRequest) returns (OpenPortalResponse);
   // StartApplePurchase checks that the caller may buy a plan in the iOS app for one learner, names the
@@ -73,16 +71,12 @@ message ListPlansResponse {
   bool required = 2;
   // wallet is true when Alipay and WeChat Pay are set up.
   bool wallet = 3;
-  // first_refund is true while the caller has never paid: their first payment,
-  // if it is monthly, can be refunded within 30 days (docs/billing.md §5).
-  bool first_refund = 4;
+  reserved 4, 7;
   // upgrade_credit_cents is the unused value of the learner's subject plans that the
   // caller pays for; buying all subjects takes it off and ends them (docs/billing.md §5).
   int32 upgrade_credit_cents = 5;
   // upgrade_scopes are the subjects of the plans an upgrade would end.
   repeated string upgrade_scopes = 6;
-  // upgrade_ends_refund is true when a plan an upgrade would end can still be refunded.
-  bool upgrade_ends_refund = 7;
 }
 
 message StartCheckoutRequest {
@@ -94,6 +88,7 @@ message StartCheckoutRequest {
   // for_new_child buys a plan that waits for the next child the caller adds.
   bool for_new_child = 5;
   // The three statements of docs/billing.md §4; agreed_renewal is needed only for a card.
+  // agreed_refund is the third: the plan starts now, which ends any right to withdraw, and payments are not refunded.
   bool agreed_terms = 6;
   bool agreed_renewal = 7;
   bool agreed_refund = 8;
@@ -130,9 +125,9 @@ message Subscription {
   // paid_until is in milliseconds since the epoch.
   int64 paid_until = 7;
   bool cancelled = 8;
+  // refunded is true when its charge was refunded, at Stripe or by Apple, which ended it.
   bool refunded = 9;
-  // refundable_until is the end of the refund window in milliseconds, 0 when it cannot be refunded.
-  int64 refundable_until = 10;
+  reserved 10;
   // payer is true when the caller pays for it.
   bool payer = 11;
   // payment_failed is true while a card plan's renewal could not be charged and Stripe tries again.
@@ -150,12 +145,6 @@ message CancelSubscriptionRequest {
 }
 
 message CancelSubscriptionResponse {}
-
-message RefundSubscriptionRequest {
-  string id = 1;
-}
-
-message RefundSubscriptionResponse {}
 
 message OpenPortalRequest {
   string return_url = 1;

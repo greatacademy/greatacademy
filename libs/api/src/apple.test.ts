@@ -124,7 +124,7 @@ describe("App Store", () => {
     expect(plan?.paidUntil.getTime()).toBe(addInterval(NOW, "month"));
     expect(await db.select().from(payment)).toMatchObject([{ paymentIntent: "1000", amount: 2299, first: true }]);
     const [s] = (await bill("parent").listSubscriptions({})).subscriptions;
-    expect(s).toMatchObject({ account: Account.APPLE, refundableUntil: 0n });
+    expect(s).toMatchObject({ account: Account.APPLE });
     expect(await code(bill("parent").cancelSubscription({ id: s!.id }))).toBe(Code.FailedPrecondition);
     expect(await code(bill("parent").startApplePurchase({ scope: SUBJECT, interval: Interval.YEAR, ...statements }))).toBe(
       Code.AlreadyExists,

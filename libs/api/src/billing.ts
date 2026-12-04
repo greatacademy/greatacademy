@@ -10,8 +10,6 @@ import {
   emailOf,
   endPlan,
   extendPlan,
-  firstPayment,
-  firstPaymentOfPayer,
   guardedLearners,
   hasPaid,
   isGuardian,
@@ -58,9 +56,6 @@ export const PRICES = {
   subject: { month: 1900, year: 19900 },
   all: { month: 4900, year: 49900 },
 } as const;
-
-/** REFUND_WINDOW is how long a plan's first payment can be refunded. */
-export const REFUND_WINDOW = 30 * DAY;
 
 /** REMIND_BEFORE is how long before a monthly plan ends its payer is told. */
 export const REMIND_BEFORE = 7 * DAY;
@@ -130,10 +125,20 @@ export function covers(scopes: readonly string[], subjectId: string): boolean {
   return scopes.includes(ALL_SUBJECTS) || scopes.includes(subjectId);
 }
 
+/**
+ * FREE_LESSONS is how many new topics of each subject a learner without a plan may learn, beside the diagnostic and
+ * the reviews and quizzes of what they learned (docs/billing.md §1; starting value).
+ */
+export const FREE_LESSONS = 10;
+
+/** planCovers tells whether a learner's plans cover a subject at a time. */
+export async function planCovers(db: Db, learnerId: string, subjectId: string, at: number): Promise<boolean> {
+  return covers(await coveringScopes(db, learnerId, new Date(at)), subjectId);
+}
+
 /** requirePlan refuses a learner whose plans do not cover a subject. */
 export async function requirePlan(db: Db, learnerId: string, subjectId: string, at: number): Promise<void> {
-  if (!covers(await coveringScopes(db, learnerId, new Date(at)), subjectId))
-    throw new ConnectError(`no plan covers ${subjectId}`, Code.PermissionDenied);
+  if (!(await planCovers(db, learnerId, subjectId, at))) throw new ConnectError(`no plan covers ${subjectId}`, Code.PermissionDenied);
 }
 
 /** PlanMeta names what a Checkout session buys; it travels in Stripe's metadata and comes back in its events. */
@@ -447,12 +452,14 @@ async function disputeEvidence(db: Db, p: PaymentRow, plan: PlanRow, site: strin
   const what = plan.scope === ALL_SUBJECTS ? "all subjects" : `the subject ${plan.scope}`;
   const renews = plan.account === "card";
   const agreed = await latestLog(db, plan.payerId, AGREED_ACTION, plan.createdAt);
-  const statements = agreed ? (JSON.parse(agreed.detail) as { statements?: string[]; version?: string }) : undefined;
+  const statements = agreed ? (JSON.parse(agreed.detail) as { statements?: string[]; version?: string; refunds?: string }) : undefined;
+  // Payers who agreed before refunds ended (no "refunds" in the log) were told their first monthly payment could be refunded.
+  const noRefunds = statements?.refunds === "none";
   const minutes = plan.learnerId ? Math.round((await studiedMs(db, plan.learnerId, p.paidAt)) / 60_000) : 0;
   const reminded = !p.first && plan.remindedFor !== null && Math.abs(plan.remindedFor.getTime() - p.paidAt.getTime()) < 3 * DAY;
   const lines = [
     agreed && statements
-      ? `Before paying, on ${agreed.at.toISOString()}, the payer ticked these statements on our plans page (texts of version ${statements.version ?? ""}): ${(statements.statements ?? []).join(", ")}. "terms" is agreement to the Terms of Service; "renewal" that the plan renews until cancelled online; "refund" that only a first monthly payment can be refunded, within 30 days.`
+      ? `Before paying, on ${agreed.at.toISOString()}, the payer ticked these statements on our plans page (texts of version ${statements.version ?? ""}): ${(statements.statements ?? []).join(", ")}. "terms" is agreement to the Terms of Service; "renewal" that the plan renews until cancelled online; ${noRefunds ? '"refund" that the plan starts at once, which ends any right to withdraw, and that payments are not refunded except where the law requires.' : '"refund" that only a first monthly payment can be refunded, within 30 days.'}`
       : "",
     p.first
       ? "This was the plan's first payment, made by the payer on Stripe Checkout."
@@ -469,31 +476,11 @@ async function disputeEvidence(db: Db, p: PaymentRow, plan: PlanRow, site: strin
         ? `After this payment, from ${day(p.paidAt)}, the learner covered by the plan studied for ${minutes} minutes in the account.`
         : "",
     cancellationPolicy: `Terms of Service, ${site}/legal/terms, agreed before paying: a card plan renews at the end of each period until cancelled online under Settings; cancelling stops renewal and the plan lasts to the end of the paid period. We email 7 days before a monthly plan renews and 30 days before a yearly one, saying how to cancel.`,
-    refundPolicy: `Refund policy, ${site}/legal/refunds, agreed before paying: an account's first payment, if it buys a month, can be refunded in full from Settings within 30 days; yearly payments and renewals are not refunded, except where the law requires.`,
+    refundPolicy: noRefunds
+      ? `Refund policy, ${site}/legal/refunds, agreed before paying: every subject can be tried free before paying, and payments are not refunded, except where the law requires.`
+      : `Refund policy, ${site}/legal/refunds, agreed before paying: an account's first payment, if it buys a month, can be refunded in full from Settings within 30 days; yearly payments and renewals are not refunded, except where the law requires.`,
     uncategorized: lines.filter(Boolean).join(" "),
   };
-}
-
-/**
- * refundableUntil returns when a plan's first payment stops being refundable, or 0 when it cannot be refunded.
- * Only a payer's first payment ever is refundable, and only if it bought a month (docs/billing.md §5).
- */
-export async function refundableUntil(db: Db, plan: PlanRow, now: number): Promise<number> {
-  // A plan that ended, as one an upgrade replaced, has nothing left to refund.
-  // Apple decides refunds of App Store plans.
-  if (
-    plan.refundedAt ||
-    plan.account === "grant" ||
-    plan.account === "apple" ||
-    plan.interval !== "month" ||
-    plan.paidUntil.getTime() <= now
-  )
-    return 0;
-  const first = await firstPayment(db, plan.id);
-  if (!first || first.refundedAt) return 0;
-  if ((await firstPaymentOfPayer(db, plan.payerId))?.id !== first.id) return 0;
-  const until = first.paidAt.getTime() + REFUND_WINDOW;
-  return until > now ? until : 0;
 }
 
 /** endPlansOf ends at once every card plan a person pays for that still runs, as before their account is deleted. */
@@ -616,20 +603,15 @@ export function billingService(deps: BillingDeps): ServiceImpl<typeof BillingSer
       const userId = ctx.values.get(userIdKey);
       // What an upgrade to all subjects would replace, for the learner the plan is for.
       let upgrade: Upgrade = { plans: [], credit: 0 };
-      let endsRefund = false;
       if (db && userId && !req.forNewChild) {
         const learner = req.learnerId && (await isGuardian(db, userId, req.learnerId)) ? req.learnerId : await learnerFor(db, userId);
-        const now = deps.now();
-        upgrade = await upgradeOf(db, userId, learner, now);
-        for (const p of upgrade.plans) if (await refundableUntil(db, p, now)) endsRefund = true;
+        upgrade = await upgradeOf(db, userId, learner, deps.now());
       }
       return {
         required: deps.payments !== undefined,
         wallet: deps.payments?.wallet ?? false,
-        firstRefund: !db || !userId || !(await firstPaymentOfPayer(db, userId)),
         upgradeCreditCents: upgrade.credit,
         upgradeScopes: upgrade.plans.map((p) => p.scope),
-        upgradeEndsRefund: endsRefund,
         plans: [
           ...deps.registry.listings.map((s) => ({
             scope: s.id,
@@ -711,6 +693,7 @@ export function billingService(deps: BillingDeps): ServiceImpl<typeof BillingSer
       });
       await recordAgreement(db, userId, deps.now(), {
         statements: method === "card" ? ["terms", "renewal", "refund"] : ["terms", "refund"],
+        refunds: "none",
         scope: req.scope,
         interval,
         method,
@@ -730,7 +713,6 @@ export function billingService(deps: BillingDeps): ServiceImpl<typeof BillingSer
 
     async listSubscriptions(_req, ctx) {
       const { db, userId } = auth(ctx);
-      const now = deps.now();
       const self = await learnerFor(db, userId);
       const names = new Map((await guardedLearners(db, userId)).map((l) => [l.learnerId, l.name]));
       const paid = await plansOfPayer(db, userId);
@@ -748,7 +730,6 @@ export function billingService(deps: BillingDeps): ServiceImpl<typeof BillingSer
           paidUntil: BigInt(p.paidUntil.getTime()),
           cancelled: p.cancelledAt !== null,
           refunded: p.refundedAt !== null,
-          refundableUntil: BigInt(payer ? await refundableUntil(db, p, now) : 0),
           payer,
           paymentFailed: payer && p.paymentFailedAt !== null && !p.refundedAt && !p.cancelledAt,
         });
@@ -764,21 +745,6 @@ export function billingService(deps: BillingDeps): ServiceImpl<typeof BillingSer
       if (plan.refundedAt) throw new ConnectError("this plan has ended", Code.FailedPrecondition);
       await payments().setRenewal(plan.stripeSubscription, req.resume);
       await setCancelled(db, plan.id, req.resume ? null : new Date(deps.now()));
-      return {};
-    },
-
-    async refundSubscription(req, ctx) {
-      const { db, userId } = auth(ctx);
-      const pay = payments();
-      const now = deps.now();
-      const plan = await payersPlan(db, userId, req.id);
-      if (!(await refundableUntil(db, plan, now)))
-        throw new ConnectError("this payment can no longer be refunded", Code.FailedPrecondition);
-      const first = await firstPayment(db, plan.id);
-      if (!first || plan.account === "grant") throw new ConnectError("nothing to refund", Code.FailedPrecondition);
-      await pay.refund(first.paymentIntent);
-      if (plan.stripeSubscription) await pay.endNow(plan.stripeSubscription);
-      await markRefunded(db, plan.id, first.paymentIntent, new Date(now));
       return {};
     },
 

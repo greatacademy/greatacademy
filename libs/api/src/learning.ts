@@ -22,6 +22,7 @@ import {
   isGuardian,
   type JudgmentRow,
   latestJudgment,
+  learnedTopics,
   learnerFor,
   placedEvent,
   reopenPlacement,
@@ -60,7 +61,7 @@ import {
 import { criterionKey } from "@ga/judge";
 import type { LearningService, Task as TaskMessage } from "@ga/proto/learning/v1/learning_pb";
 
-import { requirePlan } from "./billing.ts";
+import { FREE_LESSONS, planCovers } from "./billing.ts";
 import { accessOf, requireStudy, speechRoute, studiedToday } from "./capabilities.ts";
 import { dbKey, userIdKey } from "./context.ts";
 import { answersAtOnce, figure, knowledgePointIntro, sessionMessage, sounds, taskMessage, text } from "./convert.ts";
@@ -162,8 +163,10 @@ export interface LearningDeps {
   now(): number;
   /** seed draws a fresh 32-bit seed; problem instances and plans derive from it. */
   seed(): number;
-  /** billing makes studying a subject need a plan that covers it (docs/billing.md §6). */
+  /** billing limits a learner to a subject's free part until a plan covers it (docs/billing.md §1, §6). */
   readonly billing?: boolean;
+  /** freeLessons is how many new topics the free part of a subject teaches; FREE_LESSONS by default. */
+  readonly freeLessons?: number;
   /** judging lets answers be judged by models; without it no topic judged by a model is taught. */
   readonly judging?: JudgingDeps;
   /**
@@ -271,17 +274,26 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
     return band === "adult" || (band === "teen" && (await guardiansOf(db, learnerId)).length === 0);
   };
 
+  /** free tells whether a learner studies only the free part of a subject: billing is on and no plan covers it (docs/billing.md §1). */
+  const free = async (db: Db, learnerId: string, subjectId: string, at: number) =>
+    !!deps.billing && !(await planCovers(db, learnerId, subjectId, at));
+
+  const freeLessons = deps.freeLessons ?? FREE_LESSONS;
+
+  /** lessonsLeft is how many new topics a learner may still be taught in a subject: unlimited with a plan, freeLessons in all without. */
+  const lessonsLeft = async (db: Db, learnerId: string, subjectId: string, isFree: boolean) =>
+    isFree ? Math.max(0, freeLessons - (await learnedTopics(db, learnerId, subjectId))) : Number.POSITIVE_INFINITY;
+
   /** current resolves the learner and checks the course is their current one; a guardian can name a learner they follow. */
   const current = async (ctx: HandlerContext, courseId: string, guardedId = "") => {
     const { db, learnerId, guardian } = await learner(ctx, guardedId);
-    const c = await forLearner(db, await course(courseId), learnerId, deps.now());
-    if (!guardian) {
-      await requireStudy(db, learnerId, deps.now());
-      if (deps.billing) await requirePlan(db, learnerId, c.subject.def.id, deps.now());
-    }
+    const entry = await course(courseId);
+    if (!guardian) await requireStudy(db, learnerId, deps.now());
+    const isFree = await free(db, learnerId, entry.subject.def.id, deps.now());
+    const c = await forLearner(db, entry, learnerId, deps.now(), isFree);
     const chosen = await currentCourse(db, learnerId, courseId);
     if (!chosen) throw new ConnectError(`${courseId} is not the current course`, Code.FailedPrecondition);
-    return { db, c, learnerId, guardian, decided: chosen.decided, promotedFrom: chosen.promotedFrom };
+    return { db, c, learnerId, guardian, free: isFree, decided: chosen.decided, promotedFrom: chosen.promotedFrom };
   };
 
   /**
@@ -292,13 +304,11 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
     const { db, learnerId, guardian } = await learner(ctx, guardedId);
     const viewed = await course(courseId);
     const now = deps.now();
-    if (!guardian) {
-      await requireStudy(db, learnerId, now);
-      if (deps.billing) await requirePlan(db, learnerId, viewed.subject.def.id, now);
-    }
+    if (!guardian) await requireStudy(db, learnerId, now);
     const chosen = (await currentCourses(db, learnerId)).find((e) => e.subjectId === viewed.subject.def.id);
     if (!chosen) throw new ConnectError(`no current course in ${viewed.subject.def.id}`, Code.FailedPrecondition);
-    const c = chosen.courseId === courseId ? await forLearner(db, viewed, learnerId, now) : viewed;
+    const isFree = await free(db, learnerId, viewed.subject.def.id, now);
+    const c = chosen.courseId === courseId ? await forLearner(db, viewed, learnerId, now, isFree) : viewed;
     return { db, c, learnerId, currentId: chosen.courseId };
   };
 
@@ -395,8 +405,16 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
    * offered are the tasks the planner offers, without the lesson of an essay still being judged, and with the lessons
    * of essays set aside half written first, while they are still to be learned.
    */
-  const offered = (c: CourseEntry, s: LearnerState, now: number, waiting: ReadonlySet<string>, drafted: readonly string[] = []) => {
-    const tasks = nextTasks(c.planner, s, now).filter((t) => !(t.kind === "lesson" && waiting.has(t.topic)));
+  const offered = (
+    c: CourseEntry,
+    s: LearnerState,
+    now: number,
+    waiting: ReadonlySet<string>,
+    drafted: readonly string[] = [],
+    left = Number.POSITIVE_INFINITY,
+  ) => {
+    // Without a plan, lessons stop once the subject's free new topics are learned; reviews and quizzes go on.
+    const tasks = nextTasks(c.planner, s, now).filter((t) => !(t.kind === "lesson" && (waiting.has(t.topic) || left <= 0)));
     if (drafted.length === 0 || tasks[0]?.kind === "diagnostic") return tasks;
     const open = new Set(frontier(c.planner, s));
     const resumed = drafted.filter((topic) => open.has(topic) && !waiting.has(topic));
@@ -472,9 +490,10 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
 
   /** dashboard is GetDashboard: a learner who finished the course is promoted first, and the dashboard is the next course's. */
   const dashboard = async (req: { courseId: string; learnerId: string; timeZone: string }, ctx: HandlerContext) => {
-    const { db, c, learnerId, guardian, decided, promotedFrom } = await current(ctx, req.courseId, req.learnerId);
+    const { db, c, learnerId, guardian, free: isFree, decided, promotedFrom } = await current(ctx, req.courseId, req.learnerId);
     const now = deps.now();
     const waiting = await settleEssays(db, c, learnerId, now);
+    const left = await lessonsLeft(db, learnerId, c.subject.def.id, isFree);
     const { state: s } = await state(db, learnerId, c);
     const promoted = await promote(db, learnerId, c, s, now, decided);
     if (promoted) return dashboard({ ...req, courseId: promoted }, ctx);
@@ -500,7 +519,8 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
       endDate: settings.endDate ?? "",
       foundations,
       startEarlier: startEarlier(c, diagnosed, foundations, route),
-      tasks: offered(c, s, now, waiting, await draftTopics(db, learnerId, c.id)).map((t) => taskMessage(c, t, s)),
+      tasks: offered(c, s, now, waiting, await draftTopics(db, learnerId, c.id), left).map((t) => taskMessage(c, t, s)),
+      ...(isFree && { free: { lessons: freeLessons, lessonsLeft: left } }),
       essays: essays.map((row) => ({
         sessionId: row.id,
         title: text(c.subject.topics.get(row.topicId ?? "")?.title ?? { en: "", "zh-CN": "" }),
@@ -525,13 +545,14 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
       for (const e of await currentCourses(db, learnerId)) {
         const entry = await registry.course(e.courseId);
         if (!entry) continue;
-        // The learner's own view, as on the dashboard: without the topics no route may judge for them.
-        let c = await forLearner(db, entry, learnerId, now);
+        // The learner's own view, as on the dashboard: without the topics no route may judge for them, or that their plan leaves out.
+        const isFree = await free(db, learnerId, e.subjectId, now);
+        let c = await forLearner(db, entry, learnerId, now, isFree);
         let { state: s } = await state(db, learnerId, c);
         // A learner who finished the course is promoted, as the dashboard would, so that the profile names the course.
         let decided = e.decided;
         for (let next = await promote(db, learnerId, c, s, now, decided); next; next = await promote(db, learnerId, c, s, now, decided)) {
-          c = await forLearner(db, await course(next), learnerId, now);
+          c = await forLearner(db, await course(next), learnerId, now, isFree);
           ({ state: s } = await state(db, learnerId, c));
           decided = (await currentCourse(db, learnerId, next))?.decided ?? false;
         }
@@ -555,7 +576,6 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
       const c = await course(req.courseId);
       if (c.course.def.retired && !(await currentCourses(db, learnerId)).some((e) => e.courseId === c.id))
         throw new ConnectError(`course ${c.id} is retired`, Code.FailedPrecondition);
-      if (deps.billing) await requirePlan(db, learnerId, c.subject.def.id, deps.now());
       const at = new Date(deps.now());
       const subjectId = c.subject.def.id;
       await db.transaction(async (tx) => {
@@ -736,9 +756,10 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
     },
 
     async startTask(req, ctx) {
-      const { db, c, learnerId, promotedFrom } = await current(ctx, req.courseId);
+      const { db, c, learnerId, free: isFree, promotedFrom } = await current(ctx, req.courseId);
       const now = deps.now();
       if (promotedFrom) await settlePromotion(db, learnerId, c.id);
+      const left = await lessonsLeft(db, learnerId, c.subject.def.id, isFree);
       const { age } = await requireStudy(db, learnerId, now);
       const timeLimit = age.dailyMinutes;
       const row = await db.transaction(async (tx) => {
@@ -752,7 +773,7 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
           ),
         );
         const { state: s } = await state(tx, learnerId, c, true);
-        const task = offered(c, s, now, waiting, await draftTopics(tx, learnerId, c.id)).find((t) => sameTask(req.task, t));
+        const task = offered(c, s, now, waiting, await draftTopics(tx, learnerId, c.id), left).find((t) => sameTask(req.task, t));
         if (!task) throw new ConnectError("that task is not offered now", Code.FailedPrecondition);
         const started = startRun(c, task, s, now, rng());
         // A lesson or review does not ask again what the learner's latest ones on the topic asked.

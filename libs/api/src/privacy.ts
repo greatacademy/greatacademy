@@ -55,7 +55,7 @@ export interface PrivacyDeps {
   now(): number;
   readonly forms: FormStore;
   readonly notify: Notify;
-  /** billing makes studying need a plan, and a child need a plan bought for them (docs/billing.md §2). */
+  /** billing gives a child the plan bought ahead for them, if any (docs/billing.md §2). */
   readonly billing?: boolean;
 }
 
@@ -360,8 +360,8 @@ export function privacyService(deps: PrivacyDeps): ServiceImpl<typeof PrivacySer
       if (band.band !== "child") throw new ConnectError("at this age a learner has their own account", Code.FailedPrecondition);
       if (!(await marketOpenToMinors(db, req.country)))
         throw new ConnectError("this market is not open to minors", Code.FailedPrecondition);
+      // A plan bought ahead for the next child goes to them; without one, the child starts on the free part (docs/billing.md §2).
       const plan = deps.billing ? await waitingPlan(db, userId, new Date(now)) : undefined;
-      if (deps.billing && !plan) throw new ConnectError("buy a plan for this child first", Code.FailedPrecondition);
       const childUser = await accounts.create(name, username, req.password);
       const learnerId = await learnerFor(db, childUser);
       await setLearnerAge(db, learnerId, { band: "child", bandEndsAt: new Date(band.endsAt ?? now), country: req.country });

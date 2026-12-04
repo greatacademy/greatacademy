@@ -107,14 +107,6 @@ export declare type ListPlansResponse = Message<"ga.billing.v1.ListPlansResponse
   wallet: boolean;
 
   /**
-   * first_refund is true while the caller has never paid: their first payment,
-   * if it is monthly, can be refunded within 30 days (docs/billing.md §5).
-   *
-   * @generated from field: bool first_refund = 4;
-   */
-  firstRefund: boolean;
-
-  /**
    * upgrade_credit_cents is the unused value of the learner's subject plans that the
    * caller pays for; buying all subjects takes it off and ends them (docs/billing.md §5).
    *
@@ -128,13 +120,6 @@ export declare type ListPlansResponse = Message<"ga.billing.v1.ListPlansResponse
    * @generated from field: repeated string upgrade_scopes = 6;
    */
   upgradeScopes: string[];
-
-  /**
-   * upgrade_ends_refund is true when a plan an upgrade would end can still be refunded.
-   *
-   * @generated from field: bool upgrade_ends_refund = 7;
-   */
-  upgradeEndsRefund: boolean;
 };
 
 /**
@@ -178,6 +163,7 @@ export declare type StartCheckoutRequest = Message<"ga.billing.v1.StartCheckoutR
 
   /**
    * The three statements of docs/billing.md §4; agreed_renewal is needed only for a card.
+   * agreed_refund is the third: the plan starts now, which ends any right to withdraw, and payments are not refunded.
    *
    * @generated from field: bool agreed_terms = 6;
    */
@@ -327,16 +313,11 @@ export declare type Subscription = Message<"ga.billing.v1.Subscription"> & {
   cancelled: boolean;
 
   /**
+   * refunded is true when its charge was refunded, at Stripe or by Apple, which ended it.
+   *
    * @generated from field: bool refunded = 9;
    */
   refunded: boolean;
-
-  /**
-   * refundable_until is the end of the refund window in milliseconds, 0 when it cannot be refunded.
-   *
-   * @generated from field: int64 refundable_until = 10;
-   */
-  refundableUntil: bigint;
 
   /**
    * payer is true when the caller pays for it.
@@ -409,34 +390,6 @@ export declare type CancelSubscriptionResponse = Message<"ga.billing.v1.CancelSu
  * Use `create(CancelSubscriptionResponseSchema)` to create a new message.
  */
 export declare const CancelSubscriptionResponseSchema: GenMessage<CancelSubscriptionResponse>;
-
-/**
- * @generated from message ga.billing.v1.RefundSubscriptionRequest
- */
-export declare type RefundSubscriptionRequest = Message<"ga.billing.v1.RefundSubscriptionRequest"> & {
-  /**
-   * @generated from field: string id = 1;
-   */
-  id: string;
-};
-
-/**
- * Describes the message ga.billing.v1.RefundSubscriptionRequest.
- * Use `create(RefundSubscriptionRequestSchema)` to create a new message.
- */
-export declare const RefundSubscriptionRequestSchema: GenMessage<RefundSubscriptionRequest>;
-
-/**
- * @generated from message ga.billing.v1.RefundSubscriptionResponse
- */
-export declare type RefundSubscriptionResponse = Message<"ga.billing.v1.RefundSubscriptionResponse"> & {
-};
-
-/**
- * Describes the message ga.billing.v1.RefundSubscriptionResponse.
- * Use `create(RefundSubscriptionResponseSchema)` to create a new message.
- */
-export declare const RefundSubscriptionResponseSchema: GenMessage<RefundSubscriptionResponse>;
 
 /**
  * @generated from message ga.billing.v1.OpenPortalRequest
@@ -653,7 +606,7 @@ export declare const AccountSchema: GenEnum<Account>;
 
 /**
  * BillingService sells plans, a subject or all of them by the month or the
- * year, and lets the adult who pays cancel or refund them; see docs/billing.md.
+ * year, and lets the adult who pays cancel them; see docs/billing.md.
  *
  * @generated from service ga.billing.v1.BillingService
  */
@@ -707,16 +660,6 @@ export declare const BillingService: GenService<{
     methodKind: "unary";
     input: typeof CancelSubscriptionRequestSchema;
     output: typeof CancelSubscriptionResponseSchema;
-  },
-  /**
-   * RefundSubscription refunds the payer's first payment, if monthly, within 30 days and ends the plan.
-   *
-   * @generated from rpc ga.billing.v1.BillingService.RefundSubscription
-   */
-  refundSubscription: {
-    methodKind: "unary";
-    input: typeof RefundSubscriptionRequestSchema;
-    output: typeof RefundSubscriptionResponseSchema;
   },
   /**
    * OpenPortal opens Stripe's customer portal, where the payer changes the card and sees receipts.

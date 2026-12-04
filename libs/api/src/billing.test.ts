@@ -21,9 +21,9 @@ import {
   type DisputeEvidence,
   endPlansOf,
   FRAUD_WARNING_ACTION,
+  FREE_LESSONS,
   type Payments,
   type PlanMeta,
-  REFUND_WINDOW,
   runBillingReminders,
   unusedValue,
 } from "./billing.ts";
@@ -335,7 +335,7 @@ describe("upgrade", () => {
     const [old] = await db.select().from(subscription);
     now += 10 * DAY;
     const listed = await bill("parent").listPlans({});
-    expect(listed).toMatchObject({ upgradeCreditCents: 1266, upgradeScopes: [SUBJECT], upgradeEndsRefund: true });
+    expect(listed).toMatchObject({ upgradeCreditCents: 1266, upgradeScopes: [SUBJECT] });
     await bill("parent").startCheckout(all);
     const req = opened[0]!.req;
     expect(req).toMatchObject({ amount: 4900, credit: 1266, creditName: "Credit for unused time" });
@@ -357,8 +357,7 @@ describe("upgrade", () => {
     expect(calls).toEqual(["end sub_1"]);
     const subs = (await bill("parent").listSubscriptions({})).subscriptions;
     const ended = subs.find((x) => x.id === old!.id);
-    expect(ended).toMatchObject({ paidUntil: BigInt(now), refundableUntil: 0n });
-    expect(await code(bill("parent").refundSubscription({ id: old!.id }))).toBe(Code.FailedPrecondition);
+    expect(ended).toMatchObject({ paidUntil: BigInt(now) });
     expect((await bill("parent").listPlans({})).upgradeCreditCents).toBe(0);
   });
 
@@ -411,69 +410,29 @@ describe("upgrade", () => {
 });
 
 describe("plans", () => {
-  it("cancel, resume and refund within 30 days", async () => {
+  it("cancel and resume, and never refund from the account", async () => {
     await cardBought(meta({ learner: await learnerOf("parent") }));
     const [s] = (await bill("parent").listSubscriptions({})).subscriptions;
-    expect(s).toMatchObject({ scope: SUBJECT, account: Account.CARD, payer: true, cancelled: false });
-    expect(s?.refundableUntil).toBe(BigInt(NOW + REFUND_WINDOW));
+    expect(s).toMatchObject({ scope: SUBJECT, account: Account.CARD, payer: true, cancelled: false, refunded: false });
+    expect(await code(bill("root").cancelSubscription({ id: s!.id }))).toBe(Code.NotFound);
     await bill("parent").cancelSubscription({ id: s!.id });
     await bill("parent").cancelSubscription({ id: s!.id, resume: true });
     expect(calls).toEqual(["renew sub_1 false", "renew sub_1 true"]);
-    expect(await code(bill("root").refundSubscription({ id: s!.id }))).toBe(Code.NotFound);
-    now += 10 * DAY;
-    await bill("parent").refundSubscription({ id: s!.id });
-    expect(calls.slice(2)).toEqual(["refund pi_sub_1", "end sub_1"]);
-    const [after] = (await bill("parent").listSubscriptions({})).subscriptions;
-    expect(after).toMatchObject({ refunded: true, refundableUntil: 0n });
-    expect(after?.paidUntil).toBe(BigInt(now));
-    expect(await code(bill("parent").refundSubscription({ id: s!.id }))).toBe(Code.FailedPrecondition);
   });
 
-  it("refunds only the payer's first payment, and only a month", async () => {
-    expect((await bill("parent").listPlans({})).firstRefund).toBe(true);
-    const learner = await learnerOf("parent");
-    await cardBought(meta({ learner, interval: "year" }), "sub_y");
-    expect((await bill("parent").listPlans({})).firstRefund).toBe(false);
-    now += DAY;
-    await cardBought(meta({ learner, scope: "all" }), "sub_m");
-    const subs = (await bill("parent").listSubscriptions({})).subscriptions;
-    expect(subs.map((s) => s.refundableUntil)).toEqual([0n, 0n]);
-    expect(await code(bill("parent").refundSubscription({ id: subs[0]!.id }))).toBe(Code.FailedPrecondition);
-    expect(calls).toEqual([]);
-  });
-
-  it("keeps the one refund used up once it is spent", async () => {
-    const learner = await learnerOf("parent");
-    await cardBought(meta({ learner, scope: "all" }), "sub_1");
-    const [s] = (await bill("parent").listSubscriptions({})).subscriptions;
-    expect(s?.refundableUntil).toBe(BigInt(NOW + REFUND_WINDOW));
-    await bill("parent").refundSubscription({ id: s!.id });
-    now += DAY;
-    await cardBought(meta({ learner }), "sub_2");
-    const again = (await bill("parent").listSubscriptions({})).subscriptions.find((x) => !x.refunded);
-    expect(again?.refundableUntil).toBe(0n);
-  });
-
-  it("refund nothing after 30 days", async () => {
-    await cardBought(meta({ learner: await learnerOf("parent") }));
-    const [s] = (await bill("parent").listSubscriptions({})).subscriptions;
-    now += REFUND_WINDOW + 1;
-    expect(await code(bill("parent").refundSubscription({ id: s!.id }))).toBe(Code.FailedPrecondition);
-    expect(calls).toEqual([]);
-  });
-
-  it("gate study by plan only while billing is on", async () => {
-    const learning = { chooseCourse: (r: { courseId: string }) => client(LearningService, "parent").chooseCourse(r) };
-    expect(await code(learning.chooseCourse({ courseId: COURSE }))).toBe(Code.PermissionDenied);
+  it("let a learner without a plan study the free part", async () => {
+    const learning = () => client(LearningService, "parent");
+    const dashboard = () => learning().getDashboard({ courseId: COURSE, timeZone: "UTC" });
+    await learning().chooseCourse({ courseId: COURSE });
     expect((await client(PrivacyService, "parent").getAccess({})).billing).toBe(true);
-    billing = false;
-    await learning.chooseCourse({ courseId: COURSE });
-    billing = true;
+    expect((await dashboard()).free).toMatchObject({ lessons: FREE_LESSONS, lessonsLeft: FREE_LESSONS });
     await client(AdminService, "root").grantPlan({ email: "parent@example.com", scope: SUBJECT, days: 7 });
     expect((await client(PrivacyService, "parent").getAccess({})).covered).toEqual([SUBJECT]);
-    await learning.chooseCourse({ courseId: COURSE });
+    expect((await dashboard()).free).toBeUndefined();
     now += 8 * DAY;
-    expect(await code(learning.chooseCourse({ courseId: COURSE }))).toBe(Code.PermissionDenied);
+    expect((await dashboard()).free?.lessonsLeft).toBe(FREE_LESSONS);
+    billing = false;
+    expect((await dashboard()).free).toBeUndefined();
   });
 
   it("validate grants", async () => {
@@ -501,7 +460,9 @@ describe("plans", () => {
     const { learnerId } = await add("kid01");
     const [plan] = await db.select().from(subscription);
     expect(plan?.learnerId).toBe(learnerId);
-    expect(await code(add("kid02"))).toBe(Code.FailedPrecondition);
+    // A child added without a plan starts on the free part.
+    await add("kid02");
+    expect(await db.select().from(subscription)).toHaveLength(1);
     const subs = (await bill("parent").listSubscriptions({})).subscriptions;
     expect(subs[0]?.learnerName).toBe("Kid");
   });

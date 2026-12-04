@@ -240,6 +240,17 @@ message GetDashboardResponse {
   // promoted_from is the course whose end promoted the learner into this one, until they
   // start a task in it; empty otherwise.
   string promoted_from = 20;
+  // free is set while billing is on and no plan covers the subject: the learner studies its free part (docs/billing.md §1).
+  optional FreeAllowance free = 21;
+}
+
+// FreeAllowance is what a learner without a plan may still learn in a subject: the diagnostic, reviews and quizzes
+// of what they learned, and lessons of FREE_LESSONS new topics, none judged by a model or answered aloud.
+message FreeAllowance {
+  // lessons is how many new topics a subject's free part teaches.
+  int32 lessons = 1;
+  // lessons_left is how many of them are still to be learned; 0 means a plan is needed for new topics.
+  int32 lessons_left = 2;
 }
 
 // Essay is an essay the learner submitted, with its verdict once a model has judged it.

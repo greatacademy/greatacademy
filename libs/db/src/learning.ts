@@ -225,6 +225,22 @@ export async function courseLessons(db: Db, learnerId: string, subjectId: string
   return rows.map((r) => r.data).reverse();
 }
 
+/** learnedTopics counts the topics a learner passed a lesson of in a subject, in any course. */
+export async function learnedTopics(db: Db, learnerId: string, subjectId: string): Promise<number> {
+  const [row] = await db
+    .select({ n: sql<number>`count(distinct ${event.data}->>'topic')` })
+    .from(event)
+    .where(
+      and(
+        eq(event.learnerId, learnerId),
+        eq(event.subjectId, subjectId),
+        eq(event.type, "lesson"),
+        sql`(${event.data}->>'passed')::boolean`,
+      ),
+    );
+  return Number(row?.n ?? 0);
+}
+
 /** totalXp sums the XP of a learner's events in a subject, or across subjects when subjectId is omitted. */
 export async function totalXp(db: Db, learnerId: string, subjectId?: string): Promise<number> {
   const [row] = await db

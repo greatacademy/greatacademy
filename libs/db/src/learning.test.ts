@@ -16,6 +16,7 @@ import {
   draftTopics,
   events,
   getSession,
+  learnedTopics,
   learnerFor,
   loadState,
   recordAnswer,
@@ -83,6 +84,18 @@ const log: EngineEvent[] = [
   { type: "review", at: t0 + DAY, topic: "a", correct: 3, total: 3 },
   { type: "lesson", at: t0 + DAY + 60_000, topic: "b", passed: true, asked: 3, correct: 2 },
 ];
+
+describe("learned topics", () => {
+  it("counts each topic passed once, failed lessons not at all", async () => {
+    const l = await learnerFor(db, "u1");
+    expect(await learnedTopics(db, l, "test")).toBe(0);
+    await record(l, log.slice(0, 3));
+    expect(await learnedTopics(db, l, "test")).toBe(1);
+    await record(l, log.slice(3));
+    expect(await learnedTopics(db, l, "test")).toBe(2);
+    expect(await learnedTopics(db, l, "other")).toBe(0);
+  });
+});
 
 describe("learners and enrollments", () => {
   it("creates one learner per user", async () => {

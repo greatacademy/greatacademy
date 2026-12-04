@@ -607,6 +607,13 @@ export declare type GetDashboardResponse = Message<"ga.learning.v1.GetDashboardR
    * @generated from field: string promoted_from = 20;
    */
   promotedFrom: string;
+
+  /**
+   * free is set while billing is on and no plan covers the subject: the learner studies its free part (docs/billing.md §1).
+   *
+   * @generated from field: optional ga.learning.v1.FreeAllowance free = 21;
+   */
+  free?: FreeAllowance | undefined;
 };
 
 /**
@@ -614,6 +621,34 @@ export declare type GetDashboardResponse = Message<"ga.learning.v1.GetDashboardR
  * Use `create(GetDashboardResponseSchema)` to create a new message.
  */
 export declare const GetDashboardResponseSchema: GenMessage<GetDashboardResponse>;
+
+/**
+ * FreeAllowance is what a learner without a plan may still learn in a subject: the diagnostic, reviews and quizzes
+ * of what they learned, and lessons of FREE_LESSONS new topics, none judged by a model or answered aloud.
+ *
+ * @generated from message ga.learning.v1.FreeAllowance
+ */
+export declare type FreeAllowance = Message<"ga.learning.v1.FreeAllowance"> & {
+  /**
+   * lessons is how many new topics a subject's free part teaches.
+   *
+   * @generated from field: int32 lessons = 1;
+   */
+  lessons: number;
+
+  /**
+   * lessons_left is how many of them are still to be learned; 0 means a plan is needed for new topics.
+   *
+   * @generated from field: int32 lessons_left = 2;
+   */
+  lessonsLeft: number;
+};
+
+/**
+ * Describes the message ga.learning.v1.FreeAllowance.
+ * Use `create(FreeAllowanceSchema)` to create a new message.
+ */
+export declare const FreeAllowanceSchema: GenMessage<FreeAllowance>;
 
 /**
  * Essay is an essay the learner submitted, with its verdict once a model has judged it.

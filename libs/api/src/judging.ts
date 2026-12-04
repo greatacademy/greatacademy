@@ -255,13 +255,15 @@ export function viewJudgment(row: JudgmentRow): JudgmentView {
  * receive this learner's text, and a spoken topic only when a route may hear
  * the learner speak its language (word for word, errors kept, for a verbatim
  * topic) and they have not turned speaking off; without
- * them the course goes on without those topics.
+ * them the course goes on without those topics. A learner on the free part of a
+ * subject (free) gets neither kind (docs/billing.md §1).
  */
-export async function forLearner(db: Db, c: CourseEntry, learnerId: string, now: number): Promise<CourseEntry> {
+export async function forLearner(db: Db, c: CourseEntry, learnerId: string, now: number, free = false): Promise<CourseEntry> {
   const off = new Set<string>();
   const judged = c.planner.scope.topics.filter((id) => c.subject.topics.get(id)?.criteria);
+  if (free) for (const id of [...judged, ...spokenTopics(c).flatMap((g) => g.ids)]) off.add(id);
   const routed = new Map<string, boolean>();
-  for (const id of judged) {
+  for (const id of free ? [] : judged) {
     for (const criterion of c.subject.topics.get(id)!.criteria!) {
       const key = `${criterion.judge}/${criterionKey(criterion)}`;
       if (!routed.has(key))
@@ -269,7 +271,7 @@ export async function forLearner(db: Db, c: CourseEntry, learnerId: string, now:
       if (!routed.get(key)) off.add(id);
     }
   }
-  const spoken = spokenTopics(c);
+  const spoken = free ? [] : spokenTopics(c);
   if (spoken.length > 0) {
     const silent = await speakingOff(db, learnerId, now);
     for (const g of spoken)
