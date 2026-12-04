@@ -4,6 +4,7 @@ import {
   type AnsweredPart,
   type AnsweredQuestion,
   type Feedback,
+  ItemFace,
   type ItemView,
   type KnowledgePointIntro,
   type Passage,
@@ -66,6 +67,8 @@ function taskLabel(session: Session): string {
       return m().reading;
     case "quiz":
       return session.task.kind.value.retake ? m().quizRetake : m().quiz;
+    case "recall":
+      return m().byHeart;
     case "diagnostic":
       return session.task.kind.value.supplemental ? m().supplemental : m().diagnostic;
     default:
@@ -83,6 +86,18 @@ function clock(ms: number): string {
 function stepLabel(session: Session, question: Question): string {
   const lesson = question.lesson;
   const task = session.task?.kind;
+  const recall = question.recall;
+  // A By Heart session counts its items and names the face asked, as on the web.
+  if (recall) {
+    const face = recall.again
+      ? m().byHeartAgain
+      : recall.face === ItemFace.RECOGNIZE
+        ? m().faceRecognize
+        : recall.face === ItemFace.PRODUCE
+          ? m().faceProduce
+          : m().faceRecall;
+    return `${m().byHeartStep(recall.step + 1, recall.steps)} · ${face}`;
+  }
   const at = lesson
     ? m().step(lesson.knowledgePoint + 1, lesson.knowledgePoints)
     : task?.case === "diagnostic"
