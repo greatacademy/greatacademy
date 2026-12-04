@@ -32,7 +32,7 @@ secretGenerator:
   options:
     disableNameSuffixHash: true
 images:
-- digest: sha256:61bbc1220ede67467ff33154fecd5f50b516bcc7044cbd19ed3f510dc0d71cf5
+- digest: sha256:fcfa7b2851e1ae66b76cd6e03b16ffaac23d0335ed0d4bd69cf8200a3645ead9
   name: api
   newName: ghcr.io/greatacademy/api
 - digest: sha256:1f2554f5f3cf325998170ddb9c08146060ada8c31e1fb045d6aed06915ed3551
