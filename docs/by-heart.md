@@ -2,7 +2,7 @@
 
 > English | [简体中文](by-heart.zh-CN.md)
 
-This document designs **By Heart**: how a learner keeps what a subject asks to be known outright, the characters, the words and the texts recited, after its lessons have taught them. It is designed and not yet built; [By Heart Development Plan](by-heart-development-plan.md) says in what order it is built. It adds to [Learning Engine](learning-engine.md) and [Content](content.md) and changes neither's rules for topics.
+This document designs **By Heart**: how a learner keeps what a subject asks to be known outright, the characters, the words and the texts recited, after its lessons have taught them. It is designed and being built; [By Heart Development Plan](by-heart-development-plan.md) says in what order it is built. It adds to [Learning Engine](learning-engine.md) and [Content](content.md) and changes neither's rules for topics.
 
 ## 1. Why
 
@@ -110,7 +110,7 @@ A subject with items has a fourth page, **By Heart** (积累), beside Learn, Pro
 - what has been gathered, by kind: characters, words, texts, each item lit by how firmly it is held, to open and look at whole, with its picture and recording;
 - how many are held, and how many are due in the coming week.
 
-Learn shows a card for By Heart, after the tasks and marked optional, when at least `recallOfferDue` (10) items are due. A guardian sees the counts with the rest of the learner's progress.
+On the web, Learn shows a card for By Heart, after the tasks and marked optional, when at least `recallOfferDue` (10) items are due. The app, whose tab bar holds four, opens By Heart from that card, which it shows whenever a session has something to ask. A guardian sees the counts with the rest of the learner's progress.
 
 ## 8. Subjects
 

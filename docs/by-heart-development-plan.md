@@ -95,3 +95,18 @@ B1 items ─► BG1 ─► B2 memory ─► BG2 ─► B3 storage, API ─► B4
 - **A habit of keeping instead of learning.** The share of XP caps what By Heart earns; BG3 reads whether lessons fell after it shipped.
 - **Choices passed by elimination.** `recognize` is only an item's first days; holding is shown on `recall` and `produce`.
 - **The size of the state.** A learner of Chinese has thousands of open items. The snapshot is one row per learner and subject; if it grows past what a request should read, it is split by kind.
+
+## 8. Status
+
+| Stage | State |
+| :--- | :--- |
+| 1 Items | Done. Chinese declares 3,499 characters, 283 recited texts and 11,481 words; every face of every item sampled asks that item |
+| 2 Memory | Done; gate BG2 met in the form given above |
+| 3 Storage and API | Done: the item state is stored beside the learner's (migration 0028), and the service's tests pass |
+| 4 Web | Built and checked in a browser against a local server, with characters and a text; gate BG3, two weeks of a learner's use on the live site, is still to come |
+| 5 More items | Done: the Chinese words and idioms, the words of the levels, and 7,847 English words |
+| 6 Apps | Built; the app's tests pass. A session on the phones is still to be run |
+| 7 Resources | Not begun: recordings and pictures for the native Chinese words, phonetic spellings for English, reciting aloud, the recited texts the courses lack |
+| 8 Fitting | Waits for real `recall` events |
+
+Two things differ from the plan as first written. A word that two courses teach is one item with a face from each ([By Heart §2](by-heart.md#2-items)), where the plan had one face of a kind. And the app opens By Heart from a card on Learn rather than from a tab of its own, since its tab bar holds four.
