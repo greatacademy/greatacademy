@@ -82,7 +82,7 @@ export const barSpace = computed(() => {
   return (platform.os === "ios" ? 64 : 80) + insets().bottom;
 });
 
-/** barsAway is true while the learner scrolls down a page, which slides the tab bar out of sight; scrolling up, reaching the top or leaving the page brings it back. */
+/** barsAway is true while the learner scrolls down a page, which slides the tab bar and the top bar out of sight; scrolling up, reaching the top or leaving the page brings them back. */
 export const barsAway = signal(false);
 
 /** BAR_STEP is how far a page scrolls one way before the tab bar follows, so a finger's wobble moves nothing. */
@@ -838,7 +838,9 @@ const TOP_FADE = 20;
 /**
  * TopBar is the head of a tab on a phone, in place of the system header: it reaches up under the status bar, and the
  * page scrolls under it, blurred as iOS 26 blurs a page under its bars, with a fade below the bar rather than a line.
- * `lead` takes the place of the logo and the title, as the subject switcher does on a subject's tabs.
+ * `lead` takes the place of the logo and the title, as the subject switcher does on a subject's tabs. While the page
+ * scrolls down (`barsAway`) the bar slides up out of sight with the tab bar, and comes back as the page scrolls up: what
+ * stays is its glass under the status bar, so the page never runs under the clock.
  */
 export function TopBar(props: { title: string; lead?: JSX.Element }) {
   return (
@@ -856,22 +858,40 @@ export function TopBar(props: { title: string; lead?: JSX.Element }) {
         position: "absolute",
         right: 0,
         top: 0,
+        transitionDuration: reduceMotion() ? 0 : 250,
+        transitionProperty: "translate",
+        transitionTimingFunction: "ease-out",
+        translate: [0, barsAway() ? -TOP_BAR : 0],
       }}
     >
-      <If
-        when={props.lead}
-        else={
-          <>
-            <Image src={logo} style={{ height: 28, width: 28 }} accessibilityLabel="Great Academy" />
-            {/* biome-ignore lint/a11y/useValidAriaRole: nsh's roles are the platforms', where a heading is "header". */}
-            <Text role="header" style={{ color: colors().ink, flex: 1, fontSize: 24, fontWeight: "700" }}>
-              {props.title}
-            </Text>
-          </>
-        }
+      {/* What the bar holds fades as it leaves, and takes no touch while away. */}
+      <View
+        style={{
+          alignItems: "center",
+          flex: 1,
+          flexDirection: "row",
+          gap: 10,
+          opacity: barsAway() ? 0 : 1,
+          pointerEvents: barsAway() ? "none" : "auto",
+          transitionDuration: reduceMotion() ? 0 : 150,
+          transitionProperty: "opacity",
+        }}
       >
-        {(lead) => <View style={{ alignItems: "flex-start", flex: 1, minWidth: 0 }}>{lead()}</View>}
-      </If>
+        <If
+          when={props.lead}
+          else={
+            <>
+              <Image src={logo} style={{ height: 28, width: 28 }} accessibilityLabel="Great Academy" />
+              {/* biome-ignore lint/a11y/useValidAriaRole: nsh's roles are the platforms', where a heading is "header". */}
+              <Text role="header" style={{ color: colors().ink, flex: 1, fontSize: 24, fontWeight: "700" }}>
+                {props.title}
+              </Text>
+            </>
+          }
+        >
+          {(lead) => <View style={{ alignItems: "flex-start", flex: 1, minWidth: 0 }}>{lead()}</View>}
+        </If>
+      </View>
       <View
         style={{
           backgroundImage: `linear-gradient(to bottom, ${colors().page.slice(0, 7)}${FADE_TINT}, ${colors().page.slice(0, 7)}00)`,
