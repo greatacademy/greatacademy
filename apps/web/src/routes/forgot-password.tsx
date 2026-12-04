@@ -17,7 +17,7 @@ export const Route = createFileRoute("/forgot-password")({
 
 function ForgotPassword() {
   const { m } = useI18n();
-  const [state, setState] = useState<"idle" | "busy" | "sent" | "failed">("idle");
+  const [state, setState] = useState<"idle" | "busy" | "sent" | "failed" | "limited">("idle");
   const show = useSignedOutOnly(Route.useLoaderData());
   const check = useTurnstile();
 
@@ -31,7 +31,7 @@ function ForgotPassword() {
       fetchOptions: { headers: check.headers },
     });
     if (res.error) check.reset();
-    setState(res.error ? "failed" : "sent");
+    setState(!res.error ? "sent" : res.error.status === 429 ? "limited" : "failed");
   }
 
   if (!show) return null;
@@ -48,7 +48,7 @@ function ForgotPassword() {
             <input name="email" type="email" required autoComplete="email" className={field} />
           </label>
           {check.box}
-          {state === "failed" && <ErrorNote message={m.error} />}
+          {(state === "failed" || state === "limited") && <ErrorNote message={state === "limited" ? m.tooManyTries : m.error} />}
           <Button type="submit" disabled={state === "busy" || !check.ready} className="w-full py-2.5">
             {m.sendLink}
           </Button>

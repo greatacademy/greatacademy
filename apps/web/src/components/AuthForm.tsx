@@ -162,7 +162,7 @@ export function AuthForm({
       setBusy(false);
       check.reset();
       const known = usernameErrors[res.error.code ?? ""];
-      setError(known ? m[known] : (res.error.message ?? m.error));
+      setError(res.error.status === 429 ? m.tooManyTries : known ? m[known] : (res.error.message ?? m.error));
       return;
     }
     if (mode === "sign-up") {
