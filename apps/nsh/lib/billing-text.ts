@@ -6,7 +6,7 @@ import { errorText, language } from "./i18n.ts";
 
 const en = {
   plans: "Plans",
-  plansDetail: "Subscribe in the App Store",
+  plansDetail: "Free part, or subscribe in the App Store",
   plansBody: "A plan renews automatically through your Apple account until you turn it off in its subscriptions.",
   forWhom: "Who it is for",
   forSelf: "Me",
@@ -49,7 +49,7 @@ const en = {
 
 const zh: typeof en = {
   plans: "订阅方案",
-  plansDetail: "在 App Store 订阅",
+  plansDetail: "免费部分，或在 App Store 订阅",
   plansBody: "方案通过你的 Apple 账号自动续订，直到你在 Apple 账号的订阅中关闭。",
   forWhom: "为谁购买",
   forSelf: "我自己",
