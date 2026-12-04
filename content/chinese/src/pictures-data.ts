@@ -9793,6 +9793,15 @@ export const notDrawn: readonly string[] = [
   "水生动物",
   "飞禽走兽",
   "和平鸽",
+  "口器",
+  "外骨骼",
+  "成虫",
+  "毒腺",
+  "光合作用",
+  "呼吸作用",
+  "叶绿素",
+  "蒸腾作用",
+  "气孔",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
