@@ -514,7 +514,7 @@ function Sidebar({ guards }: { guards: boolean }) {
     >
       <Link to="/" className="flex items-center gap-2.5 px-2 font-semibold tracking-tight" aria-label="Great Academy">
         <Logo size={28} />
-        {/* The name on one line where it fits; a narrow sidebar keeps the logo alone. */}
+        {/* The name on one line; the narrowest sidebar leaves room for it, and only a wider font than Inter hides it. */}
         <span className="whitespace-nowrap @max-[166px]:hidden">Great Academy</span>
       </Link>
       {subject && (

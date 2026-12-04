@@ -1,5 +1,5 @@
 /** SIDEBAR_WIDTHS are the narrowest, the widest and the first width of the wide screen's sidebar, in pixels. */
-export const SIDEBAR_WIDTHS = { min: 160, max: 320, initial: 160 };
+export const SIDEBAR_WIDTHS = { min: 200, max: 320, initial: 200 };
 
 /** SIDEBAR_WIDTH is the CSS width of the sidebar: the one chosen by dragging its edge, else the first. */
 export const SIDEBAR_WIDTH = `var(--sidebar-width, ${SIDEBAR_WIDTHS.initial}px)`;
