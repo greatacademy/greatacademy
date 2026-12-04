@@ -6898,6 +6898,20 @@ export const notDrawn: readonly string[] = [
   "工艺",
   "工艺品",
   "手工",
+  "釉色",
+  "美丽",
+  "华丽",
+  "典雅",
+  "简约",
+  "美观",
+  "魅力",
+  "格调",
+  "古朴",
+  "时尚",
+  "潮流",
+  "佳作",
+  "名画",
+  "真迹",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
