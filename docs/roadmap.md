@@ -24,7 +24,7 @@ Phases, their completion criteria and the current status. Mathematics is the fir
 ## 2. Risks and Open Items
 
 - **Content volume** is the main cost. About 4,100 topics are needed to cover grade 1 through upper-division mathematics, each with KPs, worked examples and generators. Tooling for authoring and review matters more than any other part of the system.
-- **Engine parameters** come from the book's description and our own choices, not from data. They are recorded in [Learning Engine §8](learning-engine.md#8-parameters) and must be recalibrated in P10.
+- **Engine parameters** come from the book's description and our own choices, not from data. They are recorded in [Learning Engine §8](learning-engine.md#8-parameters) and must be recalibrated in P10; [FSRS](fsrs.md) records a memory model fitted to data to compare the engine's with then.
 - **`cf` command line** is in beta; its configuration may change.
 - **Server memory and startup.** The API server compiles every subject in its own process before it reports ready: about 1 second and about 1.2 GB of resident memory as measured locally, against a request of 1280 MiB and a limit of 2 GiB per pod (`deploy/k8s/api.yaml`, [Architecture](architecture.md) §6). Memory under load in production and the latency for learners far from Hillsboro are unmeasured; each new subject adds to the memory of every pod.
 - **Math in the native apps** goes through Native Shell's `WebView`, one for each text with math. This needs to be checked on low-end Android devices.

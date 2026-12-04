@@ -26,6 +26,7 @@ This is the working guide for AI coding agents and contributors. It summarizes t
 | [docs/billing.md](docs/billing.md) | Plans and prices, who pays, the Stripe account, refunds, access and guardian verification by payment |
 | [docs/admin.md](docs/admin.md) | The admin console at `/admin`: who gets in, its pages, markets, AI services, the vendor register and notices, content reports, and the admin command line |
 | [docs/the-math-academy-way.md](docs/the-math-academy-way.md), [docs/math-academy-website.md](docs/math-academy-website.md) | Research notes the design is based on |
+| [docs/fsrs.md](docs/fsrs.md) | Research notes on the FSRS memory model: how it differs from the engine's, and what to take from it when the parameters are fitted |
 
 ## Project Overview
 

@@ -26,6 +26,7 @@
 | [docs/billing.zh-CN.md](docs/billing.zh-CN.md) | 方案与价格、谁来付款、Stripe 账户、退款、访问，以及通过付款验证监护人 |
 | [docs/admin.zh-CN.md](docs/admin.zh-CN.md) | `/admin` 管理后台：谁能进入、各页面、市场、AI 服务、供应商登记表和通知、内容报告，以及管理命令行 |
 | [docs/the-math-academy-way.zh-CN.md](docs/the-math-academy-way.zh-CN.md)、[docs/math-academy-website.zh-CN.md](docs/math-academy-website.zh-CN.md) | 设计所依据的研究笔记 |
+| [docs/fsrs.zh-CN.md](docs/fsrs.zh-CN.md) | FSRS 记忆模型的研究笔记：与引擎现有模型的差别，以及拟合参数时可借鉴之处 |
 
 ## 项目概述
 
