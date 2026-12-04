@@ -7465,6 +7465,22 @@ export const notDrawn: readonly string[] = [
   "惟",
   "玄",
   "胚",
+  "基础",
+  "基础知识",
+  "基础研究",
+  "基础设施",
+  "根基",
+  "步骤",
+  "骤然",
+  "由浅入深",
+  "详细",
+  "详尽",
+  "详实",
+  "详情",
+  "详略得当",
+  "仔细",
+  "细致",
+  "彻底",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
