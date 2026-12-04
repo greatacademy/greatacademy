@@ -442,8 +442,24 @@ export function PricingPlans({ seed }: { seed?: string }) {
   const [yearly, setYearly] = useState(false);
   const price = (month: number, year: number) => (prices ? dollars(yearly ? year : month) : "—");
   const plans = [
-    { title: t.oneSubject, body: t.oneSubjectBody, cents: price(prices?.subjectMonth ?? 0, prices?.subjectYear ?? 0), best: false },
-    { title: t.allSubjects, body: t.allSubjectsBody, cents: price(prices?.allMonth ?? 0, prices?.allYear ?? 0), best: true },
+    // The free part each account starts on (docs/billing.md §1): no price per period, and its own list.
+    { title: t.free, body: t.freeBody, cents: t.freePrice, best: false, included: t.freeIncluded, free: true, note: t.freeNote },
+    {
+      title: t.oneSubject,
+      body: t.oneSubjectBody,
+      cents: price(prices?.subjectMonth ?? 0, prices?.subjectYear ?? 0),
+      best: false,
+      included: t.included,
+      free: false,
+    },
+    {
+      title: t.allSubjects,
+      body: t.allSubjectsBody,
+      cents: price(prices?.allMonth ?? 0, prices?.allYear ?? 0),
+      best: true,
+      included: t.included,
+      free: false,
+    },
   ];
   return (
     <div className="space-y-6">
@@ -460,7 +476,7 @@ export function PricingPlans({ seed }: { seed?: string }) {
           </label>
         ))}
       </fieldset>
-      <div className="grid max-w-4xl gap-5 md:grid-cols-2">
+      <div className="grid max-w-5xl gap-5 md:grid-cols-3">
         {plans.map((p) => (
           <div
             key={p.title}
@@ -471,16 +487,17 @@ export function PricingPlans({ seed }: { seed?: string }) {
               <p className="text-sm text-muted">{p.body}</p>
             </div>
             <div className="text-4xl font-semibold tracking-tight">
-              {p.cents} <span className="text-base font-normal text-muted">{yearly ? t.perYear : t.perMonth}</span>
+              {p.cents} {!p.free && <span className="text-base font-normal text-muted">{yearly ? t.perYear : t.perMonth}</span>}
             </div>
             <ul className="space-y-2 text-sm">
-              {t.included.map((line) => (
+              {p.included.map((line) => (
                 <li key={line} className="flex gap-2">
                   <Check size={16} weight="bold" className="mt-0.5 shrink-0 text-accent" />
                   {line}
                 </li>
               ))}
             </ul>
+            {"note" in p && <p className="text-sm text-muted">{p.note}</p>}
             <StartLink variant={p.best ? "primary" : "secondary"} className="mt-auto w-full" />
           </div>
         ))}

@@ -72,7 +72,10 @@ function Row({ s, title, upgrade }: { s: Subscription; title: string; upgrade: b
   );
 }
 
-/** Subscriptions lists the plans a person pays for or is covered by, with cancelling and the card portal. */
+/**
+ * Subscriptions lists the subjects a person studies on their free part, and the plans they pay for or are covered by, with
+ * cancelling and the card portal.
+ */
 export function Subscriptions() {
   const { m, locale, tx } = useI18n();
   const t = useBillingText();
@@ -91,11 +94,16 @@ export function Subscriptions() {
   if (!access || !plans.data?.required || !subs.data) return null;
   const adult = access.band === Band.ADULT;
   const list = subs.data.subscriptions;
-  if (!adult && list.length === 0) return null;
   const titles = new Map(plans.data.plans.map((p) => [p.scope, p.title ? tx(p.title) : p.scope]));
   const hasCard = list.some((s) => s.payer && s.account === Account.CARD);
   const now = BigInt(Date.now());
   const running = (s: Subscription) => s.paidUntil > now && !s.refunded;
+  // The person's own plans: those another pays for, and their own with no learner named (docs/billing.md §1, §2).
+  const own = list.filter((s) => running(s) && (!s.payer || (s.learnerId !== "" && s.learnerName === "")));
+  const allCovered = own.some((s) => s.scope === "all");
+  // Every subject no plan of theirs covers is on its free part.
+  const free = allCovered ? [] : plans.data.plans.filter((p) => !own.some((s) => s.scope === p.scope));
+  const separator = locale === "zh-CN" ? "、" : ", ";
   // A running subject plan the person paid for can move to all subjects, unless its learner already has them.
   const upgradable = (s: Subscription) =>
     s.payer &&
@@ -108,8 +116,14 @@ export function Subscriptions() {
   return (
     <Card id="plan" className="space-y-4">
       <h2 className="text-lg font-semibold">{t.subscriptions}</h2>
+      {free.length > 0 && (
+        <div className="space-y-1">
+          <span className="font-medium">{t.freeRow}</span>
+          <p className="text-sm text-muted">{t.freeRowSubjects(free.map((p) => titles.get(p.scope) ?? p.scope).join(separator))}</p>
+        </div>
+      )}
       {list.length === 0 ? (
-        <p className="text-sm text-muted">{t.noSubscriptions}</p>
+        adult && free.length === 0 && <p className="text-sm text-muted">{t.noSubscriptions}</p>
       ) : (
         <div className="space-y-3">
           {list.map((s) => (

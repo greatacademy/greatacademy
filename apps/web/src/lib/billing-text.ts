@@ -55,6 +55,9 @@ const en = {
   // Settings
   subscriptions: "Plans",
   noSubscriptions: "You have no plans yet.",
+  freeRow: "Free part",
+  freeRowSubjects: (subjects: string) =>
+    `${subjects}: the diagnostic and 10 new topics each, with their reviews and quizzes. Writing, speaking and conversations need a plan.`,
   buyPlan: "Buy a plan",
   renewsOn: (date: string) => `Renews on ${date}`,
   endsOn: (date: string) => `Ends on ${date}`,
@@ -132,6 +135,8 @@ const zh: typeof en = {
   toLearners: "添加孩子",
   subscriptions: "方案",
   noSubscriptions: "你还没有方案。",
+  freeRow: "免费部分",
+  freeRowSubjects: (subjects) => `${subjects}：每个学科的入学诊断和 10 个新主题，以及它们的复习和小测。写作、口语和对话需要方案。`,
   buyPlan: "购买方案",
   renewsOn: (date) => `${date} 续费`,
   endsOn: (date) => `${date} 到期`,
