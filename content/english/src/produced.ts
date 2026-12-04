@@ -245,6 +245,7 @@ export const producedPoints: Readonly<Record<string, Readonly<Record<string, Pro
 export const producedByPrefix: Readonly<Record<string, Readonly<Record<string, Produced>>>> = {
   // The B2 words, those of IELTS among them, are typed from their meaning as well as from a sentence.
   "b2-words-": { meaning: meant },
+  "c1-words-": { meaning: meant },
 };
 
 /** produce answers the listed knowledge points by typing, failing loudly if an id names no topic or knowledge point. */

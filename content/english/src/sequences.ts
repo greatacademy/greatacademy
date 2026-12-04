@@ -7,7 +7,7 @@ const grades = (from: number, to: number): string[] => Array.from({ length: to -
 /**
  * englishSequences are the routes through the courses of English (docs/english-curriculum.md §6): the native courses
  * from phonics through grades 1 to 12, and the foreign-language levels of the CEFR from Pre-A1 to B2; both go on to
- * college writing, with which the levels C1 and C2 merge. The exam courses are single courses, on no route.
+ * college writing, the foreign-language route through C1. The exam courses are single courses, on no route.
  */
 export const englishSequences: readonly SequenceDef[] = [
   {
@@ -18,6 +18,6 @@ export const englishSequences: readonly SequenceDef[] = [
   {
     id: "foreign-language",
     title: t("English as a Foreign Language", "英语作为外语"),
-    courses: ["english-pre-a1", "english-a1", "english-a2", "english-b1", "english-b2", "english-college-writing"],
+    courses: ["english-pre-a1", "english-a1", "english-a2", "english-b1", "english-b2", "english-c1", "english-college-writing"],
   },
 ];

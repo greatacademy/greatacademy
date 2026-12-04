@@ -33,14 +33,14 @@ describe("items", { timeout: 300_000 }, () => {
       const word = wordsOf(f.topic).find((w) => wordItemId(w.head) === item.id)!;
       const spellings = word.spellings.map((s) => s.toLowerCase());
       if (point === "meaning") {
-        // The word for a meaning is chosen, or at B2 typed from its first letter, which is the harder face.
+        // The word for a meaning is chosen, or from B2 on typed from its first letter, which is the harder face.
         expect(isTyped(p) ? typed(p) : chosen(p), at).toBe(word.head);
         expect(p.prompt["zh-CN"], at).toContain(`> ${word.meaning["zh-CN"]}`);
         expect(f.face, at).toBe(isTyped(p) ? "recall" : "recognize");
-        expect(isTyped(p), at).toBe(f.topic.startsWith("b2-"));
+        expect(isTyped(p), at).toBe(/^(b2|c1|c2)-/.test(f.topic));
       } else if (point === "complete") {
         expect(spellings, at).toContain(chosen(p).toLowerCase());
-        expect(f.face, at).toBe(f.topic.startsWith("b2-") ? "recognize" : "recall");
+        expect(f.face, at).toBe(/^(b2|c1|c2)-/.test(f.topic) ? "recognize" : "recall");
       } else {
         expect(point, at).toBe("spell");
         expect(spellings, at).toContain(typed(p).toLowerCase());
@@ -64,7 +64,7 @@ describe("items", { timeout: 300_000 }, () => {
   const facesOf = (topic: string): readonly string[] =>
     batchSpecOf(topic)
       ? [`recognize ${topic}-meanings`, `recall ${topic}-use`, `produce ${topic}-spelling`]
-      : topic.startsWith("b2-")
+      : /^(b2|c1|c2)-/.test(topic)
         ? ["recognize complete", "recall meaning", "produce spell"]
         : ["recognize meaning", "recall complete", "produce spell"];
 

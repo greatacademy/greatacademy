@@ -399,7 +399,7 @@ The courses set out for every kind of learner, as [the design §6.7](english-cur
 | :--- | :--- | :--- | :--- |
 | E11.1 | Shelves of the courses, each level's title naming its stage, `buildsOn` with alternatives, and the three routes | S | The course list shows the five shelves; a learner finishing B2 is pointed to C1, CET-4 and the exam courses that build on it |
 | E11.2 | The open word lists as data files under their licenses, in `SOURCES.md`; a script that proposes a course's words: on a list at the level, not taught by any course, ordered by frequency | M | The lists are recorded with their licenses; the script's report for C1 lists its candidates |
-| E11.3 | `english-c1`: units on academic themes, about 2,000 words in batches, formal grammar, the shared topics of grades 9 to 12 and their reading units | L | The course compiles; every word batch passes sampling and is kept in By Heart; its outline is in `docs/english-courses/` |
+| E11.3 | `english-c1`: units on academic themes, about 1,800 words in batches, formal grammar, the shared topics of grades 9 to 12, and reading units of its own | L | The course compiles; every word batch passes sampling and is kept in By Heart; its outline is in `docs/english-courses/` |
 | E11.4 | `english-ielts-advanced` over C1 | M | The course compiles; Task 2 asks the length and range of bands 7 to 8 |
 | E11.5 | `english-zhongkao`, `english-cet-4` and `english-cet-6` in their tests' formats, checked against the official descriptions of each test | L | Each compiles, with its outline giving the format and where each part is practised |
 | E11.6 | `english-ielts-fundamentals` and `english-toefl-fundamentals`, with the words their tests' subjects use beyond B2 | M | Each compiles; its words pass sampling |
@@ -409,7 +409,7 @@ The courses set out for every kind of learner, as [the design §6.7](english-cur
 
 Each new course is walked as in E10.8, and the catalog's figures are run again (`audit:figures`).
 
-**Built so far.** E11.1 for the courses that exist: each level's title names its stage, and the exam courses stand on the shelves Exams in China and International Exams; the routes and the `buildsOn` of courses still to come are added with them. E11.2: the four lists are in `content/english/data/word-lists`, recorded in `SOURCES.md`, and `content/english/scripts/word-candidates.ts --level c1` proposes 2,314 words for C1 and `--level c2` 663 for C2.
+**Built so far.** E11.1 for the courses that exist: each level's title names its stage, and the exam courses stand on the shelves Exams in China and International Exams; the routes and the `buildsOn` of courses still to come are added with them. E11.2: the four lists are in `content/english/data/word-lists`, recorded in `SOURCES.md`, and `content/english/scripts/word-candidates.ts --level c1` proposes 2,314 words for C1 and `--level c2` 663 for C2. E11.3: `english-c1` ([outline](english-courses/english-c1.md)) has 13 units and 1,771 words of its own in 178 topics of about ten words each, with the formal grammar, reading and writing of grades 9 to 12 and B2 shown in its units; it follows B2 on the foreign-language route. Its reading units are still to be written, since those of grades 9 to 12 would bring their native word topics in as foundations.
 
 ## 9. Across All Stages
 
