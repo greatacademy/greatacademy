@@ -8461,6 +8461,16 @@ export const notDrawn: readonly string[] = [
   "嘹",
   "喧",
   "嚣",
+  "怖",
+  "悚",
+  "侠",
+  "馨",
+  "琴弦",
+  "吹拉弹唱",
+  "弦乐器",
+  "管乐器",
+  "打击乐器",
+  "铜管乐器",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
