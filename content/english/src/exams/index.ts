@@ -5,9 +5,10 @@ import type { Pack } from "../pack.ts";
 import * as cambridgeFirst from "./cambridge-first.ts";
 import * as gaokao from "./gaokao.ts";
 import * as ielts from "./ielts.ts";
+import * as ieltsAdvanced from "./ielts-advanced.ts";
 import * as toefl from "./toefl.ts";
 
-const exams = [ielts, toefl, cambridgeFirst, gaokao];
+const exams = [ielts, ieltsAdvanced, toefl, cambridgeFirst, gaokao];
 
 /** pack is the content of the exam courses. */
 export const pack: Pack = {
@@ -17,5 +18,6 @@ export const pack: Pack = {
   conversations: [],
   lexicon: [],
   vocabulary: [],
-  passageWords: [100, 520],
+  // The advanced courses read passages at the length of the test's own.
+  passageWords: [100, 900],
 };

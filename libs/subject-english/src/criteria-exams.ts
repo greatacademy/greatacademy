@@ -61,6 +61,21 @@ export const EXAM_CRITERIA: readonly CriterionDraft[] = [
       "Is the response organized in paragraphs, each with one central point, with ideas linked by appropriate linking words and references so that a reader can follow it?",
     quoteWhenMet: false,
   },
+  // IELTS at bands 7 to 8: the range the public band descriptors ask of lexical resource and of grammar.
+  {
+    id: "ielts-lexical-range",
+    version: "1",
+    question:
+      "Does the response use a range of vocabulary that lets the writer say things precisely, including some less common words and phrases used in natural combinations and a suitable style, rather than repeating the same general words?",
+    quoteWhenMet: true,
+  },
+  {
+    id: "ielts-grammatical-range",
+    version: "1",
+    question:
+      "Does the response use a variety of complex structures, such as subordinate and relative clauses, conditionals, passives and participle phrases, with most of its sentences free of grammatical errors?",
+    quoteWhenMet: true,
+  },
   // TOEFL Writing: an email.
   {
     id: "toefl-email-all-tasks",

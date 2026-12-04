@@ -19,6 +19,7 @@ course english-grade-7
 course english-grade-8
 course english-grade-9
 course english-ielts
+course english-ielts-advanced
 course english-kindergarten
 course english-phonics
 course english-pre-a1
@@ -1307,11 +1308,15 @@ topic identifying-bias-in-the-news how-the-report-leans the-neutral-version
 topic identifying-topic-sentences choosing-a-topic-sentence finding-the-topic-sentence
 topic identifying-verbals naming-the-verbal the-job-of-the-gerund verb-or-verbal
 topic idioms choosing-an-idiom what-idioms-mean
+topic ielts-advanced-writing-task-1 task-1-advanced
+topic ielts-advanced-writing-task-2 task-2-advanced
 topic ielts-describing-data describing-proportions describing-trends
+topic ielts-describing-processes-and-maps ielts-describing-a-map ielts-describing-a-process
 topic ielts-matching-features-and-multiple-choice ielts-matching-features ielts-multiple-choice
 topic ielts-matching-headings matching-headings matching-information
 topic ielts-matching-sentence-endings ielts-choosing-an-ending ielts-endings-from-a-list
 topic ielts-notes-and-short-answers ielts-note-completion ielts-short-answers
+topic ielts-precise-word-choice ielts-academic-style ielts-collocation
 topic ielts-sentence-and-summary-completion ielts-sentence-completion ielts-summary-completion
 topic ielts-true-false-not-given true-false-not-given yes-no-not-given
 topic ielts-writing-task-1 task-1
@@ -3813,6 +3818,12 @@ passage ibn-al-haytham-and-light
 passage ibn-battuta
 passage icarus-and-his-wings
 passage ideas-on-the-move
+passage ielts-advanced-reading-reading-the-rings-of-trees
+passage ielts-advanced-reading-the-clock-that-found-the-sea
+passage ielts-advanced-reading-the-placebo-puzzle
+passage ielts-advanced-reading-the-price-of-attention
+passage ielts-advanced-reading-when-coral-turns-white
+passage ielts-advanced-reading-why-bridges-sway
 passage ielts-reading-a-short-history-of-glass
 passage ielts-reading-cities-that-make-their-own-weather
 passage ielts-reading-how-honeybees-choose-a-home

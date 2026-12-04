@@ -4,9 +4,9 @@
 /** catalogFigures are the figures of the catalog the landing page shows, fixed so that the page shows them at once. */
 export const catalogFigures = {
   subjects: 3,
-  courses: 103,
-  topics: 10171,
-  knowledgePoints: 29440,
+  courses: 104,
+  topics: 10175,
+  knowledgePoints: 29446,
 } as const;
 
 /** subjectIds are the ids of the subjects served: a path of a subject with any other id is not found. */
