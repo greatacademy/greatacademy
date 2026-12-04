@@ -105,7 +105,7 @@ B1 items ─► BG1 ─► B2 memory ─► BG2 ─► B3 storage, API ─► B4
 | 3 Storage and API | Done: the item state is stored beside the learner's (migration 0028), and the service's tests pass |
 | 4 Web | Built and checked in a browser against a local server, with characters and a text; gate BG3, two weeks of a learner's use on the live site, is still to come |
 | 5 More items | Done: the Chinese words and idioms, the words of the levels, and 7,847 English words |
-| 6 Apps | Built; the app's tests pass. A session on the phones is still to be run |
+| 6 Apps | Done: the app's tests pass, and the page and a session were run on the Android phone and on the iPhone against a local server |
 | 7 Resources | Not begun: recordings and pictures for the native Chinese words, phonetic spellings for English, reciting aloud, the recited texts the courses lack |
 | 8 Fitting | Waits for real `recall` events |
 
