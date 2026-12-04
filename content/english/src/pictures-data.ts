@@ -164,6 +164,13 @@ export const notDrawn: readonly string[] = [
   "minimum",
   "maximum",
   "range",
+  "distant",
+  "nearby",
+  "northern",
+  "southern",
+  "eastern",
+  "western",
+  "central",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
