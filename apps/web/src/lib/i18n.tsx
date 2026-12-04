@@ -155,7 +155,7 @@ const messages = {
     gotIt: "Start practicing",
     submit: "Check",
     dontKnow: "I don't know",
-    toggleKeyboard: (keys: string) => `Show or hide the math keyboard (${keys})`,
+    toggleKeyboard: (keys: string) => `Math keyboard (${keys})`,
     writingWords: (words: number, min: number, characters = false) =>
       characters ? `${words} characters · at least ${min}` : `${words} words · at least ${min}`,
     sendWriting: "Send for feedback",
@@ -796,7 +796,7 @@ const messages = {
     gotIt: "开始练习",
     submit: "检查",
     dontKnow: "我不会",
-    toggleKeyboard: (keys: string) => `显示或隐藏数学键盘（${keys}）`,
+    toggleKeyboard: (keys: string) => `数学键盘（${keys}）`,
     writingWords: (words: number, min: number, characters = false) =>
       characters ? `${words} 个字 · 至少 ${min} 个` : `${words} 个词 · 至少 ${min} 个`,
     sendWriting: "提交获取反馈",
