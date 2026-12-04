@@ -10,6 +10,7 @@ This is the working guide for AI coding agents and contributors. It summarizes t
 | [docs/content.md](docs/content.md) | Content model and authoring: topics, knowledge points, generators, checkers, courses, the compiler |
 | [docs/experience.md](docs/experience.md) | How learners and guardians see the product: subjects as separate spaces, the pages of a subject, the arrangement on the web and in the apps, supervision |
 | [docs/learning-engine.md](docs/learning-engine.md) | The engine's algorithms and parameters: frontier, FIRe, task selection, lessons, reviews, quizzes, diagnostic, XP |
+| [docs/engine-field-notes.md](docs/engine-field-notes.md) | What real learners met in the engine: the cases, their causes, the changes, what stays open, and what the simulator does not see |
 | [docs/development.md](docs/development.md) | Toolchain, commands, local database, running the apps |
 | [docs/roadmap.md](docs/roadmap.md) | Phases, completion criteria, status, risks |
 | [docs/math-curriculum.md](docs/math-curriculum.md) | Reference catalog of a complete mathematics curriculum (37 courses), the plan for content |
