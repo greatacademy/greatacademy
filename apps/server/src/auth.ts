@@ -5,7 +5,7 @@ import { betterAuth } from "better-auth";
 import { drizzleAdapter } from "better-auth/adapters/drizzle";
 import { APIError, createAuthMiddleware, getSessionFromCtx } from "better-auth/api";
 import { setSessionCookie } from "better-auth/cookies";
-import { bearer, deviceAuthorization, username } from "better-auth/plugins";
+import { bearer, captcha, deviceAuthorization, username } from "better-auth/plugins";
 import { eq } from "drizzle-orm";
 
 import type { SendEmail } from "./email.ts";
@@ -22,6 +22,12 @@ export const CLI_SESSION_LIFE = 30 * 24 * 60 * 60 * 1000;
 
 /** DEVICE_REVIEW are the paths where a person signed in on the site reviews a device code: only platform admins may. */
 const DEVICE_REVIEW = new Set(["/device", "/device/approve", "/device/deny"]);
+
+/**
+ * TURNSTILE_ENDPOINTS are the paths that ask for a Cloudflare Turnstile token in x-captcha-response: the ones a script
+ * would hammer to guess passwords, make accounts or send email. The web and the apps alike show the widget there.
+ */
+export const TURNSTILE_ENDPOINTS = ["/sign-in/email", "/sign-in/username", "/sign-up/email", "/request-password-reset"];
 
 /** emailLocale is the language of an email a person asked for: that of their request, else the one they last used, else English. */
 const emailLocale = (request: Request | undefined, stored: unknown): Locale =>
@@ -41,6 +47,9 @@ const emailLocale = (request: Request | undefined, stored: unknown): Locale =>
  * The API is served under the site's own /api, so its cookies are the site's. The learner's address is the one
  * Cloudflare's edge saw.
  *
+ * Given turnstileSecret, the paths of TURNSTILE_ENDPOINTS ask for a Turnstile token, checked with Cloudflare along with
+ * the learner's address; a missing token is a 400 and a failed one a 403.
+ *
  * The admin command line signs in with a device code (RFC 8628, docs/admin.md §8): it shows a code, a platform admin
  * approves it on the site's /device page, and the command line gets a signed bearer token in set-auth-token. Its
  * session is marked with the client and lasts CLI_SESSION_LIFE from the sign-in.
@@ -52,6 +61,7 @@ export function createAuth(
   sendEmail: SendEmail,
   endPlans: (userId: string) => Promise<void> = async () => {},
   otherOrigins: readonly string[] = [],
+  turnstileSecret?: string,
 ) {
   return betterAuth({
     baseURL: site,
@@ -85,6 +95,9 @@ export function createAuth(
         validationOrder: { username: "post-normalization" },
       }),
       bearer({ requireSignature: true }),
+      ...(turnstileSecret
+        ? [captcha({ provider: "cloudflare-turnstile", secretKey: turnstileSecret, endpoints: TURNSTILE_ENDPOINTS })]
+        : []),
       deviceAuthorization({
         verificationUri: `${site}/device`,
         validateClient: (id) => id === CLI_CLIENT,

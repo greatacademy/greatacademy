@@ -15,6 +15,7 @@ const config: Config = {
   otherOrigins: [],
   databaseUrl: "",
   authSecret: "s".repeat(32),
+  turnstileSecret: undefined,
   aiKeysSecret: undefined,
   email: { provider: undefined, resendApiKey: undefined, cloudflare: undefined, from: "test@example.com" },
   forms: undefined,

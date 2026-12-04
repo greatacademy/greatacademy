@@ -27,6 +27,11 @@ export interface Config {
   readonly databaseUrl: string;
   /** authSecret signs better-auth sessions. */
   readonly authSecret: string;
+  /**
+   * turnstileSecret is the secret of the Cloudflare Turnstile widget that sign-in, sign-up and password reset ask for
+   * (createAuth); without it, as in tests, they ask for none.
+   */
+  readonly turnstileSecret: string | undefined;
   /** aiKeysSecret encrypts AI vendors' API keys; without it nothing is judged by a model. */
   readonly aiKeysSecret: string | undefined;
   readonly email: EmailSettings;
@@ -93,6 +98,7 @@ export function readConfig(env: Env): Config {
     ],
     databaseUrl: required("DATABASE_URL"),
     authSecret: required("BETTER_AUTH_SECRET"),
+    turnstileSecret: value("TURNSTILE_SECRET_KEY"),
     aiKeysSecret: value("AI_KEYS_SECRET"),
     email: {
       provider: value("EMAIL_PROVIDER"),
