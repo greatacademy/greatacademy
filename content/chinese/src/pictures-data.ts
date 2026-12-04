@@ -7948,6 +7948,12 @@ export const notDrawn: readonly string[] = [
   "炼油",
   "输油管",
   "钻井",
+  "油罐",
+  "瓦斯",
+  "石油化工",
+  "枢",
+  "刃",
+  "舵",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
