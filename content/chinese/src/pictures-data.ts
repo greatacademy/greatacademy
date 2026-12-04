@@ -7667,6 +7667,22 @@ export const notDrawn: readonly string[] = [
   "农药",
   "除草剂",
   "杀虫剂",
+  "产能",
+  "开工",
+  "停产",
+  "加工厂",
+  "质检",
+  "次品",
+  "轻工业",
+  "重工业",
+  "制造业",
+  "原材料",
+  "半成品",
+  "削减",
+  "削弱",
+  "合作社",
+  "家庭农场",
+  "种粮大户",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
