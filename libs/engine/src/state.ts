@@ -25,7 +25,7 @@ export interface TopicState {
   readonly failingSince?: number;
   /** reteach marks a learned topic to be taught again: a failed lesson's key prerequisite that a review or a second failure showed is not held. */
   readonly reteach?: boolean;
-  /** passedAt is when a review of this topic was last passed: a key prerequisite passed since a run of failures began is held. */
+  /** passedAt is when a review of this topic was last passed, or it was last answered right on a quiz: a key prerequisite passed since a run of failures began is held. */
   readonly passedAt?: number;
   /** remedialMisses counts the remedial reviews of this topic failed in a row (pendingRemedial). */
   readonly remedialMisses?: number;

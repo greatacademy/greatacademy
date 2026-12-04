@@ -230,6 +230,12 @@ function applyTask(ctx: EngineContext, state: LearnerState, e: TaskEvent): Learn
     case "quiz": {
       let next = state;
       for (const r of e.results) next = applyRepetition(p, g, next, r.topic, r.correct ? p.quizCredit : 0, e.at);
+      // A topic answered right on a quiz is shown to be held, as by a passed review: a key prerequisite a failed lesson
+      // waits for is then not taught again.
+      for (const r of e.results) {
+        const s = next.topics[r.topic];
+        if (r.correct && s?.learned) next = setTopic(next, r.topic, { ...s, passedAt: e.at });
+      }
       // A retake leaves the schedule of quizzes alone and asks for no further reviews.
       if (e.retake) return { ...next, xp, ...(state.lastQuiz && { lastQuiz: { ...state.lastQuiz, retaken: true } }) };
       const topics = e.results.map((r) => r.topic);

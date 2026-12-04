@@ -428,6 +428,18 @@ describe("events", () => {
     });
     expect(applyEvent(ctx, missed, lesson(T0 + 3 * DAY)).topics.b!.reteach).toBe(true);
   });
+  it("does not teach again a key prerequisite answered right on a quiz since the run of failures began", () => {
+    const s0 = learnedState(["a", "b"]);
+    const lesson = (at: number): EngineEvent => ({ type: "lesson", at, topic: "c", passed: false, asked: 5, correct: 2, kp: 1 });
+    const once = applyEvent(ctx, s0, lesson(T0 + DAY));
+    const quizzed = applyEvent(ctx, once, { type: "quiz", at: T0 + 2 * DAY, results: [{ topic: "b", correct: true }] });
+    expect(quizzed.topics.b!.passedAt).toBe(T0 + 2 * DAY);
+    const twice = applyEvent(ctx, quizzed, lesson(T0 + 3 * DAY));
+    expect(twice.topics.b!.reteach).toBeUndefined();
+    // A quiz answer missed shows nothing held: b is taught again.
+    const missed = applyEvent(ctx, once, { type: "quiz", at: T0 + 2 * DAY, results: [{ topic: "b", correct: false }] });
+    expect(applyEvent(ctx, missed, lesson(T0 + 3 * DAY)).topics.b!.reteach).toBe(true);
+  });
   it("sets a lesson failed three times at one knowledge point aside until two other lessons are learned", () => {
     const s0 = learnedState(["a", "b"]);
     const failedAt = T0 + 3 * DAY;
