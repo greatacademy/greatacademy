@@ -478,9 +478,10 @@ export function PricingPlans({ seed }: { seed?: string }) {
       </fieldset>
       <div className="grid max-w-5xl gap-5 md:grid-cols-3">
         {plans.map((p) => (
+          // Each card spans four rows of the grid and shares them, so the titles, prices, lists and buttons line up across cards.
           <div
             key={p.title}
-            className={`flex flex-col gap-5 rounded-2xl border bg-surface p-6 ${p.best ? "border-accent shadow-lift ring-1 ring-accent" : "border-line shadow-card"}`}
+            className={`row-span-4 grid grid-rows-subgrid gap-5 rounded-2xl border bg-surface p-6 ${p.best ? "border-accent shadow-lift ring-1 ring-accent" : "border-line shadow-card"}`}
           >
             <div className="space-y-1.5">
               <h3 className="text-lg font-semibold">{p.title}</h3>
@@ -489,16 +490,18 @@ export function PricingPlans({ seed }: { seed?: string }) {
             <div className="text-4xl font-semibold tracking-tight">
               {p.cents} {!p.free && <span className="text-base font-normal text-muted">{yearly ? t.perYear : t.perMonth}</span>}
             </div>
-            <ul className="space-y-2 text-sm">
-              {p.included.map((line) => (
-                <li key={line} className="flex gap-2">
-                  <Check size={16} weight="bold" className="mt-0.5 shrink-0 text-accent" />
-                  {line}
-                </li>
-              ))}
-            </ul>
-            {"note" in p && <p className="text-sm text-muted">{p.note}</p>}
-            <StartLink variant={p.best ? "primary" : "secondary"} className="mt-auto w-full" />
+            <div className="space-y-4">
+              <ul className="space-y-2 text-sm">
+                {p.included.map((line) => (
+                  <li key={line} className="flex gap-2">
+                    <Check size={16} weight="bold" className="mt-0.5 shrink-0 text-accent" />
+                    {line}
+                  </li>
+                ))}
+              </ul>
+              {"note" in p && <p className="text-sm text-muted">{p.note}</p>}
+            </div>
+            <StartLink variant={p.best ? "primary" : "secondary"} className="w-full self-end" />
           </div>
         ))}
       </div>
