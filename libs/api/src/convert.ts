@@ -305,6 +305,7 @@ export function itemView(c: CourseEntry, item: ItemDef, m: ItemMemory | undefine
     picture: card.picture ?? "",
     audio: [...(card.audio ?? [])],
     say: card.say ?? "",
+    sayLang: card.sayLang ?? "",
     standing: itemStanding(c, m),
     dueAt: BigInt(m ? Math.round(recallDueAt(c.ctx.params, m)) : 0),
   };

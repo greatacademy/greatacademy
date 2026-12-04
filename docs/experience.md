@@ -57,6 +57,8 @@ A topic's page and a session belong to the subject of their course and show its 
 
 **The subject switcher** opens from the chip in the header. It lists the learner's subjects, each with its current course and today's XP against its goal, and offers the subjects not yet started, which lead to their catalog. Its last entry is the **Course catalog**, so named to tell it apart from a subject's Course page.
 
+**By Heart.** A subject with items kept by heart, as Chinese's characters and recited texts, has a fourth page ([By Heart §7](by-heart.md#7-what-the-learner-sees)): how many items are due and how many are new, a button that begins a session, the week ahead, and what has been gathered, by kind, each item lit by how firmly it is held and opened to look at whole, with its picture and a button that plays it. A session runs as a task does, on the same screen: after each answer the verdict comes with the whole item, heard once, and an item missed comes back later in the session. Learn shows a card for it after the tasks, marked optional, once ten items are due. It does not start while a task is in progress.
+
 ## 4. Arrangement
 
 **Web.**

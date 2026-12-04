@@ -325,6 +325,8 @@ message ItemView {
   string say = 9;
   ItemStanding standing = 10;
   int64 due_at = 11;
+  // say_lang is the language of say, as a BCP 47 tag.
+  string say_lang = 12;
 }
 
 message GetByHeartRequest {

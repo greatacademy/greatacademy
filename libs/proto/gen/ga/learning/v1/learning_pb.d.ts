@@ -805,6 +805,13 @@ export declare type ItemView = Message<"ga.learning.v1.ItemView"> & {
    * @generated from field: int64 due_at = 11;
    */
   dueAt: bigint;
+
+  /**
+   * say_lang is the language of say, as a BCP 47 tag.
+   *
+   * @generated from field: string say_lang = 12;
+   */
+  sayLang: string;
 };
 
 /**

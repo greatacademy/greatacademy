@@ -88,6 +88,7 @@ export function catalogService(registry: Registry): ServiceImpl<typeof CatalogSe
           hue: s.hue,
           topicCount: s.topicCount,
           knowledgePointCount: s.knowledgePointCount,
+          itemCount: s.itemCount,
         })),
       };
     },

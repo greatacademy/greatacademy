@@ -519,6 +519,8 @@ export interface ItemCard {
   /** audio are recordings of it, as a problem's `listen`; say is text for the device's voice, in the language taught. */
   readonly audio?: readonly string[];
   readonly say?: string;
+  /** sayLang is the language of `say`, as a BCP 47 tag such as "zh-CN". */
+  readonly sayLang?: string;
 }
 
 /** ItemDef is one thing kept by heart after its topics have taught it. */

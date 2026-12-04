@@ -9,6 +9,7 @@ import {
   ChartLineUp,
   Check,
   Globe,
+  Heart,
   type Icon,
   List,
   Monitor,
@@ -508,6 +509,7 @@ function Sidebar({ guards }: { guards: boolean }) {
     inSubject &&
     (pathname.startsWith(`${base}/progress`) || pathname.startsWith(`${base}/history`) || pathname.startsWith(`${base}/topics`));
   const onCourse = inSubject && pathname.startsWith(`${base}/course`);
+  const onByHeart = inSubject && pathname.startsWith(`${base}/by-heart`);
   const weight = (active: boolean) => (active ? "fill" : "regular");
   return (
     <aside
@@ -532,6 +534,12 @@ function Sidebar({ guards }: { guards: boolean }) {
             <Link to="/$subject/course" params={{ subject: subject.id }} className={item(onCourse)}>
               <BookOpen size={20} weight={weight(onCourse)} /> {m.navCourse}
             </Link>
+            {/* A subject with items kept by heart has a fourth page (docs/by-heart.md §7). */}
+            {subject.itemCount > 0 && (
+              <Link to="/$subject/by-heart" params={{ subject: subject.id }} className={item(onByHeart)}>
+                <Heart size={20} weight={weight(onByHeart)} /> {m.navByHeart}
+              </Link>
+            )}
           </nav>
         </div>
       )}
@@ -596,6 +604,7 @@ export function Header({ sidebar, marketing }: { sidebar?: boolean; marketing?: 
   const onProgress =
     pathname.startsWith(`${base}/progress`) || pathname.startsWith(`${base}/history`) || pathname.startsWith(`${base}/topics`);
   const onCourse = pathname.startsWith(`${base}/course`);
+  const onByHeart = pathname.startsWith(`${base}/by-heart`);
 
   return (
     <>
@@ -637,6 +646,12 @@ export function Header({ sidebar, marketing }: { sidebar?: boolean; marketing?: 
                     <BookOpen size={18} className="sm:hidden" />
                     <span className="max-sm:hidden">{m.navCourse}</span>
                   </Link>
+                  {subject.itemCount > 0 && (
+                    <Link to="/$subject/by-heart" params={{ subject: subject.id }} className={navLink(onByHeart)} aria-label={m.navByHeart}>
+                      <Heart size={18} className="sm:hidden" />
+                      <span className="max-sm:hidden">{m.navByHeart}</span>
+                    </Link>
+                  )}
                 </nav>
               </div>
             )}

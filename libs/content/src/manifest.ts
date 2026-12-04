@@ -70,6 +70,8 @@ export interface SubjectListing {
   readonly topicCount: number;
   /** knowledgePointCount counts the knowledge points of the subject's topics. */
   readonly knowledgePointCount: number;
+  /** itemCount counts the subject's items kept by heart. */
+  readonly itemCount: number;
   readonly courses: readonly CourseListing[];
   /** criteria are the criteria the subject's judged topics and conversations are judged on, each once, so that the console can count a judge's. */
   readonly criteria: readonly CriterionSpec[];
@@ -133,6 +135,7 @@ export function subjectListing(manifest: SubjectManifest): SubjectListing {
     hue: manifest.hue,
     topicCount: manifest.topics.length,
     knowledgePointCount: manifest.topics.reduce((sum, t) => sum + t.knowledgePoints.length, 0),
+    itemCount: manifest.items?.length ?? 0,
     courses: manifest.courses.map((c) => ({
       id: c.def.id,
       title: c.def.title,

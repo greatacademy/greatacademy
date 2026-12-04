@@ -1,5 +1,5 @@
 import type { Essay, Task, XpSummary } from "@ga/proto/learning/v1/learning_pb";
-import { Check, CheckCircle, HourglassMedium, Lightning, Play, Trophy, X, XCircle } from "@phosphor-icons/react";
+import { Check, CheckCircle, Heart, HourglassMedium, Lightning, Play, Trophy, X, XCircle } from "@phosphor-icons/react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { Link, useNavigate } from "@tanstack/react-router";
 import type { ReactNode } from "react";
@@ -408,6 +408,23 @@ export function LearnDashboard({
                 </li>
               )}
             </ol>
+            {/* By Heart is the learner's choice, after the tasks: its card shows once enough items are due (docs/by-heart.md §7). */}
+            {!guarded && d.byHeart?.offered && d.active?.task?.kind.case !== "recall" && (
+              <Link
+                to="/$subject/by-heart"
+                params={{ subject: subjectId }}
+                className="ml-12 flex items-center gap-3 rounded-2xl border border-line bg-surface p-4 transition hover:-translate-y-px hover:shadow-lift"
+              >
+                <Heart size={22} weight="fill" className="shrink-0 text-accent" />
+                <span className="min-w-0 flex-1">
+                  <span className="flex items-center gap-2 font-semibold">
+                    {m.byHeart}
+                    <span className="rounded-full bg-page px-2 py-0.5 text-xs font-medium text-muted">{m.byHeartOptional}</span>
+                  </span>
+                  <span className="block text-sm text-muted">{m.byHeartCard(d.byHeart.due)}</span>
+                </span>
+              </Link>
+            )}
             <RecentSteps courseId={courseId} subject={subjectId} learnerId={learnerId} onSeeAll={onSeeAll} />
           </section>
           {/* A learner's essays and conversations open their answers, which stay theirs. */}

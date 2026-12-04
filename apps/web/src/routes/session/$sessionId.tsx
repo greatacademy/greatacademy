@@ -4,6 +4,8 @@ import {
   type AnsweredPart,
   type AnsweredQuestion,
   type Feedback,
+  ItemFace,
+  type ItemView,
   type KnowledgePointIntro,
   type Passage,
   type ProblemView,
@@ -37,6 +39,7 @@ import { type ReactNode, useEffect, useRef, useState } from "react";
 
 import { AnswerInput, checkedByKey } from "../../components/AnswerInput.tsx";
 import { CaptionedFigure, Explanation, FigureView } from "../../components/Figure.tsx";
+import { ItemCard } from "../../components/ItemCard.tsx";
 import { TopicIntro } from "../../components/LessonStep.tsx";
 import { LoadError } from "../../components/LoadError.tsx";
 import { Markdown } from "../../components/Markdown.tsx";
@@ -122,6 +125,8 @@ interface Pending {
   feedback: Feedback;
   next: Session;
   response: string;
+  /** item is, in a By Heart session, the item whose asking this answer ended, shown whole with the verdict. */
+  item?: ItemView;
 }
 
 /**
@@ -203,9 +208,9 @@ function Player() {
           header={header}
           question={question}
           pending={pending}
-          onAnswered={(feedback, next, response) => {
+          onAnswered={(feedback, next, response, item) => {
             keep(next);
-            if (feedback) setPending({ feedback, next, response });
+            if (feedback) setPending({ feedback, next, response, ...(item && { item }) });
             else moveTo(next);
           }}
           onContinue={() => {
@@ -277,11 +282,21 @@ function PlayerHeader({ session, subject }: { session: Session; subject: Subject
         <TaskKindChip kind={session.task?.kind.case ?? "diagnostic"} label={label} />
         {q && !q.sheet && (
           <span className="tabular-nums">
-            {lesson
-              ? m.step(lesson.knowledgePoint + 1, lesson.knowledgePoints)
-              : session.task?.kind.case === "diagnostic"
-                ? m.questionUpTo(q.index + 1, session.task.kind.value.maxQuestions)
-                : m.question(q.index + 1, q.total)}
+            {q.recall
+              ? `${m.byHeartStep(q.recall.step + 1, q.recall.steps)} · ${
+                  q.recall.again
+                    ? m.byHeartAgain
+                    : q.recall.face === ItemFace.RECOGNIZE
+                      ? m.faceRecognize
+                      : q.recall.face === ItemFace.PRODUCE
+                        ? m.faceProduce
+                        : m.faceRecall
+                }`
+              : lesson
+                ? m.step(lesson.knowledgePoint + 1, lesson.knowledgePoints)
+                : session.task?.kind.case === "diagnostic"
+                  ? m.questionUpTo(q.index + 1, session.task.kind.value.maxQuestions)
+                  : m.question(q.index + 1, q.total)}
           </span>
         )}
       </div>
@@ -322,7 +337,7 @@ function StepsFlow({
   header: ReactNode;
   question: Question;
   pending?: Pending;
-  onAnswered(feedback: Feedback | undefined, next: Session, response: string): void;
+  onAnswered(feedback: Feedback | undefined, next: Session, response: string, item?: ItemView): void;
   onContinue(): void;
 }) {
   const { m } = useI18n();
@@ -630,11 +645,14 @@ function LiveVerdict({
   feedback,
   problem,
   session,
+  item,
   onContinue,
 }: {
   feedback: Feedback;
   problem?: ProblemView;
   session: Session;
+  /** item is the item a By Heart asking was about, shown whole and heard once its asking is over. */
+  item?: ItemView | undefined;
   onContinue(): void;
 }) {
   const { m } = useI18n();
@@ -664,6 +682,7 @@ function LiveVerdict({
       className={`scroll-mb-6 space-y-4 border-t pt-5 motion-safe:animate-rise ${feedback.correct ? "border-good/30" : "border-bad/30"}`}
     >
       <VerdictBody feedback={feedback} problem={problem} live />
+      {item && <ItemCard item={item} autoPlay />}
       <div className={`flex items-center gap-3 ${topicId && !feedback.correct ? "justify-between" : "justify-end"}`}>
         {topicId && !feedback.correct && (
           <Link
@@ -759,7 +778,7 @@ function QuestionFlow({
   session: Session;
   question: Question;
   pending?: Pending;
-  onAnswered(feedback: Feedback | undefined, next: Session, response: string): void;
+  onAnswered(feedback: Feedback | undefined, next: Session, response: string, item?: ItemView): void;
   onContinue(): void;
 }) {
   const { m } = useI18n();
@@ -784,7 +803,7 @@ function QuestionFlow({
         return { feedback: undefined, session: (await learning.getSession({ id: session.id })).session };
       }
     },
-    onSuccess: (res, skip) => onAnswered(res.feedback, res.session!, skip ? "" : response),
+    onSuccess: (res, skip) => onAnswered(res.feedback, res.session!, skip ? "" : response, "item" in res ? res.item : undefined),
   });
   const answered = !!pending;
   const canSubmit = response.trim() !== "" && !submit.isPending && !answered;
@@ -802,7 +821,9 @@ function QuestionFlow({
       <EarlierParts parts={question.earlier} />
     </>
   );
-  const verdict = pending && <LiveVerdict feedback={pending.feedback} problem={problem} session={session} onContinue={onContinue} />;
+  const verdict = pending && (
+    <LiveVerdict feedback={pending.feedback} problem={problem} session={session} item={pending.item} onContinue={onContinue} />
+  );
 
   const spoken = problem?.input?.kind;
   if (spoken?.case === "speech") {

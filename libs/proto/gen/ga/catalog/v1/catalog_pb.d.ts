@@ -87,6 +87,13 @@ export declare type Subject = Message<"ga.catalog.v1.Subject"> & {
    * @generated from field: int32 knowledge_point_count = 6;
    */
   knowledgePointCount: number;
+
+  /**
+   * item_count counts the subject's items kept by heart; a subject without any has no By Heart page.
+   *
+   * @generated from field: int32 item_count = 7;
+   */
+  itemCount: number;
 };
 
 /**

@@ -60,7 +60,7 @@ function characterItems(): readonly ItemDef[] {
         out.push({
           id: characterItemId(e.char),
           kind: "character",
-          card: { text: e.char, reading: e.reading, details: t(words, words), say: e.words[0].text },
+          card: { text: e.char, reading: e.reading, details: t(words, words), say: e.words[0].text, sayLang: "zh-CN" },
           faces: [
             inBatch("recognize", b.topic.id, "reading", i, n),
             inBatch("recall", b.topic.id, "writing", i, n),
