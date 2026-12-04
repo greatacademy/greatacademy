@@ -2,10 +2,21 @@ import { generateProblem, type ItemDef, itemProblems, type Problem } from "@ga/c
 import { describe, expect, it } from "vitest";
 
 import { classicalPassages } from "./classical/index.ts";
+import { idiomsByGrade } from "./idioms/index.ts";
 import { compileChinese } from "./index.ts";
-import { characterItemId } from "./items.ts";
+import { characterItemId, wordItemId } from "./items.ts";
+import { levelOneWordBatches } from "./level-1/plan.ts";
+import { levelTwoPlan } from "./level-2/plan.ts";
+import { levelThreePlan } from "./level-3/plan.ts";
+import { levelFourPlan } from "./level-4/plan.ts";
+import { levelFivePlan } from "./level-5/plan.ts";
+import { levelSixPlan } from "./level-6/plan.ts";
+import { levelSevenPlan } from "./level-7/plan.ts";
+import { levelEightPlan } from "./level-8/plan.ts";
+import { levelNinePlan } from "./level-9/plan.ts";
 import { recitedPoems } from "./recitation/index.ts";
 import { strokeCount } from "./strokes/hand.ts";
+import { wordBatches } from "./words/index.ts";
 
 // The items kept by heart (docs/by-heart.md §2): every face of an item asks that item and no other of its batch.
 describe("items", { timeout: 300_000 }, () => {
@@ -73,6 +84,82 @@ describe("items", { timeout: 300_000 }, () => {
         expect(whole[0]!.prompt["zh-CN"]).toContain("第一句");
         for (const p of whole.slice(1)) expect(p.prompt["zh-CN"]).toContain("的下一句");
       }
+    }
+  });
+
+  it("asks a word, and no other of its batch, from each of its faces", () => {
+    const words = items.filter((i) => i.kind === "word");
+    expect(new Set(words.map((i) => i.id)).size).toBe(words.length);
+    for (const item of words) {
+      expect(item.id).toBe(wordItemId(item.card.text));
+      expect(new Set(item.faces.map((f) => f.face)).size, item.id).toBe(item.faces.length);
+    }
+    // Each source's batches, by the prefix of their topics' ids: the words of each, in order.
+    const levels = [
+      levelOneWordBatches,
+      ...[levelTwoPlan, levelThreePlan, levelFourPlan, levelFivePlan, levelSixPlan, levelSevenPlan, levelEightPlan, levelNinePlan].map(
+        (p) => p.wordBatches,
+      ),
+    ];
+    const sources: readonly (readonly [string, readonly (readonly string[])[]])[] = [
+      ["words-", wordBatches.map((b) => b.words.map((w) => w.text))],
+      ["idioms-", idiomsByGrade.flatMap((g) => g.batches.map((b) => b.idioms.map((i) => i.text)))],
+      ...levels.map((batches, l) => [`level-${l + 1}-words-`, batches.map((b) => b.map((w) => w.word))] as const),
+    ];
+    const sentencesOf = new Map<string, readonly string[]>([
+      ...wordBatches.flatMap((b) => b.words.map((w) => [w.text, w.sentences] as const)),
+      ...idiomsByGrade.flatMap((g) => g.batches.flatMap((b) => b.idioms.map((i) => [i.text, i.sentences] as const))),
+    ]);
+    const readingOf = new Map(levels.flatMap((batches) => batches.flatMap((b) => b.map((w) => [w.word, w.written] as const))));
+    for (const [prefix, batches] of sources) {
+      const total = batches.flat().length;
+      expect(total, prefix).toBeGreaterThan(0);
+      // Every word of the source has its item.
+      for (const word of batches.flat()) expect(subject.items.has(wordItemId(word)), word).toBe(true);
+      // One word of each batch, its place moving on by one from batch to batch, so that every place of a batch is reached.
+      const places = new Set<number>();
+      let own = 0;
+      for (const [b, batch] of batches.entries()) {
+        const place = b % batch.length;
+        const word = batch[place]!;
+        const item = subject.items.get(wordItemId(word))!;
+        expect(item.kind).toBe("word");
+        expect(item.card.text).toBe(word);
+        // A word an earlier topic teaches too keeps that topic's faces; only the faces this source's topic gives are counted.
+        const faces = item.faces.filter((f) => f.topic.startsWith(prefix));
+        if (faces.length === item.faces.length) own++;
+        if (faces.length > 0) places.add(place);
+        for (const face of item.faces) {
+          // Five askings pass through every round of a bank of four rounds and come back to the first.
+          for (let n = 0; n < 5; n++) {
+            const [p, ...rest] = asked(item, face.face, n);
+            const at = `${word} ${face.kp} ${n}`;
+            expect(rest.length, at).toBe(0);
+            if (face.kp.endsWith("-reading")) {
+              expect(plain(p!.prompt["zh-CN"]).split("\n"), at).toContain(`> ${word}`);
+              expect(chosen(p!), at).toBe(readingOf.get(word));
+            } else if (face.kp.endsWith("-meaning")) {
+              expect(plain(p!.prompt["zh-CN"]), at).toContain(item.card.gloss!["zh-CN"].replaceAll(word, "～").slice(0, 4));
+              expect(chosen(p!), at).toBe(word);
+            } else if (face.kp.endsWith("-use")) {
+              expect(
+                sentencesOf.get(word)!.some((s) => plain(p!.prompt["zh-CN"]).includes(s)),
+                at,
+              ).toBe(true);
+              expect(chosen(p!), at).toBe(word);
+            } else {
+              expect(face.kp.endsWith("-writing"), at).toBe(true);
+              expect(face.face).toBe("produce");
+              expect(p!.answer.checker, at).toBe("hanzi");
+              expect(p!.answer.expected, at).toEqual([word]);
+              expect(p!.listen, at).toEqual(item.card.audio);
+              expect(p!.prompt["zh-CN"], at).not.toContain(word);
+            }
+          }
+        }
+      }
+      expect(own, prefix).toBeGreaterThan(0);
+      expect(places.size, prefix).toBe(Math.max(...batches.map((b) => b.length)));
     }
   });
 });
