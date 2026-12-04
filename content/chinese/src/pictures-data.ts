@@ -7578,6 +7578,19 @@ export const notDrawn: readonly string[] = [
   "一番",
   "三番五次",
   "毛遂自荐",
+  "未遂",
+  "心血",
+  "纯粹",
+  "精粹",
+  "国粹",
+  "博大精深",
+  "浩如烟海",
+  "浩大",
+  "玄妙",
+  "玄机",
+  "惟妙惟肖",
+  "惟有",
+  "胚胎",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
