@@ -151,11 +151,11 @@ function SubjectSwitcher({ subject, wide }: { subject: Subject; wide?: boolean }
         aria-label={`${m.subjects}: ${tx(subject.title)}`}
         className={
           wide
-            ? "flex w-full min-w-0 items-center justify-between gap-2 rounded-xl border border-line bg-surface p-2 text-left shadow-card outline-none transition hover:border-subject/50 focus-visible:ring-2 focus-visible:ring-accent/25"
+            ? "flex w-full min-w-0 items-center justify-between gap-2 rounded-lg border border-line bg-surface px-2 py-1.5 text-left text-sm shadow-card outline-none transition hover:border-subject/50 focus-visible:ring-2 focus-visible:ring-accent/25"
             : "flex min-w-0 shrink-0 items-center gap-1.5 rounded-lg py-1 pr-1.5 pl-1 outline-none transition hover:bg-line/50 focus-visible:ring-2 focus-visible:ring-accent/25"
         }
       >
-        <SubjectChip subject={subject} size={wide ? 32 : 28} className={wide ? "" : "[&>span:last-child]:max-sm:hidden"} />
+        <SubjectChip subject={subject} size={wide ? 24 : 28} className={wide ? "" : "[&>span:last-child]:max-sm:hidden"} />
         {wide ? (
           <CaretUpDown size={16} className="shrink-0 text-muted" />
         ) : (
