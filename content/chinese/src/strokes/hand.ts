@@ -2,7 +2,18 @@
 // task of tracing and writing a character in a word, its generator judged by the checker `strokes`, and the writing topic
 // of a batch. The native grades (writing.ts), the levels (levels.ts) and HSK (hsk/written.ts) build their topics with it.
 
-import { formatStrokes, type Generator, type Problem, type Rng, type Stroke, slimmed, type Text, type TopicDef, t } from "@ga/content";
+import {
+  type Figure,
+  formatStrokes,
+  type Generator,
+  type Problem,
+  type Rng,
+  type Stroke,
+  slimmed,
+  type Text,
+  type TopicDef,
+  t,
+} from "@ga/content";
 import { MEMORY_TOLERANCE, point } from "@ga/subject-chinese";
 
 import type { CharacterWord } from "../characters/recognition.ts";
@@ -130,16 +141,68 @@ export function firstStroke(char: string): Text {
   return t(`its first stroke starts at ${where.en} and ${way.en}`, `第一笔从${where["zh-CN"]}起笔，${way["zh-CN"]}`);
 }
 
+/** ORDER_COLUMNS is the most panels a row of a stroke-order figure holds. */
+const ORDER_COLUMNS = 6;
+
+/** pointsOf writes a stroke's points for a polyline, moved by (dx, dy). */
+const pointsOf = (stroke: Stroke, dx: number, dy: number): string =>
+  stroke.map(([x, y]) => `${Math.round(x + dx)},${Math.round(y + dy)}`).join(" ");
+
 /**
- * handSteps is the solution of a writing task in steps: how the task gives the character, its strokes in order, and a
- * check by the count and by reading it back.
+ * strokeOrderFigure draws a character's full stroke order from its medians: a panel per stroke, in rows of at most
+ * ORDER_COLUMNS kept even, each on a practice grid with the strokes before it faint, the new stroke in the accent with a
+ * dot where the brush lands, and its number under it.
+ */
+export function strokeOrderFigure(char: string): Figure {
+  const strokes = medians.get(char);
+  if (!strokes) throw new Error(`medians: none for ${char}`);
+  const n = strokes.length;
+  const columns = Math.ceil(n / Math.ceil(n / ORDER_COLUMNS));
+  const rows = Math.ceil(n / columns);
+  const space = 160;
+  const label = 200;
+  const cell = BOX + space;
+  const height = BOX + label;
+  const panels = strokes.map((stroke, i) => {
+    const x = (i % columns) * cell;
+    const y = Math.floor(i / columns) * (height + space);
+    const before = strokes
+      .slice(0, i)
+      .map((s) => `<polyline points="${pointsOf(s, x, y)}"/>`)
+      .join("");
+    const [sx, sy] = stroke[0]!;
+    const half = BOX / 2;
+    return [
+      `<rect x="${x}" y="${y}" width="${BOX}" height="${BOX}" fill="none" stroke-width="8" opacity="0.5"/>`,
+      `<g stroke-width="6" stroke-dasharray="24 24" opacity="0.3"><line x1="${x}" y1="${y + half}" x2="${x + BOX}" y2="${y + half}"/><line x1="${x + half}" y1="${y}" x2="${x + half}" y2="${y + BOX}"/></g>`,
+      before && `<g fill="none" stroke-width="64" stroke-linecap="round" stroke-linejoin="round" opacity="0.3">${before}</g>`,
+      `<polyline class="accent" points="${pointsOf(stroke, x, y)}" fill="none" stroke-width="64" stroke-linecap="round" stroke-linejoin="round"/>`,
+      `<circle class="accent" cx="${Math.round(sx + x)}" cy="${Math.round(sy + y)}" r="56" fill="currentColor" stroke="none"/>`,
+      `<text x="${x + half}" y="${y + BOX + 150}" font-size="140" text-anchor="middle">${i + 1}</text>`,
+    ].join("");
+  });
+  const width = columns * cell - space;
+  const tall = rows * (height + space) - space;
+  return {
+    svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${tall}" stroke="currentColor">${panels.join("")}</svg>`,
+    alt: t(
+      `The stroke order of ${char}: ${n} panels, each adding the next stroke in color, with a dot where it starts.`,
+      `“${char}”的笔顺：共 ${n} 格，每格用彩色添上下一笔，圆点是起笔处。`,
+    ),
+  };
+}
+
+/**
+ * handSteps is the solution of a writing task in steps: how the task gives the character, its strokes in order, drawn
+ * stroke by stroke in its figure (strokeOrderFigure, placed by `{{figure 0}}`), and a check by the count and by reading
+ * it back.
  */
 export function handSteps(find: Text, char: string, back: Text): Text {
   const n = strokeCount(char);
   const first = firstStroke(char);
   return t(
-    `${find.en}\n\n${char} has ${n} strokes, and ${first.en}. Write them in the standard order, each from where it starts to where it ends, without joining two strokes into one.\n\n**Check.** Count your strokes: ${n}, no more and no fewer. ${back.en}`,
-    `${find["zh-CN"]}\n\n“${char}”共 ${n} 画，${first["zh-CN"]}。按笔顺写，每一笔从起笔写到收笔，不要把两笔连成一笔。\n\n**检验。** 数一数写了几画：${n} 画，不多也不少。${back["zh-CN"]}`,
+    `${find.en}\n\n${char} has ${n} strokes, and ${first.en}. Write them in the standard order, each from where it starts to where it ends, without joining two strokes into one. Its strokes in order, each new one in color with a dot where it starts:\n\n{{figure 0}}\n\n**Check.** Count your strokes: ${n}, no more and no fewer. ${back.en}`,
+    `${find["zh-CN"]}\n\n“${char}”共 ${n} 画，${first["zh-CN"]}。按笔顺写，每一笔从起笔写到收笔，不要把两笔连成一笔。完整笔顺如下，每格用彩色添上下一笔，圆点是起笔处：\n\n{{figure 0}}\n\n**检验。** 数一数写了几画：${n} 画，不多也不少。${back["zh-CN"]}`,
   );
 }
 
@@ -192,6 +255,7 @@ export function handGenerator(tasks: readonly HandTask[], trace: boolean): Gener
         input: { kind: "strokes", strokes: n, ...(trace && { trace: task.char }) },
       },
       solution: task.solution,
+      solutionFigures: [strokeOrderFigure(task.char)],
       canonical: formatStrokes(standard),
       wrong: [formatStrokes(reversed(standard))],
     };
