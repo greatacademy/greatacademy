@@ -37,14 +37,32 @@ These are facts about the engine as it stands, each a way one of the standards o
 - **A retry is immediate and whole.** Nothing spaces a second attempt from the first in time, and every attempt begins at the first knowledge point, those just passed included.
 - **Placements before `placedIn` was recorded** count as the retaken course's own, so a retake by a learner placed earlier still forgets them.
 
-## 4. What the simulator does not see
+## 4. What the simulator sees
 
-`tools/simulate` ([Learning Engine §8](learning-engine.md#8-parameters)) measures days, reviews per topic and failed lessons for students whose every answer is an independent draw at one ability. None of the cases of §2 can arise in it:
+`tools/simulate` ([Learning Engine §8](learning-engine.md#8-parameters)) first measured only days, reviews per topic and failed lessons, for students whose every answer was an independent draw at one ability. None of the cases of §2 could arise in it, and none was found by it before a learner met it. It now has students as learners are, and counts what §1 says a learner should never meet.
 
-- A lesson's answers do not depend on the knowledge point, the topic or its prerequisites, so no student fails one step repeatedly while passing the rest (cases 4, 5 and 7).
-- A diagnostic is answered right 95% of the time on what is known and 5% on what is not, with no "I don't know", no careless answers on easy questions, and no retake (case 6).
-- A student takes one course, from nothing or with exactly its foundations, never a sequence of courses with promotion (cases 1 and 6).
-- A student studies every day and takes the first task; none is absent for weeks, rushes, or looks at the reference.
-- Its tests assert totals. None asserts what a learner must never meet: a topic taught again though passed, lessons far below the placed course, the same lesson many times in a day.
+**Students.** Beside ability and pace, a student may be weak at a share of the steps whatever their prerequisites, as at writing a character from memory, and better with each attempt; careless in the diagnostic, right on what they know less often than 95%; have the diagnostic taken again on a given day; and be away for a stretch of days.
 
-Cases 1 and 3 have a measure in the simulator now (the lessons on foundations before the first of the course, and the placed topics on the first quiz), added after a learner met them. No case was found by it first.
+**Counts** (`Experience`), each 0 for an engine that never does it:
+
+| Count | Standard | What it counts |
+| :--- | :--- | :--- |
+| `retaughtHeld` | 1 | Lessons on a topic already learned whose latest evidence was in its favor: its lesson passed with every answer right, a review of it passed, or a quiz answer on it right |
+| `unfoundedFoundationLessons` | 2 | Lessons after a diagnostic on foundations no answer of it spoke against |
+| `foundationLessons` | 2 | Lessons on foundations before the first lesson of the course |
+| `sameLessonInADay` | 3 | The most attempts at one lesson within a day |
+| `failuresAtOneStep` | 3 | The most failures in a row of one lesson at the same knowledge point |
+| `reviewsInARow` | — | The most reviews in a row while a lesson could be learned |
+
+**What it finds today**, six students each; the simulator's tests hold the engine to these as bounds, to be lowered as each is mended:
+
+| Student | Finding |
+| :--- | :--- |
+| Typical, Foundations of Algebra | Nothing held is taught again; the same lesson up to three times in a day |
+| Weak at some steps, Foundations of Algebra | Nothing held is taught again; the same lesson up to three times in a day |
+| Weak at some steps, Chinese grade 1 | A group of characters held is taught again for one student in six (the gap between the two tests of §3); a lesson up to four times in a day; three failures in a row at one step |
+| Knows the foundations of Algebra I, 95% right on them | No foundation is taught that no answer spoke against; up to 18 lessons on foundations before the first of the course |
+| The same, 80% right on them | Up to 14 lessons on foundations no answer spoke against, and up to 42 lessons on foundations before the first of the course (case 6) |
+| The same, the diagnostic taken again on the third day | Up to 10 such lessons |
+
+**What it still does not see.** A sequence of courses with promotion; rushed answers and the reference; a session's own rules, which live in the API's runner; and standard 4, which needs the same student run twice with one answer changed. A student away for two months is run, but nothing counts what they meet on coming back.

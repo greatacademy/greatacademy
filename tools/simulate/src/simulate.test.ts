@@ -1,10 +1,11 @@
 import { compileSubject, type PassageDef, t } from "@ga/content";
+import { compileChinese } from "@ga/content-chinese";
 import { compileEnglish, english } from "@ga/content-english";
 import { compileMath } from "@ga/content-math";
 import { engineGraph } from "@ga/engine";
 import { describe, expect, it } from "vitest";
 
-import { simulate } from "./simulate.ts";
+import { type Experience, simulate } from "./simulate.ts";
 
 const subject = compileMath();
 const runs = (ability: number, xpPerDay: number) =>
@@ -125,5 +126,64 @@ describe("simulated students", () => {
       Array.from({ length: 10 }, (_, i) => simulate(subject, "algebra-foundations", { ability: 0.85, xpPerDay: 30, knows }, i + 1).lessons),
     );
     expect(placed).toBeLessThan(mean(runs(0.85, 30).map((r) => r.lessons)));
+  });
+});
+
+// What a learner should never meet (docs/engine-field-notes.md §1). The bounds marked open are what the engine does
+// today, not what it should: they keep it from getting worse, and are lowered to 0 as each is mended.
+describe("what a learner meets", () => {
+  const most = (runs: { experience: Experience }[], k: keyof Experience) => Math.max(...runs.map((r) => r.experience[k]));
+  const all = (runs: { experience: Experience }[], k: keyof Experience) => runs.reduce((n, r) => n + r.experience[k], 0);
+  const foundations = [...(subject.courses.get("algebra-i")?.foundations ?? [])];
+  // Weak at some steps whatever their prerequisites, as at writing a character from memory, and better with each attempt.
+  const weak = { share: 0.15, ability: 0.4, gain: 0.08 };
+
+  it("a typical student is never taught again what they hold, nor held in reviews", () => {
+    const typical = runs(0.85, 30);
+    expect(all(typical, "retaughtHeld")).toBe(0);
+    expect(most(typical, "reviewsInARow")).toBeLessThanOrEqual(4);
+    // Open: the same lesson up to three times in a day.
+    expect(most(typical, "sameLessonInADay")).toBeLessThanOrEqual(3);
+  });
+
+  it("a student weak at some steps of mathematics is not taught again what they hold", { timeout: 120_000 }, () => {
+    const students = Array.from({ length: 6 }, (_, i) =>
+      simulate(subject, "algebra-foundations", { ability: 0.85, xpPerDay: 30, weak }, i + 1, 120),
+    );
+    expect(students.every((r) => r.finished)).toBe(true);
+    expect(all(students, "retaughtHeld")).toBe(0);
+    // Open: the same lesson up to three times in a day.
+    expect(most(students, "sameLessonInADay")).toBeLessThanOrEqual(3);
+  });
+
+  it("a student weak at some steps of Chinese meets a lesson at most as often as today", { timeout: 300_000 }, () => {
+    const chinese = compileChinese();
+    const students = Array.from({ length: 6 }, (_, i) =>
+      simulate(chinese, "chinese-grade-1", { ability: 0.9, xpPerDay: 30, weak }, i + 1, 60),
+    );
+    // Open: a group of characters held is taught again once in six students, a lesson comes up to four times in a day,
+    // and fails three times in a row at one step before it is set aside.
+    expect(all(students, "retaughtHeld")).toBeLessThanOrEqual(1);
+    expect(most(students, "sameLessonInADay")).toBeLessThanOrEqual(4);
+    expect(most(students, "failuresAtOneStep")).toBeLessThanOrEqual(3);
+  });
+
+  it("a student who knows the foundations is taught none the diagnostic did not speak against", { timeout: 120_000 }, () => {
+    const placed = Array.from({ length: 6 }, (_, i) =>
+      simulate(subject, "algebra-i", { ability: 0.85, xpPerDay: 30, knows: foundations }, i + 1, 30),
+    );
+    expect(all(placed, "unfoundedFoundationLessons")).toBe(0);
+  });
+
+  it("a careless student who knows the foundations is taught at most as many of them as today", { timeout: 240_000 }, () => {
+    // Four answers in five right on what is known, in the diagnostic, with and without a retake on the third day.
+    const careless = { ability: 0.85, xpPerDay: 30, knows: foundations, diagnostic: { known: 0.8, unknown: 0.05 } };
+    const once = Array.from({ length: 6 }, (_, i) => simulate(subject, "algebra-i", careless, i + 1, 30));
+    const again = Array.from({ length: 6 }, (_, i) => simulate(subject, "algebra-i", { ...careless, retakeOn: 2 }, i + 1, 30));
+    // Open: up to 14 lessons on foundations no answer spoke against, and up to 42 lessons on foundations before the first
+    // of the course.
+    expect(most(once, "unfoundedFoundationLessons")).toBeLessThanOrEqual(14);
+    expect(most(again, "unfoundedFoundationLessons")).toBeLessThanOrEqual(10);
+    expect(Math.max(...once.map((r) => r.foundationLessons))).toBeLessThanOrEqual(42);
   });
 });

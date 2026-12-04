@@ -20,6 +20,7 @@ import {
   type Params,
   type Planner,
   quizPlan,
+  retakeEvent,
   reviewOutcome,
   startLesson,
 } from "@ga/engine";
@@ -34,6 +35,41 @@ export interface Student {
   readonly knows?: readonly string[];
   /** learned are topics the student learned in lessons of earlier courses, a week before starting; they also know them. */
   readonly learned?: readonly string[];
+  /**
+   * weak gives the student steps they are weak at whatever their prerequisites, as writing a character from memory: a
+   * share of the knowledge points, the same ones on every attempt, answered at this lower ability, which each failed
+   * lesson on the step raises by gain.
+   */
+  readonly weak?: { readonly share: number; readonly ability: number; readonly gain: number };
+  /** diagnostic is the chance of a right answer on a diagnostic question known and not known; 0.95 and 0.05 when absent. */
+  readonly diagnostic?: { readonly known: number; readonly unknown: number };
+  /** retakeOn is the study day, from 0, on which the supervisor has the course's diagnostic taken again. */
+  readonly retakeOn?: number;
+  /** absent is a stretch of days without study: from the study day `from`, for `days` days. */
+  readonly absent?: { readonly from: number; readonly days: number };
+}
+
+/**
+ * Experience counts what a learner should never meet (docs/engine-field-notes.md §1), each 0 for an engine that never
+ * does it.
+ */
+export interface Experience {
+  /**
+   * retaughtHeld counts lessons on a topic already learned whose latest evidence was in its favor: its lesson passed
+   * with every answer right, a review of it passed, or a quiz answer on it right.
+   */
+  readonly retaughtHeld: number;
+  /**
+   * unfoundedFoundationLessons counts lessons, after a diagnostic, on foundations that no answer of it spoke against:
+   * neither answered wrongly nor depending on a topic that was.
+   */
+  readonly unfoundedFoundationLessons: number;
+  /** sameLessonInADay is the most attempts at one lesson within one day. */
+  readonly sameLessonInADay: number;
+  /** failuresAtOneStep is the most failures in a row of one lesson at the same knowledge point. */
+  readonly failuresAtOneStep: number;
+  /** reviewsInARow is the most reviews taken in a row with no lesson between, while a lesson could be learned. */
+  readonly reviewsInARow: number;
 }
 
 /** Report summarizes a simulation. */
@@ -54,13 +90,16 @@ export interface Report {
   readonly foundationLessons: number;
   /** firstQuizPlaced counts the topics of the first quiz that a diagnostic placed. */
   readonly firstQuizPlaced: number;
+  readonly experience: Experience;
 }
 
 /**
  * simulate runs a student through a course one study day at a time, always
  * taking the first offered task, until every course topic is learned or
  * maxDays pass. The chance of a correct answer is ability, reduced as the
- * engine's memory estimate decays: ability · (0.6 + 0.4 · memory).
+ * engine's memory estimate decays: ability · (0.6 + 0.4 · memory). A student may also be weak at some steps, careless in
+ * the diagnostic, absent for a while, or have the diagnostic taken again (Student), and the report counts what a
+ * learner should never meet (Experience).
  */
 export function simulate(
   subject: CompiledSubject,
@@ -88,6 +127,21 @@ export function simulate(
   let foundationLessons = 0;
   let courseLessons = 0;
   let firstQuizPlaced: number | undefined;
+  // What the learner met: the latest evidence on each topic, the topics the last diagnostic spoke against, the attempts
+  // at each lesson today, and the run of failures at one step.
+  const favor = new Map<string, boolean>();
+  let against: Set<string> | undefined;
+  let today = new Map<string, number>();
+  const failing = new Map<string, { kp: number; n: number }>();
+  const met = { retaughtHeld: 0, unfoundedFoundationLessons: 0, sameLessonInADay: 0, failuresAtOneStep: 0, reviewsInARow: 0 };
+  let reviewRun = 0;
+  const practice = new Map<string, number>();
+  const stepAbility = (topic: string, kp: number) => {
+    const w = student.weak;
+    if (!w || createRng(`weak:${seed}:${topic}:${kp}`).next() >= w.share) return student.ability;
+    return Math.min(student.ability, w.ability + w.gain * (practice.get(`${topic}:${kp}`) ?? 0));
+  };
+  const diagnostic = student.diagnostic ?? { known: 0.95, unknown: 0.05 };
   const record = (e: EngineEvent) => {
     state = applyEvent(ctx, state, e);
   };
@@ -96,8 +150,12 @@ export function simulate(
     return student.ability * (s ? 0.6 + 0.4 * memory(params, s, now) : knows.has(topic) ? 1 : 0.15);
   };
 
+  let away = 0;
   for (let day = 0; day < maxDays; day++) {
-    let now = start + day * DAY;
+    if (student.absent && day === student.absent.from) away = student.absent.days;
+    let now = start + (day + away) * DAY;
+    today = new Map();
+    if (day === student.retakeOn) record(retakeEvent(pl, state, now));
     const xpGoal = state.xp + student.xpPerDay;
     let guard = 0;
     while (state.xp < xpGoal && guard++ < 50) {
@@ -106,22 +164,42 @@ export function simulate(
       if (task.kind === "diagnostic") {
         let d = diagnosticStart(pl, state, diagnosticCandidates(pl, state));
         for (let t = nextDiagnosticTopic(graph, d); t; t = nextDiagnosticTopic(graph, d))
-          d = answerDiagnostic(graph, d, t, rng.bool(knows.has(t) ? 0.95 : 0.05));
+          d = answerDiagnostic(graph, d, t, rng.bool(knows.has(t) || state.topics[t]?.learned ? diagnostic.known : diagnostic.unknown));
         const placement = finishDiagnostic(pl, d);
+        against = new Set(placement.missed.flatMap((t) => [t, ...(graph.descendants.get(t) ?? [])]));
         record({ type: "placed", at: now, course: courseId, ...placement });
       } else if (task.kind === "lesson") {
         const kpCount = graph.graph.topics.get(task.topic)!.knowledgePoints.length;
+        const again = state.topics[task.topic]?.learned === true;
+        if (again && favor.get(task.topic) === true) met.retaughtHeld++;
+        if (against && !again && !pl.scope.inCourse.has(task.topic) && !against.has(task.topic) && !failing.has(task.topic))
+          met.unfoundedFoundationLessons++;
+        const attempts = (today.get(task.topic) ?? 0) + 1;
+        today.set(task.topic, attempts);
+        met.sameLessonInADay = Math.max(met.sameLessonInADay, attempts);
+        reviewRun = 0;
         let l = startLesson(task.topic, kpCount);
         let kp = 0;
         while (!l.outcome) {
           kp = l.kp;
-          l = answerLesson(params, l, rng.bool(student.ability));
+          l = answerLesson(params, l, rng.bool(stepAbility(task.topic, kp)));
         }
         lessons++;
         if (pl.scope.inCourse.has(task.topic)) courseLessons++;
         else if (courseLessons === 0) foundationLessons++;
         const passed = l.outcome === "passed";
         if (!passed) failedLessons++;
+        if (passed) {
+          failing.delete(task.topic);
+          favor.set(task.topic, l.correct === l.asked);
+        } else {
+          const run = failing.get(task.topic);
+          const n = run?.kp === kp ? run.n + 1 : 1;
+          failing.set(task.topic, { kp, n });
+          met.failuresAtOneStep = Math.max(met.failuresAtOneStep, n);
+          practice.set(`${task.topic}:${kp}`, (practice.get(`${task.topic}:${kp}`) ?? 0) + 1);
+          if (again) favor.set(task.topic, false);
+        }
         record({ type: "lesson", at: now, topic: task.topic, passed, asked: l.asked, correct: l.correct, ...(!passed && { kp }) });
       } else if (task.kind === "review") {
         let correct = 0;
@@ -133,6 +211,8 @@ export function simulate(
           outcome = reviewOutcome(params, correct, total);
         }
         reviews++;
+        favor.set(task.topic, outcome === "passed");
+        if (nextTasks(pl, state, now, 6).some((x) => x.kind === "lesson")) met.reviewsInARow = Math.max(met.reviewsInARow, ++reviewRun);
         record({ type: "review", at: now, topic: task.topic, correct, total, passed: outcome === "passed" });
       } else if (task.kind === "reading") {
         // Reading comprehension follows ability; the student has met the words, so memory does not lower it.
@@ -142,7 +222,9 @@ export function simulate(
       } else {
         const topics = quizPlan(pl, state, rng);
         firstQuizPlaced ??= topics.filter((t) => state.topics[t]?.placed).length;
-        record({ type: "quiz", at: now, results: topics.map((topic) => ({ topic, correct: rng.bool(chance(topic, now)) })) });
+        const results = topics.map((topic) => ({ topic, correct: rng.bool(chance(topic, now)) }));
+        for (const r of results) favor.set(r.topic, r.correct);
+        record({ type: "quiz", at: now, results });
       }
       now += 20 * 60_000;
     }
@@ -167,6 +249,7 @@ export function simulate(
       xp: state.xp,
       foundationLessons,
       firstQuizPlaced: firstQuizPlaced ?? 0,
+      experience: { ...met },
     };
   }
 }
