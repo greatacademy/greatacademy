@@ -7966,6 +7966,17 @@ export const notDrawn: readonly string[] = [
   "枢纽",
   "纽带",
   "中枢",
+  "摆渡",
+  "过渡",
+  "远渡重洋",
+  "吊装",
+  "间隙",
+  "空隙",
+  "拧紧",
+  "拧开",
+  "环绕",
+  "围绕",
+  "绕道",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
