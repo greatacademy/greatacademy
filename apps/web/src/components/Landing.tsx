@@ -740,14 +740,14 @@ export function LandingFooter() {
           <ul className="space-y-2">
             <li>
               <div className="text-xs text-muted/80">{t.footer.support}</div>
-              <a href={`mailto:${SUPPORT}`} className={`${link} break-all`}>
-                {SUPPORT}
+              <a href={`mailto:${SUPPORT}`} className={link}>
+                <Email address={SUPPORT} />
               </a>
             </li>
             <li>
               <div className="text-xs text-muted/80">{t.footer.privacyContact}</div>
-              <a href={`mailto:${PRIVACY}`} className={`${link} break-all`}>
-                {PRIVACY}
+              <a href={`mailto:${PRIVACY}`} className={link}>
+                <Email address={PRIVACY} />
               </a>
             </li>
           </ul>
@@ -761,6 +761,18 @@ export function LandingFooter() {
         </a>
       </div>
     </footer>
+  );
+}
+
+/** Email shows an email address that, where it must wrap, wraps after its @ and not within a word. */
+function Email({ address }: { address: string }) {
+  const at = address.indexOf("@") + 1;
+  return (
+    <>
+      {address.slice(0, at)}
+      <wbr />
+      {address.slice(at)}
+    </>
   );
 }
 
