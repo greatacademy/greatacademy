@@ -68,7 +68,16 @@ export function batchTopicWithPool(spec: BatchSpec, pool: ReadonlyMap<string, Ba
   return buildBatchTopic(spec, pool);
 }
 
+/** built maps the id of each batch topic to what it was built from, filled as the content modules build their topics. */
+const built = new Map<string, BatchSpec>();
+
+/** batchSpecOf is what a batch topic already built was built from, or nothing when no topic of that id is a batch. */
+export function batchSpecOf(topic: string): BatchSpec | undefined {
+  return built.get(topic);
+}
+
 function buildBatchTopic(spec: BatchSpec, pool?: ReadonlyMap<string, BatchWord>): TopicDef {
+  built.set(spec.id, spec);
   const byWord = new Map(spec.words.map((w) => [w.word, w] as const));
   const find = (word: string): BatchWord => {
     const found = byWord.get(word) ?? pool?.get(word);

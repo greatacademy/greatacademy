@@ -6,6 +6,7 @@ import { withOpenings } from "./audio.ts";
 import { forChildren } from "./child.ts";
 import { englishConversations } from "./conversations.ts";
 import { withScenes } from "./illustrations.ts";
+import { englishItems } from "./items.ts";
 import { withJudging } from "./judging.ts";
 import { englishPacks, packLexicon } from "./packs.ts";
 import { withListPictures } from "./pictures.ts";
@@ -49,6 +50,7 @@ export const english: SubjectDef = {
     { id: "reading", title: t("Reading", "阅读") },
     { id: "writing", title: t("Writing", "写作") },
   ],
+  items: englishItems,
 };
 
 /** compileEnglish compiles the English subject; it throws a CompileError if the content is invalid. */

@@ -245,6 +245,24 @@ const glossary = new Map<string, WordDef>();
 /** taught maps the id of each vocabulary topic to its words and prerequisites, filled as the content modules build their topics. */
 const taught = new Map<string, { readonly words: readonly WordDef[]; readonly prerequisites: readonly string[] }>();
 
+/**
+ * WordBanks are the banks of a vocabulary topic's three knowledge points, each as the headwords its items ask, in the
+ * order of the bank: the item at place p of a bank asks the headword at place p.
+ */
+export interface WordBanks {
+  readonly complete: readonly string[];
+  readonly meaning: readonly string[];
+  readonly spell: readonly string[];
+}
+
+/** banks maps the id of each vocabulary topic to its banks, filled as the content modules build their topics. */
+const banks = new Map<string, WordBanks>();
+
+/** banksOf are the banks of a vocabulary topic already built, or nothing when no topic of that id is one of these. */
+export function banksOf(topic: string): WordBanks | undefined {
+  return banks.get(topic);
+}
+
 /** wordsOf are the words of a vocabulary topic already built; a module that asks must import the module that builds it. */
 export function wordsOf(topic: string): readonly WordDef[] {
   const built = taught.get(topic);
@@ -275,6 +293,8 @@ export function gloss(spelling: string): WordDef | undefined {
 }
 
 interface ChoiceItem {
+  /** head is the headword the item asks. */
+  readonly head: string;
   readonly prompt: Text;
   readonly right: string;
   readonly wrong: readonly string[];
@@ -413,6 +433,7 @@ export function vocabularyTopic(spec: VocabularySpec): VocabularyTopic {
       words.map((w) =>
         w.sentences.map(
           (s, k): ChoiceItem => ({
+            head: w.head,
             prompt: joinText([t("Choose the word that completes the sentence.", "选出能填入句子空白处的词。"), quote(s.gapped)]),
             right: s.answer,
             wrong: s.wrong,
@@ -439,6 +460,7 @@ export function vocabularyTopic(spec: VocabularySpec): VocabularyTopic {
         ];
         return sets.map(
           (wrong): ChoiceItem => ({
+            head: w.head,
             prompt: joinText([
               t("Which word has this meaning?", "哪个词是这个意思？"),
               t(`> ${capitalize(w.meaning.en)}`, `> ${w.meaning["zh-CN"]}`),
@@ -461,6 +483,7 @@ export function vocabularyTopic(spec: VocabularySpec): VocabularyTopic {
   const spell = interleave(
     words.map((w) =>
       w.sentences.map((s) => ({
+        head: w.head,
         prompt: joinText([
           t("Type the missing word.", "输入句中缺少的词。"),
           t(`It means: ${w.meaning.en}.`, `意思是：${w.meaning["zh-CN"]}。`),
@@ -483,6 +506,7 @@ export function vocabularyTopic(spec: VocabularySpec): VocabularyTopic {
     if (n < minItems) throw new Error(`${id}: ${name} has ${n} items, fewer than ${minItems}`);
   }
   for (const item of forMeaning) if (item.wrong.length < 2) throw new Error(`${id}: ${item.right} has too few wrong words`);
+  banks.set(id, { complete: complete.map((i) => i.head), meaning: forMeaning.map((i) => i.head), spell: spell.map((i) => i.head) });
 
   const typed: Generator = (rng: Rng): Problem => {
     const item = rng.cycle(spell);
