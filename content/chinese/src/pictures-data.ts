@@ -8001,6 +8001,19 @@ export const notDrawn: readonly string[] = [
   "电镀",
   "涂层",
   "防锈",
+  "双面胶",
+  "粘性",
+  "液压",
+  "气压",
+  "螺纹",
+  "原型",
+  "试制",
+  "蓝图",
+  "图纸",
+  "测绘",
+  "风洞",
+  "永动机",
+  "沥青",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
