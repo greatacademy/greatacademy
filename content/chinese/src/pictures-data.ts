@@ -7639,6 +7639,15 @@ export const notDrawn: readonly string[] = [
   "嫁接",
   "授粉",
   "葱绿",
+  "时令",
+  "蚕丝",
+  "春蚕",
+  "蚕食",
+  "冶炼",
+  "冶金",
+  "炼铁",
+  "炼钢",
+  "炉火纯青",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
