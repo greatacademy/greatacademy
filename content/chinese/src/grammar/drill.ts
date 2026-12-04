@@ -55,6 +55,9 @@ const PAIRS = [
 /** MIN_ITEMS is how many items a knowledge point needs, so that it has 30 distinct problems. */
 const MIN_ITEMS = 10;
 
+/** DRILL_XP is a drill's XP: a lesson asks as many questions of its two knowledge points however many items their banks hold. */
+const DRILL_XP = 10;
+
 /** drillTopic builds a drill topic; its banks go item by item within each round, so consecutive seeds never show the same item. */
 export function drillTopic(spec: DrillSpec): TopicDef {
   for (const p of spec.points) {
@@ -67,7 +70,7 @@ export function drillTopic(spec: DrillSpec): TopicDef {
     ...(spec.intro && { intro: spec.intro }),
     prerequisites: [...spec.prerequisites],
     encompasses: [],
-    xp: spec.points[0].items.length,
+    xp: DRILL_XP,
     strand: spec.strand ?? "grammar",
     knowledgePoints: spec.points.map((p) => {
       const bank: readonly ChoiceItem[] = PAIRS.flatMap(([a, b]) =>
