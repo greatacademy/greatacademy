@@ -153,13 +153,17 @@ export const notDrawn: readonly string[] = [
   "alert",
   "vanish",
   "humidity",
+  "forecast",
+  "degree",
   "mild",
   "measure",
   "amount",
   "total",
   "average",
-  "forecast",
-  "degree",
+  "unit",
+  "minimum",
+  "maximum",
+  "range",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
