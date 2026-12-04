@@ -2,7 +2,7 @@
 
 > This is Great Academy's own outline. Its design is in the [English curriculum](../english-curriculum.md) §6.2. [简体中文](english-gaokao.zh-CN.md).
 
-- **Course:** `english-gaokao`, in the group English Exams
+- **Course:** `english-gaokao`, in the group Exams in China
 - **Level:** CEFR B1 and above, for students preparing for the English paper of China's national college entrance examination
 - **Prerequisite(s):** English B1 (`english-b1`)
 - **Language of explanation:** The interface language: Chinese or English

@@ -1,4 +1,4 @@
-# English B1
+# English B1: Senior Required Course
 
 > This is Great Academy's own outline. Its design is in the [English curriculum](../english-curriculum.md) §6.2. [简体中文](english-b1.zh-CN.md).
 

@@ -1,4 +1,4 @@
-# 英语 初级（A1）
+# 英语 A1：小学五、六年级
 
 > 这是 Great Academy 自己的课程大纲。设计见[英语课程设计](../english-curriculum.zh-CN.md) §6.2。[English](english-a1.md)。
 

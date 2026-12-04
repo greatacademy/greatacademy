@@ -1,4 +1,4 @@
-# 英语 中高级（B2）
+# 英语 B2：高中选择性必修
 
 > 这是 Great Academy 自己的课程大纲。设计见[英语课程设计](../english-curriculum.zh-CN.md) §6.2。[English](english-b2.md)。
 

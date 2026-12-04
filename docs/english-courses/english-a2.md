@@ -1,4 +1,4 @@
-# English A2
+# English A2: Junior Secondary School
 
 > This is Great Academy's own outline. Its design is in the [English curriculum](../english-curriculum.md) §6.2. [简体中文](english-a2.zh-CN.md).
 

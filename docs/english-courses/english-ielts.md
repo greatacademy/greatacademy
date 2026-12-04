@@ -2,7 +2,7 @@
 
 > This is Great Academy's own outline. Its design is in the [English curriculum](../english-curriculum.md) §6.2. [简体中文](english-ielts.zh-CN.md).
 
-- **Course:** `english-ielts`, in the group English Exams
+- **Course:** `english-ielts`, in the group International Exams
 - **Level:** CEFR B2 and above, for learners of English as a foreign language preparing for IELTS Academic
 - **Prerequisite(s):** English B2 (`english-b2`)
 - **Language of explanation:** The interface language: Chinese or English

@@ -1,4 +1,4 @@
-# 英语 中级（B1）
+# 英语 B1：高中必修
 
 > 这是 Great Academy 自己的课程大纲。设计见[英语课程设计](../english-curriculum.zh-CN.md) §6.2。[English](english-b1.md)。
 

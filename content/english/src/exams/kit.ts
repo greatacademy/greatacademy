@@ -18,8 +18,11 @@ import {
 import { criterionById, keptAsShown, point, type WritingItem, type WritingLimits, writingGenerator } from "@ga/subject-english";
 import type { Strand } from "../pack.ts";
 
-/** examGroup is the shelf of the exam courses. */
-export const examGroup = t("English Exams", "英语考试");
+/** chinaExamGroup is the shelf of the courses for China's exams. */
+export const chinaExamGroup = t("Exams in China", "国内考试");
+
+/** internationalExamGroup is the shelf of the courses for international exams. */
+export const internationalExamGroup = t("International Exams", "国际考试");
 
 /** criterion finds a writing criterion by id, failing for an unknown one. */
 export function criterion(id: string): CriterionSpec {

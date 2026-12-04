@@ -1,4 +1,4 @@
-# English Pre-A1
+# English Pre-A1: Primary Grades 3 and 4
 
 > This is Great Academy's own outline. Its design is in the [English curriculum](../english-curriculum.md) §6.2. [简体中文](english-pre-a1.zh-CN.md).
 

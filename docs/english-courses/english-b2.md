@@ -1,4 +1,4 @@
-# English B2
+# English B2: Senior Selective Required Course
 
 > This is Great Academy's own outline. Its design is in the [English curriculum](../english-curriculum.md) §6.2. [简体中文](english-b2.zh-CN.md).
 

@@ -1,4 +1,4 @@
-# 英语 入门级（Pre-A1）
+# 英语 Pre-A1：小学三、四年级
 
 > 这是 Great Academy 自己的课程大纲。设计见[英语课程设计](../english-curriculum.zh-CN.md) §6.2。[English](english-pre-a1.md)。
 

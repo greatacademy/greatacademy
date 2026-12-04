@@ -61,7 +61,7 @@ const units: readonly UnitDef[] = [
 export const courses: readonly CourseDef[] = [
   {
     id: "english-pre-a1",
-    title: t("English Pre-A1", "英语 Pre-A1"),
+    title: t("English Pre-A1: Primary Grades 3 and 4", "英语 Pre-A1：小学三、四年级"),
     description: t(
       "A first English course for learners of English as a foreign language, from hello to about 160 of the commonest words. Six themed units, from greetings and numbers to family, the classroom, animals and the body, teach words, short sentences with be, have and can, and capital letters and word order, with short dialogues and descriptions to read on each theme.",
       "面向把英语作为外语学习者的入门课程，从 hello 开始，学会约 160 个最常用的英语单词。六个主题单元，从问候和数字到家庭、教室、动物和身体，教授单词、用 be、have 和 can 构成的短句，以及大写字母和词序，每个主题都配有简短的对话和描述供阅读。",

@@ -169,7 +169,7 @@ const units: readonly UnitDef[] = [
 export const courses: readonly CourseDef[] = [
   {
     id: "english-a1",
-    title: t("English A1", "英语 A1"),
+    title: t("English A1: Primary Grades 5 and 6", "英语 A1：小学五、六年级"),
     description: t(
       "The second course for learners of English as a foreign language, after Pre-A1: about 580 new everyday words, 740 in all. Twelve themed units, from yourself and your day to food, shopping, home, school, the library, the weather, jobs and travel, teach words, the present simple and continuous, was and were, and short pieces of writing, with notes, messages, descriptions and dialogues to read on each theme.",
       "面向把英语作为外语学习者的第二门课程，接在 Pre-A1 之后：约 580 个新的日常单词，累计 740 个。十二个主题单元，从自己和一天的生活，到食物、购物、家、学校、图书馆、天气、职业和出行，教授单词、一般现在时和现在进行时、was 和 were 以及简短的写作，每个主题都配有便条、消息、描述和对话供阅读。",

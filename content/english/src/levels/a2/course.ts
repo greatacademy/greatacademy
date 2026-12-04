@@ -279,7 +279,7 @@ const units: readonly UnitDef[] = [
 export const courses: readonly CourseDef[] = [
   {
     id: "english-a2",
-    title: t("English A2", "英语 A2"),
+    title: t("English A2: Junior Secondary School", "英语 A2：初中"),
     description: t(
       "The third course for learners of English as a foreign language, after A1: about 1,150 new words in twelve units. Themed units on last weekend, health, the neighborhood, cooking, sport, animals, travel, the natural world, shopping, technology, festivals and jobs teach the past simple and continuous, should, must and have to, comparisons, going to and will, the present perfect with ever, never, just, already and yet, too and enough, verbs with to, linking words and questions about the subject, with emails, recipes, stories, invitations and descriptions to write and stories, emails and simple articles to read on each theme.",
       "面向把英语作为外语学习者的第三门课程，接在 A1 之后：十二个单元约 1150 个新单词。主题单元涵盖上个周末、健康、邻里、烹饪、运动、动物、旅行、自然世界、购物、科技、节日和职业，教授一般过去时和过去进行时、should、must 和 have to、比较级、going to 和 will、与 ever、never、just、already 和 yet 连用的现在完成时、too 和 enough、接 to 的动词、连接词以及对主语提问；每个主题都有邮件、食谱、故事、邀请和描述要写，也有故事、邮件和简单的文章供阅读。",

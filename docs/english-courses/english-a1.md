@@ -1,4 +1,4 @@
-# English A1
+# English A1: Primary Grades 5 and 6
 
 > This is Great Academy's own outline. Its design is in the [English curriculum](../english-curriculum.md) §6.2. [简体中文](english-a1.zh-CN.md).
 

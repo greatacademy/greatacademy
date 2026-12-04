@@ -1,4 +1,4 @@
-# 英语 基础级（A2）
+# 英语 A2：初中
 
 > 这是 Great Academy 自己的课程大纲。设计见[英语课程设计](../english-curriculum.zh-CN.md) §6.2。[English](english-a2.md)。
 

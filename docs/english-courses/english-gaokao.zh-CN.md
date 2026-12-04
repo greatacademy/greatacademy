@@ -2,7 +2,7 @@
 
 > 这是 Great Academy 自己的课程大纲。设计见[英语课程设计](../english-curriculum.zh-CN.md) §6.2。[English](english-gaokao.md)。
 
-- **课程：** `english-gaokao`，属于“英语考试”组
+- **课程：** `english-gaokao`，属于“国内考试”组
 - **级别：** CEFR B1 及以上，面向准备普通高等学校招生全国统一考试英语科的学生
 - **先修：** 英语 B1（`english-b1`）
 - **讲解语言：** 界面语言：中文或英文

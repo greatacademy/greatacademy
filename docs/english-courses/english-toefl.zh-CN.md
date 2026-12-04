@@ -2,7 +2,7 @@
 
 > 这是 Great Academy 自己的课程大纲。设计见[英语课程设计](../english-curriculum.zh-CN.md) §6.2。[English](english-toefl.md)。
 
-- **课程：** `english-toefl`，属于“英语考试”组
+- **课程：** `english-toefl`，属于“国际考试”组
 - **级别：** CEFR B2 及以上，面向准备托福 iBT 的英语外语学习者
 - **先修：** 英语 B2（`english-b2`）
 - **讲解语言：** 界面语言：中文或英文

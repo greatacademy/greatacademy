@@ -8,7 +8,7 @@ import { multipleMatching } from "./cambridge-first-matching.ts";
 import { fceReading } from "./cambridge-first-reading.ts";
 import { keyWordTransformations, multipleChoiceCloze, openCloze, wordFormation } from "./cambridge-first-use-of-english.ts";
 import { essayTopic, part2Topic } from "./cambridge-first-writing.ts";
-import { examGroup } from "./kit.ts";
+import { internationalExamGroup } from "./kit.ts";
 
 /** topics are the new topics of the Cambridge B2 First course, all practice-only. */
 export const topics: readonly TopicDef[] = [
@@ -34,7 +34,7 @@ export const course: CourseDef = {
     "Practice for B2 First Reading and Use of English and Writing after English B2: the multiple-choice cloze, the open cloze, word formation and key word transformations, with the idioms, modals and conditionals they test; long texts with multiple choice, what words refer to and what the writer means, gapped texts and multiple matching; the essay of Part 1 and the article, email or letter, report and review of Part 2. It teaches nothing new: its own topics start with practice, and every text is written for this course. Listening and Speaking will follow with audio.",
     "学完英语 B2 之后的 B2 First 阅读与英语运用及写作练习：多项选择完形填空、开放式完形填空、构词和关键词句型转换，以及它们考查的习语、情态动词和条件句；长篇文章的多项选择、词语指代与作者意思、段落填句和多项匹配；第 1 部分的议论文，以及第 2 部分的文章、电子邮件或信件、报告和评论。本课程不教新知识：它自己的主题一开始就是练习，所有文章都是为本课程原创的。听力和口语将在有了音频之后加入。",
   ),
-  group: examGroup,
+  group: internationalExamGroup,
   buildsOn: ["english-b2"],
   units: [
     {

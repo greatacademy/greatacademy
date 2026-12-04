@@ -287,7 +287,7 @@ const units: readonly UnitDef[] = [
 export const courses: readonly CourseDef[] = [
   {
     id: "english-b1",
-    title: t("English B1", "英语 B1"),
+    title: t("English B1: Senior Required Course", "英语 B1：高中必修"),
     description: t(
       "The fourth course for learners of English as a foreign language, after A2. Themed units teach the words of school, work, health, the environment, the media, technology, travel, relationships, cities, science, money and the arts, the present perfect against the past simple and the other tenses of everyday speech, with paragraphs, emails, stories and articles to write and articles, opinions, narratives and reports of 180 to 350 words to read on each theme.",
       "面向把英语作为外语学习者的第四门课程，接在 A2 之后。主题单元涵盖学校、工作、健康、环境、媒体、科技、旅行、人际关系、城市、科学、金钱和艺术的词汇，教授现在完成时与一般过去时的区别以及日常口语中的其他时态；每个主题都有段落、邮件、故事和文章要写，也有 180 到 350 词的文章、观点、叙述和报道供阅读。",

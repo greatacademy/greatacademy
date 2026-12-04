@@ -2,7 +2,7 @@
 
 > This is Great Academy's own outline. Its design is in the [English curriculum](../english-curriculum.md) §6.2. [简体中文](english-cambridge-first.zh-CN.md).
 
-- **Course:** `english-cambridge-first`, in the group English Exams
+- **Course:** `english-cambridge-first`, in the group International Exams
 - **Level:** CEFR B2, for learners of English as a foreign language preparing for B2 First
 - **Prerequisite(s):** English B2 (`english-b2`)
 - **Language of explanation:** The interface language: Chinese or English
