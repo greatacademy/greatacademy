@@ -8,6 +8,7 @@ import {
   CaretUpDown,
   ChartLineUp,
   Check,
+  Globe,
   type Icon,
   List,
   Monitor,
@@ -37,19 +38,13 @@ import { buttonClass, menuItem, menuPopup } from "./ui.tsx";
 const localeNames: Record<Locale, string> = { en: "English", "zh-CN": "简体中文" };
 const themeIcons: Record<Theme, Icon> = { system: Monitor, light: Sun, dark: Moon };
 
-/** The language, as a select box that names each language in that language and opens below itself. */
+/** The language, as a globe button that opens a list naming each language in that language, below itself. */
 function LanguageSelect() {
   const { m, locale, setLocale } = useI18n();
   return (
     <Select.Root modal={false} items={localeNames} value={locale} onValueChange={(value) => setLocale(value as Locale)}>
-      <Select.Trigger
-        aria-label={m.language}
-        className="inline-flex cursor-default items-center gap-1.5 rounded-lg border border-line bg-surface py-1 pr-2 pl-2.5 text-sm font-medium whitespace-nowrap outline-none transition select-none hover:border-accent/50 focus-visible:border-accent focus-visible:ring-2 focus-visible:ring-accent/25"
-      >
-        <Select.Value />
-        <Select.Icon className="flex text-muted">
-          <CaretDown size={12} weight="bold" />
-        </Select.Icon>
+      <Select.Trigger aria-label={m.language} title={m.language} className={buttonClass("ghost", "!p-2")}>
+        <Globe size={18} />
       </Select.Trigger>
       <Select.Portal>
         <Select.Positioner alignItemWithTrigger={false} side="bottom" align="end" sideOffset={4} className="z-30">
@@ -100,8 +95,8 @@ function ThemeButtons() {
 }
 
 /**
- * ThemeMenu is the theme for a signed-out visitor, beside the language: a button showing the current theme that opens
- * the three to choose from. A signed-in learner finds the same choice in the account menu.
+ * ThemeMenu is the theme beside the language, for everyone: a button showing the current theme that opens the three to
+ * choose from. A signed-in learner also finds the same choice in the account menu.
  */
 function ThemeMenu() {
   const { m } = useI18n();
@@ -605,9 +600,10 @@ export function Header({ sidebar, marketing }: { sidebar?: boolean; marketing?: 
       {sidebar && session && (
         <>
           <Sidebar guards={guards} />
-          {/* The language, at the page's top right as in the header; the page leaves room for it. */}
-          <div className="absolute top-3 right-4 z-10 max-lg:hidden">
+          {/* The language and the theme, at the page's top right as in the header; the page leaves room for them. */}
+          <div className="absolute top-3 right-4 z-10 flex items-center gap-1 max-lg:hidden">
             <LanguageSelect />
+            <ThemeMenu />
           </div>
         </>
       )}
@@ -661,10 +657,10 @@ export function Header({ sidebar, marketing }: { sidebar?: boolean; marketing?: 
                 <Trophy size={20} />
               </Link>
             )}
-            <span className={session ? "max-md:hidden" : ""}>
+            <span className={`flex items-center gap-1 ${session ? "max-md:hidden" : ""}`}>
               <LanguageSelect />
+              <ThemeMenu />
             </span>
-            {!session && <ThemeMenu />}
             {session && visitor ? (
               <Link to="/" className={buttonClass("primary", "max-sm:!px-3")}>
                 {lt.nav.goToLearning}
