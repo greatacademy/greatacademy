@@ -7774,6 +7774,22 @@ export const notDrawn: readonly string[] = [
   "胰岛素",
   "骨骼",
   "内分泌",
+  "污水处理",
+  "霉味",
+  "霉变",
+  "滋生",
+  "灭蝇",
+  "蚊虫",
+  "灭鼠",
+  "驱虫",
+  "水垢",
+  "牙垢",
+  "油渍",
+  "污秽",
+  "洗涤剂",
+  "孕期",
+  "母乳",
+  "哺育",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
