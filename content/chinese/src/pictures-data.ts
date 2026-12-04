@@ -10183,6 +10183,18 @@ export const notDrawn: readonly string[] = [
   "新中式",
   "传统建筑",
   "承重墙",
+  "精装修",
+  "防水",
+  "隔音",
+  "采光",
+  "建筑面积",
+  "户型",
+  "两室一厅",
+  "主卧",
+  "次卧",
+  "层高",
+  "狭窄",
+  "窄小",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
