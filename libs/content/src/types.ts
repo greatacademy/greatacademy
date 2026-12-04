@@ -529,7 +529,10 @@ export interface ItemDef {
   readonly id: string;
   readonly kind: ItemKind;
   readonly card: ItemCard;
-  /** faces are the ways it is asked, at most one of each. */
+  /**
+   * faces are the ways it is asked. A topic gives an item at most one of each face; an item taught by several topics,
+   * as a word of two courses, has a face from each, and a learner is asked from the one whose topic they have learned.
+   */
   readonly faces: readonly ItemFaceDef[];
 }
 

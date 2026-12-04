@@ -99,6 +99,8 @@ export interface ItemRef {
   readonly face: Face;
   /** n is any non-negative integer; consecutive n walk through the item's slots, then through its bank again. */
   readonly n: number;
+  /** topic is the topic whose face is asked, for an item several topics teach; the first with the face when absent. */
+  readonly topic?: string;
 }
 
 /**
@@ -120,7 +122,7 @@ export interface ItemSource {
 /** itemProblems are the problems one asking of an item's face holds: one, or the face's questions, in order of its seeds when it says so. */
 export function itemProblems(subject: ItemSource, ref: ItemRef): ProblemRef[] {
   const item = subject.items.get(ref.item);
-  const face = item?.faces.find((f) => f.face === ref.face);
+  const face = item?.faces.find((f) => f.face === ref.face && (ref.topic === undefined || f.topic === ref.topic));
   if (!item || !face) throw new Error(`item ${ref.item} has no face ${ref.face}`);
   const kp = subject.topics.get(face.topic)?.knowledgePoints.findIndex((k) => k.id === face.kp) ?? -1;
   if (kp < 0) throw new Error(`item ${ref.item}: no knowledge point ${face.kp}`);

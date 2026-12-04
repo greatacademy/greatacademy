@@ -191,11 +191,17 @@ export interface RecallContext {
   readonly items: EngineItems;
 }
 
-/** Asking is an item to ask in a session: its face, and which of the face's problems. */
+/** Asking is an item to ask in a session: its face, the topic that gives it, and which of the face's problems. */
 export interface Asking {
   readonly item: string;
   readonly face: Face;
+  readonly topic: string;
   readonly n: number;
+}
+
+/** faceTopic is the topic whose face of an item a learner is asked from: the first that gives the face and that they have learned. */
+export function faceTopic(state: LearnerState, item: EngineItem, face: Face): string | undefined {
+  return item.faces.find((f) => f.face === face && state.topics[f.topic]?.learned === true)?.topic;
 }
 
 /** freshItems are the open items never asked: those taught in lessons before those a diagnostic placed, each in the order learned, then declared. */
@@ -239,7 +245,8 @@ export function recallPlan(ctx: RecallContext, state: LearnerState, recall: Reca
   return [...due, ...fresh].flatMap((item) => {
     const m = recall.items[item.id];
     const face = faceFor(p, m, openFaces(state, item));
-    return face ? [{ item: item.id, face, n: m?.reps ?? 0 }] : [];
+    const topic = face && faceTopic(state, item, face);
+    return face && topic ? [{ item: item.id, face, topic, n: m?.reps ?? 0 }] : [];
   });
 }
 
@@ -286,6 +293,8 @@ export interface RecallResult {
   readonly item: string;
   readonly face: Face;
   readonly grade: Grade;
+  /** topic is the topic whose face was asked, which the answer credits; the item's first with the face when absent. */
+  readonly topic?: string;
 }
 
 /** applyRecall folds a session's results into the item state: each item graded once, at the session's time. */
@@ -305,7 +314,7 @@ export function recallShares(items: EngineItems, results: readonly RecallResult[
   const right = new Map<string, number>();
   for (const r of results) {
     if (r.grade === 1) continue;
-    const topic = items.byId.get(r.item)?.faces.find((f) => f.face === r.face)?.topic;
+    const topic = r.topic ?? items.byId.get(r.item)?.faces.find((f) => f.face === r.face)?.topic;
     if (topic) right.set(topic, (right.get(topic) ?? 0) + 1);
   }
   return new Map([...right].map(([topic, n]) => [topic, Math.min(1, n / Math.max(1, items.of.get(topic)?.length ?? 1))]));

@@ -187,7 +187,7 @@ const prealgebra: CourseDef = {
 | 检查 | 级别 |
 | :--- | :--- |
 | 学科的标记为一两个字符，色相不小于 0 且小于 360 | 错误 |
-| 积累的条目（[积累 §2](by-heart.zh-CN.md#2-条目)）id 为 kebab case 且在学科内唯一，有文字，至少一个面且每种面至多一个；每个面指向已有知识点的一个 knowledge point，它的种子非负且小于周期 | 错误 |
+| 积累的条目（[积累 §2](by-heart.zh-CN.md#2-条目)）id 为 kebab case 且在学科内唯一，有文字，至少一个面，同一知识点给它的每种面至多一个；每个面指向已有知识点的一个 knowledge point，它的种子非负且小于周期 | 错误 |
 | Id 为 kebab case 且唯一；文字在每种语言中非空；`xp > 0`；至少一个 knowledge point；诊断 knowledge point 存在 | 错误 |
 | 先修存在、不是自身、不重复、不成环 | 错误 |
 | 先修被另一个先修蕴含 | 警告 |

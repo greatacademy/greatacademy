@@ -11,6 +11,7 @@ import {
   type EngineItem,
   type EngineItems,
   faceFor,
+  faceTopic,
   freshItems,
   graded,
   initialRecall,
@@ -151,6 +152,18 @@ describe("the face asked", () => {
     expect(faceFor(p, undefined, ["produce"])).toBe("produce");
     expect(faceFor(p, undefined, [])).toBeUndefined();
   });
+  it("asks an item two topics teach from the one learned", () => {
+    const twice = item("w", [
+      { face: "recall", topic: "b" },
+      { face: "recall", topic: "s" },
+    ]);
+    expect(openFaces(learned(["s"]), twice)).toEqual(["recall"]);
+    expect(faceTopic(learned(["s"]), twice, "recall")).toBe("s");
+    expect(faceTopic(learned(["b", "s"]), twice, "recall")).toBe("b");
+    expect(faceTopic(learned([]), twice, "recall")).toBeUndefined();
+    const results = [{ item: "y1", face: "recall" as const, grade: 3 as const, topic: "s" }];
+    expect([...recallShares(items, results)]).toEqual([["s", 1]]);
+  });
   it("gives a missed item another open face, the nearest", () => {
     expect(otherFace("recall", ["recognize", "recall", "produce"])).toBe("recognize");
     expect(otherFace("produce", ["recognize", "recall", "produce"])).toBe("recall");
@@ -170,11 +183,11 @@ describe("a session", () => {
     expect(dueItems(rc, state, recall, now).map((i) => i.id)).toEqual(["x2", "x1"]);
     expect(freshItems(rc, state, recall).map((i) => i.id)).toEqual(["x3", "x4", "y2"]);
     expect(recallPlan(rc, state, recall, now)).toEqual([
-      { item: "x2", face: "recognize", n: 1 },
-      { item: "x1", face: "recall", n: 1 },
-      { item: "x3", face: "recognize", n: 0 },
-      { item: "x4", face: "recognize", n: 0 },
-      { item: "y2", face: "recall", n: 0 },
+      { item: "x2", face: "recognize", topic: "a", n: 1 },
+      { item: "x1", face: "recall", topic: "a", n: 1 },
+      { item: "x3", face: "recognize", topic: "a", n: 0 },
+      { item: "x4", face: "recognize", topic: "a", n: 0 },
+      { item: "y2", face: "recall", topic: "b", n: 0 },
     ]);
     const few = { ...rc, params: { ...p, recallSessionItems: 3, recallNewPerSession: 2 } };
     expect(recallPlan(few, state, recall, now).map((a) => a.item)).toEqual(["x2", "x1", "x3"]);

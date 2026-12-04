@@ -756,6 +756,6 @@ describe("items kept by heart", () => {
       "item a › recall: every seed must lie below the period",
     ]);
     expect(errors(withItems([item("a", [])]))).toEqual(["item a: an item needs at least one face"]);
-    expect(errors(withItems([item("a", [face, face])]))).toEqual(["item a › recall: an item has at most one of each face"]);
+    expect(errors(withItems([item("a", [face, face])]))).toEqual(["item a › recall: a topic gives an item at most one of each face"]);
   });
 });

@@ -7,6 +7,7 @@ import {
   diagnosticCandidates,
   diagnosticStart,
   eventXp,
+  faceTopic,
   finishDiagnostic,
   fullXp,
   isBlownOff,
@@ -532,16 +533,15 @@ async function advance(
         ms: answers.reduce((total, a) => total + a.elapsedMs, 0),
       });
       // Only an item's first asking is graded; a miss comes back later on another face, to end the session said right.
-      const results = step.retry === undefined ? [...run.results, { item: step.item, face: step.face, grade }] : run.results;
+      const results =
+        step.retry === undefined ? [...run.results, { item: step.item, face: step.face, grade, topic: step.topic }] : run.results;
       const tries = step.retry ?? 0;
       let steps = run.steps;
       const item = c.ctx.items?.byId.get(step.item);
       if (grade === 1 && tries < c.ctx.params.recallRetries && item) {
-        const back = recallStep(
-          c,
-          { item: step.item, face: otherFace(step.face, openFaces(state, item)), n: step.n + tries + 1 },
-          tries + 1,
-        );
+        const face = otherFace(step.face, openFaces(state, item));
+        const topic = faceTopic(state, item, face) ?? step.topic;
+        const back = recallStep(c, { item: step.item, face, topic, n: step.n + tries + 1 }, tries + 1);
         const where = Math.min(steps.length, run.at + 1 + c.ctx.params.recallRetryAfter);
         steps = [...steps.slice(0, where), back, ...steps.slice(where)];
       }

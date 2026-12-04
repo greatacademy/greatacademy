@@ -562,8 +562,8 @@ export function compileSubject(def: SubjectDef): CompiledSubject {
     for (const f of item.faces) {
       const fPath = `${path} › ${f.face}`;
       if (!FACES.includes(f.face)) error(fPath, "unknown face");
-      if (seen.has(f.face)) error(fPath, "an item has at most one of each face");
-      seen.add(f.face);
+      if (seen.has(`${f.face} ${f.topic}`)) error(fPath, "a topic gives an item at most one of each face");
+      seen.add(`${f.face} ${f.topic}`);
       const topic = topics.get(f.topic);
       if (!topic) error(fPath, `topic ${f.topic} does not exist`);
       else if (!topic.knowledgePoints.some((k) => k.id === f.kp)) error(fPath, `topic ${f.topic} has no knowledge point ${f.kp}`);

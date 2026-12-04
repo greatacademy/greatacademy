@@ -33,7 +33,7 @@ An **item** is one thing known by heart: a character, a word or idiom, or a text
 | `recall` | To bring it back from a cue | Its form among near ones, from its reading and a word | The word for a meaning, typed or spelled | The next line, the line before, the rest of a half line |
 | `produce` | To give it whole | Written by hand from memory | Written by hand or spelled with nothing shown | Every line in order, typed; later aloud |
 
-A face is a knowledge point's generator held to one item, so its problems, checkers, wrong answers and feedback are the ones the lessons use, and nothing is written twice. Each face belongs to the topic that teaches it: a character's `recognize` to its recognition batch, its `produce` to its writing batch, often a different grade.
+A face is a knowledge point's generator held to one item, so its problems, checkers, wrong answers and feedback are the ones the lessons use, and nothing is written twice. Each face belongs to the topic that teaches it: a character's `recognize` to its recognition batch, its `produce` to its writing batch, often a different grade. A word that two courses teach, as a native batch and a level of the language as a foreign one, is one item with a face from each, and a learner is asked from the topic they have learned. A generator that walks through its bank by seed asks an item at the seeds its place in the bank gives, which is how a face holds it to the item.
 
 **Open items.** A face is **open** once its topic is learned, in a lesson or by a diagnostic; an item is open when any face is. By Heart teaches nothing: what is not yet taught is not asked.
 
