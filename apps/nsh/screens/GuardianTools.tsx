@@ -6,7 +6,8 @@ import { errorText, m, regionName } from "../lib/i18n.ts";
 import { nav } from "../lib/nav.ts";
 import { p } from "../lib/privacy-text.ts";
 import { query } from "../lib/query.ts";
-import { billing, privacy } from "../lib/rpc.ts";
+import { privacy } from "../lib/rpc.ts";
+import { canBuy } from "../lib/store.ts";
 import {
   Action,
   Card,
@@ -31,28 +32,18 @@ const FORM_TYPES: Record<string, string> = { pdf: "application/pdf", png: "image
 
 /**
  * GuardianTools lets an adult verify as a guardian and then add a child's account, as the web's guardian page does
- * (docs/experience.md §5): with billing on, each child needs a plan bought first, and a card payment verifies the
- * guardian too (docs/billing.md §2, §7); otherwise, or instead, a signed form uploaded from the files or photos.
+ * (docs/experience.md §5): a signed form uploaded from the files or photos verifies the guardian. A child needs no plan
+ * to be added and starts on the free part of each subject; on iOS a plan can be bought ahead for the next child
+ * (docs/billing.md §2, §8), and Android shows no way to pay.
  */
 export function GuardianTools(props: { onAdded?: () => void }) {
   const adult = () => access()?.band === Band.ADULT;
   const billingOn = () => access()?.billing === true;
-  const state = query(["guardian-tools"], async ({ signal: abort }) => {
-    const [verification, subs] = await Promise.all([
-      privacy.getVerification({}, { signal: abort }),
-      billingOn() ? billing.listSubscriptions({}, { signal: abort }) : Promise.resolve(undefined),
-    ]);
-    return { verification, subs };
-  });
+  const state = query(["guardian-tools"], async ({ signal: abort }) => ({
+    verification: await privacy.getVerification({}, { signal: abort }),
+  }));
   const busy = signal(false);
   const error = signal("");
-  const added = signal(false);
-
-  // A plan bought for the next child, not yet theirs, lets the guardian add one.
-  const waiting = computed(
-    () =>
-      state()?.subs?.subscriptions.some((s) => s.payer && s.learnerId === "" && !s.refunded && Number(s.paidUntil) > Date.now()) ?? false,
-  );
 
   const send = async (pick: () => Promise<{ data: Uint8Array; contentType: string } | "tooLarge" | null>) => {
     error.set("");
@@ -113,10 +104,6 @@ export function GuardianTools(props: { onAdded?: () => void }) {
                   when={status() === "pending"}
                   else={
                     <View style={{ gap: 12 }}>
-                      <If when={billingOn()}>
-                        <BuyForChild />
-                        <Muted>{p().orForm}</Muted>
-                      </If>
                       <If when={status() === "refused"}>
                         <Text style={{ color: colors().warn, fontSize: 14 }}>{p().verifyRefused(loaded().verification.reason)}</Text>
                       </If>
@@ -139,24 +126,19 @@ export function GuardianTools(props: { onAdded?: () => void }) {
               </Card>
             }
           >
-            <If
-              when={!billingOn() || waiting() || added()}
-              else={
-                <Card>
-                  <Text style={{ color: colors().ink, fontSize: 17, fontWeight: "600" }}>{p().addChildTitle}</Text>
-                  <Text style={{ color: colors().good, fontSize: 14 }}>{p().verifyApproved}</Text>
-                  <BuyForChild />
-                </Card>
-              }
-            >
+            <View style={{ gap: 12 }}>
               <AddChild
                 onAdded={() => {
-                  added.set(true);
                   state.refetch();
                   props.onAdded?.();
                 }}
               />
-            </If>
+              <If when={billingOn() && canBuy()}>
+                <Card>
+                  <BuyForChild />
+                </Card>
+              </If>
+            </View>
           </If>
         );
       }}

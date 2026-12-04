@@ -1,15 +1,17 @@
-import type { Essay, FinishedSession, GetDashboardResponse, Task } from "@ga/proto/learning/v1/learning_pb";
+import type { Essay, GetDashboardResponse, Task } from "@ga/proto/learning/v1/learning_pb";
 import { computed, effect, type JSX, platform, type Resource, signal, Text, View, windowSize } from "nsh";
 import checkCircle from "../assets/icons/check-circle.svg";
 import lightning from "../assets/icons/lightning.svg";
 import play from "../assets/icons/play.svg";
 import xCircle from "../assets/icons/x-circle.svg";
+import { b } from "../lib/billing-text.ts";
 import { errorText, m, tx } from "../lib/i18n.ts";
 import { nav, openTab } from "../lib/nav.ts";
 import { markChanged, query } from "../lib/query.ts";
 import { learning, timeZone } from "../lib/rpc.ts";
+import { canBuy } from "../lib/store.ts";
 import { courseTitle, type Place, type PlaceSource, usePlace } from "../lib/subject.tsx";
-import { colors, ErrorNote, Icon, Loaded, Muted, PullScroll, Ring, Skeleton } from "../lib/ui.tsx";
+import { colors, ErrorNote, Icon, Loaded, Muted, PullScroll, Quiet, Ring, Skeleton } from "../lib/ui.tsx";
 import { CourseBar } from "./CourseMap.tsx";
 import { SubjectStart } from "./CourseTab.tsx";
 import { firstPageReady } from "./Launch.tsx";
@@ -293,6 +295,25 @@ function Aside(props: { place: Place; dash: GetDashboardResponse; visible: () =>
 }
 
 /**
+ * FreePart tells a learner without a plan for the subject how much of its free part is left (docs/billing.md §8): on
+ * iOS it opens the plans page; on Android, which sells nothing, it shows no prices and no way to pay.
+ */
+function FreePart(props: { dash: GetDashboardResponse }) {
+  return (
+    <If when={props.dash.free}>
+      {(free) => (
+        <View style={{ gap: 8 }}>
+          <Muted>{free().lessonsLeft > 0 ? m().freeLeft(free().lessonsLeft, free().lessons) : m().freeDone}</Muted>
+          <If when={canBuy()}>
+            <Quiet label={b().seePlans} onPress={() => nav.push({ name: "plans" })} />
+          </If>
+        </View>
+      )}
+    </If>
+  );
+}
+
+/**
  * Today is the Learn tab of a subject with a course, laid out as the web's: the course, the diagnostic's report, the
  * task in progress or what is next, the recent tasks, and beside them the XP, goals and forecast.
  */
@@ -353,6 +374,7 @@ function Today(props: {
               <PlacementReport dash={d()} learnerId={props.place.learnerId} onAnswered={props.onAnswered} />
               <StartEarlier dash={d()} learnerId={props.place.learnerId} onChosen={props.onAnswered} />
               <CourseDone dash={d()} />
+              <FreePart dash={d()} />
               <View style={{ alignItems: "baseline", flexDirection: "row", flexWrap: "wrap", gap: 8, marginTop: 4 }}>
                 <Text style={{ color: colors().ink, flex: 1, fontSize: 18, fontWeight: "600" }}>{m().learningPath}</Text>
                 <If when={(d().xp?.goalToday ?? 0) > 0}>
