@@ -7298,6 +7298,22 @@ export const notDrawn: readonly string[] = [
   "街坊",
   "左邻右舍",
   "挨家挨户",
+  "业主",
+  "坊间",
+  "远亲不如近邻",
+  "守望相助",
+  "热心肠",
+  "社区服务",
+  "赋予",
+  "支撑",
+  "撑腰",
+  "帮扶",
+  "提携",
+  "伸出援手",
+  "互帮互助",
+  "倡议",
+  "倡导",
+  "提倡",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
