@@ -218,8 +218,8 @@ function levelWords(): readonly Taught[] {
 
 /**
  * wordItems are the words of the native word and idiom batches and of the levels, one item a word: a word taught by
- * more than one topic keeps what its first topic shows and its faces, and takes from the later ones the faces and the
- * recording it lacks.
+ * more than one topic keeps what its first topic shows, has the faces of every topic that teaches it, and takes from
+ * the later ones the recording it lacks.
  */
 function wordItems(): readonly ItemDef[] {
   const drawn = new Set(illustrations);
@@ -228,7 +228,8 @@ function wordItems(): readonly ItemDef[] {
     const id = wordItemId(w.word);
     const before = out.get(id);
     if (before) {
-      const more = w.faces.filter((f) => !before.faces.some((x) => x.face === f.face));
+      // A word two topics teach has a face from each, and a learner is asked from the one they have learned.
+      const more = w.faces.filter((f) => !before.faces.some((x) => x.face === f.face && x.topic === f.topic));
       const audio = before.card.audio ?? (w.audio ? [w.audio] : undefined);
       out.set(id, { ...before, card: { ...before.card, ...(audio && { audio }) }, faces: [...before.faces, ...more] });
       continue;

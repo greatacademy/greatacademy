@@ -92,7 +92,23 @@ describe("items", { timeout: 300_000 }, () => {
     expect(new Set(words.map((i) => i.id)).size).toBe(words.length);
     for (const item of words) {
       expect(item.id).toBe(wordItemId(item.card.text));
-      expect(new Set(item.faces.map((f) => f.face)).size, item.id).toBe(item.faces.length);
+      // A topic gives an item at most one of each face.
+      expect(new Set(item.faces.map((f) => `${f.face} ${f.topic}`)).size, item.id).toBe(item.faces.length);
+    }
+    // A word a native batch and a level both teach has the faces of both: two of the batch, three of the level.
+    const shared = words.filter((i) => new Set(i.faces.map((f) => f.topic)).size > 1);
+    expect(shared.length).toBeGreaterThan(300);
+    for (const item of shared) {
+      const level = item.faces.filter((f) => f.topic.startsWith("level-"));
+      expect(new Set(item.faces.map((f) => f.topic)).size, item.id).toBe(2);
+      expect(
+        level.map((f) => f.face),
+        item.id,
+      ).toEqual(["recognize", "recall", "produce"]);
+      expect(
+        item.faces.filter((f) => !f.topic.startsWith("level-")).map((f) => f.face),
+        item.id,
+      ).toEqual(["recognize", "recall"]);
     }
     // Each source's batches, by the prefix of their topics' ids: the words of each, in order.
     const levels = [
@@ -110,6 +126,17 @@ describe("items", { timeout: 300_000 }, () => {
       ...wordBatches.flatMap((b) => b.words.map((w) => [w.text, w.sentences] as const)),
       ...idiomsByGrade.flatMap((g) => g.batches.flatMap((b) => b.idioms.map((i) => [i.text, i.sentences] as const))),
     ]);
+    const meaningOf = new Map<string, string>([
+      ...wordBatches.flatMap((b) => b.words.map((w) => [`${b.topic.id} ${w.text}`, w.meaning["zh-CN"]] as const)),
+      ...idiomsByGrade.flatMap((g) =>
+        g.batches.flatMap((b) => b.idioms.map((i) => [`${b.topic.id} ${i.text}`, i.meaning["zh-CN"]] as const)),
+      ),
+      ...levels.flatMap((batches, l) =>
+        batches.flatMap((batch, b) =>
+          batch.map((w) => [`level-${l + 1}-words-${String(b + 1).padStart(2, "0")} ${w.word}`, w.meaning["zh-CN"]] as const),
+        ),
+      ),
+    ]);
     const readingOf = new Map(levels.flatMap((batches) => batches.flatMap((b) => b.map((w) => [w.word, w.written] as const))));
     for (const [prefix, batches] of sources) {
       const total = batches.flat().length;
@@ -118,28 +145,36 @@ describe("items", { timeout: 300_000 }, () => {
       for (const word of batches.flat()) expect(subject.items.has(wordItemId(word)), word).toBe(true);
       // One word of each batch, its place moving on by one from batch to batch, so that every place of a batch is reached.
       const places = new Set<number>();
-      let own = 0;
       for (const [b, batch] of batches.entries()) {
         const place = b % batch.length;
         const word = batch[place]!;
         const item = subject.items.get(wordItemId(word))!;
         expect(item.kind).toBe("word");
         expect(item.card.text).toBe(word);
-        // A word an earlier topic teaches too keeps that topic's faces; only the faces this source's topic gives are counted.
+        // A word other topics teach too has their faces as well; here it is asked from the faces of this source's topic.
         const faces = item.faces.filter((f) => f.topic.startsWith(prefix));
-        if (faces.length === item.faces.length) own++;
-        if (faces.length > 0) places.add(place);
-        for (const face of item.faces) {
+        expect(
+          faces.map((f) => f.face),
+          word,
+        ).toEqual(prefix.startsWith("level-") ? ["recognize", "recall", "produce"] : ["recognize", "recall"]);
+        expect(new Set(faces.map((f) => f.topic)).size, word).toBe(1);
+        places.add(place);
+        for (const face of faces) {
           // Five askings pass through every round of a bank of four rounds and come back to the first.
           for (let n = 0; n < 5; n++) {
-            const [p, ...rest] = asked(item, face.face, n);
+            const [p, ...rest] = itemProblems(subject, { item: item.id, face: face.face, topic: face.topic, n }).map((ref) =>
+              generateProblem(subject, ref),
+            );
             const at = `${word} ${face.kp} ${n}`;
             expect(rest.length, at).toBe(0);
             if (face.kp.endsWith("-reading")) {
               expect(plain(p!.prompt["zh-CN"]).split("\n"), at).toContain(`> ${word}`);
               expect(chosen(p!), at).toBe(readingOf.get(word));
             } else if (face.kp.endsWith("-meaning")) {
-              expect(plain(p!.prompt["zh-CN"]), at).toContain(item.card.gloss!["zh-CN"].replaceAll(word, "～").slice(0, 4));
+              // The meaning shown is the one this topic gives the word, which another topic may word differently.
+              const meaning = meaningOf.get(`${face.topic} ${word}`);
+              expect(meaning, at).toBeDefined();
+              expect(plain(p!.prompt["zh-CN"]), at).toContain(meaning);
               expect(chosen(p!), at).toBe(word);
             } else if (face.kp.endsWith("-use")) {
               expect(
@@ -158,7 +193,6 @@ describe("items", { timeout: 300_000 }, () => {
           }
         }
       }
-      expect(own, prefix).toBeGreaterThan(0);
       expect(places.size, prefix).toBe(Math.max(...batches.map((b) => b.length)));
     }
   });
