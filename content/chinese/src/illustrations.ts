@@ -6,6 +6,18 @@ import type { WritingItem } from "@ga/subject-chinese";
 
 /** illustrations are the names of the illustrations in content/chinese/illustrations; a test checks them against the files. */
 export const illustrations: readonly string[] = [
+  "word-9972-517b",
+  "word-5582-517b",
+  "word-5582-98df",
+  "word-7caa-4fbf",
+  "word-5976-725b",
+  "word-732a-5708",
+  "word-5927-68da",
+  "word-65e0-571f-683d-57f9",
+  "word-725b-68da",
+  "word-83dc-56ed",
+  "word-83dc-519c",
+  "word-679c-519c",
   "word-9999-83c7",
   "word-83cc-83c7",
   "word-6728-8033",

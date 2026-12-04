@@ -7625,6 +7625,14 @@ export const notDrawn: readonly string[] = [
   "收成",
   "歉收",
   "秋收",
+  "农忙",
+  "五谷丰登",
+  "风调雨顺",
+  "畜牧业",
+  "家畜",
+  "饲料",
+  "粪肥",
+  "反季节",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
