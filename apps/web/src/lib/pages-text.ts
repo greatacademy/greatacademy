@@ -551,8 +551,8 @@ const en = {
             a: "A placement test of 20 to 60 questions at the start of a course. Each answer chooses the next question, and it says nothing about each answer while it runs. It can be skipped; the course then teaches from its first topics.",
           },
           {
-            q: "Is there a free trial?",
-            a: "No. There is no free tier or trial. Instead, an account's first payment, if it is monthly, can be refunded in full within 30 days.",
+            q: "Can I try it for free?",
+            a: "Yes. Every account starts free, with no card: in each subject, the diagnostic and 10 new topics, with their reviews and quizzes, for as long as you like. A plan opens the rest, including writing judged by a model, speaking and conversations.",
           },
         ],
       },
@@ -628,11 +628,11 @@ const en = {
         items: [
           {
             q: "What does it cost, and can I get a refund?",
-            a: "Plans are per learner, for one subject or for all of them, paid monthly or yearly; the Pricing page has the details. An account's first payment, if it is monthly, can be refunded in full within 30 days; yearly plans are not refunded.",
+            a: "Plans are per learner, for one subject or for all of them, paid monthly or yearly; the Pricing page has the details. Every subject has a free part to try first, so payments are not refunded, except where the law requires.",
           },
           {
             q: "Who pays for a child?",
-            a: "Only adults pay. A guardian buys a plan for each child, and manages it: cancels it, asks for the refund and sees receipts.",
+            a: "Only adults pay. A child starts on the free part; a guardian buys a plan for a child who needs more, and manages it: cancels it and sees receipts.",
           },
           {
             q: "Is my child's data safe?",
@@ -1073,8 +1073,8 @@ const zh: PagesText = {
             a: "课程开始时一次 20 到 60 道题的分级测试。每个回答决定下一道题，进行中不评判每个回答。诊断可以跳过，课程就从它的第一个主题教起。",
           },
           {
-            q: "有免费试用吗？",
-            a: "没有。没有免费版，也没有试用。作为替代，每个账号的第一笔付款如果是按月的，30 天内可以全额退款。",
+            q: "可以免费试用吗？",
+            a: "可以。每个账号注册后就是免费的，不需要银行卡：每个学科的入学诊断和 10 个新主题，以及它们的复习和小测，没有期限。购买计划后开放其余内容，包括由模型批改的写作、口语和对话。",
           },
         ],
       },
@@ -1150,11 +1150,11 @@ const zh: PagesText = {
         items: [
           {
             q: "费用是多少？可以退款吗？",
-            a: "计划按学习者计算，可选一个学科或全部学科，按月或按年付费，详情见价格页面。每个账号的第一笔付款如果是按月的，30 天内可以全额退款；按年的计划不退款。",
+            a: "计划按学习者计算，可选一个学科或全部学科，按月或按年付费，详情见价格页面。每个学科都有免费部分可以先试，所以付款不予退款，法律另有规定的除外。",
           },
           {
             q: "孩子的费用由谁付？",
-            a: "只有成年人付费。家长为每个孩子购买计划，并管理它：取消、申请退款、查看收据。",
+            a: "只有成年人付费。孩子从免费部分开始；需要更多内容时，家长为孩子购买计划并管理它：取消、查看收据。",
           },
           {
             q: "孩子的数据安全吗？",

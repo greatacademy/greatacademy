@@ -32,7 +32,7 @@ export const Route = createFileRoute("/pricing")({
   component: PricingPage,
 });
 
-/** PricingPage states the plans and their prices, read from the server, with what they include and how refunds work. */
+/** PricingPage states the plans and their prices, read from the server, with what they include and the free part to try first. */
 function PricingPage() {
   const t = useSiteText().pricing;
   return (
@@ -86,9 +86,20 @@ function offersOf(seed: string | undefined, locale: Locale) {
     description: siteText(locale).pricing.description,
     url,
     brand: { "@type": "Brand", name: "Great Academy" },
-    offers: plans.flatMap((p) => {
-      const name = p.title?.values[locale] || p.title?.values.en || p.scope;
-      return [offer(name, p.monthCents, "P1M"), offer(name, p.yearCents, "P1Y")];
-    }),
+    offers: [
+      // The free part of every subject, which each account starts on (docs/billing.md §1).
+      {
+        "@type": "Offer",
+        name: zh ? "免费部分" : "Free part",
+        url,
+        price: "0.00",
+        priceCurrency: "USD",
+        availability: "https://schema.org/InStock",
+      },
+      ...plans.flatMap((p) => {
+        const name = p.title?.values[locale] || p.title?.values.en || p.scope;
+        return [offer(name, p.monthCents, "P1M"), offer(name, p.yearCents, "P1Y")];
+      }),
+    ],
   };
 }

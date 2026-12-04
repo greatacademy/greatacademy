@@ -105,9 +105,9 @@ const en = {
   pricing: {
     title: "Pricing",
     description:
-      "Great Academy's plans: one subject or all subjects, per learner, monthly or yearly. An account's first payment, if monthly, can be refunded in full within 30 days.",
+      "Great Academy's plans: one subject or all subjects, per learner, monthly or yearly. Every subject has a free part to try before paying.",
     heading: "One plan per learner, everything included",
-    lead: "Choose one subject or all of them, monthly or yearly. Every plan includes every course of its subjects, the diagnostic, lessons, reviews and quizzes, and a guardian's view.",
+    lead: "Every account starts free, on the free part of each subject. When you want more, choose one subject or all of them, monthly or yearly. Every plan includes every course of its subjects, the diagnostic, lessons, reviews and quizzes, and a guardian's view.",
     faqTitle: "About plans and payments",
     faq: [
       {
@@ -119,8 +119,12 @@ const en = {
         a: "Yes, from Settings. A subject plan can move to all subjects, with the unused time credited. A cancelled plan runs to the end of what was paid and then stops renewing.",
       },
       {
-        q: "Is there a free trial?",
-        a: "Instead of a trial, an account's first payment, if it is monthly, can be refunded in full within 30 days, from Settings. Yearly plans are not refunded: to try first, start monthly.",
+        q: "Can I try it for free?",
+        a: "Yes. Every account starts free, with no card: in each subject, the diagnostic and 10 new topics, with their reviews and quizzes, stay free for as long as you like. Writing judged by a model, speaking and conversations need a plan.",
+      },
+      {
+        q: "Can I get a refund?",
+        a: "Since every subject can be tried free first, payments are not refunded, except where the law requires. A cancelled plan runs to the end of what was paid.",
       },
       {
         q: "What does the all-subjects plan include?",
@@ -246,9 +250,9 @@ const zh: SiteText = {
   },
   pricing: {
     title: "价格",
-    description: "Great Academy 的方案：一个学科或全部学科，按每位学习者计算，按月或按年。账户的首次付款如为月付，30 天内可全额退款。",
+    description: "Great Academy 的方案：一个学科或全部学科，按每位学习者计算，按月或按年。每个学科都有免费部分，可以先试再付费。",
     heading: "每位学习者一个方案，全部内容都包含",
-    lead: "选择一个学科或全部学科，按月或按年付费。每个方案都包含所选学科的全部课程、诊断、新课、复习和测验，以及监护人视图。",
+    lead: "每个账号注册后都免费使用每个学科的免费部分。想学更多时，选择一个学科或全部学科，按月或按年付费。每个方案都包含所选学科的全部课程、诊断、新课、复习和测验，以及监护人视图。",
     faqTitle: "关于方案和付款",
     faq: [
       {
@@ -260,8 +264,12 @@ const zh: SiteText = {
         a: "可以，在“设置”中操作。单个学科的方案可以升级为全部学科，未用完的时间会折抵。取消后，方案可以用到已付费期限结束，之后不再续费。",
       },
       {
-        q: "有免费试用吗？",
-        a: "我们不提供试用，而是：账户的首次付款如为月付，30 天内可以在“设置”中全额退款。按年付费不退款：想先试试，就从按月开始。",
+        q: "可以免费试用吗？",
+        a: "可以。每个账号注册后就是免费的，不需要银行卡：每个学科的入学诊断和 10 个新主题，以及它们的复习和小测，一直免费，没有期限。由模型批改的写作、口语和对话需要方案。",
+      },
+      {
+        q: "可以退款吗？",
+        a: "每个学科都可以先免费试用，所以付款不予退款，法律另有规定的除外。取消后，方案可以用到已付费期限结束。",
       },
       {
         q: "“全部学科”方案包含什么？",

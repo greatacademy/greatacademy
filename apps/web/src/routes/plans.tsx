@@ -198,7 +198,6 @@ function Plans() {
   const tooMuch = upgrading && net < 50;
   const others = covered.filter((s) => s !== "all" && !plans.data.upgradeScopes.includes(s));
   const ready = scope !== undefined && !owns(scope) && !tooMuch && terms && renewal && refund;
-  const refundable = plans.data.firstRefund && interval === "month";
   const titleOf = (s: string) => {
     const p = plans.data.plans.find((x) => x.scope === s);
     return p?.title ? tx(p.title) : s;
@@ -211,7 +210,7 @@ function Plans() {
         <h1 className="text-2xl font-semibold">{t.plansTitle}</h1>
         <p className="text-sm font-medium text-accent">{child ? t.forChild : name ? t.forLearner(name) : t.forSelf}</p>
         <p className="text-sm text-muted">
-          {t.plansBody} {plans.data.firstRefund ? t.refundFirst : t.refundUsed}
+          {t.plansBody} {t.plansFree}
         </p>
       </div>
       <div className="flex flex-wrap items-center gap-3">
@@ -219,10 +218,7 @@ function Plans() {
           label={t.yearly}
           name="interval"
           value={interval}
-          onChange={(v) => {
-            setPeriod(v);
-            setRefund(false);
-          }}
+          onChange={setPeriod}
           options={[
             { value: "month", label: t.monthly },
             { value: "year", label: `${t.yearly} · ${t.yearlySaving}` },
@@ -271,7 +267,6 @@ function Plans() {
         ))}
       </fieldset>
       {wallet && <p className="text-sm text-muted">{t.walletNote}</p>}
-      {plans.data.firstRefund && interval === "year" && <p className="text-sm text-muted">{t.yearNoRefund}</p>}
       {upgrading && allPlan && (
         <Card className="space-y-2 p-5 text-sm">
           <p className="font-semibold">{t.upgradeFrom(plans.data.upgradeScopes.map(titleOf))}</p>
@@ -296,9 +291,7 @@ function Plans() {
               {!wallet && (
                 <p className="text-muted">{t.upgradeThen(dollars(price(allPlan)), interval === "year" ? t.perYear : t.perMonth)}</p>
               )}
-              <p className="text-muted">
-                {t.upgradeEnds(plans.data.upgradeScopes.map(titleOf))} {plans.data.upgradeEndsRefund && t.upgradeEndsRefund}
-              </p>
+              <p className="text-muted">{t.upgradeEnds(plans.data.upgradeScopes.map(titleOf))}</p>
             </>
           )}
         </Card>
@@ -315,7 +308,7 @@ function Plans() {
           {wallet ? t.agreeNoRenewal : t.agreeRenewal}
         </Statement>
         <Statement checked={refund} onChange={setRefund}>
-          {refundable ? t.agreeRefund : t.agreeNoRefund}{" "}
+          {t.agreeRefund}{" "}
           <Link to="/legal/$page" params={{ page: "refunds" }} target="_blank" className="text-accent">
             {t.refundPolicy}
           </Link>

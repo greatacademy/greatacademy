@@ -2,7 +2,6 @@ import { Account, Interval, type Subscription } from "@ga/proto/billing/v1/billi
 import { Band } from "@ga/proto/privacy/v1/privacy_pb";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { Link } from "@tanstack/react-router";
-import { useState } from "react";
 
 import { useAccess } from "../lib/access.ts";
 import { useBillingText } from "../lib/billing-text.ts";
@@ -15,11 +14,9 @@ function Row({ s, title, upgrade }: { s: Subscription; title: string; upgrade: b
   const { m, locale } = useI18n();
   const t = useBillingText();
   const qc = useQueryClient();
-  const [asking, setAsking] = useState(false);
   const refresh = () =>
     Promise.all([qc.invalidateQueries({ queryKey: ["subscriptions"] }), qc.invalidateQueries({ queryKey: ["access"] })]);
   const cancel = useMutation({ mutationFn: (resume: boolean) => billing.cancelSubscription({ id: s.id, resume }), onSuccess: refresh });
-  const refund = useMutation({ mutationFn: () => billing.refundSubscription({ id: s.id }), onSuccess: refresh });
   const date = (ms: bigint) => new Date(Number(ms)).toLocaleDateString(locale, { year: "numeric", month: "long", day: "numeric" });
   const now = BigInt(Date.now());
   const running = s.paidUntil > now && !s.refunded;
@@ -33,7 +30,7 @@ function Row({ s, title, upgrade }: { s: Subscription; title: string; upgrade: b
       ? t.renewsOn(date(s.paidUntil))
       : t.endsOn(date(s.paidUntil));
   const whose = !s.payer ? t.coveredBy : s.learnerId === "" ? t.waitingChild : s.learnerName || "";
-  const failure = cancel.error ?? refund.error;
+  const failure = cancel.error;
   return (
     <div className="space-y-2 border-t border-line pt-3 first:border-0 first:pt-0">
       <div className="flex flex-wrap items-baseline justify-between gap-2">
@@ -47,10 +44,7 @@ function Row({ s, title, upgrade }: { s: Subscription; title: string; upgrade: b
                 ? ` · ${t.appStore}`
                 : ""}
         </span>
-        <span className="text-sm text-muted">
-          {when}
-          {s.payer && running && s.account !== Account.GRANT && !apple && s.refundableUntil === 0n && ` · ${t.noRefund}`}
-        </span>
+        <span className="text-sm text-muted">{when}</span>
       </div>
       {whose && <p className="text-sm text-muted">{whose}</p>}
       {s.paymentFailed && <p className="text-sm text-warn">{t.paymentFailed}</p>}
@@ -71,22 +65,6 @@ function Row({ s, title, upgrade }: { s: Subscription; title: string; upgrade: b
               {t.upgrade}
             </Link>
           )}
-          {s.refundableUntil > 0n &&
-            (asking ? (
-              <>
-                <span className="text-sm">{t.refundConfirm}</span>
-                <Button variant="secondary" disabled={refund.isPending} onClick={() => refund.mutate()}>
-                  {t.confirm}
-                </Button>
-                <Button variant="ghost" onClick={() => setAsking(false)}>
-                  {t.keep}
-                </Button>
-              </>
-            ) : (
-              <Button variant="ghost" onClick={() => setAsking(true)}>
-                {t.refund} · {t.refundUntil(date(s.refundableUntil))}
-              </Button>
-            ))}
         </div>
       )}
       {failure && <ErrorNote message={errorText(failure, locale, m.error)} />}
@@ -94,7 +72,7 @@ function Row({ s, title, upgrade }: { s: Subscription; title: string; upgrade: b
   );
 }
 
-/** Subscriptions lists the plans a person pays for or is covered by, with cancelling, refunds and the card portal. */
+/** Subscriptions lists the plans a person pays for or is covered by, with cancelling and the card portal. */
 export function Subscriptions() {
   const { m, locale, tx } = useI18n();
   const t = useBillingText();

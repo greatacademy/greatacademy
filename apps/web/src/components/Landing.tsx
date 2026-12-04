@@ -435,7 +435,7 @@ function ParentsSection({ subjects }: { subjects: readonly Subject[] }) {
   );
 }
 
-/** PricingPlans shows the plans' prices, monthly or yearly, with the refund that stands in for a trial. */
+/** PricingPlans shows the plans' prices, monthly or yearly, with the free part to try first and the refund policy. */
 export function PricingPlans({ seed }: { seed?: string }) {
   const t = useLandingText();
   const prices = usePrices(seed);

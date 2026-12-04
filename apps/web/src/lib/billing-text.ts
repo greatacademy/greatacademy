@@ -6,9 +6,8 @@ export const dollars = (cents: number) => `$${(cents / 100).toFixed(cents % 100 
 const en = {
   plansTitle: "Choose a plan",
   plansBody: "Prices are per learner.",
-  refundFirst: "Your first payment can be refunded in full within 30 days if it is monthly. It is the only refund an account gets.",
-  refundUsed: "Your account has paid before, so this payment cannot be refunded.",
-  yearNoRefund: "Yearly plans cannot be refunded. To try first, start monthly: your first month can be refunded within 30 days.",
+  plansFree:
+    "Every subject has a free part to try first: the diagnostic and 10 new topics, with their reviews and quizzes. A plan opens the rest. Payments are not refunded.",
   owned: "Already yours",
   alsoAll: (names: string[]) =>
     `You already have ${names.join(", ")}. Each plan is billed separately; you can stop renewing the other one in Settings.`,
@@ -18,7 +17,6 @@ const en = {
   upgradeThen: (price: string, period: string) => `Then ${price} ${period}, renewing until you cancel.`,
   upgradeEnds: (names: string[]) =>
     `Your plans for ${names.join(", ")} end when this payment arrives and are not charged again; nothing else is refunded for them.`,
-  upgradeEndsRefund: "Their first-month refund ends with them.",
   upgradeTooMuchMonth: "The unused time of your current plans is worth more than a month of all subjects. Choose yearly to upgrade.",
   upgradeTooMuchYear: "The unused time of your current plans is worth more than this plan. You can upgrade once less of it is left.",
   upgrade: "Upgrade to all subjects",
@@ -40,9 +38,7 @@ const en = {
   agreeRenewal: "I authorize Great Academy to renew this plan and charge my card until I cancel. I can cancel online at any time.",
   agreeNoRenewal: "I understand this payment buys one period and does not renew.",
   agreeRefund:
-    "I ask for the plan to start now, and I understand that I lose any legal right to withdraw once it starts. Only my first payment, if monthly, can be refunded, within 30 days.",
-  agreeNoRefund:
-    "I ask for the plan to start now, and I understand that I lose any legal right to withdraw once it starts. This payment cannot be refunded.",
+    "I ask for the plan to start now, and I understand that I lose any legal right to withdraw once it starts. Payments are not refunded, except where the law requires.",
   terms: "Terms of Service",
   refundPolicy: "Refund Policy",
   toPayment: "Continue to payment",
@@ -68,12 +64,6 @@ const en = {
   coveredBy: "Paid by your guardian",
   cancel: "Cancel renewal",
   resume: "Renew again",
-  refund: "Refund",
-  noRefund: "Not refundable",
-  refundUntil: (date: string) => `Refundable until ${date}`,
-  refundConfirm: "Refund in full and end this plan now? Each account gets one refund.",
-  confirm: "Yes, refund",
-  keep: "Keep it",
   portal: "Cards and receipts",
   paymentFailed: "The renewal payment failed. Update your card under Cards and receipts; it will be tried again in the next few days.",
   grant: "Granted",
@@ -81,19 +71,25 @@ const en = {
   appleManage: "Bought in the iPhone app: change or turn it off, and ask for refunds, through your Apple account.",
   // Guardians
   buyForChild: "Buy a plan for your child",
-  buyForChildBody: "Each child needs a plan before you add them. A payment by card also verifies you as a guardian.",
+  buyForChildBody:
+    "A child added without a plan starts on the free part of each subject. A plan bought here goes to the next child you add, and a payment by card also verifies you as a guardian.",
   orForm: "Or verify with a signed form instead:",
   buyFor: (name: string) => `Buy a plan for ${name}`,
   // Native apps and study
   noPlan: "No plan of this account covers this subject.",
+  // The free part of a subject (docs/billing.md §1)
+  freeTitle: "Free part",
+  freeLeft: (left: number, all: number) =>
+    `${left} of ${all} free new topics left. Their reviews and quizzes stay free; writing, speaking and conversations need a plan.`,
+  freeDone: "The free new topics of this subject are learned. Reviews and quizzes go on; new topics need a plan.",
+  freeAsk: "Ask your parent or guardian for a plan.",
+  freeLearner: (left: number, all: number) => `On the free part: ${left} of ${all} new topics left.`,
 };
 
 const zh: typeof en = {
   plansTitle: "选择方案",
   plansBody: "价格按每位学习者计算。",
-  refundFirst: "你的第一笔付款如果是月付，30 天内可以全额退款。每个账号只有这一次退款机会。",
-  refundUsed: "你的账号以前付过款，所以这笔付款不能退款。",
-  yearNoRefund: "年付方案不能退款。想先试试，可以先按月付：第一个月 30 天内可以退款。",
+  plansFree: "每个学科都有免费部分可以先试：入学诊断和 10 个新主题，以及它们的复习和小测。方案开放其余内容。付款不予退款。",
   owned: "已拥有",
   alsoAll: (names) => `你已有${names.join("、")}方案。每个方案单独计费；可以在“设置”中停止原方案的续费。`,
   upgradeFrom: (names) => `从${names.join("、")}升级`,
@@ -101,7 +97,6 @@ const zh: typeof en = {
   upgradeToday: "今天支付",
   upgradeThen: (price, period) => `之后每期 ${price} ${period}，自动续费，直到你取消。`,
   upgradeEnds: (names) => `付款到账后，你的${names.join("、")}方案随即结束，不会再扣款；除抵扣外不另行退款。`,
-  upgradeEndsRefund: "它们的首月退款机会也随之结束。",
   upgradeTooMuchMonth: "现有方案的剩余时间价值高于一个月的全部学科。请选择按年升级。",
   upgradeTooMuchYear: "现有方案的剩余时间价值高于这个方案。等剩余时间少一些后再升级。",
   upgrade: "升级到全部学科",
@@ -122,8 +117,7 @@ const zh: typeof en = {
   agreeTerms: "我已成年，并同意服务条款。",
   agreeRenewal: "我授权 Great Academy 在我取消之前续订方案并从我的银行卡扣款，我随时可以在线取消。",
   agreeNoRenewal: "我知道这次付款只购买一期，不会续费。",
-  agreeRefund: "我要求方案立即开始，并知道开始后即放弃法律规定的撤回权（如适用）。只有我的第一笔付款且为月付时，可以在 30 天内退款。",
-  agreeNoRefund: "我要求方案立即开始，并知道开始后即放弃法律规定的撤回权（如适用）。这笔付款不能退款。",
+  agreeRefund: "我要求方案立即开始，并知道开始后即放弃法律规定的撤回权（如适用）。付款不予退款，法律另有规定的除外。",
   terms: "服务条款",
   refundPolicy: "退款政策",
   toPayment: "前往付款",
@@ -147,22 +141,22 @@ const zh: typeof en = {
   coveredBy: "由你的监护人付费",
   cancel: "取消续费",
   resume: "恢复续费",
-  refund: "退款",
-  noRefund: "不可退款",
-  refundUntil: (date) => `${date} 前可退款`,
-  refundConfirm: "全额退款并立即结束这个方案？每个账号只能退款一次。",
-  confirm: "确认退款",
-  keep: "保留",
   portal: "银行卡和收据",
   paymentFailed: "续费扣款失败。请在“银行卡和收据”中更新银行卡，接下来几天会再次尝试扣款。",
   grant: "赠送",
   appStore: "App Store",
   appleManage: "在 iPhone 应用中购买：更改、关闭和申请退款请通过你的 Apple 账号。",
   buyForChild: "为孩子购买方案",
-  buyForChildBody: "添加每个孩子之前都需要先为其购买方案。用银行卡付款同时会验证你的监护人身份。",
+  buyForChildBody:
+    "不买方案也可以添加孩子，孩子从每个学科的免费部分开始。在这里购买的方案会分配给你添加的下一个孩子，用银行卡付款同时会验证你的监护人身份。",
   orForm: "也可以改用签字表格验证：",
   buyFor: (name) => `为 ${name} 购买方案`,
   noPlan: "这个账号的方案不包含这个学科。",
+  freeTitle: "免费部分",
+  freeLeft: (left, all) => `免费新主题还剩 ${left} 个（共 ${all} 个）。它们的复习和小测一直免费；写作、口语和对话需要方案。`,
+  freeDone: "这门学科的免费新主题已经学完。复习和小测照常进行；学习新主题需要方案。",
+  freeAsk: "请让家长或监护人购买方案。",
+  freeLearner: (left, all) => `正在使用免费部分：新主题还剩 ${left} 个（共 ${all} 个）。`,
 };
 
 /** BillingText is the wording of plans and payments. */

@@ -12,13 +12,13 @@ import { type AgeAnswer, CountrySelect, MonthField } from "./AgeQuestion.tsx";
 import { field, NewPassword } from "./AuthForm.tsx";
 import { Button, buttonClass, Card, ErrorNote } from "./ui.tsx";
 
-/** BuyForChild sends a guardian to buy the plan a new child needs; a card payment verifies them too. */
+/** BuyForChild offers a guardian a plan for the next child they add, which a child can do without; a card payment verifies them too. */
 function BuyForChild({ alternative }: { alternative?: boolean }) {
   const t = useBillingText();
   return (
     <div className="space-y-3">
       <p className="text-sm text-muted">{t.buyForChildBody}</p>
-      <Link to="/plans" search={{ child: true }} className={buttonClass()}>
+      <Link to="/plans" search={{ child: true }} className={buttonClass("secondary")}>
         {t.buyForChild}
       </Link>
       {alternative && <p className="pt-2 text-sm text-muted">{t.orForm}</p>}
@@ -28,8 +28,9 @@ function BuyForChild({ alternative }: { alternative?: boolean }) {
 
 /**
  * GuardianTools lets an adult verify as a guardian, then add a child's
- * account. With billing on, each child needs a plan bought first, and a
- * card payment verifies the guardian (docs/billing.md §2, §7).
+ * account. With billing on, a plan bought ahead goes to the next child added,
+ * who otherwise starts on the free part, and a card payment verifies the
+ * guardian (docs/billing.md §2, §7).
  */
 export function GuardianTools() {
   const { m, locale } = useI18n();
@@ -116,21 +117,13 @@ export function GuardianTools() {
       </Card>
     );
 
-  if (billingOn && !waiting && !added)
-    return (
-      <Card className="space-y-3 p-5">
-        <h2 className="font-semibold">{t.addChildTitle}</h2>
-        <p className="text-sm text-good">{t.verifyApproved}</p>
-        <BuyForChild />
-      </Card>
-    );
-
   return (
     <Card className="p-5">
       <form onSubmit={submitChild} className="space-y-3">
         <h2 className="font-semibold">{t.addChildTitle}</h2>
         <p className="text-sm text-good">{t.verifyApproved}</p>
         <p className="text-sm text-muted">{t.addChildBody}</p>
+        {billingOn && !waiting && <BuyForChild />}
         <label className="block space-y-1.5 text-sm font-medium">
           <span>{t.childName}</span>
           <input name="name" required maxLength={100} autoComplete="off" className={field} />

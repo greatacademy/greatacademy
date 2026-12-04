@@ -142,13 +142,11 @@ function AccessGate() {
     select: (s) => s.matches.some((r) => ["/", "/$subject", "/session/$sessionId", "/league"].includes(r.routeId)),
   });
   const status = access?.status;
-  // With billing on, a learner with no plan at all is sent to choose one (docs/billing.md §6).
-  const unpaid = access?.billing === true && access.covered.length === 0;
+  // A learner without a plan studies the free part of each subject, so only the age and consent rules send one away.
   useEffect(() => {
     if (!study || status === undefined) return;
     if (status !== AccessStatus.OK) void navigate({ to: status === AccessStatus.NEEDS_AGE ? "/age" : "/access", replace: true });
-    else if (unpaid) void navigate({ to: "/plans", replace: true });
-  }, [study, status, unpaid, navigate]);
+  }, [study, status, navigate]);
   return null;
 }
 

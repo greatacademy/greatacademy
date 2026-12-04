@@ -10,6 +10,7 @@ import { useI18n } from "../lib/i18n.tsx";
 import { account, catalog, learning, timeZone } from "../lib/rpc.ts";
 import { ConversationsCard } from "./Conversations.tsx";
 import { CourseBar } from "./CourseBar.tsx";
+import { FreePart } from "./FreePart.tsx";
 import { LoadError } from "./LoadError.tsx";
 import { Markdown } from "./Markdown.tsx";
 import { CourseDone, PlacementReport, Promoted, StartEarlier, usePromotion } from "./PlacementReport.tsx";
@@ -354,6 +355,7 @@ export function LearnDashboard({
           <PlacementReport d={d} learnerId={learnerId || undefined} />
           <StartEarlier d={d} learnerId={learnerId || undefined} />
           <CourseDone d={d} />
+          <FreePart d={d} learnerId={learnerId || undefined} />
           <section className="space-y-3">
             <div className="flex flex-wrap items-baseline justify-between gap-x-4">
               <h2 className="text-lg font-semibold">{m.learningPath}</h2>
@@ -410,7 +412,8 @@ export function LearnDashboard({
           </section>
           {/* A learner's essays and conversations open their answers, which stay theirs. */}
           {!guarded && <EssaysCard essays={d.essays} />}
-          {!guarded && <ConversationsCard courseId={courseId} subjectId={subjectId} />}
+          {/* Conversations need a plan; the free part leaves them out. */}
+          {!guarded && !d.free && <ConversationsCard courseId={courseId} subjectId={subjectId} />}
         </div>
 
         <aside className="grid items-start gap-4 sm:grid-cols-2 lg:grid-cols-1">

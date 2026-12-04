@@ -186,7 +186,7 @@ const en = {
     "A guardian's view, goals and warning signs",
   ],
   refund:
-    "An account's first payment, if it is monthly, can be refunded in full within 30 days, from Settings. Yearly plans are not refunded: to try first, start monthly.",
+    "Every account starts free, with no card: in each subject, the diagnostic and 10 new topics, with their reviews and quizzes. Since you can try first, payments are not refunded, except where the law requires.",
   refundLink: "Refund policy",
   faqTitle: "Questions",
   faq: [
@@ -212,7 +212,7 @@ const en = {
     },
     {
       q: "What does it cost, and can I get a refund?",
-      a: "Plans are per learner, for one subject or for all of them, paid monthly or yearly; the Pricing page has the details. An account's first payment, if it is monthly, can be refunded in full within 30 days; yearly plans are not refunded.",
+      a: "Plans are per learner, for one subject or for all of them, paid monthly or yearly; the Pricing page has the details. Every subject has a free part to try first, so payments are not refunded, except where the law requires.",
     },
     {
       q: "Can we use it for homeschooling?",
@@ -478,7 +478,8 @@ const zh: LandingText = {
   allSubjects: "全部学科",
   allSubjectsBody: "所有学科，包括以后新增的学科。适合学习不止一个学科。",
   included: ["方案所含学科的全部课程，从小学一年级到大学", "诊断、课程、复习和测验", "家长视图、目标和预警"],
-  refund: "账户的首次付款如为月付，30 天内可以在“设置”中申请全额退款。按年付费不退款：想先试试，请从按月开始。",
+  refund:
+    "每个账号注册后就是免费的，不需要银行卡：每个学科的入学诊断和 10 个新主题，以及它们的复习和小测。因为可以先试再买，付款不予退款，法律另有规定的除外。",
   refundLink: "退款政策",
   faqTitle: "常见问题",
   faq: [
@@ -504,7 +505,7 @@ const zh: LandingText = {
     },
     {
       q: "价格是多少？可以退款吗？",
-      a: "方案按每位学习者计算，可以选一个学科或全部学科，按月或按年付费，详见“价格”页面。账户的首次付款如为月付，30 天内可以全额退款；按年付费不退款。",
+      a: "方案按每位学习者计算，可以选一个学科或全部学科，按月或按年付费，详见“价格”页面。每个学科都有免费部分可以先试，所以付款不予退款，法律另有规定的除外。",
     },
     {
       q: "可以用来在家上学吗？",

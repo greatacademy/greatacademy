@@ -19,8 +19,8 @@ export const LEGAL_PAGES = ["terms", "refunds", "privacy", "children", "retentio
 export type LegalPageName = (typeof LEGAL_PAGES)[number];
 
 // The pages read as finished text; what is still to be settled with counsel is kept in docs/minors-data.md (Legal review) and docs/roadmap.md §2, not here.
-const versionEn = "Version of November 2026. We will tell you before a change that affects you takes effect.";
-const versionZh = "2026 年 11 月版。影响到你的修改生效之前，我们会先通知你。";
+const versionEn = "Version of December 2026. We will tell you before a change that affects you takes effect.";
+const versionZh = "2026 年 12 月版。影响到你的修改生效之前，我们会先通知你。";
 
 /** OPERATOR_EN is the operator; its legal name and postal address are added here once the legal entity exists. */
 const OPERATOR_EN = "the Great Academy team";
@@ -31,24 +31,24 @@ const PRIVACY = "privacy@greatacademy.dev";
 
 /** REFUNDS_EN are the refund rules, the same in the Terms and on the refund policy page. */
 const REFUNDS_EN: readonly string[] = [
-  "Each account gets one refund: the first payment it ever makes, if that payment buys a month, can be refunded in full from Settings within 30 days of that payment. The plan then ends at once.",
-  "Except as below or where the law of your country requires otherwise, yearly payments, renewals and every later payment are not refunded, in full or in part, except as credit toward an upgrade.",
+  "Every subject can be tried free before paying: its diagnostic and its first new topics, with their reviews and quizzes. So, except as below or where the law of your country requires otherwise, payments are not refunded, in full or in part, except as credit toward an upgrade.",
+  `An account's first payment, if made before 3 December 2026 and for a month, keeps the refund the earlier terms gave it: it can be refunded in full within 30 days of that payment. Write to ${SUPPORT}.`,
   "A plan starts as soon as it is paid, at your request. Where the law lets you give up a period to withdraw from a digital service that starts at once, you agree when you pay that the plan starts at once and that the period ends then. Nothing here limits a right the law does not allow you to give up.",
   `Brazil: under Article 49 of the Consumer Protection Code, you may cancel any purchase made online within 7 days of buying it, without a reason, and get all of it back. Write to ${SUPPORT}. Nothing above about giving up a withdrawal period applies in Brazil.`,
   "Australia: our services come with guarantees that cannot be excluded under the Australian Consumer Law. For a major failure you may cancel and get a refund for the unused part, or compensation for the drop in value.",
   "South Korea: where Article 17 of the Act on Consumer Protection in Electronic Commerce gives you 7 days to withdraw and none of its exceptions applies, you may withdraw and get a refund as that act provides.",
-  "Taiwan: the service is digital content not supplied on a physical medium, which starts at once with your agreement when you pay, so the 7-day period of Article 19 of the Consumer Protection Act does not apply to it. The one refund above still does.",
+  "Taiwan: the service is digital content not supplied on a physical medium, which starts at once with your agreement when you pay, so the 7-day period of Article 19 of the Consumer Protection Act does not apply to it.",
 ];
 
 /** REFUNDS_ZH are the refund rules in Chinese, the same in the Terms and on the refund policy page. */
 const REFUNDS_ZH: readonly string[] = [
-  "每个账号有一次退款机会：账号的第一笔付款如果购买的是一个月，可以在付款后 30 天内从“设置”中申请全额退款，方案随即结束。",
-  "除下文所述或你所在国家法律另有规定外，年付、续费以及之后的任何付款都不退款，也不按比例退款；升级时的抵扣除外。",
+  "每个学科都可以在付款前免费试用：它的入学诊断和最初的若干新主题，以及它们的复习和小测。因此，除下文所述或你所在国家法律另有规定外，付款一律不退款，也不按比例退款；升级时的抵扣除外。",
+  `账号的第一笔付款如果在 2026 年 12 月 3 日之前、购买的是一个月，仍享有旧条款给予的退款：可以在付款后 30 天内全额退款，请写信至 ${SUPPORT}。`,
   "方案应你的要求在付款后立即开始。若法律允许你放弃对立即开始的数字服务的撤回期限，你在付款时同意方案立即开始，该期限随之结束。本条不限制任何依法不得放弃的权利。",
   `巴西：依据《消费者保护法典》第 49 条，你可以在任何一次在线购买后 7 天内无理由取消并获得全额退款，请写信至 ${SUPPORT}。上述放弃撤回期限的约定不适用于巴西。`,
   "澳大利亚：我们的服务附带《澳大利亚消费者法》规定的、不可排除的保障。服务出现重大故障时，你可以取消并就未使用的部分获得退款，或就价值减损获得补偿。",
   "韩国：如《电子商务消费者保护法》第 17 条给予你 7 天撤回期，且不属于其例外情形，你可以依该法撤回并获得退款。",
-  "台湾：本服务属非以有形媒介提供的数字内容，经你在付款时同意后立即开始提供，因此不适用《消费者保护法》第 19 条的 7 天期限。上述一次退款仍然适用。",
+  "台湾：本服务属非以有形媒介提供的数字内容，经你在付款时同意后立即开始提供，因此不适用《消费者保护法》第 19 条的 7 天期限。",
 ];
 
 const en: Record<LegalPageName, LegalPage> = {
@@ -72,6 +72,7 @@ const en: Record<LegalPageName, LegalPage> = {
       {
         heading: "Plans and renewal",
         items: [
+          "Without a plan, every account may use the free part of each subject: its diagnostic and its first 10 new topics, with their reviews and quizzes, for as long as it likes. Writing judged by a model, speaking and conversations are not part of it.",
           "A plan covers one subject, or every subject including new ones, for a month or a year.",
           "Prices on the web are stated and charged in US dollars. Any tax is shown at checkout, and your card's issuer may charge for converting the currency.",
           "A plan paid by card renews at the end of each period and the card is charged, until you cancel.",
@@ -95,7 +96,7 @@ const en: Record<LegalPageName, LegalPage> = {
       {
         heading: "Plans bought in the App Store",
         paragraphs: [
-          "A plan bought in the iPhone app is an App Store subscription, sold and charged by Apple at the App Store's price. It renews until you turn it off in your Apple account's subscriptions, and Apple's terms govern its billing, cancelling and refunds; the one refund below does not apply to it.",
+          "A plan bought in the iPhone app is an App Store subscription, sold and charged by Apple at the App Store's price. It renews until you turn it off in your Apple account's subscriptions, and Apple's terms govern its billing, cancelling and refunds; the refund rules below do not apply to it.",
           "An Apple account holds one such subscription, for the learner chosen when it is bought. Buying all subjects in the app for a learner whose single-subject plans you pay for here ends those plans and refunds their unused value, worked out as for an upgrade, to the card or wallet that paid.",
         ],
       },
@@ -106,7 +107,7 @@ const en: Record<LegalPageName, LegalPage> = {
       {
         heading: "Deleting your account",
         paragraphs: [
-          "Deleting your account ends the card plans you pay for at once, without a refund beyond the one above. Apple keeps charging for a plan bought in the App Store until you turn it off there.",
+          "Deleting your account ends the card plans you pay for at once, without a refund beyond those above. Apple keeps charging for a plan bought in the App Store until you turn it off there.",
         ],
       },
       {
@@ -131,16 +132,15 @@ const en: Record<LegalPageName, LegalPage> = {
     intro: versionEn,
     sections: [
       {
-        heading: "What can be refunded",
+        heading: "What is refunded",
         items: REFUNDS_EN,
       },
       {
-        heading: "How to ask for the refund",
+        heading: "How to ask for a refund",
         items: [
-          "Sign in as the adult who paid, open Settings, and ask for the refund on the plan. No reason is needed.",
-          "The full amount goes back to the card or wallet that paid. How long it takes to arrive depends on your bank or wallet.",
-          "The plan ends as soon as the refund is made, and the learner it covered can no longer study the subjects it covered.",
-          `If you cannot ask from Settings, or want to use a right the law of your country gives you, write to ${SUPPORT}.`,
+          `Write to ${SUPPORT} from the email of the adult who paid, naming the plan and the rule above, or the right the law of your country gives you.`,
+          "The amount goes back to the card or wallet that paid. How long it takes to arrive depends on your bank or wallet.",
+          "A plan refunded in full ends at once, and the learner it covered goes back to the free part of its subjects.",
         ],
       },
       {
@@ -152,7 +152,7 @@ const en: Record<LegalPageName, LegalPage> = {
       {
         heading: "Plans bought in the App Store",
         paragraphs: [
-          "A plan bought in the iPhone app is sold by Apple. Ask Apple for its refund, at reportaproblem.apple.com or in your Apple account; the one refund above does not apply to it.",
+          "A plan bought in the iPhone app is sold by Apple. Ask Apple for its refund, at reportaproblem.apple.com or in your Apple account; the rules above do not apply to it.",
         ],
       },
       {
@@ -411,6 +411,7 @@ const zh: Record<LegalPageName, LegalPage> = {
       {
         heading: "方案与续费",
         items: [
+          "没有方案时，每个账号都可以使用每个学科的免费部分：它的入学诊断和最初 10 个新主题，以及它们的复习和小测，没有期限。由模型批改的写作、口语和对话不在其中。",
           "一个方案覆盖一个学科，或覆盖包括以后新增在内的所有学科，期限为一个月或一年。",
           "网页上的价格以美元标示和结算。税费（如有）在结账时显示，你的发卡行可能收取货币转换费。",
           "用银行卡支付的方案在每期结束时自动续费并从银行卡扣款，直到你取消。",
@@ -432,7 +433,7 @@ const zh: Record<LegalPageName, LegalPage> = {
       {
         heading: "在 App Store 购买的方案",
         paragraphs: [
-          "在 iPhone 应用中购买的方案是 App Store 订阅，由 Apple 按 App Store 的价格出售并扣款。它会续订，直到你在 Apple 账号的订阅中关闭；其扣款、取消和退款适用 Apple 的条款，下面的一次退款不适用于它。",
+          "在 iPhone 应用中购买的方案是 App Store 订阅，由 Apple 按 App Store 的价格出售并扣款。它会续订，直到你在 Apple 账号的订阅中关闭；其扣款、取消和退款适用 Apple 的条款，下面的退款规则不适用于它。",
           "一个 Apple 账号只持有一份这样的订阅，归属于购买时选择的学习者。在应用中为已有你在这里付费的单学科方案的学习者购买全部学科，会结束这些方案，并把按升级方式计算的剩余价值退回付款的银行卡或钱包。",
         ],
       },
@@ -443,7 +444,7 @@ const zh: Record<LegalPageName, LegalPage> = {
       {
         heading: "删除账号",
         paragraphs: [
-          "删除账号会立即结束你付费的银行卡方案；除上述退款外不另行退款。在 App Store 购买的方案，Apple 会继续扣款，直到你在那里关闭。",
+          "删除账号会立即结束你付费的银行卡方案；除上述情形外不另行退款。在 App Store 购买的方案，Apple 会继续扣款，直到你在那里关闭。",
         ],
       },
       {
@@ -468,16 +469,15 @@ const zh: Record<LegalPageName, LegalPage> = {
     intro: versionZh,
     sections: [
       {
-        heading: "可以退款的情形",
+        heading: "退款规则",
         items: REFUNDS_ZH,
       },
       {
         heading: "如何申请退款",
         items: [
-          "用付款的成年人账号登录，打开“设置”，在方案上申请退款，不需要说明理由。",
-          "全部金额退回付款的银行卡或钱包，到账时间取决于你的银行或钱包。",
-          "退款完成后方案立即结束，它覆盖的学习者不能再学习相应学科。",
-          `如果无法在“设置”中申请，或想行使你所在国家法律给予的权利，请写信至 ${SUPPORT}。`,
+          `用付款的成年人的邮箱写信至 ${SUPPORT}，说明是哪个方案，以及依据上面哪条规则或你所在国家法律给予的哪项权利。`,
+          "款项退回付款的银行卡或钱包，到账时间取决于你的银行或钱包。",
+          "全额退款的方案立即结束，它覆盖的学习者回到相应学科的免费部分。",
         ],
       },
       {
@@ -487,7 +487,7 @@ const zh: Record<LegalPageName, LegalPage> = {
       {
         heading: "在 App Store 购买的方案",
         paragraphs: [
-          "在 iPhone 应用中购买的方案由 Apple 出售，请向 Apple 申请退款（reportaproblem.apple.com 或你的 Apple 账号）；上面的一次退款不适用于它。",
+          "在 iPhone 应用中购买的方案由 Apple 出售，请向 Apple 申请退款（reportaproblem.apple.com 或你的 Apple 账号）；上面的规则不适用于它。",
         ],
       },
       {
