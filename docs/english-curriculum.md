@@ -10,7 +10,7 @@ This document specifies the design of the English subject: its knowledge graph, 
 
 1. **One subject, one graph.** Native and foreign-language learners share one knowledge graph. They differ by course: each course is a view over the graph with its own foundations and mastery floor ([Content §6](content.md#6-courses)).
 2. **Courses follow levels, not skills.** A course is a level, such as A1 or grades 3 to 5, and teaches every skill of that level at once, as a mathematics course teaches algebra and geometry in the same weeks. Its units are themes; its order comes from the graph (§6).
-3. **Both audiences, foreign-language learners first.** The design covers both audiences in full. Foreign-language courses come first in the order of work, because many first learners speak Chinese; native language arts sets the top of the curriculum, and the foreign-language courses merge into the native courses at C1.
+3. **Both audiences, foreign-language learners first.** The design covers both audiences in full. Foreign-language courses come first in the order of work, because many first learners speak Chinese; native language arts sets the top of the curriculum, and from C1 the foreign-language courses share the native courses' topics of academic reading, writing and style, beside words of their own (§6.7).
 4. **Decompose before assessing.** A large skill such as writing an essay becomes hard to judge only when it is assessed whole. Most practice happens on small skills that can be judged reliably.
 5. **Deterministic judgment wherever possible.** Rules judge what rules can judge. AI judges only what they cannot, and only after calibration (§8.3).
 6. **Volume is part of the curriculum.** Language ability and reading comprehension also depend on large amounts of reading, listening and knowledge. Mastery of topics does not replace them (§5).
@@ -60,6 +60,7 @@ One topic per word would multiply the graph by tens of thousands. Instead:
 - A review samples words from its batch, so the engine does not change.
 - Instruction concentrates on words useful across subjects, the second of the three tiers of Beck, McKeown and Kucan. Domain terms are taught inside the knowledge units that need them.
 - Each word is also kept one by one, with a memory of its own, in [By Heart](by-heart.md), built but for its resources and its fitting to real answers. The batch stays the unit that is taught.
+- Up to B2 the words are the Ministry's lists (§16.5). Above B2, where no standard of either audience lists words, the words of C1, C2 and the exam courses are chosen from open word lists, each recorded with its license (§6.7).
 
 ## 5. Reading Volume and Knowledge
 
@@ -76,7 +77,7 @@ Comprehension checks draw on many passages, because a passage read before no lon
 
 ## 6. Courses
 
-A course is a level. Each one teaches vocabulary, grammar, listening, speaking, reading and writing together, because a learner uses them together: a word heard in a story is read, said and written in the same week. Courses split by skill would have a learner finish grammar before reading, which is not how anyone learns a language. Mathematics works the same way: a grade's course teaches number, algebra and geometry side by side.
+A course is a level, or a view of levels set out for one kind of learner (§6.7). Each one teaches vocabulary, grammar, listening, speaking, reading and writing together, because a learner uses them together: a word heard in a story is read, said and written in the same week. Courses split by skill would have a learner finish grammar before reading, which is not how anyone learns a language. Mathematics works the same way: a grade's course teaches number, algebra and geometry side by side.
 
 ### 6.1 Units Are Themes
 
@@ -105,10 +106,11 @@ Levels follow the CEFR, whose levels are widely used by tests and textbooks. Wha
 | A2 | The past and the future, comparisons, short stories and letters, describing and explaining | Level 3, grades 7 to 9: about 1,600 words |
 | B1 | Authentic texts, complex sentences, paragraphs, opinions, longer conversations | Senior required course: 2,000 to 2,100 words |
 | B2 | Argument and discussion, essays, fluent reading of general texts | Senior selective required course, the level of the Gaokao: 3,000 to 3,200 words |
-| C1 to C2 | **Merge with the native secondary and college courses** | Senior electives for raising the level: 4,000 to 4,200 words |
-| Exam courses | IELTS, TOEFL, Cambridge, Gaokao: practice-only courses over topics already in the graph; each outline gives the test's official alignment with the CEFR (IELTS 5.5 to 6.5 and TOEFL 4 to 4.5 are B2) | Gaokao practises the senior selective required course |
+| C1 | Academic reading and writing, argument and synthesis, formal grammar, about 2,000 words beyond B2; shares the topics of grades 9 to 12 that teach these (§6.7) | Senior electives for raising the level, 4,000 to 4,200 words, and beyond: the level of IELTS 7 to 8 and CET-6 |
+| C2 | Nuance, register and style, critical reading of long texts, about 1,500 words beyond C1; shares the topics of college writing | No stage of school; the CEFR's descriptors of C2 |
+| Exam courses | Two steps for each test, fundamentals and practice in its formats, and a course for a higher band where the test has one (§6.7); each outline gives the test's official alignment with the CEFR (IELTS 5.5 to 6.5 and TOEFL 4 to 4.5 are B2) | Zhongkao completes level 3, Gaokao the senior selective required course |
 
-The third column places the Ministry's stages on our levels; it is not an official equivalence between the two scales.
+The third column places the Ministry's stages on our levels; it is not an official equivalence between the two scales. Each level's title names the stage it completes, such as A2 for junior secondary school, so that a learner and a parent find the course for their year; a level is not split into school years, since the standards set their requirements by stage, not by year.
 
 Practice in these courses follows Nation's four strands, in roughly equal time: meaning-focused input, meaning-focused output, language-focused learning and fluency development. Without this balance a course turns into grammar and word lists (§6.4).
 
@@ -126,7 +128,7 @@ Native courses follow CCSS ELA grade by grade: each teaches the standards of its
 
 Native courses are built the same way: a grade's units are knowledge units and genres, and each unit reads, discusses and writes about its theme. The focus column says what weighs most in those grades, not what they teach alone.
 
-From grade 3 there is one course per grade, as in mathematics, because a year of school needs a year of work: a grade has about ten themed units, 100 to 130 topics with 1,500 to 2,000 XP of lessons, and eight to ten reading units, close to a mathematics course of grades 4 to 8. A grade teaches the academic and domain words its reading needs, as CCSS asks (L.4 to L.6), and its grammar, reading skills and writing, so the strands share it roughly as vocabulary 40%, grammar and mechanics 20%, reading 20%, writing checked by rules 12% and writing judged by a model 8%. Everyday words for learners of English as a foreign language belong to the levels, not to the grades. The topics shared by a band of grades (3 to 5, 6 to 8 and 9 to 12) sit in the grade that teaches them. The levels C1 and C2 stay merged with grades 9 to 12 and college (§6.2): their academic words, collocations and style go into those courses.
+From grade 3 there is one course per grade, as in mathematics, because a year of school needs a year of work: a grade has about ten themed units, 100 to 130 topics with 1,500 to 2,000 XP of lessons, and eight to ten reading units, close to a mathematics course of grades 4 to 8. A grade teaches the academic and domain words its reading needs, as CCSS asks (L.4 to L.6), and its grammar, reading skills and writing, so the strands share it roughly as vocabulary 40%, grammar and mechanics 20%, reading 20%, writing checked by rules 12% and writing judged by a model 8%. Everyday words for learners of English as a foreign language belong to the levels, not to the grades. The topics shared by a band of grades (3 to 5, 6 to 8 and 9 to 12) sit in the grade that teaches them. The levels C1 and C2 show the topics of academic reading, writing and style of grades 9 to 12 and college, written once in those courses, and add words of their own (§6.7).
 
 Kindergarten and grades 1 and 2 have a course each too, smaller because a young child learns in short sessions with an adult nearby: six themed units of phonics, sentence building, short stories and texts of facts, each closed by listening to its passages and reading their sentences aloud, from recordings made ahead of time. They have no conversation; their writing is the short opinions, explanations and accounts of events that CCSS asks for (W.1 to W.3), a sentence or a few, judged by a model, which a kindergartner may dictate. The course `english-phonics` still teaches the sound and print strand on its own. The native courses follow one another from kindergarten and phonics through grades 1 to 12; college writing builds on grade 12 and on English B2, because many of its students learned English as a foreign language and B2 is the usual bar for entering an English-speaking university.
 
@@ -146,6 +148,72 @@ A unit's last task is a conversation with the AI tutor that needs the unit's wor
 | Main gaps | Print, academic language, writing | Listening, speaking, feel for grammar, vocabulary size |
 | Grammar | Makes what they already use explicit, to improve writing | Built from nothing, with much input |
 | Topics of their own | Moving between dialect and standard written English | Articles, tense, plurals and sounds such as th and r/l, for speakers of Chinese |
+
+### 6.7 The Course Graph
+
+The courses are set out as mathematics sets out its own ([Math Curriculum §2](math-curriculum.md#2-course-map-and-prerequisites)): one graph, and courses as views over it, each for a kind of learner and what that learner expects to reach. Five ideas carry over:
+
+- **One graph, many views.** A topic is written once and shown by every course that needs it; a course holds topics of its own only where the graph lacks them. Mathematics shows 3,535 topics in 9,270 places across its courses.
+- **Routes by learner.** The same content is offered at a different start or pace to different learners, as Prealgebra beside grades 6 to 8, or Mathematical Foundations for adults, which has no topic of its own.
+- **Exams in steps.** A test is prepared in a course of fundamentals, which gathers everything the test touches up to its target and lets the diagnostic place the learner, then a course in the test's formats; a higher band has a course of its own.
+- **Several ways in.** A course lists the courses it builds on side by side (`buildsOn`), so learners from different routes reach it.
+- **Courses named for the learner.** A level names the stage of school it completes, and an exam course the band it aims at.
+
+```text
+Foreign language   Pre-A1 ─► A1 ─► A2 ─► B1 ─► B2 ─► C1 ─► C2
+                   grades 3–4  5–6  7–9  senior senior  senior   college
+                                         required selective electives
+Adults             Adult Foundations ─► B1 ─► B2 ─► C1 ─► C2
+Native             Kindergarten, Phonics ─► Grades 1 … 12 ─► College Writing
+                                       grades 9–12 and college share topics with C1 and C2
+Exams in China     Zhongkao (A2) · Gaokao (B1–B2) · CET-4 (B2) · CET-6 (C1)
+International      IELTS Fundamentals ─► IELTS Academic ─► IELTS Advanced (C1)
+                   TOEFL Fundamentals ─► TOEFL iBT
+                   Cambridge Key (A2) · Preliminary (B1) · First (B2) · Advanced (C1)
+```
+
+| Shelf | Course | Builds on | What it holds |
+| :--- | :--- | :--- | :--- |
+| English as a Foreign Language | `english-pre-a1` to `english-b2` | The level below | As in §6.2; each title names the stage of school it completes |
+| | `english-c1` | `english-b2` | Its own word batches, about 2,000 words; the formal grammar no level teaches (inversion, cleft sentences, mixed conditionals, the subjunctive, hedging, nominalization); the topics of argument, synthesis, rhetoric and research of grades 9 to 12; reading units of those grades at its level |
+| | `english-c2` | `english-c1` | Its own word batches, about 1,500 words; the topics of style, register and critical reading of college writing |
+| English for Adults | `english-adult-foundations` | — | Pre-A1, but for classroom language, with A1 and A2 in one course, for an adult who starts from nothing or comes back to English; no topic of its own |
+| English | `english-kindergarten` to `english-college-writing` | The grade below; college writing also C1 | As in §6.3 |
+| Exams in China | `english-zhongkao` | `english-a2` | Practice in the formats of the senior high school entrance exam over A2 |
+| | `english-gaokao` | `english-b1` | As now |
+| | `english-cet-4` | `english-b2`, `english-gaokao` | Practice in the formats of the College English Test band 4, with its words beyond B2 |
+| | `english-cet-6` | `english-c1`, `english-cet-4` | The same for band 6 |
+| International Exams | `english-ielts-fundamentals` | `english-b1`, `english-gaokao` | A2 to B2 and the words the test's subjects use beyond them, for bands 5.5 to 6.5 |
+| | `english-ielts` | `english-ielts-fundamentals`, `english-b2` | As now: practice in the formats of IELTS Academic |
+| | `english-ielts-advanced` | `english-c1`, `english-ielts` | Bands 7 to 8: the test's formats at the length and in the language C1 asks |
+| | `english-toefl-fundamentals` | `english-b1`, `english-gaokao` | As IELTS Fundamentals, with the academic words of TOEFL's lectures and passages |
+| | `english-toefl` | `english-toefl-fundamentals`, `english-b2` | As now |
+| | `english-cambridge-key`, `english-cambridge-preliminary`, `english-cambridge-first`, `english-cambridge-advanced` | A2, B1, B2, C1 | Practice in the formats of each Cambridge English Qualification at its level; First as now |
+
+**Routes.** The routes (`sequences`) are the native one, phonics to college writing; the foreign-language one, Pre-A1 to C2; and the adult one, Adult Foundations, B1, B2, C1 and C2. Exam courses are on no route: a learner takes one when the test is near, and goes back to the route after it.
+
+**Words on each route.** What a learner has been taught on reaching the end of a course:
+
+| Reached | Words, about |
+| :--- | ---: |
+| A2, Zhongkao | 1,900 |
+| B2, Gaokao, CET-4 | 4,500, with CET-4's own a few hundred more |
+| IELTS Fundamentals and Academic | 5,000 |
+| C1, CET-6, IELTS Advanced, Cambridge Advanced | 6,500 to 7,000 |
+| C2 | 8,500 |
+
+The subject as a whole holds about 11,000 to 12,000 words, the native courses' academic and domain words among them. These counts are of words as taught, so that decide and decision are two; counts of a learner's vocabulary are usually of word families and come out lower.
+
+**Where the words come from.** Up to B2 the Ministry's lists decide (§16.5). Above B2 no standard of either audience lists words, so a word joins a course when one of these open lists places it at the course's level, and its meaning, sentences and questions are written here:
+
+| List | License | Used for |
+| :--- | :--- | :--- |
+| Octanove Vocabulary Profile C1/C2 | CC BY-SA 4.0 | The words of C1 and C2 |
+| New General Service List and New Academic Word List | CC BY-SA 4.0 | Core words the levels lack, for the exam fundamentals; academic words for C1, IELTS and TOEFL |
+| CEFR-J Vocabulary Profile | Free for research and commercial use with citation | A check of the levels A1 to B2 |
+| Word Atlas | CC BY 4.0 | The words common in IELTS, with an estimate of their level |
+
+Each list is kept as a data file under its license and recorded in `content/english/SOURCES.md`; nothing else is taken from it. The word lists of the CET and the national postgraduate entrance exam are used only if their terms allow; until then CET-4 and CET-6 take their words from the lists above. Test materials are never copied: every text and question is written for its course.
 
 ## 7. Content Model
 
@@ -334,6 +402,7 @@ The reading strand of §3 began with 15 topics judged by rules, each item a shor
 5. **Conversation and both ends:** S5 and S6 on the voice service; phonics below; college writing and exam courses above.
 6. **Native courses by grade:** grades 1 to 12 one course each (§6.3), first 3 to 5, then 6 to 8, then 9 to 12, then 1 and 2.
 7. **The standards, requirement by requirement** (§16): every course rewritten to the teaching standard; the native courses brought to CCSS, kindergarten to grade 2 first, then 6 to 12, then 3 to 5; the levels brought to the Ministry's word lists, grammar items, themes and reading volume, A1 and A2 first.
+8. **The course graph** (§6.7): the shelves, the stage of each level and the routes; C1 with IELTS Advanced; Zhongkao, CET-4 and CET-6; the exam fundamentals; C2; the other Cambridge courses; Adult Foundations.
 
 | Change | Scope |
 | :--- | :--- |
@@ -529,7 +598,7 @@ Language and Reading Informational Text are strongest. In every grade the gaps a
 | Level 3, grades 7 to 9 | about 1,600 | 150,000 words by grade 9 | A2 | all but one of the words beyond level 2 |
 | Senior required | 2,000 to 2,100 | 45,000 words in the course | B1 | all of its new words by B1 |
 | Senior selective required | 3,000 to 3,200 | 100,000 words in the course | B2 | all of its new words by B2 |
-| Senior electives for raising the level | 4,000 to 4,200 | — | C1, merged | — |
+| Senior electives for raising the level | 4,000 to 4,200 | — | C1 | — |
 
 The shares compare the lists of the two standards with the words our vocabulary topics teach. Even after B2, 202 words of the compulsory list are not taught, many of them basic (activity, basket, diary) or the names of countries and peoples. The lists use British spellings with American ones beside them, and both are accepted.
 

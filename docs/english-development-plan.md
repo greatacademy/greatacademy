@@ -16,6 +16,7 @@ This document turns the design in [English Curriculum](english-curriculum.md) in
 | 3 Level courses | A1 and A2 by themes with all four skills, then B1; audio, recording, S1 to S4 | Speech vendors, synthetic calibration sets | Gate G3 |
 | 4 Conversation and both ends | S5 and S6 on the voice service, phonics, college writing, exam courses | The Kubernetes cluster | Each course meets its criteria |
 | 5 Fit for self-study | Every course taught to a learner alone: words heard, a child's courses read aloud, options and pools of Chinese's standard, pictures | Teachers to read samples | Gate EG10 |
+| 6 The course graph | The stage of each level, C1 and C2, the adults' route, and exam courses in steps for Zhongkao, CET, IELTS, TOEFL and Cambridge | Open word lists | Each course meets its criteria |
 
 ```text
 G0 ─► E1 first slice ─► G1 ─┬─► E2 reading ──────────┐
@@ -384,13 +385,33 @@ Stages 1 to 4 built every course and E9.1 holds every topic to the teaching stan
 
 ### E10.8 Gate EG10
 
-E10.1 to E10.7 are done; a walk of every course, at least one lesson and ten questions each, in a lesson and in the admin preview, finds none of the problems above; and teachers of English as a native and as a foreign language (§8.3) read a sample of each course for self-study.
+E10.1 to E10.7 are done; a walk of every course, at least one lesson and ten questions each, in a lesson and in the admin preview, finds none of the problems above; and teachers of English as a native and as a foreign language (§9.3) read a sample of each course for self-study.
 
 **Walked.** On 2 December 2026 every one of the 24 English courses was walked in the admin preview: two topics of each, ten questions with their answers shown, and the last reading unit of each, 71 pages in all. Every recording a page names was found, every picture loaded, and no text was empty, undefined or left with a gap; a script over the same courses checked 240 questions offline, accepting each right answer and rejecting each listed wrong one. A Grade 8 lesson taken as a learner ran from explanation and worked example through practice, a wrong answer's feedback and the lesson's end. The walk found none of the problems above. The gate is not passed: E10.7 still lacks 1,506 pictures, 1,204 of words, 159 covers and 143 scenes, and until each is drawn the phonics words keep their line drawings and reading units show no cover. The teachers' reading is recorded as a review that does not hold back the courses.
 
-## 8. Across All Stages
+## 8. Stage 6: The Course Graph
 
-### 8.1 Testing
+The courses set out for every kind of learner, as [the design §6.7](english-curriculum.md#67-the-course-graph) gives them: the stage of each level, C1 and C2, the adults' route, and the exams in steps. New courses are views where the graph already holds their topics; what they add is words above B2, formal grammar and practice in each test's formats.
+
+### E11. Milestones
+
+| Id | Work | Size | Done when |
+| :--- | :--- | :--- | :--- |
+| E11.1 | Shelves of the courses, each level's title naming its stage, `buildsOn` with alternatives, and the three routes | S | The course list shows the five shelves; a learner finishing B2 is pointed to C1, CET-4 and the exam courses that build on it |
+| E11.2 | The open word lists as data files under their licenses, in `SOURCES.md`; a script that proposes a course's words: on a list at the level, not taught by any course, ordered by frequency | M | The lists are recorded with their licenses; the script's report for C1 lists its candidates |
+| E11.3 | `english-c1`: units on academic themes, about 2,000 words in batches, formal grammar, the shared topics of grades 9 to 12 and their reading units | L | The course compiles; every word batch passes sampling and is kept in By Heart; its outline is in `docs/english-courses/` |
+| E11.4 | `english-ielts-advanced` over C1 | M | The course compiles; Task 2 asks the length and range of bands 7 to 8 |
+| E11.5 | `english-zhongkao`, `english-cet-4` and `english-cet-6` in their tests' formats, checked against the official descriptions of each test | L | Each compiles, with its outline giving the format and where each part is practised |
+| E11.6 | `english-ielts-fundamentals` and `english-toefl-fundamentals`, with the words their tests' subjects use beyond B2 | M | Each compiles; its words pass sampling |
+| E11.7 | `english-c2`: about 1,500 words and the shared topics of college writing | L | As E11.3 |
+| E11.8 | `english-cambridge-key`, `english-cambridge-preliminary` and `english-cambridge-advanced` | L | As E11.5 |
+| E11.9 | `english-adult-foundations`: Pre-A1 without classroom language, A1 and A2 | S | The course compiles and an adult's diagnostic places within it |
+
+Each new course is walked as in E10.8, and the catalog's figures are run again (`audit:figures`).
+
+## 9. Across All Stages
+
+### 9.1 Testing
 
 | Layer | How |
 | :--- | :--- |
@@ -402,7 +423,7 @@ E10.1 to E10.7 are done; a walk of every course, at least one lesson and ten que
 | Deployment | Compose locally; manifests are rendered locally and first run in a test namespace |
 | Learning | Outside tests, not the platform's own questions |
 
-### 8.2 Dependencies on Other Phases
+### 9.2 Dependencies on Other Phases
 
 | Phase | Needed by | Why |
 | :--- | :--- | :--- |
@@ -411,7 +432,7 @@ E10.1 to E10.7 are done; a walk of every course, at least one lesson and ten que
 | P9 Billing | Before opening E3, E4.7 and E5 widely | AI and speech cost money per use, unlike mathematics, so pricing must cover them |
 | P10 Calibration | After E1.6 | Weights and engine parameters are fitted per subject |
 
-### 8.3 What Only People Can Do
+### 9.3 What Only People Can Do
 
 | Item | Stage |
 | :--- | :--- |
@@ -421,11 +442,11 @@ E10.1 to E10.7 are done; a walk of every course, at least one lesson and ten que
 | Vendor accounts, keys and contracts | 2 and 3 |
 | Cluster details and access | 4 |
 
-### 8.4 Cost Tracking
+### 9.4 Cost Tracking
 
 Every AI and speech call records its tokens or seconds and cost, grouped by use and course. Each gate reviews the cost per active learner per month; the total for content has not been estimated and is tracked per topic from E1.4.
 
-### 8.5 What Stops the Plan
+### 9.5 What Stops the Plan
 
 - **G1 fails:** no more content until the method is understood.
 - **AI cannot reach calibration on a criterion:** that criterion is removed or split, and the item becomes rule-judged or a human-reviewed option. The bar is not lowered to pass the check.
