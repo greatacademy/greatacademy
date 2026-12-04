@@ -7393,6 +7393,22 @@ export const notDrawn: readonly string[] = [
   "掩饰",
   "遮掩",
   "遮挡",
+  "掩耳盗铃",
+  "掩人耳目",
+  "遮风挡雨",
+  "诱惑",
+  "引诱",
+  "诱骗",
+  "诱导",
+  "诱人",
+  "盗贼",
+  "做贼心虚",
+  "上当受骗",
+  "防不胜防",
+  "狭隘",
+  "狭小",
+  "狭义",
+  "广义",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
