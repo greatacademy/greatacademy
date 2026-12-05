@@ -1,7 +1,7 @@
 import { create } from "@bufbuild/protobuf";
 import { spokenParagraphs } from "@ga/design";
 import { type Text as Localized, TextSchema } from "@ga/proto/common/v1/text_pb";
-import type { Passage, Sound } from "@ga/proto/learning/v1/learning_pb";
+import type { Sound } from "@ga/proto/learning/v1/learning_pb";
 import { Speaker } from "ga/speech";
 import { AudioPlayer, cleanup, signal, Text, View } from "nsh";
 
@@ -9,17 +9,10 @@ import { ax, m, sx, tx } from "../lib/i18n.ts";
 import { SITE_URL } from "../lib/rpc.ts";
 import { colors, Quiet } from "../lib/ui.tsx";
 
-/**
- * spokenPassage is a passage's body as a text to read aloud: by its recording when it has one, else by the device in
- * the language the passage names; alike in every locale, since the body is in the language taught.
- */
-export function spokenPassage(passage: Passage): Localized {
+/** spokenPassage is a passage's body for the device to read aloud, alike in every locale, since it is in the language taught. */
+export function spokenPassage(body: string, speak: string): Localized {
   const both = <T,>(v: T) => ({ en: v, "zh-CN": v });
-  return create(TextSchema, {
-    values: both(passage.body),
-    ...(passage.audio && { audio: both({ paths: [passage.audio] }) }),
-    ...(!passage.audio && passage.speak && { speak: both(passage.speak) }),
-  });
+  return create(TextSchema, { values: both(body), speak: both(speak) });
 }
 
 /** RATE is how fast the device's own voice reads to a child, against its usual rate. */
