@@ -44,7 +44,7 @@ export function gapGenerator(checker: "word-form" | "sentence-pattern", question
 // Part 1: multiple-choice cloze.
 
 /** Collocation is a gap whose word belongs to a phrase: the sentence, the right word, three wrong ones and the phrase. */
-type Collocation = readonly [shown: string, right: string, wrong: readonly [string, string, string], phrase: string];
+export type Collocation = readonly [shown: string, right: string, wrong: readonly string[], phrase: string];
 
 const collocations: readonly Collocation[] = [
   ["My brother ___ a lot of progress with his Spanish last year.", "made", ["did", "got", "took"], "make progress"],
@@ -250,7 +250,8 @@ const whyNotPattern = (w: string, right: string, en: string, zh: string): Text =
   );
 };
 
-const solvedCollocation = ([shown, right, wrong, phrase]: Collocation): SolvedChoice => ({
+/** solvedCollocation turns a collocation into a choice item with its solution. */
+export const solvedCollocation = ([shown, right, wrong, phrase]: Collocation): SolvedChoice => ({
   shown: shownGap(shown),
   right,
   wrong,
@@ -326,7 +327,8 @@ export const multipleChoiceCloze: TopicDef = examTopic({
 
 // Part 2: open cloze.
 
-type ClozeKind = "article" | "preposition" | "auxiliary" | "pronoun" | "linker" | "relative" | "quantifier" | "fixed";
+/** ClozeKind is the kind of word an open-cloze gap needs. */
+export type ClozeKind = "article" | "preposition" | "auxiliary" | "pronoun" | "linker" | "relative" | "quantifier" | "fixed";
 
 const clozeWhy: Record<ClozeKind, Text> = {
   article: t(
@@ -355,7 +357,7 @@ const clozeWhy: Record<ClozeKind, Text> = {
 };
 
 /** OpenGap is an open-cloze item: the sentence, the accepted words with the usual one first, wrong ones and the kind of word. */
-type OpenGap = readonly [shown: string, accepted: readonly string[], wrong: readonly string[], kind: ClozeKind];
+export type OpenGap = readonly [shown: string, accepted: readonly string[], wrong: readonly string[], kind: ClozeKind];
 
 const grammarWords: readonly OpenGap[] = [
   ["She plays ___ violin in the school orchestra.", ["the"], ["a"], "article"],
@@ -433,7 +435,8 @@ const linkingWords: readonly OpenGap[] = [
   ["He got the job ___ the fact that he had no experience.", ["despite"], ["although", "because"], "linker"],
 ];
 
-const openGap = ([shown, accepted, wrong, kind]: OpenGap): GapItem => {
+/** openGap turns an open-cloze item into a typed item with its solution. */
+export const openGap = ([shown, accepted, wrong, kind]: OpenGap): GapItem => {
   const word = accepted[0] as string;
   const shownWord = shown.startsWith("___") ? `${word.charAt(0).toUpperCase()}${word.slice(1)}` : word;
   const others = accepted.slice(1);
@@ -456,7 +459,8 @@ const openGap = ([shown, accepted, wrong, kind]: OpenGap): GapItem => {
   };
 };
 
-const openQuestion = t("Type the one word that fits the gap.", "在空格中填入一个合适的词。");
+/** openQuestion asks for the one word of an open-cloze gap. */
+export const openQuestion = t("Type the one word that fits the gap.", "在空格中填入一个合适的词。");
 
 /** openCloze is Part 2 of Reading and Use of English. */
 export const openCloze: TopicDef = examTopic({

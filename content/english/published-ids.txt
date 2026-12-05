@@ -4,6 +4,7 @@ course english-b1
 course english-b2
 course english-c1
 course english-cambridge-first
+course english-cambridge-key
 course english-cet-4
 course english-cet-6
 course english-college-writing
@@ -1366,6 +1367,12 @@ topic judging-research-questions naming-the-kind-of-question narrowing-a-broad-q
 topic keeping-a-consistent-style the-revision-that-keeps-it the-sentence-that-breaks-the-style
 topic keeping-a-summary-objective objective-or-not rewriting-it-objectively
 topic keeping-an-objective-tone fact-attributed-claim-or-opinion the-objective-sentence
+topic key-matching key-matching-facts key-matching-views
+topic key-open-cloze key-grammar-words key-linking-words
+topic key-short-texts key-messages key-notices
+topic key-vocabulary-cloze key-close-meanings key-word-partners
+topic key-writing-message key-writing-message
+topic key-writing-story key-writing-story
 topic kindergarten-listening-books-and-words passages
 topic kindergarten-listening-sounds-in-words passages
 topic kinds-of-phrases naming-the-phrase what-job-the-phrase-does
@@ -3937,6 +3944,12 @@ passage katherine-johnson-counts-the-way-to-the-moon
 passage keep-the-library-open
 passage keeping-planes-apart
 passage kelp-forests
+passage key-reading-island-school
+passage key-reading-library-cafe
+passage key-reading-lost-phone
+passage key-reading-mountain-bike
+passage key-reading-penguin-volunteer
+passage key-reading-young-chef
 passage knots-that-kept-records
 passage land-for-the-asking
 passage land-of-mountains-and-sea

@@ -1,6 +1,6 @@
 import type { CriterionDraft } from "@ga/content";
 
-/** EXAM_CRITERIA are the criteria of the writing topics of the exam courses (IELTS, TOEFL, Cambridge First, Gaokao), with starting questions to be calibrated. */
+/** EXAM_CRITERIA are the criteria of the writing topics of the exam courses (IELTS, TOEFL, Cambridge, Gaokao, Zhongkao, CET), with starting questions to be calibrated. */
 export const EXAM_CRITERIA: readonly CriterionDraft[] = [
   // IELTS Writing Task 1: a report on a table or chart.
   {
@@ -235,6 +235,30 @@ export const EXAM_CRITERIA: readonly CriterionDraft[] = [
     version: "1",
     question:
       "Does the continuation show what happens through actions, feelings and a few words spoken by the characters, rather than only telling the events in short general sentences?",
+    quoteWhenMet: true,
+  },
+  // Cambridge A2 Key Writing Part 6: a short email or note of 25 words or more on three points.
+  {
+    id: "key-message-points",
+    version: "1",
+    question:
+      "Does the message deal with all three points that the task lists, each clearly enough for the reader to understand what the writer means?",
+    quoteWhenMet: false,
+  },
+  // Cambridge A2 Key Writing Part 7: a story of 35 words or more about three pictures.
+  {
+    id: "key-story-pictures",
+    version: "1",
+    question:
+      "Does the story tell what happens in all three pictures, in their order, so that the events connect as one story rather than three separate descriptions?",
+    quoteWhenMet: false,
+  },
+  // Cambridge A2 Key Writing: both parts.
+  {
+    id: "key-clear",
+    version: "1",
+    question:
+      "Is the text easy to understand, written in simple sentences joined with words such as and, but, because, so and then, with only small mistakes that do not stop the reader understanding it?",
     quoteWhenMet: true,
   },
 ];
