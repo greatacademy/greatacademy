@@ -440,3 +440,11 @@ ruby rt {
     display: none;
   }
 }
+
+/* paper is the page's own ground, dots and all, for a band that stays put while the page scrolls under it. */
+@utility paper {
+  background-color: var(--color-page);
+  background-image: radial-gradient(oklch(from var(--color-ink) l c h / 0.07) 1px, transparent 1px);
+  background-size: 22px 22px;
+  background-attachment: fixed;
+}

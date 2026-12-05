@@ -21,8 +21,16 @@ function present(root: HTMLElement | null): SectionId[] {
   return sectionIds.filter((id) => root.querySelector(`#${id}`));
 }
 
-/** useCurrentSection follows the scroll: the current section is the last one whose top has passed under the header. */
-function useCurrentSection(ids: readonly SectionId[], on: boolean, picked: RefObject<SectionId | undefined>): SectionId | undefined {
+/**
+ * useCurrentSection follows the scroll: the current section is the last one whose top has reached the foot of the band
+ * that holds the title, or of the header where there is none.
+ */
+function useCurrentSection(
+  ids: readonly SectionId[],
+  on: boolean,
+  picked: RefObject<SectionId | undefined>,
+  band: RefObject<HTMLElement | null>,
+): SectionId | undefined {
   const [current, setCurrent] = useState<SectionId>();
   useEffect(() => {
     if (!on || ids.length === 0) return;
@@ -31,13 +39,14 @@ function useCurrentSection(ids: readonly SectionId[], on: boolean, picked: RefOb
       frame = 0;
       // Scrolled to the foot of the page, the last section counts, however short it is.
       const bottom = window.scrollY > 0 && window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+      const line = band.current && getComputedStyle(band.current).position === "sticky" ? band.current.getBoundingClientRect().bottom : 96;
       let found: SectionId | undefined = ids[0];
       for (const id of ids) {
         const top = document.getElementById(id)?.getBoundingClientRect().top;
-        if (top !== undefined && top <= 120) found = id;
+        if (top !== undefined && top <= line + 24) found = id;
       }
       const chosen = picked.current && document.getElementById(picked.current)?.getBoundingClientRect();
-      const inView = chosen !== undefined && chosen.top >= 0 && chosen.top < window.innerHeight;
+      const inView = chosen !== undefined && chosen.top >= line - 1 && chosen.top < window.innerHeight;
       setCurrent(bottom ? (inView ? picked.current : ids[ids.length - 1]) : found);
     };
     const onScroll = () => {
@@ -55,7 +64,7 @@ function useCurrentSection(ids: readonly SectionId[], on: boolean, picked: RefOb
       window.removeEventListener("resize", onScroll);
       if (frame) cancelAnimationFrame(frame);
     };
-  }, [ids, on, picked]);
+  }, [ids, on, picked, band]);
   return on ? current : undefined;
 }
 
@@ -88,7 +97,8 @@ function SettingsLayout() {
     watch.observe(root, { childList: true, subtree: true });
     return () => watch.disconnect();
   }, [appearance]);
-  const current = useCurrentSection(ids, !appearance, picked);
+  const band = useRef<HTMLDivElement>(null);
+  const current = useCurrentSection(ids, !appearance, picked, band);
 
   const labels: Record<SectionId, string> = {
     profile: m.profile,
@@ -116,11 +126,21 @@ function SettingsLayout() {
 
   const item = "block rounded-lg px-3 py-1.5 text-sm transition hover:bg-accent-soft hover:text-ink";
   return (
-    <div className={`mx-auto space-y-6 ${session ? "max-w-2xl md:max-w-4xl" : "max-w-2xl"}`}>
-      <h1 className="text-2xl font-semibold tracking-tight">{m.settings}</h1>
+    <div className={`mx-auto ${session ? "max-w-2xl md:max-w-4xl" : "max-w-2xl"}`}>
+      {/*
+        Beside the navigation the title stays where it is as the sections scroll under it: the band reaches up over the
+        page's top padding (2rem under the 57-pixel header, 3.5rem where the sidebar replaces it) and carries the page's
+        own ground. The navigation sits just below it, so neither moves when a section is picked.
+      */}
+      <div
+        ref={band}
+        className={session ? "paper pb-6 md:sticky md:top-[57px] md:z-10 md:-mt-8 md:pt-8 lg:top-0 lg:-mt-14 lg:pt-14" : "pb-6"}
+      >
+        <h1 className="text-2xl font-semibold tracking-tight">{m.settings}</h1>
+      </div>
       {/* Appearance belongs to the browser and needs no account, so a signed-out visitor has only that page. */}
       {session && (
-        <nav className="flex gap-5 border-b border-line md:hidden">
+        <nav className="mb-6 flex gap-5 border-b border-line md:hidden">
           <Link
             to="/settings"
             className={`${tab} -mb-px ${appearance ? "border-transparent text-muted hover:text-ink" : "border-accent text-ink"}`}
@@ -139,7 +159,8 @@ function SettingsLayout() {
       )}
       <div className={session ? "md:grid md:grid-cols-[11rem_minmax(0,1fr)] md:items-start md:gap-8" : ""}>
         {session && (
-          <nav aria-label={m.settings} className="hidden space-y-1 md:sticky md:top-20 md:block lg:top-14">
+          <nav aria-label={m.settings} className="hidden space-y-1 md:sticky md:top-[145px] md:block lg:top-[112px]">
+            {/* Its top is the band's foot: header, padding, title and the gap below it (57 + 32 + 32 + 24; 56 + 32 + 24). */}
             <button
               type="button"
               aria-expanded={open}
@@ -177,8 +198,8 @@ function SettingsLayout() {
             </Link>
           </nav>
         )}
-        {/* A section reached by its anchor stops below the header a narrower screen keeps at the top. */}
-        <div ref={content} className="min-w-0 [&_[id]]:scroll-mt-20 lg:[&_[id]]:scroll-mt-8">
+        {/* A section reached by its anchor stops just below the header, or below the band where the title stays. */}
+        <div ref={content} className="min-w-0 [&_[id]]:scroll-mt-20 md:[&_[id]]:scroll-mt-[145px] lg:[&_[id]]:scroll-mt-[112px]">
           <Outlet />
         </div>
       </div>
