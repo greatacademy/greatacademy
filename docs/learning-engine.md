@@ -24,6 +24,8 @@ state = replay(ctx, events, initialState);   // applyEvent, one event at a time
 | `quiz` | A quiz ends | One result per question, by topic, and whether it was late; whether it was a retake, whether it was blown off |
 | `reading` | A passage's check ends | Passage, correct answers, questions, whether it was blown off |
 | `recall` | A By Heart session ends ([By Heart](by-heart.md)) | Each item's first answer: the face asked and the grade read from it; whether it was blown off |
+| `conversation` | A spoken conversation has been judged (§5) | The conversation, its minutes, the criteria met and their number, whether the learner said nothing |
+| `skip` | The learner skips a conversation offered on the path (§5) | The conversation |
 | `retake` | The supervisor retakes a course's diagnostic (§9) | The course; the topics forgotten |
 | `reset` | The supervisor resets the subject's knowledge profile (§9) | — |
 
@@ -90,6 +92,9 @@ Topics on which the learner is **slow** (speed < 1) receive **no implicit credit
 3. A **passage to read**, when reading is below its share of the XP (below).
 4. **Reviews** and **lessons** from the frontier, alternating, reviews first; after four reviews in a row, a lesson first. The reviews are the remedial reviews, of the topics missed on the last quiz (§7) and of the key prerequisites that failed lessons wait for (§3), then the compressed reviews of the other due topics.
 5. Last, the optional **retake** of the last quiz, when one is offered (§7).
+6. Beyond the six, an optional **conversation** that closes a unit, when one may be had (below).
+
+**Conversations.** A unit may close with a spoken conversation with the AI tutor ([English §6.5](english-curriculum.md#65-conversation-closes-a-unit)). It is a candidate once every topic of its unit that is in the learner's scope is known and at least one of them was taught by a lesson, so a unit the diagnostic placed whole offers none; never during the diagnostic. Only the earliest candidate that may be had now is offered, after every other task and beyond the limit, so it never takes the place of a lesson or a review. Whether it may be had is decided outside the engine, which is given the set: not on the free part, speaking not turned off, a voice service configured, fewer than ten conversations today, criteria to judge it by, a route that qualifies for the learner, and speaking time left for its minutes and ten more. A conversation in which every criterion is met is done and never offered again; one that falls short stays on the path. The learner may skip it, which removes it for good. A conversation changes no topic and no repetition, and does not end a run of reviews. Its XP counts toward goals and leagues but not toward the cadence of quizzes, the share of reading or that of By Heart: these are measured on the XP without conversations (`studyXp`), so speaking neither brings a quiz closer nor crowds out reading.
 
 **Reading.** A course offers reading only if it lists reading units. The next passage is the first of the course that the learner has not read, whose predecessor in its unit has been read, whose topics are all known, and whose known running words reach `readingKnownShare`. A word counts as unknown only when a topic not yet known teaches it. A passage is offered while `readingXp` is below `readingXpShare` of all XP, so that a learner who always takes the first task reads too. A passage read once is never offered again, passed or not, because it no longer tests comprehension. Frontier, reviews and quizzes do not depend on reading.
 
@@ -276,7 +281,7 @@ Unresolved topics are not counted as gaps, although placement teaches them: coun
 
 ## 10. XP
 
-XP approximates minutes of focused work and is computed from events. A task has a **full XP**: the topic's `xp` for a lesson, max(3, round(xp / 3)) for a review, 15 for a quiz, the passage's `xp` for reading. What it earns depends on how it went:
+XP approximates minutes of focused work and is computed from events. A task has a **full XP**: the topic's `xp` for a lesson, max(3, round(xp / 3)) for a review, 15 for a quiz, the passage's `xp` for reading, its minutes for a conversation. What it earns depends on how it went:
 
 | Task | XP |
 | :--- | :--- |
@@ -292,11 +297,16 @@ XP approximates minutes of focused work and is computed from events. A task has 
 | Quiz retake | Full × (correct − correct the first time) / questions, at least 0 |
 | Reading, at least half right | Full |
 | Reading, under half right | Full × 0.5 |
+| Conversation with every criterion met | Full, its minutes |
+| Conversation, at least half the criteria met | max(1, round(full × 0.15)) |
+| Conversation, under half met | 0 |
 | Blown-off task | 0, or less after repeated ones (below) |
 
 So XP rewards results and still credits honest effort: a poor lesson earns nothing, and the time it costs shows in the calendar, as the struggling student's extra days in §8 do.
 
 **Blown-off tasks.** A task counts as blown off when it was not passed and at least two wrong answers, making up at least half of its wrong answers, arrived within six seconds of the question being served. The time is the server's, recorded per question, so the client cannot affect it. A task left open and opened again more than ten minutes after its question was served starts that question's clock anew, so the time away is not counted as time on it; a quiz's clock runs on to its deadline. Failing slowly is never blowing off, nor is passing quickly, and the diagnostic is exempt. The event carries the verdict as `blownOff`, so a replay does not need the times.
+
+A conversation counts as blown off when the learner said nothing in it.
 
 A reading task counts as blown off when its check failed and the passage's words went by faster than `readingRushWpm`, since a learner reads before answering and the answers alone say little about the time spent.
 

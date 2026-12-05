@@ -50,6 +50,13 @@ message Session {
   repeated CriterionResult criteria = 10;
   // feedback is at most two things to do in the next conversation, kept only with the transcript.
   repeated string feedback = 11;
+  // xp is what the conversation earned once judged, and full_xp what it earns when done: its minutes.
+  int32 xp = 12;
+  int32 full_xp = 13;
+  // done tells that every criterion was met: the conversation is not offered again.
+  bool done = 14;
+  // blown_off tells that the learner said nothing, which earns no XP and, when repeated, costs some.
+  bool blown_off = 15;
 }
 
 // CriterionResult is the verdict on one criterion of a conversation, such as "s6-goals".
@@ -106,4 +113,6 @@ message GetConversationResponse {
   Session session = 1;
   // lines is the transcript while it is kept: 30 days, and never for a child.
   repeated Line lines = 2;
+  // conversation is the conversation the session had, so that a past one can be shown on its own.
+  Conversation conversation = 3;
 }

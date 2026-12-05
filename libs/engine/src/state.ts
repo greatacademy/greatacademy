@@ -53,7 +53,7 @@ export interface LearnerState {
   /** diagnosed lists the courses whose diagnostic the learner took or skipped. */
   readonly diagnosed: readonly string[];
   readonly xp: number;
-  /** xpAtLastQuiz is the XP total when the last quiz was taken. */
+  /** xpAtLastQuiz is the XP total when the last quiz was taken, without the XP of conversations (studyXp). */
   readonly xpAtLastQuiz: number;
   readonly quizzes: number;
   /** reviewsSinceLesson counts the reviews taken since the last lesson, so that reviews never crowd out new learning. */
@@ -66,6 +66,15 @@ export interface LearnerState {
   readonly readingXp?: number;
   /** recallXp is the XP earned in By Heart sessions; absent until the first. */
   readonly recallXp?: number;
+  /**
+   * conversationXp is the XP earned in spoken conversations; absent until the first. Conversations are optional, so it
+   * counts toward goals and leagues but not toward when the next quiz comes or how much reading and By Heart are worth.
+   */
+  readonly conversationXp?: number;
+  /** talked lists the conversations done, every criterion met; absent until the first. Neither is offered again. */
+  readonly talked?: readonly string[];
+  /** skipped lists the conversations the learner chose to skip; absent until the first. */
+  readonly skipped?: readonly string[];
   /** lastQuiz is the last quiz taken; absent until the first. */
   readonly lastQuiz?: LastQuiz;
   /** supplemented lists the topics a diagnostic was about since they were recorded, which no supplemental diagnostic asks again. */
@@ -82,6 +91,11 @@ export const initialState: LearnerState = {
   reviewsSinceLesson: 0,
   blowOffs: 0,
 };
+
+/** studyXp is the XP total without the XP of conversations: what the schedule of quizzes and the shares of reading and By Heart are measured on. */
+export function studyXp(state: LearnerState): number {
+  return state.xp - (state.conversationXp ?? 0);
+}
 
 /** newTopicState is the state of a topic just learned at time at. */
 export function newTopicState(at: number, repNum: number, speed: number, placed: boolean): TopicState {

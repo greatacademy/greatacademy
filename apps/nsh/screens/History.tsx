@@ -38,17 +38,31 @@ function byDay(sessions: readonly FinishedSession[]): { day: string; sessions: F
 }
 
 /**
+ * openFinished opens a finished task: its result, read-only for a followed learner's guardian with learnerId, or for a
+ * conversation its page with how it went. A conversation is the learner's own words, not opened to a guardian, so it
+ * has nothing to open then and gives undefined.
+ */
+export function openFinished(courseId: string, s: FinishedSession, learnerId?: string): (() => void) | undefined {
+  const k = s.task?.kind;
+  if (k?.case === "conversation") {
+    const conversationId = k.value.conversationId;
+    return learnerId ? undefined : () => nav.push({ name: "talk", courseId, conversationId, sessionId: s.id });
+  }
+  return () => nav.push({ name: "session", sessionId: s.id, ...(learnerId && { learnerId }) });
+}
+
+/**
  * HistoryLine is one finished task: what it was, when (only the time under its day), its XP against the full XP and its
  * score; it opens the task's result, read-only for a followed learner's guardian with learnerId.
  */
-export function HistoryLine(props: { session: FinishedSession; timeOnly?: boolean; learnerId?: string }) {
+export function HistoryLine(props: { courseId: string; session: FinishedSession; timeOnly?: boolean; learnerId?: string }) {
   const about = () => (props.session.task ? describeTask(props.session.task) : undefined);
   const tone = () => (props.session.blownOff ? colors().warn : props.session.passed ? colors().good : colors().bad);
-  const open = () => nav.push({ name: "session", sessionId: props.session.id, ...(props.learnerId && { learnerId: props.learnerId }) });
+  const open = () => openFinished(props.courseId, props.session, props.learnerId);
   return (
     <View
-      role="button"
-      onPress={open}
+      role={open() ? "button" : undefined}
+      onPress={open()}
       style={{ alignItems: "center", borderColor: colors().line, borderTopWidth: 1, flexDirection: "row", gap: 12, paddingVertical: 10 }}
     >
       <View style={{ backgroundColor: tone(), borderRadius: 4, height: 32, width: 4 }} />
@@ -109,7 +123,7 @@ export function History(props: { courseId: string; learnerId?: string }) {
                           <Text style={{ color: d().xp < 0 ? colors().bad : colors().muted, fontSize: 13 }}>{`${d().xp} XP`}</Text>
                         </View>
                         <Each of={d().sessions} key={(session) => session.id}>
-                          {(session) => <HistoryLine session={session()} timeOnly learnerId={props.learnerId} />}
+                          {(session) => <HistoryLine courseId={props.courseId} session={session()} timeOnly learnerId={props.learnerId} />}
                         </Each>
                       </Card>
                     )}

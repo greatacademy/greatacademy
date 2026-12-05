@@ -4,7 +4,7 @@ import { type DiagnosticProgress, startDiagnostic } from "./diagnostic.ts";
 import type { EngineEvent } from "./events.ts";
 import { type CourseScope, type EngineGraph, remedialSet } from "./graph.ts";
 import type { Params } from "./params.ts";
-import { heldSince, isDue, type LearnerState, memory } from "./state.ts";
+import { heldSince, isDue, type LearnerState, memory, studyXp } from "./state.ts";
 
 /** Task is a unit of work offered to the learner. */
 export type Task =
@@ -16,6 +16,8 @@ export type Task =
   /** retake marks the last quiz taken again with new questions, once its follow-up reviews are done. */
   | { readonly kind: "quiz"; readonly retake?: true }
   | { readonly kind: "reading"; readonly passage: string }
+  /** conversation is the spoken conversation that closes a unit: optional, offered last, which the learner may skip. */
+  | { readonly kind: "conversation"; readonly conversation: string }
   /** recall is a By Heart session over so many items (recall.ts): the learner's own choice, never among the tasks nextTasks offers. */
   | { readonly kind: "recall"; readonly items: number };
 
@@ -193,7 +195,12 @@ export function compressReviews(pl: Planner, state: LearnerState, due: readonly 
 /** quizDue tells whether a quiz should be offered: enough XP since the last one and enough learned topics. */
 export function quizDue(pl: Planner, state: LearnerState): boolean {
   const learned = pl.scope.topics.filter((t) => state.topics[t]?.learned).length;
-  return state.xp - state.xpAtLastQuiz >= pl.params.quizEveryXp && learned >= pl.params.quizMinTopics;
+  return xpSinceQuiz(state) >= pl.params.quizEveryXp && learned >= pl.params.quizMinTopics;
+}
+
+/** xpSinceQuiz is the XP earned since the last quiz, conversations left out: what brings the next quiz. */
+export function xpSinceQuiz(state: LearnerState): number {
+  return studyXp(state) - state.xpAtLastQuiz;
 }
 
 /**
@@ -292,7 +299,27 @@ export function nextPassage(pl: Planner, state: LearnerState): string | undefine
 
 /** readingDue tells whether reading is below its share of the learner's XP. */
 export function readingDue(pl: Planner, state: LearnerState): boolean {
-  return (state.readingXp ?? 0) < state.xp * pl.params.readingXpShare;
+  return (state.readingXp ?? 0) < studyXp(state) * pl.params.readingXpShare;
+}
+
+/**
+ * conversationCandidates lists, in the course's order, the conversations that close a unit and may be offered: not
+ * done or skipped, every topic of the unit in scope known, and at least one of them taught in a lesson, so that a learner placed
+ * past a unit is not met by its conversation. Whether one can be had now (a plan, a microphone, a route, the speaking
+ * time) is for the caller to tell nextTasks.
+ */
+export function conversationCandidates(pl: Planner, state: LearnerState): string[] {
+  const done = new Set([...(state.talked ?? []), ...(state.skipped ?? [])]);
+  // A topic the scope leaves out for this learner, as one judged by a model that no route serves, is not waited for.
+  const taught = new Set(pl.scope.topics);
+  return (pl.scope.conversations ?? [])
+    .filter((c) => {
+      const own = c.topics.filter((t) => taught.has(t));
+      return (
+        !done.has(c.id) && own.every((t) => isKnown(pl, state, t)) && own.some((t) => state.topics[t]?.learned && !state.topics[t]?.placed)
+      );
+    })
+    .map((c) => c.id);
 }
 
 /**
@@ -307,13 +334,23 @@ export function readingDue(pl: Planner, state: LearnerState): boolean {
  *    lessons and remedial reviews will repair;
  * 5. lessons from the frontier, at least minLessonShare of the tasks when
  *    any are available, so that reviews never crowd out new learning;
- * 6. last, the optional retake of the last quiz, once it is due.
+ * 6. last, the optional retake of the last quiz, once it is due;
+ * 7. after them, beyond the limit, the first conversation among the
+ *    candidates that `playable` holds: optional, so it never takes the place
+ *    of a lesson or a review, and never comes first unless nothing else does.
  * Reviews and lessons alternate, reviews first, unless the learner has
  * taken maxReviewStreak reviews since the last lesson: then a lesson comes
  * first, so that a learner who always takes the first task is not held in
  * reviews that keep coming due.
  */
-export function nextTasks(pl: Planner, state: LearnerState, now: number, limit = 6, kept?: ReadonlySet<string>): Task[] {
+export function nextTasks(
+  pl: Planner,
+  state: LearnerState,
+  now: number,
+  limit = 6,
+  kept?: ReadonlySet<string>,
+  playable?: ReadonlySet<string>,
+): Task[] {
   if (diagnosticDue(pl, state)) return [{ kind: "diagnostic" }];
   const tasks: Task[] = [];
   if (supplementalDue(pl, state)) tasks.push({ kind: "diagnostic", supplemental: true });
@@ -339,6 +376,8 @@ export function nextTasks(pl: Planner, state: LearnerState, now: number, limit =
     if (second[i]) tasks.push(second[i]!);
   }
   if (retake) tasks.push({ kind: "quiz", retake: true });
+  const conversation = playable && conversationCandidates(pl, state).find((id) => playable.has(id));
+  if (conversation) tasks.push({ kind: "conversation", conversation });
   return tasks;
 }
 

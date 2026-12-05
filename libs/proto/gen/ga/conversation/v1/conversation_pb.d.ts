@@ -136,6 +136,32 @@ export declare type Session = Message<"ga.conversation.v1.Session"> & {
    * @generated from field: repeated string feedback = 11;
    */
   feedback: string[];
+
+  /**
+   * xp is what the conversation earned once judged, and full_xp what it earns when done: its minutes.
+   *
+   * @generated from field: int32 xp = 12;
+   */
+  xp: number;
+
+  /**
+   * @generated from field: int32 full_xp = 13;
+   */
+  fullXp: number;
+
+  /**
+   * done tells that every criterion was met: the conversation is not offered again.
+   *
+   * @generated from field: bool done = 14;
+   */
+  done: boolean;
+
+  /**
+   * blown_off tells that the learner said nothing, which earns no XP and, when repeated, costs some.
+   *
+   * @generated from field: bool blown_off = 15;
+   */
+  blownOff: boolean;
 };
 
 /**
@@ -345,6 +371,13 @@ export declare type GetConversationResponse = Message<"ga.conversation.v1.GetCon
    * @generated from field: repeated ga.conversation.v1.Line lines = 2;
    */
   lines: Line[];
+
+  /**
+   * conversation is the conversation the session had, so that a past one can be shown on its own.
+   *
+   * @generated from field: ga.conversation.v1.Conversation conversation = 3;
+   */
+  conversation?: Conversation | undefined;
 };
 
 /**

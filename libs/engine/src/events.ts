@@ -5,7 +5,7 @@ import type { Params } from "./params.ts";
 import { applyRecall, type EngineItems, type RecallResult, type RecallState, recallShares } from "./recall.ts";
 import { creditedCorrect, reviewPassed, reviewResult } from "./review.ts";
 import { clampSpeed, heldSince, type LearnerState, newTopicState, type TopicState } from "./state.ts";
-import { eventXp, nextBlowOffs, readingPassed } from "./xp.ts";
+import { conversationDone, eventXp, nextBlowOffs, readingPassed } from "./xp.ts";
 
 /** TaskEvent is a completed task, as recorded in the event log. */
 export type TaskEvent =
@@ -73,6 +73,20 @@ export type TaskEvent =
       /** blownOff marks a task rushed through rather than attempted; see isBlownOff. */
       readonly blownOff?: boolean;
     }
+  /**
+   * conversation ends a spoken conversation once it is judged: how many of its criteria were met. Its full XP is the
+   * minutes it was planned to last, recorded with it, since the engine's graph does not hold conversations.
+   */
+  | {
+      readonly type: "conversation";
+      readonly at: number;
+      readonly conversation: string;
+      readonly minutes: number;
+      readonly met: number;
+      readonly criteria: number;
+      /** blownOff marks a conversation in which the learner said nothing. */
+      readonly blownOff?: boolean;
+    }
   /** recall ends a By Heart session: each item's first answer, by the face asked and the grade read from it (recall.ts). */
   | {
       readonly type: "recall";
@@ -95,11 +109,14 @@ export type StartOverEvent =
   /** reset forgets every topic of the subject and every diagnostic, as if the learner had just started. */
   | { readonly type: "reset"; readonly at: number };
 
+/** SkipEvent is the learner's choice to skip an optional task: a conversation, which is then not offered again. */
+export type SkipEvent = { readonly type: "skip"; readonly at: number; readonly conversation: string };
+
 /**
- * EngineEvent is an entry of the event log: a completed task or a decision to start over. Learner state is the fold of
- * applyEvent over these events, so changing a parameter of the engine only requires a replay.
+ * EngineEvent is an entry of the event log: a completed task, a skipped one or a decision to start over. Learner state
+ * is the fold of applyEvent over these events, so changing a parameter of the engine only requires a replay.
  */
-export type EngineEvent = TaskEvent | StartOverEvent;
+export type EngineEvent = TaskEvent | StartOverEvent | SkipEvent;
 
 /** EngineContext is what applying events needs besides the state. */
 export interface EngineContext {
@@ -130,6 +147,8 @@ function setTopic(state: LearnerState, id: string, s: TopicState): LearnerState 
 /** applyEvent folds one event into the learner state. */
 export function applyEvent(ctx: EngineContext, state: LearnerState, e: EngineEvent): LearnerState {
   if (e.type === "retake" || e.type === "reset") return startOver(state, e);
+  if (e.type === "skip")
+    return state.skipped?.includes(e.conversation) ? state : { ...state, skipped: [...(state.skipped ?? []), e.conversation] };
   return { ...applyTask(ctx, state, e), blowOffs: nextBlowOffs(ctx.params, state, e) };
 }
 
@@ -252,6 +271,13 @@ function applyTask(ctx: EngineContext, state: LearnerState, e: TaskEvent): Learn
       }
       return { ...state, topics, xp, read, readingXp };
     }
+    case "conversation": {
+      // A conversation applies what the unit taught; it is no repetition of its topics, and leaves the rest of the
+      // schedule as it is: the next quiz, the share of reading, the run of reviews.
+      const conversationXp = Math.max(0, (state.conversationXp ?? 0) + (xp - state.xp));
+      const done = conversationDone(e) && !state.talked?.includes(e.conversation);
+      return { ...state, xp, conversationXp, ...(done && { talked: [...(state.talked ?? []), e.conversation] }) };
+    }
     case "recall": {
       const recallXp = (state.recallXp ?? 0) + Math.max(0, xp - state.xp);
       const topics: Record<string, TopicState> = { ...state.topics };
@@ -280,7 +306,7 @@ function applyTask(ctx: EngineContext, state: LearnerState, e: TaskEvent): Learn
       const missed = e.results.filter((r) => !r.correct && next.topics[r.topic]?.learned).map((r) => r.topic);
       const correct = e.results.filter((r) => r.correct).length;
       const lastQuiz = { at: e.at, topics, correct, followUps: [...new Set(missed)] };
-      return { ...next, xp, xpAtLastQuiz: xp, quizzes: state.quizzes + 1, lastQuiz };
+      return { ...next, xp, xpAtLastQuiz: xp - (state.conversationXp ?? 0), quizzes: state.quizzes + 1, lastQuiz };
     }
   }
 }

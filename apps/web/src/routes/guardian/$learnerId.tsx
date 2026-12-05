@@ -6,7 +6,7 @@ import { type ReactNode, useEffect, useState } from "react";
 
 import { ChooseCourse } from "../../components/ChooseCourse.tsx";
 import { CourseView } from "../../components/CourseView.tsx";
-import { LearnDashboard } from "../../components/LearnDashboard.tsx";
+import { LearnDashboard, taskLabel } from "../../components/LearnDashboard.tsx";
 import { LearnerPrivacy } from "../../components/LearnerPrivacy.tsx";
 import { ActiveLine, signText } from "../../components/LearnerStatus.tsx";
 import { LoadError } from "../../components/LoadError.tsx";
@@ -26,16 +26,14 @@ export const Route = createFileRoute("/guardian/$learnerId")({ component: Guarde
 function TaskName({ task }: { task: Task | undefined }) {
   const { m, tx } = useI18n();
   const kind = task?.kind;
-  if (kind?.case === "lesson" || kind?.case === "review") return <Markdown source={tx(kind.value.title)} inline />;
-  return kind?.case === "quiz" ? m.quiz : m.diagnostic;
+  if (kind?.case === "lesson" || kind?.case === "review" || kind?.case === "reading" || kind?.case === "conversation")
+    return <Markdown source={tx(kind.value.title)} inline />;
+  return taskLabel(m, kind?.case);
 }
 
 function useTaskLabel() {
   const { m } = useI18n();
-  return (task: Task | undefined) => {
-    const c = task?.kind.case;
-    return c === "lesson" ? m.lesson : c === "review" ? m.review : c === "quiz" ? m.quiz : m.diagnostic;
-  };
+  return (task: Task | undefined) => taskLabel(m, task?.kind.case);
 }
 
 /** daysOf groups sessions, listed newest first, by the local day they were finished. */
@@ -122,14 +120,19 @@ function GuardedHistory({ learnerId, courseId, onShown }: { learnerId: string; c
                 )}
                 <div className="min-w-0 flex-1">
                   <div className="truncate">
-                    <Link
-                      to="/session/$sessionId"
-                      params={{ sessionId: s.id }}
-                      search={{ learner: learnerId }}
-                      className="text-accent hover:underline"
-                    >
+                    {/* A conversation's lines are the learner's own; its guardian sees how it went, not what was said. */}
+                    {s.task?.kind.case === "conversation" ? (
                       <TaskName task={s.task} />
-                    </Link>
+                    ) : (
+                      <Link
+                        to="/session/$sessionId"
+                        params={{ sessionId: s.id }}
+                        search={{ learner: learnerId }}
+                        className="text-accent hover:underline"
+                      >
+                        <TaskName task={s.task} />
+                      </Link>
+                    )}
                   </div>
                   <div className="text-xs text-muted">
                     {label(s.task)} · {time.format(new Date(Number(s.completedAt)))}

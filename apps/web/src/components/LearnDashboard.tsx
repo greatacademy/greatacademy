@@ -6,9 +6,8 @@ import type { ReactNode } from "react";
 
 import { dashboardKey, historyKey } from "../lib/guardian.ts";
 import { useRequireSession } from "../lib/hooks.ts";
-import { useI18n } from "../lib/i18n.tsx";
+import { type Messages, useI18n } from "../lib/i18n.tsx";
 import { account, catalog, learning, timeZone } from "../lib/rpc.ts";
-import { ConversationsCard } from "./Conversations.tsx";
 import { CourseBar } from "./CourseBar.tsx";
 import { FreePart } from "./FreePart.tsx";
 import { LoadError } from "./LoadError.tsx";
@@ -20,6 +19,26 @@ import { sameTask, TaskCard } from "./TaskCard.tsx";
 import { Button, Card, ErrorNote, Ring, Spinner } from "./ui.tsx";
 
 const DAY = 86_400_000;
+
+/** taskLabel names a kind of task, as a finished one is listed. */
+export function taskLabel(m: Messages, kind: Task["kind"]["case"]): string {
+  switch (kind) {
+    case "lesson":
+      return m.lesson;
+    case "review":
+      return m.review;
+    case "quiz":
+      return m.quiz;
+    case "reading":
+      return m.reading;
+    case "conversation":
+      return m.conversation;
+    case "recall":
+      return m.byHeart;
+    default:
+      return m.diagnostic;
+  }
+}
 
 /** TodayRing is today's XP as a ring filling toward today's goal, green once it is met. */
 function TodayRing({ xp, size = 64, stroke = 7 }: { xp: XpSummary; size?: number; stroke?: number }) {
@@ -229,20 +248,11 @@ function RecentSteps({
       <ol className="space-y-3">
         {recent.map((s, i) => {
           const task = s.task?.kind;
-          const label =
-            task?.case === "lesson"
-              ? m.lesson
-              : task?.case === "review"
-                ? m.review
-                : task?.case === "quiz"
-                  ? m.quiz
-                  : task?.case === "reading"
-                    ? m.reading
-                    : m.diagnostic;
+          const label = taskLabel(m, task?.case);
           const row = (
             <>
               <span className="min-w-0 flex-1 truncate">
-                {task?.case === "lesson" || task?.case === "review" || task?.case === "reading" ? (
+                {task?.case === "lesson" || task?.case === "review" || task?.case === "reading" || task?.case === "conversation" ? (
                   <Markdown source={tx(task.value.title)} inline />
                 ) : (
                   label
@@ -255,17 +265,35 @@ function RecentSteps({
               )}
             </>
           );
+          const look = "flex items-center gap-3 rounded-xl px-3 py-2 text-sm text-muted";
+          const open = `${look} transition hover:bg-surface hover:text-ink hover:shadow-card`;
           return (
             <li key={s.id} className="relative pl-12">
               <PathNode state="done" passed={s.passed} first={i === 0} last={i === recent.length - 1} />
-              <Link
-                to="/session/$sessionId"
-                params={{ sessionId: s.id }}
-                search={learnerId ? { learner: learnerId } : {}}
-                className="flex items-center gap-3 rounded-xl px-3 py-2 text-sm text-muted transition hover:bg-surface hover:text-ink hover:shadow-card"
-              >
-                {row}
-              </Link>
+              {task?.case === "conversation" ? (
+                // A conversation opens on its own page, and only for its learner: its lines are theirs.
+                learnerId ? (
+                  <div className={look}>{row}</div>
+                ) : (
+                  <Link
+                    to="/$subject/talk/$conversationId"
+                    params={{ subject, conversationId: task.value.conversationId }}
+                    search={{ session: s.id }}
+                    className={open}
+                  >
+                    {row}
+                  </Link>
+                )
+              ) : (
+                <Link
+                  to="/session/$sessionId"
+                  params={{ sessionId: s.id }}
+                  search={learnerId ? { learner: learnerId } : {}}
+                  className={open}
+                >
+                  {row}
+                </Link>
+              )}
             </li>
           );
         })}
@@ -311,6 +339,10 @@ export function LearnDashboard({
   });
   const skip = useMutation({
     mutationFn: () => learning.skipDiagnostic({ courseId }),
+    onSuccess: () => qc.invalidateQueries({ queryKey: dashboardKey(courseId) }),
+  });
+  const skipTalk = useMutation({
+    mutationFn: (conversationId: string) => learning.skipConversation({ courseId, conversationId }),
     onSuccess: () => qc.invalidateQueries({ queryKey: dashboardKey(courseId) }),
   });
   const moved = usePromotion(dash.data, courseId);
@@ -391,13 +423,37 @@ export function LearnDashboard({
                   <TaskCard
                     task={task}
                     primary={!d.active && i === 0}
-                    // After a task in progress, the next ones wait for it: starting one would resume it.
-                    {...(!d.active && !guarded && { action: m.start, onStart: () => start.mutate(task) })}
-                    busy={start.isPending}
+                    // After a task in progress, the next ones wait for it: starting one would resume it. A conversation
+                    // is had on its own page, and is optional: it may be skipped, for good.
+                    {...(!d.active &&
+                      !guarded &&
+                      (task.kind.case === "conversation"
+                        ? {
+                            action: m.talk,
+                            onStart: () =>
+                              navigate({
+                                to: "/$subject/talk/$conversationId",
+                                params: {
+                                  subject: subjectId,
+                                  conversationId: (task.kind.value as { conversationId: string }).conversationId,
+                                },
+                              }),
+                          }
+                        : { action: m.start, onStart: () => start.mutate(task) }))}
+                    busy={start.isPending || skipTalk.isPending}
                     extra={
                       !d.active && !guarded && task.kind.case === "diagnostic" ? (
                         <Button variant="ghost" className="-ml-4 mt-1" onClick={() => skip.mutate()} disabled={skip.isPending}>
                           {task.kind.value.supplemental ? m.skipSupplemental : m.skipDiagnostic}
+                        </Button>
+                      ) : !d.active && !guarded && task.kind.case === "conversation" ? (
+                        <Button
+                          variant="ghost"
+                          className="-ml-4 mt-1"
+                          onClick={() => skipTalk.mutate((task.kind.value as { conversationId: string }).conversationId)}
+                          disabled={skipTalk.isPending}
+                        >
+                          {m.skipConversation}
                         </Button>
                       ) : undefined
                     }
@@ -430,14 +486,14 @@ export function LearnDashboard({
             <RecentSteps courseId={courseId} subject={subjectId} learnerId={learnerId} onSeeAll={onSeeAll} />
           </section>
           {/*
-            A learner's essays and conversations open their answers, which stay theirs. They stand apart from the path, further
-            from it than its own stretches (what comes next, what was done lately) are from each other.
+            A learner's essays open their answers, which stay theirs. They stand apart from the path, further from it than
+            its own stretches (what comes next, what was done lately) are from each other.
           */}
-          <div className="space-y-6 pt-10 empty:hidden">
-            {!guarded && <EssaysCard essays={d.essays} />}
-            {/* Conversations need a plan; the free part leaves them out. */}
-            {!guarded && !d.free && <ConversationsCard courseId={courseId} subjectId={subjectId} />}
-          </div>
+          {!guarded && d.essays.length > 0 && (
+            <div className="pt-10">
+              <EssaysCard essays={d.essays} />
+            </div>
+          )}
         </div>
 
         <aside className="grid items-start gap-4 sm:grid-cols-2 lg:grid-cols-1">

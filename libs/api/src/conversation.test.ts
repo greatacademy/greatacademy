@@ -8,6 +8,7 @@ import {
   type Db,
   endConversation,
   getConversation,
+  learnerFor,
   recordCalibration,
   schema,
   setMarketLaunch,
@@ -19,13 +20,13 @@ import { ConversationService } from "@ga/proto/conversation/v1/conversation_pb";
 import { LearningService } from "@ga/proto/learning/v1/learning_pb";
 import { eq } from "drizzle-orm";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
-
 import { dbKey, userIdKey } from "./context.ts";
 import { type ConversationDeps, conversationService, DAILY_CONVERSATIONS, handleVoice, MAX_TURNS, signTicket } from "./conversation.ts";
 import { judgeEndedConversation } from "./conversation-judging.ts";
 import { learningService } from "./learning.ts";
 import { localGateway, Registry } from "./registry.ts";
 import { encryptSecret } from "./secrets.ts";
+import { appendTo } from "./sessions.ts";
 import { DAILY_SPEECH_MINUTES, MONTHLY_SPEECH_MINUTES } from "./speaking-time.ts";
 
 const SECRET = "test-secret-for-keys-0123456789";
@@ -98,7 +99,7 @@ const def: SubjectDef = {
       id: "talk-course",
       title: t("Talk", "对话"),
       description: t("Talk", "对话"),
-      units: [{ title: t("Unit", "单元"), modules: [{ title: t("Module", "模块"), topics: ["basics"] }] }],
+      units: [{ title: t("Unit", "单元"), modules: [{ title: t("Module", "模块"), topics: ["basics"] }], conversation: "at-the-desk" }],
       conversations: ["at-the-desk"],
     },
   ],
@@ -113,6 +114,7 @@ let deps: ConversationDeps;
 /** work is the judgments of ended conversations, run after the result is answered. */
 let work: Promise<void>[];
 let client: ReturnType<typeof createClient<typeof ConversationService>>;
+let learning: ReturnType<typeof createClient<typeof LearningService>>;
 
 const reply = (text: string, end = false) => fauxAssistantMessage([fauxToolCall("reply", { text, end })], { stopReason: "toolUse" });
 
@@ -228,12 +230,13 @@ beforeEach(async () => {
   const transport = createRouterTransport(
     (router) => {
       router.service(ConversationService, conversationService(deps));
-      router.service(LearningService, learningService({ registry, now: () => now, seed: () => 1 }));
+      router.service(LearningService, learningService({ registry, now: () => now, seed: () => 1, voice: true }));
     },
     { router: { interceptors: [auth] } },
   );
   client = createClient(ConversationService, transport);
-  await createClient(LearningService, transport).chooseCourse({ courseId: COURSE });
+  learning = createClient(LearningService, transport);
+  await learning.chooseCourse({ courseId: COURSE });
 });
 
 afterEach(async () => {
@@ -368,7 +371,7 @@ describe("conversations", () => {
     const row = (await getConversation(db, started.sessionId))!;
     const conversation = (await registry.course(COURSE))!.subject.conversations.get("at-the-desk")!;
     faux.setResponses([verdict("s6-goals", false), verdict("s6-unit-language", true, "Due?")]);
-    await judgeEndedConversation(db, deps.judging, row, conversation, said, false, now);
+    await judgeEndedConversation(db, deps.judging, (await registry.course(COURSE))!, row, conversation, said, false, now);
     const child = (await getConversation(db, started.sessionId))!;
     expect(child).toMatchObject({
       judgment: "judged",
@@ -500,5 +503,86 @@ describe("conversations", () => {
     expect((await client.listConversations({ courseId: COURSE })).unavailable).toBe("daily-limit");
     const e = await client.startConversation({ courseId: COURSE, conversationId: "at-the-desk" }).catch((x: unknown) => x);
     expect(ConnectError.from(e).code).toBe(Code.ResourceExhausted);
+  });
+});
+
+describe("conversations on the path", () => {
+  /** learned has the learner skip the diagnostic and pass the lesson of the unit's topic, so that its conversation closes it. */
+  async function learned(): Promise<void> {
+    await learning.skipDiagnostic({ courseId: COURSE });
+    const learnerId = await learnerFor(db, "u1");
+    const c = (await registry.course(COURSE))!;
+    await db.transaction((tx) =>
+      appendTo(tx, learnerId, c, { type: "lesson", at: now, topic: "basics", passed: true, asked: 2, correct: 2 }),
+    );
+  }
+  const offered = async () =>
+    (await learning.getDashboard({ courseId: COURSE, timeZone: "UTC" })).tasks.flatMap((t) =>
+      t.kind.case === "conversation" ? [t.kind.value.conversationId] : [],
+    );
+
+  it("comes once the unit's topics are learned, and only when it can be had", async () => {
+    expect(await offered()).toEqual([]);
+    await learned();
+    // Without a calibrated route it cannot be had, and is not offered.
+    expect(await offered()).toEqual([]);
+    await addRoute();
+    const tasks = (await learning.getDashboard({ courseId: COURSE, timeZone: "UTC" })).tasks;
+    expect(tasks.at(-1)?.kind).toMatchObject({
+      case: "conversation",
+      value: { conversationId: "at-the-desk", minutes: 3, xp: 3, criteria: 2 },
+    });
+    // Speaking turned off takes it off the path.
+    await learning.setSpeaking({ on: false, todayOnly: true, timeZone: "UTC" });
+    expect(await offered()).toEqual([]);
+  });
+
+  it("is skipped for good", async () => {
+    await addRoute();
+    await learned();
+    expect(await offered()).toEqual(["at-the-desk"]);
+    await learning.skipConversation({ courseId: COURSE, conversationId: "at-the-desk" });
+    expect(await offered()).toEqual([]);
+    const again = await learning.skipConversation({ courseId: COURSE, conversationId: "at-the-desk" }).catch((x: unknown) => x);
+    expect(ConnectError.from(again).code).toBe(Code.FailedPrecondition);
+  });
+
+  it("earns its minutes once judged done, leaves the path and joins the history", async () => {
+    await addJudge(await addRoute());
+    await learned();
+    const before = (await learning.getDashboard({ courseId: COURSE, timeZone: "UTC" })).xp!.total;
+    const started = await client.startConversation({ courseId: COURSE, conversationId: "at-the-desk" });
+    const learner = JSON.parse(Buffer.from(started.ticket.split(".")[0]!, "base64url").toString()).learner as string;
+    const lines = [
+      { speaker: "tutor", text: "Hello! How can I help?" },
+      { speaker: "learner", text: "I want a book about volcanoes. When is it due?" },
+    ];
+    faux.setResponses([verdict("s6-goals", true), verdict("s6-unit-language", true, "When is it due?")]);
+    const result = { session: started.sessionId, learner, course: COURSE, lines, reason: "tutor_ended", duration_secs: 120 };
+    await voice(`sessions/${started.sessionId}/result`, "PUT", result);
+    await Promise.all(work);
+    const got = await client.getConversation({ sessionId: started.sessionId });
+    expect(got.session).toMatchObject({ xp: 3, fullXp: 3, done: true, blownOff: false });
+    expect(got.conversation?.id).toBe("at-the-desk");
+    const dash = await learning.getDashboard({ courseId: COURSE, timeZone: "UTC" });
+    expect(dash.xp!.total).toBe(before + 3);
+    expect(dash.tasks.some((t) => t.kind.case === "conversation")).toBe(false);
+    const history = await learning.listSessions({ courseId: COURSE });
+    expect(history.sessions[0]).toMatchObject({ id: started.sessionId, passed: true, correct: 2, asked: 2, xp: 3, fullXp: 3 });
+    expect(history.sessions[0]!.task?.kind.case).toBe("conversation");
+  });
+
+  it("stays on the path when a criterion is missed, and is blown off when the learner says nothing", async () => {
+    await addJudge(await addRoute());
+    await learned();
+    const started = await client.startConversation({ courseId: COURSE, conversationId: "at-the-desk" });
+    const learner = JSON.parse(Buffer.from(started.ticket.split(".")[0]!, "base64url").toString()).learner as string;
+    const lines = [{ speaker: "tutor", text: "Hello! How can I help?" }];
+    const result = { session: started.sessionId, learner, course: COURSE, lines, reason: "learner_ended", duration_secs: 20 };
+    await voice(`sessions/${started.sessionId}/result`, "PUT", result);
+    await Promise.all(work);
+    const got = await client.getConversation({ sessionId: started.sessionId });
+    expect(got.session).toMatchObject({ xp: 0, done: false, blownOff: true });
+    expect(await offered()).toEqual(["at-the-desk"]);
   });
 });

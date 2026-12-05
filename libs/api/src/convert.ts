@@ -216,6 +216,23 @@ export function taskMessage(c: CourseEntry, task: Task, state: LearnerState): Me
       const minutes = Math.round(quizTimeLimitMs(p, questions) / 60_000);
       return { kind: { case: "quiz", value: { questions, xp: p.quizXp, retake: task.retake === true, minutes } } };
     }
+    case "conversation": {
+      const def = c.subject.conversations.get(task.conversation)!;
+      return {
+        kind: {
+          case: "conversation",
+          value: {
+            conversationId: def.id,
+            title: text(def.title),
+            task: text(def.task),
+            minutes: def.minutes,
+            xp: def.minutes,
+            illustration: illustrationPath(c.subject.def.id, def.illustration),
+            criteria: def.criteria?.length ?? 0,
+          },
+        },
+      };
+    }
   }
 }
 

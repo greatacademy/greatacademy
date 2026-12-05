@@ -135,6 +135,7 @@ export function createApi(services: Services): Api {
       billing,
       ...judging,
       ...(config.version && { version: config.version }),
+      voice: config.voice !== undefined,
     }),
   );
   router.service(PrivacyService, privacyService({ now: Date.now, forms, notify, billing }));

@@ -1,8 +1,8 @@
-import { ArrowLeft, Microphone, PhoneDisconnect } from "@phosphor-icons/react";
-import { useQuery } from "@tanstack/react-query";
+import type { Session as ConversationSession } from "@ga/proto/conversation/v1/conversation_pb";
+import { ArrowLeft, CheckCircle, Microphone, PhoneDisconnect, XCircle } from "@phosphor-icons/react";
+import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
-
 import { conversationsNote, conversationsQuery } from "../../../components/Conversations.tsx";
 import { Illustration } from "../../../components/Illustration.tsx";
 import { LoadError } from "../../../components/LoadError.tsx";
@@ -13,7 +13,13 @@ import { conversation } from "../../../lib/rpc.ts";
 import { useSubjectPlace } from "../../../lib/subject.tsx";
 import { isDenied, microphoneAllowed, VoiceSession } from "../../../lib/voice.ts";
 
-export const Route = createFileRoute("/$subject/talk/$conversationId")({ component: Talk });
+/** TalkSearch opens a conversation had before, by its session, on how it went. */
+type TalkSearch = { session?: string };
+
+export const Route = createFileRoute("/$subject/talk/$conversationId")({
+  component: Talk,
+  validateSearch: (s: Record<string, unknown>): TalkSearch => (typeof s.session === "string" ? { session: s.session } : {}),
+});
 
 type Phase = "check" | "connecting" | "live" | "over";
 
@@ -24,18 +30,23 @@ interface Caption {
   readonly text: string;
 }
 
-/** Talk is one spoken conversation with the AI tutor: a microphone check, live captions, and how it went. */
+/**
+ * Talk is one spoken conversation with the AI tutor: a microphone check, live captions, and how it went once judged,
+ * which also takes a conversation done off the path. With a session in its search, it shows a conversation had before.
+ */
 function Talk() {
   const { subject, conversationId } = Route.useParams();
+  const past = Route.useSearch().session;
   const courseId = useSubjectPlace()?.enrollment?.courseId ?? "";
   const { m, tx } = useI18n();
+  const qc = useQueryClient();
   const list = useQuery({ ...conversationsQuery(courseId), enabled: !!courseId });
-  const [phase, setPhase] = useState<Phase>("check");
+  const [phase, setPhase] = useState<Phase>(past ? "over" : "check");
   const [voice, setVoice] = useState<VoiceSession>();
   const [problem, setProblem] = useState("");
   const [captions, setCaptions] = useState<Caption[]>([]);
   const [reason, setReason] = useState("");
-  const [sessionId, setSessionId] = useState("");
+  const [sessionId, setSessionId] = useState(past ?? "");
   const [level, setLevel] = useState(0);
   const [tutorLevel, setTutorLevel] = useState(0);
   const end = useRef<HTMLDivElement>(null);
@@ -67,13 +78,25 @@ function Talk() {
     queryKey: ["conversation", sessionId],
     queryFn: () => conversation.getConversation({ sessionId }),
     enabled: phase === "over" && !!sessionId,
-    // The voice service writes the result just after the socket closes.
-    refetchInterval: (q) => (q.state.data?.session?.status === "active" && q.state.dataUpdateCount < 10 ? 1000 : false),
+    // The voice service writes the result just after the socket closes, and a model judges it a little later.
+    refetchInterval: (q) => {
+      const s = q.state.data?.session;
+      return (!s || s.status === "active" || s.judgment === "") && q.state.dataUpdateCount < 40 ? 1500 : false;
+    },
   });
+  const judgment = result.data?.session?.judgment ?? "";
+  // Once judged, the path and the history change: the conversation may be done, and it has earned its XP.
+  useEffect(() => {
+    if (judgment !== "judged") return;
+    void qc.invalidateQueries({ queryKey: ["dashboard"] });
+    void qc.invalidateQueries({ queryKey: ["history"] });
+    void list.refetch();
+  }, [judgment, qc, list.refetch]);
 
-  if (list.isPending) return <Spinner label={m.loading} />;
+  if (list.isPending || (past && result.isPending)) return <Spinner label={m.loading} />;
   if (list.isError) return <LoadError error={list.error} onRetry={() => list.refetch()} />;
-  const conv = list.data.conversations.find((c) => c.id === conversationId);
+  if (result.isError) return <LoadError error={result.error} onRetry={() => result.refetch()} />;
+  const conv = list.data.conversations.find((c) => c.id === conversationId) ?? result.data?.conversation;
   const back = (
     <Link to="/$subject" params={{ subject }} className={buttonClass("ghost", "-ml-4")}>
       <ArrowLeft size={16} /> {m.backToLearn}
@@ -213,6 +236,7 @@ function Talk() {
               )}
             </div>
           )}
+          {phase === "over" && session?.status === "ended" && <Outcome session={session} />}
           <div className="max-h-[50vh] space-y-2 overflow-y-auto" aria-live="polite">
             {shown.map((c) => (
               <div key={c.n} className={c.speaker === "tutor" ? "pr-8" : "pl-8 text-right"}>
@@ -233,7 +257,7 @@ function Talk() {
             </Button>
           ) : (
             <div className="flex flex-wrap gap-2">
-              {conv.available && (
+              {conv.available && !session?.done && (
                 <Button
                   variant="secondary"
                   onClick={() => {
@@ -243,6 +267,7 @@ function Talk() {
                     setSessionId("");
                     setProblem("");
                     setPhase("check");
+                    void list.refetch();
                   }}
                 >
                   {m.talkAgain}
@@ -257,6 +282,42 @@ function Talk() {
             </div>
           )}
         </Card>
+      )}
+    </div>
+  );
+}
+
+/** Outcome says how a conversation went once judged: done, or how much of it, with what it earned and what to work on. */
+function Outcome({ session }: { session: ConversationSession }) {
+  const { m } = useI18n();
+  if (session.judgment === "") return <Spinner label={m.conversationJudging} />;
+  if (session.judgment === "failed") return <p className="text-sm text-muted">{m.conversationJudgingFailed}</p>;
+  const met = session.criteria.filter((c) => c.met).length;
+  return (
+    <div className="space-y-2 rounded-xl bg-page p-4 text-sm">
+      <p className="flex items-start gap-2 font-medium">
+        {session.done ? (
+          <CheckCircle size={20} weight="fill" className="shrink-0 text-good" />
+        ) : (
+          <XCircle size={20} weight="fill" className="shrink-0 text-bad" />
+        )}
+        <span>
+          {session.blownOff
+            ? m.conversationBlownOff
+            : session.done
+              ? m.conversationDone(session.xp)
+              : m.conversationNotDone(met, session.criteria.length, session.xp)}
+        </span>
+      </p>
+      {!session.done && session.feedback.length > 0 && (
+        <div className="space-y-1 pl-7">
+          <div className="text-xs font-semibold tracking-wide text-muted uppercase">{m.nextTime}</div>
+          <ul className="list-disc space-y-0.5 pl-4 text-muted">
+            {session.feedback.map((f) => (
+              <li key={f}>{f}</li>
+            ))}
+          </ul>
+        </div>
       )}
     </div>
   );

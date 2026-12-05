@@ -9,12 +9,13 @@ import caretRight from "../assets/icons/caret-right.svg";
 import checkCircle from "../assets/icons/check-circle.svg";
 import listBullets from "../assets/icons/list-bullets.svg";
 import magnifyingGlass from "../assets/icons/magnifying-glass.svg";
+import microphone from "../assets/icons/microphone.svg";
 import { m, tx } from "../lib/i18n.ts";
 import { Action, colors, Icon, Muted, Quiet } from "../lib/ui.tsx";
 import { Rich } from "./Rich.tsx";
 
 /** TaskKind is the kind of a task, as its proto names it. */
-export type TaskKind = "diagnostic" | "lesson" | "review" | "reading" | "quiz" | "recall";
+export type TaskKind = "diagnostic" | "lesson" | "review" | "reading" | "quiz" | "recall" | "conversation";
 
 /** taskIcon is the icon of a kind of task, on its chip and its place on the Learn page's path, as on the web. */
 export function taskIcon(kind: TaskKind): ImageAsset {
@@ -25,6 +26,7 @@ export function taskIcon(kind: TaskKind): ImageAsset {
     reading: listBullets,
     quiz: calendarCheck,
     recall: checkCircle,
+    conversation: microphone,
   }[kind];
 }
 
@@ -35,6 +37,7 @@ export function taskTone(kind: TaskKind): { fg: string; bg: string } {
     case "review":
       return { fg: c.warn, bg: c["warn-soft"] };
     case "quiz":
+    case "conversation":
       return { fg: c.good, bg: c["good-soft"] };
     case "diagnostic":
       return { fg: c.muted, bg: c.line };
@@ -65,7 +68,7 @@ export function TaskKindChip(props: { task: Task; label: string }) {
 }
 
 /** describeTask is what a task card says about a task, or nothing for a task the app does not know. */
-export function describeTask(task: Task): { label: string; title: string; detail: string; xp: number } | undefined {
+export function describeTask(task: Task): { label: string; title: string; detail: string; xp: number; optional?: boolean } | undefined {
   const k = task.kind;
   switch (k.case) {
     case "diagnostic":
@@ -87,6 +90,14 @@ export function describeTask(task: Task): { label: string; title: string; detail
       return { label: m().reading, title: tx(k.value.title), detail: m().readingBody(k.value.words, k.value.questions), xp: k.value.xp };
     case "recall":
       return { label: m().byHeart, title: m().byHeart, detail: m().byHeartBody(k.value.items), xp: 0 };
+    case "conversation":
+      return {
+        label: m().conversation,
+        title: tx(k.value.title),
+        detail: m().conversationTaskBody(k.value.minutes, k.value.criteria),
+        xp: k.value.xp,
+        optional: true,
+      };
     case "quiz":
       return {
         label: m().quiz,
@@ -108,6 +119,8 @@ export function sameTask(a: Task, b: Task): boolean {
       return a.kind.value.topicId === (b.kind.value as { topicId: string }).topicId;
     case "reading":
       return a.kind.value.passageId === (b.kind.value as { passageId: string }).passageId;
+    case "conversation":
+      return a.kind.value.conversationId === (b.kind.value as { conversationId: string }).conversationId;
     default:
       return true;
   }
@@ -197,6 +210,9 @@ export function TaskCard(props: {
             <View style={{ flex: 1, gap: 6 }}>
               <View style={{ alignItems: "center", flexDirection: "row", flexWrap: "wrap", gap: 8 }}>
                 <TaskKindChip task={props.task} label={a().label} />
+                <If when={a().optional}>
+                  <Text style={{ color: colors().muted, fontSize: 12, fontWeight: "600" }}>{m().byHeartOptional}</Text>
+                </If>
                 <If when={[fromCourse(props.task), a().xp > 0 ? `${a().xp} XP` : ""].filter(Boolean).join(" · ")}>
                   {(line) => <Text style={{ color: colors().muted, fontSize: 12, fontWeight: "600" }}>{line()}</Text>}
                 </If>
@@ -217,7 +233,11 @@ export function TaskCard(props: {
           <If when={props.extra}>
             <Quiet
               label={
-                props.task.kind.case === "diagnostic" && props.task.kind.value.supplemental ? m().skipSupplemental : m().skipDiagnostic
+                props.task.kind.case === "conversation"
+                  ? m().skipConversation
+                  : props.task.kind.case === "diagnostic" && props.task.kind.value.supplemental
+                    ? m().skipSupplemental
+                    : m().skipDiagnostic
               }
               disabled={props.busy}
               onPress={() => props.extra?.()}

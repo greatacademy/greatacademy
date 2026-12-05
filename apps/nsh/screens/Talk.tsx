@@ -1,11 +1,18 @@
-import type { Conversation, GetConversationResponse } from "@ga/proto/conversation/v1/conversation_pb";
+import type {
+  Conversation,
+  Session as ConversationSession,
+  GetConversationResponse,
+  ListConversationsResponse,
+} from "@ga/proto/conversation/v1/conversation_pb";
 import { cleanup, type JSX, Scroll, type ScrollRef, signal, Text, View } from "nsh";
 import { NavPage } from "nsh/base";
+import checkCircle from "../assets/icons/check-circle.svg";
+import xCircle from "../assets/icons/x-circle.svg";
 import { m, tx } from "../lib/i18n.ts";
 import { nav } from "../lib/nav.ts";
 import { markChanged, query } from "../lib/query.ts";
 import { conversation } from "../lib/rpc.ts";
-import { Action, Card, colors, ErrorNote, headerStyle, Loaded, Muted, Quiet, Skeleton } from "../lib/ui.tsx";
+import { Action, Card, colors, ErrorNote, headerStyle, Icon, Loaded, Muted, Quiet, Skeleton } from "../lib/ui.tsx";
 import { isDenied, VoiceSession, voiceAvailable } from "../lib/voice.ts";
 import { Header } from "./Header.tsx";
 import { Illustration } from "./Illustration.tsx";
@@ -19,7 +26,7 @@ interface Caption {
   readonly text: string;
 }
 
-/** conversationsQuery reads the conversations of a course, which the Learn tab and the Talk page share. */
+/** conversationsQuery reads the conversations of a course, as the Talk page offers them. */
 export function conversationsQuery(courseId: () => string | undefined) {
   return query(
     courseId,
@@ -28,45 +35,42 @@ export function conversationsQuery(courseId: () => string | undefined) {
   );
 }
 
-/** Conversations lists the spoken conversations of the current course on the Learn tab, as the web does, when it offers any. */
-export function Conversations(props: { courseId: string; visible: () => boolean }) {
-  const rpc = conversationsQuery(() => (props.visible() && props.courseId) || undefined);
-  const note = () => {
-    const u = rpc()?.unavailable;
-    if (u === "voice-off") return m().conversationsOff;
-    if (u === "daily-limit") return m().conversationsDailyLimit;
-    if (u === "speech-daily") return m().speechDailyUsed;
-    return u === "speech-monthly" ? m().speechMonthlyUsed : "";
-  };
-  const left = () => rpc()?.speechMinutesLeft ?? 0;
+/** unavailableNote says why the conversations of a course cannot be had now, or nothing. */
+function unavailableNote(list: ListConversationsResponse | undefined, conv: Conversation): string {
+  const u = list?.unavailable;
+  if (u === "voice-off") return m().conversationsOff;
+  if (u === "daily-limit") return m().conversationsDailyLimit;
+  if (u === "speech-daily") return m().speechDailyUsed;
+  if (u === "speech-monthly") return m().speechMonthlyUsed;
+  return (list?.speechMinutesLeft ?? 0) < conv.minutes ? m().speechTooShort : m().conversationNotOffered;
+}
+
+/** Outcome is how a conversation went once judged, as on the web: done or not, its XP, and what to try next time. */
+function Outcome(props: { session: ConversationSession }) {
+  const s = () => props.session;
+  const met = () => s().criteria.filter((c) => c.met).length;
   return (
-    <If when={(rpc()?.conversations.length ?? 0) > 0}>
-      <View style={{ gap: 8 }}>
-        <Text style={{ color: colors().ink, fontSize: 18, fontWeight: "600", marginTop: 4 }}>{m().conversations}</Text>
-        <Muted>{note() || `${m().conversationsHint} ${m().speechMinutesLeft(left())}`}</Muted>
-        <Each of={rpc()?.conversations ?? []} key={(c) => c.id}>
-          {(c) => (
-            <Card>
-              <View style={{ alignItems: "center", flexDirection: "row", gap: 12 }}>
-                <Illustration path={c().illustration} width={72} thumb />
-                <View style={{ flex: 1, gap: 2 }}>
-                  <Text style={{ color: colors().ink, fontSize: 15, fontWeight: "500" }}>{tx(c().title)}</Text>
-                  <Muted>
-                    {c().available || note()
-                      ? m().aboutMinutes(c().minutes)
-                      : left() < c().minutes
-                        ? m().speechTooShort
-                        : m().conversationNotOffered}
-                  </Muted>
-                </View>
-                <If when={c().available}>
-                  <Quiet label={m().talk} onPress={() => nav.push({ name: "talk", courseId: props.courseId, conversationId: c().id })} />
-                </If>
-              </View>
-            </Card>
-          )}
-        </Each>
-      </View>
+    <If when={s().judgment !== ""} else={<Muted>{m().conversationJudging}</Muted>}>
+      <If when={s().judgment !== "failed"} else={<Muted>{m().conversationJudgingFailed}</Muted>}>
+        <View style={{ backgroundColor: colors().page, borderRadius: 12, gap: 6, padding: 12 }}>
+          <View style={{ alignItems: "flex-start", flexDirection: "row", gap: 8 }}>
+            <Icon src={s().done ? checkCircle : xCircle} size={20} color={s().done ? colors().good : colors().bad} />
+            <Text style={{ color: colors().ink, flex: 1, fontSize: 15, fontWeight: "500" }}>
+              {s().blownOff
+                ? m().conversationBlownOff
+                : s().done
+                  ? m().conversationDone(s().xp)
+                  : m().conversationNotDone(met(), s().criteria.length, s().xp)}
+            </Text>
+          </View>
+          <If when={!s().done && s().feedback.length > 0}>
+            <View style={{ gap: 2, paddingLeft: 28 }}>
+              <Text style={{ color: colors().muted, fontSize: 12, fontWeight: "600" }}>{m().nextTime}</Text>
+              <Each of={s().feedback}>{(f) => <Muted>{`• ${f()}`}</Muted>}</Each>
+            </View>
+          </If>
+        </View>
+      </If>
     </If>
   );
 }
@@ -95,14 +99,14 @@ function Line(props: { caption: Caption; report?: JSX.Element | undefined }) {
 }
 
 /** Live is a conversation in progress or over: the levels, the captions and what to do next. */
-function Live(props: { conv: Conversation; courseId: string }) {
-  const phase = signal<Phase>("check");
+function Live(props: { conv: Conversation; courseId: string; past?: string | undefined; note: string }) {
+  const phase = signal<Phase>(props.past ? "over" : "check");
   const voice = signal<VoiceSession | undefined>(undefined);
   const problem = signal("");
   const captions = signal<readonly Caption[]>([]);
   const reason = signal("");
   const result = signal<GetConversationResponse | undefined>(undefined);
-  const sessionId = signal("");
+  const sessionId = signal(props.past ?? "");
   const level = signal(0);
   const tutorLevel = signal(0);
   let scroll: ScrollRef | undefined;
@@ -135,19 +139,24 @@ function Live(props: { conv: Conversation; courseId: string }) {
     }
   };
 
-  // The voice service writes the result just after the socket closes, so it is read again a few times.
+  // The voice service writes the result just after the socket closes, and a model judges it a little later, so it is
+  // read again until judged. Once judged, the path and the history change: the conversation may be done.
   const summarize = async (sessionId: string) => {
-    for (let i = 0; i < 10 && !gone; i++) {
+    for (let i = 0; i < 40 && !gone; i++) {
       try {
         const r = await conversation.getConversation({ sessionId });
         result.set(r);
-        if (r.session?.status !== "active") return;
+        if (r.session?.status !== "active" && r.session?.judgment !== "") {
+          markChanged();
+          return;
+        }
       } catch {
         return;
       }
-      await new Promise((done) => setTimeout(done, 1000));
+      await new Promise((done) => setTimeout(done, 1500));
     }
   };
+  if (props.past) void summarize(props.past);
 
   const begin = async () => {
     const v = voice();
@@ -228,6 +237,9 @@ function Live(props: { conv: Conversation; courseId: string }) {
               <Bar share={level()} color={colors().good} />
               <Action label={m().beginConversation} disabled={!props.conv.available} onPress={() => void begin()} />
             </If>
+            <If when={!props.conv.available}>
+              <Muted>{props.note}</Muted>
+            </If>
           </Card>
         </If>
 
@@ -267,6 +279,7 @@ function Live(props: { conv: Conversation; courseId: string }) {
               <If when={session()?.status === "ended" && (result()?.lines.length ?? 0) === 0 && captions().length > 0}>
                 <Muted>{m().transcriptNotKept}</Muted>
               </If>
+              <If when={session()?.status === "ended" ? session() : undefined}>{(s) => <Outcome session={s()} />}</If>
             </If>
             <View style={{ gap: 10 }}>
               <Each of={[...shown().entries()]}>
@@ -293,7 +306,8 @@ function Live(props: { conv: Conversation; courseId: string }) {
               when={phase() === "live"}
               else={
                 <View style={{ gap: 8 }}>
-                  <If when={props.conv.available}>
+                  {/* A conversation done is off the path, and is not had again. */}
+                  <If when={props.conv.available && !session()?.done}>
                     <Quiet label={m().talkAgain} onPress={again} />
                   </If>
                   <Quiet label={m().backToLearn} onPress={() => nav.pop()} />
@@ -312,23 +326,34 @@ function Live(props: { conv: Conversation; courseId: string }) {
   );
 }
 
-/** Talk is one spoken conversation with the AI tutor (S6): a microphone check, live captions, and how it went. */
-export function Talk(props: { courseId: string; conversationId: string }) {
+/**
+ * Talk is one spoken conversation with the AI tutor (S6): a microphone check, live captions, and how it went once
+ * judged, which also takes a conversation done off the path. With `sessionId`, it shows a conversation had before.
+ */
+export function Talk(props: { courseId: string; conversationId: string; sessionId?: string | undefined }) {
   const rpc = conversationsQuery(() => props.courseId);
+  // A conversation had before is read with its session, which names it even once it is no longer offered.
+  const past = query(
+    () => props.sessionId,
+    (id) => ["conversation", id],
+    (id, { signal: abort }) => conversation.getConversation({ sessionId: id }, { signal: abort }),
+  );
   return (
-    <NavPage headerStyle={headerStyle()} title={m().conversations} header={<Header title={m().conversations} />}>
+    <NavPage headerStyle={headerStyle()} title={m().conversation} header={<Header title={m().conversation} />}>
       <View style={{ backgroundColor: colors().page, flex: 1 }}>
         <Loaded rpc={rpc} skeleton={<Skeleton rows={3} />}>
           {(data) => (
             <If
-              when={data().conversations.find((c) => c.id === props.conversationId)}
+              when={data().conversations.find((c) => c.id === props.conversationId) ?? past()?.conversation}
               else={
                 <View style={{ padding: 16 }}>
-                  <Muted>{m().conversationNotOffered}</Muted>
+                  <If when={!props.sessionId || past()} else={<Skeleton rows={3} />}>
+                    <Muted>{m().conversationNotOffered}</Muted>
+                  </If>
                 </View>
               }
             >
-              {(conv) => <Live conv={conv()} courseId={props.courseId} />}
+              {(conv) => <Live conv={conv()} courseId={props.courseId} past={props.sessionId} note={unavailableNote(data(), conv())} />}
             </If>
           )}
         </Loaded>

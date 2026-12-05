@@ -582,7 +582,8 @@ function StepsFlow(props: {
     const pending = props.answered();
     return sessionSteps({
       // A By Heart session shows its steps as a review does: a segment a question, judged at once.
-      kind: task?.case === "recall" ? "review" : (task?.case ?? "diagnostic"),
+      // A conversation is never played here: it has a page of its own.
+      kind: task?.case === "recall" ? "review" : task?.case === "conversation" || !task?.case ? "diagnostic" : task.case,
       index: question.index,
       total: task?.case === "diagnostic" ? task.value.maxQuestions : question.total,
       ...(lesson && {

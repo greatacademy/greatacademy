@@ -37,6 +37,9 @@ service LearningService {
   rpc StartTask(StartTaskRequest) returns (StartTaskResponse);
   // SkipDiagnostic places the learner at the beginning of the course.
   rpc SkipDiagnostic(SkipDiagnosticRequest) returns (SkipDiagnosticResponse);
+  // SkipConversation skips the conversation offered on the path, which is optional: it is not offered again, and
+  // nothing is earned or lost.
+  rpc SkipConversation(SkipConversationRequest) returns (SkipConversationResponse);
   // RetakeDiagnostic starts a course's diagnostic over: the topics it placed
   // are asked again, while topics taught in lessons, XP and history stay.
   // Only the learner's supervisor retakes it.
@@ -388,7 +391,24 @@ message Task {
     QuizTask quiz = 4;
     ReadingTask reading = 5;
     RecallTask recall = 6;
+    ConversationTask conversation = 7;
   }
+}
+
+// ConversationTask is the spoken conversation that closes a unit: optional, after the other tasks, and had on the
+// conversation's own page rather than started with StartTask.
+message ConversationTask {
+  string conversation_id = 1;
+  ga.common.v1.Text title = 2;
+  // task tells the learner what to do in it.
+  ga.common.v1.Text task = 3;
+  int32 minutes = 4;
+  // xp is what it earns once every criterion is met: its minutes.
+  int32 xp = 5;
+  // illustration is the path of its scene, as Conversation.illustration; empty when there is none.
+  string illustration = 6;
+  // criteria counts what the learner must do in it.
+  int32 criteria = 7;
 }
 
 // RecallTask is a By Heart session: never among the tasks offered, it is what its session carries out.
@@ -545,6 +565,13 @@ message SkipDiagnosticRequest {
 }
 
 message SkipDiagnosticResponse {}
+
+message SkipConversationRequest {
+  string course_id = 1;
+  string conversation_id = 2;
+}
+
+message SkipConversationResponse {}
 
 message RetakeDiagnosticRequest {
   string course_id = 1;
@@ -1061,7 +1088,9 @@ message ListSessionsResponse {
   repeated FinishedSession sessions = 1;
 }
 
-// FinishedSession is one line of a learner's history; GetSession returns the whole session.
+// FinishedSession is one line of a learner's history; GetSession returns the whole session, and a conversation's,
+// whose id is its conversation session's, ConversationService.GetConversation. A conversation counts its criteria as
+// asked and those met as correct.
 message FinishedSession {
   string id = 1;
   Task task = 2;

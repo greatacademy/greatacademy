@@ -286,6 +286,8 @@ export function startRun(c: CourseEntry, task: Task, state: LearnerState, now: n
     }
     case "recall":
       throw new Error("a By Heart session starts from the learner's items (startRecall)");
+    case "conversation":
+      throw new Error("a conversation is had on the voice service (ConversationService.StartConversation)");
   }
 }
 

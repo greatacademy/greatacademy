@@ -147,7 +147,7 @@ function App() {
             case "session":
               return <Player sessionId={route.sessionId} learnerId={route.learnerId} />;
             case "talk":
-              return <Talk courseId={route.courseId} conversationId={route.conversationId} />;
+              return <Talk courseId={route.courseId} conversationId={route.conversationId} sessionId={route.sessionId} />;
             case "sign-in":
               return <SignIn />;
             case "sign-up":

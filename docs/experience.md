@@ -59,6 +59,8 @@ A topic's page and a session belong to the subject of their course and show its 
 
 **By Heart.** A subject with items kept by heart, as Chinese's characters and recited texts, has a fourth page ([By Heart §7](by-heart.md#7-what-the-learner-sees)): how many items are due and how many are new, a button that begins a session, the week ahead, and what has been gathered, by kind, each item lit by how firmly it is held and opened to look at whole, with its picture and a button that plays it. A session runs as a task does, on the same screen: after each answer the verdict comes with the whole item, heard once, and an item missed comes back later in the session. Learn shows a card for it after the tasks, marked optional, once ten items are due. It does not start while a task is in progress.
 
+**A conversation.** A unit of a spoken subject may close with a conversation with the AI tutor, offered on the Learn path after the other tasks when it can be had ([Learning engine §5](learning-engine.md#5-tasks)). Its card names the scene, its minutes and how many things the task asks, is marked optional, and has Talk and Skip; skipping removes it for good, after which nothing lists it. Talk opens its page, which fills the screen as a session does: the task, a microphone check, then the tutor's and the learner's levels and the captions as they speak. Once it ends, the page says it is being judged, then how it went: done, with the XP earned, or how many of the task's things were done, the XP and what to try next time, the conversation staying on the path. A conversation done is not had again. Those had stand in the recent tasks and the history with their XP, each opening its page with the captions kept and how it went; a guardian sees them without opening them, since they are the learner's own words.
+
 ## 4. Arrangement
 
 **Web.**
@@ -69,6 +71,7 @@ A topic's page and a session belong to the subject of their course and show its 
 | `/{subject}` | Learn |
 | `/{subject}/progress` | Progress |
 | `/{subject}/history` | History of finished tasks |
+| `/{subject}/talk/{conversation}` | A spoken conversation; with `?session=`, one had before and how it went |
 | `/{subject}/course` | Course |
 | `/{subject}/topics/{topic}` | A topic to reread |
 | `/session/{id}` | A task |

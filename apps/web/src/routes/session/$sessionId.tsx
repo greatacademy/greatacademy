@@ -347,7 +347,8 @@ function StepsFlow({
   const [viewing, setViewing] = useState<StepTarget>();
   const task = session.task?.kind;
   // A By Heart session shows its steps as a review does: a segment a question, judged at once.
-  const kind = task?.case === "recall" ? "review" : (task?.case ?? "diagnostic");
+  // A conversation never runs as a session; it is had on its own page.
+  const kind = task?.case === "recall" ? "review" : task?.case === "conversation" || !task?.case ? "diagnostic" : task.case;
   const parts = (question.problem?.parts ?? 0) > 1 ? (question.problem?.parts ?? 1) : 1;
   const groups = sessionSteps({
     kind,

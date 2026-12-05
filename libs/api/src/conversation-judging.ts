@@ -15,7 +15,10 @@ import {
 
 import { conversationJudgmentRoute, type QualifiedRoute } from "./capabilities.ts";
 import type { JudgingDeps } from "./judging.ts";
+import { joinLeague } from "./league.ts";
+import type { CourseEntry } from "./registry.ts";
 import { decryptSecret } from "./secrets.ts";
+import { appendTo } from "./sessions.ts";
 import { type Served, watchJudgment } from "./watch.ts";
 
 /**
@@ -24,11 +27,14 @@ import { type Served, watchJudgment } from "./watch.ts";
  * conversation goes to its route of use judgment, under the conversation scope, the primary and then the backup, and
  * the result is the share of criteria met. A conversation without criteria is not judged, and one in which the learner
  * said nothing has met none. Only where the transcript is kept are the judge's notes and quotations kept; every call
- * is recorded with its cost, failed ones too. It never throws: a failure is recorded as such.
+ * is recorded with its cost, failed ones too. The verdict is appended to the learner's events, which credits its XP and,
+ * once every criterion is met, takes the conversation off the path (settleConversation). It never throws: a failure is
+ * recorded as such, and the conversation stays on the path with nothing earned.
  */
 export async function judgeEndedConversation(
   db: Db,
   deps: JudgingDeps | undefined,
+  c: CourseEntry,
   row: ConversationRow,
   def: ConversationDef,
   lines: readonly ConversationLine[],
@@ -38,11 +44,12 @@ export async function judgeEndedConversation(
   const criteria = def.criteria ?? [];
   if (criteria.length === 0 || !def.goals) return;
   if (!learnerSpoke(lines)) {
-    await judgeConversation(db, row.id, {
+    const judged = await judgeConversation(db, row.id, {
       score: 0,
-      met: Object.fromEntries(criteria.map((c) => [criterionKey(c), false])),
+      met: Object.fromEntries(criteria.map((x) => [criterionKey(x), false])),
       verdict: null,
     });
+    if (judged) await settleConversation(db, c, row, def, 0, criteria.length, now, true);
     return;
   }
   const calls: NewCall[] = [];
@@ -109,11 +116,13 @@ export async function judgeEndedConversation(
       verdicts.push(found);
     }
     const met = Object.fromEntries(verdicts.map((v) => [`${v.id}@${v.version}`, v.met]));
-    await judgeConversation(db, row.id, {
-      score: verdicts.filter((v) => v.met).length / verdicts.length,
+    const metCount = verdicts.filter((v) => v.met).length;
+    const judged = await judgeConversation(db, row.id, {
+      score: metCount / verdicts.length,
       met,
       verdict: kept ? { criteria: verdicts, feedback: feedback.slice(0, 2) } : null,
     });
+    if (judged) await settleConversation(db, c, row, def, metCount, verdicts.length, now, false);
     const watched: Served[] = [...served.values()];
     await watchJudgment(db, deps, { id: row.id, learnerId: row.learnerId, scope: "conversation", task, text, served: watched, list }, now);
   } catch {
@@ -121,4 +130,30 @@ export async function judgeEndedConversation(
   } finally {
     await recordCalls(db, calls);
   }
+}
+
+/**
+ * settleConversation appends a judged conversation's event, by its session: what it earns, and whether it is done. A
+ * conversation in which the learner said nothing is blown off, as a task rushed through is.
+ */
+async function settleConversation(
+  db: Db,
+  c: CourseEntry,
+  row: ConversationRow,
+  def: ConversationDef,
+  met: number,
+  criteria: number,
+  now: number,
+  silent: boolean,
+): Promise<void> {
+  await db.transaction(async (tx) => {
+    await appendTo(
+      tx,
+      row.learnerId,
+      c,
+      { type: "conversation", at: now, conversation: def.id, minutes: def.minutes, met, criteria, ...(silent && { blownOff: true }) },
+      row.id,
+    );
+    await joinLeague(tx, row.learnerId, now);
+  });
 }

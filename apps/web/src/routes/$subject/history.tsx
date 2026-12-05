@@ -2,6 +2,7 @@ import { ArrowLeft, CheckCircle, XCircle } from "@phosphor-icons/react";
 import { useQuery } from "@tanstack/react-query";
 import { createFileRoute, Link } from "@tanstack/react-router";
 
+import { taskLabel } from "../../components/LearnDashboard.tsx";
 import { LoadError } from "../../components/LoadError.tsx";
 import { Markdown } from "../../components/Markdown.tsx";
 import { buttonClass, Card, Spinner } from "../../components/ui.tsx";
@@ -54,44 +55,49 @@ function History() {
           <div className="grid gap-2">
             {d.sessions.map((s) => {
               const task = s.task?.kind;
-              const label =
-                task?.case === "lesson"
-                  ? m.lesson
-                  : task?.case === "review"
-                    ? m.review
-                    : task?.case === "quiz"
-                      ? m.quiz
-                      : task?.case === "reading"
-                        ? m.reading
-                        : m.diagnostic;
-              return (
-                <Link key={s.id} to="/session/$sessionId" params={{ sessionId: s.id }} className="block min-w-0">
-                  <Card className="flex items-center gap-3 p-4 transition hover:border-accent/50">
-                    {s.passed ? (
-                      <CheckCircle size={22} weight="fill" className="shrink-0 text-good" />
-                    ) : (
-                      <XCircle size={22} weight="fill" className="shrink-0 text-bad" />
-                    )}
-                    <div className="min-w-0 flex-1">
-                      <div className="truncate font-medium">
-                        {task?.case === "lesson" || task?.case === "review" || task?.case === "reading" ? (
-                          <Markdown source={tx(task.value.title)} inline />
-                        ) : (
-                          label
-                        )}
-                      </div>
-                      <div className="text-xs text-muted">
-                        {label} · {time.format(new Date(Number(s.completedAt)))}
-                        {s.blownOff && <span className="text-warn"> · {m.blownOffShort}</span>}
-                      </div>
+              const label = taskLabel(m, task?.case);
+              const card = (
+                <Card key={s.id} className="flex items-center gap-3 p-4 transition hover:border-accent/50">
+                  {s.passed ? (
+                    <CheckCircle size={22} weight="fill" className="shrink-0 text-good" />
+                  ) : (
+                    <XCircle size={22} weight="fill" className="shrink-0 text-bad" />
+                  )}
+                  <div className="min-w-0 flex-1">
+                    <div className="truncate font-medium">
+                      {task?.case === "lesson" || task?.case === "review" || task?.case === "reading" || task?.case === "conversation" ? (
+                        <Markdown source={tx(task.value.title)} inline />
+                      ) : (
+                        label
+                      )}
                     </div>
-                    {task?.case !== "diagnostic" && (
-                      <div className="shrink-0 text-right text-sm text-muted">
-                        <div>{m.score(s.correct, s.asked)}</div>
-                        <div className={s.xp < 0 ? "text-bad" : ""}>{m.earnedOf(s.xp, s.fullXp)}</div>
-                      </div>
-                    )}
-                  </Card>
+                    <div className="text-xs text-muted">
+                      {label} · {time.format(new Date(Number(s.completedAt)))}
+                      {s.blownOff && <span className="text-warn"> · {m.blownOffShort}</span>}
+                    </div>
+                  </div>
+                  {task?.case !== "diagnostic" && (
+                    <div className="shrink-0 text-right text-sm text-muted">
+                      <div>{m.score(s.correct, s.asked)}</div>
+                      <div className={s.xp < 0 ? "text-bad" : ""}>{m.earnedOf(s.xp, s.fullXp)}</div>
+                    </div>
+                  )}
+                </Card>
+              );
+              // A conversation opens on its own page, with how it went.
+              return task?.case === "conversation" ? (
+                <Link
+                  key={s.id}
+                  to="/$subject/talk/$conversationId"
+                  params={{ subject, conversationId: task.value.conversationId }}
+                  search={{ session: s.id }}
+                  className="block min-w-0"
+                >
+                  {card}
+                </Link>
+              ) : (
+                <Link key={s.id} to="/session/$sessionId" params={{ sessionId: s.id }} className="block min-w-0">
+                  {card}
                 </Link>
               );
             })}

@@ -14,7 +14,7 @@ export type Route =
   | { name: "history"; courseId: string; learnerId?: string }
   | { name: "by-heart"; courseId: string }
   | { name: "session"; sessionId: string; learnerId?: string }
-  | { name: "talk"; courseId: string; conversationId: string }
+  | { name: "talk"; courseId: string; conversationId: string; sessionId?: string }
   | { name: "sign-in" }
   | { name: "sign-up" }
   | { name: "forgot-password" }

@@ -11,6 +11,7 @@ import {
   Exam,
   Heart,
   type Icon,
+  Microphone,
 } from "@phosphor-icons/react";
 import { type ReactNode, useState } from "react";
 
@@ -19,7 +20,7 @@ import { Markdown } from "./Markdown.tsx";
 import { Button } from "./ui.tsx";
 
 /** TaskKind is a kind of task, as the dashboard offers it and a session runs it. */
-export type TaskKind = "diagnostic" | "lesson" | "review" | "reading" | "quiz" | "recall";
+export type TaskKind = "diagnostic" | "lesson" | "review" | "reading" | "quiz" | "recall" | "conversation";
 
 /** taskTone is the colors that mark a kind of task wherever it is named: its chip, its icon and its place on the path. */
 export const taskTone: Record<TaskKind, string> = {
@@ -29,6 +30,7 @@ export const taskTone: Record<TaskKind, string> = {
   reading: "bg-accent-soft text-accent",
   quiz: "bg-good-soft text-good",
   recall: "bg-subject-soft text-on-subject-soft",
+  conversation: "bg-good-soft text-good",
 };
 
 /** taskIcon is the icon of a kind of task. */
@@ -39,6 +41,7 @@ export const taskIcon: Record<TaskKind, Icon> = {
   reading: Article,
   quiz: Exam,
   recall: Heart,
+  conversation: Microphone,
 };
 
 /** TaskKindChip names a kind of task in its colors, with its icon. */
@@ -60,6 +63,8 @@ export function sameTask(a: Task, b: Task): boolean {
       return a.kind.value.topicId === (b.kind.value as { topicId: string }).topicId;
     case "reading":
       return a.kind.value.passageId === (b.kind.value as { passageId: string }).passageId;
+    case "conversation":
+      return a.kind.value.conversationId === (b.kind.value as { conversationId: string }).conversationId;
     default:
       return true;
   }
@@ -106,7 +111,7 @@ function Prerequisites({ builds }: { builds: readonly TopicLink[] }) {
 /**
  * TaskCard shows a task offered on the dashboard, on its path: the one to do now large, with its own button, and the
  * others after it as quieter rows. The path's node beside it carries the task's icon. A task that cannot start yet, as
- * those after a task in progress, has no `onStart` and no button.
+ * those after a task in progress, has no `onStart` and no button. A conversation is marked optional: it may be skipped.
  */
 export function TaskCard({
   task,
@@ -131,6 +136,7 @@ export function TaskCard({
   let detail: string;
   let xp = 0;
   let builds: readonly TopicLink[] = [];
+  let optional = false;
   // A foundation names the earlier course it comes from.
   const from = k.case === "lesson" || k.case === "review" ? tx(k.value.fromCourse) : "";
   switch (k.case) {
@@ -172,6 +178,13 @@ export function TaskCard({
       title = m.byHeart;
       detail = m.byHeartBody(k.value.items);
       break;
+    case "conversation":
+      label = m.conversation;
+      title = tx(k.value.title);
+      detail = m.conversationTaskBody(k.value.minutes, k.value.criteria);
+      xp = k.value.xp;
+      optional = true;
+      break;
   }
   return (
     <div
@@ -184,6 +197,7 @@ export function TaskCard({
       <div className="min-w-0 flex-1 space-y-1.5">
         <div className="flex flex-wrap items-center gap-2 text-xs">
           <TaskKindChip kind={k.case} label={label} />
+          {optional && <span className="rounded-full bg-page px-2 py-0.5 font-medium text-muted">{m.byHeartOptional}</span>}
           {from && <span className="rounded-full bg-page px-2 py-0.5 text-muted">{from}</span>}
           {xp > 0 && <span className="font-semibold text-accent tabular-nums">{xp} XP</span>}
         </div>

@@ -1,4 +1,4 @@
-import type { Essay, GetDashboardResponse, Task } from "@ga/proto/learning/v1/learning_pb";
+import type { Essay, FinishedSession, GetDashboardResponse, Task } from "@ga/proto/learning/v1/learning_pb";
 import { computed, effect, type JSX, platform, type Resource, signal, Text, View, windowSize } from "nsh";
 import checkCircle from "../assets/icons/check-circle.svg";
 import lightning from "../assets/icons/lightning.svg";
@@ -14,11 +14,11 @@ import { courseTitle, type Place, type PlaceSource, usePlace } from "../lib/subj
 import { colors, ErrorNote, Icon, Loaded, Muted, PullScroll, Quiet, Ring, Skeleton } from "../lib/ui.tsx";
 import { CourseBar } from "./CourseMap.tsx";
 import { SubjectStart } from "./CourseTab.tsx";
+import { openFinished } from "./History.tsx";
 import { firstPageReady } from "./Launch.tsx";
 import { CourseDone, PlacementReport, Promoted, StartEarlier } from "./PlacementReport.tsx";
 import { FixedReports } from "./ReportProblem.tsx";
 import { EarnedCard, ForecastCard, LeagueCard, useDashboard, WeeklyGoals } from "./SubjectCards.tsx";
-import { Conversations } from "./Talk.tsx";
 import { describeTask, sameTask, TaskCard } from "./TaskCard.tsx";
 
 /** ASIDE_FROM is the window width, in points, from which the cards sit in a column of ASIDE_WIDTH beside the tasks. */
@@ -177,6 +177,7 @@ function RecentSteps(props: { courseId: string; learnerId: string; visible: () =
     (courseId, { signal: abort }) => learning.listSessions({ courseId, learnerId: props.learnerId }, { signal: abort }),
   );
   const recent = () => rpc()?.sessions.slice(0, 3) ?? [];
+  const open = (s: FinishedSession) => openFinished(props.courseId, s, props.learnerId);
   // A path of its own, apart from what comes next: the order runs back in time here.
   return (
     <If when={recent().length > 0}>
@@ -203,12 +204,7 @@ function RecentSteps(props: { courseId: string; learnerId: string; visible: () =
           {(session) => {
             const about = () => (session().task ? describeTask(session().task as Task) : undefined);
             return (
-              <View
-                role="button"
-                onPress={() =>
-                  nav.push({ name: "session", sessionId: session().id, ...(props.learnerId && { learnerId: props.learnerId }) })
-                }
-              >
+              <View role={open(session()) ? "button" : undefined} onPress={open(session())}>
                 <PathRow node={<PathNode state="done" passed={session().passed} />}>
                   <View style={{ alignItems: "center", flexDirection: "row", gap: 8, paddingHorizontal: 4 }}>
                     <Text style={{ color: colors().ink, flex: 1, fontSize: 14, numberOfLines: 1 }}>{about()?.title ?? ""}</Text>
@@ -347,6 +343,23 @@ function Today(props: {
       await learning.skipDiagnostic({ courseId });
       props.dash.refetch();
     });
+  // A conversation is had on its own page, and may be skipped for good: it is optional.
+  const skipTalk = (courseId: string, conversationId: string) =>
+    act(async () => {
+      await learning.skipConversation({ courseId, conversationId });
+      props.dash.refetch();
+    });
+  const extra = (courseId: string, task: Task) => {
+    const k = task.kind;
+    if (k.case === "diagnostic") return () => void skip(courseId);
+    if (k.case === "conversation") return () => void skipTalk(courseId, k.value.conversationId);
+    return undefined;
+  };
+  const begin = (courseId: string, task: Task) => {
+    const k = task.kind;
+    if (k.case === "conversation") nav.push({ name: "talk", courseId, conversationId: k.value.conversationId });
+    else void start(courseId, task);
+  };
   // A wide window keeps the goals in a column beside the tasks, as the web's learn page does.
   const wide = () => windowSize().width >= ASIDE_FROM;
   // A followed learner's page shows their tasks without starting any: only the learner studies.
@@ -413,11 +426,11 @@ function Today(props: {
                       >
                         <TaskCard
                           task={task()}
-                          action={m().start}
+                          action={task().kind.case === "conversation" ? m().talk : m().start}
                           busy={busy()}
                           primary={first()}
-                          onStart={d().active || guarded() ? undefined : () => void start(d().courseId, task())}
-                          extra={!d().active && !guarded() && task().kind.case === "diagnostic" ? () => void skip(d().courseId) : undefined}
+                          onStart={d().active || guarded() ? undefined : () => begin(d().courseId, task())}
+                          extra={d().active || guarded() ? undefined : extra(d().courseId, task())}
                         />
                       </PathRow>
                     );
@@ -459,10 +472,9 @@ function Today(props: {
                   </If>
                 )}
               </If>
-              {/* Essays and conversations are the learner's own words, not opened to a guardian. */}
+              {/* Essays are the learner's own words, not opened to a guardian. */}
               <If when={!guarded()}>
                 <Essays essays={d().essays} />
-                <Conversations courseId={d().courseId} visible={props.visible} />
               </If>
               {/* Under the path, the cards keep as far from its line as the recent tasks do. */}
               <If when={!wide()}>

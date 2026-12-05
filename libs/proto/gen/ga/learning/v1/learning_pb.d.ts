@@ -1055,6 +1055,12 @@ export declare type Task = Message<"ga.learning.v1.Task"> & {
      */
     value: RecallTask;
     case: "recall";
+  } | {
+    /**
+     * @generated from field: ga.learning.v1.ConversationTask conversation = 7;
+     */
+    value: ConversationTask;
+    case: "conversation";
   } | { case: undefined; value?: undefined };
 };
 
@@ -1063,6 +1069,63 @@ export declare type Task = Message<"ga.learning.v1.Task"> & {
  * Use `create(TaskSchema)` to create a new message.
  */
 export declare const TaskSchema: GenMessage<Task>;
+
+/**
+ * ConversationTask is the spoken conversation that closes a unit: optional, after the other tasks, and had on the
+ * conversation's own page rather than started with StartTask.
+ *
+ * @generated from message ga.learning.v1.ConversationTask
+ */
+export declare type ConversationTask = Message<"ga.learning.v1.ConversationTask"> & {
+  /**
+   * @generated from field: string conversation_id = 1;
+   */
+  conversationId: string;
+
+  /**
+   * @generated from field: ga.common.v1.Text title = 2;
+   */
+  title?: Text | undefined;
+
+  /**
+   * task tells the learner what to do in it.
+   *
+   * @generated from field: ga.common.v1.Text task = 3;
+   */
+  task?: Text | undefined;
+
+  /**
+   * @generated from field: int32 minutes = 4;
+   */
+  minutes: number;
+
+  /**
+   * xp is what it earns once every criterion is met: its minutes.
+   *
+   * @generated from field: int32 xp = 5;
+   */
+  xp: number;
+
+  /**
+   * illustration is the path of its scene, as Conversation.illustration; empty when there is none.
+   *
+   * @generated from field: string illustration = 6;
+   */
+  illustration: string;
+
+  /**
+   * criteria counts what the learner must do in it.
+   *
+   * @generated from field: int32 criteria = 7;
+   */
+  criteria: number;
+};
+
+/**
+ * Describes the message ga.learning.v1.ConversationTask.
+ * Use `create(ConversationTaskSchema)` to create a new message.
+ */
+export declare const ConversationTaskSchema: GenMessage<ConversationTask>;
 
 /**
  * RecallTask is a By Heart session: never among the tasks offered, it is what its session carries out.
@@ -1587,6 +1650,39 @@ export declare type SkipDiagnosticResponse = Message<"ga.learning.v1.SkipDiagnos
  * Use `create(SkipDiagnosticResponseSchema)` to create a new message.
  */
 export declare const SkipDiagnosticResponseSchema: GenMessage<SkipDiagnosticResponse>;
+
+/**
+ * @generated from message ga.learning.v1.SkipConversationRequest
+ */
+export declare type SkipConversationRequest = Message<"ga.learning.v1.SkipConversationRequest"> & {
+  /**
+   * @generated from field: string course_id = 1;
+   */
+  courseId: string;
+
+  /**
+   * @generated from field: string conversation_id = 2;
+   */
+  conversationId: string;
+};
+
+/**
+ * Describes the message ga.learning.v1.SkipConversationRequest.
+ * Use `create(SkipConversationRequestSchema)` to create a new message.
+ */
+export declare const SkipConversationRequestSchema: GenMessage<SkipConversationRequest>;
+
+/**
+ * @generated from message ga.learning.v1.SkipConversationResponse
+ */
+export declare type SkipConversationResponse = Message<"ga.learning.v1.SkipConversationResponse"> & {
+};
+
+/**
+ * Describes the message ga.learning.v1.SkipConversationResponse.
+ * Use `create(SkipConversationResponseSchema)` to create a new message.
+ */
+export declare const SkipConversationResponseSchema: GenMessage<SkipConversationResponse>;
 
 /**
  * @generated from message ga.learning.v1.RetakeDiagnosticRequest
@@ -3446,7 +3542,9 @@ export declare type ListSessionsResponse = Message<"ga.learning.v1.ListSessionsR
 export declare const ListSessionsResponseSchema: GenMessage<ListSessionsResponse>;
 
 /**
- * FinishedSession is one line of a learner's history; GetSession returns the whole session.
+ * FinishedSession is one line of a learner's history; GetSession returns the whole session, and a conversation's,
+ * whose id is its conversation session's, ConversationService.GetConversation. A conversation counts its criteria as
+ * asked and those met as correct.
  *
  * @generated from message ga.learning.v1.FinishedSession
  */
@@ -4269,6 +4367,17 @@ export declare const LearningService: GenService<{
     methodKind: "unary";
     input: typeof SkipDiagnosticRequestSchema;
     output: typeof SkipDiagnosticResponseSchema;
+  },
+  /**
+   * SkipConversation skips the conversation offered on the path, which is optional: it is not offered again, and
+   * nothing is earned or lost.
+   *
+   * @generated from rpc ga.learning.v1.LearningService.SkipConversation
+   */
+  skipConversation: {
+    methodKind: "unary";
+    input: typeof SkipConversationRequestSchema;
+    output: typeof SkipConversationResponseSchema;
   },
   /**
    * RetakeDiagnostic starts a course's diagnostic over: the topics it placed

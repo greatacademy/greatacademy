@@ -1,7 +1,8 @@
-import { and, count, desc, eq, gte, isNotNull, isNull, lt, sql } from "drizzle-orm";
+import type { EngineEvent } from "@ga/engine";
+import { and, count, desc, eq, gte, inArray, isNotNull, isNull, lt, sql } from "drizzle-orm";
 
 import type { Db } from "./db.ts";
-import { conversationSession, type StoredLine, type StoredVerdict } from "./schema/learning.ts";
+import { conversationSession, event, type StoredLine, type StoredVerdict } from "./schema/learning.ts";
 
 /** ConversationRow is a stored spoken conversation. */
 export type ConversationRow = typeof conversationSession.$inferSelect;
@@ -42,6 +43,44 @@ export async function recentConversations(db: Db, learnerId: string, courseId: s
     .where(and(eq(conversationSession.learnerId, learnerId), eq(conversationSession.courseId, courseId)))
     .orderBy(desc(conversationSession.startedAt))
     .limit(limit);
+}
+
+/** judgedConversations lists a learner's judged conversations in a course, newest first: the history's. */
+export async function judgedConversations(db: Db, learnerId: string, courseId: string, limit: number): Promise<ConversationRow[]> {
+  return db
+    .select()
+    .from(conversationSession)
+    .where(
+      and(
+        eq(conversationSession.learnerId, learnerId),
+        eq(conversationSession.courseId, courseId),
+        eq(conversationSession.judgment, "judged"),
+      ),
+    )
+    .orderBy(desc(conversationSession.endedAt))
+    .limit(limit);
+}
+
+/** ConversationEvent is the engine event a judged conversation appended, with the XP it earned. */
+export interface ConversationEvent {
+  readonly xp: number;
+  readonly event: Extract<EngineEvent, { type: "conversation" }>;
+}
+
+/** conversationEvents finds the events a learner's conversations appended once judged, by conversation session. */
+export async function conversationEvents(
+  db: Db,
+  learnerId: string,
+  sessionIds: readonly string[],
+): Promise<Map<string, ConversationEvent>> {
+  if (sessionIds.length === 0) return new Map();
+  const rows = await db
+    .select({ sessionId: event.sessionId, xp: event.xp, data: event.data })
+    .from(event)
+    .where(and(eq(event.learnerId, learnerId), eq(event.type, "conversation"), inArray(event.sessionId, [...sessionIds])));
+  return new Map(
+    rows.flatMap((r) => (r.sessionId && r.data.type === "conversation" ? [[r.sessionId, { xp: r.xp, event: r.data }] as const] : [])),
+  );
 }
 
 /** countTurn counts a tutor turn of an active conversation and returns the new count, or undefined if it is not active. */

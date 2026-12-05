@@ -2,7 +2,7 @@ import type { EngineContext, EngineEvent, TaskEvent } from "./events.ts";
 import type { Params } from "./params.ts";
 import { recallFullXp } from "./recall.ts";
 import { creditedCorrect, reviewPassed } from "./review.ts";
-import type { LearnerState } from "./state.ts";
+import { type LearnerState, studyXp } from "./state.ts";
 
 /** reviewXp is the full XP of a review of a topic: a third of its lesson, at least 3. */
 export function reviewXp(topicXp: number): number {
@@ -25,6 +25,8 @@ export function fullXp(ctx: EngineContext, e: TaskEvent): number {
       return ctx.graph.graph.passages.get(e.passage)?.xp ?? 0;
     case "recall":
       return recallFullXp(ctx.params, e.results);
+    case "conversation":
+      return e.minutes;
   }
 }
 
@@ -58,7 +60,11 @@ function earnedXp(ctx: EngineContext, state: LearnerState, e: TaskEvent): number
       return readingPassed(e) ? full : Math.round(full * p.readingFailedXpShare);
     case "recall":
       // By Heart earns while its XP is below its share of the subject's, so that keeping never crowds out learning.
-      return (state.recallXp ?? 0) < p.recallXpShare * state.xp ? full : 0;
+      return (state.recallXp ?? 0) < p.recallXpShare * studyXp(state) ? full : 0;
+    case "conversation":
+      // As a lesson: full once every criterion is met, a little when at least half are, else nothing.
+      if (conversationDone(e)) return full;
+      return e.criteria > 0 && e.met / e.criteria >= p.xpNearlyPassable ? Math.max(1, Math.round(full * p.xpNearlyPassableShare)) : 0;
     case "quiz": {
       const n = e.results.length;
       const correct = e.results.filter((r) => r.correct).length;
@@ -67,6 +73,11 @@ function earnedXp(ctx: EngineContext, state: LearnerState, e: TaskEvent): number
       return Math.round((full * Math.max(0, correct - before)) / n);
     }
   }
+}
+
+/** conversationDone tells whether a conversation is done: every one of its criteria met. */
+export function conversationDone(e: { readonly met: number; readonly criteria: number }): boolean {
+  return e.criteria > 0 && e.met >= e.criteria;
 }
 
 /** readingPassed tells whether a passage's check shows it was understood: at least half of the answers right. */
@@ -81,7 +92,7 @@ export function blowOffPenalty(p: Params, count: number, full: number): number {
 
 /** eventXp is the XP an event changes the state's total by; a blown-off task can lose XP, but the total never falls below zero. */
 export function eventXp(ctx: EngineContext, state: LearnerState, e: EngineEvent): number {
-  if (e.type === "retake" || e.type === "reset") return 0;
+  if (e.type === "retake" || e.type === "reset" || e.type === "skip") return 0;
   if (e.type !== "placed" && e.blownOff) return 0 - Math.min(state.xp, blowOffPenalty(ctx.params, state.blowOffs, fullXp(ctx, e)));
   return earnedXp(ctx, state, e);
 }
@@ -89,7 +100,7 @@ export function eventXp(ctx: EngineContext, state: LearnerState, e: EngineEvent)
 /** nextBlowOffs is the count of recent blown-off tasks after an event: one more after a blown-off task, a little less after a passed one. */
 export function nextBlowOffs(p: Params, state: LearnerState, e: EngineEvent): number {
   if (e.type === "reset") return 0;
-  if (e.type === "placed" || e.type === "retake") return state.blowOffs;
+  if (e.type === "placed" || e.type === "retake" || e.type === "skip") return state.blowOffs;
   if (e.blownOff) return state.blowOffs + 1;
   return taskPassed(e) ? Math.max(0, state.blowOffs - p.blowOffDecay) : state.blowOffs;
 }
@@ -106,6 +117,8 @@ function taskPassed(e: Exclude<TaskEvent, { type: "placed" }>): boolean {
       return readingPassed(e);
     case "recall":
       return e.results.filter((r) => r.grade > 1).length * 2 >= e.results.length;
+    case "conversation":
+      return conversationDone(e);
   }
 }
 

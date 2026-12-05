@@ -4,6 +4,7 @@ import {
   activeSession,
   chooseCourse,
   completedSessions,
+  conversationEvents,
   courseLessons,
   createJudgment,
   createSession,
@@ -21,6 +22,7 @@ import {
   guardiansOf,
   isGuardian,
   type JudgmentRow,
+  judgedConversations,
   latestJudgment,
   learnedTopics,
   learnerFor,
@@ -37,6 +39,8 @@ import {
   updateSubjectSettings,
 } from "@ga/db";
 import {
+  conversationCandidates,
+  conversationDone,
   courseFinished,
   courseRoute,
   courseStanding,
@@ -60,6 +64,7 @@ import {
   supplementalCandidates,
   supplementalDue,
   type Task,
+  xpSinceQuiz,
 } from "@ga/engine";
 import { criterionKey } from "@ga/judge";
 import type { LearningService, Task as TaskMessage } from "@ga/proto/learning/v1/learning_pb";
@@ -67,6 +72,7 @@ import type { LearningService, Task as TaskMessage } from "@ga/proto/learning/v1
 import { FREE_LESSONS, planCovers } from "./billing.ts";
 import { accessOf, requireStudy, speechRoute, studiedToday } from "./capabilities.ts";
 import { dbKey, userIdKey } from "./context.ts";
+import { playableConversation } from "./conversation.ts";
 import {
   answersAtOnce,
   byHeartMessage,
@@ -192,6 +198,8 @@ export interface LearningDeps {
   readonly defer?: (work: Promise<unknown>) => void;
   /** version is the build of the server, recorded with each report of the content. */
   readonly version?: string;
+  /** voice tells that the voice service is configured; without it no conversation is offered on the path. */
+  readonly voice?: boolean;
 }
 
 /**
@@ -259,7 +267,8 @@ function sameTask(req: TaskMessage | undefined, task: Task): boolean {
   if (k.case === "reading") return task.kind === "reading" && k.value.passageId === task.passage;
   if (k.case === "quiz") return task.kind === "quiz" && k.value.retake === (task.retake === true);
   if (k.case === "diagnostic") return task.kind === "diagnostic" && k.value.supplemental === (task.supplemental === true);
-  if (k.case === "recall") return false;
+  // A By Heart session and a conversation are not started as tasks are.
+  if (k.case === "recall" || k.case === "conversation") return false;
   return "topic" in task && k.value.topicId === task.topic;
 }
 
@@ -430,11 +439,12 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
     drafted: readonly string[] = [],
     left = Number.POSITIVE_INFINITY,
     recall?: RecallState,
+    playable?: ReadonlySet<string>,
   ) => {
     // The topics whose items By Heart keeps are not reviewed besides (keptTopics).
     const kept = recall && c.ctx.items ? keptTopics({ params: c.ctx.params, items: c.ctx.items }, s, recall, now) : undefined;
     // Without a plan, lessons stop once the subject's free new topics are learned; reviews and quizzes go on.
-    const tasks = nextTasks(c.planner, s, now, undefined, kept).filter(
+    const tasks = nextTasks(c.planner, s, now, undefined, kept, playable).filter(
       (t) => !(t.kind === "lesson" && (waiting.has(t.topic) || left <= 0)),
     );
     if (drafted.length === 0 || tasks[0]?.kind === "diagnostic") return tasks;
@@ -445,6 +455,17 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
       ...resumed.map((topic): Task => ({ kind: "lesson", topic })),
       ...tasks.filter((t) => !(t.kind === "lesson" && first.has(t.topic))),
     ];
+  };
+
+  /**
+   * playable is the conversation the path may offer a learner now, as a set for nextTasks: none on the free part, which
+   * leaves conversations out, nor while speaking is off; else the first candidate that playableConversation allows.
+   */
+  const playable = async (db: Db, c: CourseEntry, learnerId: string, s: LearnerState, isFree: boolean, now: number) => {
+    const candidates = conversationCandidates(c.planner, s);
+    if (isFree || !deps.voice || candidates.length === 0 || (await speakingOff(db, learnerId, now))) return undefined;
+    const id = await playableConversation(db, c, learnerId, candidates, true, now);
+    return id ? new Set([id]) : undefined;
   };
 
   /** leaveRecall ends a By Heart session left before its end: what it graded is kept, and nothing is asked again for it. */
@@ -553,7 +574,16 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
       endDate: settings.endDate ?? "",
       foundations,
       startEarlier: startEarlier(c, diagnosed, foundations, route),
-      tasks: offered(c, s, now, waiting, await draftTopics(db, learnerId, c.id), left, recall).map((t) => taskMessage(c, t, s)),
+      tasks: offered(
+        c,
+        s,
+        now,
+        waiting,
+        await draftTopics(db, learnerId, c.id),
+        left,
+        recall,
+        await playable(db, c, learnerId, s, isFree, now),
+      ).map((t) => taskMessage(c, t, s)),
       ...(c.ctx.items && { byHeart: byHeartMessage(c, s, recall, now) }),
       ...(isFree && { free: { lessons: freeLessons, lessonsLeft: left } }),
       essays: essays.map((row) => ({
@@ -565,7 +595,7 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
       ...(active && run && { active: { id: active.id, task: taskMessage(c, runTask(run), s) } }),
       stats: courseStats(c.planner, c.ctx.params, s, now),
       xp,
-      xpToQuiz: Math.max(0, c.ctx.params.quizEveryXp - (s.xp - s.xpAtLastQuiz)),
+      xpToQuiz: Math.max(0, c.ctx.params.quizEveryXp - xpSinceQuiz(s)),
       remainingXp: remainingXp(c.planner, s),
       pace: (xp.days ?? []).reduce((a, b) => a + b, 0) / 14,
     };
@@ -768,25 +798,50 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
       const { db, c, learnerId } = await current(ctx, req.courseId, req.learnerId);
       const { state: s } = await state(db, learnerId, c);
       const rows = await completedSessions(db, learnerId, c.id, historyLength);
+      const talks = await judgedConversations(db, learnerId, c.id, historyLength);
+      const settled = await conversationEvents(
+        db,
+        learnerId,
+        talks.map((t) => t.id),
+      );
+      // Conversations are judged on the voice service's transcript, and appear once their event is in.
+      const conversations = talks.flatMap((row) => {
+        const e = settled.get(row.id);
+        if (!e || !c.subject.conversations.has(row.conversationId)) return [];
+        return [
+          {
+            id: row.id,
+            task: taskMessage(c, { kind: "conversation", conversation: row.conversationId }, s),
+            completedAt: BigInt(e.event.at),
+            passed: conversationDone(e.event),
+            correct: e.event.met,
+            asked: e.event.criteria,
+            xp: e.xp,
+            fullXp: e.event.minutes,
+            blownOff: e.event.blownOff ?? false,
+          },
+        ];
+      });
+      const tasks = rows.flatMap((row) => {
+        const run = row.state as RunState;
+        const r = run.result;
+        if (!r) return [];
+        return [
+          {
+            id: row.id,
+            task: taskMessage(c, runTask(run), s),
+            completedAt: BigInt(row.completedAt?.getTime() ?? row.updatedAt.getTime()),
+            passed: r.passed,
+            correct: r.correct,
+            asked: r.asked,
+            xp: r.xp,
+            fullXp: r.full ?? r.xp,
+            blownOff: r.blownOff ?? false,
+          },
+        ];
+      });
       return {
-        sessions: rows.flatMap((row) => {
-          const run = row.state as RunState;
-          const r = run.result;
-          if (!r) return [];
-          return [
-            {
-              id: row.id,
-              task: taskMessage(c, runTask(run), s),
-              completedAt: BigInt(row.completedAt?.getTime() ?? row.updatedAt.getTime()),
-              passed: r.passed,
-              correct: r.correct,
-              asked: r.asked,
-              xp: r.xp,
-              fullXp: r.full ?? r.xp,
-              blownOff: r.blownOff ?? false,
-            },
-          ];
-        }),
+        sessions: [...tasks, ...conversations].sort((a, b) => Number(b.completedAt - a.completedAt)).slice(0, historyLength),
       };
     },
 
@@ -856,6 +911,19 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
           ...(!due && { supplemental: true }),
           checked,
         });
+      });
+      return {};
+    },
+
+    async skipConversation(req, ctx) {
+      const { db, c, learnerId } = await current(ctx, req.courseId);
+      const now = deps.now();
+      await db.transaction(async (tx) => {
+        const { state: s } = await state(tx, learnerId, c, true);
+        // Only a conversation the path could offer is skipped; one done, or skipped before, is left as it is.
+        if (!conversationCandidates(c.planner, s).includes(req.conversationId))
+          throw new ConnectError(`${req.conversationId} is not offered now`, Code.FailedPrecondition);
+        await append(tx, learnerId, c, { type: "skip", at: now, conversation: req.conversationId });
       });
       return {};
     },

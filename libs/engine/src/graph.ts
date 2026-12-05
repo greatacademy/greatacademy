@@ -71,6 +71,8 @@ export interface CourseScope {
   readonly passages: readonly string[];
   /** modules are the course's topics by module, in order; the diagnostic credits a module's leaves from one another. */
   readonly modules?: readonly (readonly string[])[];
+  /** conversations are the conversations that close the course's units, in order, each with its unit's topics. */
+  readonly conversations?: readonly { readonly id: string; readonly topics: readonly string[] }[];
 }
 
 /** courseScope derives the scope of a compiled course. */
@@ -84,6 +86,9 @@ export function courseScope(g: EngineGraph, course: CompiledCourse): CourseScope
     [...g.graph.passages.values()].filter((p) => p.unit === unit).map((p) => p.id),
   );
   const modules = course.def.units.flatMap((u) => u.modules.map((m) => m.topics));
+  const conversations = course.def.units.flatMap((u) =>
+    u.conversation === undefined ? [] : [{ id: u.conversation, topics: u.modules.flatMap((m) => m.topics) }],
+  );
   return {
     course: course.def.id,
     topics: [...course.foundations, ...course.topics],
@@ -91,5 +96,6 @@ export function courseScope(g: EngineGraph, course: CompiledCourse): CourseScope
     assumed,
     passages,
     modules,
+    ...(conversations.length > 0 && { conversations }),
   };
 }

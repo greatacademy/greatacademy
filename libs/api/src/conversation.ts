@@ -1,7 +1,9 @@
 import { Code, ConnectError, type HandlerContext, type ServiceImpl } from "@connectrpc/connect";
 import type { ConversationDef } from "@ga/content";
 import {
+  type ConversationEvent,
   type ConversationRow,
+  conversationEvents,
   conversationsSince,
   countTurn,
   createConversation,
@@ -17,7 +19,7 @@ import {
   recordCalls,
   type StoredLine,
 } from "@ga/db";
-import { DAY } from "@ga/engine";
+import { conversationDone, DAY } from "@ga/engine";
 import {
   azureRegion,
   type ConversationLine,
@@ -139,9 +141,13 @@ function auth(ctx: HandlerContext): { db: Db; userId: string } {
   return { db, userId };
 }
 
-/** sessionMessage is what a learner sees of a stored conversation. */
-function sessionMessage(row: ConversationRow): Omit<Session, "$typeName"> {
+/** sessionMessage is what a learner sees of a stored conversation, with what it earned once judged (`settled`). */
+function sessionMessage(row: ConversationRow, def?: ConversationDef, settled?: ConversationEvent): Omit<Session, "$typeName"> {
   return {
+    xp: settled?.xp ?? 0,
+    fullXp: settled?.event.minutes ?? def?.minutes ?? 0,
+    done: settled ? conversationDone(settled.event) : false,
+    blownOff: settled?.event.blownOff ?? false,
     id: row.id,
     conversationId: row.conversationId,
     status: row.status,
@@ -168,6 +174,35 @@ function sessionMessage(row: ConversationRow): Omit<Session, "$typeName"> {
 /** conversationRoute finds the route of a conversation's tutor that may play it for a learner, if any: one on which the conversation passed a calibration. */
 function conversationRoute(db: Db, def: ConversationDef, learnerId: string, at: number, avoid?: "primary", budget = true) {
   return qualifyingRoute(db, def.tutor, def.id, learnerId, "conversation", at, avoid, budget);
+}
+
+/** CONVERSATION_SPEAKING_RESERVE is the speaking time, in minutes, a conversation offered on the path leaves for the recordings of spoken topics (*starting*). */
+export const CONVERSATION_SPEAKING_RESERVE = 10;
+
+/**
+ * playableConversation finds the first of a course's candidate conversations (conversationCandidates) that can be
+ * offered on the path now: the voice service is configured, the learner has not had today's conversations, the
+ * conversation is judged, its route qualifies for the learner (so for a minor, only with the conversation consent),
+ * and the speaking time left covers it with CONVERSATION_SPEAKING_RESERVE to spare, so that an optional conversation
+ * never uses up the time the spoken topics need. The plan and whether speaking is on are the caller's to check.
+ */
+export async function playableConversation(
+  db: Db,
+  c: CourseEntry,
+  learnerId: string,
+  candidates: readonly string[],
+  voice: boolean,
+  now: number,
+): Promise<string | undefined> {
+  if (!voice || candidates.length === 0) return undefined;
+  if ((await conversationsSince(db, learnerId, new Date(now - DAY))) >= DAILY_CONVERSATIONS) return undefined;
+  const left = await speakingTime(db, learnerId, now);
+  for (const id of candidates) {
+    const def = c.subject.conversations.get(id);
+    if (!def?.criteria?.length || left.minutes < def.minutes + CONVERSATION_SPEAKING_RESERVE) continue;
+    if (await conversationRoute(db, def, learnerId, now)) return id;
+  }
+  return undefined;
 }
 
 /**
@@ -226,7 +261,17 @@ export function conversationService(deps: ConversationDeps): ServiceImpl<typeof 
         ),
       );
       const recent = await recentConversations(db, learnerId, c.id, 10);
-      return { conversations, unavailable, recent: recent.map(sessionMessage), speechMinutesLeft: left.minutes };
+      const settled = await conversationEvents(
+        db,
+        learnerId,
+        recent.map((r) => r.id),
+      );
+      return {
+        conversations,
+        unavailable,
+        recent: recent.map((r) => sessionMessage(r, c.subject.conversations.get(r.conversationId), settled.get(r.id))),
+        speechMinutesLeft: left.minutes,
+      };
     },
 
     async startConversation(req, ctx) {
@@ -270,7 +315,14 @@ export function conversationService(deps: ConversationDeps): ServiceImpl<typeof 
       const learnerId = await learnerFor(db, userId);
       const row = await getConversation(db, req.sessionId);
       if (!row || row.learnerId !== learnerId) throw new ConnectError("no such conversation", Code.NotFound);
-      return { session: sessionMessage(row), lines: (row.lines ?? []).map((l) => ({ speaker: l.speaker, text: l.text })) };
+      const c = await deps.registry.course(row.courseId);
+      const def = c?.subject.conversations.get(row.conversationId);
+      const settled = (await conversationEvents(db, learnerId, [row.id])).get(row.id);
+      return {
+        session: sessionMessage(row, def, settled),
+        lines: (row.lines ?? []).map((l) => ({ speaker: l.speaker, text: l.text })),
+        ...(c && def && { conversation: message(c, def, false) }),
+      };
     },
   };
 }
@@ -378,10 +430,11 @@ export async function handleVoice(request: Request, db: Db, deps: ConversationDe
       lines: kept ? lines.map((l): StoredLine => ({ speaker: l.speaker, text: l.text })) : null,
       at: new Date(deps.now()),
     });
-    const def = ended ? (await deps.registry.course(row.courseId))?.subject.conversations.get(row.conversationId) : undefined;
-    if (def?.criteria) {
+    const c = ended ? await deps.registry.course(row.courseId) : undefined;
+    const def = c?.subject.conversations.get(row.conversationId);
+    if (c && def?.criteria) {
       // The transcript is judged from memory, the first time the result is written.
-      const work = judgeEndedConversation(db, deps.judging, { ...row, status: "ended" }, def, lines, kept, deps.now());
+      const work = judgeEndedConversation(db, deps.judging, c, { ...row, status: "ended" }, def, lines, kept, deps.now());
       if (deps.background) deps.background(work);
       else void work;
     }

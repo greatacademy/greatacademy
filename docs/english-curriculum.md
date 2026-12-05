@@ -138,7 +138,7 @@ The frontier decides what may be learned; within it, the engine prefers what unl
 
 ### 6.5 Conversation Closes a Unit
 
-A unit's last task is a conversation with the AI tutor that needs the unit's words and patterns, such as `library-help-desk` at the end of a unit on the library. Its prerequisites are the unit's topics, so once they are learned it appears under Next like any other task, not as a separate offer. It is done when the learner meets its rubric (S6, §9.3), and earns XP for its time. Until its rubric passes calibration it stays outside the engine and the learner may choose it. A learner without a microphone, or whom no route may serve, skips it and loses nothing in the graph.
+A unit closes with a conversation with the AI tutor that needs the unit's words and patterns, such as `library-help-desk` at the end of a unit on the library. Once the unit's topics are known, at least one of them taught by a lesson, it appears on the Learn path as an optional task, after the other tasks, marked optional, with Talk and Skip ([Learning engine §5](learning-engine.md#5-tasks)). It is offered only when it can be had: on a plan, with speaking on, a route that may serve the learner (S6, §9.3) and the speaking time it needs; otherwise the path goes on without it. It is done when the learner meets every criterion of its rubric, and is then never offered again; one that falls short stays on the path, to be had again. Each attempt earns XP by its result, as any task does: its minutes when done, a little when at least half the criteria are met, nothing below that or when the learner said nothing. Skipped, it leaves the path for good and costs nothing in the graph: a conversation changes no topic. There is no separate list of conversations; those had show in the recent tasks and the history, each opening how it went.
 
 ### 6.6 How the Audiences Differ
 
@@ -409,7 +409,7 @@ The reading strand of §3 began with 15 topics judged by rules, each item a shor
 | Content model | Language of explanation, audience, audio, reading tasks, themed units, the strand of each topic |
 | AI judgment | An asynchronous service; verdicts stored in events (§13.1) |
 | Speech | Recording in the clients; speech services on the server (§13.2); a voice service on Kubernetes for conversation (§13.3) |
-| Engine | A calibrated conversation becomes a task under Next; balance across strands only if simulation shows it is needed (§6.4); no change to the frontier, implicit repetition, reviews, XP or quizzes |
+| Engine | A conversation that may be had becomes an optional task at the end of the path, which the learner may skip (§6.5); it earns XP by its result but moves neither topics nor quizzes; balance across strands only if simulation shows it is needed (§6.4); no change to the frontier, implicit repetition or reviews |
 
 ## 13. Technology and Deployment
 
