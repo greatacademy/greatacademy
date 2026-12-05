@@ -322,6 +322,8 @@ export const notDrawn: readonly string[] = [
   "tomorrow",
   "yesterday",
   "will",
+  "hometown",
+  "beside",
   "past",
   "week",
   "weekend",
