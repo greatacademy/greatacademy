@@ -34,7 +34,7 @@ export const course: CourseDef = {
     "学完英语 B2 之后的托福网考阅读和写作练习：在学术短文中补全单词、校园与学术话题的词汇、带细节题和推断题的日常通知、邮件与短信、带词义与写作意图题的简短学术文章、逐词组成回答、写电子邮件、读懂课堂讨论并选出推进讨论的回复，以及写学术讨论帖。本课程不教新知识：它自己的主题一开始就是练习，所有文章都是为本课程原创的。听力和口语将在有了音频之后加入。",
   ),
   group: internationalExamGroup,
-  buildsOn: ["english-b2"],
+  buildsOn: ["english-toefl-fundamentals", "english-b2"],
   units: [
     {
       title: t("Reading", "阅读"),

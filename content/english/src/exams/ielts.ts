@@ -38,7 +38,7 @@ export const course: CourseDef = {
     "学完英语 B2 之后的雅思学术类阅读与写作练习：判断题、段落标题与信息匹配、句子与摘要填空、人物观点匹配与单项选择、笔记填空与简答题、句子结尾匹配、考试常见话题的学术词汇、按考试题型出题的学术文章、Task 1 的数据描述和 Task 2 的议论文。本课程不教新知识：它自己的主题一开始就是练习，所有文章都是为本课程原创的。听力和口语将在有了音频之后加入。",
   ),
   group: internationalExamGroup,
-  buildsOn: ["english-b2"],
+  buildsOn: ["english-ielts-fundamentals", "english-b2"],
   units: [
     {
       title: t("Academic Reading", "学术阅读"),

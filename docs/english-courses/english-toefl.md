@@ -4,7 +4,7 @@
 
 - **Course:** `english-toefl`, in the group International Exams
 - **Level:** CEFR B2 and above, for learners of English as a foreign language preparing for the TOEFL iBT
-- **Prerequisite(s):** English B2 (`english-b2`)
+- **Prerequisite(s):** TOEFL Fundamentals (`english-toefl-fundamentals`) and English B2 (`english-b2`)
 - **Language of explanation:** The interface language: Chinese or English
 - **Size:** 2 units · 43 topics (7 new, all practice-only) · 1 reading unit of 8 passages
 

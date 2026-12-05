@@ -7,7 +7,7 @@ import { banksOf, wordsOf } from "./levels/words.ts";
 import { batchSpecOf } from "./native/batch.ts";
 import { nativePacks } from "./native/index.ts";
 import type { Pack } from "./pack.ts";
-import { levelPacks } from "./packs.ts";
+import { englishPacks, levelPacks } from "./packs.ts";
 
 // The items kept by heart (docs/by-heart.md §2): every face of a word's item asks that word and no other of its batch.
 describe("items", { timeout: 300_000 }, () => {
@@ -107,9 +107,7 @@ describe("items", { timeout: 300_000 }, () => {
   const topicsOf = (pack: Pack): readonly string[] => [...new Set(pack.vocabulary.map((b) => b.topic))];
   const headsOf = (topic: string): readonly string[] =>
     banksOf(topic) ? wordsOf(topic).map((w) => w.head) : (batchSpecOf(topic)?.words.map((w) => w.word) ?? []);
-  const wordTopics = [...new Set([...levelPacks.map(([, p]) => p), ...nativePacks].flatMap(topicsOf))].filter(
-    (topic) => headsOf(topic).length > 0,
-  );
+  const wordTopics = [...new Set(englishPacks.flatMap(topicsOf))].filter((topic) => headsOf(topic).length > 0);
 
   it("has one item for each id, in kebab case, each with a meaning", () => {
     const listed = englishItems();

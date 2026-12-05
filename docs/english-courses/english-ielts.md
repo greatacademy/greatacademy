@@ -4,7 +4,7 @@
 
 - **Course:** `english-ielts`, in the group International Exams
 - **Level:** CEFR B2 and above, for learners of English as a foreign language preparing for IELTS Academic
-- **Prerequisite(s):** English B2 (`english-b2`)
+- **Prerequisite(s):** IELTS Fundamentals (`english-ielts-fundamentals`) and English B2 (`english-b2`)
 - **Language of explanation:** The interface language: Chinese or English
 - **Size:** 3 units · 46 topics (9 new, all practice-only) · 1 reading unit of 6 passages
 
