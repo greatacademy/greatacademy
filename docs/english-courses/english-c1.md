@@ -16,7 +16,7 @@ No standard of either audience lists the words above B2, so the words of C1 are 
 
 ## How to Read This Outline
 
-Each unit lists its topics by strand. A vocabulary topic teaches its batch of headwords; the spellings in parentheses are the forms a passage of this level or a higher one may also use. Every word is taught once in all levels. Topics marked *existing* are written in the course named beside them and keep their own prerequisites. Writing topics are judged by rules or by a model (§8). Every word batch is kept in By Heart after its lessons. The course has no reading units of its own yet: the reading units of grades 9 to 12 would bring their native word topics in as foundations, so C1's passages are to be written for it.
+Each unit lists its topics by strand. A vocabulary topic teaches its batch of headwords; the spellings in parentheses are the forms a passage of this level or a higher one may also use. Every word is taught once in all levels. Topics marked *existing* are written in the course named beside them and keep their own prerequisites. Writing topics are judged by rules or by a model (§8). Every word batch is kept in By Heart after its lessons. Each reading unit is written for C1, since those of grades 9 to 12 would bring their native word topics in as foundations: 12 passages of about 550 to 700 words in the words of C1 and below, apart from names and the terms they explain, each with three questions, at least one on inference, the writer's purpose or the structure of the argument.
 
 ## Units
 
@@ -51,6 +51,8 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 - `unstated-assumptions` Unstated Assumptions (*existing*, English, Grade 11)
 - `comparing-arguments-on-one-issue` Comparing Arguments on One Issue (*existing*, English, Grade 11)
+
+**Reading:** `c1-reading-argument`, 12 passages: The Trial of the Peppered Moth; The Man Who Asked Questions; The Doctor Nobody Believed; The Problem of the Black Swan; Should Voting Be Compulsory?; Arguing with a Straw Man; Galileo's Falling Stones; The Horse That Could Count; The Razor of Simplicity; Beyond Reasonable Doubt; The Case For and Against Zoos; Three Doors and a Goat.
 
 **Writing**
 
@@ -91,6 +93,8 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `reading-charts-and-statistics` Reading Charts and Statistics (*existing*, English, Grade 12)
 - `how-numbers-can-mislead` How Numbers Can Mislead (*existing*, English, Grade 10)
 
+**Reading:** `c1-reading-research`, 12 passages: The Map That Stopped Cholera; Why the Best Trials Are Blind; The Nurse Who Drew Numbers; When the Whole Disagrees with Its Parts; The Studies That Would Not Repeat; The Planes That Came Back; A Century of Counting Birds; Measuring the Earth with a Shadow; The Average Pilot Who Did Not Exist; The Book That Brought Zero to Europe; The Poll That Picked the Wrong President; Counting a Nation.
+
 **Writing**
 
 - `synthesizing-sources` Synthesizing Sources (*existing*, English, Grade 11)
@@ -123,6 +127,8 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 **Reading**
 
 - `comparing-translations` Comparing Translations (*existing*, English, Grade 12)
+
+**Reading:** `c1-reading-language`, 12 passages: The Stone That Spoke Three Scripts; A Dictionary Made by One Man; How Children Crack the Code; The Island Where People Whistle; Do Words Shape Thought?; A Comma Worth Millions; The Metaphors We Live By; Hands That Speak; A Language for the Whole World; Why English Spelling Is So Strange; Two Ways to Translate; The Picture That Became a Word.
 
 **Writing**
 

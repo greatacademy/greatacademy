@@ -20,44 +20,63 @@ interface Shared {
   readonly writing?: readonly string[];
 }
 
-/** unit builds a unit of C1: its words, then the shared topics, with a module for each strand that has any. */
-function unit(key: UnitKey, title: Text, shared: Shared): UnitDef {
+/**
+ * unit builds a unit of C1: its words, then the shared topics, with a module for each strand that has any, and its
+ * reading unit when it has one.
+ */
+function unit(key: UnitKey, title: Text, shared: Shared, readingUnit?: string): UnitDef {
   const parts = { words: wordTopicsOf(key), ...shared };
   return {
     title,
     modules: (["words", "grammar", "reading", "writing"] as const)
       .map((strand) => ({ title: modules[strand], topics: parts[strand] ?? [] }))
       .filter((m) => m.topics.length > 0),
+    ...(readingUnit !== undefined && { reading: [readingUnit] }),
   };
 }
 
 const units: readonly UnitDef[] = [
-  unit("argument", t("Argument and Reasoning", "论证与推理"), {
-    grammar: [
-      "subordination-for-emphasis",
-      "clauses-and-phrases-of-concession",
-      "the-subjunctive-in-demands-and-proposals",
-      "the-subjunctive-in-wishes-and-conditions",
-      "inverted-conditionals",
-    ],
-    reading: ["unstated-assumptions", "comparing-arguments-on-one-issue"],
-    writing: [
-      "hedging-and-qualification",
-      "summarizing-an-opposing-view-fairly",
-      "writing-a-critique-of-an-argument",
-      "writing-an-argumentative-essay",
-    ],
-  }),
-  unit("research", t("Research and Numbers", "研究与数字"), {
-    grammar: ["reducing-nominalizations", "jargon-and-plain-language", "stacks-of-nouns"],
-    reading: ["reading-charts-and-statistics", "how-numbers-can-mislead"],
-    writing: ["synthesizing-sources", "quoting-and-paraphrasing", "verbs-for-citing-sources", "signposting-in-academic-writing"],
-  }),
-  unit("language", t("Language and Communication", "语言与交流"), {
-    grammar: ["cleft-sentences", "word-order-for-emphasis"],
-    reading: ["comparing-translations"],
-    writing: ["choosing-precise-diction", "replacing-cliches"],
-  }),
+  unit(
+    "argument",
+    t("Argument and Reasoning", "论证与推理"),
+    {
+      grammar: [
+        "subordination-for-emphasis",
+        "clauses-and-phrases-of-concession",
+        "the-subjunctive-in-demands-and-proposals",
+        "the-subjunctive-in-wishes-and-conditions",
+        "inverted-conditionals",
+      ],
+      reading: ["unstated-assumptions", "comparing-arguments-on-one-issue"],
+      writing: [
+        "hedging-and-qualification",
+        "summarizing-an-opposing-view-fairly",
+        "writing-a-critique-of-an-argument",
+        "writing-an-argumentative-essay",
+      ],
+    },
+    "c1-reading-argument",
+  ),
+  unit(
+    "research",
+    t("Research and Numbers", "研究与数字"),
+    {
+      grammar: ["reducing-nominalizations", "jargon-and-plain-language", "stacks-of-nouns"],
+      reading: ["reading-charts-and-statistics", "how-numbers-can-mislead"],
+      writing: ["synthesizing-sources", "quoting-and-paraphrasing", "verbs-for-citing-sources", "signposting-in-academic-writing"],
+    },
+    "c1-reading-research",
+  ),
+  unit(
+    "language",
+    t("Language and Communication", "语言与交流"),
+    {
+      grammar: ["cleft-sentences", "word-order-for-emphasis"],
+      reading: ["comparing-translations"],
+      writing: ["choosing-precise-diction", "replacing-cliches"],
+    },
+    "c1-reading-language",
+  ),
   unit("life", t("Life Sciences and Medicine", "生命科学与医学"), {
     grammar: ["the-passive-and-agency"],
     reading: ["weighing-health-claims", "reading-risk-and-probability"],
@@ -112,5 +131,6 @@ export const courses: readonly CourseDef[] = [
     group: t("English as a Foreign Language", "英语（外语）"),
     buildsOn: ["english-b2"],
     units,
+    reading: units.flatMap((u) => u.reading ?? []),
   },
 ];

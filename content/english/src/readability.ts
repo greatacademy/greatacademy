@@ -29,12 +29,13 @@ export const READABILITY_BANDS: Readonly<Record<string, Band>> = {
   "english-grade-11": grades11ccr,
   "english-grade-12": grades11ccr,
   // A learner of English reads texts written for younger native readers: Pre-A1 below the grade 2 band, A1 the lower
-  // half of grades 2 and 3, A2 grades 2 and 3, B1 grades 4 and 5, B2 grades 6 to 8.
+  // half of grades 2 and 3, A2 grades 2 and 3, B1 grades 4 and 5, B2 grades 6 to 8, C1 grades 9 and 10.
   "english-pre-a1": [-3, 1.98],
   "english-a1": [0, 3.66],
   "english-a2": grades23,
   "english-b1": grades45,
   "english-b2": grades68,
+  "english-c1": grades910,
 };
 
 /**
