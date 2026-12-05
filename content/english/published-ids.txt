@@ -5,6 +5,7 @@ course english-b2
 course english-c1
 course english-cambridge-first
 course english-cet-4
+course english-cet-6
 course english-college-writing
 course english-gaokao
 course english-grade-1
@@ -855,6 +856,10 @@ topic cet-4-banked-cloze cet-4-banked-cloze-kinds cet-4-banked-cloze-meanings
 topic cet-4-paragraph-matching cet-4-matching-details cet-4-matching-sums
 topic cet-4-translation cet-4-translation
 topic cet-4-writing cet-4-writing
+topic cet-6-banked-cloze cet-6-banked-cloze-kinds cet-6-banked-cloze-meanings
+topic cet-6-paragraph-matching cet-6-matching-details cet-6-matching-sums
+topic cet-6-translation cet-6-translation
+topic cet-6-writing cet-6-writing
 topic changing-a-sound-to-make-a-word change-the-first-sound write-the-new-word
 topic character-change from-beginning-to-end the-event-that-changes-them
 topic character-foils the-trait-the-foil-highlights what-the-pairing-does
@@ -3805,6 +3810,12 @@ passage cet-4-reading-the-power-of-small-talk
 passage cet-4-reading-the-rise-of-second-hand
 passage cet-4-reading-the-value-of-boredom
 passage cet-4-reading-why-we-procrastinate
+passage cet-6-reading-the-limits-of-praise
+passage cet-6-reading-the-myth-of-multitasking
+passage cet-6-reading-the-return-of-the-night-train
+passage cet-6-reading-the-true-cost-of-cheap-clothes
+passage cet-6-reading-why-cities-are-hotter
+passage cet-6-reading-why-we-trust-online-reviews
 passage children-of-many-countries
 passage children-of-the-mills
 passage choosing-a-research-question

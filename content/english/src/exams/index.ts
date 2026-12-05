@@ -4,13 +4,14 @@
 import type { Pack } from "../pack.ts";
 import * as cambridgeFirst from "./cambridge-first.ts";
 import * as cet4 from "./cet-4.ts";
+import * as cet6 from "./cet-6.ts";
 import * as gaokao from "./gaokao.ts";
 import * as ielts from "./ielts.ts";
 import * as ieltsAdvanced from "./ielts-advanced.ts";
 import * as toefl from "./toefl.ts";
 import * as zhongkao from "./zhongkao.ts";
 
-const exams = [ielts, ieltsAdvanced, toefl, cambridgeFirst, gaokao, zhongkao, cet4];
+const exams = [ielts, ieltsAdvanced, toefl, cambridgeFirst, gaokao, zhongkao, cet4, cet6];
 
 /** pack is the content of the exam courses. */
 export const pack: Pack = {
