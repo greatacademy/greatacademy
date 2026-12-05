@@ -4,10 +4,10 @@
 // are taught here, once, and both courses show the core ones. See docs/english-courses/english-ielts-fundamentals.md
 // and docs/english-courses/english-toefl-fundamentals.md.
 
-import { type CourseDef, type ModuleDef, type Text, type TopicDef, t, type UnitDef } from "@ga/content";
+import { type CourseDef, type Text, type TopicDef, t, type UnitDef } from "@ga/content";
 import { courses as b2Courses } from "../levels/b2/course.ts";
 import type { WordBatch } from "../pack.ts";
-import { internationalExamGroup } from "./kit.ts";
+import { internationalExamGroup, wordModules } from "./kit.ts";
 import * as words from "./words/index.ts";
 
 /** topics are the word topics of the fundamentals courses. */
@@ -19,21 +19,14 @@ export const vocabulary: readonly WordBatch[] = words.vocabulary;
 const b2 = b2Courses.find((c) => c.id === "english-b2");
 if (b2 === undefined) throw new Error("fundamentals: english-b2 is missing");
 
-/** modulesOf splits word topics into modules of four, numbered from one. */
-function modulesOf(title: (n: number) => Text, ids: readonly string[]): readonly ModuleDef[] {
-  const modules: ModuleDef[] = [];
-  for (let i = 0; i < ids.length; i += 4) modules.push({ title: title(modules.length + 1), topics: ids.slice(i, i + 4) });
-  return modules;
-}
-
 const coreUnit: UnitDef = {
   title: t("Core Words of the Test", "考试核心词汇"),
-  modules: modulesOf((n) => t(`Core Words, ${n}`, `核心词汇（${n}）`), words.coreTopicIds),
+  modules: wordModules((n) => t(`Core Words, ${n}`, `核心词汇（${n}）`), words.coreTopicIds),
 };
 
 const academicUnit: UnitDef = {
   title: t("Academic Words of TOEFL", "托福学术词汇"),
-  modules: modulesOf((n) => t(`Academic Words, ${n}`, `学术词汇（${n}）`), words.toeflTopicIds),
+  modules: wordModules((n) => t(`Academic Words, ${n}`, `学术词汇（${n}）`), words.toeflTopicIds),
 };
 
 /** fundamentals builds a course of fundamentals from B2's units and units of words of its own. */

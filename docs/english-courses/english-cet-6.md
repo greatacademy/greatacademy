@@ -6,7 +6,7 @@
 - **Level:** CEFR C1, for university students preparing for the College English Test, Band 6
 - **Prerequisite(s):** English C1 (`english-c1`) and CET-4 (`english-cet-4`)
 - **Language of explanation:** The interface language: Chinese or English
-- **Size:** 3 units · 14 topics (4 new, all practice-only) · 1 reading unit of 6 passages
+- **Size:** 4 units · 20 topics (4 new, all practice-only, and 6 of words shared with TOEFL Fundamentals) · 1 reading unit of 6 passages
 
 ## The Test
 
@@ -14,16 +14,16 @@ Checked on 2026-12-04 against the syllabus of the College English Test, Bands 4 
 
 | Part | Format | In this course |
 | :--- | :--- | :--- |
-| Writing (15%, 30 minutes) | An essay of at least 150 words on a general subject, a chart or a question that asks for deeper discussion | Unit 3 |
+| Writing (15%, 30 minutes) | An essay of at least 150 words on a general subject, a chart or a question that asks for deeper discussion | Unit 4 |
 | Listening (35%) | Two long conversations (8 questions), two passages (7 questions) and three talks or lectures (10 questions), spoken at 140 to 160 words a minute | Not yet: see below |
-| Reading (35%, 40 minutes) | Banked cloze: a text of 250 to 300 words with 10 gaps and a bank of 15 words (5%); long reading: a text of about 1,200 words and 10 statements to match to its paragraphs (10%); careful reading: two texts of 400 to 450 words with 5 multiple-choice questions each (20%) | Unit 1 |
-| Translation (15%, 30 minutes) | A Chinese passage of 180 to 200 characters on Chinese history, culture, the economy or society, put into English | Unit 2 |
+| Reading (35%, 40 minutes) | Banked cloze: a text of 250 to 300 words with 10 gaps and a bank of 15 words (5%); long reading: a text of about 1,200 words and 10 statements to match to its paragraphs (10%); careful reading: two texts of 400 to 450 words with 5 multiple-choice questions each (20%) | Unit 2 |
+| Translation (15%, 30 minutes) | A Chinese passage of 180 to 200 characters on Chinese history, culture, the economy or society, put into English | Unit 3 |
 
-As for CET-4, the syllabus's own word list is not used, and the texts keep to the words of C1 and below. Questions and texts of the papers are never copied: every text and item here is written for this course in the formats above.
+As for CET-4, the syllabus's own word list is not used. The words of CET-6 beyond CET-4 are those of C1, which the course builds on, with the 56 words of the New Academic Word List that TOEFL Fundamentals teaches; the texts keep to the words of C1 and below. Questions and texts of the papers are never copied: every text and item here is written for this course in the formats above.
 
 ## Aim
 
-The course practices each part of the paper in its own format, for students who have finished English C1 and CET-4. It teaches nothing new: its own topics are practice-only, each after its CET-4 counterpart, and the topics it reuses keep their place in the graph.
+The course practices each part of the paper in its own format, for students who have finished English C1 and CET-4. It first teaches the academic words no level teaches; its own topics are practice-only, each after its CET-4 counterpart, and the topics it reuses keep their place in the graph.
 
 ## How to Read This Outline
 
@@ -31,7 +31,13 @@ As in the [CET-4 outline](english-cet-4.md): each banked-cloze item is one gap t
 
 ## Units
 
-### 1. Reading
+### 1. Academic Words
+
+**Existing:** `toefl-words-manner-1`, `-2`, `toefl-words-science-1`, `-2`, `toefl-words-fields-1`, `-2`.
+
+The 56 words of the New Academic Word List (CC BY-SA 4.0) that no level teaches, in 6 topics: adverbs of manner, and the words of the sciences and fields of study. They are the topics of the same unit of TOEFL Fundamentals, taught once.
+
+### 2. Reading
 
 **Existing:** `fce-word-formation`, `cet-4-banked-cloze`, `cet-4-paragraph-matching`, `main-idea`, `supporting-details`, `making-inferences`, `authors-purpose`.
 
@@ -42,7 +48,7 @@ As in the [CET-4 outline](english-cet-4.md): each banked-cloze item is one gap t
 
 **Reading:** `cet-6-reading`, 6 passages of 400 to 450 words with five questions each, 30 in all: the myth of multitasking; the true cost of cheap clothes; why cities are hotter; the return of the night train; the limits of praise; why we trust online reviews.
 
-### 2. Translation
+### 3. Translation
 
 **Existing:** `combining-with-relative-clauses`, `cet-4-translation`.
 
@@ -50,7 +56,7 @@ As in the [CET-4 outline](english-cet-4.md): each banked-cloze item is one gap t
 
 - `cet-6-translation` CET-6 Translation (judged by a model; practice-only; after `cet-4-translation`). Twenty passages of 180 to 200 characters on inventions, heritage sites, rivers and works of water, customs, medicine, transport, technology and society in China today, each with a model translation.
 
-### 3. Writing
+### 4. Writing
 
 **Existing:** `cet-4-writing`.
 

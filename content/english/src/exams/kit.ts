@@ -8,6 +8,7 @@ import {
   type Generator,
   joinText,
   type KnowledgePointDef,
+  type ModuleDef,
   type Problem,
   type Rng,
   same,
@@ -23,6 +24,13 @@ export const chinaExamGroup = t("Exams in China", "国内考试");
 
 /** internationalExamGroup is the shelf of the courses for international exams. */
 export const internationalExamGroup = t("International Exams", "国际考试");
+
+/** wordModules splits word topics into modules of four, numbered from one. */
+export function wordModules(title: (n: number) => Text, ids: readonly string[]): readonly ModuleDef[] {
+  const modules: ModuleDef[] = [];
+  for (let i = 0; i < ids.length; i += 4) modules.push({ title: title(modules.length + 1), topics: ids.slice(i, i + 4) });
+  return modules;
+}
 
 /** criterion finds a writing criterion by id, failing for an unknown one. */
 export function criterion(id: string): CriterionSpec {

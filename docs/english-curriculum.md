@@ -197,7 +197,7 @@ International      IELTS Fundamentals ─► IELTS Academic ─► IELTS Advance
 | Reached | Words, about |
 | :--- | ---: |
 | A2, Zhongkao | 1,900 |
-| B2, Gaokao, CET-4 | 4,500, with CET-4's own a few hundred more |
+| B2, Gaokao, CET-4 | 4,500, with CET-4's own 195 core words more |
 | IELTS Fundamentals and Academic | 5,000 |
 | C1, CET-6, IELTS Advanced, Cambridge Advanced | 6,500 to 7,000 |
 | C2 | 6,700 |

@@ -33,4 +33,4 @@
 | `exam-words-study-1`、`exam-words-study-2` | 学习 | environmental、historical、technical、educational、examination、preparation … |
 | `exam-words-ideas-1`、`exam-words-ideas-2` | 观点 | relation、consideration、importance、existence、limitation、reflection … |
 
-每个主题都用三个例句教每个词的词义、拼写和用法，为每个干扰词给出说明，所有词都能听到朗读。核心词主题是共用的：雅思基础和托福基础都包含它们，但只教一次。
+每个主题都用三个例句教每个词的词义、拼写和用法，为每个干扰词给出说明，所有词都能听到朗读。核心词主题是共用的：雅思基础、托福基础和大学英语四级都包含它们，但只教一次。

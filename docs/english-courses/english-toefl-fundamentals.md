@@ -18,7 +18,7 @@ Units 1 to 10 are those of English B2, shown as they are there: Society and Chan
 
 **Unit 11, Core Words of the Test.** The core words of English that the test's subjects use and no level up to B2 teaches: the words of the New General Service List (CC BY-SA 4.0) that the levels lack, 195 in 20 topics of about ten words each, every sentence written here. Many are adverbs and nouns formed from words B2 teaches, such as *generally*, *importance* and *reduction*. A few words of the list are left out as unsuitable for minors or as no more than a prefix or a form word.
 
-**Unit 12, Academic Words of TOEFL.** The academic words of TOEFL's lectures and passages that no level up to B2 teaches: the words of the New Academic Word List (CC BY-SA 4.0) that the levels lack, 56 in 6 topics, chiefly adverbs of manner and the words of the sciences and fields of study. Words of the list that C1 teaches stay there.
+**Unit 12, Academic Words of TOEFL.** The academic words of TOEFL's lectures and passages that no level up to B2 teaches: the words of the New Academic Word List (CC BY-SA 4.0) that the levels lack, 56 in 6 topics, chiefly adverbs of manner and the words of the sciences and fields of study. Words of the list that C1 teaches stay there. CET-6 shows these topics too.
 
 ## New Topics
 
@@ -38,4 +38,4 @@ Units 1 to 10 are those of English B2, shown as they are there: Society and Chan
 | `toefl-words-science-1`, `toefl-words-science-2` | Science | absorption, diffusion, fusion, ion, dioxide, thickness, … |
 | `toefl-words-fields-1`, `toefl-words-fields-2` | Fields | economically, politically, genetically, utility, specialty, progressive, … |
 
-Every topic teaches each word's meaning, spelling and use in three sentences, with a note on each wrong word offered, and its words are heard read aloud. The core topics are shared: IELTS Fundamentals and TOEFL Fundamentals both show them, and they are taught once.
+Every topic teaches each word's meaning, spelling and use in three sentences, with a note on each wrong word offered, and its words are heard read aloud. The core topics are shared: IELTS Fundamentals, TOEFL Fundamentals and CET-4 all show them, and they are taught once.

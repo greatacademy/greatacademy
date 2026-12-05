@@ -18,7 +18,7 @@
 
 **第 11 单元，考试核心词汇。** 考试话题常用而 B2 及以下各级都没教的英语核心词：取自新通用词表（New General Service List，CC BY-SA 4.0）中各级缺少的词，共 195 个，分为 20 个主题，每个约十个词，所有例句都是原创的。其中许多是由 B2 已教的词派生的副词和名词，例如 *generally*、*importance* 和 *reduction*。词表中少数不适合未成年人、或只是前缀或功能词的词没有收入。
 
-**第 12 单元，托福学术词汇。** 托福讲座和文章中的学术词汇、B2 及以下各级都没教的：取自新学术词表（New Academic Word List，CC BY-SA 4.0）中各级缺少的词，共 56 个，分为 6 个主题，主要是方式副词以及科学和各学科领域的词。词表中 C1 已教的词仍留在 C1。
+**第 12 单元，托福学术词汇。** 托福讲座和文章中的学术词汇、B2 及以下各级都没教的：取自新学术词表（New Academic Word List，CC BY-SA 4.0）中各级缺少的词，共 56 个，分为 6 个主题，主要是方式副词以及科学和各学科领域的词。词表中 C1 已教的词仍留在 C1。大学英语六级也包含这些主题。
 
 ## 新主题
 
@@ -38,4 +38,4 @@
 | `toefl-words-science-1`、`toefl-words-science-2` | 科学 | absorption、diffusion、fusion、ion、dioxide、thickness … |
 | `toefl-words-fields-1`、`toefl-words-fields-2` | 学科领域 | economically、politically、genetically、utility、specialty、progressive … |
 
-每个主题都用三个例句教每个词的词义、拼写和用法，为每个干扰词给出说明，所有词都能听到朗读。核心词主题是共用的：雅思基础和托福基础都包含它们，但只教一次。
+每个主题都用三个例句教每个词的词义、拼写和用法，为每个干扰词给出说明，所有词都能听到朗读。核心词主题是共用的：雅思基础、托福基础和大学英语四级都包含它们，但只教一次。
