@@ -1,5 +1,5 @@
 import type { Session as ConversationSession } from "@ga/proto/conversation/v1/conversation_pb";
-import { ArrowLeft, CheckCircle, Microphone, PhoneDisconnect, XCircle } from "@phosphor-icons/react";
+import { ArrowLeft, CheckCircle, PhoneDisconnect, XCircle } from "@phosphor-icons/react";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
@@ -7,7 +7,8 @@ import { conversationsNote, conversationsQuery } from "../../../components/Conve
 import { Illustration } from "../../../components/Illustration.tsx";
 import { LoadError } from "../../../components/LoadError.tsx";
 import { ReportProblem } from "../../../components/ReportProblem.tsx";
-import { Bar, Button, buttonClass, Card, ErrorNote, Spinner } from "../../../components/ui.tsx";
+import { LiveLevels, MicCheck } from "../../../components/TalkParts.tsx";
+import { Button, buttonClass, Card, ErrorNote, Spinner } from "../../../components/ui.tsx";
 import { useI18n } from "../../../lib/i18n.tsx";
 import { conversation } from "../../../lib/rpc.ts";
 import { useSubjectPlace } from "../../../lib/subject.tsx";
@@ -183,45 +184,24 @@ function Talk() {
       {problem && <ErrorNote message={problem} />}
 
       {phase === "check" && (
-        <Card className="space-y-4">
-          <h2 className="flex items-center gap-2 text-lg font-semibold">
-            <Microphone size={20} /> {m.micCheck}
-          </h2>
-          <p className="text-sm text-muted">{m.micCheckBody}</p>
-          {voice ? (
-            <>
-              <Bar value={level} className="bg-good" />
-              <Button onClick={() => void begin()} disabled={!conv.available}>
-                {m.beginConversation}
-              </Button>
-              {!conv.available && (
-                <p className="text-sm text-muted">
-                  {conversationsNote(m, list.data.unavailable) ||
-                    (list.data.speechMinutesLeft < conv.minutes ? m.speechTooShort : m.conversationNotOffered)}
-                </p>
-              )}
-            </>
-          ) : (
-            <Button onClick={() => void allow()}>{m.micAllow}</Button>
-          )}
-        </Card>
+        <MicCheck
+          on={!!voice}
+          level={level}
+          available={conv.available}
+          note={
+            conversationsNote(m, list.data.unavailable) ||
+            (list.data.speechMinutesLeft < conv.minutes ? m.speechTooShort : m.conversationNotOffered)
+          }
+          onAllow={() => void allow()}
+          onBegin={() => void begin()}
+        />
       )}
 
       {phase === "connecting" && <Spinner label={m.connecting} />}
 
       {(phase === "live" || phase === "over") && (
         <Card className="space-y-4">
-          {phase === "live" && (
-            <div className="space-y-3">
-              <p className="text-sm text-muted">{m.yourTurn}</p>
-              <div className="grid grid-cols-[auto_1fr] items-center gap-x-3 gap-y-2 text-sm">
-                <span className="text-muted">{m.tutor}</span>
-                <Bar value={tutorLevel} />
-                <span className="text-muted">{m.you}</span>
-                <Bar value={level} className="bg-good" />
-              </div>
-            </div>
-          )}
+          {phase === "live" && <LiveLevels tutor={tutorLevel} you={level} />}
           {phase === "over" && (
             <div className="space-y-1">
               <h2 className="text-lg font-semibold">{m.conversationOver}</h2>

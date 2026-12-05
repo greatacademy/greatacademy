@@ -1,6 +1,6 @@
 import type { ItemView } from "@ga/proto/learning/v1/learning_pb";
 import { SpeakerHigh } from "@phosphor-icons/react";
-import { useCallback, useEffect, useRef } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 
 import { useI18n } from "../lib/i18n.tsx";
 import { Markdown } from "./Markdown.tsx";
@@ -13,7 +13,10 @@ import { Markdown } from "./Markdown.tsx";
 export function ItemCard({ item, autoPlay = false }: { item: ItemView; autoPlay?: boolean }) {
   const { m, tx } = useI18n();
   const player = useRef<HTMLAudioElement | null>(null);
-  const voice = typeof window !== "undefined" && "speechSynthesis" in window ? window.speechSynthesis : undefined;
+  // The voice is looked for once mounted, so that the page drawn on the server matches the first one drawn here; null is
+  // a device without one, and until it is known nothing plays by itself.
+  const [voice, setVoice] = useState<SpeechSynthesis | null>();
+  useEffect(() => setVoice("speechSynthesis" in window ? window.speechSynthesis : null), []);
   const heard = item.audio.length > 0 || (item.say !== "" && !!voice);
   const play = useCallback(() => {
     player.current?.pause();
@@ -37,7 +40,7 @@ export function ItemCard({ item, autoPlay = false }: { item: ItemView; autoPlay?
     }
   }, [item, voice]);
   useEffect(() => {
-    if (autoPlay) play();
+    if (autoPlay && voice !== undefined) play();
     return () => {
       player.current?.pause();
       voice?.cancel();

@@ -32,16 +32,18 @@ export function ReadAloud({
   const reading = useRef(0);
   const [playing, setPlaying] = useState(false);
   const [failed, setFailed] = useState(false);
-  useEffect(
-    () => () => {
+  // The voice is looked for once mounted, so that the page drawn on the server matches the first one drawn here.
+  const [voice, setVoice] = useState<SpeechSynthesis>();
+  useEffect(() => {
+    setVoice(deviceVoice());
+    return () => {
       player.current?.pause();
       if (reading.current) deviceVoice()?.cancel();
-    },
-    [],
-  );
+    };
+  }, []);
   const paths = ax(text);
   const lang = paths.length === 0 ? sx(text) : undefined;
-  const synth = lang ? deviceVoice() : undefined;
+  const synth = lang ? voice : undefined;
   if (paths.length === 0 && !synth) return null;
   const stop = () => {
     player.current?.pause();
@@ -127,10 +129,16 @@ export function Hear({ text }: { text?: Localized }) {
   useEffect(() => setVoiced(deviceVoice() !== undefined), []);
   if (!text || !sx(text)) return null;
   if (voiced) return <ReadAloud text={text} label={m.hearIt} />;
+  return <NoVoice text={tx(text)} />;
+}
+
+/** NoVoice is what Hear shows on a browser with no voice: a note that it cannot be heard, and the text to read instead. */
+export function NoVoice({ text }: { text: string }) {
+  const { m } = useI18n();
   return (
     <div className="space-y-2 rounded-lg border border-line p-3">
       <p className="text-sm text-muted">{m.noVoice}</p>
-      <Markdown source={tx(text)} />
+      <Markdown source={text} />
     </div>
   );
 }

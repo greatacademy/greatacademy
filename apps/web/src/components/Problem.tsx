@@ -5,7 +5,7 @@ import { FigureView } from "./Figure.tsx";
 import { Illustration } from "./Illustration.tsx";
 import { Markdown, Tex } from "./Markdown.tsx";
 import { Hear, ReadAloud, Sounds } from "./Sounds.tsx";
-import { heardText } from "./SpeechFlow.tsx";
+import { heardText, SpokenText } from "./SpeechFlow.tsx";
 import { StrokesDrawing } from "./StrokesField.tsx";
 
 /** listenTo labels the recordings a problem plays to answer, numbered when there are several, without what they say. */
@@ -50,14 +50,7 @@ export function ProblemPrompt({ problem, answering, apart }: { problem?: Problem
           ))}
         </ul>
       )}
-      {spoken?.text && (
-        <div className="rounded-xl border border-line bg-surface px-4 py-3">
-          <div className="text-xs font-medium tracking-wide text-muted uppercase">
-            {spoken.mode === "read" ? m.readAloudThis : m.repeatThis}
-          </div>
-          <p className="mt-1 text-xl leading-relaxed">{spoken.text}</p>
-        </div>
-      )}
+      {spoken && <SpokenText input={spoken} />}
     </div>
   );
 }

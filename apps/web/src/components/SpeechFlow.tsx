@@ -68,14 +68,7 @@ export function SpeechFlow({
 
   return (
     <div className="space-y-4">
-      {input.text && (
-        <div className="rounded-xl border border-line bg-surface px-4 py-3">
-          <div className="text-xs font-medium tracking-wide text-muted uppercase">
-            {input.mode === "read" ? m.readAloudThis : m.repeatThis}
-          </div>
-          <p className="mt-1 text-xl leading-relaxed">{input.text}</p>
-        </div>
-      )}
+      <SpokenText input={input} />
       <Recorder
         max={input.maxSeconds}
         busy={send.isPending}
@@ -86,12 +79,32 @@ export function SpeechFlow({
       {session.speechMinutesLeft !== undefined && <p className="text-xs text-muted">{m.speechMinutesLeft(session.speechMinutesLeft)}</p>}
       {again && <p className="text-sm text-bad">{again}</p>}
       {send.isError && <ErrorNote message={errorText(send.error, locale, m.error)} />}
-      <div className="border-t border-line pt-3">
-        <Button variant="secondary" onClick={() => cantSpeak.mutate()} disabled={cantSpeak.isPending}>
-          {m.cantSpeak}
-        </Button>
-        <p className="mt-1 text-xs text-muted">{m.cantSpeakNote}</p>
-      </div>
+      <CantSpeak onClick={() => cantSpeak.mutate()} disabled={cantSpeak.isPending} />
+    </div>
+  );
+}
+
+/** SpokenText shows what a spoken question asks to read aloud or repeat; a question that asks for an answer of one's own shows none. */
+export function SpokenText({ input }: { input: Pick<SpeechInput, "mode" | "text"> }) {
+  const { m } = useI18n();
+  if (!input.text) return null;
+  return (
+    <div className="rounded-xl border border-line bg-surface px-4 py-3">
+      <div className="text-xs font-medium tracking-wide text-muted uppercase">{input.mode === "read" ? m.readAloudThis : m.repeatThis}</div>
+      <p className="mt-1 text-xl leading-relaxed">{input.text}</p>
+    </div>
+  );
+}
+
+/** CantSpeak is the button under a spoken question that turns speaking off for the day, with a note saying so. */
+export function CantSpeak({ onClick, disabled = false }: { onClick(): void; disabled?: boolean }) {
+  const { m } = useI18n();
+  return (
+    <div className="border-t border-line pt-3">
+      <Button variant="secondary" onClick={onClick} disabled={disabled}>
+        {m.cantSpeak}
+      </Button>
+      <p className="mt-1 text-xs text-muted">{m.cantSpeakNote}</p>
     </div>
   );
 }

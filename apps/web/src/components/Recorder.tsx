@@ -92,35 +92,77 @@ export function Recorder({
 
   const seconds = phase.kind === "recording" ? Math.min(max, Math.floor((now - phase.started) / 1000)) : 0;
   return (
+    <RecorderView
+      max={max}
+      busy={busy}
+      state={phase.kind}
+      seconds={seconds}
+      level={level}
+      problem={problem}
+      onRecord={() => void start()}
+      onStop={stop}
+      onPlay={() => phase.kind === "recorded" && void new Audio(phase.url).play()}
+      onSend={() => phase.kind === "recorded" && onSend(phase.wav)}
+    />
+  );
+}
+
+/** RecorderState is where a recording is: not begun, under way, or made and not yet sent. */
+export type RecorderState = "idle" | "recording" | "recorded";
+
+/**
+ * RecorderView draws a Recorder in one state, with what it was told: the seconds recorded, the microphone's level from
+ * 0 to 1 and any problem with the microphone. It holds nothing itself, so that every state can be shown as it is.
+ */
+export function RecorderView({
+  max,
+  busy,
+  state,
+  seconds = 0,
+  level = 0,
+  problem,
+  onRecord,
+  onStop,
+  onPlay,
+  onSend,
+}: {
+  max: number;
+  busy: boolean;
+  state: RecorderState;
+  seconds?: number;
+  level?: number;
+  problem?: string;
+  onRecord(): void;
+  onStop(): void;
+  onPlay(): void;
+  onSend(): void;
+}) {
+  const { m } = useI18n();
+  return (
     <div className="space-y-4">
       <p className="text-sm text-muted">{m.sayLimit(max)}</p>
       <div className="flex flex-wrap items-center gap-3">
-        {phase.kind === "recording" ? (
-          <Button onClick={stop} className="px-6" aria-label={m.stopRecording}>
+        {state === "recording" ? (
+          <Button onClick={onStop} className="px-6" aria-label={m.stopRecording}>
             <Stop size={18} weight="fill" /> {m.stopRecording}
           </Button>
         ) : (
-          <Button
-            variant={phase.kind === "recorded" ? "secondary" : "primary"}
-            onClick={() => void start()}
-            disabled={busy}
-            className="px-6"
-          >
-            <Microphone size={18} weight="fill" /> {phase.kind === "recorded" ? m.recordAgain : m.record}
+          <Button variant={state === "recorded" ? "secondary" : "primary"} onClick={onRecord} disabled={busy} className="px-6">
+            <Microphone size={18} weight="fill" /> {state === "recorded" ? m.recordAgain : m.record}
           </Button>
         )}
-        {phase.kind === "recorded" && (
+        {state === "recorded" && (
           <>
-            <Button variant="secondary" onClick={() => void new Audio(phase.url).play()} disabled={busy}>
+            <Button variant="secondary" onClick={onPlay} disabled={busy}>
               <Play size={18} /> {m.playBack}
             </Button>
-            <Button onClick={() => onSend(phase.wav)} disabled={busy} className="px-6">
+            <Button onClick={onSend} disabled={busy} className="px-6">
               {m.submit}
             </Button>
           </>
         )}
       </div>
-      {phase.kind === "recording" && (
+      {state === "recording" && (
         <div className="flex items-center gap-3" role="status" aria-live="polite">
           <span className="h-3 w-3 animate-pulse rounded-full bg-bad" aria-hidden />
           <span className="text-sm">{m.recordingNow(seconds, max)}</span>
