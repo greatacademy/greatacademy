@@ -149,14 +149,24 @@ const units: readonly UnitDef[] = [
     },
     "c1-reading-daily",
   ),
-  unit("action", t("Action and Movement", "动作与移动"), {
-    grammar: ["parallelism-and-antithesis"],
-    writing: ["writing-a-rhetorical-analysis"],
-  }),
-  unit("manner", t("Ways and Qualities", "方式与性质"), {
-    grammar: ["illogical-comparisons"],
-    writing: ["revising-for-clarity"],
-  }),
+  unit(
+    "action",
+    t("Action and Movement", "动作与移动"),
+    {
+      grammar: ["parallelism-and-antithesis"],
+      writing: ["writing-a-rhetorical-analysis"],
+    },
+    "c1-reading-action",
+  ),
+  unit(
+    "manner",
+    t("Ways and Qualities", "方式与性质"),
+    {
+      grammar: ["illogical-comparisons"],
+      writing: ["revising-for-clarity"],
+    },
+    "c1-reading-manner",
+  ),
 ];
 
 /** courses are the course of C1. */

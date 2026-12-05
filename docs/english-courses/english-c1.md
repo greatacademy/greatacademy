@@ -387,6 +387,8 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 - `parallelism-and-antithesis` Parallelism and Antithesis (*existing*, English, Grade 10)
 
+**Reading:** `c1-reading-action`, 12 passages: The Horse That Flew; Going Over Backward; The Oldest Footsteps; Were Humans Built to Run?; What Makes a Cheetah Successful; Ten Months in the Air; The Machine That Set Riders Free; On the Tips of the Toes; Why Birds Fly in a V; When Walking Was a Sport; How a Falling Cat Turns Over; The Stairs That Move.
+
 **Writing**
 
 - `writing-a-rhetorical-analysis` Writing a Rhetorical Analysis (*existing*, English, Grade 10)
@@ -413,6 +415,8 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 **Grammar**
 
 - `illogical-comparisons` Illogical Comparisons (*existing*, English, Grade 12)
+
+**Reading:** `c1-reading-manner`, 12 passages: The Violin Test; Mending with Gold; A Shrine Built Again Every Twenty Years; The Book That Explained Good Manners; Less, but Better; Worth a Special Journey; Twenty Ways to Write One Character; The Power of a Checklist; Hands to Work; Nobody Knows How to Make a Pencil; What Makes an Apology Work; Everything in Its Place.
 
 **Writing**
 

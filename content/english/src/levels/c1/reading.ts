@@ -2,12 +2,14 @@
 // words in the words of Pre-A1 to C1.
 
 import type { ReadingUnitDef } from "@ga/content";
+import { readingAction } from "./reading-action.ts";
 import { readingArgument } from "./reading-argument.ts";
 import { readingArts } from "./reading-arts.ts";
 import { readingDaily } from "./reading-daily.ts";
 import { readingEconomy } from "./reading-economy.ts";
 import { readingLanguage } from "./reading-language.ts";
 import { readingLife } from "./reading-life.ts";
+import { readingManner } from "./reading-manner.ts";
 import { readingMatter } from "./reading-matter.ts";
 import { readingMind } from "./reading-mind.ts";
 import { readingNature } from "./reading-nature.ts";
@@ -27,4 +29,6 @@ export const reading: readonly ReadingUnitDef[] = [
   readingMind,
   readingNature,
   readingDaily,
+  readingAction,
+  readingManner,
 ];
