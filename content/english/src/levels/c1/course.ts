@@ -77,20 +77,35 @@ const units: readonly UnitDef[] = [
     },
     "c1-reading-language",
   ),
-  unit("life", t("Life Sciences and Medicine", "生命科学与医学"), {
-    grammar: ["the-passive-and-agency"],
-    reading: ["weighing-health-claims", "reading-risk-and-probability"],
-    writing: ["keeping-an-objective-tone"],
-  }),
-  unit("matter", t("Physical Sciences and Technology", "物质科学与技术"), {
-    grammar: ["faulty-predication"],
-    reading: ["following-a-thought-experiment"],
-    writing: ["writing-an-explanatory-essay"],
-  }),
-  unit("society", t("Society, Politics and Law", "社会、政治与法律"), {
-    grammar: ["agreement-in-hard-cases"],
-    reading: ["identifying-bias-in-the-news"],
-  }),
+  unit(
+    "life",
+    t("Life Sciences and Medicine", "生命科学与医学"),
+    {
+      grammar: ["the-passive-and-agency"],
+      reading: ["weighing-health-claims", "reading-risk-and-probability"],
+      writing: ["keeping-an-objective-tone"],
+    },
+    "c1-reading-life",
+  ),
+  unit(
+    "matter",
+    t("Physical Sciences and Technology", "物质科学与技术"),
+    {
+      grammar: ["faulty-predication"],
+      reading: ["following-a-thought-experiment"],
+      writing: ["writing-an-explanatory-essay"],
+    },
+    "c1-reading-matter",
+  ),
+  unit(
+    "society",
+    t("Society, Politics and Law", "社会、政治与法律"),
+    {
+      grammar: ["agreement-in-hard-cases"],
+      reading: ["identifying-bias-in-the-news"],
+    },
+    "c1-reading-society",
+  ),
   unit("economy", t("Economy, Business and Work", "经济、商业与工作"), {
     grammar: ["tone-and-register-at-work"],
   }),

@@ -161,6 +161,8 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `weighing-health-claims` Weighing Health Claims (*existing*, English, Grade 9)
 - `reading-risk-and-probability` Reading Risk and Probability (*existing*, English, Grade 12)
 
+**Reading:** `c1-reading-life`, 12 passages: The Gardener Who Counted Peas; The Photograph of a Helix; The Largest Trial in History; The Cloth Seller and His Little Animals; The Swan-Neck Flask; The Doctor Who Drank the Bacteria; The Man Who Could Not Remember; What a Positive Test Means; The Vitamin That Failed Its Test; Evolution in a Dry Year; A Sheep Called Dolly; The Official Who Said No.
+
 **Writing**
 
 - `keeping-an-objective-tone` Keeping an Objective Tone (*existing*, English, Grade 10)
@@ -189,6 +191,8 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 **Reading**
 
 - `following-a-thought-experiment` Following a Thought Experiment (*existing*, English, Grade 12)
+
+**Reading:** `c1-reading-matter`, 12 passages: Riding on a Beam of Light; The Demon Who Sorted Molecules; Newton's Cannon on a Mountain; The Elements That Glowed; The Particles That Bounced Back; The Bookbinder's Apprentice; The Switch That Replaced the Tube; The Table with Gaps; A Fiber Stronger Than Steel; The Dish in the Sheep Paddock; The Concrete That Heals Itself; The First Message on the Network.
 
 **Writing**
 
@@ -222,6 +226,8 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 **Reading**
 
 - `identifying-bias-in-the-news` Identifying Bias in the News (*existing*, English, Grade 10)
+
+**Reading:** `c1-reading-society`, 12 passages: The Vote Nobody Could See; Rights for Every Human Being; Why Power Is Divided; One Event, Two Stories; The Picture of a Ship; Six Points for the People; The Peace That Made the Modern State?; Soldiers Without an Enemy; A Memory of Solferino; A Vote to Send Someone Away; The Tragedy That Need Not Happen; The Office That Hears Complaints.
 
 ### 7. Economy, Business and Work
 
