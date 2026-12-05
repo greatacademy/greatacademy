@@ -208,9 +208,10 @@ function RecentSteps({
   });
   const recent = history.data?.sessions.slice(0, 3) ?? [];
   if (recent.length === 0) return null;
-  // A path of its own, apart from what comes next: the order runs back in time here.
+  // A path of its own, apart from what comes next: the order runs back in time here. It ends the path's section, so it
+  // keeps room for the line's tail below its last row, which would otherwise reach almost to whatever follows.
   return (
-    <div className="space-y-3 pt-12">
+    <div className="space-y-3 pt-12 pb-5">
       <PathLabel>
         <span>{m.recentTasks}</span>
         {!learnerId ? (
@@ -363,7 +364,8 @@ export function LearnDashboard({
             </div>
             {start.isError && <ErrorNote message={m.error} />}
             <PathLabel>{m.nextUp}</PathLabel>
-            <ol className="space-y-3">
+            {/* Where the list ends the section, it keeps room for the line's tail below its last row. */}
+            <ol className="space-y-3 last:pb-5">
               {d.active?.task && (
                 <li className="relative pl-12">
                   <PathNode state="now" first last={upcoming.length === 0} />
