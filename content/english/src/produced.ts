@@ -243,9 +243,10 @@ export const producedPoints: Readonly<Record<string, Readonly<Record<string, Pro
 
 /** producedByPrefix are the knowledge points answered by typing in every topic whose id starts with a prefix. */
 export const producedByPrefix: Readonly<Record<string, Readonly<Record<string, Produced>>>> = {
-  // The B2 words, those of IELTS among them, are typed from their meaning as well as from a sentence.
+  // The words of B2 and above, those of IELTS among them, are typed from their meaning as well as from a sentence.
   "b2-words-": { meaning: meant },
   "c1-words-": { meaning: meant },
+  "c2-words-": { meaning: meant },
 };
 
 /** produce answers the listed knowledge points by typing, failing loudly if an id names no topic or knowledge point. */

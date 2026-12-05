@@ -8,6 +8,7 @@ import { pack as a2 } from "./levels/a2/index.ts";
 import { pack as b1 } from "./levels/b1/index.ts";
 import { pack as b2 } from "./levels/b2/index.ts";
 import { pack as c1 } from "./levels/c1/index.ts";
+import { pack as c2 } from "./levels/c2/index.ts";
 import { pack as preA1 } from "./levels/pre-a1/index.ts";
 import { nativePacks } from "./native/index.ts";
 import type { Pack } from "./pack.ts";
@@ -20,6 +21,7 @@ export const levelPacks: readonly (readonly [level: string, pack: Pack])[] = [
   ["b1", b1],
   ["b2", b2],
   ["c1", c1],
+  ["c2", c2],
 ];
 
 /** englishPacks are all the packs of English. */

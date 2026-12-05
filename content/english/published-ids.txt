@@ -4,6 +4,7 @@ course english-adult-foundations
 course english-b1
 course english-b2
 course english-c1
+course english-c2
 course english-cambridge-advanced
 course english-cambridge-first
 course english-cambridge-key
@@ -844,6 +845,46 @@ topic c1-words-weighing-ideas-1 complete meaning spell
 topic c1-words-weighing-ideas-2 complete meaning spell
 topic c1-words-work-and-jobs-1 complete meaning spell
 topic c1-words-work-and-jobs-2 complete meaning spell
+topic c2-words-art-and-performance-1 complete meaning spell
+topic c2-words-art-and-performance-2 complete meaning spell
+topic c2-words-belief-and-ritual-1 complete meaning spell
+topic c2-words-belief-and-ritual-2 complete meaning spell
+topic c2-words-body-and-senses-1 complete meaning spell
+topic c2-words-body-and-senses-2 complete meaning spell
+topic c2-words-creatures-1 complete meaning spell
+topic c2-words-creatures-2 complete meaning spell
+topic c2-words-fire-and-light-1 complete meaning spell
+topic c2-words-fire-and-light-2 complete meaning spell
+topic c2-words-food-and-comfort-1 complete meaning spell
+topic c2-words-food-and-comfort-2 complete meaning spell
+topic c2-words-getting-around-1 complete meaning spell
+topic c2-words-getting-around-2 complete meaning spell
+topic c2-words-judging-claims-1 complete meaning spell
+topic c2-words-judging-claims-2 complete meaning spell
+topic c2-words-lab-and-earth-1 complete meaning spell
+topic c2-words-lab-and-earth-2 complete meaning spell
+topic c2-words-links-and-leanings-1 complete meaning spell
+topic c2-words-links-and-leanings-2 complete meaning spell
+topic c2-words-looks-and-style-1 complete meaning spell
+topic c2-words-looks-and-style-2 complete meaning spell
+topic c2-words-making-a-living-1 complete meaning spell
+topic c2-words-making-a-living-2 complete meaning spell
+topic c2-words-praise-and-blame-1 complete meaning spell
+topic c2-words-praise-and-blame-2 complete meaning spell
+topic c2-words-rule-and-order-1 complete meaning spell
+topic c2-words-rule-and-order-2 complete meaning spell
+topic c2-words-screens-and-signals-1 complete meaning spell
+topic c2-words-screens-and-signals-2 complete meaning spell
+topic c2-words-shaping-ideas-1 complete meaning spell
+topic c2-words-shaping-ideas-2 complete meaning spell
+topic c2-words-sickness-and-care-1 complete meaning spell
+topic c2-words-sickness-and-care-2 complete meaning spell
+topic c2-words-temperament-1 complete meaning spell
+topic c2-words-temperament-2 complete meaning spell
+topic c2-words-twisting-and-tearing-1 complete meaning spell
+topic c2-words-twisting-and-tearing-2 complete meaning spell
+topic c2-words-words-and-texts-1 complete meaning spell
+topic c2-words-words-and-texts-2 complete meaning spell
 topic cae-cross-text cae-differing-views cae-shared-views
 topic cae-gapped-text cae-filling-one-gap cae-working-through-a-feature
 topic cae-key-word-transformations cae-grammar-transformations cae-phrase-transformations
@@ -4981,6 +5022,7 @@ item word-abbreviation
 item word-abdicate
 item word-abdomen
 item word-abdominal
+item word-aberration
 item word-abhor
 item word-abide
 item word-ability
@@ -4992,6 +5034,8 @@ item word-aboard
 item word-abolish
 item word-abolition
 item word-abolitionist
+item word-aboriginal
+item word-abound
 item word-about
 item word-above
 item word-abrasive
@@ -5044,6 +5088,7 @@ item word-account
 item word-accountability
 item word-accountable
 item word-accountant
+item word-accrue
 item word-acculturation
 item word-accumulate
 item word-accumulation
@@ -5052,6 +5097,7 @@ item word-accurate
 item word-accurately
 item word-accusation
 item word-accuse
+item word-accustomed
 item word-ache
 item word-achievable
 item word-achieve
@@ -5068,6 +5114,7 @@ item word-acquit
 item word-acquittal
 item word-acre
 item word-acrid
+item word-acrobatic
 item word-acropolis
 item word-across
 item word-act
@@ -5086,6 +5133,7 @@ item word-actuarial
 item word-acumen
 item word-acute
 item word-ad
+item word-ad-2d-lib
 item word-ad-hominem
 item word-adage
 item word-adamant
@@ -5100,11 +5148,13 @@ item word-addiction
 item word-addition
 item word-additional
 item word-additionally
+item word-additive
 item word-address
 item word-adept
 item word-adequate
 item word-adhere
 item word-adjacent
+item word-adjoin
 item word-adjust
 item word-adjustment
 item word-administration
@@ -5123,9 +5173,11 @@ item word-adoption
 item word-adorable
 item word-adore
 item word-adorn
+item word-adrenaline
 item word-adroit
 item word-adulation
 item word-adult
+item word-adulterate
 item word-advance
 item word-advanced
 item word-advancement
@@ -5146,10 +5198,12 @@ item word-adviser
 item word-advisory
 item word-advocate
 item word-aerodynamic
+item word-aerosol
 item word-aesthetic
 item word-affable
 item word-affair
 item word-affect
+item word-affectation
 item word-affection
 item word-affectionate
 item word-affidavit
@@ -5174,6 +5228,7 @@ item word-agent
 item word-aggrandize
 item word-aggregate
 item word-aggressive
+item word-aghast
 item word-agile
 item word-agility
 item word-agitate
@@ -5234,6 +5289,7 @@ item word-alleviate
 item word-alliance
 item word-allocate
 item word-allocation
+item word-allot
 item word-allow
 item word-allowance
 item word-alloy
@@ -5288,8 +5344,10 @@ item word-amiable
 item word-amicable
 item word-amid
 item word-amino
+item word-ammonia
 item word-amnesia
 item word-among
+item word-amorphous
 item word-amount
 item word-amphibian
 item word-amphibious
@@ -5325,7 +5383,9 @@ item word-angle
 item word-angry
 item word-angst
 item word-anguish
+item word-angular
 item word-animal
+item word-animate
 item word-animation
 item word-animosity
 item word-ankle
@@ -5355,9 +5415,11 @@ item word-antibiotic
 item word-antibody
 item word-anticipate
 item word-anticlimax
+item word-antics
 item word-antidote
 item word-antipathy
 item word-antipollution
+item word-antiquated
 item word-antique
 item word-antiquity
 item word-antiseptic
@@ -5383,6 +5445,7 @@ item word-aphorism
 item word-apocryphal
 item word-apologize
 item word-apostate
+item word-apostle
 item word-apostrophe
 item word-apothecary
 item word-app
@@ -5424,6 +5487,7 @@ item word-approve
 item word-approximate
 item word-approximately
 item word-approximation
+item word-apt
 item word-aptitude
 item word-aquarium
 item word-aqueduct
@@ -5479,6 +5543,7 @@ item word-artful
 item word-article
 item word-articulate
 item word-artifact
+item word-artifice
 item word-artificial
 item word-artillery
 item word-artisan
@@ -5572,11 +5637,13 @@ item word-attraction
 item word-attractive
 item word-attribute
 item word-attrition
+item word-attuned
 item word-atypical
 item word-aubergine
 item word-auction
 item word-audacity
 item word-audience
+item word-audio
 item word-audit
 item word-audition
 item word-augment
@@ -5611,6 +5678,7 @@ item word-avenge
 item word-aver
 item word-average
 item word-aversion
+item word-avian
 item word-aviation
 item word-avid
 item word-avocation
@@ -5699,8 +5767,10 @@ item word-bark
 item word-barley
 item word-barn
 item word-barometer
+item word-baroque
 item word-barracks
 item word-barrage
+item word-barrel
 item word-barren
 item word-barricade
 item word-barrier
@@ -5724,6 +5794,7 @@ item word-battered
 item word-battery
 item word-battle
 item word-battlefield
+item word-bauble
 item word-bay
 item word-bazaar
 item word-beach
@@ -5753,6 +5824,7 @@ item word-before
 item word-beforehand
 item word-begin
 item word-begrudge
+item word-beguiling
 item word-behalf
 item word-behave
 item word-behavior
@@ -5788,6 +5860,7 @@ item word-benign
 item word-bequeath
 item word-bequest
 item word-berate
+item word-bereft
 item word-berry
 item word-beside
 item word-besides
@@ -5819,6 +5892,7 @@ item word-bilingual
 item word-bilk
 item word-bill
 item word-billboard
+item word-billiards
 item word-billion
 item word-bin
 item word-binary
@@ -5842,6 +5916,7 @@ item word-bird
 item word-birdcage
 item word-birth
 item word-birthday
+item word-birthplace
 item word-biscuit
 item word-bit
 item word-bite
@@ -5860,6 +5935,7 @@ item word-blame
 item word-bland
 item word-blank
 item word-blanket
+item word-blast
 item word-blatant
 item word-blaze
 item word-bleach
@@ -5867,11 +5943,13 @@ item word-bleak
 item word-bleed
 item word-blend
 item word-bless
+item word-blight
 item word-blind
 item word-blink
 item word-bliss
 item word-blister
 item word-blithe
+item word-blitz
 item word-blizzard
 item word-block
 item word-blockbuster
@@ -5889,6 +5967,8 @@ item word-blubber
 item word-blue
 item word-blueprint
 item word-blunder
+item word-blur
+item word-blurb
 item word-blurt
 item word-blush
 item word-board
@@ -5899,6 +5979,7 @@ item word-boat
 item word-bob
 item word-bodily
 item word-body
+item word-bogus
 item word-boil
 item word-boiler
 item word-boisterous
@@ -5906,7 +5987,9 @@ item word-bold
 item word-bolster
 item word-bolt
 item word-bomb
+item word-bombard
 item word-bombastic
+item word-bona-fide
 item word-bond
 item word-bondage
 item word-bone
@@ -5916,6 +5999,7 @@ item word-book
 item word-booking
 item word-bookish
 item word-booklet
+item word-bookmark
 item word-bookstore
 item word-boom
 item word-booming
@@ -5947,10 +6031,12 @@ item word-bound
 item word-boundary
 item word-bouquet
 item word-bourgeoisie
+item word-bout
 item word-bow
 item word-bowl
 item word-bowling
 item word-box
+item word-boxer
 item word-boxing
 item word-boy
 item word-boycott
@@ -5974,6 +6060,7 @@ item word-brawny
 item word-brazen
 item word-breach
 item word-bread
+item word-breadwinner
 item word-break
 item word-break-down
 item word-break-into
@@ -5982,6 +6069,7 @@ item word-breakable
 item word-breakdown
 item word-breakfast
 item word-breakthrough
+item word-breakup
 item word-breast
 item word-breath
 item word-breathe
@@ -6002,6 +6090,7 @@ item word-brief
 item word-briefly
 item word-bright
 item word-brilliant
+item word-brim
 item word-bring
 item word-bring-about
 item word-bring-up
@@ -6036,10 +6125,13 @@ item word-bucket
 item word-buckle
 item word-bud
 item word-budget
+item word-buffer
 item word-buffet
+item word-buffoon
 item word-bug
 item word-build
 item word-bulk
+item word-bulk-up
 item word-bulky
 item word-bulldozer
 item word-bulletin
@@ -6082,10 +6174,14 @@ item word-button
 item word-buttress
 item word-buy
 item word-buyer
+item word-buzz
+item word-buzzard
+item word-buzzer
 item word-by
 item word-bye
 item word-bygone
 item word-byline
+item word-bypass
 item word-byte
 item word-cabbage
 item word-cabin
@@ -6149,6 +6245,7 @@ item word-canyon
 item word-cap
 item word-capability
 item word-capable
+item word-capacious
 item word-capacity
 item word-capillary
 item word-capital
@@ -6168,7 +6265,9 @@ item word-car
 item word-caravan
 item word-carbohydrate
 item word-carbon
+item word-carbon-dioxide
 item word-carbon-footprint
+item word-carbon-monoxide
 item word-carcass
 item word-card
 item word-cardboard
@@ -6264,6 +6363,7 @@ item word-centenarian
 item word-center
 item word-centimetre
 item word-central
+item word-centralized
 item word-century
 item word-ceramic
 item word-cerebral
@@ -6336,6 +6436,7 @@ item word-chef
 item word-chemical
 item word-chemist
 item word-chemistry
+item word-chemotherapy
 item word-cheque
 item word-cherish
 item word-cherry
@@ -6351,6 +6452,7 @@ item word-chief
 item word-child
 item word-childhood
 item word-childish
+item word-chill
 item word-chilly
 item word-chime
 item word-chimera
@@ -6374,12 +6476,14 @@ item word-chopsticks
 item word-choral
 item word-chord
 item word-chore
+item word-choreography
 item word-chorus
 item word-chromosome
 item word-chronic
 item word-chronicle
 item word-chronological
 item word-chronology
+item word-chrysalis
 item word-chunk
 item word-church
 item word-churlish
@@ -6388,6 +6492,7 @@ item word-cigarette
 item word-cinder
 item word-cinema
 item word-cinematography
+item word-circa
 item word-circle
 item word-circuit
 item word-circulate
@@ -6410,6 +6515,7 @@ item word-civility
 item word-civilization
 item word-claim
 item word-clam
+item word-clammy
 item word-clan
 item word-clandestine
 item word-clang
@@ -6427,11 +6533,13 @@ item word-classroom
 item word-classy
 item word-clatter
 item word-clause
+item word-claustrophobic
 item word-claw
 item word-clay
 item word-clean
 item word-clear
 item word-clemency
+item word-clench
 item word-clergy
 item word-clerical
 item word-clerk
@@ -6447,11 +6555,14 @@ item word-climate
 item word-climate-change
 item word-climax
 item word-climb
+item word-clinch
 item word-clinic
 item word-clinical
 item word-clip
+item word-cloak
 item word-clock
 item word-clog
+item word-cloister
 item word-clone
 item word-close
 item word-closely
@@ -6501,6 +6612,7 @@ item word-cohort
 item word-coin
 item word-coinage
 item word-coincide
+item word-coincidence
 item word-cold
 item word-collaborate
 item word-collaboration
@@ -6521,6 +6633,7 @@ item word-collide
 item word-colliery
 item word-collocation
 item word-colloquial
+item word-colloquium
 item word-collude
 item word-colon
 item word-colonial
@@ -6533,6 +6646,7 @@ item word-colorful
 item word-colossal
 item word-column
 item word-columnist
+item word-coma
 item word-comb
 item word-combination
 item word-combine
@@ -6683,7 +6797,9 @@ item word-conduct
 item word-conduction
 item word-conductive
 item word-conductor
+item word-conduit
 item word-cone
+item word-confection
 item word-confer
 item word-conference
 item word-confess
@@ -6748,6 +6864,7 @@ item word-considerable
 item word-considerably
 item word-considerate
 item word-consideration
+item word-consign
 item word-consist
 item word-consistent
 item word-console
@@ -6759,6 +6876,7 @@ item word-conspire
 item word-constant
 item word-constantly
 item word-constellation
+item word-consternation
 item word-constituency
 item word-constituent
 item word-constitute
@@ -6866,6 +6984,7 @@ item word-cordon
 item word-core
 item word-corn
 item word-corner
+item word-cornerstone
 item word-cornice
 item word-corollary
 item word-coronary
@@ -6913,6 +7032,7 @@ item word-counter
 item word-counterargument
 item word-counterexample
 item word-counterfeit
+item word-counterproductive
 item word-countless
 item word-country
 item word-countryman
@@ -6939,6 +7059,7 @@ item word-cow
 item word-coward
 item word-cowardly
 item word-cower
+item word-cozy
 item word-crab
 item word-crack
 item word-crackdown
@@ -6986,6 +7107,7 @@ item word-crime
 item word-criminal
 item word-crimson
 item word-cringe
+item word-crippling
 item word-crisis
 item word-crisp
 item word-crispy
@@ -7013,6 +7135,7 @@ item word-crude
 item word-cruel
 item word-cruelty
 item word-cruise
+item word-crumb
 item word-crumble
 item word-crumple
 item word-crust
@@ -7027,9 +7150,11 @@ item word-crystallize
 item word-cube
 item word-cubism
 item word-cucumber
+item word-cue
 item word-cuff
 item word-cuisine
 item word-culinary
+item word-cull
 item word-culminate
 item word-culmination
 item word-culpable
@@ -7052,6 +7177,7 @@ item word-cure
 item word-curfew
 item word-curiosity
 item word-curious
+item word-curl
 item word-currency
 item word-current
 item word-currently
@@ -7071,6 +7197,7 @@ item word-cut-down
 item word-cute
 item word-cutting-2d-edge
 item word-cyberbullying
+item word-cybercrime
 item word-cybernetic
 item word-cybersecurity
 item word-cyberspace
@@ -7146,6 +7273,7 @@ item word-deceit
 item word-deceitful
 item word-deceive
 item word-decent
+item word-decentralize
 item word-deceptive
 item word-decibel
 item word-decide
@@ -7213,6 +7341,7 @@ item word-deleterious
 item word-deliberate
 item word-delicacy
 item word-delicate
+item word-delicatessen
 item word-delicious
 item word-delight
 item word-delighted
@@ -7230,6 +7359,7 @@ item word-demand
 item word-demanding
 item word-demigod
 item word-demise
+item word-demo
 item word-democracy
 item word-democratic
 item word-demographic
@@ -7241,6 +7371,7 @@ item word-demonstration
 item word-demonstrator
 item word-demur
 item word-demure
+item word-demystify
 item word-den
 item word-denigrate
 item word-denim
@@ -7252,6 +7383,7 @@ item word-denounce
 item word-dense
 item word-density
 item word-dent
+item word-dental
 item word-dentist
 item word-deny
 item word-depart
@@ -7268,6 +7400,7 @@ item word-deplore
 item word-deport
 item word-depose
 item word-deposit
+item word-deprecate
 item word-depreciation
 item word-depress
 item word-depressed
@@ -7283,6 +7416,7 @@ item word-derive
 item word-desalination
 item word-descend
 item word-descendant
+item word-descent
 item word-describe
 item word-description
 item word-descriptive
@@ -7328,12 +7462,15 @@ item word-deteriorate
 item word-determination
 item word-determine
 item word-determined
+item word-determiner
 item word-determinism
 item word-deterrent
 item word-detest
 item word-detour
+item word-detract
 item word-detriment
 item word-detrimental
+item word-detritus
 item word-devastate
 item word-devastation
 item word-develop
@@ -7341,6 +7478,7 @@ item word-development
 item word-developmental
 item word-deviation
 item word-device
+item word-devil
 item word-devious
 item word-devise
 item word-devoid
@@ -7402,6 +7540,7 @@ item word-dilapidated
 item word-dilemma
 item word-diligent
 item word-dilute
+item word-dim
 item word-dimension
 item word-dimensional
 item word-diminish
@@ -7475,6 +7614,7 @@ item word-disingenuous
 item word-disinherit
 item word-disinterested
 item word-disk
+item word-dislodge
 item word-dismal
 item word-dismantle
 item word-dismay
@@ -7486,6 +7626,8 @@ item word-disparage
 item word-disparate
 item word-disparity
 item word-dispel
+item word-dispensary
+item word-dispense
 item word-disperse
 item word-displace
 item word-displaced
@@ -7518,6 +7660,7 @@ item word-dissipate
 item word-dissolve
 item word-distance
 item word-distant
+item word-distill
 item word-distillation
 item word-distinct
 item word-distinguish
@@ -7534,6 +7677,7 @@ item word-distributor
 item word-district
 item word-disturb
 item word-disturbance
+item word-dither
 item word-dive
 item word-diverge
 item word-divergence
@@ -7562,6 +7706,7 @@ item word-dog
 item word-dogged
 item word-dogma
 item word-dogmatic
+item word-dole-out
 item word-doleful
 item word-doll
 item word-dollar
@@ -7598,6 +7743,7 @@ item word-dour
 item word-douse
 item word-down
 item word-downcast
+item word-downfall
 item word-download
 item word-downplay
 item word-downpour
@@ -7678,6 +7824,7 @@ item word-dusk
 item word-dust
 item word-dutiful
 item word-duty
+item word-dwarf
 item word-dwindle
 item word-dye
 item word-dynamic
@@ -7709,6 +7856,7 @@ item word-ebb
 item word-ebullient
 item word-eccentric
 item word-echo
+item word-echolocation
 item word-eclectic
 item word-eclipse
 item word-eco-2d-friendly
@@ -7727,6 +7875,7 @@ item word-ecstatic
 item word-edge
 item word-edgy
 item word-edict
+item word-edifice
 item word-edit
 item word-edition
 item word-editor
@@ -7750,11 +7899,13 @@ item word-effrontery
 item word-effusive
 item word-egalitarian
 item word-egg
+item word-ego
 item word-eight
 item word-eighteen
 item word-eighth
 item word-eighty
 item word-either
+item word-eke-out
 item word-elaborate
 item word-elaboration
 item word-elastic
@@ -7771,6 +7922,7 @@ item word-electorate
 item word-electric
 item word-electrician
 item word-electricity
+item word-electrode
 item word-electron
 item word-electronic
 item word-electronics
@@ -7792,6 +7944,7 @@ item word-elimination
 item word-elite
 item word-elitist
 item word-ellipsis
+item word-elongate
 item word-elope
 item word-eloquence
 item word-eloquent
@@ -7812,6 +7965,7 @@ item word-embed
 item word-embellish
 item word-ember
 item word-embezzle
+item word-embody
 item word-embrace
 item word-embroidery
 item word-embryo
@@ -7844,16 +7998,19 @@ item word-employer
 item word-employment
 item word-empty
 item word-emulate
+item word-emulsify
 item word-enable
 item word-enclave
 item word-encode
 item word-encomium
+item word-encompass
 item word-encore
 item word-encounter
 item word-encourage
 item word-encouragement
 item word-encrypt
 item word-encryption
+item word-encumber
 item word-end
 item word-endanger
 item word-endangered
@@ -7943,6 +8100,7 @@ item word-epistemology
 item word-epithet
 item word-epitome
 item word-epoch
+item word-epoxy
 item word-equable
 item word-equal
 item word-equality
@@ -7965,6 +8123,7 @@ item word-era
 item word-eradicate
 item word-erase
 item word-eraser
+item word-erect
 item word-erode
 item word-erosion
 item word-erratic
@@ -7991,6 +8150,7 @@ item word-estimate
 item word-estimation
 item word-estranged
 item word-estuary
+item word-etch
 item word-etching
 item word-ethic
 item word-ethical
@@ -8054,6 +8214,7 @@ item word-exasperation
 item word-excavate
 item word-excavation
 item word-exceed
+item word-excel
 item word-excellent
 item word-except
 item word-exception
@@ -8067,6 +8228,7 @@ item word-excited
 item word-excitement
 item word-exciting
 item word-exclaim
+item word-exclamation-point
 item word-exclude
 item word-exclusion
 item word-exclusive
@@ -8140,6 +8302,7 @@ item word-expression
 item word-expressive
 item word-expulsion
 item word-exquisite
+item word-extant
 item word-extend
 item word-extension
 item word-extensive
@@ -8152,6 +8315,7 @@ item word-extol
 item word-extortion
 item word-extra
 item word-extract
+item word-extracurricular
 item word-extraneous
 item word-extraordinary
 item word-extrapolate
@@ -8164,8 +8328,11 @@ item word-extrinsic
 item word-extrovert
 item word-extroverted
 item word-exuberant
+item word-exude
 item word-exultant
 item word-eye
+item word-eyebrow
+item word-eyelash
 item word-eyelid
 item word-eyewitness
 item word-fable
@@ -8180,6 +8347,7 @@ item word-facetious
 item word-facial
 item word-facilitate
 item word-facility
+item word-facsimile
 item word-fact
 item word-fact-2d-check
 item word-faction
@@ -8235,6 +8403,7 @@ item word-fast
 item word-fastidious
 item word-fat
 item word-fatal
+item word-fatality
 item word-fate
 item word-father
 item word-father-2d-in-2d-law
@@ -8257,6 +8426,7 @@ item word-feast
 item word-feat
 item word-feature
 item word-feckless
+item word-fed-up
 item word-federal
 item word-fee
 item word-feeble
@@ -8293,10 +8463,13 @@ item word-fiber
 item word-fickle
 item word-fiction
 item word-fictional
+item word-fiddle
 item word-fiddly
 item word-fidelity
 item word-fiefdom
 item word-field
+item word-fiend
+item word-fierce
 item word-fifteen
 item word-fifth
 item word-fifty
@@ -8323,6 +8496,7 @@ item word-find
 item word-find-out
 item word-fine
 item word-finger
+item word-fingernail
 item word-fingerprint
 item word-finish
 item word-finite
@@ -8335,6 +8509,8 @@ item word-firework
 item word-firm
 item word-firmly
 item word-first
+item word-first-language
+item word-first-person
 item word-firstly
 item word-fiscal
 item word-fish
@@ -8352,7 +8528,9 @@ item word-flag
 item word-flagrant
 item word-flagship
 item word-flamboyant
+item word-flame
 item word-flammable
+item word-flap
 item word-flash
 item word-flashback
 item word-flask
@@ -8374,6 +8552,7 @@ item word-flexible
 item word-flick
 item word-flicker
 item word-flight
+item word-flighty
 item word-flimsy
 item word-flinch
 item word-flint
@@ -8384,6 +8563,7 @@ item word-float
 item word-flock
 item word-floe
 item word-flood
+item word-floodgates
 item word-flooding
 item word-floodplain
 item word-floor
@@ -8504,6 +8684,7 @@ item word-fracture
 item word-fragile
 item word-fragment
 item word-fragmentation
+item word-fragrance
 item word-frail
 item word-frame
 item word-framework
@@ -8512,6 +8693,7 @@ item word-frank
 item word-frantic
 item word-fraud
 item word-fray
+item word-freak
 item word-free
 item word-freedom
 item word-freelance
@@ -8541,6 +8723,7 @@ item word-frigid
 item word-fringe
 item word-frivolous
 item word-frog
+item word-frolic
 item word-from
 item word-front
 item word-front-page
@@ -8551,6 +8734,7 @@ item word-frostbite
 item word-frosty
 item word-frugal
 item word-fruit
+item word-fruition
 item word-frustrated
 item word-fry
 item word-fuel
@@ -8561,6 +8745,7 @@ item word-full
 item word-fully
 item word-fulminate
 item word-fumble
+item word-fume
 item word-fun
 item word-function
 item word-functional
@@ -8571,15 +8756,18 @@ item word-funding
 item word-fundraiser
 item word-funeral
 item word-fungus
+item word-funky
 item word-funny
 item word-fur
 item word-furious
 item word-furnace
 item word-furniture
+item word-furor
 item word-further
 item word-furthermore
 item word-furtive
 item word-fury
+item word-fuse
 item word-fuselage
 item word-fusion
 item word-futile
@@ -8596,6 +8784,7 @@ item word-gallant
 item word-gallery
 item word-galley
 item word-galvanize
+item word-gambit
 item word-gamble
 item word-game
 item word-gap
@@ -8616,8 +8805,10 @@ item word-gasoline
 item word-gasp
 item word-gastronomy
 item word-gate
+item word-gateway
 item word-gather
 item word-gathering
+item word-gauche
 item word-gaudy
 item word-gauge
 item word-gaunt
@@ -8668,6 +8859,7 @@ item word-get-rid-of
 item word-getaway
 item word-geyser
 item word-ghastly
+item word-ghost
 item word-ghoul
 item word-giant
 item word-giddy
@@ -8707,6 +8899,7 @@ item word-glimpse
 item word-glint
 item word-glisten
 item word-glitch
+item word-glitzy
 item word-gloat
 item word-global
 item word-global-warming
@@ -8716,6 +8909,7 @@ item word-globetrotter
 item word-gloom
 item word-gloomy
 item word-glorify
+item word-glory-in
 item word-gloss
 item word-glossy
 item word-glove
@@ -8750,6 +8944,7 @@ item word-gorgeous
 item word-gossip
 item word-gourmand
 item word-gourmet
+item word-gout
 item word-govern
 item word-governance
 item word-government
@@ -8796,6 +8991,7 @@ item word-grateful
 item word-gratitude
 item word-gratuitous
 item word-gravestone
+item word-gravitate
 item word-gravitation
 item word-gravitational
 item word-gravity
@@ -8838,10 +9034,12 @@ item word-groundwater
 item word-group
 item word-grow
 item word-growl
+item word-grown-2d-up
 item word-growth
 item word-grubby
 item word-grudge
 item word-grueling
+item word-gruesome
 item word-grumble
 item word-grumpy
 item word-grunt
@@ -8866,6 +9064,7 @@ item word-gullible
 item word-gulp
 item word-gum
 item word-gun
+item word-gush
 item word-gust
 item word-gusto
 item word-gut
@@ -8887,6 +9086,7 @@ item word-hair
 item word-hairdresser
 item word-hairy
 item word-half
+item word-halfway
 item word-hall
 item word-hallucination
 item word-ham
@@ -8921,6 +9121,7 @@ item word-harbinger
 item word-harbor
 item word-hard
 item word-hard-2d-working
+item word-hard-drive
 item word-hardly
 item word-hardship
 item word-hardware
@@ -9015,6 +9216,8 @@ item word-heredity
 item word-heresy
 item word-heretic
 item word-heritage
+item word-hermetic
+item word-hermit
 item word-hermitage
 item word-hero
 item word-heroine
@@ -9064,6 +9267,8 @@ item word-historically
 item word-history
 item word-histrionic
 item word-hit
+item word-hitch
+item word-hitherto
 item word-hive
 item word-hoard
 item word-hoax
@@ -9110,6 +9315,7 @@ item word-horror
 item word-horse
 item word-horsepower
 item word-hose
+item word-hospice
 item word-hospitable
 item word-hospital
 item word-hospitality
@@ -9120,6 +9326,7 @@ item word-hostilities
 item word-hostility
 item word-hot
 item word-hotel
+item word-hotelier
 item word-hour
 item word-hourly
 item word-house
@@ -9133,6 +9340,7 @@ item word-how
 item word-however
 item word-howl
 item word-hubris
+item word-huddle
 item word-hue
 item word-hug
 item word-huge
@@ -9202,6 +9410,7 @@ item word-ideology
 item word-idiom
 item word-idiomatic
 item word-idiosyncratic
+item word-idle
 item word-idolize
 item word-if
 item word-ignite
@@ -9234,6 +9443,7 @@ item word-immature
 item word-immediate
 item word-immediately
 item word-immense
+item word-immerse
 item word-immigrant
 item word-immigrate
 item word-immigration
@@ -9244,6 +9454,7 @@ item word-immune
 item word-immunity
 item word-immunize
 item word-immutable
+item word-imp
 item word-impact
 item word-impair
 item word-impartial
@@ -9254,6 +9465,7 @@ item word-impeccable
 item word-impecunious
 item word-impede
 item word-imperative
+item word-imperceptible
 item word-imperfect
 item word-imperialism
 item word-imperious
@@ -9284,6 +9496,7 @@ item word-impossible
 item word-impostor
 item word-impoverished
 item word-impractical
+item word-impresario
 item word-impress
 item word-impression
 item word-impressionable
@@ -9314,6 +9527,7 @@ item word-inauguration
 item word-inborn
 item word-incandescent
 item word-incapable
+item word-incense
 item word-incensed
 item word-incentive
 item word-inception
@@ -9374,9 +9588,11 @@ item word-indignant
 item word-indignation
 item word-indignity
 item word-indirect
+item word-indiscretion
 item word-indispensable
 item word-indisputable
 item word-individual
+item word-individualism
 item word-individuality
 item word-individually
 item word-indoctrinate
@@ -9384,6 +9600,7 @@ item word-indolent
 item word-induce
 item word-induction
 item word-inductive
+item word-indulge
 item word-indulgent
 item word-industrial
 item word-industrialist
@@ -9418,6 +9635,7 @@ item word-infectious
 item word-infer
 item word-inference
 item word-inferior
+item word-infernal
 item word-infinite
 item word-inflamed
 item word-inflammation
@@ -9439,7 +9657,9 @@ item word-infrastructure
 item word-infringe
 item word-infringement
 item word-ingenious
+item word-ingenuity
 item word-ingenuous
+item word-ingratiate
 item word-ingredient
 item word-inhabitant
 item word-inherent
@@ -9542,6 +9762,7 @@ item word-integral
 item word-integrate
 item word-integration
 item word-integrity
+item word-intellect
 item word-intellectual
 item word-intelligence
 item word-intelligent
@@ -9568,7 +9789,9 @@ item word-interfere
 item word-interior
 item word-interject
 item word-interjection
+item word-interlocking
 item word-interlude
+item word-intermediary
 item word-intermediate
 item word-intermission
 item word-intern
@@ -9585,18 +9808,22 @@ item word-interrogate
 item word-interrupt
 item word-interruption
 item word-intersection
+item word-intersperse
 item word-interstellar
 item word-interval
 item word-intervene
 item word-intervention
 item word-interview
 item word-interviewer
+item word-interweave
 item word-intestate
 item word-intestine
+item word-intimate
 item word-intimidate
 item word-into
 item word-intransigent
 item word-intransitive
+item word-intravenous
 item word-intrepid
 item word-intricate
 item word-intrinsic
@@ -9658,6 +9885,7 @@ item word-irresistible
 item word-irresponsible
 item word-irreverent
 item word-irreversible
+item word-irrevocable
 item word-irrigate
 item word-irrigation
 item word-irritable
@@ -9689,6 +9917,7 @@ item word-jagged
 item word-jail
 item word-jam
 item word-jargon
+item word-jarring
 item word-jaunty
 item word-javelin
 item word-jaw
@@ -9757,6 +9986,7 @@ item word-keep-up
 item word-keeper
 item word-keepsake
 item word-kennel
+item word-kerosene
 item word-kettle
 item word-key
 item word-keyboard
@@ -9813,6 +10043,7 @@ item word-laborious
 item word-labour
 item word-labyrinth
 item word-lack
+item word-lackluster
 item word-laconic
 item word-lady
 item word-lagoon
@@ -9822,6 +10053,7 @@ item word-lamb
 item word-lament
 item word-lamp
 item word-lampoon
+item word-lance
 item word-land
 item word-landfill
 item word-landform
@@ -9845,6 +10077,8 @@ item word-largely
 item word-largesse
 item word-lark
 item word-larva
+item word-laryngitis
+item word-laser
 item word-lassitude
 item word-last
 item word-last-2d-minute
@@ -9868,6 +10102,7 @@ item word-lavender
 item word-lavish
 item word-law
 item word-lawful
+item word-lawmaker
 item word-lawn
 item word-lawsuit
 item word-lawyer
@@ -9983,6 +10218,7 @@ item word-line
 item word-lineage
 item word-linear
 item word-linen
+item word-liner
 item word-linger
 item word-linguistic
 item word-linguistics
@@ -10031,7 +10267,10 @@ item word-location
 item word-lock
 item word-lockout
 item word-locksmith
+item word-locomotion
 item word-locomotive
+item word-locus
+item word-lodge
 item word-lofty
 item word-log
 item word-logic
@@ -10065,6 +10304,7 @@ item word-loss
 item word-lot
 item word-loud
 item word-loudly
+item word-lousy
 item word-love
 item word-lovely
 item word-lovingly
@@ -10090,6 +10330,7 @@ item word-lumber
 item word-lumberjack
 item word-luminary
 item word-luminous
+item word-lump
 item word-lunar
 item word-lunch
 item word-lung
@@ -10114,6 +10355,7 @@ item word-madness
 item word-maelstrom
 item word-maestro
 item word-magazine
+item word-maggot
 item word-magic
 item word-magistrate
 item word-magma
@@ -10126,6 +10368,7 @@ item word-magnetism
 item word-magnificent
 item word-magnify
 item word-magnitude
+item word-magpie
 item word-mail
 item word-main
 item word-mainly
@@ -10138,6 +10381,7 @@ item word-make
 item word-make-up
 item word-maker
 item word-makeshift
+item word-malady
 item word-malaria
 item word-male
 item word-malevolent
@@ -10160,6 +10404,8 @@ item word-management
 item word-manager
 item word-mandate
 item word-mandatory
+item word-maneuver
+item word-mangle
 item word-mango
 item word-manicure
 item word-manifest
@@ -10205,6 +10451,7 @@ item word-marvel
 item word-mask
 item word-masonry
 item word-mass
+item word-massage
 item word-massive
 item word-mast
 item word-master
@@ -10216,6 +10463,7 @@ item word-match
 item word-mate
 item word-material
 item word-materialism
+item word-materialize
 item word-maternal
 item word-maternity
 item word-math
@@ -10229,6 +10477,7 @@ item word-matter
 item word-mature
 item word-maturity
 item word-maudlin
+item word-mausoleum
 item word-maverick
 item word-maxim
 item word-maximize
@@ -10291,11 +10540,13 @@ item word-memory
 item word-menace
 item word-mendacious
 item word-mendicant
+item word-menial
 item word-mental
 item word-mentality
 item word-mention
 item word-mentor
 item word-menu
+item word-mercantile
 item word-mercenary
 item word-merchandise
 item word-merchant
@@ -10312,9 +10563,11 @@ item word-merit
 item word-merriment
 item word-merry
 item word-mesa
+item word-mesh
 item word-mesmerize
 item word-mess
 item word-message
+item word-messenger
 item word-messy
 item word-metabolic
 item word-metabolism
@@ -10342,9 +10595,11 @@ item word-microphone
 item word-microscope
 item word-microscopic
 item word-microscopy
+item word-microwave
 item word-middle
 item word-middle-2d-aged
 item word-midnight
+item word-midst
 item word-midwife
 item word-might
 item word-mighty
@@ -10370,6 +10625,7 @@ item word-mind
 item word-mindfulness
 item word-mindset
 item word-mine
+item word-minefield
 item word-miner
 item word-mineral
 item word-mingle
@@ -10381,6 +10637,7 @@ item word-minister
 item word-ministry
 item word-minor
 item word-minority
+item word-mint
 item word-minus
 item word-minute
 item word-minutiae
@@ -10431,6 +10688,7 @@ item word-moderate
 item word-moderation
 item word-moderator
 item word-modern
+item word-modernism
 item word-modernization
 item word-modernize
 item word-modest
@@ -10442,6 +10700,7 @@ item word-mogul
 item word-moist
 item word-moisture
 item word-mold
+item word-mole
 item word-molecular
 item word-molecule
 item word-mollify
@@ -10512,6 +10771,7 @@ item word-motley
 item word-motor
 item word-motorbike
 item word-motorist
+item word-mottled
 item word-mount
 item word-mountain
 item word-mountaineer
@@ -10529,6 +10789,7 @@ item word-muddy
 item word-mudslide
 item word-muggy
 item word-mulch
+item word-mull-over
 item word-multicellular
 item word-multicultural
 item word-multilingual
@@ -10547,6 +10808,7 @@ item word-murder
 item word-murky
 item word-murmur
 item word-muscle
+item word-muscle-2d-bound
 item word-muscular
 item word-muse
 item word-museum
@@ -10572,6 +10834,7 @@ item word-myself
 item word-mysterious
 item word-mystery
 item word-mystify
+item word-mystique
 item word-myth
 item word-mythological
 item word-mythology
@@ -10581,18 +10844,21 @@ item word-naive
 item word-name
 item word-namely
 item word-nap
+item word-narcissistic
 item word-narrate
 item word-narrative
 item word-narrator
 item word-narrow
 item word-narrow-2d-minded
 item word-nascent
+item word-nasty
 item word-nation
 item word-national
 item word-nationalism
 item word-nationality
 item word-nationwide
 item word-native
+item word-native-speaker
 item word-natural
 item word-naturalist
 item word-naturalize
@@ -10757,12 +11023,14 @@ item word-numerator
 item word-numerical
 item word-numerous
 item word-nurse
+item word-nursery
 item word-nursing
 item word-nurture
 item word-nut
 item word-nutrient
 item word-nutrition
 item word-nutritious
+item word-nutshell
 item word-nylon
 item word-o-27-clock
 item word-oar
@@ -10775,12 +11043,14 @@ item word-obelisk
 item word-obesity
 item word-obey
 item word-obfuscate
+item word-obituary
 item word-object
 item word-objection
 item word-objective
 item word-objectivity
 item word-obligation
 item word-oblige
+item word-oblique
 item word-obliterate
 item word-oblivion
 item word-oblivious
@@ -10825,6 +11095,7 @@ item word-odyssey
 item word-oeuvre
 item word-of
 item word-off
+item word-offend
 item word-offender
 item word-offense
 item word-offensive
@@ -10904,6 +11175,7 @@ item word-orchard
 item word-orchestra
 item word-orchestral
 item word-orchid
+item word-ordain
 item word-ordeal
 item word-order
 item word-orderly
@@ -10959,6 +11231,7 @@ item word-outlier
 item word-outline
 item word-outlive
 item word-outlook
+item word-outmoded
 item word-outnumber
 item word-outpace
 item word-outpatient
@@ -10974,6 +11247,7 @@ item word-outskirts
 item word-outsmart
 item word-outsource
 item word-outstanding
+item word-outwardly
 item word-outweigh
 item word-outwit
 item word-oval
@@ -10998,6 +11272,7 @@ item word-overhead
 item word-overhear
 item word-overjoyed
 item word-overlap
+item word-overlay
 item word-overlook
 item word-overpriced
 item word-overrule
@@ -11021,6 +11296,7 @@ item word-overweight
 item word-overwhelm
 item word-overwhelmed
 item word-owe
+item word-owing-to
 item word-owl
 item word-own
 item word-own-up
@@ -11055,10 +11331,12 @@ item word-pair
 item word-pajamas
 item word-palace
 item word-palatable
+item word-palate
 item word-pale
 item word-paleontologist
 item word-palette
 item word-palimpsest
+item word-pallet
 item word-palliate
 item word-palliative
 item word-pallid
@@ -11085,6 +11363,7 @@ item word-paper
 item word-paperless
 item word-paperwork
 item word-papyrus
+item word-par
 item word-parable
 item word-parade
 item word-paradigm
@@ -11096,6 +11375,7 @@ item word-paralysis
 item word-paralyze
 item word-paramedic
 item word-parameter
+item word-paramount
 item word-paranoia
 item word-parapet
 item word-paraphrase
@@ -11115,6 +11395,7 @@ item word-park
 item word-parking
 item word-parliament
 item word-parliamentary
+item word-parochial
 item word-parody
 item word-parole
 item word-parrot
@@ -11168,6 +11449,7 @@ item word-patriotism
 item word-patrol
 item word-patron
 item word-patronage
+item word-patronize
 item word-pattern
 item word-paucity
 item word-pause
@@ -11197,8 +11479,10 @@ item word-pedagogy
 item word-pedal
 item word-pedantic
 item word-peddler
+item word-pedestal
 item word-pedestrian
 item word-pediatrician
+item word-pedicure
 item word-peel
 item word-peep
 item word-peer
@@ -11214,6 +11498,7 @@ item word-pencil
 item word-pendulum
 item word-penetrate
 item word-penguin
+item word-penicillin
 item word-peninsula
 item word-penitent
 item word-penniless
@@ -11230,6 +11515,7 @@ item word-percentage
 item word-percentile
 item word-perception
 item word-perceptive
+item word-perch
 item word-percussion
 item word-peregrination
 item word-perfect
@@ -11276,6 +11562,7 @@ item word-personnel
 item word-perspective
 item word-perspicacious
 item word-perspicuous
+item word-perspiration
 item word-persuade
 item word-persuasion
 item word-persuasive
@@ -11285,6 +11572,7 @@ item word-pertinent
 item word-peruse
 item word-pervade
 item word-pervasive
+item word-perverse
 item word-pessimism
 item word-pessimist
 item word-pessimistic
@@ -11368,6 +11656,7 @@ item word-pinch
 item word-pine
 item word-ping-2d-pong
 item word-pink
+item word-pinnacle
 item word-pioneer
 item word-pious
 item word-pipe
@@ -11399,6 +11688,7 @@ item word-plankton
 item word-planner
 item word-plant
 item word-plantation
+item word-plaque
 item word-plasma
 item word-plaster
 item word-plastic
@@ -11440,8 +11730,10 @@ item word-pluck
 item word-plucky
 item word-plug
 item word-plum
+item word-plumage
 item word-plumber
 item word-plumbing
+item word-plume
 item word-plummet
 item word-plunder
 item word-plunge
@@ -11485,11 +11777,13 @@ item word-pollinate
 item word-pollutant
 item word-pollute
 item word-pollution
+item word-polo
 item word-polyester
 item word-polysemy
 item word-pompous
 item word-pond
 item word-ponder
+item word-ponderous
 item word-pool
 item word-poor
 item word-popular
@@ -11525,6 +11819,7 @@ item word-post
 item word-postal
 item word-postcard
 item word-poster
+item word-posterity
 item word-postgraduate
 item word-postman
 item word-postmark
@@ -11581,6 +11876,7 @@ item word-predator
 item word-predecessor
 item word-predestined
 item word-predicament
+item word-predicate
 item word-predicated
 item word-predict
 item word-predictable
@@ -11653,6 +11949,7 @@ item word-primary
 item word-primate
 item word-prime
 item word-prime-minister
+item word-primer
 item word-primeval
 item word-primitive
 item word-primogeniture
@@ -11736,7 +12033,9 @@ item word-proliferate
 item word-prolific
 item word-prolix
 item word-prologue
+item word-prolong
 item word-prom
+item word-promenade
 item word-prominence
 item word-prominent
 item word-promise
@@ -11744,6 +12043,7 @@ item word-promote
 item word-promotion
 item word-prompt
 item word-promulgate
+item word-prone
 item word-pronounce
 item word-pronunciation
 item word-proof
@@ -11765,8 +12065,10 @@ item word-proportional
 item word-proposal
 item word-propose
 item word-proposition
+item word-proprietary
 item word-propulsion
 item word-prosaic
+item word-proscribe
 item word-prose
 item word-prosecute
 item word-prosecutor
@@ -11775,6 +12077,7 @@ item word-prospective
 item word-prosper
 item word-prosperity
 item word-prosperous
+item word-prostrate
 item word-protagonist
 item word-protean
 item word-protect
@@ -11784,6 +12087,7 @@ item word-protest
 item word-protocol
 item word-proton
 item word-prototype
+item word-protrude
 item word-proud
 item word-prove
 item word-proven
@@ -11827,6 +12131,7 @@ item word-pulse
 item word-pumice
 item word-pump
 item word-pumpkin
+item word-punch
 item word-punctilious
 item word-punctual
 item word-punctuality
@@ -11834,6 +12139,7 @@ item word-punctuation
 item word-pungent
 item word-punish
 item word-punishment
+item word-punitive
 item word-puny
 item word-pupa
 item word-pupil
@@ -11843,12 +12149,14 @@ item word-pure
 item word-purely
 item word-purge
 item word-purify
+item word-puritanical
 item word-purple
 item word-purpose
 item word-purposeful
 item word-purr
 item word-purse
 item word-pursue
+item word-pursuit
 item word-push
 item word-put
 item word-put-off
@@ -11899,10 +12207,13 @@ item word-quietly
 item word-quill
 item word-quip
 item word-quipu
+item word-quirk
 item word-quirky
 item word-quit
 item word-quite
+item word-quiver
 item word-quixotic
+item word-quiz
 item word-quorum
 item word-quota
 item word-quotable
@@ -11913,6 +12224,7 @@ item word-rabbit
 item word-race
 item word-racial
 item word-racism
+item word-rack
 item word-raconteur
 item word-radar
 item word-radiant
@@ -11950,6 +12262,7 @@ item word-rancorous
 item word-random
 item word-randomize
 item word-range
+item word-ranger
 item word-rank
 item word-ransack
 item word-ransom
@@ -12003,6 +12316,7 @@ item word-realization
 item word-realize
 item word-really
 item word-realm
+item word-reap
 item word-rear
 item word-reason
 item word-reasonable
@@ -12012,6 +12326,7 @@ item word-rebel
 item word-rebellion
 item word-rebellious
 item word-reboot
+item word-rebound
 item word-rebuke
 item word-rebuttal
 item word-recalcitrant
@@ -12035,6 +12350,7 @@ item word-reciprocity
 item word-recite
 item word-reckless
 item word-reckon
+item word-recluse
 item word-reclusive
 item word-recognition
 item word-recognizable
@@ -12051,6 +12367,7 @@ item word-reconsider
 item word-reconstruct
 item word-record
 item word-recount
+item word-recourse
 item word-recover
 item word-recovery
 item word-recreation
@@ -12100,6 +12417,7 @@ item word-refute
 item word-regard
 item word-regardless
 item word-regatta
+item word-reggae
 item word-regicide
 item word-regime
 item word-regimen
@@ -12166,6 +12484,7 @@ item word-reminisce
 item word-reminiscence
 item word-reminiscent
 item word-remission
+item word-remit
 item word-remittance
 item word-remnant
 item word-remonstrate
@@ -12206,6 +12525,7 @@ item word-reply
 item word-report
 item word-reportedly
 item word-reporter
+item word-repose
 item word-reprehensible
 item word-represent
 item word-representation
@@ -12223,11 +12543,13 @@ item word-reptile
 item word-republic
 item word-repudiate
 item word-reputation
+item word-repute
 item word-request
 item word-requiem
 item word-require
 item word-requirement
 item word-requisite
+item word-requisition
 item word-rescind
 item word-rescue
 item word-research
@@ -12251,6 +12573,7 @@ item word-resign
 item word-resignation
 item word-resilience
 item word-resilient
+item word-resin
 item word-resist
 item word-resistance
 item word-resistant
@@ -12260,6 +12583,7 @@ item word-resolve
 item word-resonant
 item word-resonate
 item word-resort
+item word-resounding
 item word-resource
 item word-resourceful
 item word-respect
@@ -12284,6 +12608,7 @@ item word-restrict
 item word-restriction
 item word-result
 item word-resume
+item word-resuscitate
 item word-retail
 item word-retailer
 item word-retain
@@ -12301,6 +12626,7 @@ item word-retribution
 item word-retrieval
 item word-retrieve
 item word-retro
+item word-retrospect
 item word-retrospective
 item word-return
 item word-reunion
@@ -12309,13 +12635,16 @@ item word-reusable
 item word-reuse
 item word-reveal
 item word-revelation
+item word-revenge
 item word-revenue
+item word-reverberate
 item word-revere
 item word-reverence
 item word-reverent
 item word-reverie
 item word-reverse
 item word-review
+item word-revile
 item word-revise
 item word-revival
 item word-revive
@@ -12325,6 +12654,7 @@ item word-revolution
 item word-revolutionary
 item word-revolutionize
 item word-revolve
+item word-revulsion
 item word-reward
 item word-rewarding
 item word-rewrite
@@ -12336,6 +12666,7 @@ item word-rhythmic
 item word-rib
 item word-rice
 item word-rich
+item word-rickety
 item word-rid
 item word-riddle
 item word-ride
@@ -12356,6 +12687,7 @@ item word-rim
 item word-ring
 item word-rinse
 item word-riot
+item word-rip
 item word-ripe
 item word-rise
 item word-risk
@@ -12382,6 +12714,7 @@ item word-role
 item word-roll
 item word-rollout
 item word-romantic
+item word-romp
 item word-roof
 item word-room
 item word-roommate
@@ -12427,6 +12760,8 @@ item word-rule
 item word-rule-out
 item word-ruler
 item word-rumble
+item word-ruminant
+item word-ruminate
 item word-rummage
 item word-rumor
 item word-run
@@ -12469,17 +12804,20 @@ item word-salinity
 item word-saliva
 item word-sallow
 item word-salon
+item word-salsa
 item word-salt
 item word-salty
 item word-salubrious
 item word-salvage
 item word-salvation
+item word-salve
 item word-same
 item word-sample
 item word-sanction
 item word-sanctity
 item word-sanctuary
 item word-sand
+item word-sandstone
 item word-sandwich
 item word-sane
 item word-sanguine
@@ -12501,6 +12839,7 @@ item word-satisfy
 item word-saturated
 item word-sauce
 item word-saucer
+item word-sauna
 item word-saunter
 item word-sausage
 item word-savage
@@ -12534,6 +12873,7 @@ item word-scavenger
 item word-scenario
 item word-scene
 item word-scenery
+item word-scent
 item word-scepter
 item word-schedule
 item word-schema
@@ -12602,6 +12942,7 @@ item word-seasoning
 item word-seat
 item word-seclusion
 item word-second
+item word-second-person
 item word-secondary
 item word-secondhand
 item word-secondly
@@ -12614,6 +12955,7 @@ item word-sector
 item word-secular
 item word-secure
 item word-security
+item word-sedate
 item word-sedentary
 item word-sediment
 item word-sedition
@@ -12626,6 +12968,7 @@ item word-seem
 item word-seemingly
 item word-seep
 item word-seer
+item word-seesaw
 item word-seethe
 item word-seething
 item word-segment
@@ -12636,6 +12979,7 @@ item word-seldom
 item word-select
 item word-selection
 item word-selective
+item word-self-2d-aggrandizement
 item word-self-2d-care
 item word-self-2d-confident
 item word-self-2d-conscious
@@ -12688,6 +13032,7 @@ item word-serene
 item word-serf
 item word-serfdom
 item word-sergeant
+item word-serial
 item word-series
 item word-serious
 item word-seriously
@@ -12722,6 +13067,7 @@ item word-sew
 item word-sewage
 item word-sewer
 item word-sex
+item word-sexism
 item word-sextant
 item word-shabby
 item word-shade
@@ -12730,6 +13076,7 @@ item word-shake
 item word-shaky
 item word-shall
 item word-shallow
+item word-shambles
 item word-shame
 item word-shape
 item word-share
@@ -12739,6 +13086,7 @@ item word-sharp
 item word-shatter
 item word-shave
 item word-she
+item word-sheaf
 item word-shed
 item word-sheep
 item word-sheet
@@ -12779,6 +13127,8 @@ item word-shoulder
 item word-shout
 item word-show
 item word-show-up
+item word-showbiz
+item word-showcase
 item word-shower
 item word-showoff
 item word-showy
@@ -12799,6 +13149,7 @@ item word-sibling
 item word-sick
 item word-sickle
 item word-side
+item word-sidestep
 item word-sidewalk
 item word-siege
 item word-sigh
@@ -12830,12 +13181,14 @@ item word-simulate
 item word-simulation
 item word-simultaneous
 item word-simultaneously
+item word-sin
 item word-since
 item word-sincere
 item word-sincerely
 item word-sincerity
 item word-sinecure
 item word-sing
+item word-singe
 item word-singer
 item word-single
 item word-singular
@@ -12886,7 +13239,9 @@ item word-slack
 item word-slam
 item word-slander
 item word-slang
+item word-slap
 item word-slapdash
+item word-slash
 item word-slate
 item word-slave
 item word-slavery
@@ -12906,11 +13261,13 @@ item word-sling
 item word-slip
 item word-slippery
 item word-slither
+item word-sliver
 item word-slob
 item word-slog
 item word-slogan
 item word-slope
 item word-sloppy
+item word-slot
 item word-slothful
 item word-slouch
 item word-slow
@@ -12926,6 +13283,7 @@ item word-smallpox
 item word-smart
 item word-smartphone
 item word-smash
+item word-smattering
 item word-smear
 item word-smell
 item word-smile
@@ -12945,12 +13303,17 @@ item word-snake
 item word-snap
 item word-snare
 item word-snatch
+item word-sneak
 item word-sneer
 item word-sneeze
 item word-sniff
+item word-snippet
+item word-snobbery
 item word-snooze
+item word-snore
 item word-snout
 item word-snow
+item word-snowball
 item word-snowy
 item word-snub
 item word-so
@@ -12981,11 +13344,13 @@ item word-solar
 item word-soldier
 item word-sole
 item word-solemn
+item word-solicit
 item word-solicitous
 item word-solid
 item word-solidarity
 item word-solidify
 item word-soliloquy
+item word-solitary
 item word-solitude
 item word-solo
 item word-soloist
@@ -13003,6 +13368,7 @@ item word-somehow
 item word-someone
 item word-somersault
 item word-something
+item word-sometime
 item word-sometimes
 item word-somewhat
 item word-somewhere
@@ -13044,6 +13410,7 @@ item word-sovereign
 item word-sovereignty
 item word-sow
 item word-soybean
+item word-spa
 item word-space
 item word-spacecraft
 item word-spaceship
@@ -13103,13 +13470,16 @@ item word-spin
 item word-spinal
 item word-spine
 item word-spineless
+item word-spire
 item word-spirit
 item word-spiritual
+item word-spite
 item word-spiteful
 item word-splash
 item word-splatter
 item word-spleen
 item word-splendid
+item word-splice
 item word-splint
 item word-splinter
 item word-split
@@ -13142,6 +13512,7 @@ item word-sprinter
 item word-sprocket
 item word-sprout
 item word-spry
+item word-spur
 item word-spurious
 item word-spurn
 item word-spy
@@ -13155,10 +13526,12 @@ item word-squash
 item word-squeeze
 item word-squint
 item word-squire
+item word-squirm
 item word-squirt
 item word-stability
 item word-stabilize
 item word-stable
+item word-staccato
 item word-stack
 item word-stadium
 item word-staff
@@ -13185,6 +13558,7 @@ item word-standardize
 item word-standardized
 item word-standby
 item word-standoffish
+item word-standstill
 item word-stanza
 item word-staple
 item word-stapler
@@ -13254,6 +13628,7 @@ item word-stimulate
 item word-stimulus
 item word-sting
 item word-stingy
+item word-stink
 item word-stipulate
 item word-stir
 item word-stirring
@@ -13264,6 +13639,7 @@ item word-stock-market
 item word-stockpile
 item word-stocky
 item word-stoicism
+item word-stoke
 item word-stolid
 item word-stomach
 item word-stomachache
@@ -13273,6 +13649,7 @@ item word-stoop
 item word-stop
 item word-stopgap
 item word-stopover
+item word-stopwatch
 item word-storage
 item word-store
 item word-storm
@@ -13288,10 +13665,12 @@ item word-strand
 item word-stranded
 item word-strange
 item word-stranger
+item word-strap
 item word-strata
 item word-strategic
 item word-strategy
 item word-stratification
+item word-stratosphere
 item word-strawberry
 item word-stray
 item word-stream
@@ -13316,6 +13695,7 @@ item word-striking
 item word-string
 item word-stringent
 item word-strip
+item word-stripe
 item word-strive
 item word-stroke
 item word-stroll
@@ -13370,12 +13750,14 @@ item word-subset
 item word-subside
 item word-subsidiary
 item word-subsidy
+item word-subsist
 item word-substance
 item word-substantial
 item word-substantiate
 item word-substantive
 item word-substitute
 item word-substitution
+item word-substrate
 item word-subterfuge
 item word-subtext
 item word-subtitle
@@ -13400,12 +13782,14 @@ item word-such
 item word-suck
 item word-sudden
 item word-suddenly
+item word-suds
 item word-sue
 item word-suffer
 item word-suffice
 item word-sufficient
 item word-suffix
 item word-suffrage
+item word-suffuse
 item word-sugar
 item word-suggest
 item word-suggestion
@@ -13473,6 +13857,7 @@ item word-surplus
 item word-surprise
 item word-surprised
 item word-surprisingly
+item word-surrealism
 item word-surrender
 item word-surreptitious
 item word-surround
@@ -13506,6 +13891,7 @@ item word-sweep
 item word-sweet
 item word-swell
 item word-swelter
+item word-swift
 item word-swim
 item word-swindle
 item word-swing
@@ -13513,6 +13899,7 @@ item word-switch
 item word-swivel
 item word-swollen
 item word-swoop
+item word-sword
 item word-sycophant
 item word-syllable
 item word-syllabus
@@ -13553,6 +13940,7 @@ item word-tackle
 item word-tact
 item word-tactful
 item word-tactic
+item word-tactile
 item word-tag
 item word-tail
 item word-tailor
@@ -13572,11 +13960,13 @@ item word-tall
 item word-tally
 item word-talon
 item word-tame
+item word-tan
 item word-tangential
 item word-tangle
 item word-tangy
 item word-tank
 item word-tanned
+item word-tantalize
 item word-tantamount
 item word-tantrum
 item word-tap
@@ -13628,6 +14018,7 @@ item word-tell-off
 item word-teller
 item word-telltale
 item word-temerity
+item word-temper
 item word-temperament
 item word-temperamental
 item word-temperate
@@ -13709,6 +14100,7 @@ item word-these
 item word-thesis
 item word-they
 item word-thick
+item word-thicket
 item word-thickness
 item word-thief
 item word-thigh
@@ -13718,6 +14110,7 @@ item word-think
 item word-think-over
 item word-thinker
 item word-third
+item word-third-person
 item word-thirst
 item word-thirsty
 item word-thirteen
@@ -13791,6 +14184,7 @@ item word-tobacco
 item word-today
 item word-toddler
 item word-toe
+item word-toenail
 item word-tofu
 item word-together
 item word-toil
@@ -13813,6 +14207,7 @@ item word-tooth
 item word-toothache
 item word-top
 item word-topic
+item word-topography
 item word-topple
 item word-torch
 item word-torment
@@ -13847,6 +14242,7 @@ item word-toy
 item word-trace
 item word-trachea
 item word-track
+item word-tract
 item word-tractable
 item word-trade
 item word-trade-2d-off
@@ -13873,11 +14269,13 @@ item word-trample
 item word-trampoline
 item word-tranquil
 item word-transaction
+item word-transatlantic
 item word-transcendent
 item word-transcribe
 item word-transcript
 item word-transcription
 item word-transfer
+item word-transfix
 item word-transform
 item word-transformation
 item word-transfusion
@@ -13941,6 +14339,7 @@ item word-tributary
 item word-tribute
 item word-trick
 item word-trickster
+item word-trifle
 item word-trigger
 item word-trilobite
 item word-trio
@@ -13965,6 +14364,7 @@ item word-truck
 item word-truculent
 item word-trudge
 item word-true
+item word-truism
 item word-truly
 item word-trumpet
 item word-trunk
@@ -13999,11 +14399,13 @@ item word-turn
 item word-turn-down
 item word-turn-into
 item word-turn-out
+item word-turn-to
 item word-turn-up
 item word-turncoat
 item word-turnover
 item word-turpitude
 item word-turquoise
+item word-turret
 item word-turtle
 item word-tusk
 item word-tutor
@@ -14020,6 +14422,7 @@ item word-twinkle
 item word-twirl
 item word-twist
 item word-twisted
+item word-twitch
 item word-two
 item word-tycoon
 item word-type
@@ -14151,12 +14554,16 @@ item word-unmanageable
 item word-unmanned
 item word-unmistakable
 item word-unnatural
+item word-unnerve
+item word-unobtrusive
 item word-unoccupied
 item word-unofficial
 item word-unpack
 item word-unplug
 item word-unpopular
 item word-unprecedented
+item word-unpromising
+item word-unravel
 item word-unrealistic
 item word-unreasonable
 item word-unregulated
@@ -14213,6 +14620,7 @@ item word-uprising
 item word-uproar
 item word-uprooted
 item word-upset
+item word-upside-down
 item word-upward
 item word-upwelling
 item word-urban
@@ -14220,6 +14628,7 @@ item word-urbanization
 item word-urbanize
 item word-urge
 item word-urgent
+item word-urine
 item word-us
 item word-usage
 item word-use
@@ -14227,6 +14636,7 @@ item word-use-up
 item word-useful
 item word-user
 item word-username
+item word-usher
 item word-usual
 item word-usually
 item word-usurper
@@ -14300,6 +14710,7 @@ item word-venerable
 item word-venerate
 item word-vengeance
 item word-vengeful
+item word-venomous
 item word-vent
 item word-ventilation
 item word-ventricle
@@ -14317,6 +14728,8 @@ item word-verdict
 item word-verifiable
 item word-verify
 item word-verisimilitude
+item word-veritable
+item word-vermin
 item word-vernacular
 item word-versatile
 item word-versatility
@@ -14342,6 +14755,7 @@ item word-vibrant
 item word-vibrate
 item word-vibration
 item word-vicarious
+item word-vicinity
 item word-vicious
 item word-vicissitude
 item word-victim
@@ -14373,11 +14787,13 @@ item word-violet
 item word-violin
 item word-viral
 item word-virtual
+item word-virtual-reality
 item word-virtually
 item word-virtue
 item word-virtuoso
 item word-virulent
 item word-virus
+item word-vis-2d-a-2d-vis
 item word-visa
 item word-viscous
 item word-visible
@@ -14400,6 +14816,7 @@ item word-voice
 item word-volatile
 item word-volcanic
 item word-volcano
+item word-volition
 item word-volleyball
 item word-volta
 item word-voltage
@@ -14408,6 +14825,7 @@ item word-volume
 item word-voluntary
 item word-volunteer
 item word-voracious
+item word-vortex
 item word-vote
 item word-voter
 item word-voucher
@@ -14431,6 +14849,7 @@ item word-walkabout
 item word-walkout
 item word-wall
 item word-wallet
+item word-wallow
 item word-walnut
 item word-wan
 item word-wander
@@ -14468,8 +14887,11 @@ item word-watershed
 item word-wave
 item word-wavelength
 item word-waver
+item word-wax
 item word-way
 item word-wayfarer
+item word-wayside
+item word-wayward
 item word-we
 item word-weak
 item word-weaken
@@ -14512,6 +14934,7 @@ item word-whatever
 item word-wheat
 item word-wheel
 item word-wheelchair
+item word-wheeze
 item word-when
 item word-whenever
 item word-where
@@ -14521,16 +14944,22 @@ item word-wherever
 item word-whet
 item word-whether
 item word-which
+item word-whichever
 item word-while
 item word-whimper
 item word-whimsical
 item word-whine
+item word-whip
+item word-whir
 item word-whirl
+item word-whirlwind
 item word-whisk
 item word-whisper
+item word-whistle
 item word-whistleblower
 item word-white
 item word-who
+item word-whoever
 item word-whole
 item word-wholesale
 item word-wholesaler
@@ -14545,6 +14974,7 @@ item word-widely
 item word-widen
 item word-widespread
 item word-widow
+item word-width
 item word-wife
 item word-wifi
 item word-wild
@@ -14552,6 +14982,7 @@ item word-wilderness
 item word-wildfire
 item word-wildlife
 item word-will
+item word-willing
 item word-willpower
 item word-wilt
 item word-wily
@@ -14587,6 +15018,7 @@ item word-withstand
 item word-witness
 item word-witticism
 item word-witty
+item word-wizened
 item word-wobbly
 item word-woe
 item word-woebegone
@@ -14604,6 +15036,7 @@ item word-woodwind
 item word-wool
 item word-word
 item word-wordlessly
+item word-wordsmith
 item word-wordy
 item word-work
 item word-work-out
@@ -14613,6 +15046,7 @@ item word-workbench
 item word-worker
 item word-workforce
 item word-workload
+item word-workman
 item word-workout
 item word-workplace
 item word-workshop
@@ -14633,11 +15067,13 @@ item word-would
 item word-wound
 item word-wow
 item word-wraith
+item word-wrangle
 item word-wrap
 item word-wrath
 item word-wrathful
 item word-wreck
 item word-wreckage
+item word-wrench
 item word-wrestle
 item word-wretched
 item word-wring
@@ -14654,6 +15090,7 @@ item word-xylophone
 item word-yacht
 item word-yank
 item word-yard
+item word-yawn
 item word-yeah
 item word-year
 item word-yearn
@@ -14675,6 +15112,8 @@ item word-yours
 item word-yourself
 item word-youth
 item word-youthful
+item word-yummy
+item word-zany
 item word-zeal
 item word-zealot
 item word-zealous
@@ -14689,3 +15128,5 @@ item word-zipper
 item word-zone
 item word-zoning
 item word-zoo
+item word-zoology
+item word-zoom

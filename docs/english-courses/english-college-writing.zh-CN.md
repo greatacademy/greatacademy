@@ -4,7 +4,7 @@
 
 - **课程：** `english-college-writing`
 - **阶段：** 大学一年级，以及为学习或工作而写作的成年人
-- **先修：** [英语：十二年级](english-grade-12.zh-CN.md)（`buildsOn: ["english-grade-12"]`）
+- **先修：** [英语：十二年级](english-grade-12.zh-CN.md)、[英语 C2](english-c2.zh-CN.md)、[英语 C1](english-c1.zh-CN.md) 或 [英语 B2](english-b2.zh-CN.md)（`buildsOn: ["english-grade-12", "english-c2", "english-c1", "english-b2"]`）
 - **讲解语言：** 英语
 - **规模：** 8 个单元 · 56 个主题，新增 41 个（词汇 8 个，语法、文体与书写规范 10 个，阅读 9 个，按规则评判的写作 1 个，由模型评判的写作 13 个），另有 15 个复用自英语 B2 和 9 到 12 年级· 8 个阅读单元，每个 8 篇 · 8 个对话
 

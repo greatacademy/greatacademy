@@ -127,7 +127,7 @@ export const courseCollege: CourseDef = {
   ),
   group: t("English", "英语"),
   explanationLocale: "en",
-  buildsOn: ["english-grade-12", "english-c1", "english-b2"],
+  buildsOn: ["english-grade-12", "english-c2", "english-c1", "english-b2"],
   units,
   reading: units.flatMap((u) => u.reading ?? []),
   conversations: units.flatMap((u) => (u.conversation === undefined ? [] : [u.conversation])),

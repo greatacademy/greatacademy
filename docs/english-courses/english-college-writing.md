@@ -4,7 +4,7 @@
 
 - **Course:** `english-college-writing`
 - **Level:** First year of university, and adults who write for study or work
-- **Prerequisite(s):** [English, Grade 12](english-grade-12.md) (`buildsOn: ["english-grade-12"]`)
+- **Prerequisite(s):** [English, Grade 12](english-grade-12.md), [English C2](english-c2.md), [English C1](english-c1.md) or [English B2](english-b2.md) (`buildsOn: ["english-grade-12", "english-c2", "english-c1", "english-b2"]`)
 - **Language of explanation:** English
 - **Size:** 8 units · 56 topics, 41 new (8 of vocabulary, 10 of grammar, style and mechanics, 9 of reading, 1 of writing judged by rules, 13 of writing judged by a model) and 15 reused from English B2 and grades 9 to 12 · 8 reading units of 8 passages each · 8 conversations
 
