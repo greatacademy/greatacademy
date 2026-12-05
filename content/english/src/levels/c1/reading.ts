@@ -3,9 +3,14 @@
 
 import type { ReadingUnitDef } from "@ga/content";
 import { readingArgument } from "./reading-argument.ts";
+import { readingArts } from "./reading-arts.ts";
+import { readingDaily } from "./reading-daily.ts";
+import { readingEconomy } from "./reading-economy.ts";
 import { readingLanguage } from "./reading-language.ts";
 import { readingLife } from "./reading-life.ts";
 import { readingMatter } from "./reading-matter.ts";
+import { readingMind } from "./reading-mind.ts";
+import { readingNature } from "./reading-nature.ts";
 import { readingResearch } from "./reading-research.ts";
 import { readingSociety } from "./reading-society.ts";
 
@@ -17,4 +22,9 @@ export const reading: readonly ReadingUnitDef[] = [
   readingLife,
   readingMatter,
   readingSociety,
+  readingEconomy,
+  readingArts,
+  readingMind,
+  readingNature,
+  readingDaily,
 ];

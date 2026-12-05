@@ -250,6 +250,8 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 - `tone-and-register-at-work` Tone and Register at Work (*existing*, English, Grade 12)
 
+**Reading:** `c1-reading-economy`, 12 passages: Water and Diamonds; Eighteen Steps to Make a Pin; A Reward for Rat Tails; Five Dollars a Day; The Bubble That Caught Newton; The Lights at Hawthorne; The Stone Money of Yap; The Company That Invented Its Own Rival; Two States and a Wage; The Plane That Was Too Costly to Stop; Why Keyboards Kept QWERTY; A Coffee House and the Sea.
+
 ### 8. Arts, Media and Culture
 
 **Words**
@@ -274,6 +276,8 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 **Reading**
 
 - `evaluating-a-review` Evaluating a Review (*existing*, English, Grade 12)
+
+**Reading:** `c1-reading-arts`, 12 passages: The Empty Space on the Wall; The Night the Audience Rioted; Four Minutes of Silence; The Painter Who Fooled the Experts; The Wave That Crossed the World; The Exhibition of the Rejected; The Library in the Cave; The Book That Saved Eighteen Plays; The Novel the Critics Sank; The Army Under the Fields; The Sails on the Harbour; The Composer Who Could Not Hear the Applause.
 
 **Writing**
 
@@ -306,6 +310,8 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 - `mixed-conditionals` If I Had Studied Medicine, I Would Be a Doctor (*existing*, English B2: Senior Selective Required Course)
 
+**Reading:** `c1-reading-mind`, 12 passages: The Man Who Was No Longer Himself; What Praise Teaches; Faces That Everyone Understands; Why Good Fortune Fades; Lost in the Task; The Feeling of Being a Fraud; How an Experience Is Remembered; Knowing What We Do Not Know; Why We Love What We Build; Nobody Is Watching as Closely as You Think; Writing It Down; What Sally Thinks.
+
 **Writing**
 
 - `writing-a-personal-essay` Writing a Personal Essay (*existing*, English, Grade 12)
@@ -331,6 +337,8 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 - `absolute-phrases` Absolute Phrases (*existing*, English, Grade 10)
 
+**Reading:** `c1-reading-nature`, 12 passages: Life Returns to Krakatoa; The Journey No Butterfly Completes; The Book That Warned of a Silent Spring; The Toad That Conquered a Continent; The Mountain That Lost Its Top; A Line That Keeps Rising; The River That Was Declared Dead; The Network Under the Forest; The Fish That Feed a Forest; The Bird That Had Nothing to Fear; The Animal That Survives Almost Anything; The Woman Who Planted Trees.
+
 ### 11. Home and Daily Life
 
 **Words**
@@ -353,6 +361,8 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 **Grammar**
 
 - `periodic-and-cumulative-sentences` Periodic and Cumulative Sentences (*existing*, English, Grade 9)
+
+**Reading:** `c1-reading-daily`, 12 passages: The Slow Journey of the Fork; When the Railways Set the Clocks; Did the Washing Machine Save Time?; The Glue That Did Not Stick; Noodles in Three Minutes; A Cup of Tea at Four; Moving the Clocks; The Shop Where Customers Served Themselves; The Machine That Made Summer Bearable; What a Size Means; The Burr on the Dog's Coat; The Clothes Line in the Backyard.
 
 ### 12. Action and Movement
 

@@ -106,24 +106,49 @@ const units: readonly UnitDef[] = [
     },
     "c1-reading-society",
   ),
-  unit("economy", t("Economy, Business and Work", "经济、商业与工作"), {
-    grammar: ["tone-and-register-at-work"],
-  }),
-  unit("arts", t("Arts, Media and Culture", "艺术、媒体与文化"), {
-    grammar: ["inversion-for-effect"],
-    reading: ["evaluating-a-review"],
-    writing: ["writing-a-review-of-a-work-of-art"],
-  }),
-  unit("mind", t("Character and Feeling", "性格与情感"), {
-    grammar: ["mixed-conditionals"],
-    writing: ["writing-a-personal-essay"],
-  }),
-  unit("nature", t("Nature and Environment", "自然与环境"), {
-    grammar: ["absolute-phrases"],
-  }),
-  unit("daily", t("Home and Daily Life", "家庭与日常生活"), {
-    grammar: ["periodic-and-cumulative-sentences"],
-  }),
+  unit(
+    "economy",
+    t("Economy, Business and Work", "经济、商业与工作"),
+    {
+      grammar: ["tone-and-register-at-work"],
+    },
+    "c1-reading-economy",
+  ),
+  unit(
+    "arts",
+    t("Arts, Media and Culture", "艺术、媒体与文化"),
+    {
+      grammar: ["inversion-for-effect"],
+      reading: ["evaluating-a-review"],
+      writing: ["writing-a-review-of-a-work-of-art"],
+    },
+    "c1-reading-arts",
+  ),
+  unit(
+    "mind",
+    t("Character and Feeling", "性格与情感"),
+    {
+      grammar: ["mixed-conditionals"],
+      writing: ["writing-a-personal-essay"],
+    },
+    "c1-reading-mind",
+  ),
+  unit(
+    "nature",
+    t("Nature and Environment", "自然与环境"),
+    {
+      grammar: ["absolute-phrases"],
+    },
+    "c1-reading-nature",
+  ),
+  unit(
+    "daily",
+    t("Home and Daily Life", "家庭与日常生活"),
+    {
+      grammar: ["periodic-and-cumulative-sentences"],
+    },
+    "c1-reading-daily",
+  ),
   unit("action", t("Action and Movement", "动作与移动"), {
     grammar: ["parallelism-and-antithesis"],
     writing: ["writing-a-rhetorical-analysis"],
