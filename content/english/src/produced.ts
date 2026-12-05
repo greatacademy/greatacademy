@@ -32,8 +32,14 @@ const stem = (word: string): string => word.replace(/[ey]$/u, "");
 export function baseOf(options: readonly string[]): string | undefined {
   const single = options.filter((o) => !o.includes(" "));
   if (single.length < 2) return undefined;
-  return single.find((b) => single.every((o) => o === b || o.toLowerCase().startsWith(stem(b.toLowerCase()))));
+  return (
+    single.find((b) => single.every((o) => o === b || o.toLowerCase().startsWith(stem(b.toLowerCase())))) ??
+    single.find((b) => single.every((o) => o === b || COMPARED[o.toLowerCase()] === b.toLowerCase()))
+  );
 }
+
+/** COMPARED is the plain adjective of each irregular comparative and superlative, as *bad* for *worse* and *worst*. */
+const COMPARED: Readonly<Record<string, string>> = { worse: "bad", worst: "bad", better: "good", best: "good" };
 
 /** BE are the forms of *be*. */
 const BE = new Set(["be", "am", "is", "are", "was", "were", "being", "been"]);
@@ -41,8 +47,19 @@ const BE = new Set(["be", "am", "is", "are", "was", "were", "being", "been"]);
 /** HELPERS is the plain form of each form of the helping verbs *have* and *do*. */
 const HELPERS: Readonly<Record<string, string>> = { has: "have", have: "have", had: "have", do: "do", does: "do", did: "do" };
 
-/** verbOf is the plain verb the right option is a form of: *be*, *have* or *do* for their forms, else the option whose -s form is another option. */
+/**
+ * verbOf is the plain verb the right option is a form of: *be*, *have* or *do* for their forms, else the option whose -s
+ * form is another option; options that share their words after the verb, as *took place* and *takes place*, keep them.
+ */
 export function verbOf(options: readonly string[], right: string): string | undefined {
+  const tail = right.includes(" ") ? right.slice(right.indexOf(" ")) : "";
+  if (tail && options.every((o) => o.endsWith(tail) && !o.slice(0, -tail.length).includes(" "))) {
+    const verb = verbOf(
+      options.map((o) => o.slice(0, -tail.length)),
+      right.slice(0, -tail.length),
+    );
+    return verb === undefined ? undefined : `${verb}${tail}`;
+  }
   const single = options.filter((o) => !o.includes(" ")).map((o) => o.toLowerCase());
   const lower = right.toLowerCase();
   if (BE.has(lower)) return "be";
@@ -82,7 +99,7 @@ export function cueOf(cue: Cue, options: readonly string[], right: string): stri
   if (cue === "verb") return verbOf(options, right);
   if (cue === "initial") return lettersOf(right);
   if (cue === "pronoun")
-    return SUBJECT[right.toLowerCase()] ?? options.find((b) => options.every((o) => o.toLowerCase().startsWith(b.toLowerCase())));
+    return SUBJECT[right.toLowerCase()] ?? options.find((b) => options.every((o) => o.toLowerCase().startsWith(stem(b.toLowerCase()))));
   if (cue === "shared") return sharedOf(options);
   return cue.word;
 }
@@ -183,7 +200,7 @@ export const producedPoints: Readonly<Record<string, Readonly<Record<string, Pro
   },
   "participial-phrases": { "ing-or-ed-participles": form("base") },
   "who-which-and-that": { "whose-or-whos": form("base") },
-  "subject-verb-agreement-with-phrases-between": { "verb-after-a-phrase": form("base") },
+  "subject-verb-agreement-with-phrases-between": { "verb-after-a-phrase": form("verb") },
   "good-and-well-bad-and-badly": { "bad-or-badly": form("base") },
   "irregular-past-participles": { "participle-after-have": form(), "past-or-participle": form() },
   "possessives-of-plural-and-compound-nouns": { "plural-possessives": form() },
