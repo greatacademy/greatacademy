@@ -24,6 +24,7 @@ course english-kindergarten
 course english-phonics
 course english-pre-a1
 course english-toefl
+course english-zhongkao
 topic a-and-an choose do-not-leave-out
 topic a-basic-citation the-in-text-citation the-works-cited-entry
 topic a-literary-analysis-of-a-whole-work tracing-a-claim-through-the-whole
@@ -2428,6 +2429,9 @@ topic writing-up-an-experiment question-and-method results-and-conclusion
 topic writing-what-happened events-in-order-with-an-ending
 topic writing-what-people-are-wearing choose write
 topic writing-words-in-order choose write
+topic zhongkao-cloze zhongkao-cloze-sentence zhongkao-cloze-story
+topic zhongkao-word-forms zhongkao-other-forms zhongkao-verb-forms
+topic zhongkao-writing zhongkao-writing
 passage a-butterfly-grows
 passage a-cabin-by-a-pond
 passage a-changing-climate
@@ -4526,6 +4530,14 @@ passage writing-the-discussion
 passage writing-with-a-brush
 passage yeast-makes-bread-rise
 passage zhang-heng-and-the-earthquake-detector
+passage zhongkao-reading-an-email-from-london
+passage zhongkao-reading-busy-bees
+passage zhongkao-reading-lost-on-the-mountain
+passage zhongkao-reading-sports-day
+passage zhongkao-reading-the-book-corner
+passage zhongkao-reading-the-dragon-boat-race
+passage zhongkao-reading-the-new-student
+passage zhongkao-reading-why-we-need-sleep
 conversation a-hospital-ethics-panel
 conversation a-job-interview
 conversation a-mock-trial

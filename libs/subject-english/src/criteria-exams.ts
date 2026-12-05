@@ -76,6 +76,20 @@ export const EXAM_CRITERIA: readonly CriterionDraft[] = [
       "Does the response use a variety of complex structures, such as subordinate and relative clauses, conditionals, passives and participle phrases, with most of its sentences free of grammatical errors?",
     quoteWhenMet: true,
   },
+  // Zhongkao writing: a short text of about 80 words on points given in the task.
+  {
+    id: "zhongkao-points",
+    version: "1",
+    question: "Does the text cover every point the task lists, each with at least a sentence that gives a detail, an example or a reason?",
+    quoteWhenMet: false,
+  },
+  {
+    id: "zhongkao-clear",
+    version: "1",
+    question:
+      "Is the text easy to follow: it begins by saying what it is about, links its sentences with words such as first, also, but and because, uses the tense the subject needs, and ends with a closing sentence?",
+    quoteWhenMet: true,
+  },
   // TOEFL Writing: an email.
   {
     id: "toefl-email-all-tasks",
