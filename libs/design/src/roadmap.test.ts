@@ -80,6 +80,45 @@ describe("layoutRoadmap", () => {
     expect(map.edges.map((e) => `${e.from}>${e.to}`)).toEqual(["a>b", "b>c"]);
   });
 
+  it("gathers the lines of courses that lead on to the same courses at one junction", () => {
+    const map = layoutRoadmap([course("a"), course("b"), course("x", "a", "b"), course("y", "a", "b")]);
+    // Each line ends its first curve at the junction, then curves on from it.
+    const meet = map.edges.map((e) => e.path.split(" C")[1]?.split(" ").slice(-2).join(" "));
+    expect(map.edges).toHaveLength(4);
+    expect(new Set(meet).size).toBe(1);
+    // The gap with a junction in it is wider than a plain gap.
+    expect(map.height).toBeGreaterThan(2 * ROADMAP_SIZE.boxHeight + ROADMAP_SIZE.rowGap);
+  });
+
+  it("keeps a course led into by one line just above what it builds on", () => {
+    // q follows p and leads into top, at the head of a long chain; it stays above p, not beside top.
+    const chain = Array.from({ length: 5 }, (_, i) => course(`l${i}`, i > 0 ? `l${i - 1}` : "base"));
+    const map = layoutRoadmap([
+      course("base"),
+      course("p", "base"),
+      course("r", "p"),
+      course("q", "p"),
+      ...chain,
+      course("top", "l4", "q"),
+    ]);
+    const y = new Map(map.boxes.map((b) => [b.id, b.y]));
+    expect(row(y.get("p") ?? 0) - row(y.get("q") ?? 0)).toBe(1);
+  });
+
+  it("stands a ladder of two kinds of course in two straight columns", () => {
+    // Each exam builds on the exam before it and on the level before it, as HSK does on the levels of Chinese.
+    const list = [course("start")];
+    for (let k = 1; k <= 4; k++) {
+      list.push(course(`level${k}`, k > 1 ? `level${k - 1}` : "start"), course(`exam${k}`, k > 1 ? `exam${k - 1}` : "start"));
+      if (k > 1) list[list.length - 1] = course(`exam${k}`, `exam${k - 1}`, `level${k - 1}`);
+    }
+    const x = new Map(layoutRoadmap(list).boxes.map((b) => [b.id, b.x]));
+    for (let k = 2; k <= 4; k++) {
+      expect(x.get(`level${k}`)).toBe(x.get("level1"));
+      expect(x.get(`exam${k}`)).toBe(x.get("exam1"));
+    }
+  });
+
   it("gives the same roadmap for the same courses", () => {
     const list = [course("a"), course("b", "a"), course("c", "a"), course("d", "b", "c"), course("e")];
     expect(layoutRoadmap(list)).toEqual(layoutRoadmap(list));

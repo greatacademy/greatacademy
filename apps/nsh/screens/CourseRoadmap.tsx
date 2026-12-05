@@ -21,21 +21,32 @@ export function CourseRoadmap(props: {
 }) {
   const list = () => props.courses;
   const map = computed(() => layoutRoadmap(list()));
-  const paths = computed(() => map().edges.map((e) => ({ from: e.from, to: e.to, path: new Path2D(e.path) })));
   const lit = signal<string | undefined>(undefined);
   const path = computed(() => {
     const id = lit();
     return id ? prerequisitesOf(list(), id) : undefined;
   });
+  // The lines lit and the rest, each one path stroked once, so that lines sharing their way to a junction do not darken it.
+  const lines = computed(() => {
+    const lighted = path();
+    const on = (e: { from: string; to: string }) => !!lighted && lighted.has(e.from) && lighted.has(e.to);
+    const join = (list: readonly { path: string }[]) => (list.length > 0 ? new Path2D(list.map((e) => e.path).join(" ")) : undefined);
+    return { off: join(map().edges.filter((e) => !on(e))), on: join(map().edges.filter(on)) };
+  });
   const shade = () => tint(props.subject);
   const draw = (cx: CanvasRenderingContext) => {
-    const lighted = path();
-    for (const e of paths()) {
-      const on = !!lighted && lighted.has(e.from) && lighted.has(e.to);
-      cx.strokeStyle = on ? shade().strong : colors().muted;
-      cx.globalAlpha = on ? 1 : lighted ? 0.15 : 0.45;
-      cx.lineWidth = on ? 2 : 1.25;
-      cx.stroke(e.path);
+    const { off, on } = lines();
+    if (off) {
+      cx.strokeStyle = colors().muted;
+      cx.globalAlpha = path() ? 0.15 : 0.5;
+      cx.lineWidth = 1.25;
+      cx.stroke(off);
+    }
+    if (on) {
+      cx.strokeStyle = shade().strong;
+      cx.globalAlpha = 1;
+      cx.lineWidth = 2;
+      cx.stroke(on);
     }
   };
   const press = (id: string) => {

@@ -55,19 +55,28 @@ export function CourseRoadmap({ subject }: { subject: string }) {
             if (e.target === e.currentTarget) setTouched(undefined);
           }}
         >
+          {/* Each set of lines is one path, so that lines sharing their way to a junction do not darken it. */}
           <svg width={map.width} height={map.height} className="absolute inset-0 overflow-visible" aria-hidden="true">
-            {map.edges.map((e) => {
-              const on = !!path && path.has(e.from) && path.has(e.to);
-              return (
-                <path
-                  key={`${e.from}>${e.to}`}
-                  d={e.path}
-                  fill="none"
-                  strokeWidth={on ? 2 : 1.25}
-                  className={`transition-[stroke,opacity] ${on ? "stroke-subject" : "stroke-muted"} ${path && !on ? "opacity-15" : "opacity-45"}`}
-                />
-              );
-            })}
+            <path
+              d={map.edges
+                .filter((e) => !(path?.has(e.from) && path.has(e.to)))
+                .map((e) => e.path)
+                .join(" ")}
+              fill="none"
+              strokeWidth={1.25}
+              className={`stroke-muted transition-opacity ${path ? "opacity-15" : "opacity-50"}`}
+            />
+            {path && (
+              <path
+                d={map.edges
+                  .filter((e) => path.has(e.from) && path.has(e.to))
+                  .map((e) => e.path)
+                  .join(" ")}
+                fill="none"
+                strokeWidth={2}
+                className="stroke-subject"
+              />
+            )}
           </svg>
           {map.boxes.map((b) => {
             const c = byId.get(b.id);
