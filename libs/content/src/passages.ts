@@ -12,6 +12,8 @@ export interface PassageView {
   readonly audio?: string;
   /** accent names the accent of the recording when it is not the subject's usual one. */
   readonly accent?: Text;
+  /** speak is the language the device reads the body aloud in, a BCP 47 tag, when it has no recording. */
+  readonly speak?: string;
   /** work is set when the passage is a part of a whole work: the work, who wrote it and when, and which part this is. */
   readonly work?: WorkPart;
 }

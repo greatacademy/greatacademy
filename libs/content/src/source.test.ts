@@ -34,6 +34,20 @@ describe("topicSource", () => {
     expect(wrong.verdict.correct).toBe(false);
   });
 
+  it("names the language the device reads a passage in only when it has no recording", async () => {
+    const units = (p: typeof passage) => [{ id: "u", title: t("U", "单元"), passages: [p] }];
+    await expect(topicSource([], [], units(passage), "en-US").passage("p")).resolves.toEqual({
+      title: passage.title,
+      body: passage.body,
+      speak: "en-US",
+    });
+    await expect(topicSource([], [], units({ ...passage, audio: "abc" }), "en-US").passage("p")).resolves.toEqual({
+      title: passage.title,
+      body: passage.body,
+      audio: "abc",
+    });
+  });
+
   it("serves a passage with its unit's cover", async () => {
     const covered = topicSource([], [], [{ id: "u", title: t("U", "单元"), passages: [passage], illustration: "reading-u" }]);
     await expect(covered.passage("p")).resolves.toEqual({ title: passage.title, body: passage.body, illustration: "reading-u" });

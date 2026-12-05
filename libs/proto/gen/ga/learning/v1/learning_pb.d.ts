@@ -2338,6 +2338,14 @@ export declare type Passage = Message<"ga.learning.v1.Passage"> & {
    * @generated from field: optional ga.learning.v1.WorkPart work = 6;
    */
   work?: WorkPart | undefined;
+
+  /**
+   * speak is the language the body is written in ("en-US", "zh-CN") when it has no recording, for the device to read it
+   * aloud with its own voice; it is empty when there is a recording or the device does not read it.
+   *
+   * @generated from field: string speak = 7;
+   */
+  speak: string;
 };
 
 /**

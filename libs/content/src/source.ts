@@ -49,6 +49,7 @@ export function topicSource(
   definitions: Iterable<TopicDef>,
   checkerList: readonly Checker[],
   reading: readonly ReadingUnitDef[] = [],
+  speak?: string,
 ): SubjectSource {
   const topics = new Map<string, TopicDef>();
   for (const topic of definitions) topics.set(topic.id, topic);
@@ -112,6 +113,7 @@ export function topicSource(
         ...(illustration && { illustration }),
         ...(passage.audio && { audio: passage.audio }),
         ...(passage.audio && passage.accent && { accent: passage.accent }),
+        ...(!passage.audio && speak && { speak }),
         ...(work && { work }),
       };
     },

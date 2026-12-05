@@ -570,6 +570,11 @@ export interface SubjectDef {
   /** lexicon lists the words its passages may use; a subject with passages needs one. */
   readonly lexicon?: readonly LexiconEntry[];
   /**
+   * speak is the language its passages are written in, a BCP 47 tag such as "en-US", in which the device reads aloud a
+   * passage that has no recording; without it such a passage is not read aloud.
+   */
+  readonly speak?: string;
+  /**
    * words splits a passage body into its running words, each to be found in the lexicon or among `known`, the passage's
    * names and glossed terms; a language written without spaces needs its own. Without it, words are runs of letters
    * (bodyWords).

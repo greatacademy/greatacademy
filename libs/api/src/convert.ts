@@ -63,6 +63,7 @@ export function passageMessage(subject: string, passage: PassageView): MessageIn
     illustration: illustrationPath(subject, passage.illustration),
     audio: audioPath(subject, passage.audio),
     ...(passage.accent && { accent: text(passage.accent) }),
+    speak: passage.speak ?? "",
     ...(passage.work && {
       work: {
         title: text(passage.work.title),

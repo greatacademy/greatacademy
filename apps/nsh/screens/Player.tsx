@@ -43,11 +43,10 @@ import { Action, Card, colors, ErrorNote, headerStyle, Icon, Loaded, Muted, Quie
 import { AnswerInput, AnswerText, Prompt } from "./Answer.tsx";
 import { Illustration } from "./Illustration.tsx";
 import { ItemCard } from "./ItemCard.tsx";
-import { Listen } from "./Listen.tsx";
 import { blurMathField, MathKeyboard, mathKeyboardHeight } from "./MathKeyboard.tsx";
 import { type ReportPlace, ReportProblem } from "./ReportProblem.tsx";
 import { FigureView, Rich } from "./Rich.tsx";
-import { ReadAloud, Sounds } from "./Sounds.tsx";
+import { ReadAloud, Sounds, spokenPassage } from "./Sounds.tsx";
 import { SpeechFlow } from "./Speech.tsx";
 import { StepArrow, StepsBar } from "./Steps.tsx";
 import { describeTask, TaskKindChip } from "./TaskCard.tsx";
@@ -822,7 +821,7 @@ function QuestionFlow(props: {
             <Card>
               <WorkLine passage={passage()} />
               <Illustration path={passage().illustration} />
-              <If when={passage().audio}>{(path) => <Listen path={path()} accent={tx(passage().accent)} />}</If>
+              <PassageListen passage={passage()} />
               <Text style={{ color: colors().ink, fontSize: 18, lineHeight: 28 }}>{passage().body}</Text>
             </Card>
           )}
@@ -1450,7 +1449,7 @@ function ResultView(props: { session: Session; result: Result; subject: Subject 
           <Card>
             <WorkLine passage={passage()} />
             <Illustration path={passage().illustration} />
-            <If when={passage().audio}>{(path) => <Listen path={path()} accent={tx(passage().accent)} />}</If>
+            <PassageListen passage={passage()} />
             <Text style={{ color: colors().ink, fontSize: 18, lineHeight: 28 }}>{passage().body}</Text>
           </Card>
         )}
@@ -1495,6 +1494,19 @@ function ResultView(props: { session: Session; result: Result; subject: Subject 
  * answered as an exam, in any order, and judged once handed in.
  */
 /** WorkLine names the whole work a passage is a part of, with its author, when it appeared and which part this is. */
+/**
+ * PassageListen offers a passage read aloud, the same button whether its recording or the device reads it, with the
+ * accent of a recording that is not in the usual one.
+ */
+function PassageListen(props: { passage: Passage }) {
+  return (
+    <View style={{ flexDirection: "row", alignItems: "center", gap: 12, flexWrap: "wrap" }}>
+      <ReadAloud text={spokenPassage(props.passage)} label={m().listen} />
+      <If when={tx(props.passage.accent)}>{(accent) => <Muted>{accent()}</Muted>}</If>
+    </View>
+  );
+}
+
 function WorkLine(props: { passage: Passage }) {
   return (
     <If when={props.passage.work}>

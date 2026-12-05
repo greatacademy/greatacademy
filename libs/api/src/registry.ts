@@ -29,7 +29,7 @@ import {
 export function localGateway(subject: CompiledSubject): SubjectGateway {
   const manifest = subjectManifest(subject);
   return {
-    ...topicSource(subject.topics.values(), subject.def.checkers, subject.def.reading),
+    ...topicSource(subject.topics.values(), subject.def.checkers, subject.def.reading, subject.def.speak),
     manifest: async () => manifest,
   };
 }

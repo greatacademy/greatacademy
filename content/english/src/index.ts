@@ -34,6 +34,7 @@ export const english: SubjectDef = {
   checkers: englishCheckers,
   reading: coreShardReading,
   lexicon: withBritishForms(packLexicon(englishLexicon)),
+  speak: "en-US",
   // Every conversation is spoken in American English, the accent of its opening's recording, and played by the English tutor.
   conversations: withJudging(
     withOpenings(withScenes([...englishConversations, ...englishPacks.flatMap((pack) => pack.conversations)])),

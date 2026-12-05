@@ -49,6 +49,7 @@ export const chinese: SubjectDef = {
   sequences: chineseSequences,
   checkers: chineseCheckers,
   lexicon,
+  speak: "zh-CN",
   reading: withCovers(coreShardReading),
   conversations: chineseConversations,
   items: chineseItems,
