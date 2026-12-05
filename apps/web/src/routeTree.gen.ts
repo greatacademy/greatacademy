@@ -62,8 +62,6 @@ import { Route as LegalPageRouteImport } from './routes/legal/$page'
 import { Route as SessionSessionIdRouteImport } from './routes/session/$sessionId'
 import { Route as SettingsIndexRouteImport } from './routes/settings/index'
 import { Route as SettingsAppearanceRouteImport } from './routes/settings/appearance'
-import { Route as SettingsDeleteRouteImport } from './routes/settings/delete'
-import { Route as SettingsPasswordRouteImport } from './routes/settings/password'
 import { Route as SubjectsSubjectRouteImport } from './routes/subjects.$subject'
 import { Route as SubjectTalkConversationIdRouteImport } from './routes/$subject/talk/$conversationId'
 import { Route as SubjectTopicsTopicIdRouteImport } from './routes/$subject/topics/$topicId'
@@ -337,16 +335,6 @@ const SettingsAppearanceRoute = SettingsAppearanceRouteImport.update({
   path: '/appearance',
   getParentRoute: () => SettingsRouteRoute,
 } as any)
-const SettingsDeleteRoute = SettingsDeleteRouteImport.update({
-  id: '/delete',
-  path: '/delete',
-  getParentRoute: () => SettingsRouteRoute,
-} as any)
-const SettingsPasswordRoute = SettingsPasswordRouteImport.update({
-  id: '/password',
-  path: '/password',
-  getParentRoute: () => SettingsRouteRoute,
-} as any)
 const SubjectsSubjectRoute = SubjectsSubjectRouteImport.update({
   id: '/subjects/$subject',
   path: '/subjects/$subject',
@@ -435,8 +423,6 @@ export interface FileRoutesByFullPath {
   '/legal/$page': typeof LegalPageRoute
   '/session/$sessionId': typeof SessionSessionIdRoute
   '/settings/appearance': typeof SettingsAppearanceRoute
-  '/settings/delete': typeof SettingsDeleteRoute
-  '/settings/password': typeof SettingsPasswordRoute
   '/subjects/$subject': typeof SubjectsSubjectRoute
   '/$subject/': typeof SubjectIndexRoute
   '/admin/': typeof AdminIndexRoute
@@ -496,8 +482,6 @@ export interface FileRoutesByTo {
   '/legal/$page': typeof LegalPageRoute
   '/session/$sessionId': typeof SessionSessionIdRoute
   '/settings/appearance': typeof SettingsAppearanceRoute
-  '/settings/delete': typeof SettingsDeleteRoute
-  '/settings/password': typeof SettingsPasswordRoute
   '/subjects/$subject': typeof SubjectsSubjectRoute
   '/$subject': typeof SubjectIndexRoute
   '/admin': typeof AdminIndexRoute
@@ -561,8 +545,6 @@ export interface FileRoutesById {
   '/legal/$page': typeof LegalPageRoute
   '/session/$sessionId': typeof SessionSessionIdRoute
   '/settings/appearance': typeof SettingsAppearanceRoute
-  '/settings/delete': typeof SettingsDeleteRoute
-  '/settings/password': typeof SettingsPasswordRoute
   '/subjects/$subject': typeof SubjectsSubjectRoute
   '/$subject/': typeof SubjectIndexRoute
   '/admin/': typeof AdminIndexRoute
@@ -627,8 +609,6 @@ export interface FileRouteTypes {
     | '/legal/$page'
     | '/session/$sessionId'
     | '/settings/appearance'
-    | '/settings/delete'
-    | '/settings/password'
     | '/subjects/$subject'
     | '/$subject/'
     | '/admin/'
@@ -688,8 +668,6 @@ export interface FileRouteTypes {
     | '/legal/$page'
     | '/session/$sessionId'
     | '/settings/appearance'
-    | '/settings/delete'
-    | '/settings/password'
     | '/subjects/$subject'
     | '/$subject'
     | '/admin'
@@ -752,8 +730,6 @@ export interface FileRouteTypes {
     | '/legal/$page'
     | '/session/$sessionId'
     | '/settings/appearance'
-    | '/settings/delete'
-    | '/settings/password'
     | '/subjects/$subject'
     | '/$subject/'
     | '/admin/'
@@ -1180,20 +1156,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SettingsAppearanceRouteImport
       parentRoute: typeof SettingsRouteRoute
     }
-    '/settings/delete': {
-      id: '/settings/delete'
-      path: '/delete'
-      fullPath: '/settings/delete'
-      preLoaderRoute: typeof SettingsDeleteRouteImport
-      parentRoute: typeof SettingsRouteRoute
-    }
-    '/settings/password': {
-      id: '/settings/password'
-      path: '/password'
-      fullPath: '/settings/password'
-      preLoaderRoute: typeof SettingsPasswordRouteImport
-      parentRoute: typeof SettingsRouteRoute
-    }
     '/subjects/$subject': {
       id: '/subjects/$subject'
       path: '/subjects/$subject'
@@ -1315,15 +1277,11 @@ const AdminRouteRouteWithChildren = AdminRouteRoute._addFileChildren(
 
 interface SettingsRouteRouteChildren {
   SettingsAppearanceRoute: typeof SettingsAppearanceRoute
-  SettingsDeleteRoute: typeof SettingsDeleteRoute
-  SettingsPasswordRoute: typeof SettingsPasswordRoute
   SettingsIndexRoute: typeof SettingsIndexRoute
 }
 
 const SettingsRouteRouteChildren: SettingsRouteRouteChildren = {
   SettingsAppearanceRoute: SettingsAppearanceRoute,
-  SettingsDeleteRoute: SettingsDeleteRoute,
-  SettingsPasswordRoute: SettingsPasswordRoute,
   SettingsIndexRoute: SettingsIndexRoute,
 }
 

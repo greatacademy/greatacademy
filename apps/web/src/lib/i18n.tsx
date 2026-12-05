@@ -433,6 +433,8 @@ const messages = {
     changePasswordDetail: "Signs out your other devices",
     deleteBody: "This permanently deletes your account, your progress and your XP. It cannot be undone. Enter your password to confirm.",
     deleteAccount: "Delete my account",
+    deleteAccountTitle: "Delete your account?",
+    passwordChanged: "Password changed. Your other devices are signed out.",
     // Goals.
     goals: "Weekly goals",
     totalEarned: "Total earned",
@@ -1107,6 +1109,8 @@ const messages = {
     changePasswordDetail: "会让你的其他设备退出登录",
     deleteBody: "这会永久删除你的账号、学习进度和 XP，无法恢复。请输入密码确认。",
     deleteAccount: "删除我的账号",
+    deleteAccountTitle: "删除你的账号？",
+    passwordChanged: "密码已修改，你的其他设备已退出登录。",
     // 目标。
     goals: "每周目标",
     totalEarned: "累计获得",

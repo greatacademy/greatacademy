@@ -1,10 +1,10 @@
 import { Code } from "@connectrpc/connect";
 import { Band } from "@ga/proto/privacy/v1/privacy_pb";
-import { CaretRight } from "@phosphor-icons/react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
-import { createFileRoute, Link, useLocation, useNavigate } from "@tanstack/react-router";
+import { createFileRoute, useLocation, useNavigate } from "@tanstack/react-router";
 import { type FormEvent, type ReactNode, useEffect, useState } from "react";
 
+import { ChangePasswordDialog, DeleteAccountDialog } from "../../components/AccountSecurity.tsx";
 import { field } from "../../components/AuthForm.tsx";
 import { ConfirmDialog } from "../../components/Dialog.tsx";
 import { LoadError } from "../../components/LoadError.tsx";
@@ -21,8 +21,8 @@ import { account, failureCode } from "../../lib/rpc.ts";
 
 export const Route = createFileRoute("/settings/")({ component: Settings });
 
-/** SettingsSection names the sections of the settings page, each reachable by its anchor, as `/settings#league`. */
-export type SettingsSection = "profile" | "plan" | "privacy" | "league" | "guardian" | "security";
+/** SettingsSection names the sections this page draws itself; each is reachable by its anchor, as `/settings#league`. */
+export type SettingsSection = "profile" | "league" | "guardian" | "security";
 
 function Section({ id, title, children }: { id: SettingsSection; title: string; children: ReactNode }) {
   return (
@@ -33,37 +33,31 @@ function Section({ id, title, children }: { id: SettingsSection; title: string; 
   );
 }
 
-/** SecurityRow is a line of the Account security section, as in the apps: an action, or the page it opens. */
+/** SecurityRow is a line of the Account security section, as in the apps: an action, or the dialog it opens. */
 function SecurityRow({
   title,
   detail,
   tone,
-  to,
+  dialog,
   onPress,
 }: {
   title: string;
   detail?: string;
   tone?: "bad";
-  to?: "/settings/password" | "/settings/delete";
-  onPress?: () => void;
+  dialog?: boolean;
+  onPress: () => void;
 }) {
-  const body = (
-    <>
+  return (
+    <button
+      type="button"
+      onClick={onPress}
+      aria-haspopup={dialog ? "dialog" : undefined}
+      className="flex w-full items-center gap-3 py-3 text-left first:pt-0 last:pb-0 hover:text-accent"
+    >
       <span className="min-w-0 flex-1">
         <span className={`block ${tone === "bad" ? "text-bad" : ""}`}>{title}</span>
         {detail && <span className="block text-sm text-muted">{detail}</span>}
       </span>
-      {to && <CaretRight size={16} className="shrink-0 text-muted" />}
-    </>
-  );
-  const row = "flex w-full items-center gap-3 py-3 text-left first:pt-0 last:pb-0 hover:text-accent";
-  return to ? (
-    <Link to={to} className={row}>
-      {body}
-    </Link>
-  ) : (
-    <button type="button" onClick={onPress} className={row}>
-      {body}
     </button>
   );
 }
@@ -88,6 +82,8 @@ function Settings() {
   const [profileError, setProfileError] = useState<string>();
   const [profileSaved, setProfileSaved] = useState(false);
   const [verification, setVerification] = useState(false);
+  const [security, setSecurity] = useState<"password" | "delete">();
+  const [passwordChanged, setPasswordChanged] = useState(false);
 
   const leagues = useMutation({ mutationFn: (enabled: boolean) => account.setLeagues({ enabled }), onSuccess: refresh });
   const invite = useMutation({ mutationFn: () => account.createGuardianInvite({}) });
@@ -259,14 +255,35 @@ function Settings() {
 
       <Section id="security" title={m.security}>
         <div className="divide-y divide-line">
-          <SecurityRow title={m.changePassword} detail={m.changePasswordDetail} to="/settings/password" />
+          <SecurityRow
+            title={m.changePassword}
+            detail={m.changePasswordDetail}
+            dialog
+            onPress={() => {
+              setPasswordChanged(false);
+              setSecurity("password");
+            }}
+          />
           <SecurityRow title={m.signOut} onPress={() => void signOut()} />
           {access?.managed ? (
             <p className="py-3 text-sm text-muted">{t.childDelete}</p>
           ) : (
-            <SecurityRow title={m.deleteAccount} tone="bad" to="/settings/delete" />
+            <SecurityRow title={m.deleteAccount} tone="bad" dialog onPress={() => setSecurity("delete")} />
           )}
         </div>
+        {passwordChanged && (
+          <p role="status" className="text-sm text-good">
+            {m.passwordChanged}
+          </p>
+        )}
+        <ChangePasswordDialog
+          open={security === "password"}
+          onOpenChange={(open) => setSecurity(open ? "password" : undefined)}
+          onChanged={() => setPasswordChanged(true)}
+        />
+        {!access?.managed && (
+          <DeleteAccountDialog open={security === "delete"} onOpenChange={(open) => setSecurity(open ? "delete" : undefined)} />
+        )}
       </Section>
     </div>
   );
