@@ -1,5 +1,6 @@
-// The exam words: the New General Service List words that both IELTS Fundamentals and TOEFL Fundamentals teach, and the
-// New Academic Word List words that only TOEFL Fundamentals teaches, none of them taught by a level up to B2.
+// The exam words: the New General Service List words that IELTS Fundamentals, TOEFL Fundamentals, CET-4 and English C1
+// teach, and the New Academic Word List words that TOEFL Fundamentals and CET-6 teach, none of them taught by a level up
+// to B2.
 
 import type { TopicDef } from "@ga/content";
 import type { WordBatch } from "../../pack.ts";
@@ -26,8 +27,8 @@ export const topics: readonly TopicDef[] = [...core, ...toefl].flatMap((file) =>
 /** vocabulary are the words the exam word topics teach, in the same order. */
 export const vocabulary: readonly WordBatch[] = [...core, ...toefl].flatMap((file) => file.vocabulary);
 
-/** coreTopicIds are the ids of the topics both IELTS Fundamentals and TOEFL Fundamentals teach, in teaching order. */
+/** coreTopicIds are the ids of the core word topics, which IELTS and TOEFL Fundamentals, CET-4 and C1 teach, in order. */
 export const coreTopicIds: readonly string[] = core.flatMap((file) => file.topics.map((topic) => topic.id));
 
-/** toeflTopicIds are the ids of the topics only TOEFL Fundamentals teaches, in teaching order. */
+/** toeflTopicIds are the ids of the academic word topics, which TOEFL Fundamentals and CET-6 teach, in teaching order. */
 export const toeflTopicIds: readonly string[] = toefl.flatMap((file) => file.topics.map((topic) => topic.id));

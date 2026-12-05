@@ -6,7 +6,7 @@
 - **Level:** CEFR C2, for learners of English as a foreign language; mastery
 - **Prerequisite(s):** C1 (`english-c1`)
 - **Language of explanation:** The interface language: Chinese or English
-- **Size:** 8 units · 66 topics (40 of vocabulary of its own; 26 of college writing: 8 of words, 4 of style, 7 of reading, 7 of writing) · 400 headwords, about 6,700 by the end of the level · 8 reading units of 64 passages and 8 conversations, those of college writing
+- **Size:** 8 units · 66 topics (40 of vocabulary of its own; 26 of college writing: 8 of words, 4 of style, 7 of reading, 7 of writing) · 400 headwords, about 6,900 by the end of the level · 8 reading units of 64 passages and 8 conversations, those of college writing
 
 ## Aim
 

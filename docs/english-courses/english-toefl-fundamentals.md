@@ -38,4 +38,4 @@ Units 1 to 10 are those of English B2, shown as they are there: Society and Chan
 | `toefl-words-science-1`, `toefl-words-science-2` | Science | absorption, diffusion, fusion, ion, dioxide, thickness, … |
 | `toefl-words-fields-1`, `toefl-words-fields-2` | Fields | economically, politically, genetically, utility, specialty, progressive, … |
 
-Every topic teaches each word's meaning, spelling and use in three sentences, with a note on each wrong word offered, and its words are heard read aloud. The core topics are shared: IELTS Fundamentals, TOEFL Fundamentals and CET-4 all show them, and they are taught once.
+Every topic teaches each word's meaning, spelling and use in three sentences, with a note on each wrong word offered, and its words are heard read aloud. The core topics are shared: IELTS Fundamentals, TOEFL Fundamentals, CET-4 and English C1 all show them, and they are taught once.

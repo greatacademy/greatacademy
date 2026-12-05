@@ -38,4 +38,4 @@
 | `toefl-words-science-1`、`toefl-words-science-2` | 科学 | absorption、diffusion、fusion、ion、dioxide、thickness … |
 | `toefl-words-fields-1`、`toefl-words-fields-2` | 学科领域 | economically、politically、genetically、utility、specialty、progressive … |
 
-每个主题都用三个例句教每个词的词义、拼写和用法，为每个干扰词给出说明，所有词都能听到朗读。核心词主题是共用的：雅思基础、托福基础和大学英语四级都包含它们，但只教一次。
+每个主题都用三个例句教每个词的词义、拼写和用法，为每个干扰词给出说明，所有词都能听到朗读。核心词主题是共用的：雅思基础、托福基础、大学英语四级和英语 C1 都包含它们，但只教一次。

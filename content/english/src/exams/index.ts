@@ -1,6 +1,6 @@
 // The exam courses: practice over topics already in the graph, in the formats of each exam. Their passages use the
 // words of the levels they build on. Only the fundamentals of IELTS and TOEFL teach words of their own: the core and
-// academic words their tests use that no level teaches.
+// academic words their tests use that no level up to B2 teaches, which English C1 shows too.
 
 import type { Pack } from "../pack.ts";
 import * as cambridgeAdvanced from "./cambridge-advanced.ts";

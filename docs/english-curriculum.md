@@ -106,7 +106,7 @@ Levels follow the CEFR, whose levels are widely used by tests and textbooks. Wha
 | A2 | The past and the future, comparisons, short stories and letters, describing and explaining | Level 3, grades 7 to 9: about 1,600 words |
 | B1 | Authentic texts, complex sentences, paragraphs, opinions, longer conversations | Senior required course: 2,000 to 2,100 words |
 | B2 | Argument and discussion, essays, fluent reading of general texts | Senior selective required course, the level of the Gaokao: 3,000 to 3,200 words |
-| C1 | Academic reading and writing, argument and synthesis, formal grammar, about 1,800 words beyond B2; shares the topics of grades 9 to 12 that teach these (§6.7) | Senior electives for raising the level, 4,000 to 4,200 words, and beyond: the level of IELTS 7 to 8 and CET-6 |
+| C1 | Academic reading and writing, argument and synthesis, formal grammar, about 1,800 words beyond B2 and 195 core words; shares the topics of grades 9 to 12 that teach these (§6.7) | Senior electives for raising the level, 4,000 to 4,200 words, and beyond: the level of IELTS 7 to 8 and CET-6 |
 | C2 | Nuance, register and style, critical reading of long texts, about 400 words beyond C1, all the open lists place at C1 and C2 that no course teaches; shares the topics of college writing | No stage of school; the CEFR's descriptors of C2 |
 | Exam courses | Two steps for each test, fundamentals and practice in its formats, and a course for a higher band where the test has one (§6.7); each outline gives the test's official alignment with the CEFR (IELTS 5.5 to 6.5 and TOEFL 4 to 4.5 are B2) | Zhongkao completes level 3, Gaokao the senior selective required course |
 
@@ -175,7 +175,7 @@ International      IELTS Fundamentals ─► IELTS Academic ─► IELTS Advance
 | Shelf | Course | Builds on | What it holds |
 | :--- | :--- | :--- | :--- |
 | English as a Foreign Language | `english-pre-a1` to `english-b2` | The level below | As in §6.2; each title names the stage of school it completes |
-| | `english-c1` | `english-b2` | Its own word batches, about 1,800 words; the formal grammar no level teaches (inversion, cleft sentences, mixed conditionals, the subjunctive, hedging, nominalization); the topics of argument, synthesis, rhetoric and research of grades 9 to 12; reading units written for it, since those of the grades would bring their native words in as foundations |
+| | `english-c1` | `english-b2` | Its own word batches, about 1,800 words, after the 195 core words it shares with CET-4 and the fundamentals of IELTS and TOEFL; the formal grammar no level teaches (inversion, cleft sentences, mixed conditionals, the subjunctive, hedging, nominalization); the topics of argument, synthesis, rhetoric and research of grades 9 to 12; reading units written for it, since those of the grades would bring their native words in as foundations |
 | | `english-c2` | `english-c1` | Its own word batches, about 400 words, all that the open lists place at C1 and C2 and no other course teaches; the topics of style, register and critical reading of college writing, with its reading units and conversations |
 | English for Adults | `english-adult-foundations` | — | Pre-A1, A1 and A2 in one course, for an adult who starts from nothing or comes back to English, without the conversations set in a child's classroom (the words of the classroom stay, since A1 builds on them); no topic of its own |
 | English | `english-kindergarten` to `english-college-writing` | The grade below; college writing also C1 | As in §6.3 |
@@ -197,10 +197,10 @@ International      IELTS Fundamentals ─► IELTS Academic ─► IELTS Advance
 | Reached | Words, about |
 | :--- | ---: |
 | A2, Zhongkao | 1,900 |
-| B2, Gaokao, CET-4 | 4,500, with CET-4's own 195 core words more |
+| B2, Gaokao, CET-4 | 4,500, with the 195 core words CET-4 shares with C1 more |
 | IELTS Fundamentals and Academic | 5,000 |
 | C1, CET-6, IELTS Advanced, Cambridge Advanced | 6,500 to 7,000 |
-| C2 | 6,700 |
+| C2 | 6,900 |
 
 The subject as a whole holds about 10,000 words, the native courses' academic and domain words among them. These counts are of words as taught, so that decide and decision are two; counts of a learner's vocabulary are usually of word families and come out lower.
 

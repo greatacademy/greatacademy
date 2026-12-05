@@ -4,6 +4,8 @@
 // chains of literary analysis stay out: a learner from B2 would meet a wall of native foundations before them.
 
 import { type CourseDef, type Text, t, type UnitDef } from "@ga/content";
+import { wordModules } from "../../exams/kit.ts";
+import { coreTopicIds } from "../../exams/words/index.ts";
 import { type UnitKey, wordTopicsOf } from "./topics.ts";
 
 const modules = {
@@ -36,6 +38,12 @@ function unit(key: UnitKey, title: Text, shared: Shared, readingUnit?: string): 
 }
 
 const units: readonly UnitDef[] = [
+  // The core words of the New General Service List that no level up to B2 teaches, shared with CET-4 and the
+  // fundamentals of IELTS and TOEFL, come first: they are commoner than any word of C1's own.
+  {
+    title: t("Core Words", "核心词汇"),
+    modules: wordModules((n) => t(`Core Words, ${n}`, `核心词汇（${n}）`), coreTopicIds),
+  },
   unit(
     "argument",
     t("Argument and Reasoning", "论证与推理"),
@@ -175,8 +183,8 @@ export const courses: readonly CourseDef[] = [
     id: "english-c1",
     title: t("English C1: Senior Electives and Beyond", "英语 C1：高中选修及以上"),
     description: t(
-      "The sixth course for learners of English as a foreign language, after B2: the level of IELTS 7 to 8 and CET-6. Thirteen units on academic themes, from argument and research to the sciences, society, the economy, the arts and daily life, teach about 1,800 words beyond the school lists, with the formal grammar, academic reading and writing of grades 9 to 12: concession, inversion, cleft sentences and the subjunctive; reading charts, claims and opinions; synthesis, citation, critique and argument.",
-      "面向把英语作为外语学习者的第六门课程，接在 B2 之后，相当于雅思 7 到 8 分和大学英语六级的水平。十三个学术主题单元，从论证与研究到科学、社会、经济、艺术和日常生活，教授课程标准词表之外约 1,800 个词，以及 9 到 12 年级的正式语法、学术阅读和写作：让步、倒装、强调句和虚拟语气；读图表、主张和观点；综合、引用、评论和论证。",
+      "The sixth course for learners of English as a foreign language, after B2: the level of IELTS 7 to 8 and CET-6. It first teaches 195 core words of English that no level up to B2 teaches; then thirteen units on academic themes, from argument and research to the sciences, society, the economy, the arts and daily life, teach about 1,800 more words beyond the school lists, with the formal grammar, academic reading and writing of grades 9 to 12: concession, inversion, cleft sentences and the subjunctive; reading charts, claims and opinions; synthesis, citation, critique and argument.",
+      "面向把英语作为外语学习者的第六门课程，接在 B2 之后，相当于雅思 7 到 8 分和大学英语六级的水平。先教 B2 及以下各级都没教的 195 个英语核心词；然后是十三个学术主题单元，从论证与研究到科学、社会、经济、艺术和日常生活，教授课程标准词表之外约 1,800 个词，以及 9 到 12 年级的正式语法、学术阅读和写作：让步、倒装、强调句和虚拟语气；读图表、主张和观点；综合、引用、评论和论证。",
     ),
     group: t("English as a Foreign Language", "英语（外语）"),
     buildsOn: ["english-b2"],

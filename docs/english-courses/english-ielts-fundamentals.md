@@ -33,4 +33,4 @@ Units 1 to 10 are those of English B2, shown as they are there: Society and Chan
 | `exam-words-study-1`, `exam-words-study-2` | Study | environmental, historical, technical, educational, examination, preparation, … |
 | `exam-words-ideas-1`, `exam-words-ideas-2` | Ideas | relation, consideration, importance, existence, limitation, reflection, … |
 
-Every topic teaches each word's meaning, spelling and use in three sentences, with a note on each wrong word offered, and its words are heard read aloud. The core topics are shared: IELTS Fundamentals, TOEFL Fundamentals and CET-4 all show them, and they are taught once.
+Every topic teaches each word's meaning, spelling and use in three sentences, with a note on each wrong word offered, and its words are heard read aloud. The core topics are shared: IELTS Fundamentals, TOEFL Fundamentals, CET-4 and English C1 all show them, and they are taught once.

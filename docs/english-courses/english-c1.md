@@ -6,7 +6,7 @@
 - **Level:** CEFR C1, for learners of English as a foreign language; the level of IELTS 7 to 8 and CET-6
 - **Prerequisite(s):** B2, or the formal grammar of B2 and about 4,500 words
 - **Language of explanation:** The interface language: Chinese or English
-- **Size:** 13 units · 224 topics (178 of vocabulary, 20 of grammar, 10 of reading, 16 of writing) · 1771 headwords, 6273 by the end of the level
+- **Size:** 14 units · 244 topics (198 of vocabulary, 20 of grammar, 10 of reading, 16 of writing) · 1966 headwords, 6468 by the end of the level
 
 ## Aim
 
@@ -20,7 +20,13 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 ## Units
 
-### 1. Argument and Reasoning
+### 1. Core Words
+
+**Existing:** `exam-words-degree-and-frequency-1`, `-2`, `exam-words-manner-and-comment-1`, `-2`, `exam-words-qualities-1`, `-2`, `exam-words-feelings-1`, `-2`, `exam-words-people-1`, `-2`, `exam-words-things-1`, `-2`, `exam-words-actions-1`, `-2`, `exam-words-change-1`, `-2`, `exam-words-study-1`, `-2`, `exam-words-ideas-1`, `-2`.
+
+The 195 core words of the New General Service List (CC BY-SA 4.0) that no level up to B2 teaches, in 20 topics of about ten words each, from degree and frequency, manner, qualities and feelings to people, things, actions, change, study and ideas. They come first because they are commoner than any word of C1's own. They are the topics of the same unit of CET-4, IELTS Fundamentals and TOEFL Fundamentals, taught once: a learner who has done any of these is placed past them. Their prerequisites reach only B2 and below, so they bring no foundations of their own.
+
+### 2. Argument and Reasoning
 
 **Words**
 
@@ -61,7 +67,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `writing-a-critique-of-an-argument` Writing a Critique of an Argument (*existing*, English, Grade 11)
 - `writing-an-argumentative-essay` Writing an Argumentative Essay (*existing*, English, Grade 11)
 
-### 2. Research and Numbers
+### 3. Research and Numbers
 
 **Words**
 
@@ -102,7 +108,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `verbs-for-citing-sources` Verbs for Citing Sources (*existing*, English, Grade 11)
 - `signposting-in-academic-writing` Signposting in Academic Writing (*existing*, English, Grade 11)
 
-### 3. Language and Communication
+### 4. Language and Communication
 
 **Words**
 
@@ -135,7 +141,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `choosing-precise-diction` Choosing Precise Diction (*existing*, English, Grade 10)
 - `replacing-cliches` Replacing Clichés (*existing*, English, Grade 10)
 
-### 4. Life Sciences and Medicine
+### 5. Life Sciences and Medicine
 
 **Words**
 
@@ -167,7 +173,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 - `keeping-an-objective-tone` Keeping an Objective Tone (*existing*, English, Grade 10)
 
-### 5. Physical Sciences and Technology
+### 6. Physical Sciences and Technology
 
 **Words**
 
@@ -198,7 +204,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 - `writing-an-explanatory-essay` Writing an Explanatory Essay (*existing*, English, Grade 9)
 
-### 6. Society, Politics and Law
+### 7. Society, Politics and Law
 
 **Words**
 
@@ -229,7 +235,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 **Reading:** `c1-reading-society`, 12 passages: The Vote Nobody Could See; Rights for Every Human Being; Why Power Is Divided; One Event, Two Stories; The Picture of a Ship; Six Points for the People; The Peace That Made the Modern State?; Soldiers Without an Enemy; A Memory of Solferino; A Vote to Send Someone Away; The Tragedy That Need Not Happen; The Office That Hears Complaints.
 
-### 7. Economy, Business and Work
+### 8. Economy, Business and Work
 
 **Words**
 
@@ -252,7 +258,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 **Reading:** `c1-reading-economy`, 12 passages: Water and Diamonds; Eighteen Steps to Make a Pin; A Reward for Rat Tails; Five Dollars a Day; The Bubble That Caught Newton; The Lights at Hawthorne; The Stone Money of Yap; The Company That Invented Its Own Rival; Two States and a Wage; The Plane That Was Too Costly to Stop; Why Keyboards Kept QWERTY; A Coffee House and the Sea.
 
-### 8. Arts, Media and Culture
+### 9. Arts, Media and Culture
 
 **Words**
 
@@ -283,7 +289,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 - `writing-a-review-of-a-work-of-art` Writing a Review of a Work of Art (*existing*, English, Grade 12)
 
-### 9. Character and Feeling
+### 10. Character and Feeling
 
 **Words**
 
@@ -316,7 +322,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 - `writing-a-personal-essay` Writing a Personal Essay (*existing*, English, Grade 12)
 
-### 10. Nature and Environment
+### 11. Nature and Environment
 
 **Words**
 
@@ -339,7 +345,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 **Reading:** `c1-reading-nature`, 12 passages: Life Returns to Krakatoa; The Journey No Butterfly Completes; The Book That Warned of a Silent Spring; The Toad That Conquered a Continent; The Mountain That Lost Its Top; A Line That Keeps Rising; The River That Was Declared Dead; The Network Under the Forest; The Fish That Feed a Forest; The Bird That Had Nothing to Fear; The Animal That Survives Almost Anything; The Woman Who Planted Trees.
 
-### 11. Home and Daily Life
+### 12. Home and Daily Life
 
 **Words**
 
@@ -364,7 +370,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 **Reading:** `c1-reading-daily`, 12 passages: The Slow Journey of the Fork; When the Railways Set the Clocks; Did the Washing Machine Save Time?; The Glue That Did Not Stick; Noodles in Three Minutes; A Cup of Tea at Four; Moving the Clocks; The Shop Where Customers Served Themselves; The Machine That Made Summer Bearable; What a Size Means; The Burr on the Dog's Coat; The Clothes Line in the Backyard.
 
-### 12. Action and Movement
+### 13. Action and Movement
 
 **Words**
 
@@ -393,7 +399,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 - `writing-a-rhetorical-analysis` Writing a Rhetorical Analysis (*existing*, English, Grade 10)
 
-### 13. Ways and Qualities
+### 14. Ways and Qualities
 
 **Words**
 

@@ -19,11 +19,11 @@ Checked on 2026-12-04 against the syllabus of the College English Test, Bands 4 
 | Reading (35%, 40 minutes) | Banked cloze: a text of 200 to 250 words with 10 gaps and a bank of 15 words (5%); long reading: a text of about 1,000 words and 10 statements to match to its paragraphs, a paragraph giving two statements or none (10%); careful reading: two texts of 300 to 350 words with 5 multiple-choice questions each (20%) | Unit 2 |
 | Translation (15%, 30 minutes) | A Chinese passage of 140 to 160 characters on Chinese history, culture, the economy or society, put into English | Unit 3 |
 
-The syllabus has a word list of its own, whose terms of use are not known; the course does not use it. Its words beyond B2 come from the open lists instead: C1 already teaches nearly every word that the lists place at B2 and no level below teaches, so CET-4 teaches the 195 core words of the New General Service List that no level teaches, and its texts keep to the words of B2 and below. Questions and texts of the papers are never copied: every text and item here is written for this course in the formats above.
+The syllabus has a word list of its own, whose terms of use are not known; the course does not use it. Its words beyond B2 come from the open lists instead: C1 already teaches nearly every word that the lists place at B2 and no level below teaches, so CET-4 teaches the 195 core words of the New General Service List that no level up to B2 teaches, and its texts keep to the words of B2 and below. Questions and texts of the papers are never copied: every text and item here is written for this course in the formats above.
 
 ## Aim
 
-The course practices each part of the paper in its own format, for students who have finished English B2 and Gaokao English. It first teaches the core words of English that no level teaches; its own topics are practice-only, and the grammar, reading and writing topics it reuses keep their place in the graph.
+The course practices each part of the paper in its own format, for students who have finished English B2 and Gaokao English. It first teaches the core words of English that no level up to B2 teaches; its own topics are practice-only, and the grammar, reading and writing topics it reuses keep their place in the graph.
 
 ## How to Read This Outline
 
@@ -35,7 +35,7 @@ Each unit lists the topics it reuses (*existing*) and its new topics. A new topi
 
 **Existing:** `exam-words-degree-and-frequency-1`, `-2`, `exam-words-manner-and-comment-1`, `-2`, `exam-words-qualities-1`, `-2`, `exam-words-feelings-1`, `-2`, `exam-words-people-1`, `-2`, `exam-words-things-1`, `-2`, `exam-words-actions-1`, `-2`, `exam-words-change-1`, `-2`, `exam-words-study-1`, `-2`, `exam-words-ideas-1`, `-2`.
 
-The 195 core words of the New General Service List (CC BY-SA 4.0) that no level teaches, in 20 topics of about ten words each, from degree and frequency, manner, qualities and feelings to people, things, actions, change, study and ideas. They are the topics of the same unit of IELTS Fundamentals and TOEFL Fundamentals, taught once: a learner who has done either is placed past them.
+The 195 core words of the New General Service List (CC BY-SA 4.0) that no level up to B2 teaches, in 20 topics of about ten words each, from degree and frequency, manner, qualities and feelings to people, things, actions, change, study and ideas. They are the topics of the same unit of IELTS Fundamentals and TOEFL Fundamentals, and the first unit of English C1, taught once: a learner who has done any of these is placed past them.
 
 ### 2. Reading
 
