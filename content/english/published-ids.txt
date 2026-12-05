@@ -1,5 +1,6 @@
 course english-a1
 course english-a2
+course english-adult-foundations
 course english-b1
 course english-b2
 course english-c1

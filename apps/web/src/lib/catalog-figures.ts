@@ -4,7 +4,7 @@
 /** catalogFigures are the figures of the catalog the landing page shows, fixed so that the page shows them at once. */
 export const catalogFigures = {
   subjects: 3,
-  courses: 112,
+  courses: 113,
   topics: 10234,
   knowledgePoints: 29579,
 } as const;

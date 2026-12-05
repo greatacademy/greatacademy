@@ -177,7 +177,7 @@ International      IELTS Fundamentals ─► IELTS Academic ─► IELTS Advance
 | English as a Foreign Language | `english-pre-a1` to `english-b2` | The level below | As in §6.2; each title names the stage of school it completes |
 | | `english-c1` | `english-b2` | Its own word batches, about 1,800 words; the formal grammar no level teaches (inversion, cleft sentences, mixed conditionals, the subjunctive, hedging, nominalization); the topics of argument, synthesis, rhetoric and research of grades 9 to 12; reading units written for it, since those of the grades would bring their native words in as foundations |
 | | `english-c2` | `english-c1` | Its own word batches, about 1,500 words; the topics of style, register and critical reading of college writing |
-| English for Adults | `english-adult-foundations` | — | Pre-A1, but for classroom language, with A1 and A2 in one course, for an adult who starts from nothing or comes back to English; no topic of its own |
+| English for Adults | `english-adult-foundations` | — | Pre-A1, A1 and A2 in one course, for an adult who starts from nothing or comes back to English, without the conversations set in a child's classroom (the words of the classroom stay, since A1 builds on them); no topic of its own |
 | English | `english-kindergarten` to `english-college-writing` | The grade below; college writing also C1 | As in §6.3 |
 | Exams in China | `english-zhongkao` | `english-a2` | Practice in the formats of the senior high school entrance exam over A2 |
 | | `english-gaokao` | `english-b1` | As now |
