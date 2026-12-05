@@ -429,10 +429,15 @@ export function LearnDashboard({
             )}
             <RecentSteps courseId={courseId} subject={subjectId} learnerId={learnerId} onSeeAll={onSeeAll} />
           </section>
-          {/* A learner's essays and conversations open their answers, which stay theirs. */}
-          {!guarded && <EssaysCard essays={d.essays} />}
-          {/* Conversations need a plan; the free part leaves them out. */}
-          {!guarded && !d.free && <ConversationsCard courseId={courseId} subjectId={subjectId} />}
+          {/*
+            A learner's essays and conversations open their answers, which stay theirs. They stand apart from the path, further
+            from it than its own stretches (what comes next, what was done lately) are from each other.
+          */}
+          <div className="space-y-6 pt-10 empty:hidden">
+            {!guarded && <EssaysCard essays={d.essays} />}
+            {/* Conversations need a plan; the free part leaves them out. */}
+            {!guarded && !d.free && <ConversationsCard courseId={courseId} subjectId={subjectId} />}
+          </div>
         </div>
 
         <aside className="grid items-start gap-4 sm:grid-cols-2 lg:grid-cols-1">
