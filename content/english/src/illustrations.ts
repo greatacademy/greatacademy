@@ -88,6 +88,7 @@ export const illustrations: readonly string[] = [
   "word-bike",
   "word-bin",
   "word-bird",
+  "word-birthday",
   "word-blizzard",
   "word-bloom",
   "word-blossom",

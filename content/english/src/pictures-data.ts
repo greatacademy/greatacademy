@@ -329,6 +329,23 @@ export const notDrawn: readonly string[] = [
   "june",
   "july",
   "august",
+  "september",
+  "october",
+  "november",
+  "december",
+  "sixty",
+  "seventy",
+  "eighty",
+  "ninety",
+  "zero",
+  "first",
+  "second",
+  "third",
+  "fourth",
+  "fifth",
+  "date",
+  "sixth",
+  "seventh",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
