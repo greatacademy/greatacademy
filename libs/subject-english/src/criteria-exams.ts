@@ -90,6 +90,36 @@ export const EXAM_CRITERIA: readonly CriterionDraft[] = [
       "Is the text easy to follow: it begins by saying what it is about, links its sentences with words such as first, also, but and because, uses the tense the subject needs, and ends with a closing sentence?",
     quoteWhenMet: true,
   },
+  // CET translation: a Chinese passage put into English.
+  {
+    id: "cet-translation-meaning",
+    version: "1",
+    question:
+      "Does the translation give the meaning of every sentence of the Chinese passage, leaving nothing out and adding nothing, with terms that have no English equivalent explained in plain words?",
+    quoteWhenMet: false,
+  },
+  {
+    id: "cet-translation-language",
+    version: "1",
+    question:
+      "Is the translation written in correct, natural English, with a subject and a verb in the right tense in every sentence, long Chinese sentences split or joined as English needs, and few errors of grammar or word choice?",
+    quoteWhenMet: true,
+  },
+  // CET writing: a short essay on a given subject.
+  {
+    id: "cet-essay-task",
+    version: "1",
+    question:
+      "Does the essay answer the task as set, state a clear view, and support each of its points with an example or a reason, in an opening, a body and a conclusion?",
+    quoteWhenMet: false,
+  },
+  {
+    id: "cet-essay-language",
+    version: "1",
+    question:
+      "Is the essay written in clear English, with its ideas linked by suitable connecting words, a range of sentence patterns, and few errors of grammar, word choice or spelling?",
+    quoteWhenMet: true,
+  },
   // TOEFL Writing: an email.
   {
     id: "toefl-email-all-tasks",

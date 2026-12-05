@@ -4,6 +4,7 @@ course english-b1
 course english-b2
 course english-c1
 course english-cambridge-first
+course english-cet-4
 course english-college-writing
 course english-gaokao
 course english-grade-1
@@ -850,6 +851,10 @@ topic cause-and-effect-chains finding-the-missing-link ordering-a-chain
 topic cause-and-effect-in-history cause-effect-or-just-together finding-the-cause
 topic cause-and-effect-in-texts finding-the-cause finding-the-effect
 topic central-message-of-a-story the-lesson-it-teaches
+topic cet-4-banked-cloze cet-4-banked-cloze-kinds cet-4-banked-cloze-meanings
+topic cet-4-paragraph-matching cet-4-matching-details cet-4-matching-sums
+topic cet-4-translation cet-4-translation
+topic cet-4-writing cet-4-writing
 topic changing-a-sound-to-make-a-word change-the-first-sound write-the-new-word
 topic character-change from-beginning-to-end the-event-that-changes-them
 topic character-foils the-trait-the-foil-highlights what-the-pairing-does
@@ -3758,6 +3763,12 @@ passage can-machines-think
 passage can-vitamin-c-stop-a-cold
 passage caravans-across-the-desert
 passage cells-the-building-blocks
+passage cet-4-reading-cities-for-walking
+passage cet-4-reading-learning-by-teaching
+passage cet-4-reading-the-power-of-small-talk
+passage cet-4-reading-the-rise-of-second-hand
+passage cet-4-reading-the-value-of-boredom
+passage cet-4-reading-why-we-procrastinate
 passage children-of-many-countries
 passage children-of-the-mills
 passage choosing-a-research-question
