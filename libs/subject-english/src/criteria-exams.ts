@@ -261,4 +261,28 @@ export const EXAM_CRITERIA: readonly CriterionDraft[] = [
       "Is the text easy to understand, written in simple sentences joined with words such as and, but, because, so and then, with only small mistakes that do not stop the reader understanding it?",
     quoteWhenMet: true,
   },
+  // Cambridge B1 Preliminary Writing Part 1: an email of about 100 words that answers four notes.
+  {
+    id: "pet-email-notes",
+    version: "1",
+    question:
+      "Does the email deal with all four notes that the task lists, each with enough detail that the reader learns what the note asks for, such as a day when the note says to say when?",
+    quoteWhenMet: false,
+  },
+  // Cambridge B1 Preliminary Writing Part 2: an article or a story of about 100 words.
+  {
+    id: "pet-part2-task",
+    version: "1",
+    question:
+      "If the task is an article, does the response answer every question of the announcement for its readers; if it is a story, does it begin with the given sentence and go on from it to an ending?",
+    quoteWhenMet: false,
+  },
+  // Cambridge B1 Preliminary Writing: both parts.
+  {
+    id: "pet-organized",
+    version: "1",
+    question:
+      "Is the text organized in paragraphs or clear stages, with ideas joined by linking words such as because, however, then and in the end, and with mistakes that do not stop the reader understanding it?",
+    quoteWhenMet: true,
+  },
 ];

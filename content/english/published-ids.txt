@@ -5,6 +5,7 @@ course english-b2
 course english-c1
 course english-cambridge-first
 course english-cambridge-key
+course english-cambridge-preliminary
 course english-cet-4
 course english-cet-6
 course english-college-writing
@@ -1481,6 +1482,13 @@ topic perfect-verb-tenses past-participles which-perfect
 topic periodic-and-cumulative-sentences building-the-shape the-shape-of-a-sentence
 topic personification-and-hyperbole effect-of-the-device naming-the-device
 topic perspective-from-another-culture reading-across-cultures the-value-the-story-reflects
+topic pet-gapped-text pet-filling-one-gap pet-working-through-a-text
+topic pet-matching pet-matching-places pet-matching-things
+topic pet-open-cloze pet-grammar-words pet-linking-words
+topic pet-short-texts pet-messages pet-notices
+topic pet-vocabulary-cloze pet-close-meanings pet-fixed-phrases
+topic pet-writing-article-or-story pet-writing-article-or-story
+topic pet-writing-email pet-writing-email
 topic phrasal-verbs meaning particle pronoun
 topic phrasal-verbs-of-breaking-and-building phrasal-verbs-of-breaking-and-building-meanings phrasal-verbs-of-breaking-and-building-spelling phrasal-verbs-of-breaking-and-building-use
 topic phrasal-verbs-of-coping phrasal-verbs-of-coping-meanings phrasal-verbs-of-coping-spelling phrasal-verbs-of-coping-use
@@ -4083,6 +4091,12 @@ passage pangu-separates-the-sky-and-the-earth
 passage paper-travels-west
 passage perfect-places-and-dark-mirrors
 passage persephone-and-the-seasons
+passage pet-reading-bakery
+passage pet-reading-climbing-wall
+passage pet-reading-language-exchange
+passage pet-reading-museum-night
+passage pet-reading-night-train
+passage pet-reading-river-cleanup
 passage phones-in-class
 passage pictures-in-the-stars
 passage pip-and-the-red-ball

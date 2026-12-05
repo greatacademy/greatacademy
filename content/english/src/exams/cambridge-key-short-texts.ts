@@ -7,7 +7,7 @@ import { point } from "@ga/subject-english";
 import { examTopic, type SolvedChoice, solvedChoiceGenerator } from "./kit.ts";
 
 /** ShortText is a text, the sentence that says what it means, two that do not, and why, in English and Chinese. */
-type ShortText = readonly [text: string, right: string, wrong: readonly [string, string], en: string, zh: string];
+export type ShortText = readonly [text: string, right: string, wrong: readonly [string, string], en: string, zh: string];
 
 const notices: readonly ShortText[] = [
   [
@@ -295,8 +295,8 @@ const messages: readonly ShortText[] = [
   ],
 ];
 
-/** solved turns a short text into a choice item with its solution. */
-const solved = ([text, right, wrong, en, zh]: ShortText): SolvedChoice => ({
+/** solvedShortText turns a short text into a choice item with its solution. */
+export const solvedShortText = ([text, right, wrong, en, zh]: ShortText): SolvedChoice => ({
   shown: text,
   right,
   wrong,
@@ -315,7 +315,8 @@ const solved = ([text, right, wrong, en, zh]: ShortText): SolvedChoice => ({
   ]),
 });
 
-const question: Text = t("Read the text. Which sentence says what it means?", "阅读短文。哪个句子说的是它的意思？");
+/** shortTextQuestion asks which sentence says what a short text means. */
+export const shortTextQuestion: Text = t("Read the text. Which sentence says what it means?", "阅读短文。哪个句子说的是它的意思？");
 
 /** keyShortTexts is the Cambridge A2 Key topic of short notices and messages. */
 export const keyShortTexts: TopicDef = examTopic({
@@ -341,7 +342,7 @@ export const keyShortTexts: TopicDef = examTopic({
         "A notice is short, so every word counts. Find who it is for, what they must or can do, and when: *children under 8*, *must have an adult*, *on weekdays*. Then read each sentence and match it with the notice part by part. Words such as *must*, *only*, *not* and *please* tell you whether it is a rule, a limit or a polite request.\n\n> **Watch out.** A sentence that repeats a word of the notice is often wrong: *three weeks* in the notice and *three books* in the sentence share a word but not a meaning.",
         "通知很短，每个词都重要。先找出它是给谁的、他们必须或可以做什么、在什么时候：*children under 8*、*must have an adult*、*on weekdays*。然后逐句与通知逐部分对照。*must*、*only*、*not*、*please* 这样的词告诉你这是规定、限制还是礼貌的请求。\n\n> **注意。** 重复了通知中某个词的句子往往是错的：通知里的 *three weeks* 和句子里的 *three books* 用了同一个词，意思却不同。",
       ),
-      solvedChoiceGenerator(question, notices.map(solved)),
+      solvedChoiceGenerator(shortTextQuestion, notices.map(solvedShortText)),
     ),
     point(
       "key-messages",
@@ -350,7 +351,7 @@ export const keyShortTexts: TopicDef = examTopic({
         "A message is from one person to another, so ask why it was written: to change a plan, to ask for something, to say thanks or to give news. Look for the words that carry it: *instead*, *how about*, *don't forget*, *shall I*, *there's no need*. A question such as *Shall I book it?* means nothing has happened yet, and *don't wait for me* means the others can go ahead.\n\n> **Watch out.** Check who does what: a sentence may give the right action to the wrong person, as when the writer will do something but the sentence says the reader will.",
         "留言是一个人写给另一个人的，所以先问为什么写：改变计划、请求帮忙、表示感谢还是告诉消息。找出表达这些意思的词：*instead*、*how about*、*don't forget*、*shall I*、*there's no need*。*Shall I book it?* 这样的问句说明事情还没发生，*don't wait for me* 表示别人可以先开始。\n\n> **注意。** 核对是谁做什么：错误选项可能把正确的动作安在错误的人身上，比如写信人要做的事，句子却说成是读信人做。",
       ),
-      solvedChoiceGenerator(question, messages.map(solved)),
+      solvedChoiceGenerator(shortTextQuestion, messages.map(solvedShortText)),
     ),
   ],
 });
