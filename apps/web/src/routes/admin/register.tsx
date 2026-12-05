@@ -3,6 +3,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { type FormEvent, useState } from "react";
 
 import { field } from "../../components/AuthForm.tsx";
+import { Sheet } from "../../components/Dialog.tsx";
 import { LoadError } from "../../components/LoadError.tsx";
 import { SelectField } from "../../components/SelectField.tsx";
 import { Button, Card, ErrorNote, Spinner } from "../../components/ui.tsx";
@@ -88,63 +89,60 @@ function Register() {
           </Card>
         ))}
       </div>
-      {adding ? (
-        <Card className="p-5">
-          <form onSubmit={submit} className="space-y-3">
-            <div className="grid gap-3 sm:grid-cols-2">
-              <SelectField
-                label={t.provider}
-                name="provider"
-                required
-                placeholder={t.chooseProvider}
-                options={providers.data.providers.map((p) => ({ value: p.id, label: p.name }))}
-              />
-              <SelectField
-                label={t.country}
-                name="country"
-                required
-                placeholder={t.chooseMarket}
-                options={markets.data.markets.map((x) => ({ value: x.country, label: regionName(x.country, locale) }))}
-              />
-            </div>
-            {conditions.map((c) => (
-              <label key={c} className="flex items-center gap-2 text-sm">
-                <input name={c} type="checkbox" />
-                {t.conditions[c]}
-              </label>
-            ))}
-            <div className="space-y-1.5">
-              <SelectField
-                label={t.region}
-                name="region"
-                required
-                placeholder={t.chooseRegion}
-                options={DATA_REGIONS.map((code) => ({ value: code, label: `${regionName(code, locale)} · ${code}` }))}
-              />
-              <p className="text-xs text-muted">{t.regionHint}</p>
-            </div>
-            <label className="block space-y-1.5 text-sm font-medium">
-              <span>{t.notes}</span>
-              <textarea name="notes" rows={2} className={field} />
-            </label>
-            {save.isError && <ErrorNote message={errorText(save.error, locale, m.error)} />}
-            <div className="flex gap-2">
-              <Button type="submit" disabled={save.isPending}>
-                {t.save}
-              </Button>
-              <Button variant="ghost" onClick={() => setAdding(false)}>
-                {t.cancel}
-              </Button>
-            </div>
-          </form>
-        </Card>
-      ) : (
-        providers.data.providers.length > 0 && (
-          <Button variant="secondary" onClick={() => setAdding(true)}>
-            {t.newEntry}
-          </Button>
-        )
+      {providers.data.providers.length > 0 && (
+        <Button variant="secondary" onClick={() => setAdding(true)}>
+          {t.newEntry}
+        </Button>
       )}
+      <Sheet open={adding} onOpenChange={setAdding} title={t.newEntry}>
+        <form onSubmit={submit} className="space-y-3">
+          <div className="grid gap-3 sm:grid-cols-2">
+            <SelectField
+              label={t.provider}
+              name="provider"
+              required
+              placeholder={t.chooseProvider}
+              options={providers.data.providers.map((p) => ({ value: p.id, label: p.name }))}
+            />
+            <SelectField
+              label={t.country}
+              name="country"
+              required
+              placeholder={t.chooseMarket}
+              options={markets.data.markets.map((x) => ({ value: x.country, label: regionName(x.country, locale) }))}
+            />
+          </div>
+          {conditions.map((c) => (
+            <label key={c} className="flex items-center gap-2 text-sm">
+              <input name={c} type="checkbox" />
+              {t.conditions[c]}
+            </label>
+          ))}
+          <div className="space-y-1.5">
+            <SelectField
+              label={t.region}
+              name="region"
+              required
+              placeholder={t.chooseRegion}
+              options={DATA_REGIONS.map((code) => ({ value: code, label: `${regionName(code, locale)} · ${code}` }))}
+            />
+            <p className="text-xs text-muted">{t.regionHint}</p>
+          </div>
+          <label className="block space-y-1.5 text-sm font-medium">
+            <span>{t.notes}</span>
+            <textarea name="notes" rows={2} className={field} />
+          </label>
+          {save.isError && <ErrorNote message={errorText(save.error, locale, m.error)} />}
+          <div className="flex flex-col-reverse gap-2 sm:flex-row sm:justify-end">
+            <Button variant="ghost" onClick={() => setAdding(false)}>
+              {t.cancel}
+            </Button>
+            <Button type="submit" disabled={save.isPending}>
+              {t.save}
+            </Button>
+          </div>
+        </form>
+      </Sheet>
     </div>
   );
 }

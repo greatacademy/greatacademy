@@ -79,6 +79,10 @@ const en = {
   export: "Download a copy",
   deleteText: "Delete what I typed",
   deleteTextBody: "Empties the text of past answers. Whether each was right stays, because your course depends on it.",
+  deleteTextTitle: "Delete what you typed?",
+  deleteTextConfirmBody:
+    "Empties the text of all your past answers, and it can't be undone. Whether each was right stays, because your course depends on it.",
+  deleteConfirm: "Delete",
   deleted: (n: number) => `Emptied ${n} answers.`,
   childNote: "Your guardian can see your progress and can change these. If you turn something off or delete something, they're told.",
   childDelete: "Only your guardian can delete this account.",
@@ -115,6 +119,10 @@ const en = {
   deleteChildBody: "Deletes the account and everything under it, at once, and it can't be undone. Type their name to confirm.",
   confirmName: "Name",
   guardianDeleteText: "Delete typed answers",
+  guardianDeleteTextTitle: "Delete what this child typed?",
+  guardianDeleteTextBody:
+    "Empties the text of all their past answers, and it can't be undone. Whether each was right stays, because their course depends on it.",
+  deleteChildTitle: (name: string) => `Delete ${name}'s account?`,
 };
 
 const zh: typeof en = {
@@ -185,6 +193,9 @@ const zh: typeof en = {
   export: "下载副本",
   deleteText: "删除我输入的内容",
   deleteTextBody: "清空过往答案的文本。每题是否正确会保留，因为你的课程依赖它。",
+  deleteTextTitle: "删除你输入的内容？",
+  deleteTextConfirmBody: "清空你所有过往答案的文本，且无法撤销。每题是否正确会保留，因为你的课程依赖它。",
+  deleteConfirm: "删除",
   deleted: (n) => `已清空 ${n} 条答案。`,
   childNote: "你的监护人可以看到你的进度，也可以修改这些设置。如果你关闭或删除了什么，他们会收到通知。",
   childDelete: "只有你的监护人可以删除这个账号。",
@@ -219,6 +230,9 @@ const zh: typeof en = {
   deleteChildBody: "立即删除该账号及其所有数据，且无法撤销。请输入其名字以确认。",
   confirmName: "名字",
   guardianDeleteText: "删除输入的答案",
+  guardianDeleteTextTitle: "删除孩子输入的内容？",
+  guardianDeleteTextBody: "清空孩子所有过往答案的文本，且无法撤销。每题是否正确会保留，因为孩子的课程依赖它。",
+  deleteChildTitle: (name) => `删除${name}的账号？`,
 };
 
 /** PrivacyText is the wording of the age, consent and guardian pages. */

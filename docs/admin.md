@@ -41,7 +41,7 @@ A platform administrator is a row in `platform_admin`. It is separate from guard
 | `/admin/sessions` | Command-line sessions | The admin command line's sessions: who, when signed in, last used and when each ends; any can be signed out (§8) |
 | `/admin/log` | Change log | Every change, newest first, filterable by kind |
 
-The console follows the product's design tokens and locales, and works at phone width: a form waiting on a guardian should not need a desk.
+The console follows the product's design tokens and locales, and works at phone width: a form waiting on a guardian should not need a desk. Adding or editing a provider, a route or a vendor register entry, opening a report and opening a guardian's form happen in a sheet beside the list; a price and opening a market to minors take a dialog; removing a provider, route or price and closing a market ask first.
 
 ## 4. Markets
 

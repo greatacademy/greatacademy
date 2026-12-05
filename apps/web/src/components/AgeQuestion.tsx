@@ -71,7 +71,7 @@ export function MonthField() {
             <Chevron />
           </Popover.Trigger>
           <Popover.Portal>
-            <Popover.Positioner side="bottom" align="start" sideOffset={4} className="z-30">
+            <Popover.Positioner side="bottom" align="start" sideOffset={4} className="z-50">
               <Popover.Popup className="w-[var(--anchor-width)] min-w-64 space-y-3 rounded-xl border border-line bg-surface p-3 text-sm shadow-lg outline-none">
                 <div className="flex items-center gap-3">
                   {year !== null && (

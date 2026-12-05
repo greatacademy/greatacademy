@@ -1,11 +1,12 @@
 import { type ButtonHTMLAttributes, type CSSProperties, type ReactNode, useEffect, useState, useSyncExternalStore } from "react";
 
-type Variant = "primary" | "secondary" | "ghost";
+type Variant = "primary" | "secondary" | "ghost" | "danger";
 
 const variants: Record<Variant, string> = {
   primary: "bg-accent-fill text-on-accent-fill shadow-sm hover:brightness-110 disabled:opacity-50",
   secondary: "border border-line bg-surface text-ink hover:bg-page disabled:opacity-50",
   ghost: "text-muted hover:bg-accent-soft hover:text-ink disabled:opacity-50",
+  danger: "border border-bad/40 bg-surface text-bad hover:bg-bad-soft disabled:opacity-50",
 };
 
 /** menuPopup styles the panel of a dropdown menu. */

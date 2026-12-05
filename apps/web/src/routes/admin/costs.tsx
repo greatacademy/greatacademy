@@ -4,6 +4,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { type FormEvent, useState } from "react";
 
 import { field } from "../../components/AuthForm.tsx";
+import { ConfirmDialog, Dialog } from "../../components/Dialog.tsx";
 import { LoadError } from "../../components/LoadError.tsx";
 import { SelectField } from "../../components/SelectField.tsx";
 import { Button, Card, ErrorNote, Spinner } from "../../components/ui.tsx";
@@ -152,12 +153,12 @@ function PriceForm({ providers, price, onDone }: { providers: readonly Provider[
       </div>
       {filled && <p className="text-xs text-muted">{t.priceFilled}</p>}
       {save.isError && <ErrorNote message={errorText(save.error, locale, m.error)} />}
-      <div className="flex gap-2">
-        <Button type="submit" disabled={save.isPending}>
-          {t.save}
-        </Button>
+      <div className="flex flex-col-reverse gap-2 sm:flex-row sm:justify-end">
         <Button variant="ghost" onClick={onDone}>
           {t.cancel}
+        </Button>
+        <Button type="submit" disabled={save.isPending}>
+          {t.save}
         </Button>
       </div>
     </form>
@@ -165,33 +166,48 @@ function PriceForm({ providers, price, onDone }: { providers: readonly Provider[
 }
 
 function PriceCard({ price, providers }: { price: Price; providers: readonly Provider[] }) {
+  const { m, locale } = useI18n();
   const t = useAdminText();
   const qc = useQueryClient();
   const [editing, setEditing] = useState(false);
+  const [removing, setRemoving] = useState(false);
   const remove = useMutation({
     mutationFn: () => admin.deletePrice({ providerId: price.providerId, model: price.model }),
     onSuccess: () => qc.invalidateQueries({ queryKey: ["admin"] }),
   });
-  if (editing)
-    return (
-      <Card className="p-5">
-        <PriceForm price={price} providers={providers} onDone={() => setEditing(false)} />
-      </Card>
-    );
+  const name = `${providers.find((p) => p.id === price.providerId)?.name ?? price.providerId} · ${price.model}`;
   return (
     <Card className="space-y-2 p-5">
-      <h3 className="min-w-0 truncate font-semibold">
-        {providers.find((p) => p.id === price.providerId)?.name} · {price.model}
-      </h3>
+      <h3 className="min-w-0 truncate font-semibold">{name}</h3>
       <p className="text-sm text-muted">{t.pricePer(`$${price.inputPerMillion}`, `$${price.outputPerMillion}`)}</p>
       <div className="flex gap-2">
         <Button variant="secondary" onClick={() => setEditing(true)}>
           {t.edit}
         </Button>
-        <Button variant="ghost" onClick={() => remove.mutate()} disabled={remove.isPending}>
+        <Button
+          variant="ghost"
+          onClick={() => {
+            remove.reset();
+            setRemoving(true);
+          }}
+        >
           {t.remove}
         </Button>
       </div>
+      <Dialog open={editing} onOpenChange={setEditing} title={t.editPrice(name)}>
+        <PriceForm price={price} providers={providers} onDone={() => setEditing(false)} />
+      </Dialog>
+      <ConfirmDialog
+        open={removing}
+        onOpenChange={setRemoving}
+        title={t.removePriceTitle(name)}
+        body={t.removeUndone}
+        confirm={t.remove}
+        danger
+        busy={remove.isPending}
+        error={remove.error ? errorText(remove.error, locale, m.error) : undefined}
+        onConfirm={() => remove.mutate(undefined, { onSuccess: () => setRemoving(false) })}
+      />
     </Card>
   );
 }
@@ -259,17 +275,15 @@ function Costs() {
           {priceList.data.prices.map((p) => (
             <PriceCard key={`${p.providerId}/${p.model}`} price={p} providers={list} />
           ))}
-          {adding && (
-            <Card className="p-5">
-              <PriceForm providers={list} onDone={() => setAdding(false)} />
-            </Card>
-          )}
         </div>
-        {!adding && list.length > 0 && (
+        {list.length > 0 && (
           <Button variant="secondary" onClick={() => setAdding(true)}>
             {t.newPrice}
           </Button>
         )}
+        <Dialog open={adding} onOpenChange={setAdding} title={t.newPrice}>
+          <PriceForm providers={list} onDone={() => setAdding(false)} />
+        </Dialog>
       </section>
       <section className="space-y-3">
         <h2 className="text-lg font-semibold">{t.topLearners}</h2>

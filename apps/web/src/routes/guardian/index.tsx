@@ -5,6 +5,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { type FormEvent, useState } from "react";
 
 import { field } from "../../components/AuthForm.tsx";
+import { Dialog } from "../../components/Dialog.tsx";
 import { GuardianTools } from "../../components/GuardianTools.tsx";
 import { ActiveLine, signText } from "../../components/LearnerStatus.tsx";
 import { LoadError } from "../../components/LoadError.tsx";
@@ -83,6 +84,7 @@ function Guardian() {
   const session = useRequireSession();
   const qc = useQueryClient();
   const [code, setCode] = useState("");
+  const [entering, setEntering] = useState(false);
   const learners = useQuery({
     queryKey: ["guarded"],
     queryFn: () => account.listGuardedLearners({ timeZone: timeZone() }),
@@ -93,6 +95,7 @@ function Guardian() {
     mutationFn: () => account.acceptGuardianInvite({ code }),
     onSuccess: () => {
       setCode("");
+      setEntering(false);
       return qc.invalidateQueries({ queryKey: ["guarded"] });
     },
   });
@@ -105,32 +108,71 @@ function Guardian() {
     accept.mutate();
   }
 
+  const has = learners.data.learners.length > 0;
+  const codeField = (
+    <>
+      <label className="block space-y-1.5 text-sm font-medium">
+        <span>{m.enterCode}</span>
+        <input value={code} onChange={(e) => setCode(e.target.value)} required autoComplete="off" className={field} />
+      </label>
+      {accept.isError && <ErrorNote message={m.codeInvalid} />}
+    </>
+  );
+
   return (
     <div className="space-y-6">
-      <div className="space-y-1">
-        <h1 className="text-2xl font-semibold tracking-tight">{m.guardedTitle}</h1>
-        {learners.data.learners.length === 0 && <p className="text-muted">{m.guardedNone}</p>}
+      <div className="flex flex-wrap items-end justify-between gap-3">
+        <div className="space-y-1">
+          <h1 className="text-2xl font-semibold tracking-tight">{m.guardedTitle}</h1>
+          {!has && <p className="text-muted">{m.guardedNone}</p>}
+        </div>
+        {has && (
+          <div className="flex flex-wrap gap-2">
+            <GuardianTools mode="button" />
+            <Button
+              variant="secondary"
+              onClick={() => {
+                setCode("");
+                accept.reset();
+                setEntering(true);
+              }}
+            >
+              {m.enterInvite}
+            </Button>
+          </div>
+        )}
       </div>
       <div className="grid items-start gap-4 md:grid-cols-2">
         {learners.data.learners.map((l) => (
           <LearnerCard key={l.learnerId} learner={l} />
         ))}
-        <GuardianTools />
-        <Card className="p-5">
-          <form onSubmit={submit} className="space-y-3">
-            <h2 className="font-semibold">{m.addLearner}</h2>
-            <p className="text-sm text-muted">{m.guardedBody}</p>
-            <label className="block space-y-1.5 text-sm font-medium">
-              <span>{m.enterCode}</span>
-              <input value={code} onChange={(e) => setCode(e.target.value)} required autoComplete="off" className={field} />
-            </label>
-            {accept.isError && <ErrorNote message={m.codeInvalid} />}
+        <GuardianTools mode={has ? "gate" : "card"} />
+        {!has && (
+          <Card className="p-5">
+            <form onSubmit={submit} className="space-y-3">
+              <h2 className="font-semibold">{m.addLearner}</h2>
+              <p className="text-sm text-muted">{m.guardedBody}</p>
+              {codeField}
+              <Button type="submit" disabled={accept.isPending}>
+                {m.accept}
+              </Button>
+            </form>
+          </Card>
+        )}
+      </div>
+      <Dialog open={entering} onOpenChange={setEntering} title={m.addLearner} description={m.guardedBody} width="sm">
+        <form onSubmit={submit} className="space-y-4">
+          {codeField}
+          <div className="flex flex-col-reverse gap-2 sm:flex-row sm:justify-end">
+            <Button variant="ghost" onClick={() => setEntering(false)}>
+              {m.cancel}
+            </Button>
             <Button type="submit" disabled={accept.isPending}>
               {m.accept}
             </Button>
-          </form>
-        </Card>
-      </div>
+          </div>
+        </form>
+      </Dialog>
     </div>
   );
 }

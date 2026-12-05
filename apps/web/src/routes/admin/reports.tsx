@@ -4,6 +4,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 
 import { field } from "../../components/AuthForm.tsx";
+import { Sheet } from "../../components/Dialog.tsx";
 import { LoadError } from "../../components/LoadError.tsx";
 import { Button, Card, ErrorNote, Spinner } from "../../components/ui.tsx";
 import { useAdminText } from "../../lib/admin-text.ts";
@@ -98,6 +99,7 @@ function ReportRow({ report: r }: { report: ContentReport }) {
   const resolve = useMutation({
     mutationFn: () => admin.resolveReports({ ids: [r.id], status, note, commit }),
     onSuccess: () => {
+      setOpen(false);
       void qc.invalidateQueries({ queryKey: ["admin", "reports"] });
       void qc.invalidateQueries({ queryKey: ["admin", "report-counts"] });
     },
@@ -110,8 +112,16 @@ function ReportRow({ report: r }: { report: ContentReport }) {
     }
   };
   return (
-    <div className="space-y-3 px-5 py-3 text-sm">
-      <button type="button" className="block w-full space-y-0.5 text-left" onClick={() => setOpen((o) => !o)} aria-expanded={open}>
+    <div className="text-sm">
+      <button
+        type="button"
+        className="block w-full space-y-0.5 px-5 py-3 text-left transition hover:bg-page focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-accent"
+        onClick={() => {
+          resolve.reset();
+          setOpen(true);
+        }}
+        aria-haspopup="dialog"
+      >
         <div className="flex flex-wrap justify-between gap-x-4">
           <span className="font-medium">
             {t.reportKinds[r.kind] ?? r.kind} · {t.reportStatuses[r.status] ?? r.status}
@@ -124,8 +134,18 @@ function ReportRow({ report: r }: { report: ContentReport }) {
           {[t.sameStep(r.reports), r.learner ? "" : t.learnerGone, r.version && `v ${r.version}`].filter(Boolean).join(" · ")}
         </div>
       </button>
-      {open && (
-        <div className="space-y-3">
+      <Sheet
+        open={open}
+        onOpenChange={setOpen}
+        title={`${t.reportKinds[r.kind] ?? r.kind} · ${t.reportStatuses[r.status] ?? r.status}`}
+        description={new Date(Number(r.createdAt)).toLocaleString(locale)}
+        width="wide"
+      >
+        <div className="space-y-4 text-sm">
+          <div className="space-y-1">
+            <div className="font-mono text-xs break-all text-muted">{r.target}</div>
+            {r.comment && <p className="whitespace-pre-wrap">{r.comment}</p>}
+          </div>
           {detail.isPending ? (
             <Spinner label={m.loading} />
           ) : detail.isError ? (
@@ -170,7 +190,7 @@ function ReportRow({ report: r }: { report: ContentReport }) {
           </div>
           {resolve.isError && <ErrorNote message={m.error} />}
         </div>
-      )}
+      </Sheet>
     </div>
   );
 }

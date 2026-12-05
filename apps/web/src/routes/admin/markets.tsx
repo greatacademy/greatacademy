@@ -4,6 +4,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { type FormEvent, useState } from "react";
 
 import { field } from "../../components/AuthForm.tsx";
+import { ConfirmDialog, Dialog } from "../../components/Dialog.tsx";
 import { LoadError } from "../../components/LoadError.tsx";
 import { Button, Card, ErrorNote, Spinner } from "../../components/ui.tsx";
 import { useAdminText } from "../../lib/admin-text.ts";
@@ -19,14 +20,18 @@ function MarketCard({ market }: { market: Market }) {
   const p = usePrivacyText();
   const qc = useQueryClient();
   const [confirming, setConfirming] = useState(false);
+  const [opening, setOpening] = useState(false);
   const set = useMutation({
     mutationFn: (req: { open: boolean; signedOffBy: string; signedOffOn: string; languageGapAccepted: boolean }) =>
       admin.setMarketOpen({ country: market.country, ...req }),
     onSuccess: () => {
       setConfirming(false);
+      setOpening(false);
       return qc.invalidateQueries({ queryKey: ["admin", "markets"] });
     },
   });
+
+  const name = regionName(market.country, locale);
 
   function open(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -42,7 +47,7 @@ function MarketCard({ market }: { market: Market }) {
   return (
     <Card className="space-y-3 p-5">
       <div className="flex items-baseline justify-between gap-3">
-        <h2 className="font-semibold">{regionName(market.country, locale)}</h2>
+        <h2 className="font-semibold">{name}</h2>
         <span className={`text-sm ${market.minorsOpen ? "text-good" : "text-muted"}`}>
           {market.minorsOpen ? t.openToMinors : t.closedToMinors}
         </span>
@@ -77,37 +82,47 @@ function MarketCard({ market }: { market: Market }) {
           <p className="text-sm text-muted">
             {market.signedOffBy} · {market.signedOffOn}
           </p>
-          {confirming ? (
-            <div className="space-y-2">
-              <p className="text-sm">{t.closeConfirm}</p>
-              <div className="flex gap-2">
-                <Button
-                  variant="secondary"
-                  disabled={set.isPending}
-                  onClick={() =>
-                    set.mutate({
-                      open: false,
-                      signedOffBy: market.signedOffBy,
-                      signedOffOn: market.signedOffOn,
-                      languageGapAccepted: market.languageGapAccepted,
-                    })
-                  }
-                >
-                  {t.confirmClose}
-                </Button>
-                <Button variant="ghost" onClick={() => setConfirming(false)}>
-                  {t.cancel}
-                </Button>
-              </div>
-            </div>
-          ) : (
-            <Button variant="secondary" onClick={() => setConfirming(true)}>
-              {t.closeMarket}
-            </Button>
-          )}
+          <Button
+            variant="danger"
+            onClick={() => {
+              set.reset();
+              setConfirming(true);
+            }}
+          >
+            {t.closeMarket}
+          </Button>
         </>
       ) : (
-        <form onSubmit={open} className="space-y-3 border-t border-line pt-3">
+        <Button
+          variant="secondary"
+          onClick={() => {
+            set.reset();
+            setOpening(true);
+          }}
+        >
+          {t.openMarket}
+        </Button>
+      )}
+      <ConfirmDialog
+        open={confirming}
+        onOpenChange={setConfirming}
+        title={t.closeTitle(name)}
+        body={t.closeBody}
+        confirm={t.confirmClose}
+        danger
+        busy={set.isPending}
+        error={set.error ? errorText(set.error, locale, m.error) : undefined}
+        onConfirm={() =>
+          set.mutate({
+            open: false,
+            signedOffBy: market.signedOffBy,
+            signedOffOn: market.signedOffOn,
+            languageGapAccepted: market.languageGapAccepted,
+          })
+        }
+      />
+      <Dialog open={opening} onOpenChange={setOpening} title={t.openTitle(name)}>
+        <form onSubmit={open} className="space-y-4">
           <label className="block space-y-1.5 text-sm font-medium">
             <span>{t.signedOffBy}</span>
             <input name="by" required defaultValue={market.signedOffBy} className={field} />
@@ -122,12 +137,17 @@ function MarketCard({ market }: { market: Market }) {
               {t.gapAccepted}
             </label>
           )}
-          <Button type="submit" disabled={set.isPending}>
-            {t.openMarket}
-          </Button>
+          {set.isError && <ErrorNote message={errorText(set.error, locale, m.error)} />}
+          <div className="flex flex-col-reverse gap-2 sm:flex-row sm:justify-end">
+            <Button variant="ghost" onClick={() => setOpening(false)}>
+              {t.cancel}
+            </Button>
+            <Button type="submit" disabled={set.isPending}>
+              {t.openMarket}
+            </Button>
+          </div>
         </form>
-      )}
-      {set.isError && <ErrorNote message={errorText(set.error, locale, m.error)} />}
+      </Dialog>
     </Card>
   );
 }

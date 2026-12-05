@@ -2,12 +2,14 @@ import { Account, Interval, type Subscription } from "@ga/proto/billing/v1/billi
 import { Band } from "@ga/proto/privacy/v1/privacy_pb";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { Link } from "@tanstack/react-router";
+import { useState } from "react";
 
 import { useAccess } from "../lib/access.ts";
 import { useBillingText } from "../lib/billing-text.ts";
 import { useI18n } from "../lib/i18n.tsx";
 import { errorText } from "../lib/privacy-text.ts";
 import { billing } from "../lib/rpc.ts";
+import { ConfirmDialog } from "./Dialog.tsx";
 import { Button, buttonClass, Card, ErrorNote } from "./ui.tsx";
 
 function Row({ s, title, upgrade }: { s: Subscription; title: string; upgrade: boolean }) {
@@ -16,7 +18,14 @@ function Row({ s, title, upgrade }: { s: Subscription; title: string; upgrade: b
   const qc = useQueryClient();
   const refresh = () =>
     Promise.all([qc.invalidateQueries({ queryKey: ["subscriptions"] }), qc.invalidateQueries({ queryKey: ["access"] })]);
-  const cancel = useMutation({ mutationFn: (resume: boolean) => billing.cancelSubscription({ id: s.id, resume }), onSuccess: refresh });
+  const [asking, setAsking] = useState(false);
+  const cancel = useMutation({
+    mutationFn: (resume: boolean) => billing.cancelSubscription({ id: s.id, resume }),
+    onSuccess: async () => {
+      setAsking(false);
+      await refresh();
+    },
+  });
   const date = (ms: bigint) => new Date(Number(ms)).toLocaleDateString(locale, { year: "numeric", month: "long", day: "numeric" });
   const now = BigInt(Date.now());
   const running = s.paidUntil > now && !s.refunded;
@@ -52,7 +61,7 @@ function Row({ s, title, upgrade }: { s: Subscription; title: string; upgrade: b
       {s.payer && running && (
         <div className="flex flex-wrap items-center gap-2">
           {card && (
-            <Button variant="secondary" disabled={cancel.isPending} onClick={() => cancel.mutate(s.cancelled)}>
+            <Button variant="secondary" disabled={cancel.isPending} onClick={() => (s.cancelled ? cancel.mutate(true) : setAsking(true))}>
               {s.cancelled ? t.resume : t.cancel}
             </Button>
           )}
@@ -67,7 +76,19 @@ function Row({ s, title, upgrade }: { s: Subscription; title: string; upgrade: b
           )}
         </div>
       )}
-      {failure && <ErrorNote message={errorText(failure, locale, m.error)} />}
+      {failure && !asking && <ErrorNote message={errorText(failure, locale, m.error)} />}
+      <ConfirmDialog
+        open={asking}
+        onOpenChange={setAsking}
+        title={t.cancelTitle}
+        body={t.cancelBody(date(s.paidUntil))}
+        confirm={t.cancel}
+        dismiss={t.keepRenewal}
+        danger
+        busy={cancel.isPending}
+        error={failure ? errorText(failure, locale, m.error) : undefined}
+        onConfirm={() => cancel.mutate(false)}
+      />
     </div>
   );
 }

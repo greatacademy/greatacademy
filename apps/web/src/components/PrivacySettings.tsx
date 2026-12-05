@@ -8,6 +8,7 @@ import { useI18n } from "../lib/i18n.tsx";
 import { errorText, regionName, usePrivacyText } from "../lib/privacy-text.ts";
 import { privacy } from "../lib/rpc.ts";
 import { CountrySelect } from "./AgeQuestion.tsx";
+import { ConfirmDialog } from "./Dialog.tsx";
 import { ScopeRow } from "./ScopeRow.tsx";
 import { Button, Card, ErrorNote } from "./ui.tsx";
 
@@ -46,11 +47,12 @@ export function PrivacySettings() {
     mutationFn: () => privacy.exportData({}),
     onSuccess: (r) => downloadJson(r.json, "great-academy-data.json"),
   });
-  const clear = useMutation({ mutationFn: () => privacy.deleteResponses({}) });
+  const [clearing, setClearing] = useState(false);
+  const clear = useMutation({ mutationFn: () => privacy.deleteResponses({}), onSuccess: () => setClearing(false) });
 
   if (!access || access.status === AccessStatus.NEEDS_AGE) return null;
   const bandName = access.band === Band.CHILD ? t.bandChild : access.band === Band.TEEN ? t.bandTeen : t.bandAdult;
-  const failure = [move, confirm, grant, assent, withdraw, exportData, clear].find((x) => x.isError)?.error;
+  const failure = [move, confirm, grant, assent, withdraw, exportData].find((x) => x.isError)?.error;
   // Adults need no consent; basic is always on for teens.
   const scopes =
     access.band === Band.ADULT
@@ -123,10 +125,21 @@ export function PrivacySettings() {
           <Button variant="secondary" onClick={() => exportData.mutate()} disabled={exportData.isPending}>
             {t.export}
           </Button>
-          <Button variant="secondary" onClick={() => clear.mutate()} disabled={clear.isPending}>
+          <Button variant="danger" onClick={() => setClearing(true)}>
             {t.deleteText}
           </Button>
         </div>
+        <ConfirmDialog
+          open={clearing}
+          onOpenChange={setClearing}
+          title={t.deleteTextTitle}
+          body={t.deleteTextConfirmBody}
+          confirm={t.deleteConfirm}
+          danger
+          busy={clear.isPending}
+          error={clear.error ? errorText(clear.error, locale, m.error) : undefined}
+          onConfirm={() => clear.mutate()}
+        />
         <p className="text-xs text-muted">{t.deleteTextBody}</p>
         {clear.data && (
           <p role="status" className="text-sm text-good">

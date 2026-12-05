@@ -10,6 +10,7 @@ import { errorText, usePrivacyText } from "../lib/privacy-text.ts";
 import { billing, privacy } from "../lib/rpc.ts";
 import { type AgeAnswer, CountrySelect, MonthField } from "./AgeQuestion.tsx";
 import { field, NewPassword } from "./AuthForm.tsx";
+import { Dialog } from "./Dialog.tsx";
 import { Button, buttonClass, Card, ErrorNote } from "./ui.tsx";
 
 /** BuyForChild offers a guardian a plan for the next child they add, which a child can do without; a card payment verifies them too. */
@@ -31,8 +32,13 @@ function BuyForChild({ alternative }: { alternative?: boolean }) {
  * account. With billing on, a plan bought ahead goes to the next child added,
  * who otherwise starts on the free part, and a card payment verifies the
  * guardian (docs/billing.md §2, §7).
+ *
+ * As a "card" it shows whichever step is due in place, for a guardian with no
+ * learner yet. Once there are learners the page shows it twice: as a "gate",
+ * the verification card alone until it is approved, and as a "button" that
+ * opens the form of a new child in a dialog once it is.
  */
-export function GuardianTools() {
+export function GuardianTools({ mode = "card" }: { mode?: "card" | "gate" | "button" }) {
   const { m, locale } = useI18n();
   const t = usePrivacyText();
   const qc = useQueryClient();
@@ -52,10 +58,12 @@ export function GuardianTools() {
     onSuccess: () => qc.invalidateQueries({ queryKey: ["verification"] }),
   });
   const [added, setAdded] = useState(false);
+  const [adding, setAdding] = useState(false);
   const add = useMutation({
     mutationFn: (a: AgeAnswer & { name: string; username: string; password: string }) => privacy.addChild(a),
     onSuccess: async () => {
       setAdded(true);
+      setAdding(false);
       await Promise.all([qc.invalidateQueries({ queryKey: ["guarded"] }), qc.invalidateQueries({ queryKey: ["subscriptions"] })]);
     },
   });
@@ -88,6 +96,7 @@ export function GuardianTools() {
     );
   }
 
+  if (status !== "approved" && mode === "button") return null;
   if (status !== "approved")
     return (
       <Card className="space-y-3 p-5">
@@ -117,27 +126,61 @@ export function GuardianTools() {
       </Card>
     );
 
+  if (mode === "gate") return null;
+  const fields = (
+    <>
+      {billingOn && !waiting && <BuyForChild />}
+      <label className="block space-y-1.5 text-sm font-medium">
+        <span>{t.childName}</span>
+        <input name="name" required maxLength={100} autoComplete="off" className={field} />
+        <span className="block text-xs font-normal text-muted">{t.childNameHint}</span>
+      </label>
+      <label className="block space-y-1.5 text-sm font-medium">
+        <span>{t.childUsername}</span>
+        <input name="username" required minLength={3} maxLength={20} autoComplete="off" className={field} />
+        <span className="block text-xs font-normal text-muted">{t.childUsernameHint}</span>
+      </label>
+      <NewPassword label={t.childPassword} />
+      <CountrySelect label={t.country} name="country" />
+      <MonthField />
+      {add.isError && <ErrorNote message={errorText(add.error, locale, m.error)} />}
+    </>
+  );
+
+  if (mode === "button")
+    return (
+      <>
+        <Button
+          onClick={() => {
+            add.reset();
+            setAdding(true);
+          }}
+        >
+          {t.addChild}
+        </Button>
+        <Dialog open={adding} onOpenChange={setAdding} title={t.addChildTitle} description={t.addChildBody}>
+          <form onSubmit={submitChild} className="space-y-4">
+            {fields}
+            <div className="flex flex-col-reverse gap-2 sm:flex-row sm:justify-end">
+              <Button variant="ghost" onClick={() => setAdding(false)}>
+                {m.cancel}
+              </Button>
+              <Button type="submit" disabled={add.isPending}>
+                {t.addChild}
+              </Button>
+            </div>
+          </form>
+        </Dialog>
+      </>
+    );
+
   return (
     <Card className="p-5">
       <form onSubmit={submitChild} className="space-y-3">
         <h2 className="font-semibold">{t.addChildTitle}</h2>
         <p className="text-sm text-good">{t.verifyApproved}</p>
         <p className="text-sm text-muted">{t.addChildBody}</p>
-        {billingOn && !waiting && <BuyForChild />}
-        <label className="block space-y-1.5 text-sm font-medium">
-          <span>{t.childName}</span>
-          <input name="name" required maxLength={100} autoComplete="off" className={field} />
-          <span className="block text-xs font-normal text-muted">{t.childNameHint}</span>
-        </label>
-        <label className="block space-y-1.5 text-sm font-medium">
-          <span>{t.childUsername}</span>
-          <input name="username" required minLength={3} maxLength={20} autoComplete="off" className={field} />
-          <span className="block text-xs font-normal text-muted">{t.childUsernameHint}</span>
-        </label>
-        <NewPassword label={t.childPassword} />
-        <CountrySelect label={t.country} name="country" />
-        <MonthField />
-        {add.isError && <ErrorNote message={errorText(add.error, locale, m.error)} />}
+        {fields}
         {added && (
           <p role="status" className="text-sm text-good">
             {t.childAdded}

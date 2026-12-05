@@ -6,6 +6,7 @@ import { useI18n } from "../lib/i18n.tsx";
 import { errorText, usePrivacyText } from "../lib/privacy-text.ts";
 import { privacy } from "../lib/rpc.ts";
 import { field, NewPassword } from "./AuthForm.tsx";
+import { ConfirmDialog } from "./Dialog.tsx";
 import { downloadJson } from "./PrivacySettings.tsx";
 import { ScopeRow } from "./ScopeRow.tsx";
 import { Button, Card, ErrorNote } from "./ui.tsx";
@@ -19,6 +20,8 @@ export function LearnerPrivacy({ learnerId, name }: { learnerId: string; name: s
   const consents = useQuery({ queryKey: ["consents", learnerId], queryFn: () => privacy.listConsents({ learnerId }), staleTime: 0 });
   const refresh = () => qc.invalidateQueries({ queryKey: ["consents", learnerId] });
   const [confirmName, setConfirmName] = useState("");
+  const [clearing, setClearing] = useState(false);
+  const [removing, setRemoving] = useState(false);
   const [note, setNote] = useState<string>();
 
   const grant = useMutation({ mutationFn: (scope: string) => privacy.grantConsent({ learnerId, scope }), onSuccess: refresh });
@@ -34,7 +37,13 @@ export function LearnerPrivacy({ learnerId, name }: { learnerId: string; name: s
     mutationFn: () => privacy.exportData({ learnerId }),
     onSuccess: (r) => downloadJson(r.json, "great-academy-data.json"),
   });
-  const clear = useMutation({ mutationFn: () => privacy.deleteResponses({ learnerId }), onSuccess: (r) => setNote(t.deleted(r.deleted)) });
+  const clear = useMutation({
+    mutationFn: () => privacy.deleteResponses({ learnerId }),
+    onSuccess: (r) => {
+      setClearing(false);
+      setNote(t.deleted(r.deleted));
+    },
+  });
   const password = useMutation({
     mutationFn: (value: string) => privacy.resetChildPassword({ learnerId, password: value }),
     onSuccess: () => setNote(t.saved),
@@ -50,7 +59,7 @@ export function LearnerPrivacy({ learnerId, name }: { learnerId: string; name: s
   if (!consents.data) return null;
   const { scopes, managed, dailyMinutes } = consents.data;
   const shown = scopes.filter((s) => s.scope !== "research");
-  const failure = [grant, withdraw, limit, exportData, clear, password, remove].find((x) => x.isError)?.error;
+  const failure = [grant, withdraw, limit, exportData, password].find((x) => x.isError)?.error;
   const canGrantNothing = !shown.some((s) => s.canGrant || s.inForce);
 
   function saveLimit(e: FormEvent<HTMLFormElement>) {
@@ -102,10 +111,21 @@ export function LearnerPrivacy({ learnerId, name }: { learnerId: string; name: s
         <Button variant="secondary" onClick={() => exportData.mutate()} disabled={exportData.isPending}>
           {t.export}
         </Button>
-        <Button variant="secondary" onClick={() => clear.mutate()} disabled={clear.isPending}>
+        <Button variant="danger" onClick={() => setClearing(true)}>
           {t.guardianDeleteText}
         </Button>
       </div>
+      <ConfirmDialog
+        open={clearing}
+        onOpenChange={setClearing}
+        title={t.guardianDeleteTextTitle}
+        body={t.guardianDeleteTextBody}
+        confirm={t.deleteConfirm}
+        danger
+        busy={clear.isPending}
+        error={clear.error ? errorText(clear.error, locale, m.error) : undefined}
+        onConfirm={() => clear.mutate()}
+      />
       {managed && (
         <>
           <form onSubmit={savePassword} className="space-y-2 border-t border-line pt-4">
@@ -114,25 +134,40 @@ export function LearnerPrivacy({ learnerId, name }: { learnerId: string; name: s
               {m.save}
             </Button>
           </form>
-          <div className="space-y-2 border-t border-line pt-4">
-            <h3 className="text-sm font-medium text-bad">{t.deleteChild}</h3>
-            <p className="text-xs text-muted">{t.deleteChildBody}</p>
-            <input
-              aria-label={t.confirmName}
-              value={confirmName}
-              onChange={(e) => setConfirmName(e.target.value)}
-              autoComplete="off"
-              className={field}
-            />
-            <button
-              type="button"
-              disabled={confirmName !== name || remove.isPending}
-              onClick={() => remove.mutate()}
-              className="rounded-lg border border-bad/40 px-4 py-2 text-sm font-medium text-bad hover:bg-bad-soft disabled:opacity-50"
+          <div className="border-t border-line pt-4">
+            <Button
+              variant="danger"
+              onClick={() => {
+                setConfirmName("");
+                setRemoving(true);
+              }}
             >
               {t.deleteChild}
-            </button>
+            </Button>
           </div>
+          <ConfirmDialog
+            open={removing}
+            onOpenChange={setRemoving}
+            title={t.deleteChildTitle(name)}
+            body={t.deleteChildBody}
+            confirm={t.deleteChild}
+            danger
+            busy={remove.isPending}
+            disabled={confirmName.trim() !== name}
+            error={remove.error ? errorText(remove.error, locale, m.error) : undefined}
+            onConfirm={() => remove.mutate()}
+          >
+            <label className="block space-y-1.5 text-sm font-medium">
+              <span>{t.confirmName}</span>
+              <input
+                value={confirmName}
+                onChange={(e) => setConfirmName(e.target.value)}
+                placeholder={name}
+                autoComplete="off"
+                className={field}
+              />
+            </label>
+          </ConfirmDialog>
         </>
       )}
       {note && (

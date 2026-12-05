@@ -56,7 +56,7 @@ export function SelectField(props: {
           <Chevron />
         </Select.Trigger>
         <Select.Portal>
-          <Select.Positioner alignItemWithTrigger={false} side="bottom" align="start" sideOffset={4} className="z-30">
+          <Select.Positioner alignItemWithTrigger={false} side="bottom" align="start" sideOffset={4} className="z-50">
             <Select.Popup className={`${menuPopup} !max-h-72 w-[var(--anchor-width)]`}>
               {props.options.map((o) => (
                 <Select.Item key={o.value} value={o.value} className={menuItem}>

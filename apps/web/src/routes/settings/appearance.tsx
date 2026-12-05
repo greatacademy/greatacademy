@@ -26,6 +26,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { type CSSProperties, type ReactNode, useEffect, useState } from "react";
 
 import { field } from "../../components/AuthForm.tsx";
+import { Dialog } from "../../components/Dialog.tsx";
 import { Markdown } from "../../components/Markdown.tsx";
 import { Button, buttonClass, Card } from "../../components/ui.tsx";
 import { setAppearance, useAppearance } from "../../lib/appearance.ts";
@@ -405,12 +406,12 @@ function ImportPalette({ scheme }: { scheme: ColorScheme }) {
 
   return (
     <>
-      <button type="button" className={buttonClass("ghost", "px-2.5 py-1")} onClick={() => (importing ? close() : setImporting(true))}>
+      <button type="button" className={buttonClass("ghost", "px-2.5 py-1")} onClick={() => setImporting(true)}>
         {m.paletteImport}
       </button>
-      {importing && (
+      <Dialog open={importing} onOpenChange={(open) => (open ? setImporting(true) : close())} title={m.paletteImportTitle}>
         <form
-          className="w-full space-y-2"
+          className="space-y-4"
           onSubmit={(e) => {
             e.preventDefault();
             const shared = parseSharedPalette(text);
@@ -428,7 +429,7 @@ function ImportPalette({ scheme }: { scheme: ColorScheme }) {
         >
           <textarea
             aria-label={m.paletteImport}
-            rows={3}
+            rows={4}
             spellCheck={false}
             placeholder={m.paletteImportPlaceholder}
             value={text}
@@ -439,11 +440,16 @@ function ImportPalette({ scheme }: { scheme: ColorScheme }) {
             className={`${field} font-mono text-xs`}
           />
           {error && <p className="text-sm text-bad">{error}</p>}
-          <Button type="submit" variant="secondary" disabled={!text.trim()}>
-            {m.paletteImport}
-          </Button>
+          <div className="flex flex-col-reverse gap-2 sm:flex-row sm:justify-end">
+            <Button variant="ghost" onClick={close}>
+              {m.cancel}
+            </Button>
+            <Button type="submit" disabled={!text.trim()}>
+              {m.paletteImport}
+            </Button>
+          </div>
         </form>
-      )}
+      </Dialog>
     </>
   );
 }

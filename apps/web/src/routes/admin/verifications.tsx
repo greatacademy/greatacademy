@@ -4,6 +4,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 
 import { field } from "../../components/AuthForm.tsx";
+import { Sheet } from "../../components/Dialog.tsx";
 import { LoadError } from "../../components/LoadError.tsx";
 import { Button, Card, ErrorNote, Spinner } from "../../components/ui.tsx";
 import { useAdminText } from "../../lib/admin-text.ts";
@@ -47,7 +48,10 @@ function Row({ v }: { v: Verification }) {
   const [reason, setReason] = useState("");
   const decide = useMutation({
     mutationFn: (approve: boolean) => admin.decideVerification({ id: v.id, approve, reason }),
-    onSuccess: () => qc.invalidateQueries({ queryKey: ["admin"] }),
+    onSuccess: () => {
+      setOpen(false);
+      return qc.invalidateQueries({ queryKey: ["admin"] });
+    },
   });
   return (
     <Card className="space-y-3 p-5">
@@ -58,14 +62,18 @@ function Row({ v }: { v: Verification }) {
             {t.submitted} {new Date(Number(v.submittedAt)).toLocaleString(locale)}
           </div>
         </div>
-        {!open && (
-          <Button variant="secondary" onClick={() => setOpen(true)}>
-            {t.openForm}
-          </Button>
-        )}
+        <Button
+          variant="secondary"
+          onClick={() => {
+            decide.reset();
+            setOpen(true);
+          }}
+        >
+          {t.openForm}
+        </Button>
       </div>
-      {open && (
-        <>
+      <Sheet open={open} onOpenChange={setOpen} title={v.email} width="wide">
+        <div className="space-y-3">
           <FormView id={v.id} />
           <p className="text-sm text-muted">{t.formDeleted}</p>
           <label className="block space-y-1.5 text-sm font-medium">
@@ -81,8 +89,8 @@ function Row({ v }: { v: Verification }) {
               {t.refuse}
             </Button>
           </div>
-        </>
-      )}
+        </div>
+      </Sheet>
     </Card>
   );
 }

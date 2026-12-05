@@ -6,6 +6,7 @@ import { createFileRoute, Link, useLocation, useNavigate } from "@tanstack/react
 import { type FormEvent, type ReactNode, useEffect, useState } from "react";
 
 import { field } from "../../components/AuthForm.tsx";
+import { ConfirmDialog } from "../../components/Dialog.tsx";
 import { LoadError } from "../../components/LoadError.tsx";
 import { PrivacySettings } from "../../components/PrivacySettings.tsx";
 import { SpeakingSetting } from "../../components/SpeakingSetting.tsx";
@@ -90,7 +91,14 @@ function Settings() {
 
   const leagues = useMutation({ mutationFn: (enabled: boolean) => account.setLeagues({ enabled }), onSuccess: refresh });
   const invite = useMutation({ mutationFn: () => account.createGuardianInvite({}) });
-  const removeGuardian = useMutation({ mutationFn: (userId: string) => account.removeGuardian({ userId }), onSuccess: refresh });
+  const [removing, setRemoving] = useState<{ userId: string; name: string }>();
+  const removeGuardian = useMutation({
+    mutationFn: (userId: string) => account.removeGuardian({ userId }),
+    onSuccess: async () => {
+      setRemoving(undefined);
+      await refresh();
+    },
+  });
 
   if (!session || settings.isPending) return <Spinner label={m.loading} />;
   if (settings.isError) return <LoadError error={settings.error} onRetry={() => settings.refetch()} />;
@@ -220,7 +228,7 @@ function Settings() {
               <div className="truncate text-muted">{g.email}</div>
             </div>
             {!child && (
-              <Button variant="secondary" onClick={() => removeGuardian.mutate(g.userId)} disabled={removeGuardian.isPending}>
+              <Button variant="secondary" onClick={() => setRemoving({ userId: g.userId, name: g.name })}>
                 {m.remove}
               </Button>
             )}
@@ -236,6 +244,17 @@ function Settings() {
           </Button>
         )}
         {invite.isError && <ErrorNote message={m.error} />}
+        <ConfirmDialog
+          open={removing !== undefined}
+          onOpenChange={(open) => !open && setRemoving(undefined)}
+          title={m.removeGuardianTitle(removing?.name ?? "")}
+          body={m.removeGuardianBody}
+          confirm={m.remove}
+          danger
+          busy={removeGuardian.isPending}
+          error={removeGuardian.isError ? m.error : undefined}
+          onConfirm={() => removing && removeGuardian.mutate(removing.userId)}
+        />
       </Section>
 
       <Section id="security" title={m.security}>

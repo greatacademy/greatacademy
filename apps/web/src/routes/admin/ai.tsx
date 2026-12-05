@@ -4,6 +4,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { type FormEvent, useState } from "react";
 
 import { field } from "../../components/AuthForm.tsx";
+import { ConfirmDialog, Sheet } from "../../components/Dialog.tsx";
 import { LoadError } from "../../components/LoadError.tsx";
 import { SelectField, type SelectOption } from "../../components/SelectField.tsx";
 import { Button, Card, ErrorNote, Spinner } from "../../components/ui.tsx";
@@ -142,12 +143,12 @@ function ProviderForm({ provider, onDone }: { provider?: Provider; onDone: () =>
         </div>
       )}
       {save.isError && <ErrorNote message={errorText(save.error, locale, m.error)} />}
-      <div className="flex gap-2">
-        <Button type="submit" disabled={save.isPending}>
-          {t.save}
-        </Button>
+      <div className="flex flex-col-reverse gap-2 sm:flex-row sm:justify-end">
         <Button variant="ghost" onClick={onDone}>
           {t.cancel}
+        </Button>
+        <Button type="submit" disabled={save.isPending}>
+          {t.save}
         </Button>
       </div>
     </form>
@@ -159,44 +160,58 @@ function ProviderCard({ provider, uses }: { provider: Provider; uses: readonly s
   const t = useAdminText();
   const qc = useQueryClient();
   const [editing, setEditing] = useState(false);
+  const [removing, setRemoving] = useState(false);
   const remove = useMutation({
     mutationFn: () => admin.deleteProvider({ id: provider.id }),
     onSuccess: () => qc.invalidateQueries({ queryKey: ["admin"] }),
   });
   return (
     <Card className="space-y-2 p-5">
-      {editing ? (
-        <ProviderForm provider={provider} onDone={() => setEditing(false)} />
-      ) : (
-        <>
-          <div className="flex items-baseline justify-between gap-3">
-            <h3 className="min-w-0 truncate font-semibold">{provider.name}</h3>
-            <span className={`text-sm ${provider.enabled ? "text-good" : "text-muted"}`}>{provider.enabled ? t.enabled : t.disabled}</span>
-          </div>
-          <p className="text-sm text-muted">{uses.length > 0 ? uses.map((u) => t.uses[u] ?? u).join(" · ") : t.noUses}</p>
-          {provider.api && <p className="text-sm text-muted">{t.apiOf(t.apis[provider.api] ?? provider.api)}</p>}
-          <p className="text-sm text-muted">{provider.keyHint ? t.keyEnds(provider.keyHint) : t.noKey}</p>
-          {provider.dailyBudget !== undefined || provider.monthlyBudget !== undefined ? (
-            <p className="text-sm text-muted">
-              {t.budgets(
-                provider.dailyBudget === undefined ? t.noLimit : usd(provider.dailyBudget),
-                provider.monthlyBudget === undefined ? t.noLimit : usd(provider.monthlyBudget),
-              )}
-            </p>
-          ) : (
-            <p className="text-sm text-muted">{t.noBudgets}</p>
+      <div className="flex items-baseline justify-between gap-3">
+        <h3 className="min-w-0 truncate font-semibold">{provider.name}</h3>
+        <span className={`text-sm ${provider.enabled ? "text-good" : "text-muted"}`}>{provider.enabled ? t.enabled : t.disabled}</span>
+      </div>
+      <p className="text-sm text-muted">{uses.length > 0 ? uses.map((u) => t.uses[u] ?? u).join(" · ") : t.noUses}</p>
+      {provider.api && <p className="text-sm text-muted">{t.apiOf(t.apis[provider.api] ?? provider.api)}</p>}
+      <p className="text-sm text-muted">{provider.keyHint ? t.keyEnds(provider.keyHint) : t.noKey}</p>
+      {provider.dailyBudget !== undefined || provider.monthlyBudget !== undefined ? (
+        <p className="text-sm text-muted">
+          {t.budgets(
+            provider.dailyBudget === undefined ? t.noLimit : usd(provider.dailyBudget),
+            provider.monthlyBudget === undefined ? t.noLimit : usd(provider.monthlyBudget),
           )}
-          {remove.isError && <ErrorNote message={errorText(remove.error, locale, m.error)} />}
-          <div className="flex gap-2">
-            <Button variant="secondary" onClick={() => setEditing(true)}>
-              {t.edit}
-            </Button>
-            <Button variant="ghost" onClick={() => remove.mutate()} disabled={remove.isPending}>
-              {t.remove}
-            </Button>
-          </div>
-        </>
+        </p>
+      ) : (
+        <p className="text-sm text-muted">{t.noBudgets}</p>
       )}
+      <div className="flex gap-2">
+        <Button variant="secondary" onClick={() => setEditing(true)}>
+          {t.edit}
+        </Button>
+        <Button
+          variant="ghost"
+          onClick={() => {
+            remove.reset();
+            setRemoving(true);
+          }}
+        >
+          {t.remove}
+        </Button>
+      </div>
+      <Sheet open={editing} onOpenChange={setEditing} title={t.editProvider(provider.name)}>
+        <ProviderForm provider={provider} onDone={() => setEditing(false)} />
+      </Sheet>
+      <ConfirmDialog
+        open={removing}
+        onOpenChange={setRemoving}
+        title={t.removeProviderTitle(provider.name)}
+        body={t.removeUndone}
+        confirm={t.remove}
+        danger
+        busy={remove.isPending}
+        error={remove.error ? errorText(remove.error, locale, m.error) : undefined}
+        onConfirm={() => remove.mutate(undefined, { onSuccess: () => setRemoving(false) })}
+      />
     </Card>
   );
 }
@@ -356,12 +371,12 @@ function RouteForm({ providers, route, onDone }: { providers: readonly Provider[
       </label>
       {draftNote && <p className="text-sm text-warn">{t.backToDraft}</p>}
       {save.isError && <ErrorNote message={errorText(save.error, locale, m.error)} />}
-      <div className="flex gap-2">
-        <Button type="submit" disabled={save.isPending}>
-          {t.save}
-        </Button>
+      <div className="flex flex-col-reverse gap-2 sm:flex-row sm:justify-end">
         <Button variant="ghost" onClick={onDone}>
           {t.cancel}
+        </Button>
+        <Button type="submit" disabled={save.isPending}>
+          {t.save}
         </Button>
       </div>
     </form>
@@ -369,25 +384,20 @@ function RouteForm({ providers, route, onDone }: { providers: readonly Provider[
 }
 
 function RouteCard({ route, providers }: { route: AiRoute; providers: readonly Provider[] }) {
+  const { m, locale } = useI18n();
   const t = useAdminText();
   const qc = useQueryClient();
   const [editing, setEditing] = useState(false);
+  const [removing, setRemoving] = useState(false);
   const remove = useMutation({
     mutationFn: () => admin.deleteRoute({ use: route.use, target: route.target, position: route.position }),
     onSuccess: () => qc.invalidateQueries({ queryKey: ["admin"] }),
   });
-  if (editing)
-    return (
-      <Card className="p-5">
-        <RouteForm route={route} providers={providers} onDone={() => setEditing(false)} />
-      </Card>
-    );
+  const name = `${t.families[route.target] ?? route.target} · ${t.positions[route.position] ?? route.position}`;
   return (
     <Card className="space-y-2 p-5">
       <div className="flex items-baseline justify-between gap-3">
-        <h3 className="min-w-0 truncate font-semibold">
-          {t.families[route.target] ?? route.target} · {t.positions[route.position] ?? route.position}
-        </h3>
+        <h3 className="min-w-0 truncate font-semibold">{name}</h3>
         <span className={`text-sm ${route.live ? "text-good" : "text-muted"}`}>{route.live ? t.live : t.draft}</span>
       </div>
       <p className="text-sm text-muted">
@@ -418,10 +428,30 @@ function RouteCard({ route, providers }: { route: AiRoute; providers: readonly P
         <Button variant="secondary" onClick={() => setEditing(true)}>
           {t.edit}
         </Button>
-        <Button variant="ghost" onClick={() => remove.mutate()} disabled={remove.isPending}>
+        <Button
+          variant="ghost"
+          onClick={() => {
+            remove.reset();
+            setRemoving(true);
+          }}
+        >
           {t.remove}
         </Button>
       </div>
+      <Sheet open={editing} onOpenChange={setEditing} title={t.editRoute(name)}>
+        <RouteForm route={route} providers={providers} onDone={() => setEditing(false)} />
+      </Sheet>
+      <ConfirmDialog
+        open={removing}
+        onOpenChange={setRemoving}
+        title={t.removeRouteTitle(name)}
+        body={t.removeUndone}
+        confirm={t.remove}
+        danger
+        busy={remove.isPending}
+        error={remove.error ? errorText(remove.error, locale, m.error) : undefined}
+        onConfirm={() => remove.mutate(undefined, { onSuccess: () => setRemoving(false) })}
+      />
     </Card>
   );
 }
@@ -450,17 +480,13 @@ function AiServices() {
               uses={USES.filter((u) => routes.data.routes.some((r) => r.providerId === p.id && r.use === u))}
             />
           ))}
-          {addingProvider && (
-            <Card className="p-5">
-              <ProviderForm onDone={() => setAddingProvider(false)} />
-            </Card>
-          )}
         </div>
-        {!addingProvider && (
-          <Button variant="secondary" onClick={() => setAddingProvider(true)}>
-            {t.newProvider}
-          </Button>
-        )}
+        <Button variant="secondary" onClick={() => setAddingProvider(true)}>
+          {t.newProvider}
+        </Button>
+        <Sheet open={addingProvider} onOpenChange={setAddingProvider} title={t.newProvider}>
+          <ProviderForm onDone={() => setAddingProvider(false)} />
+        </Sheet>
       </section>
       <section className="space-y-3">
         <h2 className="text-lg font-semibold">{t.routes}</h2>
@@ -482,16 +508,14 @@ function AiServices() {
             </div>
           );
         })}
-        {addingRoute && (
-          <Card className="p-5 md:max-w-[calc(50%-0.5rem)]">
-            <RouteForm providers={list} onDone={() => setAddingRoute(false)} />
-          </Card>
-        )}
-        {!addingRoute && list.length > 0 && (
+        {list.length > 0 && (
           <Button variant="secondary" onClick={() => setAddingRoute(true)}>
             {t.newRoute}
           </Button>
         )}
+        <Sheet open={addingRoute} onOpenChange={setAddingRoute} title={t.newRoute}>
+          <RouteForm providers={list} onDone={() => setAddingRoute(false)} />
+        </Sheet>
       </section>
     </div>
   );

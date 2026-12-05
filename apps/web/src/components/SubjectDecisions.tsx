@@ -5,6 +5,7 @@ import { useState } from "react";
 
 import { useI18n } from "../lib/i18n.tsx";
 import { learning } from "../lib/rpc.ts";
+import { ConfirmDialog, Dialog } from "./Dialog.tsx";
 import { Forecast } from "./Forecast.tsx";
 import { GoalsEditor } from "./GoalsEditor.tsx";
 import { Button, Card, ErrorNote } from "./ui.tsx";
@@ -29,34 +30,28 @@ export function GoalsCard({ d, learnerId }: { d: GetDashboardResponse; learnerId
         <span className="flex items-center gap-2">
           <Flag size={18} /> {m.goals}
         </span>
-        {d.canDecide && !editing && (
+        {d.canDecide && (
           <button type="button" className="text-accent" onClick={() => setEditing(true)}>
             {m.setGoals}
           </button>
         )}
       </div>
       {d.xp && <XpOverview xp={d.xp} />}
-      {editing ? (
-        <div className="space-y-2 border-t border-line pt-4">
-          <p className="text-sm text-muted">{m.goalsBody}</p>
-          <GoalsEditor
-            initial={{ weekdays: d.goals?.weekdays ?? [], paused: d.goals?.paused ?? false }}
-            onSave={async (goals) => {
-              await learning.setGoals({
-                subjectId: d.subjectId,
-                learnerId: learnerId ?? "",
-                goals: { weekdays: [...goals.weekdays], paused: goals.paused },
-              });
-              await qc.invalidateQueries();
-            }}
-          />
-          <Button variant="ghost" className="-ml-4" onClick={() => setEditing(false)}>
-            {m.close}
-          </Button>
-        </div>
-      ) : (
-        !d.canDecide && <DecidedBy />
-      )}
+      {!d.canDecide && <DecidedBy />}
+      <Dialog open={editing} onOpenChange={setEditing} title={m.setGoals} description={m.goalsBody}>
+        <GoalsEditor
+          initial={{ weekdays: d.goals?.weekdays ?? [], paused: d.goals?.paused ?? false }}
+          onSave={async (goals) => {
+            await learning.setGoals({
+              subjectId: d.subjectId,
+              learnerId: learnerId ?? "",
+              goals: { weekdays: [...goals.weekdays], paused: goals.paused },
+            });
+            await qc.invalidateQueries();
+            setEditing(false);
+          }}
+        />
+      </Dialog>
     </Card>
   );
 }
@@ -95,8 +90,16 @@ export function ForecastCard({ d, learnerId }: { d: GetDashboardResponse; learne
         <span className="flex items-center gap-2">
           <CalendarCheck size={18} /> {m.forecast}
         </span>
-        {d.canDecide && !editing && !d.finished && (
-          <button type="button" className="text-accent" onClick={() => setEditing(true)}>
+        {d.canDecide && !d.finished && (
+          <button
+            type="button"
+            className="text-accent"
+            onClick={() => {
+              setValue(d.endDate);
+              setFailed(false);
+              setEditing(true);
+            }}
+          >
             {d.endDate ? m.endDateChange : m.endDateSet}
           </button>
         )}
@@ -114,40 +117,40 @@ export function ForecastCard({ d, learnerId }: { d: GetDashboardResponse; learne
           <Forecast remaining={d.remainingXp} pace={d.pace} goalPace={(d.xp?.goalWeek ?? 0) / 7} guardian={!!learnerId} />
         </>
       )}
-      {editing && (
+      <Dialog open={editing} onOpenChange={setEditing} title={d.endDate ? m.endDateChange : m.endDateSet} width="sm">
         <form
-          className="space-y-2 border-t border-line pt-3"
+          className="space-y-4"
           onSubmit={(e) => {
             e.preventDefault();
             void save(value);
           }}
         >
-          <label className="block space-y-1 text-sm">
+          <label className="block space-y-1.5 text-sm">
             <span className="text-muted">{m.endDateBody}</span>
             <input
               type="date"
               value={value}
               min={new Date().toLocaleDateString("en-CA")}
               onChange={(e) => setValue(e.target.value)}
-              className="block rounded-lg border border-line bg-surface px-3 py-2"
+              className="block w-full rounded-lg border border-line bg-surface px-3 py-2"
             />
           </label>
           {failed && <ErrorNote message={m.error} />}
-          <div className="flex flex-wrap gap-2">
-            <Button type="submit" disabled={!value}>
-              {m.save}
-            </Button>
+          <div className="flex flex-col-reverse gap-2 sm:flex-row sm:justify-end">
             {d.endDate && (
-              <Button type="button" variant="ghost" onClick={() => void save("")}>
+              <Button type="button" variant="ghost" className="sm:mr-auto" onClick={() => void save("")}>
                 {m.endDateClear}
               </Button>
             )}
             <Button type="button" variant="ghost" onClick={() => setEditing(false)}>
               {m.cancel}
             </Button>
+            <Button type="submit" disabled={!value}>
+              {m.save}
+            </Button>
           </div>
         </form>
-      )}
+      </Dialog>
       {!d.canDecide && !d.finished && <DecidedBy />}
     </Card>
   );
@@ -182,39 +185,37 @@ export function StartOverCard({ d, learnerId }: { d: GetDashboardResponse; learn
         <CaretDown size={14} weight="bold" className="transition group-open:rotate-180" />
       </summary>
       <div className="mt-4 space-y-4">
-        {run.isError && <ErrorNote message={m.error} />}
-        {asked ? (
-          <div className="space-y-3">
-            <h3 className="font-semibold">{asked === "retake" ? m.retakeConfirmTitle : m.resetConfirmTitle}</h3>
-            <p className="text-sm text-muted">{asked === "retake" ? m.retakeConfirmBody : m.resetConfirmBody}</p>
-            <div className="flex flex-wrap gap-2">
-              <Button onClick={() => run.mutate(asked)} disabled={run.isPending}>
-                {asked === "retake" ? m.retakeDiagnostic : m.resetKnowledge}
-              </Button>
-              <Button variant="ghost" onClick={() => setAsked(undefined)}>
-                {m.cancel}
-              </Button>
-            </div>
-          </div>
-        ) : (
-          <div className="space-y-4">
-            {d.diagnosed && (
-              <div className="space-y-2">
-                <p className="text-sm text-muted">{m.retakeBody}</p>
-                <Button variant="secondary" onClick={() => setAsked("retake")}>
-                  {m.retakeDiagnostic}
-                </Button>
-              </div>
-            )}
-            <div className="space-y-2">
-              <p className="text-sm text-muted">{m.resetBody}</p>
-              <Button variant="secondary" onClick={() => setAsked("reset")}>
-                {m.resetKnowledge}
-              </Button>
-            </div>
+        {d.diagnosed && (
+          <div className="space-y-2">
+            <p className="text-sm text-muted">{m.retakeBody}</p>
+            <Button variant="secondary" onClick={() => setAsked("retake")}>
+              {m.retakeDiagnostic}
+            </Button>
           </div>
         )}
+        <div className="space-y-2">
+          <p className="text-sm text-muted">{m.resetBody}</p>
+          <Button variant="danger" onClick={() => setAsked("reset")}>
+            {m.resetKnowledge}
+          </Button>
+        </div>
       </div>
+      <ConfirmDialog
+        open={asked !== undefined}
+        onOpenChange={(open) => {
+          if (!open) {
+            setAsked(undefined);
+            run.reset();
+          }
+        }}
+        title={asked === "reset" ? m.resetConfirmTitle : m.retakeConfirmTitle}
+        body={asked === "reset" ? m.resetConfirmBody : m.retakeConfirmBody}
+        confirm={asked === "reset" ? m.resetKnowledge : m.retakeDiagnostic}
+        danger={asked === "reset"}
+        busy={run.isPending}
+        error={run.isError ? m.error : undefined}
+        onConfirm={() => asked && run.mutate(asked)}
+      />
     </details>
   );
 }
