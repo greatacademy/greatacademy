@@ -6,7 +6,12 @@ import type { ConversationDraft, ReadingUnitDef } from "@ga/content";
 
 /** illustrations are the names of the illustrations in content/english/illustrations; a test checks them against the files. */
 export const illustrations: readonly string[] = [
+  "conversation-asking-about-a-job",
+  "conversation-asking-about-school",
+  "conversation-asking-the-way",
+  "conversation-buying-clothes",
   "conversation-counting-and-colors",
+  "conversation-describing-your-home",
   "conversation-drawing-a-monster",
   "conversation-egyptian-gallery-guide",
   "conversation-fable-for-a-younger-cousin",
@@ -15,6 +20,7 @@ export const illustrations: readonly string[] = [
   "conversation-great-wall-guide",
   "conversation-hiking-trip-weather-check",
   "conversation-introducing-yourself",
+  "conversation-inviting-a-friend",
   "conversation-library-help-desk",
   "conversation-lost-visitor-directions",
   "conversation-making-a-plan-to-meet",
@@ -24,6 +30,7 @@ export const illustrations: readonly string[] = [
   "conversation-ordering-lunch",
   "conversation-poem-for-a-grandparent",
   "conversation-talking-about-my-family",
+  "conversation-talking-about-the-weather",
   "conversation-talking-about-your-day",
   "conversation-toy-car-ramp-test",
   "conversation-zookeeper-interview",
