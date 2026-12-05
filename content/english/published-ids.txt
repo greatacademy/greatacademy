@@ -3,6 +3,7 @@ course english-a2
 course english-b1
 course english-b2
 course english-c1
+course english-cambridge-advanced
 course english-cambridge-first
 course english-cambridge-key
 course english-cambridge-preliminary
@@ -840,6 +841,15 @@ topic c1-words-weighing-ideas-1 complete meaning spell
 topic c1-words-weighing-ideas-2 complete meaning spell
 topic c1-words-work-and-jobs-1 complete meaning spell
 topic c1-words-work-and-jobs-2 complete meaning spell
+topic cae-cross-text cae-differing-views cae-shared-views
+topic cae-gapped-text cae-filling-one-gap cae-working-through-a-feature
+topic cae-key-word-transformations cae-grammar-transformations cae-phrase-transformations
+topic cae-multiple-choice-cloze cae-fixed-phrases cae-linking-and-meaning
+topic cae-multiple-matching cae-matching-attitudes cae-matching-details
+topic cae-open-cloze cae-connecting-words cae-structure-words
+topic cae-word-formation cae-prefixes-adverbs-plurals cae-word-classes
+topic cae-writing-an-essay essay
+topic cae-writing-part-2 part-2
 topic can-for-ability choose write
 topic can-for-requests ask choose
 topic capital-and-small-letters matching-capital-and-small-letters words-in-capitals
@@ -3899,6 +3909,12 @@ passage c1-society-the-picture-of-a-ship
 passage c1-society-the-tragedy-that-need-not-happen
 passage c1-society-the-vote-nobody-could-see
 passage c1-society-why-power-is-divided
+passage cae-reading-can-hot-water-freeze-first
+passage cae-reading-every-bird-has-a-name
+passage cae-reading-the-book-nobody-can-read
+passage cae-reading-the-knowledge
+passage cae-reading-the-lens-that-lit-the-coasts
+passage cae-reading-the-machine-from-the-sea
 passage can-machines-think
 passage can-vitamin-c-stop-a-cold
 passage caravans-across-the-desert

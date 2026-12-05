@@ -505,7 +505,8 @@ export const openCloze: TopicDef = examTopic({
 
 // Part 3: word formation.
 
-type FormKind = "noun" | "adjective" | "verb" | "negative" | "adverb" | "plural";
+/** FormKind is the change a word-formation item asks for. */
+export type FormKind = "noun" | "adjective" | "verb" | "negative" | "adverb" | "plural";
 
 const formWhy: Record<FormKind, Text> = {
   noun: t(
@@ -535,7 +536,7 @@ const formWhy: Record<FormKind, Text> = {
 };
 
 /** FormGap is a word-formation item: the sentence, the stem, the accepted words, wrong ones and the kind of change. */
-type FormGap = readonly [shown: string, stem: string, accepted: readonly string[], wrong: readonly string[], kind: FormKind];
+export type FormGap = readonly [shown: string, stem: string, accepted: readonly string[], wrong: readonly string[], kind: FormKind];
 
 const stems: readonly FormGap[] = [
   ["The ___ of the new stadium took three years.", "CONSTRUCT", ["construction"], ["construct", "constructive"], "noun"],
@@ -634,7 +635,8 @@ const changes: readonly FormGap[] = [
   ["The ___ of the town voted against the new road.", "RESIDE", ["residents"], ["resident", "residence"], "plural"],
 ];
 
-const formGap = ([shown, stem, accepted, wrong, kind]: FormGap): GapItem => {
+/** formGap is a word-formation item built from its tuple, with feedback by kind. */
+export const formGap = ([shown, stem, accepted, wrong, kind]: FormGap): GapItem => {
   const word = accepted[0] as string;
   const shownWord = shown.startsWith("___") ? `${word.charAt(0).toUpperCase()}${word.slice(1)}` : word;
   const others = accepted.slice(1);
@@ -657,7 +659,8 @@ const formGap = ([shown, stem, accepted, wrong, kind]: FormGap): GapItem => {
   };
 };
 
-const formQuestion = t(
+/** formQuestion is the question of every word-formation item. */
+export const formQuestion = t(
   "Use the word in capitals to form a word that fits the gap. Type that word.",
   "用括号中大写的词构成一个适合空格的词，并输入这个词。",
 );
@@ -705,7 +708,8 @@ export const wordFormation: TopicDef = examTopic({
 
 // Part 4: key word transformations.
 
-type TransformKind = "passive" | "comparison" | "pattern" | "conditional" | "reported" | "modal" | "phrasal";
+/** TransformKind is the change a key word transformation asks for. */
+export type TransformKind = "passive" | "comparison" | "pattern" | "conditional" | "reported" | "modal" | "phrasal";
 
 const transformWhy: Record<TransformKind, Text> = {
   passive: t(
@@ -742,7 +746,7 @@ const transformWhy: Record<TransformKind, Text> = {
  * Transformation is a key word item: the first sentence, the key word, the second sentence with its gap, the patterns of
  * the accepted answers with the usual one first, wrong answers and the kind of change. Contractions count as two words.
  */
-type Transformation = readonly [
+export type Transformation = readonly [
   first: string,
   key: string,
   second: string,
@@ -1273,7 +1277,8 @@ const conditionalsAndModals: readonly Transformation[] = [
   ],
 ];
 
-const transformation = ([first, key, second, accepted, wrong, kind]: Transformation): GapItem => {
+/** transformation is a key word item built from its tuple, with feedback by kind. */
+export const transformation = ([first, key, second, accepted, wrong, kind]: Transformation): GapItem => {
   const canonical = expandPattern(accepted[0] as string)[0] as string;
   return {
     shown: `${first}\n\n**${key}**\n\n${shownGap(second)}`,
@@ -1293,7 +1298,8 @@ const transformation = ([first, key, second, accepted, wrong, kind]: Transformat
   };
 };
 
-const transformQuestion = t(
+/** transformQuestion is the question of every key word transformation. */
+export const transformQuestion = t(
   "Complete the second sentence so that it means the same as the first. Use the word in capitals without changing it, and type two to five words, including that word.",
   "完成第二个句子，使它与第一个句子意思相同。必须使用大写的词，不能改变它的形式；输入二至五个词，包括这个词。",
 );

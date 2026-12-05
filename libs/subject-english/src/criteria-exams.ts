@@ -285,4 +285,35 @@ export const EXAM_CRITERIA: readonly CriterionDraft[] = [
       "Is the text organized in paragraphs or clear stages, with ideas joined by linking words such as because, however, then and in the end, and with mistakes that do not stop the reader understanding it?",
     quoteWhenMet: true,
   },
+  // Cambridge C1 Advanced Writing Part 1: an essay of 220 to 260 words on two of three points.
+  {
+    id: "cae-essay-points",
+    version: "1",
+    question:
+      "Does the essay discuss exactly two of the three points in the notes, each developed with reasons or examples, and say which of the two is more important or more effective, with a reason for that choice?",
+    quoteWhenMet: false,
+  },
+  // Cambridge C1 Advanced Writing Part 2: a letter or email, a proposal, a report or a review.
+  {
+    id: "cae-part2-task",
+    version: "1",
+    question:
+      "Does the text do everything the task asks, covering each of its points in enough depth, in the form it asks for: a letter or email with a greeting, a purpose and a closing; a proposal or report with a title, headings and recommendations; a review that describes, evaluates and recommends?",
+    quoteWhenMet: false,
+  },
+  // Cambridge C1 Advanced Writing: both parts.
+  {
+    id: "cae-register-and-range",
+    version: "1",
+    question:
+      "Is the register right for the reader throughout, and does the writer use a range of vocabulary and structures, such as precise words, varied sentence openings and complex sentences, rather than repeating simple ones?",
+    quoteWhenMet: true,
+  },
+  {
+    id: "cae-organized",
+    version: "1",
+    question:
+      "Is the text organized in paragraphs with a clear purpose each, linked by a variety of cohesive devices, such as referring words, linking phrases and topic sentences, so that the argument or description flows?",
+    quoteWhenMet: false,
+  },
 ];
