@@ -293,6 +293,17 @@ export const notDrawn: readonly string[] = [
   "ok",
   "should",
   "hard",
+  "today",
+  "every",
+  "then",
+  "after",
+  "before",
+  "always",
+  "usually",
+  "often",
+  "sometimes",
+  "never",
+  "for",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
