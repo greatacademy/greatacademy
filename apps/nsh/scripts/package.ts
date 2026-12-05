@@ -129,6 +129,7 @@ function androidManifest(cleartext: boolean): string {
             <action android:name="android.intent.action.PROCESS_TEXT" />
             <data android:mimeType="text/plain" />
         </intent>
+        <intent><action android:name="android.intent.action.TTS_SERVICE" /></intent>
     </queries>
     <application android:label="${name}" android:icon="@mipmap/ic_launcher"${cleartext ? ' android:usesCleartextTraffic="true"' : ""}
         android:extractNativeLibs="false" android:enableOnBackInvokedCallback="true" android:supportsRtl="true"
