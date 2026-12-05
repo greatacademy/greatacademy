@@ -346,6 +346,14 @@ export const notDrawn: readonly string[] = [
   "date",
   "sixth",
   "seventh",
+  "eighth",
+  "ninth",
+  "tenth",
+  "eleventh",
+  "twelfth",
+  "twentieth",
+  "thirtieth",
+  "food",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
