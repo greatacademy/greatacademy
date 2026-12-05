@@ -237,6 +237,12 @@ export const notDrawn: readonly string[] = [
   "verse",
   "poet",
   "limerick",
+  "syllable",
+  "repetition",
+  "recite",
+  "riddle",
+  "crackle",
+  "murmur",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
