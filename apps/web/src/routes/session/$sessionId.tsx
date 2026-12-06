@@ -34,7 +34,7 @@ import {
   XCircle,
 } from "@phosphor-icons/react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { createFileRoute, Link, useRouter } from "@tanstack/react-router";
 import { type ReactNode, useEffect, useRef, useState } from "react";
 
 import { AnswerInput, checkedByKey } from "../../components/AnswerInput.tsx";
@@ -53,6 +53,7 @@ import { StepsBar } from "../../components/StepsBar.tsx";
 import { TaskKindChip } from "../../components/TaskCard.tsx";
 import { Burst, Button, buttonClass, Card, ErrorNote, Ring, Spinner, useCountUp } from "../../components/ui.tsx";
 import { JudgedFeedback, WritingFlow } from "../../components/WritingFlow.tsx";
+import { stepsBack } from "../../lib/back.ts";
 import { useRequireSession } from "../../lib/hooks.ts";
 import { useI18n } from "../../lib/i18n.tsx";
 import { checkKey, checkKeyLabel, skipKey, skipKeyLabel } from "../../lib/keys.ts";
@@ -247,6 +248,41 @@ function taskTitle(
   }
 }
 
+/** BackTarget is where a way out of a session leads: the subject's dashboard, or a guardian's page of the learner. */
+type BackTarget = { to: "/$subject"; params: { subject: string } } | { to: "/guardian/$learnerId"; params: { learnerId: string } };
+
+/**
+ * BackLink leads out of a session to where it was opened from: back through history when that page is the entry just
+ * before the session, or before sessions that followed it, so the page comes back scrolled as it was; ahead to it
+ * otherwise.
+ */
+function BackLink({
+  children,
+  className,
+  title,
+  "aria-label": label,
+  ...target
+}: BackTarget & { children: ReactNode; className: string; title?: string; "aria-label"?: string }) {
+  const router = useRouter();
+  const path = target.to === "/$subject" ? `/${target.params.subject}` : `/guardian/${target.params.learnerId}`;
+  return (
+    <Link
+      {...target}
+      className={className}
+      title={title}
+      aria-label={label}
+      onClick={(e) => {
+        const steps = stepsBack(router, path);
+        if (steps === undefined || e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
+        e.preventDefault();
+        router.history.go(-steps);
+      }}
+    >
+      {children}
+    </Link>
+  );
+}
+
 /**
  * SessionBar is the bar a session keeps at the top of the screen in place of the site's header, so that nothing else
  * calls while a task is under way: the way out to the subject, and the session's progress, which stays in view.
@@ -258,13 +294,13 @@ function SessionBar({ subject, learner, children }: { subject: Subject; learner?
   return (
     <div className="sticky top-0 z-20 -mx-4 flex min-h-14 items-center gap-2 border-b border-line/70 bg-page/90 px-4 py-2 backdrop-blur sm:gap-3">
       {learner ? (
-        <Link to="/guardian/$learnerId" params={{ learnerId: learner }} aria-label={leave} title={leave} className={look}>
+        <BackLink to="/guardian/$learnerId" params={{ learnerId: learner }} aria-label={leave} title={leave} className={look}>
           <X size={20} weight="bold" />
-        </Link>
+        </BackLink>
       ) : (
-        <Link to="/$subject" params={{ subject: subject.id }} aria-label={leave} title={leave} className={look}>
+        <BackLink to="/$subject" params={{ subject: subject.id }} aria-label={leave} title={leave} className={look}>
           <X size={20} weight="bold" />
-        </Link>
+        </BackLink>
       )}
       <div className="min-w-0 flex-1">{children}</div>
     </div>
@@ -1182,9 +1218,9 @@ function SubmittedView({ session, submitted, onJudged }: { session: Session; sub
       <div className="rounded-xl border border-line bg-surface px-4 py-3">
         <p className="whitespace-pre-wrap leading-relaxed">{submitted.response}</p>
       </div>
-      <Link to="/$subject" params={{ subject: subjectId }} className={buttonClass("primary", "px-6")}>
+      <BackLink to="/$subject" params={{ subject: subjectId }} className={buttonClass("primary", "px-6")}>
         {m.backToDashboard} <ArrowRight size={16} />
-      </Link>
+      </BackLink>
     </Card>
   );
 }
@@ -1292,13 +1328,17 @@ function ResultView({ session, result, learner, fresh }: { session: Session; res
         {outcome && <RecallNext courseId={session.courseId} outcome={outcome} guardian={!!learner} />}
         <div className="pt-1">
           {learner ? (
-            <Link to="/guardian/$learnerId" params={{ learnerId: learner }} className={buttonClass("secondary", "px-8 py-2.5 text-base")}>
+            <BackLink
+              to="/guardian/$learnerId"
+              params={{ learnerId: learner }}
+              className={buttonClass("secondary", "px-8 py-2.5 text-base")}
+            >
               <ArrowLeft size={18} /> {m.backToLearner}
-            </Link>
+            </BackLink>
           ) : (
-            <Link to="/$subject" params={{ subject: subjectId }} className={buttonClass("primary", "px-8 py-2.5 text-base")}>
+            <BackLink to="/$subject" params={{ subject: subjectId }} className={buttonClass("primary", "px-8 py-2.5 text-base")}>
               {m.continueLearning} <ArrowRight size={18} />
-            </Link>
+            </BackLink>
           )}
         </div>
       </Card>

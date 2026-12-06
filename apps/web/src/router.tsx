@@ -1,5 +1,6 @@
 import { createRouter } from "@tanstack/react-router";
 
+import { trackHistory } from "./lib/back.ts";
 import { isPublicPath, localizedPath, pathLocale, type RouterLanguage, routerLanguage } from "./lib/locale-path.ts";
 import { routeTree } from "./routeTree.gen";
 
@@ -26,6 +27,7 @@ export function getRouter() {
     },
   });
   routerLanguage.set(router, language);
+  trackHistory(router);
   return router;
 }
 
