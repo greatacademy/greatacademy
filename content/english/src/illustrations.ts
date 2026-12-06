@@ -1223,6 +1223,21 @@ export const illustrations: readonly string[] = [
   "word-serve",
   "word-conversation",
   "word-greet",
+
+  "word-tennis",
+  "word-volleyball",
+  "word-badminton",
+  "word-baseball",
+  "word-kung-fu",
+  "word-skate",
+  "word-ski",
+  "word-race",
+  "word-match",
+  "word-player",
+  "word-coach",
+  "word-prize",
+  "word-medal",
+  "word-goal",
 ];
 
 const known = new Set(illustrations);
