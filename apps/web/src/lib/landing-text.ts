@@ -200,6 +200,7 @@ const en = {
       { label: "Diagnostic", free: true, one: true, all: true },
       { label: "New topics", free: "10 per subject", one: "All of them", all: "All of them" },
       { label: "Reviews and quizzes of what you learned", free: true, one: true, all: true },
+      { label: "By Heart: characters, words and texts kept one by one", free: true, one: true, all: true },
       { label: "Writing read by AI, and speaking", free: false, one: true, all: true },
       { label: "Conversations", free: false, one: true, all: true },
       { label: "A guardian's view, goals and warning signs", free: true, one: true, all: true },
@@ -312,16 +313,17 @@ const en = {
     },
     english: {
       tagline: "Listening, speaking, reading and writing, together",
-      body: "Phonics and grade courses for native speakers through college writing, levels Pre-A1 to B2 for learners of English, and courses for IELTS, TOEFL, Cambridge B2 First and Gaokao English.",
+      body: "Kindergarten, phonics and grade courses for native speakers through college writing, levels Pre-A1 to C2 for learners of English, a course for adults starting out, and courses for IELTS, TOEFL, the Cambridge exams, Zhongkao, Gaokao, CET-4 and CET-6.",
       standards: "Common Core ELA, the CEFR, and China's English curriculum standards",
       points: [
         "Units built on themes, with passages read aloud",
         "Speaking and writing practiced, not only grammar",
         "Exam courses with the exams' own tasks",
+        "Every word kept by heart, with American and British recordings",
       ],
       title: "English, from phonics to IELTS and TOEFL",
       description:
-        "Adaptive English for native speakers and learners: phonics, grade courses, CEFR levels Pre-A1 to B2, and IELTS, TOEFL and Gaokao English.",
+        "Adaptive English for native speakers and learners: phonics, grade courses, CEFR levels Pre-A1 to C2, and IELTS, TOEFL, Cambridge, Gaokao English and CET.",
       question: {
         prompt: "Choose the word that completes the sentence: *She ___ to school by bus every day.*",
         options: ["goes", "go", "going", "gone"],
@@ -341,7 +343,7 @@ const en = {
       standards: "China's national Chinese curriculum standards; HSK 3.0",
       points: [
         "Characters learned by their parts, with stroke order",
-        "Recited texts brought back before they fade",
+        "Every character, word and recited text kept by heart",
         "Heritage courses for children who speak it at home",
       ],
       title: "Chinese, from grade 1 to HSK",
@@ -525,6 +527,7 @@ const zh: LandingText = {
       { label: "入学诊断", free: true, one: true, all: true },
       { label: "新主题", free: "每个学科 10 个", one: "全部", all: "全部" },
       { label: "已学内容的复习和小测", free: true, one: true, all: true },
+      { label: "积累：字、词和背诵篇目逐个记牢", free: true, one: true, all: true },
       { label: "AI 批改的写作，以及口语", free: false, one: true, all: true },
       { label: "对话", free: false, one: true, all: true },
       { label: "监护人视图、目标和预警", free: true, one: true, all: true },
@@ -628,11 +631,16 @@ const zh: LandingText = {
     },
     english: {
       tagline: "听、说、读、写一起学",
-      body: "面向母语者的自然拼读和年级课程，一直到大学写作；面向外语学习者的 Pre-A1 到 B2 级别；以及雅思、托福、剑桥 B2 First 和高考英语课程。",
+      body: "面向母语者的幼儿园、自然拼读和年级课程，一直到大学写作；面向外语学习者的 Pre-A1 到 C2 级别；从零开始的成人课程；以及雅思、托福、剑桥系列、中考、高考和大学英语四六级课程。",
       standards: "美国共同核心英语标准、CEFR，以及中国的英语课程标准",
-      points: ["按主题组织单元，课文配有朗读", "练习口语和写作，而不只是语法", "考试课程使用考试本身的题型"],
+      points: [
+        "按主题组织单元，课文配有朗读",
+        "练习口语和写作，而不只是语法",
+        "考试课程使用考试本身的题型",
+        "每个单词逐个记牢，配美式和英式录音",
+      ],
       title: "英语，从自然拼读到雅思和托福",
-      description: "面向母语者和外语学习者的自适应英语：自然拼读、年级课程、CEFR Pre-A1 到 B2，以及雅思、托福和高考英语。",
+      description: "面向母语者和外语学习者的自适应英语：自然拼读、年级课程、CEFR Pre-A1 到 C2，以及雅思、托福、剑桥、高考英语和四六级。",
       question: {
         prompt: "选择能补全句子的词：*She ___ to school by bus every day.*",
         options: ["goes", "go", "going", "gone"],
@@ -650,7 +658,7 @@ const zh: LandingText = {
       tagline: "识字、阅读和背诵，从一年级到 HSK",
       body: "从小学一年级到高中的语文课程，拼音课程和面向华裔家庭孩子的继承语课程，面向中文学习者的九个级别，以及 HSK 1 到 7–9 级和高考语文。",
       standards: "教育部语文课程标准；HSK 3.0",
-      points: ["按部件和笔顺学汉字", "背过的课文在遗忘之前重新出现", "为在家说中文的孩子设计的继承语课程"],
+      points: ["按部件和笔顺学汉字", "每个字、词和背诵篇目都逐个记牢", "为在家说中文的孩子设计的继承语课程"],
       title: "语文，从一年级到 HSK",
       description: "面向母语者、华裔家庭孩子和中文学习者的自适应语文：从小学一年级到高中的年级课程、九个级别，以及 HSK 1 到 7–9 级。",
       question: {

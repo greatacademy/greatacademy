@@ -7,6 +7,7 @@ import {
   Compass,
   Exam,
   Graph,
+  Heart,
   Lightning,
   ListChecks,
   Path,
@@ -58,7 +59,7 @@ function HowItWorksPage() {
 
       <Section id="reviews" eyebrow={`04 · ${t.steps[2]}`} title={t.reviewsTitle} intro={t.reviewsIntro}>
         <CurveArt text={t.curve} />
-        <Cards items={t.reviews} icons={[CalendarCheck, ListChecks, Graph]} columns={3} />
+        <Cards items={t.reviews} icons={[CalendarCheck, ListChecks, Graph, Heart]} />
       </Section>
 
       <Section id="quizzes" tint eyebrow={`05 · ${t.steps[3]}`} title={t.quizzesTitle}>

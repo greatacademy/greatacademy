@@ -225,6 +225,10 @@ const en = {
         title: "New topics review old ones",
         body: "Solving a two-step equation practices one-step equations. The course counts that as a review of them, so learning new topics keeps old ones fresh, with fewer separate reviews.",
       },
+      {
+        title: "Every character and word, by heart",
+        body: "In English and Chinese, By Heart keeps each character, word and recited text you learned, one by one, in short sessions you choose. When a session covers a topic that is due, it counts as its review.",
+      },
     ],
     quizzesTitle: "Quizzes that check what stuck",
     quizzes: [
@@ -405,7 +409,7 @@ const en = {
       },
       {
         title: "English",
-        body: "Levels Pre-A1 to B2 for learners of English, and courses for IELTS, TOEFL and Cambridge B2 First, with listening, speaking, reading and writing practiced together.",
+        body: "English Adult Foundations takes an adult from nothing to A2 in one course, then levels B1 to C2. Courses for IELTS, TOEFL, the Cambridge exams and CET prepare for a test. Listening, speaking, reading and writing are practiced together, and every word is kept by heart.",
       },
       {
         title: "Chinese",
@@ -442,7 +446,7 @@ const en = {
       },
       {
         q: "Can I prepare for an exam?",
-        a: "Yes. Exam courses follow their exams, such as the SAT, ACT, AP Calculus, IELTS, TOEFL, Cambridge B2 First and HSK. Give the course the exam date as its end date to see whether your pace is enough.",
+        a: "Yes. Exam courses follow their exams, such as the SAT, ACT, AP Calculus, IELTS, TOEFL, the Cambridge exams, CET and HSK. Give the course the exam date as its end date to see whether your pace is enough.",
       },
       {
         q: "How do I pay?",
@@ -761,6 +765,10 @@ const zh: PagesText = {
         title: "新主题顺带复习旧主题",
         body: "解两步方程就是在练习一步方程。课程把它算作对一步方程的复习，所以学新内容会让旧内容保持新鲜，单独的复习也就更少。",
       },
+      {
+        title: "每个字和词，逐个记牢",
+        body: "在英语和语文里，积累把你学过的每个字、词和背诵篇目逐个记牢，用你自己选择的简短练习。一次练习覆盖了到期的知识点时，就算作它的复习。",
+      },
     ],
     quizzesTitle: "用测验检查真正记住了什么",
     quizzes: [
@@ -931,7 +939,7 @@ const zh: PagesText = {
       },
       {
         title: "英语",
-        body: "面向英语学习者的 Pre-A1 到 B2 级别，以及雅思、托福和剑桥 B2 First 的课程，听、说、读、写一起练。",
+        body: "成人英语基础一门课带成年人从零基础学到 A2，之后是 B1 到 C2 各级。雅思、托福、剑桥系列和大学英语四六级课程帮你备考。听、说、读、写一起练，每个单词都逐个记牢。",
       },
       {
         title: "中文",
@@ -967,7 +975,7 @@ const zh: PagesText = {
       },
       {
         q: "可以为考试做准备吗？",
-        a: "可以。考试课程遵循各自的考试，例如 SAT、ACT、AP 微积分、雅思、托福、剑桥 B2 First 和 HSK。把考试日期设为课程的截止日期，就能看到进度够不够。",
+        a: "可以。考试课程遵循各自的考试，例如 SAT、ACT、AP 微积分、雅思、托福、剑桥系列、大学英语四六级和 HSK。把考试日期设为课程的截止日期，就能看到进度够不够。",
       },
       {
         q: "怎么付费？",
