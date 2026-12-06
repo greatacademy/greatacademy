@@ -1282,6 +1282,12 @@ export const illustrations: readonly string[] = [
   "word-dig",
   "word-chase",
   "word-bite",
+  "word-donkey",
+  "word-vet",
+  "word-fence",
+  "word-lamb",
+  "word-pack",
+  "word-suitcase",
 ];
 
 const known = new Set(illustrations);
