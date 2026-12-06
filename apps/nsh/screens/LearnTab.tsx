@@ -183,48 +183,51 @@ function RecentSteps(props: { courseId: string; learnerId: string; visible: () =
   // A path of its own, apart from what comes next: the order runs back in time here.
   return (
     <If when={recent().length > 0}>
-      <Path
-        label={
-          <PathLabel
-            action={
-              <Text
-                role="button"
-                onPress={() =>
-                  nav.push({ name: "history", courseId: props.courseId, ...(props.learnerId && { learnerId: props.learnerId }) })
-                }
-                style={{ color: colors().accent, fontSize: 13 }}
-              >
-                {m().seeAll}
-              </Text>
-            }
-          >
-            {m().recentTasks}
-          </PathLabel>
-        }
-      >
-        <Each of={recent()} key={sessionKey}>
-          {(session) => {
-            const about = () => (session().task ? describeTask(session().task as Task) : undefined);
-            return (
-              <View role={open(session()) ? "button" : undefined} onPress={open(session())}>
-                <PathRow node={<PathNode state="done" passed={session().passed} />}>
-                  <View style={{ alignItems: "center", flexDirection: "row", gap: 8, paddingHorizontal: 4 }}>
-                    <Text style={{ color: colors().ink, flex: 1, fontSize: 14, numberOfLines: 1 }}>{about()?.title ?? ""}</Text>
-                    <If when={session().byHeart}>
-                      <FromByHeart />
-                    </If>
-                    <If when={session().task?.kind.case !== "diagnostic"}>
-                      <Text style={{ color: session().xp < 0 ? colors().bad : colors().muted, fontSize: 13 }}>
-                        {session().fullXp > 0 ? m().earnedOf(session().xp, session().fullXp) : `${session().xp} XP`}
-                      </Text>
-                    </If>
-                  </View>
-                </PathRow>
-              </View>
-            );
-          }}
-        </Each>
-      </Path>
+      {/* Set apart from the path above; with no recent tasks nothing holds the space. */}
+      <View style={{ marginTop: 44 }}>
+        <Path
+          label={
+            <PathLabel
+              action={
+                <Text
+                  role="button"
+                  onPress={() =>
+                    nav.push({ name: "history", courseId: props.courseId, ...(props.learnerId && { learnerId: props.learnerId }) })
+                  }
+                  style={{ color: colors().accent, fontSize: 13 }}
+                >
+                  {m().seeAll}
+                </Text>
+              }
+            >
+              {m().recentTasks}
+            </PathLabel>
+          }
+        >
+          <Each of={recent()} key={sessionKey}>
+            {(session) => {
+              const about = () => (session().task ? describeTask(session().task as Task) : undefined);
+              return (
+                <View role={open(session()) ? "button" : undefined} onPress={open(session())}>
+                  <PathRow node={<PathNode state="done" passed={session().passed} />}>
+                    <View style={{ alignItems: "center", flexDirection: "row", gap: 8, paddingHorizontal: 4 }}>
+                      <Text style={{ color: colors().ink, flex: 1, fontSize: 14, numberOfLines: 1 }}>{about()?.title ?? ""}</Text>
+                      <If when={session().byHeart}>
+                        <FromByHeart />
+                      </If>
+                      <If when={session().task?.kind.case !== "diagnostic"}>
+                        <Text style={{ color: session().xp < 0 ? colors().bad : colors().muted, fontSize: 13 }}>
+                          {session().fullXp > 0 ? m().earnedOf(session().xp, session().fullXp) : `${session().xp} XP`}
+                        </Text>
+                      </If>
+                    </View>
+                  </PathRow>
+                </View>
+              );
+            }}
+          </Each>
+        </Path>
+      </View>
     </If>
   );
 }
@@ -524,9 +527,7 @@ function Today(props: {
                   </View>
                 </If>
               </Path>
-              <View style={{ marginTop: 44 }}>
-                <RecentSteps courseId={d().courseId} learnerId={props.place.learnerId} visible={props.visible} />
-              </View>
+              <RecentSteps courseId={d().courseId} learnerId={props.place.learnerId} visible={props.visible} />
               {/* On a phone By Heart is a section of its own, the learner's choice beside the path, set well apart from
                   it under a heading of the path's size: a session under way, one to begin, or when the next item falls
                   due. A desktop opens it from the sidebar instead, as the web does from its menu. */}

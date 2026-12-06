@@ -87,11 +87,10 @@ const inTabs = computed(() => {
 /** FOCUSED are the pages that take the whole window, with no tab bar or sidebar: a task and a spoken conversation. */
 const FOCUSED: ReadonlySet<string> = new Set(["session", "talk"]);
 const focused = () => FOCUSED.has(nav.routes().at(-1)?.name ?? "");
-/** BARLESS are the pages a phone shows with no tab bar: By Heart, a practice of its own that starts a task. */
-const BARLESS: ReadonlySet<string> = new Set(["by-heart"]);
-const barless = () => BARLESS.has(nav.routes().at(-1)?.name ?? "");
+/** onTab is true on a tab's own page; a phone shows every page opened from one with no tab bar, as iOS's pushed pages are. */
+const onTab = () => nav.routes().at(-1)?.name === "home";
 // The system tab bar would sit over the mark of the launch, so it comes as the mark leaves.
-effect(() => tabsShown.set(!platform.desktop && launchLeaving() && inTabs() && !focused() && !barless()));
+effect(() => tabsShown.set(!platform.desktop && launchLeaving() && inTabs() && onTab()));
 effect(() => showTray(inTabs()));
 // A page or tab the learner opens starts with the tab bar in sight.
 effect(() => {
