@@ -1,6 +1,7 @@
 import { generateProblem, type ItemDef, itemProblems, type Problem } from "@ga/content";
 import { describe, expect, it } from "vitest";
 
+import { isRecorded } from "./audio.ts";
 import { classicalPassages } from "./classical/index.ts";
 import { idiomsByGrade } from "./idioms/index.ts";
 import { compileChinese } from "./index.ts";
@@ -39,6 +40,14 @@ describe("items", { timeout: 300_000 }, () => {
     expect(characters.filter((i) => i.faces.some((f) => f.face === "produce")).length).toBe(3000);
     expect(texts.length).toBe(recitedPoems.length + classicalPassages.length);
     expect(new Set(items.map((i) => i.id)).size).toBe(items.length);
+  });
+
+  it("plays a recording made of every word and character", () => {
+    const unheard = items
+      .filter((i) => i.kind !== "text")
+      .filter((i) => !i.card.audio?.length || !i.card.audio.every(isRecorded))
+      .map((i) => i.card.text);
+    expect(unheard).toEqual([]);
   });
 
   it("asks a character, and no other of its batch, from each of its faces", () => {

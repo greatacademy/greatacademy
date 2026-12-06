@@ -67,6 +67,8 @@ const known = new Set((chosen.subject.reading ?? []).map((u) => u.id));
 for (const id of values.unit ?? []) if (!known.has(id)) throw new Error(`unknown reading unit ${id}`);
 // Problems of Chinese that are read aloud ask for their recordings only as they are generated, so they are sampled first.
 if (name === "chinese") askChineseRecordings();
+// The items kept by heart ask for the recordings their cards play as they are built.
+chosen.subject.items?.();
 const wanted = chosen.wanted();
 const choice = values.all ? {} : { units: new Set(values.unit), kinds: new Set(values.kind) };
 const jobs = plan(wanted, choice, madeNow(), values.limit ? Number(values.limit) : Infinity);

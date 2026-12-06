@@ -54,7 +54,10 @@ const inBatch = (face: ItemFaceDef["face"], topic: string, kp: string, i: number
   return { face, topic, kp: `${topic}-${kp}`, seeds, period: CHILD_SEEDS };
 };
 
-/** characterItems are the characters of the native grades: read and told apart in their recognition batch, written from memory in their writing batch. */
+/**
+ * characterItems are the characters of the native grades: read and told apart in their recognition batch, written from
+ * memory in their writing batch. The card plays the first word that uses the character, which is the one its device voice says.
+ */
 function characterItems(): readonly ItemDef[] {
   const written = new Map<string, ItemFaceDef>();
   for (const g of handwritingByGrade)
@@ -75,7 +78,14 @@ function characterItems(): readonly ItemDef[] {
         out.push({
           id: characterItemId(e.char),
           kind: "character",
-          card: { text: e.char, reading: e.reading, details: t(words, words), say: e.words[0].text, sayLang: "zh-CN" },
+          card: {
+            text: e.char,
+            reading: e.reading,
+            details: t(words, words),
+            audio: [heard(e.words[0].text)],
+            say: e.words[0].text,
+            sayLang: "zh-CN",
+          },
           faces: [
             inBatch("recognize", b.topic.id, "reading", i, n),
             inBatch("recall", b.topic.id, "writing", i, n),
@@ -163,7 +173,7 @@ interface Taught {
 /**
  * nativeWords are the words and idioms of the native batches. Every knowledge point of these topics is a choice whose
  * bank goes through the batch four times: the word is recognized as the one a meaning describes and recalled into the
- * gap of a sentence. Nothing asks it written, so it has no third face of its own.
+ * gap of a sentence. Nothing asks it written, so it has no third face of its own. The card plays the word said alone.
  */
 function nativeWords(): readonly Taught[] {
   const batches = [
@@ -176,6 +186,7 @@ function nativeWords(): readonly Taught[] {
       reading: w.pinyin,
       meaning: w.meaning,
       sentences: w.sentences,
+      audio: heard(w.text),
       faces: [
         inBatch("recognize", b.topic, "meaning", i, b.words.length, SETS),
         inBatch("recall", b.topic, "use", i, b.words.length, SETS),
