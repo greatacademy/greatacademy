@@ -53,6 +53,9 @@ const ADDED: readonly (readonly [char: string, readings: string, where: string])
   ["潦", "liáo", "潦倒新停浊酒杯"],
   ["鹄", "hú", "一心以为有鸿鹄将至"],
   ["笼", "lǒng", "笼盖四野"],
+  ["琢", "zhuó", "玉不琢，不成器"],
+  ["朝", "zhāo", "朝霞不出门"],
+  ["葛", "gě", "顶个诸葛亮"],
 ];
 
 /**

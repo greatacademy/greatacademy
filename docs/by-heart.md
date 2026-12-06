@@ -118,12 +118,7 @@ On the web, Learn shows a card for By Heart, after the tasks and marked optional
 
 **English.** The words of the level courses and of the native courses. No standard the subject follows lists texts to learn by heart, so it has none; rhymes may be added if one does.
 
-**What is still to be made**, none of it needed to begin:
-
-- recordings for the words and idioms of the native Chinese grades from the third on, and for the word each character item reads;
-- American and British phonetic spellings for English words, and British recordings of them;
-- the recited texts the standard asks for and the courses do not yet hold ([Chinese Curriculum §18](chinese-curriculum.md));
-- pictures for the native Chinese words, decided once the pictures now being drawn are done.
+**Resources.** Every Chinese word and character item plays a recording: a word said alone, a character the first word that uses it. Every English word card shows an American and a British phonetic spelling, each with its recording; the spellings come from [Word Atlas](https://github.com/designfuchen/word-atlas) where it has the word, and are otherwise made by one model and checked by a second, each recording its source. Grades 1 and 2 hold 10 recited texts fewer than the standard asks, as nothing else their textbook asks to recite is a text of lines in the public domain ([Chinese Curriculum §18](chinese-curriculum.md)). Pictures for the native Chinese words are still to be decided, once the pictures now being drawn are done.
 
 A recording may come from another vendor or voice than its neighbors; each records where it came from, so that a subject can be recorded again in one voice later. Texts are recited by typing: typing every line in order already shows that a text is held, so By Heart never asks one aloud.
 

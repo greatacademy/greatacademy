@@ -15,7 +15,7 @@ const DATA = `
 郝 hǎo 靳 jìn 谗 chán 眇 miǎo 黍 shǔ 讫 qì 蝦 xiā 谛 dì 浜 bāng 湛 zhàn 溴 xiù 隼 sǔn 丕 pī 砺 lì 札 zhá 锨 xiān
 剀 kǎi 竽 yú 腑 fǔ 伫 zhù 剁 duò 蚱 zhà 胱 guāng
 邸 dǐ 磺 huáng 砣 tuó 黏 nián 囿 yòu 噜 lū 仟 qiān 穑 sè 霆 tíng 仃 dīng 喔 wō 瑶 yáo 峤 qiáo 鸢 yuān 鹂 lí 绦 tāo
-穹 qióng 鹭 lù 蓑 suō 笠 lì 鹳 guàn 纶 lún 莓 méi 喵 miāo 腭 è 咎 jiù
+穹 qióng 鹭 lù 蓑 suō 笠 lì 鹳 guàn 纶 lún 莓 méi 喵 miāo 腭 è 咎 jiù 畦 qí 蛰 zhé
 `;
 
 /** rareReadings are the readings of the rarer look-alikes, by character. */

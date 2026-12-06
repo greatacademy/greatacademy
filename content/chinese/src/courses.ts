@@ -178,6 +178,16 @@ const HELD_AGAIN: Readonly<Record<number, { readonly poems: readonly string[]; r
   11: { poems: [], passages: ["recite-da-dao-zhi-xing"] },
 };
 
+/** recitationModules are a grade's modules of recitation: its poems, and its sayings, if it has any. */
+function recitationModules(grade: number): readonly ModuleDef[] {
+  const of = (sayings: boolean) =>
+    recitedPoems.filter((p) => p.grade === grade && (p.poem.kind === "sayings") === sayings).map((p) => p.topic.id);
+  return [
+    { title: t("Classical Poems", "古诗词"), topics: of(false) },
+    ...(of(true).length > 0 ? [{ title: t("Sayings and Rhymes", "名言、谚语与韵文"), topics: of(true) }] : []),
+  ];
+}
+
 /** classicalModules are a grade's modules of classical language, those it has. */
 function classicalModules(grade: number): readonly ModuleDef[] {
   const passages = [...ofGrade(classicalPassages, grade), ...(HELD_AGAIN[grade]?.passages ?? [])];
@@ -291,7 +301,7 @@ function gradeCourse(grade: number, description: CourseDef["description"]): Cour
       ...readingAloudUnits(grade),
       {
         title: t("Recitation", "积累与背诵"),
-        modules: [{ title: t("Classical Poems", "古诗词"), topics: recitedPoems.filter((p) => p.grade === grade).map((p) => p.topic.id) }],
+        modules: recitationModules(grade),
       },
       ...(classicalModules(grade).length > 0 ? [{ title: t("Classical Chinese", "文言"), modules: classicalModules(grade) }] : []),
     ],

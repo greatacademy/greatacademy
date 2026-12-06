@@ -472,10 +472,10 @@ The compulsory standard's appendix recommends 75 poems for grades 1 to 6 and 60 
 
 | Stage | Recited | Of them on the list | List texts missing | Not on the list | Stage asks for |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| Grades 1 and 2 | 27 | 22 | — | 5 | 50 |
-| Grades 3 and 4 | 39 | 26 | — | 13 | 50 |
-| Grades 5 and 6 | 51 | 27 | — | 24 | 60 |
-| Grades 1 to 6 | 117 | 75 | — | 42 | 160 |
+| Grades 1 and 2 | 40 | 22 | — | 18 | 50 |
+| Grades 3 and 4 | 50 | 26 | — | 24 | 50 |
+| Grades 5 and 6 | 60 | 27 | — | 33 | 60 |
+| Grades 1 to 6 | 150 | 75 | — | 75 | 160 |
 | Grades 7 to 9 | 82 | 62 (60 list items) | — | 20 | 80 |
 | Senior | 86 | 73 (72 list items, two of them held again) | — | 13 | 72 |
 
@@ -503,7 +503,18 @@ The rest of each stage's number comes only from classical poems in the public do
 | 5 | 蝉, 乞巧, 长相思（山一程）, 观书有感（其二）, 鸟鸣涧, 山居秋暝 |
 | 6 | 过故人庄, 寒食, 迢迢牵牛星, 十五夜望月, 采薇（节选）, 闻官军收河南河北, 卜算子·送鲍浩然之浙东, 浣溪沙（山下兰芽短浸溪）, 清平乐（春归何处） |
 
-山居秋暝 is on the senior list, not the compulsory one; grade 5 holds it because its textbook teaches it in the same lesson as 枫桥夜泊 and 长相思. With them the stages hold 27, 39 and 51 texts against the 50, 50 and 60 asked for, and the rest stays a gap: 23 in grades 1 and 2, 11 in grades 3 and 4 and 9 in grades 5 and 6. The textbooks' nursery rhymes and their other classical prose would close part of it once the textbooks' own recitation requirements are confirmed. Each text is a recitation topic as in §7.
+山居秋暝 is on the senior list, not the compulsory one; grade 5 holds it because its textbook teaches it in the same lesson as 枫桥夜泊 and 长相思. With them the stages hold 27, 39 and 51 poems and passages. The rest of each stage's number comes from what else the textbook of the same grade asks to recite and is in the public domain: its classical prose, and the sayings, proverbs, couplets and folk rhymes it gathers under 日积月累 or teaches as a lesson of 识字, each group whole, in the grade and the order the textbook teaches it. The textbook gives a group no title; the subject names each by what it is about. Left out are the textbook's own rhymes and adaptations, such as 对韵歌, 古对今 and 金木水火土, its modern texts, groups of single words or idioms, which are not a text to recite, and groups with a text not yet in the public domain:
+
+| Grade | Added classical prose | Added sayings and rhymes |
+| :--- | :--- | :--- |
+| 1 | — | 惜时俗语 (一年之计在于春), 俗语四则 (种瓜得瓜), 人之初 (from the *Three Character Classic*), 气象谚语, 读书名言 |
+| 2 | — | 对联三副 (有山皆图画), 名胜俗语 (桂林山水甲天下), 立志名言, 数九歌, 助人俗语 (予人玫瑰), 诚信名言, 弟子规（节选）, 二十四节气歌 |
+| 3 | 司马光 | 明理俗语 (灯不拨不亮), 团结俗语 (人心齐，泰山移), 仁爱名言, 改过名言 |
+| 4 | 精卫填海, 王戎不取道旁李 | 好问名言, 秋季农谚, 对联四副 (白马西风塞上), 自强名言 |
+| 5 | 少年中国说（节选）, 古人谈读书, 自相矛盾 | 勤俭名言, 义利名言 |
+| 6 | 两小儿辩日 | 爱国名言, 人生俗语 (有意栽花花不发), 变通名言 |
+
+With them the stages hold 40, 50 and 60 texts against the 50, 50 and 60 asked for. Grades 1 and 2 stay 10 short: what else their textbook asks to recite is modern, its own rhymes, two-part allegorical sayings (歇后语) or the list of the twelve animals (十二生肖), none of them a text of lines the subject may hold. Each text is a recitation topic as in §7; a grade's sayings and rhymes stand in a module of their own after its poems, and a group of three sayings is three lines.
 
 The grades of the textbook poems are those of two published lists of the 112 poems of the edition used from 2019, which disagree on a few poems of grade 5 (寒菊 is in one only and is left out). Poems by authors not yet in the public domain are left out.
 
@@ -563,17 +574,17 @@ Topics a course, before and after, by strand; reading counts the whole books and
 
 | Course | Before | After | Characters | Recitation | Reading | Writing | Speaking | Other |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Grade 1 | 137 | 148 | 110 | 13 | 3 | 5 | 4 | 13 |
-| Grade 2 | 128 | 143 | 111 | 14 | 3 | 6 | 4 | 5 |
-| Grade 3 | 105 | 128 | 79 | 19 | 7 | 6 | 5 | 12 |
-| Grade 4 | 105 | 130 | 77 | 20 | 7 | 6 | 5 | 15 |
-| Grade 5 | 94 | 124 | 66 | 23 | 8 | 6 | 5 | 16 |
-| Grade 6 | 93 | 127 | 66 | 28 | 8 | 6 | 5 | 14 |
+| Grade 1 | 137 | 153 | 110 | 18 | 3 | 5 | 4 | 13 |
+| Grade 2 | 128 | 151 | 111 | 22 | 3 | 6 | 4 | 5 |
+| Grade 3 | 105 | 133 | 79 | 24 | 7 | 6 | 5 | 12 |
+| Grade 4 | 105 | 136 | 77 | 26 | 7 | 6 | 5 | 15 |
+| Grade 5 | 94 | 129 | 66 | 28 | 8 | 6 | 5 | 16 |
+| Grade 6 | 93 | 131 | 66 | 32 | 8 | 6 | 5 | 14 |
 | Grade 7 | 65 | 89 | 31 | 27 | 9 | 7 | 5 | 10 |
 | Grade 8 | 64 | 89 | 30 | 27 | 10 | 7 | 5 | 10 |
 | Grade 9 | 65 | 90 | 31 | 28 | 9 | 7 | 5 | 10 |
 | Senior required | 53 | 73 | — | 41 | 9 | 5 | 4 | 14 |
 | Senior selective | 52 | 72 | — | 45 | 7 | 4 | 3 | 13 |
-| **Native** | **961** | **1,213** | | | | | | |
+| **Native** | **961** | **1,246** | | | | | | |
 
-The 252 new places are 157 new topics of reading, writing, speaking, language and inquiry, 69 recited texts from the lists (with the second topic of the *Laozi*), 24 recited poems of the textbooks, and the two texts a senior course holds again: 山居秋暝 of grade 5 and 大道之行也 of grade 8. A topic count understates reading and writing: a recited poem is three short knowledge points, a reading topic two over ten passages, and a judged topic two pieces of writing. The reading topics need about 650 passages, of which the 99 of the reading units are a part.
+The 285 new places are 157 new topics of reading, writing, speaking, language and inquiry, 69 recited texts from the lists (with the second topic of the *Laozi*), 24 recited poems of the textbooks, 33 groups of sayings and classical passages the textbooks teach to recite, and the two texts a senior course holds again: 山居秋暝 of grade 5 and 大道之行也 of grade 8. A topic count understates reading and writing: a recited poem is three short knowledge points, a reading topic two over ten passages, and a judged topic two pieces of writing. The reading topics need about 650 passages, of which the 99 of the reading units are a part.

@@ -100,13 +100,13 @@ B1 items ─► BG1 ─► B2 memory ─► BG2 ─► B3 storage, API ─► B4
 
 | Stage | State |
 | :--- | :--- |
-| 1 Items | Done. Chinese declares 3,499 characters, 283 recited texts and 11,481 words; every face of every item sampled asks that item |
+| 1 Items | Done. Chinese declares 3,499 characters, 283 recited texts (316 since B7.4) and 11,481 words; every face of every item sampled asks that item |
 | 2 Memory | Done; gate BG2 met in the form given above |
 | 3 Storage and API | Done: the item state is stored beside the learner's (migration 0028), and the service's tests pass |
 | 4 Web | Built and checked in a browser against a local server, with characters and a text; gate BG3, two weeks of a learner's use on the live site, is still to come |
 | 5 More items | Done: the Chinese words and idioms, the words of the levels, and 10,183 English words |
 | 6 Apps | Done: the app's tests pass, and the page and a session were run on the Android phone and on the iPhone against a local server |
-| 7 Resources | Not begun. Pictures for the native Chinese words are decided once the pictures now being drawn are done |
+| 7 Resources | B7.1 to B7.3 done: a recording on every Chinese word and character item, and two readings and recordings on every English word. B7.4 adds 33 of the 43 texts; grades 1 and 2 stay 10 short, since nothing else their textbook asks to recite is a text of lines in the public domain. Pictures for the native Chinese words are decided once the pictures now being drawn are done |
 | 8 Fitting | Waits for real `recall` events |
 
 Two things differ from the plan as first written. A word that two courses teach is one item with a face from each ([By Heart §2](by-heart.md#2-items)), where the plan had one face of a kind. And the app opens By Heart from a card on Learn rather than from a tab of its own, since its tab bar holds four.

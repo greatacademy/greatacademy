@@ -33,15 +33,20 @@ export interface Line {
   readonly miswritten: readonly (readonly [string, string])[];
 }
 
-/** Kind is whether a recited text is a poem or a passage of classical prose. */
-export type Kind = "poem" | "prose";
+/**
+ * Kind is whether a recited text is a poem, a passage of classical prose, or sayings: the sayings, proverbs, couplets and
+ * rhymes a textbook gathers under 日积月累 or teaches to recite in its 识字 lessons, set out a line a row as a poem is.
+ */
+export type Kind = "poem" | "prose" | "sayings";
 
-/** Poem is a poem or a passage of classical prose to recite. */
+/** Poem is a poem, a passage of classical prose or a group of sayings to recite. */
 export interface Poem {
   readonly id: string;
   readonly kind: Kind;
   readonly title: Text;
+  /** author is the poet or writer; for sayings, what they are and where they come from, as 名言（《论语》《荀子》）. */
   readonly author: Text;
+  /** dynasty is the author's; sayings of no one time have none, written `-` in the data and empty here. */
   readonly dynasty: Text;
   readonly lines: readonly Line[];
 }
@@ -55,7 +60,8 @@ const CLOSING = /[，。？！；、：”’]+$/u;
  * parsePoems reads poems separated by blank lines. A poem's first line is its id, title in Chinese and in English, author
  * in Chinese and in English and dynasty in Chinese and in English, separated by ` | `; each line after it is a line of the
  * poem with its mark, what it means, and its miswritings as `right>wrong` separated by spaces. A line of prose may hold
- * marks within it and end with a colon or quotation marks.
+ * marks within it and end with a colon or quotation marks. Sayings are read as a poem is; a group of three sayings
+ * may have three lines, each with three miswritings, so that its options of writing stay distinct.
  */
 export function parsePoems(data: string, kind: Kind = "poem"): readonly Poem[] {
   return data
@@ -73,7 +79,7 @@ export function parsePoems(data: string, kind: Kind = "poem"): readonly Poem[] {
         const parts = row.split(" | ");
         if (parts.length !== 3) throw new Error(`poem data: ${row}`);
         const [withMark, meaning, wrong] = parts as [string, string, string];
-        const mark = kind === "poem" ? withMark.slice(-1) : (CLOSING.exec(withMark)?.[0] ?? "");
+        const mark = kind === "prose" ? (CLOSING.exec(withMark)?.[0] ?? "") : withMark.slice(-1);
         if (![...mark].some((m) => MARKS.includes(m) || m === "：")) throw new Error(`poem data: no mark after ${withMark}`);
         const text = withMark.slice(0, -mark.length).replace(/[“”‘’《》]/gu, "");
         const miswritten = wrong.split(" ").map((pair): [string, string] => {
@@ -85,8 +91,14 @@ export function parsePoems(data: string, kind: Kind = "poem"): readonly Poem[] {
         if (miswritten.length < 2) throw new Error(`poem data: ${text} needs two miswritings`);
         return { text, mark, shown: withMark, meaning: closedQuotes(meaning), miswritten };
       });
-      if (lines.length < 4 || new Set(lines.map((l) => l.text)).size !== lines.length) throw new Error(`poem data: the lines of ${zh}`);
-      return { id, kind, title: t(en, zh), author: t(authorEn, author), dynasty: t(dynastyEn, dynasty), lines };
+      const fewest = kind === "sayings" ? 3 : 4;
+      if (lines.length < fewest || new Set(lines.map((l) => l.text)).size !== lines.length)
+        throw new Error(`poem data: the lines of ${zh}`);
+      if (lines.length === 3 && lines.some((l) => l.miswritten.length < 3))
+        throw new Error(`poem data: ${zh} needs three miswritings a line`);
+      const none = dynasty === "-";
+      if (none && kind !== "sayings") throw new Error(`poem data: ${zh} needs a dynasty`);
+      return { id, kind, title: t(en, zh), author: t(authorEn, author), dynasty: none ? t("", "") : t(dynastyEn, dynasty), lines };
     });
 }
 
@@ -127,7 +139,26 @@ const WORDS = {
     meaningEn: "Say what each sentence means in modern Chinese.",
     meaningZh: "文言文的每一句都要能用现代汉语说出意思。",
   },
+  sayings: {
+    text: "text",
+    line: "line",
+    Lines: "Lines",
+    one: "话",
+    lines: "句子",
+    recite: "句子",
+    whole: "文",
+    this: "这些句子",
+    sense: "意思",
+    meaningEn: "Each line says something worth keeping; know what it says.",
+    meaningZh: "每一句都讲了一个道理或一件事，要理解它的意思。",
+  },
 } as const;
+
+/** byline is who wrote a text and when, as a textbook sets it under the title: 李白〔唐〕, or for sayings what they are. */
+export function byline(poem: Poem): Text {
+  const { author, dynasty } = poem;
+  return dynasty["zh-CN"] === "" ? author : t(`${author.en}, ${dynasty.en} dynasty`, `${author["zh-CN"]}〔${dynasty["zh-CN"]}〕`);
+}
 
 /** ROUNDS is how many sets of options each line is asked with when choosing by meaning or by writing. */
 const ROUNDS = 3;
@@ -161,9 +192,9 @@ export const WHOLE_TEXT = /<div class="whole-text (?:poem|prose)">[\s\S]*?<\/div
  */
 export function wholeText(poem: Poem): string {
   return [
-    `<div class="whole-text ${poem.kind}">`,
+    `<div class="whole-text ${poem.kind === "prose" ? "prose" : "poem"}">`,
     `<p class="whole-title">${poem.title["zh-CN"]}</p>`,
-    `<p class="whole-by">${poem.author["zh-CN"]}〔${poem.dynasty["zh-CN"]}〕</p>`,
+    `<p class="whole-by">${byline(poem)["zh-CN"]}</p>`,
     ...body(poem)
       .split("\n")
       .map((row) => `<p>${row}</p>`),
@@ -202,8 +233,10 @@ export function poemTopic(
   const n = lines.length;
   const title = poem.title["zh-CN"];
   const text = body(poem);
-  const head = `《${title}》\n${poem.author["zh-CN"]}〔${poem.dynasty["zh-CN"]}〕\n\n${text}`;
-  const headEn = `"${poem.title.en}" (${title}), by ${poem.author.en}, ${poem.dynasty.en} dynasty\n\n${text}`;
+  const by = byline(poem);
+  const sayings = poem.kind === "sayings";
+  const head = `《${title}》\n${by["zh-CN"]}\n\n${text}`;
+  const headEn = `"${poem.title.en}" (${title}), ${sayings ? "" : "by "}${by.en}\n\n${text}`;
   const w = WORDS[poem.kind];
   const accepted = (l: Line): readonly string[] => [...new Set([l.text, l.text + l.mark, l.text.replace(INNER, "")])];
   const errors = (l: Line): readonly string[] => l.miswritten.map((_, k) => miswrite(l, k));
@@ -218,7 +251,12 @@ export function poemTopic(
     cues.push(
       typed(`《${title}》中，“${lines[i + 1]!.text}”的上一句是什么？`, accepted(lines[i]!), [lines[i + 1]!.text, ...errors(lines[i]!)]),
     );
-  cues.push(typed(`${poem.author["zh-CN"]}的《${title}》第一句是什么？`, accepted(lines[0]!), [lines[1]!.text, ...errors(lines[0]!)]));
+  cues.push(
+    typed(`${sayings ? "" : `${poem.author["zh-CN"]}的`}《${title}》第一句是什么？`, accepted(lines[0]!), [
+      lines[1]!.text,
+      ...errors(lines[0]!),
+    ]),
+  );
   cues.push(typed(`《${title}》的最后一句是什么？`, accepted(lines[n - 1]!), [lines[n - 2]!.text, ...errors(lines[n - 1]!)]));
   for (const l of lines) {
     const kept = Math.ceil([...l.text].length / 2);
@@ -306,9 +344,20 @@ export function poemTopic(
   const first = lines[0]!;
   const last = lines[n - 1]!;
   const whole = wholeText(poem);
+  const dynasty = poem.dynasty["zh-CN"];
+  const whoEn = !sayings
+    ? `is a work by ${poem.author.en} of the ${poem.dynasty.en} dynasty`
+    : dynasty === ""
+      ? `gathers ${poem.author.en.charAt(0).toLowerCase()}${poem.author.en.slice(1)}`
+      : `comes from ${poem.author.en} of the ${poem.dynasty.en} dynasty`;
+  const whoZh = !sayings
+    ? `是${era(dynasty)}${poem.author["zh-CN"]}的作品`
+    : dynasty === ""
+      ? `是一组${poem.author["zh-CN"]}`
+      : `选自${era(dynasty)}的${poem.author["zh-CN"]}`;
   const intro = t(
-    `${whole}\n\n"${poem.title.en}" (${title}) is a work by ${poem.author.en} of the ${poem.dynasty.en} dynasty, ${n} ${w.line}s long, which opens with ${first.text} (${first.meaning}) and ends with ${last.text} (${last.meaning}).\n\nReciting is not repeating characters until they stick. Understand first what each ${w.line} says: when one picture leads to the next, the order of the ${w.line}s follows. Then mind the few characters that are easy to miswrite. The three knowledge points practise these in turn: saying the ${w.line}s in order, knowing what they mean, and writing them correctly.`,
-    `${whole}\n\n《${title}》是${era(poem.dynasty["zh-CN"])}${poem.author["zh-CN"]}的作品，共 ${n} 句：开头一句“${first.text}”，意思是${first.meaning}；结尾一句“${last.text}”，意思是${stop(last.meaning)}\n\n背诵不是把字硬记下来。先弄懂每一句写了什么：意思一句接着一句，句子的先后也就记住了；再留心几个容易写错的字。下面三个知识点依次练这三件事：按顺序背出${w.lines}、理解${w.sense}、正确书写。`,
+    `${whole}\n\n"${poem.title.en}" (${title}) ${whoEn}, ${n} ${w.line}s long, which opens with ${first.text} (${first.meaning}) and ends with ${last.text} (${last.meaning}).\n\nReciting is not repeating characters until they stick. Understand first what each ${w.line} says: when one picture leads to the next, the order of the ${w.line}s follows. Then mind the few characters that are easy to miswrite. The three knowledge points practise these in turn: saying the ${w.line}s in order, knowing what they mean, and writing them correctly.`,
+    `${whole}\n\n《${title}》${whoZh}，共 ${n} 句：开头一句“${first.text}”，意思是${first.meaning}；结尾一句“${last.text}”，意思是${stop(last.meaning)}\n\n背诵不是把字硬记下来。先弄懂每一句写了什么：意思一句接着一句，句子的先后也就记住了；再留心几个容易写错的字。下面三个知识点依次练这三件事：按顺序背出${w.lines}、理解${w.sense}、正确书写。`,
   );
 
   const a = lines[1]!;
@@ -336,7 +385,9 @@ export function poemTopic(
   return {
     id: poem.id,
     title: poem.title,
-    summary: t(`Reciting "${poem.title.en}" by ${poem.author.en}.`, `背诵${poem.author["zh-CN"]}的《${title}》。`),
+    summary: sayings
+      ? t(`Reciting "${poem.title.en}".`, `背诵《${title}》。`)
+      : t(`Reciting "${poem.title.en}" by ${poem.author.en}.`, `背诵${poem.author["zh-CN"]}的《${title}》。`),
     intro,
     prerequisites: [...prerequisites],
     encompasses: [],

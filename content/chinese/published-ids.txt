@@ -2667,10 +2667,12 @@ topic reading-aloud-6 reading-aloud-6-texts
 topic reading-aloud-7 reading-aloud-7-texts
 topic reading-aloud-8 reading-aloud-8-texts
 topic reading-aloud-9 reading-aloud-9-texts
+topic recite-ai-guo-ming-yan recite-ai-guo-ming-yan-lines recite-ai-guo-ming-yan-meaning recite-ai-guo-ming-yan-writing
 topic recite-ai-lian-shuo recite-ai-lian-shuo-lines recite-ai-lian-shuo-meaning recite-ai-lian-shuo-writing
 topic recite-bai-xue-ge recite-bai-xue-ge-lines recite-bai-xue-ge-meaning recite-bai-xue-ge-writing
 topic recite-bao-ren-an-shu recite-bao-ren-an-shu-lines recite-bao-ren-an-shu-meaning recite-bao-ren-an-shu-writing
 topic recite-bei-ming-you-yu recite-bei-ming-you-yu-lines recite-bei-ming-you-yu-meaning recite-bei-ming-you-yu-writing
+topic recite-bian-tong-ming-yan recite-bian-tong-ming-yan-lines recite-bian-tong-ming-yan-meaning recite-bian-tong-ming-yan-writing
 topic recite-bie-dong-da recite-bie-dong-da-lines recite-bie-dong-da-meaning recite-bie-dong-da-writing
 topic recite-bo-chuan-gua-zhou recite-bo-chuan-gua-zhou-lines recite-bo-chuan-gua-zhou-meaning recite-bo-chuan-gua-zhou-writing
 topic recite-bo-qin-huai recite-bo-qin-huai-lines recite-bo-qin-huai-meaning recite-bo-qin-huai-writing
@@ -2690,6 +2692,7 @@ topic recite-chang-xiang-si-na-lan recite-chang-xiang-si-na-lan-lines recite-cha
 topic recite-chao-tian-zi-yong-la-ba recite-chao-tian-zi-yong-la-ba-lines recite-chao-tian-zi-yong-la-ba-meaning recite-chao-tian-zi-yong-la-ba-writing
 topic recite-chen-qing-biao recite-chen-qing-biao-lines recite-chen-qing-biao-meaning recite-chen-qing-biao-writing
 topic recite-chen-tai-qiu recite-chen-tai-qiu-lines recite-chen-tai-qiu-meaning recite-chen-tai-qiu-writing
+topic recite-cheng-xin-ming-yan recite-cheng-xin-ming-yan-lines recite-cheng-xin-ming-yan-meaning recite-cheng-xin-ming-yan-writing
 topic recite-chi-bi recite-chi-bi-lines recite-chi-bi-meaning recite-chi-bi-writing
 topic recite-chi-bi-fu recite-chi-bi-fu-lines recite-chi-bi-fu-meaning recite-chi-bi-fu-writing
 topic recite-chi-le-ge recite-chi-le-ge-lines recite-chi-le-ge-meaning recite-chi-le-ge-writing
@@ -2721,10 +2724,14 @@ topic recite-deng-kuai-ge recite-deng-kuai-ge-lines recite-deng-kuai-ge-meaning 
 topic recite-deng-tai-shan-ji recite-deng-tai-shan-ji-lines recite-deng-tai-shan-ji-meaning recite-deng-tai-shan-ji-writing
 topic recite-deng-you-zhou-tai-ge recite-deng-you-zhou-tai-ge-lines recite-deng-you-zhou-tai-ge-meaning recite-deng-you-zhou-tai-ge-writing
 topic recite-deng-yue-yang-lou recite-deng-yue-yang-lou-lines recite-deng-yue-yang-lou-meaning recite-deng-yue-yang-lou-writing
+topic recite-di-zi-gui recite-di-zi-gui-lines recite-di-zi-gui-meaning recite-di-zi-gui-writing
 topic recite-ding-feng-bo recite-ding-feng-bo-lines recite-ding-feng-bo-meaning recite-ding-feng-bo-writing
 topic recite-du-jing-men-song-bie recite-du-jing-men-song-bie-lines recite-du-jing-men-song-bie-meaning recite-du-jing-men-song-bie-writing
+topic recite-du-shu-ming-yan recite-du-shu-ming-yan-lines recite-du-shu-ming-yan-meaning recite-du-shu-ming-yan-writing
 topic recite-du-zuo-jing-ting-shan recite-du-zuo-jing-ting-shan-lines recite-du-zuo-jing-ting-shan-meaning recite-du-zuo-jing-ting-shan-writing
 topic recite-duan-ge-xing recite-duan-ge-xing-lines recite-duan-ge-xing-meaning recite-duan-ge-xing-writing
+topic recite-dui-lian-san-fu recite-dui-lian-san-fu-lines recite-dui-lian-san-fu-meaning recite-dui-lian-san-fu-writing
+topic recite-dui-lian-si-fu recite-dui-lian-si-fu-lines recite-dui-lian-si-fu-meaning recite-dui-lian-si-fu-writing
 topic recite-e-mei-shan-yue-ge recite-e-mei-shan-yue-ge-lines recite-e-mei-shan-yue-ge-meaning recite-e-mei-shan-yue-ge-writing
 topic recite-e-pang-gong-fu recite-e-pang-gong-fu-lines recite-e-pang-gong-fu-meaning recite-e-pang-gong-fu-writing
 topic recite-feng-li-qiao recite-feng-li-qiao-lines recite-feng-li-qiao-meaning recite-feng-li-qiao-writing
@@ -2732,9 +2739,11 @@ topic recite-feng-luo-yin recite-feng-luo-yin-lines recite-feng-luo-yin-meaning 
 topic recite-feng-qiao-ye-bo recite-feng-qiao-ye-bo-lines recite-feng-qiao-ye-bo-meaning recite-feng-qiao-ye-bo-writing
 topic recite-feng-ru-jing-shi recite-feng-ru-jing-shi-lines recite-feng-ru-jing-shi-meaning recite-feng-ru-jing-shi-writing
 topic recite-fu-rong-lou recite-fu-rong-lou-lines recite-fu-rong-lou-meaning recite-fu-rong-lou-writing
+topic recite-gai-guo-ming-yan recite-gai-guo-ming-yan-lines recite-gai-guo-ming-yan-meaning recite-gai-guo-ming-yan-writing
 topic recite-gan-wen-fu-zi recite-gan-wen-fu-zi-lines recite-gan-wen-fu-zi-meaning recite-gan-wen-fu-zi-writing
 topic recite-gu-dai-wen-lun recite-gu-dai-wen-lun-lines recite-gu-dai-wen-lun-meaning recite-gu-dai-wen-lun-writing
 topic recite-gu-lang-yue-xing recite-gu-lang-yue-xing-lines recite-gu-lang-yue-xing-meaning recite-gu-lang-yue-xing-writing
+topic recite-gu-ren-tan-du-shu recite-gu-ren-tan-du-shu-lines recite-gu-ren-tan-du-shu-meaning recite-gu-ren-tan-du-shu-writing
 topic recite-gua-ren-zhi-yu-guo recite-gua-ren-zhi-yu-guo-lines recite-gua-ren-zhi-yu-guo-meaning recite-gua-ren-zhi-yu-guo-writing
 topic recite-guan-cang-hai recite-guan-cang-hai-lines recite-guan-cang-hai-meaning recite-guan-cang-hai-writing
 topic recite-guan-ju recite-guan-ju-lines recite-guan-ju-meaning recite-guan-ju-writing
@@ -2748,6 +2757,7 @@ topic recite-guo-gu-ren-zhuang recite-guo-gu-ren-zhuang-lines recite-guo-gu-ren-
 topic recite-guo-ling-ding-yang recite-guo-ling-ding-yang-lines recite-guo-ling-ding-yang-meaning recite-guo-ling-ding-yang-writing
 topic recite-guo-qin-lun recite-guo-qin-lun-lines recite-guo-qin-lun-meaning recite-guo-qin-lun-writing
 topic recite-han-shi recite-han-shi-lines recite-han-shi-meaning recite-han-shi-writing
+topic recite-hao-wen-ming-yan recite-hao-wen-ming-yan-lines recite-hao-wen-ming-yan-meaning recite-hao-wen-ming-yan-writing
 topic recite-he-xin-lang-guo-mai recite-he-xin-lang-guo-mai-lines recite-he-xin-lang-guo-mai-meaning recite-he-xin-lang-guo-mai-writing
 topic recite-hong-men-yan recite-hong-men-yan-lines recite-hong-men-yan-meaning recite-hong-men-yan-writing
 topic recite-hu-xin-ting-kan-xue recite-hu-xin-ting-kan-xue-lines recite-hu-xin-ting-kan-xue-meaning recite-hu-xin-ting-kan-xue-writing
@@ -2777,9 +2787,11 @@ topic recite-jiang-nan-feng-li-gui-nian recite-jiang-nan-feng-li-gui-nian-lines 
 topic recite-jiang-pan-du-bu recite-jiang-pan-du-bu-lines recite-jiang-pan-du-bu-meaning recite-jiang-pan-du-bu-writing
 topic recite-jiang-shang-yu-zhe recite-jiang-shang-yu-zhe-lines recite-jiang-shang-yu-zhe-meaning recite-jiang-shang-yu-zhe-writing
 topic recite-jiang-xue recite-jiang-xue-lines recite-jiang-xue-meaning recite-jiang-xue-writing
+topic recite-jie-qi-ge recite-jie-qi-ge-lines recite-jie-qi-ge-meaning recite-jie-qi-ge-writing
 topic recite-jie-zi-shu recite-jie-zi-shu-lines recite-jie-zi-shu-meaning recite-jie-zi-shu-writing
 topic recite-jin-se recite-jin-se-lines recite-jin-se-meaning recite-jin-se-writing
 topic recite-jing-nu recite-jing-nu-lines recite-jing-nu-meaning recite-jing-nu-writing
+topic recite-jing-wei-tian-hai recite-jing-wei-tian-hai-lines recite-jing-wei-tian-hai-meaning recite-jing-wei-tian-hai-writing
 topic recite-jing-ye-si recite-jing-ye-si-lines recite-jing-ye-si-meaning recite-jing-ye-si-writing
 topic recite-jiu-yue-jiu-ri recite-jiu-yue-jiu-ri-lines recite-jiu-yue-jiu-ri-meaning recite-jiu-yue-jiu-ri-writing
 topic recite-jue-ju-chi-ri recite-jue-ju-chi-ri-lines recite-jue-ju-chi-ri-meaning recite-jue-ju-chi-ri-writing
@@ -2791,6 +2803,8 @@ topic recite-lao-zi-liu-zhang recite-lao-zi-liu-zhang-lines recite-lao-zi-liu-zh
 topic recite-lao-zi-si-zhang recite-lao-zi-si-zhang-lines recite-lao-zi-si-zhang-meaning recite-lao-zi-si-zhang-writing
 topic recite-li-ping-kong-hou-yin recite-li-ping-kong-hou-yin-lines recite-li-ping-kong-hou-yin-meaning recite-li-ping-kong-hou-yin-writing
 topic recite-li-sao recite-li-sao-lines recite-li-sao-meaning recite-li-sao-writing
+topic recite-li-zhi-ming-yan recite-li-zhi-ming-yan-lines recite-li-zhi-ming-yan-meaning recite-li-zhi-ming-yan-writing
+topic recite-liang-xiao-er-bian-ri recite-liang-xiao-er-bian-ri-lines recite-liang-xiao-er-bian-ri-meaning recite-liang-xiao-er-bian-ri-writing
 topic recite-liang-zhou-ci-wang-han recite-liang-zhou-ci-wang-han-lines recite-liang-zhou-ci-wang-han-meaning recite-liang-zhou-ci-wang-han-writing
 topic recite-liang-zhou-ci-wang-zhi-huan recite-liang-zhou-ci-wang-zhi-huan-lines recite-liang-zhou-ci-wang-zhi-huan-meaning recite-liang-zhou-ci-wang-zhi-huan-writing
 topic recite-lin-an-chun-yu recite-lin-an-chun-yu-lines recite-lin-an-chun-yu-meaning recite-lin-an-chun-yu-writing
@@ -2811,6 +2825,8 @@ topic recite-meng recite-meng-lines recite-meng-meaning recite-meng-writing
 topic recite-meng-you-tian-mu recite-meng-you-tian-mu-lines recite-meng-you-tian-mu-meaning recite-meng-you-tian-mu-writing
 topic recite-min-nong-chu-he recite-min-nong-chu-he-lines recite-min-nong-chu-he-meaning recite-min-nong-chu-he-writing
 topic recite-min-nong-chun-zhong recite-min-nong-chun-zhong-lines recite-min-nong-chun-zhong-meaning recite-min-nong-chun-zhong-writing
+topic recite-ming-li-su-yu recite-ming-li-su-yu-lines recite-ming-li-su-yu-meaning recite-ming-li-su-yu-writing
+topic recite-ming-sheng-su-yu recite-ming-sheng-su-yu-lines recite-ming-sheng-su-yu-meaning recite-ming-sheng-su-yu-writing
 topic recite-mo-mei recite-mo-mei-lines recite-mo-mei-meaning recite-mo-mei-writing
 topic recite-mu-jiang-yin recite-mu-jiang-yin-lines recite-mu-jiang-yin-meaning recite-mu-jiang-yin-writing
 topic recite-mu-lan-ci recite-mu-lan-ci-lines recite-mu-lan-ci-meaning recite-mu-lan-ci-writing
@@ -2827,17 +2843,23 @@ topic recite-pu-sa-man-xiao-shan recite-pu-sa-man-xiao-shan-lines recite-pu-sa-m
 topic recite-pu-sa-man-zao-kou recite-pu-sa-man-zao-kou-lines recite-pu-sa-man-zao-kou-meaning recite-pu-sa-man-zao-kou-writing
 topic recite-qi-huan-jin-wen recite-qi-huan-jin-wen-lines recite-qi-huan-jin-wen-meaning recite-qi-huan-jin-wen-writing
 topic recite-qi-qiao recite-qi-qiao-lines recite-qi-qiao-meaning recite-qi-qiao-writing
+topic recite-qi-xiang-yan-yu recite-qi-xiang-yan-yu-lines recite-qi-xiang-yan-yu-meaning recite-qi-xiang-yan-yu-writing
 topic recite-qian-tang-hu-chun-xing recite-qian-tang-hu-chun-xing-lines recite-qian-tang-hu-chun-xing-meaning recite-qian-tang-hu-chun-xing-writing
+topic recite-qin-jian-ming-yan recite-qin-jian-ming-yan-lines recite-qin-jian-ming-yan-meaning recite-qin-jian-ming-yan-writing
 topic recite-qing-ming recite-qing-ming-lines recite-qing-ming-meaning recite-qing-ming-writing
 topic recite-qing-ping-yue-chun-gui recite-qing-ping-yue-chun-gui-lines recite-qing-ping-yue-chun-gui-meaning recite-qing-ping-yue-chun-gui-writing
 topic recite-qing-ping-yue-cun-ju recite-qing-ping-yue-cun-ju-lines recite-qing-ping-yue-cun-ju-meaning recite-qing-ping-yue-cun-ju-writing
 topic recite-qing-yu-an-yuan-xi recite-qing-yu-an-yuan-xi-lines recite-qing-yu-an-yuan-xi-meaning recite-qing-yu-an-yuan-xi-writing
 topic recite-qiu-ci recite-qiu-ci-lines recite-qiu-ci-meaning recite-qiu-ci-writing
+topic recite-qiu-ji-nong-yan recite-qiu-ji-nong-yan-lines recite-qiu-ji-nong-yan-meaning recite-qiu-ji-nong-yan-writing
 topic recite-qiu-ye-jiang-xiao recite-qiu-ye-jiang-xiao-lines recite-qiu-ye-jiang-xiao-meaning recite-qiu-ye-jiang-xiao-writing
 topic recite-qu-yuan-lie-zhuan recite-qu-yuan-lie-zhuan-lines recite-qu-yuan-lie-zhuan-meaning recite-qu-yuan-lie-zhuan-writing
 topic recite-quan-xue recite-quan-xue-lines recite-quan-xue-meaning recite-quan-xue-writing
 topic recite-que-qiao-xian recite-que-qiao-xian-lines recite-que-qiao-xian-meaning recite-que-qiao-xian-writing
+topic recite-ren-ai-ming-yan recite-ren-ai-ming-yan-lines recite-ren-ai-ming-yan-meaning recite-ren-ai-ming-yan-writing
 topic recite-ren-jie-you-bu-ren-ren recite-ren-jie-you-bu-ren-ren-lines recite-ren-jie-you-bu-ren-ren-meaning recite-ren-jie-you-bu-ren-ren-writing
+topic recite-ren-sheng-su-yu recite-ren-sheng-su-yu-lines recite-ren-sheng-su-yu-meaning recite-ren-sheng-su-yu-writing
+topic recite-ren-zhi-chu recite-ren-zhi-chu-lines recite-ren-zhi-chu-meaning recite-ren-zhi-chu-writing
 topic recite-sai-xia-qu-lu-lun recite-sai-xia-qu-lu-lun-lines recite-sai-xia-qu-lu-lun-meaning recite-sai-xia-qu-lu-lun-writing
 topic recite-san-qu-dao-zhong recite-san-qu-dao-zhong-lines recite-san-qu-dao-zhong-meaning recite-san-qu-dao-zhong-writing
 topic recite-san-xia recite-san-xia-lines recite-san-xia-meaning recite-san-xia-writing
@@ -2845,6 +2867,7 @@ topic recite-shan-ju-qiu-ming recite-shan-ju-qiu-ming-lines recite-shan-ju-qiu-m
 topic recite-shan-po-yang recite-shan-po-yang-lines recite-shan-po-yang-meaning recite-shan-po-yang-writing
 topic recite-shan-xing recite-shan-xing-lines recite-shan-xing-meaning recite-shan-xing-writing
 topic recite-shang-shu-mi-han-tai-wei-shu recite-shang-shu-mi-han-tai-wei-shu-lines recite-shang-shu-mi-han-tai-wei-shu-meaning recite-shang-shu-mi-han-tai-wei-shu-writing
+topic recite-shao-nian-zhong-guo-shuo recite-shao-nian-zhong-guo-shuo-lines recite-shao-nian-zhong-guo-shuo-meaning recite-shao-nian-zhong-guo-shuo-writing
 topic recite-she-jiang-cai-fu-rong recite-she-jiang-cai-fu-rong-lines recite-she-jiang-cai-fu-rong-meaning recite-she-jiang-cai-fu-rong-writing
 topic recite-sheng-sheng-man recite-sheng-sheng-man-lines recite-sheng-sheng-man-meaning recite-sheng-sheng-man-writing
 topic recite-sheng-yu-you-huan recite-sheng-yu-you-huan-lines recite-sheng-yu-you-huan-meaning recite-sheng-yu-you-huan-writing
@@ -2860,8 +2883,10 @@ topic recite-shou-zhu-dai-tu recite-shou-zhu-dai-tu-lines recite-shou-zhu-dai-tu
 topic recite-shu-dao-nan recite-shu-dao-nan-lines recite-shu-dao-nan-meaning recite-shu-dao-nan-writing
 topic recite-shu-fen recite-shu-fen-lines recite-shu-fen-meaning recite-shu-fen-writing
 topic recite-shu-hu-yin recite-shu-hu-yin-lines recite-shu-hu-yin-meaning recite-shu-hu-yin-writing
+topic recite-shu-jiu-ge recite-shu-jiu-ge-lines recite-shu-jiu-ge-meaning recite-shu-jiu-ge-writing
 topic recite-shu-xiang recite-shu-xiang-lines recite-shu-xiang-meaning recite-shu-xiang-writing
 topic recite-shui-diao-ge-tou recite-shui-diao-ge-tou-lines recite-shui-diao-ge-tou-meaning recite-shui-diao-ge-tou-writing
+topic recite-si-ma-guang recite-si-ma-guang-lines recite-si-ma-guang-meaning recite-si-ma-guang-writing
 topic recite-si-shi-tian-yuan-mei-zi recite-si-shi-tian-yuan-mei-zi-lines recite-si-shi-tian-yuan-mei-zi-meaning recite-si-shi-tian-yuan-mei-zi-writing
 topic recite-si-shi-tian-yuan-zhou-chu recite-si-shi-tian-yuan-zhou-chu-lines recite-si-shi-tian-yuan-zhou-chu-meaning recite-si-shi-tian-yuan-zhou-chu-writing
 topic recite-song-dong-yang-ma-sheng recite-song-dong-yang-ma-sheng-lines recite-song-dong-yang-ma-sheng-meaning recite-song-dong-yang-ma-sheng-writing
@@ -2872,6 +2897,7 @@ topic recite-su-jian-de-jiang recite-su-jian-de-jiang-lines recite-su-jian-de-ji
 topic recite-su-mu-zhe recite-su-mu-zhe-lines recite-su-mu-zhe-meaning recite-su-mu-zhe-writing
 topic recite-su-wu-zhuan recite-su-wu-zhuan-lines recite-su-wu-zhuan-meaning recite-su-wu-zhuan-writing
 topic recite-su-xin-shi recite-su-xin-shi-lines recite-su-xin-shi-meaning recite-su-xin-shi-writing
+topic recite-su-yu-si-ze recite-su-yu-si-ze-lines recite-su-yu-si-ze-meaning recite-su-yu-si-ze-writing
 topic recite-sui-you-jia-yao recite-sui-you-jia-yao-lines recite-sui-you-jia-yao-meaning recite-sui-you-jia-yao-writing
 topic recite-sun-quan-quan-xue recite-sun-quan-quan-xue-lines recite-sun-quan-quan-xue-meaning recite-sun-quan-quan-xue-writing
 topic recite-suo-jian recite-suo-jian-lines recite-suo-jian-meaning recite-suo-jian-writing
@@ -2882,11 +2908,13 @@ topic recite-ti-xi-lin-bi recite-ti-xi-lin-bi-lines recite-ti-xi-lin-bi-meaning 
 topic recite-tian-jing-sha-qiu-si recite-tian-jing-sha-qiu-si-lines recite-tian-jing-sha-qiu-si-meaning recite-tian-jing-sha-qiu-si-writing
 topic recite-tiao-tiao-qian-niu-xing recite-tiao-tiao-qian-niu-xing-lines recite-tiao-tiao-qian-niu-xing-meaning recite-tiao-tiao-qian-niu-xing-writing
 topic recite-tie-chu-cheng-zhen recite-tie-chu-cheng-zhen-lines recite-tie-chu-cheng-zhen-meaning recite-tie-chu-cheng-zhen-writing
+topic recite-tuan-jie-su-yu recite-tuan-jie-su-yu-lines recite-tuan-jie-su-yu-meaning recite-tuan-jie-su-yu-writing
 topic recite-wan-chun recite-wan-chun-lines recite-wan-chun-meaning recite-wan-chun-writing
 topic recite-wang-dong-ting recite-wang-dong-ting-lines recite-wang-dong-ting-meaning recite-wang-dong-ting-writing
 topic recite-wang-hai-chao recite-wang-hai-chao-lines recite-wang-hai-chao-meaning recite-wang-hai-chao-writing
 topic recite-wang-hu-lou recite-wang-hu-lou-lines recite-wang-hu-lou-meaning recite-wang-hu-lou-writing
 topic recite-wang-lu-shan-pu-bu recite-wang-lu-shan-pu-bu-lines recite-wang-lu-shan-pu-bu-meaning recite-wang-lu-shan-pu-bu-writing
+topic recite-wang-rong-bu-qu-dao-pang-li recite-wang-rong-bu-qu-dao-pang-li-lines recite-wang-rong-bu-qu-dao-pang-li-meaning recite-wang-rong-bu-qu-dao-pang-li-writing
 topic recite-wang-tian-men-shan recite-wang-tian-men-shan-lines recite-wang-tian-men-shan-meaning recite-wang-tian-men-shan-writing
 topic recite-wang-yue recite-wang-yue-lines recite-wang-yue-meaning recite-wang-yue-writing
 topic recite-wen-guan-jun recite-wen-guan-jun-lines recite-wen-guan-jun-meaning recite-wen-guan-jun-writing
@@ -2895,6 +2923,7 @@ topic recite-wu-shi-zhi-hu recite-wu-shi-zhi-hu-lines recite-wu-shi-zhi-hu-meani
 topic recite-wu-ti-xiang-jian recite-wu-ti-xiang-jian-lines recite-wu-ti-xiang-jian-meaning recite-wu-ti-xiang-jian-writing
 topic recite-wu-yi recite-wu-yi-lines recite-wu-yi-meaning recite-wu-yi-writing
 topic recite-xi-jiang-yue-huang-sha recite-xi-jiang-yue-huang-sha-lines recite-xi-jiang-yue-huang-sha-meaning recite-xi-jiang-yue-huang-sha-writing
+topic recite-xi-shi-su-yu recite-xi-shi-su-yu-lines recite-xi-shi-su-yu-meaning recite-xi-shi-su-yu-writing
 topic recite-xia-ri-jue-ju recite-xia-ri-jue-ju-lines recite-xia-ri-jue-ju-meaning recite-xia-ri-jue-ju-writing
 topic recite-xiang-cun-si-yue recite-xiang-cun-si-yue-lines recite-xiang-cun-si-yue-meaning recite-xiang-cun-si-yue-writing
 topic recite-xiang-ji-xuan-zhi recite-xiang-ji-xuan-zhi-lines recite-xiang-ji-xuan-zhi-meaning recite-xiang-ji-xuan-zhi-writing
@@ -2918,6 +2947,7 @@ topic recite-ye-su-shan-si recite-ye-su-shan-si-lines recite-ye-su-shan-si-meani
 topic recite-ye-wang recite-ye-wang-lines recite-ye-wang-meaning recite-ye-wang-writing
 topic recite-ye-yu-ji-bei recite-ye-yu-ji-bei-lines recite-ye-yu-ji-bei-meaning recite-ye-yu-ji-bei-writing
 topic recite-yi-jiang-nan recite-yi-jiang-nan-lines recite-yi-jiang-nan-meaning recite-yi-jiang-nan-writing
+topic recite-yi-li-ming-yan recite-yi-li-ming-yan-lines recite-yi-li-ming-yan-meaning recite-yi-li-ming-yan-writing
 topic recite-yin-hu-shang recite-yin-hu-shang-lines recite-yin-hu-shang-meaning recite-yin-hu-shang-writing
 topic recite-yin-jiu-qi-wu recite-yin-jiu-qi-wu-lines recite-yin-jiu-qi-wu-meaning recite-yin-jiu-qi-wu-writing
 topic recite-yong-e recite-yong-e-lines recite-yong-e-meaning recite-yong-e-writing
@@ -2946,8 +2976,11 @@ topic recite-zhi-zi-nong-bing recite-zhi-zi-nong-bing-lines recite-zhi-zi-nong-b
 topic recite-zhong-shu-guo-tuo-tuo recite-zhong-shu-guo-tuo-tuo-lines recite-zhong-shu-guo-tuo-tuo-meaning recite-zhong-shu-guo-tuo-tuo-writing
 topic recite-zhong-yong recite-zhong-yong-lines recite-zhong-yong-meaning recite-zhong-yong-writing
 topic recite-zhou-ye-shu-suo-jian recite-zhou-ye-shu-suo-jian-lines recite-zhou-ye-shu-suo-jian-meaning recite-zhou-ye-shu-suo-jian-writing
+topic recite-zhu-ren-su-yu recite-zhu-ren-su-yu-lines recite-zhu-ren-su-yu-meaning recite-zhu-ren-su-yu-writing
 topic recite-zhu-shi recite-zhu-shi-lines recite-zhu-shi-meaning recite-zhu-shi-writing
 topic recite-zhu-zhi-wu recite-zhu-zhi-wu-lines recite-zhu-zhi-wu-meaning recite-zhu-zhi-wu-writing
+topic recite-zi-qiang-ming-yan recite-zi-qiang-ming-yan-lines recite-zi-qiang-ming-yan-meaning recite-zi-qiang-ming-yan-writing
+topic recite-zi-xiang-mao-dun recite-zi-xiang-mao-dun-lines recite-zi-xiang-mao-dun-meaning recite-zi-xiang-mao-dun-writing
 topic recite-zou-ji-feng-qi-wang recite-zou-ji-feng-qi-wang-lines recite-zou-ji-feng-qi-wang-meaning recite-zou-ji-feng-qi-wang-writing
 topic recite-zui-weng-ting-ji recite-zui-weng-ting-ji-lines recite-zui-weng-ting-ji-meaning recite-zui-weng-ting-ji-writing
 topic recognizing-characters-1-01 recognizing-characters-1-01-reading recognizing-characters-1-01-writing
@@ -7395,10 +7428,12 @@ item char-9f7f
 item char-9f84
 item char-9f99
 item char-9f9f
+item recite-ai-guo-ming-yan
 item recite-ai-lian-shuo
 item recite-bai-xue-ge
 item recite-bao-ren-an-shu
 item recite-bei-ming-you-yu
+item recite-bian-tong-ming-yan
 item recite-bie-dong-da
 item recite-bo-chuan-gua-zhou
 item recite-bo-qin-huai
@@ -7418,6 +7453,7 @@ item recite-chang-xiang-si-na-lan
 item recite-chao-tian-zi-yong-la-ba
 item recite-chen-qing-biao
 item recite-chen-tai-qiu
+item recite-cheng-xin-ming-yan
 item recite-chi-bi
 item recite-chi-bi-fu
 item recite-chi-le-ge
@@ -7449,10 +7485,14 @@ item recite-deng-kuai-ge
 item recite-deng-tai-shan-ji
 item recite-deng-you-zhou-tai-ge
 item recite-deng-yue-yang-lou
+item recite-di-zi-gui
 item recite-ding-feng-bo
 item recite-du-jing-men-song-bie
+item recite-du-shu-ming-yan
 item recite-du-zuo-jing-ting-shan
 item recite-duan-ge-xing
+item recite-dui-lian-san-fu
+item recite-dui-lian-si-fu
 item recite-e-mei-shan-yue-ge
 item recite-e-pang-gong-fu
 item recite-feng-li-qiao
@@ -7460,9 +7500,11 @@ item recite-feng-luo-yin
 item recite-feng-qiao-ye-bo
 item recite-feng-ru-jing-shi
 item recite-fu-rong-lou
+item recite-gai-guo-ming-yan
 item recite-gan-wen-fu-zi
 item recite-gu-dai-wen-lun
 item recite-gu-lang-yue-xing
+item recite-gu-ren-tan-du-shu
 item recite-gua-ren-zhi-yu-guo
 item recite-guan-cang-hai
 item recite-guan-ju
@@ -7476,6 +7518,7 @@ item recite-guo-gu-ren-zhuang
 item recite-guo-ling-ding-yang
 item recite-guo-qin-lun
 item recite-han-shi
+item recite-hao-wen-ming-yan
 item recite-he-xin-lang-guo-mai
 item recite-hong-men-yan
 item recite-hu-xin-ting-kan-xue
@@ -7505,9 +7548,11 @@ item recite-jiang-nan-feng-li-gui-nian
 item recite-jiang-pan-du-bu
 item recite-jiang-shang-yu-zhe
 item recite-jiang-xue
+item recite-jie-qi-ge
 item recite-jie-zi-shu
 item recite-jin-se
 item recite-jing-nu
+item recite-jing-wei-tian-hai
 item recite-jing-ye-si
 item recite-jiu-yue-jiu-ri
 item recite-jue-ju-chi-ri
@@ -7519,6 +7564,8 @@ item recite-lao-zi-liu-zhang
 item recite-lao-zi-si-zhang
 item recite-li-ping-kong-hou-yin
 item recite-li-sao
+item recite-li-zhi-ming-yan
+item recite-liang-xiao-er-bian-ri
 item recite-liang-zhou-ci-wang-han
 item recite-liang-zhou-ci-wang-zhi-huan
 item recite-lin-an-chun-yu
@@ -7539,6 +7586,8 @@ item recite-meng
 item recite-meng-you-tian-mu
 item recite-min-nong-chu-he
 item recite-min-nong-chun-zhong
+item recite-ming-li-su-yu
+item recite-ming-sheng-su-yu
 item recite-mo-mei
 item recite-mu-jiang-yin
 item recite-mu-lan-ci
@@ -7555,17 +7604,23 @@ item recite-pu-sa-man-xiao-shan
 item recite-pu-sa-man-zao-kou
 item recite-qi-huan-jin-wen
 item recite-qi-qiao
+item recite-qi-xiang-yan-yu
 item recite-qian-tang-hu-chun-xing
+item recite-qin-jian-ming-yan
 item recite-qing-ming
 item recite-qing-ping-yue-chun-gui
 item recite-qing-ping-yue-cun-ju
 item recite-qing-yu-an-yuan-xi
 item recite-qiu-ci
+item recite-qiu-ji-nong-yan
 item recite-qiu-ye-jiang-xiao
 item recite-qu-yuan-lie-zhuan
 item recite-quan-xue
 item recite-que-qiao-xian
+item recite-ren-ai-ming-yan
 item recite-ren-jie-you-bu-ren-ren
+item recite-ren-sheng-su-yu
+item recite-ren-zhi-chu
 item recite-sai-xia-qu-lu-lun
 item recite-san-qu-dao-zhong
 item recite-san-xia
@@ -7573,6 +7628,7 @@ item recite-shan-ju-qiu-ming
 item recite-shan-po-yang
 item recite-shan-xing
 item recite-shang-shu-mi-han-tai-wei-shu
+item recite-shao-nian-zhong-guo-shuo
 item recite-she-jiang-cai-fu-rong
 item recite-sheng-sheng-man
 item recite-sheng-yu-you-huan
@@ -7588,8 +7644,10 @@ item recite-shou-zhu-dai-tu
 item recite-shu-dao-nan
 item recite-shu-fen
 item recite-shu-hu-yin
+item recite-shu-jiu-ge
 item recite-shu-xiang
 item recite-shui-diao-ge-tou
+item recite-si-ma-guang
 item recite-si-shi-tian-yuan-mei-zi
 item recite-si-shi-tian-yuan-zhou-chu
 item recite-song-dong-yang-ma-sheng
@@ -7600,6 +7658,7 @@ item recite-su-jian-de-jiang
 item recite-su-mu-zhe
 item recite-su-wu-zhuan
 item recite-su-xin-shi
+item recite-su-yu-si-ze
 item recite-sui-you-jia-yao
 item recite-sun-quan-quan-xue
 item recite-suo-jian
@@ -7610,11 +7669,13 @@ item recite-ti-xi-lin-bi
 item recite-tian-jing-sha-qiu-si
 item recite-tiao-tiao-qian-niu-xing
 item recite-tie-chu-cheng-zhen
+item recite-tuan-jie-su-yu
 item recite-wan-chun
 item recite-wang-dong-ting
 item recite-wang-hai-chao
 item recite-wang-hu-lou
 item recite-wang-lu-shan-pu-bu
+item recite-wang-rong-bu-qu-dao-pang-li
 item recite-wang-tian-men-shan
 item recite-wang-yue
 item recite-wen-guan-jun
@@ -7623,6 +7684,7 @@ item recite-wu-shi-zhi-hu
 item recite-wu-ti-xiang-jian
 item recite-wu-yi
 item recite-xi-jiang-yue-huang-sha
+item recite-xi-shi-su-yu
 item recite-xia-ri-jue-ju
 item recite-xiang-cun-si-yue
 item recite-xiang-ji-xuan-zhi
@@ -7646,6 +7708,7 @@ item recite-ye-su-shan-si
 item recite-ye-wang
 item recite-ye-yu-ji-bei
 item recite-yi-jiang-nan
+item recite-yi-li-ming-yan
 item recite-yin-hu-shang
 item recite-yin-jiu-qi-wu
 item recite-yong-e
@@ -7674,8 +7737,11 @@ item recite-zhi-zi-nong-bing
 item recite-zhong-shu-guo-tuo-tuo
 item recite-zhong-yong
 item recite-zhou-ye-shu-suo-jian
+item recite-zhu-ren-su-yu
 item recite-zhu-shi
 item recite-zhu-zhi-wu
+item recite-zi-qiang-ming-yan
+item recite-zi-xiang-mao-dun
 item recite-zou-ji-feng-qi-wang
 item recite-zui-weng-ting-ji
 item word-4e00-4e0b

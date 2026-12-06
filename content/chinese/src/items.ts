@@ -28,7 +28,7 @@ import { levelNinePlan } from "./level-9/plan.ts";
 import { openedTexts } from "./opening.ts";
 import { textPicture, wordPicture } from "./pictures.ts";
 import { recitedPoems } from "./recitation/index.ts";
-import type { Poem } from "./recitation/poems.ts";
+import { byline, type Poem } from "./recitation/poems.ts";
 import { handwritingByGrade } from "./strokes/writing.ts";
 import { wordBatches } from "./words/index.ts";
 
@@ -126,7 +126,7 @@ function textItem(poem: Poem, topic: string, tiles: boolean, drawn: ReadonlySet<
     kind: "text",
     card: {
       text: title,
-      gloss: t(`${poem.author.en}, ${poem.dynasty.en} dynasty`, `${poem.author["zh-CN"]}〔${poem.dynasty["zh-CN"]}〕`),
+      gloss: byline(poem),
       details: t(lines, lines),
       ...(drawn.has(picture) && { picture: `illustrations/chinese/${picture}` }),
       ...(audio && { audio: [audio] }),

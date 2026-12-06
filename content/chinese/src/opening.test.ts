@@ -7,11 +7,23 @@ import { childTopicIds } from "./child.ts";
 import { chinese } from "./index.ts";
 import { checkedReading, isRecited, openedTexts, openText, taughtInOrder, wholeSsml } from "./opening.ts";
 import { WHOLE_TEXT } from "./recitation/poems.ts";
+import {
+  gradeFiveSayings,
+  gradeFourSayings,
+  gradeOneSayings,
+  gradeSixSayings,
+  gradeThreeSayings,
+  gradeTwoSayings,
+} from "./recitation/sayings.ts";
 
 const HAN = /\p{Script=Han}/u;
 const recited = chinese.topics.filter(isRecited);
 const taught = taughtInOrder(chinese.courses);
 const childTopics = childTopicIds(chinese.courses);
+/** sayings are the groups of sayings, some of which the textbook gives as three lines. */
+const sayings = new Set(
+  [gradeOneSayings, gradeTwoSayings, gradeThreeSayings, gradeFourSayings, gradeFiveSayings, gradeSixSayings].flat().map((p) => p.id),
+);
 
 /** bare is a whole text without the pinyin over it, as its characters read. */
 const bare = (block: string) => block.replace(/<rt>[^<]*<\/rt>/gu, "").replace(/<[^>]*>/gu, "");
@@ -29,7 +41,7 @@ describe("the whole text that opens a recited text", () => {
       const text = bare(block).replace(/\s+/gu, "");
       expect(text.startsWith(topic.title["zh-CN"]), topic.id).toBe(true);
       const lines = bare(topic.knowledgePoints[1]!.explanation["zh-CN"]).match(/^- (.+?)：/gmu) ?? [];
-      expect(lines.length, topic.id).toBeGreaterThanOrEqual(4);
+      expect(lines.length, topic.id).toBeGreaterThanOrEqual(sayings.has(topic.id) ? 3 : 4);
       let at = 0;
       for (const l of lines) {
         const line = l.slice(2, -1).replace(/[“”‘’《》，。？！；、：]/gu, "");
