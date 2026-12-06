@@ -4,6 +4,7 @@ import { THEMES, type Theme } from "@ga/design";
 import type { Subject } from "@ga/proto/catalog/v1/catalog_pb";
 import {
   BookOpen,
+  Books,
   CaretDown,
   CaretUpDown,
   ChartLineUp,
@@ -191,7 +192,7 @@ function SubjectSwitcher({ subject, wide }: { subject: Subject; wide?: boolean }
                 <div className="mt-1 border-t border-line px-3 pt-2 pb-1 text-xs font-medium text-muted">{m.subjectNotStarted}</div>
                 {fresh.map((s) => (
                   <Menu.Item key={s.id} className={menuItem} onClick={() => navigate({ to: "/$subject", params: { subject: s.id } })}>
-                    <span className="flex items-center gap-3">
+                    <span className="flex items-center gap-3 font-medium">
                       <SubjectMark subject={s} size={24} />
                       {tx(s.title)}
                     </span>
@@ -201,13 +202,25 @@ function SubjectSwitcher({ subject, wide }: { subject: Subject; wide?: boolean }
             )}
             <div className="mt-1 border-t border-line pt-1">
               <Menu.Item className={menuItem} onClick={() => navigate({ to: "/courses", search: { subject: subject.id } })}>
-                {m.courses}
+                <CatalogLabel label={m.courses} />
               </Menu.Item>
             </div>
           </Menu.Popup>
         </Menu.Positioner>
       </Menu.Portal>
     </Menu.Root>
+  );
+}
+
+/** CatalogLabel is the course catalog's row under the subjects of a menu: a plain mark where theirs stand, and a name of their weight. */
+function CatalogLabel({ label }: { label: string }) {
+  return (
+    <span className="flex items-center gap-3 font-medium">
+      <span className="flex size-8 shrink-0 items-center justify-center text-muted">
+        <Books size={20} />
+      </span>
+      {label}
+    </span>
   );
 }
 
@@ -259,7 +272,7 @@ function MarketingNav() {
       <div className="px-3 pt-1 pb-2 text-xs text-muted">{lt.footer.moreSoon}</div>
       <div className="border-t border-line pt-1">
         <Menu.Item className={menuItem} onClick={() => navigate({ to: "/courses" })}>
-          {m.courses}
+          <CatalogLabel label={m.courses} />
         </Menu.Item>
       </div>
     </>
@@ -354,10 +367,10 @@ function placeName(pathname: string, m: Messages): string {
 }
 
 /**
- * AccountMenu is the account's menu under the trigger given: the name, the theme, the catalog, the learners followed,
- * the settings, the console for administrators, the about page and signing out.
+ * AccountMenu is the account's menu under the trigger given: the name, the theme, the catalog, the learners followed
+ * unless the header links to them, the settings, the console for administrators, the about page and signing out.
  */
-function AccountMenu({ children, up }: { children: ReactNode; up?: boolean }) {
+function AccountMenu({ children, up, guards }: { children: ReactNode; up?: boolean; guards: boolean }) {
   const { m } = useI18n();
   const { data: session } = useSession();
   const navigate = useNavigate();
@@ -386,9 +399,12 @@ function AccountMenu({ children, up }: { children: ReactNode; up?: boolean }) {
             <Menu.Item className={menuItem} onClick={() => navigate({ to: "/courses" })}>
               {m.courses}
             </Menu.Item>
-            <Menu.Item className={menuItem} onClick={() => navigate({ to: "/guardian" })}>
-              {m.guardedTitle}
-            </Menu.Item>
+            {/* With learners to follow, the header has a way to them of its own. */}
+            {!guards && (
+              <Menu.Item className={menuItem} onClick={() => navigate({ to: "/guardian" })}>
+                {m.guardedTitle}
+              </Menu.Item>
+            )}
             <Menu.Item className={menuItem} onClick={() => navigate({ to: "/settings" })}>
               {m.settings}
             </Menu.Item>
@@ -555,7 +571,7 @@ function Sidebar({ guards }: { guards: boolean }) {
         )}
       </nav>
       <div className="mt-auto border-t border-line pt-3">
-        <AccountMenu up>
+        <AccountMenu up guards={guards}>
           <Menu.Trigger
             aria-label={m.settings}
             className="flex w-full min-w-0 items-center gap-2.5 rounded-lg px-2 py-2 text-left text-sm outline-none transition hover:bg-line/50 focus-visible:ring-2 focus-visible:ring-accent/25"
@@ -683,7 +699,7 @@ export function Header({ sidebar, marketing }: { sidebar?: boolean; marketing?: 
                 {lt.nav.goToLearning}
               </Link>
             ) : session ? (
-              <AccountMenu>
+              <AccountMenu guards={guards}>
                 <Menu.Trigger className={buttonClass("ghost", "!p-2")} aria-label={m.settings}>
                   <UserCircle size={20} />
                 </Menu.Trigger>
