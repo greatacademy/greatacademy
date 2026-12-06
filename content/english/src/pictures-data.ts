@@ -513,6 +513,17 @@ export const notDrawn: readonly string[] = [
   "sentence",
   "example",
   "difference",
+  "kilometer",
+  "meter",
+  "quick",
+  "bright",
+  "mile",
+  "health",
+  "pain",
+  "headache",
+  "toothache",
+  "fever",
+  "stomachache",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
