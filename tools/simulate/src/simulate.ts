@@ -291,8 +291,7 @@ export function simulate(
         }
         reviews++;
         favor.set(task.topic, outcome === "passed");
-        if (nextTasks(pl, state, now).some((x) => x.kind === "lesson"))
-          met.reviewsInARow = Math.max(met.reviewsInARow, ++reviewRun);
+        if (nextTasks(pl, state, now).some((x) => x.kind === "lesson")) met.reviewsInARow = Math.max(met.reviewsInARow, ++reviewRun);
         record({ type: "review", at: now, topic: task.topic, correct, total, passed: outcome === "passed" });
       } else if (task.kind === "reading") {
         // Reading comprehension follows ability; the student has met the words, so memory does not lower it.
