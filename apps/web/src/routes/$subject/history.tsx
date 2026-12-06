@@ -73,6 +73,7 @@ function History() {
                     </div>
                     <div className="text-xs text-muted">
                       {label} · {time.format(new Date(Number(s.completedAt)))}
+                      {s.byHeart && <span> · {m.fromByHeart}</span>}
                       {s.blownOff && <span className="text-warn"> · {m.blownOffShort}</span>}
                     </div>
                   </div>
@@ -87,7 +88,7 @@ function History() {
               // A conversation opens on its own page, with how it went.
               return task?.case === "conversation" ? (
                 <Link
-                  key={s.id}
+                  key={s.byHeart && s.task?.kind.case === "review" ? `${s.id}-${s.task.kind.value.topicId}` : s.id}
                   to="/$subject/talk/$conversationId"
                   params={{ subject, conversationId: task.value.conversationId }}
                   search={{ session: s.id }}
@@ -96,7 +97,12 @@ function History() {
                   {card}
                 </Link>
               ) : (
-                <Link key={s.id} to="/session/$sessionId" params={{ sessionId: s.id }} className="block min-w-0">
+                <Link
+                  key={s.byHeart && s.task?.kind.case === "review" ? `${s.id}-${s.task.kind.value.topicId}` : s.id}
+                  to="/session/$sessionId"
+                  params={{ sessionId: s.id }}
+                  className="block min-w-0"
+                >
                   {card}
                 </Link>
               );

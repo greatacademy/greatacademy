@@ -1,7 +1,7 @@
 import { type ItemEntry, ItemKind, ItemStanding } from "@ga/proto/learning/v1/learning_pb";
 import { Heart, MagnifyingGlass } from "@phosphor-icons/react";
 import { useMutation, useQuery } from "@tanstack/react-query";
-import { createFileRoute, useNavigate } from "@tanstack/react-router";
+import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { useDeferredValue, useMemo, useState } from "react";
 
 import { dayName, ItemChip, ItemDialog, standingTone } from "../../components/ByHeartItems.tsx";
@@ -40,7 +40,7 @@ function matches(item: ItemEntry, filter: Filter, query: string): boolean {
  */
 function ByHeart() {
   const courseId = useSubjectPlace()?.enrollment?.courseId ?? "";
-  const { m, locale } = useI18n();
+  const { m, tx, locale } = useI18n();
   const navigate = useNavigate();
   const [kind, setKind] = useState<ItemKind>();
   const [open, setOpen] = useState<string>();
@@ -54,9 +54,21 @@ function ByHeart() {
     enabled: !!courseId,
     staleTime: 0,
   });
+  const history = useQuery({
+    queryKey: ["by-heart-history", courseId],
+    queryFn: () => learning.listByHeartSessions({ courseId }),
+    enabled: !!courseId,
+    staleTime: 0,
+  });
+  const go = (sessionId: string) => navigate({ to: "/session/$sessionId", params: { sessionId } });
   const start = useMutation({
     mutationFn: () => learning.startByHeart({ courseId, timeZone: timeZone() }),
-    onSuccess: (res) => navigate({ to: "/session/$sessionId", params: { sessionId: res.session!.id } }),
+    onSuccess: (res) => go(res.session!.id),
+  });
+  // A chosen set is what the collection shows (docs/by-heart.md §4).
+  const practice = useMutation({
+    mutationFn: (itemIds: string[]) => learning.startByHeart({ courseId, timeZone: timeZone(), itemIds }),
+    onSuccess: (res) => go(res.session!.id),
   });
 
   const items = page.data?.items ?? [];
@@ -64,6 +76,7 @@ function ByHeart() {
   const shown = kind ?? kinds[0];
   const listed = useMemo(() => items.filter((i) => i.kind === shown && matches(i, filter, query)), [items, shown, filter, query]);
   const [now] = useState(() => Date.now());
+  const when = useMemo(() => new Intl.DateTimeFormat(locale, { dateStyle: "medium", timeStyle: "short" }), [locale]);
 
   if (page.isPending) return <Spinner label={m.loading} />;
   if (page.isError) return <LoadError error={page.error} onRetry={() => page.refetch()} />;
@@ -85,14 +98,22 @@ function ByHeart() {
       <Card className="flex flex-wrap items-center gap-x-8 gap-y-4">
         <div className="min-w-0 flex-1 space-y-1">
           <div className="text-xl font-semibold tracking-tight">
-            {s.session > 0 ? m.byHeartReady(s.due, s.session - s.due) : m.byHeartNothing}
+            {s.activeSessionId ? m.byHeartContinue : s.session > 0 ? m.byHeartReady(s.due, s.session - s.due) : m.byHeartNothing}
           </div>
-          <p className="text-sm text-muted">{s.session > 0 ? m.byHeartBody(s.session) : m.byHeartNothingBody}</p>
-          {start.isError && <p className="text-sm text-bad">{isMovedOn(start.error) ? m.byHeartBusy : m.byHeartFailed}</p>}
+          <p className="text-sm text-muted">
+            {s.activeSessionId ? m.byHeartInProgress : s.session > 0 ? m.byHeartBody(s.session) : m.byHeartNothingBody}
+          </p>
+          {start.isError && <p className="text-sm text-bad">{m.byHeartFailed}</p>}
         </div>
-        <Button onClick={() => start.mutate()} disabled={s.session === 0 || start.isPending} className="px-6">
-          {m.byHeartStart}
-        </Button>
+        {s.activeSessionId ? (
+          <Button onClick={() => go(s.activeSessionId)} className="px-6">
+            {m.byHeartContinue}
+          </Button>
+        ) : (
+          <Button onClick={() => start.mutate()} disabled={s.session === 0 || start.isPending} className="px-6">
+            {m.byHeartStart}
+          </Button>
+        )}
       </Card>
       <div className="grid gap-4 sm:grid-cols-[auto_1fr]">
         <Card className="grid grid-cols-3 gap-6 text-center sm:min-w-72">
@@ -186,6 +207,17 @@ function ByHeart() {
             ))}
           </div>
           <p className="text-xs text-muted">{m.byHeartLegendNote}</p>
+          {listed.length > 0 && !s.activeSessionId && (
+            <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+              <Button variant="secondary" onClick={() => practice.mutate(listed.map((i) => i.id))} disabled={practice.isPending}>
+                {m.byHeartPractice(listed.length)}
+              </Button>
+              <span className="text-xs text-muted">{m.byHeartPracticeNote}</span>
+              {practice.isError && (
+                <p className="w-full text-sm text-bad">{isMovedOn(practice.error) ? m.byHeartChosenNothing : m.byHeartFailed}</p>
+              )}
+            </div>
+          )}
           {listed.length === 0 ? (
             <p className="text-sm text-muted">{m.byHeartNoMatch}</p>
           ) : (
@@ -202,6 +234,33 @@ function ByHeart() {
           )}
         </section>
       )}
+      <Card className="space-y-3">
+        <h2 className="text-sm font-medium">{m.byHeartHistory}</h2>
+        {(history.data?.sessions.length ?? 0) === 0 ? (
+          <p className="text-sm text-muted">{m.byHeartHistoryEmpty}</p>
+        ) : (
+          <ul className="divide-y divide-line text-sm">
+            {history.data!.sessions.map((h) => (
+              <li key={h.id}>
+                <Link
+                  to="/session/$sessionId"
+                  params={{ sessionId: h.id }}
+                  className="flex flex-wrap items-center gap-x-3 gap-y-0.5 py-2 hover:text-accent"
+                >
+                  <span className="w-32 shrink-0 text-muted">{when.format(new Date(Number(h.completedAt)))}</span>
+                  <span className="shrink-0 tabular-nums">{m.byHeartScore(h.right, h.graded)}</span>
+                  {h.reviews.length > 0 && (
+                    <span className="min-w-0 flex-1 truncate text-good">
+                      {m.byHeartReviewed(h.reviews.map((r) => tx(r.title)).join(locale.startsWith("zh") ? "、" : ", "))} · +
+                      {h.reviews.reduce((n, r) => n + r.xp, 0)} XP
+                    </span>
+                  )}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        )}
+      </Card>
       {open && <ItemDialog courseId={courseId} itemId={open} onClose={() => setOpen(undefined)} />}
     </div>
   );

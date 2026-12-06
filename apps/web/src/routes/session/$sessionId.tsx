@@ -38,7 +38,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { type ReactNode, useEffect, useRef, useState } from "react";
 
 import { AnswerInput, checkedByKey } from "../../components/AnswerInput.tsx";
-import { RecallMissed, RecallNext } from "../../components/ByHeartItems.tsx";
+import { RecallMissed, RecallNext, RecallReviews } from "../../components/ByHeartItems.tsx";
 import { CaptionedFigure, Explanation, FigureView } from "../../components/Figure.tsx";
 import { ItemCard } from "../../components/ItemCard.tsx";
 import { TopicIntro } from "../../components/LessonStep.tsx";
@@ -1302,6 +1302,7 @@ function ResultView({ session, result, learner, fresh }: { session: Session; res
           )}
         </div>
       </Card>
+      {outcome && <RecallReviews reviews={outcome.reviews} />}
       {outcome && <RecallMissed courseId={session.courseId} items={outcome.missed} {...(learner && { learnerId: learner })} />}
       {result.remedial.length > 0 && (
         <Card className="space-y-2 border-warn/40">

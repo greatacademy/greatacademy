@@ -1,11 +1,11 @@
-import { type ItemEntry, ItemKind, ItemStanding, type RecallOutcome } from "@ga/proto/learning/v1/learning_pb";
+import { type ByHeartReview, type ItemEntry, ItemKind, ItemStanding, type RecallOutcome } from "@ga/proto/learning/v1/learning_pb";
 import { X } from "@phosphor-icons/react";
 import { useMutation, useQuery } from "@tanstack/react-query";
 import { useNavigate } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 
 import { type Messages, useI18n } from "../lib/i18n.tsx";
-import { isMovedOn, learning, timeZone } from "../lib/rpc.ts";
+import { learning, timeZone } from "../lib/rpc.ts";
 import { ItemCard } from "./ItemCard.tsx";
 import { LoadError } from "./LoadError.tsx";
 import { Button, Card, Spinner } from "./ui.tsx";
@@ -143,7 +143,7 @@ export function RecallNext({ courseId, outcome, guardian }: { courseId: string; 
         <Button variant="secondary" onClick={() => start.mutate()} disabled={start.isPending}>
           {m.byHeartAnother}
         </Button>
-        {start.isError && <p className="text-sm text-bad">{isMovedOn(start.error) ? m.byHeartBusy : m.byHeartFailed}</p>}
+        {start.isError && <p className="text-sm text-bad">{m.byHeartFailed}</p>}
       </div>
     );
   return next > now ? <p className="text-sm text-muted">{m.byHeartNextAt(dueWhen(m, locale, next, now))}</p> : null;
@@ -166,6 +166,29 @@ export function RecallMissed({ courseId, items, learnerId }: { courseId: string;
         ))}
       </div>
       {open && <ItemDialog courseId={courseId} itemId={open} {...(learnerId && { learnerId })} onClose={() => setOpen(undefined)} />}
+    </Card>
+  );
+}
+
+/** RecallReviews lists the reviews of topics a By Heart session made, each with its answers and its XP. */
+export function RecallReviews({ reviews }: { reviews: readonly ByHeartReview[] }) {
+  const { m, tx } = useI18n();
+  if (reviews.length === 0) return null;
+  return (
+    <Card className="space-y-3">
+      <div>
+        <h3 className="font-semibold">{m.byHeartReviews}</h3>
+        <p className="text-sm text-muted">{m.byHeartReviewsBody}</p>
+      </div>
+      <ul className="space-y-1.5 text-sm">
+        {reviews.map((r) => (
+          <li key={r.topicId} className="flex items-center gap-3">
+            <span className="min-w-0 flex-1 truncate font-medium">{tx(r.title)}</span>
+            <span className="shrink-0 text-muted">{m.byHeartReviewLine(r.correct, r.total)}</span>
+            <span className="shrink-0 tabular-nums text-good">+{r.xp} XP</span>
+          </li>
+        ))}
+      </ul>
     </Card>
   );
 }

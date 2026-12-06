@@ -112,7 +112,10 @@ function GuardedHistory({ learnerId, courseId, onShown }: { learnerId: string; c
           </div>
           <ul className="divide-y divide-line rounded-2xl border border-line bg-surface text-sm">
             {day.sessions.map((s) => (
-              <li key={s.id} className="flex items-center gap-3 px-4 py-3">
+              <li
+                key={s.byHeart && s.task?.kind.case === "review" ? `${s.id}-${s.task.kind.value.topicId}` : s.id}
+                className="flex items-center gap-3 px-4 py-3"
+              >
                 {s.passed ? (
                   <CheckCircle size={20} weight="fill" className="shrink-0 text-good" />
                 ) : (
@@ -136,6 +139,7 @@ function GuardedHistory({ learnerId, courseId, onShown }: { learnerId: string; c
                   </div>
                   <div className="text-xs text-muted">
                     {label(s.task)} · {time.format(new Date(Number(s.completedAt)))}
+                    {s.byHeart && <span> · {m.fromByHeart}</span>}
                     {s.blownOff && <span className="text-warn"> · {m.blownOffShort}</span>}
                   </div>
                 </div>

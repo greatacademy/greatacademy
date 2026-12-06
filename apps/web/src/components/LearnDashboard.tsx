@@ -1,13 +1,14 @@
-import type { Essay, Task, XpSummary } from "@ga/proto/learning/v1/learning_pb";
+import type { Essay, GetDashboardResponse, Task, XpSummary } from "@ga/proto/learning/v1/learning_pb";
 import { Check, CheckCircle, Heart, HourglassMedium, Lightning, Play, Trophy, X, XCircle } from "@phosphor-icons/react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { Link, useNavigate } from "@tanstack/react-router";
-import type { ReactNode } from "react";
+import { type ReactNode, useState } from "react";
 
 import { dashboardKey, historyKey } from "../lib/guardian.ts";
 import { useRequireSession } from "../lib/hooks.ts";
 import { type Messages, useI18n } from "../lib/i18n.tsx";
 import { account, catalog, learning, timeZone } from "../lib/rpc.ts";
+import { dueWhen } from "./ByHeartItems.tsx";
 import { CourseBar } from "./CourseBar.tsx";
 import { FreePart } from "./FreePart.tsx";
 import { LoadError } from "./LoadError.tsx";
@@ -16,7 +17,7 @@ import { CourseDone, PlacementReport, Promoted, StartEarlier, usePromotion } fro
 import { FixedReports } from "./ReportProblem.tsx";
 import { ForecastCard, GoalsCard } from "./SubjectDecisions.tsx";
 import { sameTask, TaskCard } from "./TaskCard.tsx";
-import { Button, Card, ErrorNote, Ring, Spinner } from "./ui.tsx";
+import { Button, buttonClass, Card, ErrorNote, Ring, Spinner } from "./ui.tsx";
 
 const DAY = 86_400_000;
 
@@ -193,6 +194,59 @@ function PathNode({
   );
 }
 
+/**
+ * ByHeartSection is By Heart on Learn (docs/by-heart.md §7): a section of its own after the path, the learner's choice,
+ * whenever the subject has items to keep. It goes on with the session in progress, begins one over what is due and new,
+ * or says that everything is kept and when the next item falls due.
+ */
+function ByHeartSection({ d, subject }: { d: GetDashboardResponse; subject: string }) {
+  const { m, locale } = useI18n();
+  const navigate = useNavigate();
+  const [now] = useState(() => Date.now());
+  const open = (sessionId: string) => navigate({ to: "/session/$sessionId", params: { sessionId } });
+  const start = useMutation({
+    mutationFn: () => learning.startByHeart({ courseId: d.courseId, timeZone: timeZone() }),
+    onSuccess: (res) => open(res.session!.id),
+  });
+  const b = d.byHeart;
+  if (!b || b.open === 0) return null;
+  const next = Number(b.nextDueAt);
+  const [line, action] = b.activeSessionId
+    ? [
+        m.byHeartInProgress,
+        <Button key="go" onClick={() => open(b.activeSessionId)}>
+          {m.byHeartContinue}
+        </Button>,
+      ]
+    : b.session > 0
+      ? [
+          m.byHeartCard(b.due, Math.max(0, b.session - b.due)),
+          <Button key="go" onClick={() => start.mutate()} disabled={start.isPending}>
+            {m.byHeartStart}
+          </Button>,
+        ]
+      : [next > 0 ? `${m.byHeartAllKept}. ${m.byHeartAllKeptBody(dueWhen(m, locale, next, now))}` : m.byHeartNothingBody, null];
+  return (
+    <section className="space-y-3 pt-6">
+      <div className="flex flex-wrap items-baseline gap-x-3">
+        <h2 className="text-lg font-semibold">{m.byHeart}</h2>
+        <span className="text-sm text-muted">{m.byHeartOptional}</span>
+      </div>
+      <Card className="flex flex-wrap items-center gap-x-4 gap-y-3">
+        <Heart size={24} weight="fill" className="shrink-0 text-accent" />
+        <p className="min-w-0 flex-1 text-sm text-muted">{line}</p>
+        {start.isError && <p className="w-full text-sm text-bad">{m.byHeartFailed}</p>}
+        <div className="flex items-center gap-2">
+          {action}
+          <Link to="/$subject/by-heart" params={{ subject }} className={buttonClass("ghost", "px-3")}>
+            {m.byHeartOpen}
+          </Link>
+        </div>
+      </Card>
+    </section>
+  );
+}
+
 /** PathLabel heads a stretch of the path, such as what was done lately or what comes next. */
 function PathLabel({ children }: { children: ReactNode }) {
   // Kept clear of the line, which reaches above the first row.
@@ -258,6 +312,7 @@ function RecentSteps({
                   label
                 )}
               </span>
+              {s.byHeart && <span className="shrink-0 rounded-full bg-page px-2 py-0.5 text-xs font-medium">{m.fromByHeart}</span>}
               {task?.case !== "diagnostic" && (
                 <span className={`shrink-0 tabular-nums ${s.xp < 0 ? "text-bad" : ""}`}>
                   {s.fullXp > 0 ? m.earnedOf(s.xp, s.fullXp) : `${s.xp} XP`}
@@ -268,7 +323,10 @@ function RecentSteps({
           const look = "flex items-center gap-3 rounded-xl px-3 py-2 text-sm text-muted";
           const open = `${look} transition hover:bg-surface hover:text-ink hover:shadow-card`;
           return (
-            <li key={s.id} className="relative pl-12">
+            <li
+              key={s.byHeart && s.task?.kind.case === "review" ? `${s.id}-${s.task.kind.value.topicId}` : s.id}
+              className="relative pl-12"
+            >
               <PathNode state="done" passed={s.passed} first={i === 0} last={i === recent.length - 1} />
               {task?.case === "conversation" ? (
                 // A conversation opens on its own page, and only for its learner: its lines are theirs.
@@ -466,27 +524,9 @@ export function LearnDashboard({
                 </li>
               )}
             </ol>
-            {/* By Heart is the learner's choice, after the tasks: its card shows once enough items are due (docs/by-heart.md §7). */}
-            {!guarded && d.byHeart?.offered && d.active?.task?.kind.case !== "recall" && (
-              <Link
-                to="/$subject/by-heart"
-                params={{ subject: subjectId }}
-                className="ml-12 flex items-center gap-3 rounded-2xl border border-line bg-surface p-4 transition hover:-translate-y-px hover:shadow-lift"
-              >
-                <Heart size={22} weight="fill" className="shrink-0 text-accent" />
-                <span className="min-w-0 flex-1">
-                  <span className="flex items-center gap-2 font-semibold">
-                    {m.byHeart}
-                    <span className="rounded-full bg-page px-2 py-0.5 text-xs font-medium text-muted">{m.byHeartOptional}</span>
-                  </span>
-                  <span className="block text-sm text-muted">
-                    {m.byHeartCard(d.byHeart.due, Math.max(0, d.byHeart.session - d.byHeart.due))}
-                  </span>
-                </span>
-              </Link>
-            )}
             <RecentSteps courseId={courseId} subject={subjectId} learnerId={learnerId} onSeeAll={onSeeAll} />
           </section>
+          {!guarded && <ByHeartSection d={d} subject={subjectId} />}
           {/*
             A learner's essays open their answers, which stay theirs. They stand apart from the path, further from it than
             its own stretches (what comes next, what was done lately) are from each other.
