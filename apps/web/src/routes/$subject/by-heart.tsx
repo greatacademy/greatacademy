@@ -1,10 +1,10 @@
 import { type ItemEntry, ItemKind, ItemStanding } from "@ga/proto/learning/v1/learning_pb";
-import { Heart, X } from "@phosphor-icons/react";
+import { Heart, MagnifyingGlass } from "@phosphor-icons/react";
 import { useMutation, useQuery } from "@tanstack/react-query";
 import { createFileRoute, useNavigate } from "@tanstack/react-router";
-import { useEffect, useState } from "react";
+import { useDeferredValue, useMemo, useState } from "react";
 
-import { ItemCard } from "../../components/ItemCard.tsx";
+import { dayName, ItemChip, ItemDialog, standingTone } from "../../components/ByHeartItems.tsx";
 import { LoadError } from "../../components/LoadError.tsx";
 import { Button, Card, Spinner } from "../../components/ui.tsx";
 import { useI18n } from "../../lib/i18n.tsx";
@@ -15,12 +15,24 @@ export const Route = createFileRoute("/$subject/by-heart")({ component: ByHeart 
 
 const KINDS = [ItemKind.CHARACTER, ItemKind.WORD, ItemKind.TEXT] as const;
 
-/** standingTone colors an item by how firmly it is held: never asked, kept, held. */
-const standingTone: Record<number, string> = {
-  [ItemStanding.FRESH]: "border-line bg-surface text-muted",
-  [ItemStanding.KEPT]: "border-accent/30 bg-accent-soft text-accent",
-  [ItemStanding.HELD]: "border-good/30 bg-good-soft text-good",
-};
+const DAY = 86_400_000;
+
+/** PAGE is how many items the collection shows at first, and how many more each press of its button adds. */
+const PAGE = 240;
+
+/** Filter narrows the collection: every item, the due ones, or those of one standing. */
+type Filter = "all" | "due" | ItemStanding;
+
+/** folded is a text compared without case or tone marks, so that "hao" finds "hǎo". */
+function folded(text: string): string {
+  return text.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+}
+
+/** matches tells whether an item fits the filter and the search. */
+function matches(item: ItemEntry, filter: Filter, query: string): boolean {
+  if (filter === "due" ? !item.due : filter !== "all" && item.standing !== filter) return false;
+  return !query || folded(item.text).includes(query) || folded(item.reading).includes(query);
+}
 
 /**
  * ByHeart is a subject's By Heart page (docs/by-heart.md §7): how many items are due, a session to begin, the week
@@ -28,10 +40,14 @@ const standingTone: Record<number, string> = {
  */
 function ByHeart() {
   const courseId = useSubjectPlace()?.enrollment?.courseId ?? "";
-  const { m } = useI18n();
+  const { m, locale } = useI18n();
   const navigate = useNavigate();
   const [kind, setKind] = useState<ItemKind>();
   const [open, setOpen] = useState<string>();
+  const [filter, setFilter] = useState<Filter>("all");
+  const [search, setSearch] = useState("");
+  const query = folded(useDeferredValue(search).trim());
+  const [limit, setLimit] = useState(PAGE);
   const page = useQuery({
     queryKey: ["by-heart", courseId],
     queryFn: () => learning.getByHeart({ courseId }),
@@ -43,12 +59,19 @@ function ByHeart() {
     onSuccess: (res) => navigate({ to: "/session/$sessionId", params: { sessionId: res.session!.id } }),
   });
 
+  const items = page.data?.items ?? [];
+  const kinds = KINDS.filter((k) => items.some((i) => i.kind === k));
+  const shown = kind ?? kinds[0];
+  const listed = useMemo(() => items.filter((i) => i.kind === shown && matches(i, filter, query)), [items, shown, filter, query]);
+  const [now] = useState(() => Date.now());
+
   if (page.isPending) return <Spinner label={m.loading} />;
   if (page.isError) return <LoadError error={page.error} onRetry={() => page.refetch()} />;
   const s = page.data.summary!;
-  const items = page.data.items;
-  const kinds = KINDS.filter((k) => items.some((i) => i.kind === k));
-  const shown = kind ?? kinds[0];
+  const pick = (f: Filter) => {
+    setFilter(f);
+    setLimit(PAGE);
+  };
   const most = Math.max(1, ...s.week);
   const kindName = (k: ItemKind) => (k === ItemKind.CHARACTER ? m.itemCharacters : k === ItemKind.WORD ? m.itemWords : m.itemTexts);
   return (
@@ -88,12 +111,13 @@ function ByHeart() {
         </Card>
         <Card className="space-y-2">
           <div className="text-sm font-medium">{m.byHeartWeek}</div>
-          <div className="flex h-16 items-end gap-2" role="img" aria-label={m.byHeartWeekLabel(s.week.reduce((a, b) => a + b, 0))}>
+          <div className="flex items-end gap-2" role="img" aria-label={m.byHeartWeekLabel(s.week.reduce((a, b) => a + b, 0))}>
             {s.week.map((n, i) => (
               // biome-ignore lint/suspicious/noArrayIndexKey: days are positional
               <div key={i} className="flex flex-1 flex-col items-center gap-1">
                 <span className="text-xs text-muted tabular-nums">{n > 0 ? n : ""}</span>
                 <div className="w-full rounded-t bg-accent/60" style={{ height: `${Math.round((n / most) * 36) + (n > 0 ? 2 : 1)}px` }} />
+                <span className="text-[11px] whitespace-nowrap text-muted">{dayName(m, locale, now + i * DAY, now)}</span>
               </div>
             ))}
           </div>
@@ -108,99 +132,77 @@ function ByHeart() {
               <button
                 key={k}
                 type="button"
-                onClick={() => setKind(k)}
+                onClick={() => {
+                  setKind(k);
+                  setLimit(PAGE);
+                }}
                 aria-pressed={k === shown}
                 className={`rounded-full px-3 py-1 text-sm font-medium transition ${k === shown ? "bg-subject-soft text-on-subject-soft" : "text-muted hover:bg-line/50"}`}
               >
                 {kindName(k)} <span className="tabular-nums opacity-70">{items.filter((i) => i.kind === k).length}</span>
               </button>
             ))}
-            <span className="ml-auto flex items-center gap-3 text-xs text-muted">
-              <Legend tone={standingTone[ItemStanding.FRESH]!} label={m.byHeartFresh} />
-              <Legend tone={standingTone[ItemStanding.KEPT]!} label={m.byHeartKept} />
-              <Legend tone={standingTone[ItemStanding.HELD]!} label={m.byHeartHeld} />
-            </span>
+            <label className="ml-auto flex min-w-48 items-center gap-2 rounded-full border border-line bg-surface px-3 py-1 text-sm focus-within:border-accent">
+              <MagnifyingGlass size={16} className="text-muted" aria-hidden />
+              <input
+                type="search"
+                value={search}
+                onChange={(e) => {
+                  setSearch(e.target.value);
+                  setLimit(PAGE);
+                }}
+                placeholder={m.byHeartSearch}
+                aria-label={m.byHeartSearch}
+                className="w-full bg-transparent outline-none"
+              />
+            </label>
           </div>
-          <div className="flex flex-wrap gap-1.5">
-            {items
-              .filter((i) => i.kind === shown)
-              .map((i) => (
+          <div className="flex flex-wrap items-center gap-1.5 text-xs">
+            {(
+              [
+                ["all", m.byHeartAll, undefined],
+                ["due", m.byHeartDueFilter, undefined],
+                [ItemStanding.FRESH, m.byHeartFresh, standingTone[ItemStanding.FRESH]],
+                [ItemStanding.KEPT, m.byHeartKept, standingTone[ItemStanding.KEPT]],
+                [ItemStanding.HELD, m.byHeartHeld, standingTone[ItemStanding.HELD]],
+              ] as const
+            ).map(([f, label, tone]) => (
+              <button
+                key={label}
+                type="button"
+                onClick={() => pick(f)}
+                aria-pressed={filter === f}
+                className={`flex items-center gap-1 rounded-full border px-2.5 py-1 font-medium transition ${
+                  filter === f ? "border-ink/40 bg-line/50 text-ink" : "border-line text-muted hover:bg-line/40"
+                }`}
+              >
+                {tone ? (
+                  <span className={`size-3 rounded border ${tone}`} aria-hidden />
+                ) : f === "due" ? (
+                  <span className="size-2.5 rounded-full bg-warn" aria-hidden />
+                ) : null}
+                {label}
+              </button>
+            ))}
+          </div>
+          <p className="text-xs text-muted">{m.byHeartLegendNote}</p>
+          {listed.length === 0 ? (
+            <p className="text-sm text-muted">{m.byHeartNoMatch}</p>
+          ) : (
+            <div className="flex flex-wrap gap-1.5">
+              {listed.slice(0, limit).map((i) => (
                 <ItemChip key={i.id} item={i} onOpen={() => setOpen(i.id)} />
               ))}
-          </div>
+            </div>
+          )}
+          {listed.length > limit && (
+            <Button variant="secondary" onClick={() => setLimit(limit + PAGE)}>
+              {m.byHeartShowMore(Math.min(PAGE, listed.length - limit))}
+            </Button>
+          )}
         </section>
       )}
       {open && <ItemDialog courseId={courseId} itemId={open} onClose={() => setOpen(undefined)} />}
-    </div>
-  );
-}
-
-function Legend({ tone, label }: { tone: string; label: string }) {
-  return (
-    <span className="flex items-center gap-1">
-      <span className={`size-3 rounded border ${tone}`} aria-hidden /> {label}
-    </span>
-  );
-}
-
-/** ItemChip is an item of the collection: the item itself, lit by how firmly it is held, with a dot when it is due. */
-function ItemChip({ item, onOpen }: { item: ItemEntry; onOpen(): void }) {
-  const { m } = useI18n();
-  const wide = item.kind !== ItemKind.CHARACTER;
-  return (
-    <button
-      type="button"
-      onClick={onOpen}
-      title={item.reading || undefined}
-      className={`relative rounded-lg border font-medium transition hover:-translate-y-px hover:shadow-lift ${
-        wide ? "px-3 py-1.5 text-sm" : "size-10 text-lg"
-      } ${standingTone[item.standing] ?? standingTone[ItemStanding.FRESH]}`}
-    >
-      {item.text}
-      {item.due && <span className="absolute -top-1 -right-1 size-2.5 rounded-full bg-warn" role="img" aria-label={m.byHeartDueMark} />}
-    </button>
-  );
-}
-
-/** ItemDialog opens an item whole, over the page, with when it is next due. */
-function ItemDialog({ courseId, itemId, onClose }: { courseId: string; itemId: string; onClose(): void }) {
-  const { m, locale } = useI18n();
-  const item = useQuery({ queryKey: ["item", courseId, itemId], queryFn: () => learning.getItem({ courseId, itemId }) });
-  useEffect(() => {
-    const onKey = (e: KeyboardEvent) => e.key === "Escape" && onClose();
-    window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
-  }, [onClose]);
-  const view = item.data?.item;
-  const due =
-    view && Number(view.dueAt) > 0 ? new Intl.DateTimeFormat(locale, { dateStyle: "medium" }).format(new Date(Number(view.dueAt))) : "";
-  return (
-    <div className="fixed inset-0 z-40 flex items-end justify-center p-4 sm:items-center">
-      {/* The backdrop closes the dialog, as its button and Escape do. */}
-      <button type="button" aria-label={m.close} tabIndex={-1} onClick={onClose} className="absolute inset-0 cursor-default bg-ink/40" />
-      <div
-        role="dialog"
-        aria-modal="true"
-        aria-label={view?.text ?? m.byHeart}
-        className="relative max-h-[85vh] w-full max-w-2xl space-y-3 overflow-y-auto rounded-2xl border border-line bg-surface p-5 shadow-lg"
-      >
-        <div className="flex items-center justify-between gap-3">
-          <span className="text-sm text-muted">
-            {view?.standing === ItemStanding.FRESH ? m.byHeartNotAsked : due ? m.byHeartNextDue(due) : ""}
-          </span>
-          <button
-            type="button"
-            onClick={onClose}
-            aria-label={m.close}
-            className="flex size-8 items-center justify-center rounded-full text-muted hover:bg-line/60"
-          >
-            <X size={18} />
-          </button>
-        </div>
-        {item.isPending && <Spinner label={m.loading} />}
-        {item.isError && <LoadError error={item.error} onRetry={() => item.refetch()} />}
-        {view && <ItemCard item={view} />}
-      </div>
     </div>
   );
 }

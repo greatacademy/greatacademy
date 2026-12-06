@@ -3735,6 +3735,13 @@ export declare type Result = Message<"ga.learning.v1.Result"> & {
    * @generated from field: repeated ga.learning.v1.TopicLink remedial = 13;
    */
   remedial: TopicLink[];
+
+  /**
+   * recall is how a By Heart session left its items.
+   *
+   * @generated from field: optional ga.learning.v1.RecallOutcome recall = 14;
+   */
+  recall?: RecallOutcome | undefined;
 };
 
 /**
@@ -3742,6 +3749,57 @@ export declare type Result = Message<"ga.learning.v1.Result"> & {
  * Use `create(ResultSchema)` to create a new message.
  */
 export declare const ResultSchema: GenMessage<Result>;
+
+/**
+ * RecallOutcome is how a By Heart session left its items, read when the result is shown.
+ *
+ * @generated from message ga.learning.v1.RecallOutcome
+ */
+export declare type RecallOutcome = Message<"ga.learning.v1.RecallOutcome"> & {
+  /**
+   * right counts the items first answered right, of graded items; the returns of a missed item are not counted.
+   *
+   * @generated from field: int32 right = 1;
+   */
+  right: number;
+
+  /**
+   * @generated from field: int32 graded = 2;
+   */
+  graded: number;
+
+  /**
+   * missed are the items first answered wrongly, as they stand now.
+   *
+   * @generated from field: repeated ga.learning.v1.ItemEntry missed = 3;
+   */
+  missed: ItemEntry[];
+
+  /**
+   * due counts the items due now; session, the items a session started now would hold.
+   *
+   * @generated from field: int32 due = 4;
+   */
+  due: number;
+
+  /**
+   * @generated from field: int32 session = 5;
+   */
+  session: number;
+
+  /**
+   * next_due_at is when the next item not yet due falls due, in milliseconds since the epoch; 0 when there is none.
+   *
+   * @generated from field: int64 next_due_at = 6;
+   */
+  nextDueAt: bigint;
+};
+
+/**
+ * Describes the message ga.learning.v1.RecallOutcome.
+ * Use `create(RecallOutcomeSchema)` to create a new message.
+ */
+export declare const RecallOutcomeSchema: GenMessage<RecallOutcome>;
 
 /**
  * @generated from message ga.learning.v1.ResultItem

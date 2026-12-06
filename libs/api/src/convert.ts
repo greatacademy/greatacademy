@@ -11,6 +11,7 @@ import {
   kpAnswers,
   kpNeeded,
   type LearnerState,
+  openFaces,
   pendingRemedial,
   quizTimeLimitMs,
   type RecallState,
@@ -34,6 +35,7 @@ import type {
   PassageSchema,
   ProblemViewSchema,
   QuestionSchema,
+  RecallOutcomeSchema,
   ResultSchema,
   SessionSchema,
   SoundSchema,
@@ -340,11 +342,50 @@ export function byHeartMessage(
   if (!c.ctx.items) return undefined;
   const rc = { params: c.ctx.params, items: c.ctx.items };
   const summary = recallSummary(rc, state, recall, now);
+  const session = recallPlan(rc, state, recall, now).length;
+  const p = c.ctx.params;
   return {
     ...summary,
     week: [...summary.week],
+    session,
+    offered: summary.due >= p.recallOfferDue || session - summary.due >= p.recallOfferFresh,
+  };
+}
+
+/** ItemsNow are a learner's items as they stand when a result is shown, for the outcome of a By Heart session. */
+export interface ItemsNow {
+  readonly recall: RecallState;
+  readonly now: number;
+}
+
+/** recallOutcome is how a By Heart session left its items: the share first answered right, the misses, and what is due next. */
+export function recallOutcome(
+  c: CourseEntry,
+  run: Extract<RunState, { kind: "recall" }>,
+  state: LearnerState,
+  { recall, now }: ItemsNow,
+): MessageInitShape<typeof RecallOutcomeSchema> | undefined {
+  if (!c.ctx.items) return undefined;
+  const p = c.ctx.params;
+  const missed = [...new Set(run.results.filter((r) => r.grade === 1).map((r) => r.item))].flatMap((id) => {
+    const def = c.subject.items.get(id);
+    return def ? [itemEntry(c, def, recall.items[id], now)] : [];
+  });
+  let next = 0;
+  for (const item of c.ctx.items.order) {
+    const m = recall.items[item.id];
+    if (!m || isRecallDue(p, m, now) || openFaces(state, item).length === 0) continue;
+    const at = recallDueAt(p, m);
+    if (next === 0 || at < next) next = at;
+  }
+  const rc = { params: p, items: c.ctx.items };
+  return {
+    right: run.results.filter((r) => r.grade > 1).length,
+    graded: run.results.length,
+    missed,
+    due: recallSummary(rc, state, recall, now).due,
     session: recallPlan(rc, state, recall, now).length,
-    offered: summary.due >= c.ctx.params.recallOfferDue,
+    nextDueAt: BigInt(Math.round(next)),
   };
 }
 
@@ -535,8 +576,10 @@ async function result(
   state: LearnerState,
   feedback: MessageInitShape<typeof FeedbackSchema> | undefined,
   guardian = false,
+  itemsNow?: ItemsNow,
 ): Promise<MessageInitShape<typeof ResultSchema>> {
   const r = run.result!;
+  const outcome = run.kind === "recall" && itemsNow ? recallOutcome(c, run, state, itemsNow) : undefined;
   const link = (id: string) => {
     const t = c.subject.topics.get(id);
     return t ? [{ topicId: id, title: text(t.title), status: standing(c, state, id) }] : [];
@@ -622,6 +665,7 @@ async function result(
     prerequisites,
     remedial,
     ...(feedback && { feedback }),
+    ...(outcome && { recall: outcome }),
     ...(passage && {
       passage: passageMessage(c.subject.def.id, passage),
     }),
@@ -647,11 +691,12 @@ export async function sessionMessage(
   judging?: { readonly delayed: boolean; readonly failed: boolean },
   essay?: EssayView,
   guardian = false,
+  itemsNow?: ItemsNow,
 ): Promise<MessageInitShape<typeof SessionSchema>> {
   const answered = run.kind === "quiz" && !run.result ? quizRun(run).slots.filter((s) => s.answer).length : run.asked.length;
   const base = { id, courseId: c.id, task: taskMessage(c, runTask(run), state), answered };
   if (essay?.submitted) return { ...base, step: { case: "submitted", value: essay.submitted } };
-  if (run.result) return { ...base, step: { case: "result", value: await result(c, run, state, essay?.feedback, guardian) } };
+  if (run.result) return { ...base, step: { case: "result", value: await result(c, run, state, essay?.feedback, guardian, itemsNow) } };
   const [q, behind] = await Promise.all([question(c, run, judging), trail(c, run)]);
   const value = essay?.draft ? { ...q, saved: essay.draft } : q;
   return { ...base, step: { case: "question", value }, trail: behind };

@@ -479,7 +479,9 @@ export function LearnDashboard({
                     {m.byHeart}
                     <span className="rounded-full bg-page px-2 py-0.5 text-xs font-medium text-muted">{m.byHeartOptional}</span>
                   </span>
-                  <span className="block text-sm text-muted">{m.byHeartCard(d.byHeart.due)}</span>
+                  <span className="block text-sm text-muted">
+                    {m.byHeartCard(d.byHeart.due, Math.max(0, d.byHeart.session - d.byHeart.due))}
+                  </span>
                 </span>
               </Link>
             )}

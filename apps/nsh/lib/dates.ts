@@ -41,6 +41,36 @@ export function momentText(at: Date, lang: Lang): string {
   return `${WEEKDAYS_EN[at.getDay()]}, ${monthName(month, "short", lang)} ${day}, ${hours % 12 || 12}:${minutes} ${half}`;
 }
 
+/** clockText writes a time of day: "4:05 PM", "16:05". */
+export function clockText(at: Date, lang: Lang): string {
+  const hours = at.getHours();
+  const minutes = String(at.getMinutes()).padStart(2, "0");
+  if (lang === "zh-CN") return `${hours}:${minutes}`;
+  return `${hours % 12 || 12}:${minutes} ${hours < 12 ? "AM" : "PM"}`;
+}
+
+/** daysFrom counts the calendar days from one time's day to another's: 0 for the same day, 1 for the next. */
+export function daysFrom(now: Date, at: Date): number {
+  const start = (d: Date) => new Date(d.getFullYear(), d.getMonth(), d.getDate()).getTime();
+  return Math.round((start(at) - start(now)) / 86_400_000);
+}
+
+/** dayName names a day from now: "Today", "Tomorrow", then the weekday short, "Wed", "周三". */
+export function dayName(now: Date, at: Date, lang: Lang): string {
+  const days = daysFrom(now, at);
+  if (days <= 0) return lang === "zh-CN" ? "今天" : "Today";
+  if (days === 1) return lang === "zh-CN" ? "明天" : "Tomorrow";
+  return lang === "zh-CN" ? `周${"日一二三四五六"[at.getDay()]}` : (WEEKDAYS_EN[at.getDay()] ?? "").slice(0, 3);
+}
+
+/** dueText writes when something falls due: today or tomorrow with the time, then the day. */
+export function dueText(now: Date, at: Date, lang: Lang): string {
+  const days = daysFrom(now, at);
+  if (days <= 1)
+    return lang === "zh-CN" ? `${dayName(now, at, lang)} ${clockText(at, lang)}` : `${dayName(now, at, lang)}, ${clockText(at, lang)}`;
+  return dayText(at, lang);
+}
+
 /** grouped writes a whole number with its thousands grouped: "1,612". */
 export function grouped(n: number): string {
   const sign = n < 0 ? "-" : "";

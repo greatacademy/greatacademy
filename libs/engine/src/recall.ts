@@ -233,14 +233,22 @@ export function dueItems(ctx: RecallContext, state: LearnerState, recall: Recall
     .map((x) => x.item);
 }
 
+/** metToday counts the items first graded within the day before now: graded once, that once in the last day. */
+export function metToday(recall: RecallState, now: number): number {
+  let n = 0;
+  for (const m of Object.values(recall.items)) if (m.reps === 1 && now - m.last < DAY) n++;
+  return n;
+}
+
 /**
  * recallPlan is what a session holds: the due items, the likeliest forgotten first, then items never asked, up to
- * recallNewPerSession of them, recallSessionItems in all. Each is asked from the face its memory calls for.
+ * recallNewPerSession of them and recallNewPerDay in a day, recallSessionItems in all. Each is asked from the face
+ * its memory calls for.
  */
 export function recallPlan(ctx: RecallContext, state: LearnerState, recall: RecallState, now: number): Asking[] {
   const p = ctx.params;
   const due = dueItems(ctx, state, recall, now).slice(0, p.recallSessionItems);
-  const room = Math.min(p.recallNewPerSession, p.recallSessionItems - due.length);
+  const room = Math.min(p.recallNewPerSession, p.recallNewPerDay - metToday(recall, now), p.recallSessionItems - due.length);
   const fresh = room > 0 ? freshItems(ctx, state, recall).slice(0, room) : [];
   return [...due, ...fresh].flatMap((item) => {
     const m = recall.items[item.id];

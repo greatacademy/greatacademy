@@ -71,7 +71,7 @@ B1 items ─► BG1 ─► B2 memory ─► BG2 ─► B3 storage, API ─► B4
 | :--- | :--- | :--- | :--- |
 | B4.1 | `apps/web`: the By Heart page of a subject with items, in both locales | M | The page shows due, held and the week ahead, and the collection by kind |
 | B4.2 | The session: one item at a time, the verdict with the whole item, the recording played, the retry of a miss, the end | M | A session of characters, words and texts runs to its end in the browser |
-| B4.3 | The card on Learn, after the tasks and marked optional | S | It appears at 10 due items and not below |
+| B4.3 | The card on Learn, after the tasks and marked optional | S | It appears at 10 due items, or 8 new ones a session would hold, and not below |
 | B4.4 | An item opened from the collection: all it shows, and when it is next due | S | A character shows its stroke order, a text its lines and recording |
 
 **Gate BG3.** A learner uses By Heart on the live site for two weeks. From their events: sessions take about five minutes; no item was asked that was not taught; the share of first answers right is between 80% and 95%. Outside that range the retention or the faces' boundaries are changed before stage 5.

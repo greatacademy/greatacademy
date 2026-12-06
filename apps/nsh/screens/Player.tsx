@@ -41,6 +41,7 @@ import { isMovedOn, learning, timeZone } from "../lib/rpc.ts";
 import { SubjectMark, usePlace } from "../lib/subject.tsx";
 import { Action, Card, colors, ErrorNote, headerStyle, Icon, Loaded, Muted, Quiet, Ring } from "../lib/ui.tsx";
 import { AnswerInput, AnswerText, Prompt } from "./Answer.tsx";
+import { RecallMissed, RecallNext } from "./ByHeart.tsx";
 import { Illustration } from "./Illustration.tsx";
 import { ItemCard } from "./ItemCard.tsx";
 import { Listen } from "./Listen.tsx";
@@ -1314,7 +1315,14 @@ function ResultTile(props: { lead: JSX.Element; value: string; label: string; co
  * up; opened again later, by the learner or a guardian, it shows the same still, since the motion is feedback on
  * having just finished. A guardian reads it with no way on into the learner's next task, only back.
  */
-function ResultView(props: { session: Session; result: Result; subject: Subject | undefined; fresh: boolean; guardian: boolean }) {
+function ResultView(props: {
+  session: Session;
+  result: Result;
+  subject: Subject | undefined;
+  fresh: boolean;
+  guardian: boolean;
+  learnerId?: string;
+}) {
   const { result } = props;
   const kind = props.session.task?.kind.case;
   const task = props.session.task?.kind;
@@ -1322,11 +1330,15 @@ function ResultView(props: { session: Session; result: Result; subject: Subject 
   const quizMissed = task?.case === "quiz" && !task.value.retake && result.correct < result.asked + result.unanswered;
   const busy = signal(false);
   const error = signal("");
+  // A By Heart session is scored by its items, each counted once, not by the returns of a miss.
+  const outcome = kind === "recall" ? result.recall : undefined;
   const headline =
     kind === "diagnostic"
       ? m().placedResult(result.placed)
       : kind === "recall"
-        ? m().byHeartDone
+        ? outcome && outcome.session > 0
+          ? m().byHeartRoundDone
+          : m().byHeartDone
         : kind === "lesson" && result.passed
           ? m().lessonPassed
           : result.passed
@@ -1365,7 +1377,8 @@ function ResultView(props: { session: Session; result: Result; subject: Subject 
     }
   };
   keymap.bind("enter", () => (props.guardian ? nav.pop() : void next()), { when: "notEditing" });
-  const total = result.asked + result.unanswered;
+  const total = outcome ? outcome.graded : result.asked + result.unanswered;
+  const correct = outcome ? outcome.right : result.correct;
   const passed = kind === "diagnostic" || result.passed;
   const xp = props.fresh ? countUp(result.xp) : () => result.xp;
   return (
@@ -1383,9 +1396,9 @@ function ResultView(props: { session: Session; result: Result; subject: Subject 
         <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 10 }}>
           <If when={kind !== "diagnostic" && total > 0}>
             <ResultTile
-              lead={<Ring share={result.correct / total} size={44} color={result.correct === total ? colors().good : colors().accent} />}
-              value={`${Math.round((result.correct / total) * 100)}%`}
-              label={m().score(result.correct, total)}
+              lead={<Ring share={correct / total} size={44} color={correct === total ? colors().good : colors().accent} />}
+              value={`${Math.round((correct / total) * 100)}%`}
+              label={outcome ? m().byHeartScore(correct, total) : m().score(correct, total)}
             />
           </If>
           <If when={result.xp !== 0}>
@@ -1432,7 +1445,13 @@ function ResultView(props: { session: Session; result: Result; subject: Subject 
         <If when={quizMissed}>
           <Muted>{m().quizFollowUps}</Muted>
         </If>
+        <If when={outcome}>{(o) => <RecallNext courseId={props.session.courseId} outcome={o()} guardian={props.guardian} />}</If>
       </Card>
+      <If when={outcome}>
+        {(o) => (
+          <RecallMissed courseId={props.session.courseId} items={o().missed} {...(props.learnerId && { learnerId: props.learnerId })} />
+        )}
+      </If>
       <If when={result.remedial.length > 0}>
         <Card>
           <Text style={{ color: colors().ink, fontSize: 17, fontWeight: "700" }}>{m().remedialTitle}</Text>
@@ -1640,6 +1659,7 @@ export function Player(props: { sessionId: string; learnerId?: string }) {
                     subject={subject()}
                     fresh={latest() !== undefined}
                     guardian={!!props.learnerId}
+                    {...(props.learnerId && { learnerId: props.learnerId })}
                   />
                 )}
               </If>

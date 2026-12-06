@@ -1,16 +1,39 @@
-import { type ItemEntry, ItemKind, ItemStanding } from "@ga/proto/learning/v1/learning_pb";
-import { signal, Text, View } from "nsh";
-import { NavPage } from "nsh/base";
-
-import { errorText, m } from "../lib/i18n.ts";
+import { type ItemEntry, ItemKind, ItemStanding, type RecallOutcome } from "@ga/proto/learning/v1/learning_pb";
+import { Image, signal, Text, View } from "nsh";
+import { Input, NavPage } from "nsh/base";
+import search from "../assets/icons/magnifying-glass.svg";
+import { dayName, dueText } from "../lib/dates.ts";
+import { errorText, language, m } from "../lib/i18n.ts";
 import { nav } from "../lib/nav.ts";
 import { query } from "../lib/query.ts";
 import { isMovedOn, learning, timeZone } from "../lib/rpc.ts";
-import { Action, Card, colors, headerStyle, Loaded, Muted, PullScroll, Skeleton } from "../lib/ui.tsx";
+import { Action, Card, colors, fieldStyle, headerStyle, Loaded, Muted, PullScroll, Quiet, Skeleton } from "../lib/ui.tsx";
 import { Header } from "./Header.tsx";
 import { ItemCard } from "./ItemCard.tsx";
 
 const KINDS = [ItemKind.CHARACTER, ItemKind.WORD, ItemKind.TEXT] as const;
+
+const DAY = 86_400_000;
+
+/** PAGE is how many items the collection shows at first, and how many more each press of its button adds. */
+const PAGE = 120;
+
+/** Filter narrows the collection: every item, the due ones, or those of one standing. */
+type Filter = "all" | "due" | ItemStanding;
+
+/** folded is a text compared without case or tone marks, so that "hao" finds "hǎo". */
+function folded(text: string): string {
+  return text
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase();
+}
+
+/** matches tells whether an item fits the filter and the search. */
+function matches(item: ItemEntry, filter: Filter, needle: string): boolean {
+  if (filter === "due" ? !item.due : filter !== "all" && item.standing !== filter) return false;
+  return !needle || folded(item.text).includes(needle) || folded(item.reading).includes(needle);
+}
 
 /** kindName names a kind of item, as on the web. */
 function kindName(kind: ItemKind): string {
@@ -18,22 +41,41 @@ function kindName(kind: ItemKind): string {
 }
 
 /** standingTone colors an item by how firmly it is held: never asked, kept, held. */
-function standingTone(standing: ItemStanding): { fg: string; bg: string; border: string } {
+export function standingTone(standing: ItemStanding): { fg: string; bg: string; border: string } {
   const c = colors();
   if (standing === ItemStanding.HELD) return { fg: c.good, bg: c["good-soft"], border: c.good };
   if (standing === ItemStanding.KEPT) return { fg: c.accent, bg: c["accent-soft"], border: c.accent };
   return { fg: c.muted, bg: c.surface, border: c.line };
 }
 
-/** Opened shows the item opened from the collection, whole, loaded when it is opened. */
-function Opened(props: { courseId: string; itemId: string }) {
-  const rpc = query(["item", props.courseId, props.itemId], ({ signal }) =>
-    learning.getItem({ courseId: props.courseId, itemId: props.itemId }, { signal }),
+/** Opened shows an item opened from a list, whole, with when it is next due; loaded when it is opened. */
+export function Opened(props: { courseId: string; itemId: string; learnerId?: string; onClose: () => void }) {
+  const rpc = query(["item", props.courseId, props.itemId, props.learnerId ?? ""], ({ signal }) =>
+    learning.getItem({ courseId: props.courseId, itemId: props.itemId, learnerId: props.learnerId ?? "" }, { signal }),
   );
+  const status = (standing: ItemStanding, dueAt: bigint) => {
+    const at = Number(dueAt);
+    const now = Date.now();
+    if (standing === ItemStanding.FRESH) return m().byHeartNotAsked;
+    if (at === 0) return "";
+    return at <= now ? m().byHeartDueAlready : m().byHeartNextDue(dueText(new Date(now), new Date(at), language()));
+  };
   return (
-    <Loaded rpc={rpc} skeleton={<Skeleton rows={2} />}>
-      {(data) => <If when={data().item}>{(item) => <ItemCard item={item()} />}</If>}
-    </Loaded>
+    <Card>
+      <Loaded rpc={rpc} skeleton={<Skeleton rows={2} />}>
+        {(data) => (
+          <If when={data().item}>
+            {(item) => (
+              <View style={{ gap: 10 }}>
+                <Muted>{status(item().standing, item().dueAt)}</Muted>
+                <ItemCard item={item()} />
+              </View>
+            )}
+          </If>
+        )}
+      </Loaded>
+      <Quiet label={m().close} onPress={props.onClose} />
+    </Card>
   );
 }
 
@@ -46,6 +88,10 @@ export function ByHeart(props: { courseId: string }) {
   const rpc = query(["by-heart", props.courseId], ({ signal }) => learning.getByHeart({ courseId: props.courseId }, { signal }));
   const kind = signal<ItemKind | undefined>(undefined);
   const open = signal<string | undefined>(undefined);
+  const filter = signal<Filter>("all");
+  const needle = signal("");
+  const limit = signal(PAGE);
+  const now = Date.now();
   const busy = signal(false);
   const error = signal("");
   const start = async () => {
@@ -71,6 +117,12 @@ export function ByHeart(props: { courseId: string }) {
             const shown = () => kind() ?? kinds()[0];
             const session = () => s()?.session ?? 0;
             const due = () => s()?.due ?? 0;
+            const listed = () => {
+              const n = folded(needle().trim());
+              return data().items.filter((i) => i.kind === shown() && matches(i, filter(), n));
+            };
+            const week = () => s()?.week ?? [];
+            const most = () => Math.max(1, ...week());
             return (
               <PullScroll onRefresh={rpc.refetch} refreshing={rpc.state() === "refreshing"}>
                 <View style={{ gap: 12 }}>
@@ -106,7 +158,32 @@ export function ByHeart(props: { courseId: string }) {
                       </Each>
                     </View>
                   </Card>
-                  <If when={open()}>{(id) => <Opened courseId={props.courseId} itemId={id()} />}</If>
+                  <Card>
+                    <Muted>{m().byHeartWeek}</Muted>
+                    <View style={{ alignItems: "flex-end", flexDirection: "row", gap: 6 }}>
+                      <Each of={week().map((n, i) => ({ n, i }))} key={(d) => String(d.i)}>
+                        {(d) => (
+                          <View style={{ alignItems: "center", flex: 1, gap: 3 }}>
+                            <Text style={{ color: colors().muted, fontSize: 12 }}>{d().n > 0 ? String(d().n) : ""}</Text>
+                            <View
+                              style={{
+                                alignSelf: "stretch",
+                                backgroundColor: colors().accent,
+                                borderTopLeftRadius: 4,
+                                borderTopRightRadius: 4,
+                                height: Math.round((d().n / most()) * 36) + (d().n > 0 ? 2 : 1),
+                                opacity: 0.6,
+                              }}
+                            />
+                            <Text style={{ color: colors().muted, fontSize: 11 }}>
+                              {dayName(new Date(now), new Date(now + d().i * DAY), language())}
+                            </Text>
+                          </View>
+                        )}
+                      </Each>
+                    </View>
+                  </Card>
+                  <If when={open()}>{(id) => <Opened courseId={props.courseId} itemId={id()} onClose={() => open.set(undefined)} />}</If>
                   <If
                     when={data().items.length > 0}
                     else={
@@ -123,7 +200,10 @@ export function ByHeart(props: { courseId: string }) {
                               role="button"
                               accessibilityLabel={kindName(k())}
                               accessibilityState={{ selected: k() === shown() }}
-                              onPress={() => kind.set(k())}
+                              onPress={() => {
+                                kind.set(k());
+                                limit.set(PAGE);
+                              }}
                               style={{
                                 backgroundColor: k() === shown() ? colors()["accent-soft"] : colors().surface,
                                 borderRadius: 14,
@@ -138,11 +218,65 @@ export function ByHeart(props: { courseId: string }) {
                           )}
                         </Each>
                       </View>
+                      <View>
+                        <Input
+                          accessibilityLabel={m().byHeartSearch}
+                          placeholder={m().byHeartSearch}
+                          value={needle()}
+                          onChange={({ value }) => {
+                            needle.set(value);
+                            limit.set(PAGE);
+                          }}
+                          returnKeyType="search"
+                          autoCapitalize="none"
+                          autoCorrect={false}
+                          style={{ ...fieldStyle(), paddingLeft: 38 }}
+                        />
+                        <Image
+                          src={search}
+                          style={{ height: 18, left: 12, position: "absolute", tintColor: colors().muted, top: 12, width: 18 }}
+                        />
+                      </View>
                       <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 6 }}>
-                        <Each of={data().items.filter((i) => i.kind === shown())} key={(i) => i.id}>
-                          {(i) => <ItemChip item={i()} onOpen={() => open.set(i().id)} />}
+                        <Each
+                          of={
+                            [
+                              { f: "all", label: m().byHeartAll },
+                              { f: "due", label: m().byHeartDueFilter },
+                              { f: ItemStanding.FRESH, label: m().byHeartFresh },
+                              { f: ItemStanding.KEPT, label: m().byHeartKept },
+                              { f: ItemStanding.HELD, label: m().byHeartHeld },
+                            ] as { f: Filter; label: string }[]
+                          }
+                          key={(x) => x.label}
+                        >
+                          {(x) => (
+                            <FilterChip
+                              label={x().label}
+                              filter={x().f}
+                              active={filter() === x().f}
+                              onPress={() => {
+                                filter.set(x().f);
+                                limit.set(PAGE);
+                              }}
+                            />
+                          )}
                         </Each>
                       </View>
+                      <Text style={{ color: colors().muted, fontSize: 12 }}>{m().byHeartLegendNote}</Text>
+                      <If when={listed().length > 0} else={<Muted>{m().byHeartNoMatch}</Muted>}>
+                        <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 6 }}>
+                          <Each of={listed().slice(0, limit())} key={(i) => i.id}>
+                            {(i) => <ItemChip item={i()} onOpen={() => open.set(i().id)} />}
+                          </Each>
+                        </View>
+                      </If>
+                      <If when={listed().length > limit()}>
+                        <Quiet
+                          label={m().byHeartShowMore(Math.min(PAGE, listed().length - limit()))}
+                          onPress={() => limit.set(limit() + PAGE)}
+                        />
+                      </If>
                     </View>
                   </If>
                 </View>
@@ -156,7 +290,7 @@ export function ByHeart(props: { courseId: string }) {
 }
 
 /** ItemChip is an item of the collection: the item itself, lit by how firmly it is held, with a dot when it is due. */
-function ItemChip(props: { item: ItemEntry; onOpen: () => void }) {
+export function ItemChip(props: { item: ItemEntry; onOpen: () => void }) {
   const tone = () => standingTone(props.item.standing);
   const wide = () => props.item.kind !== ItemKind.CHARACTER;
   return (
@@ -178,5 +312,111 @@ function ItemChip(props: { item: ItemEntry; onOpen: () => void }) {
     >
       <Text style={{ color: tone().fg, fontSize: wide() ? 14 : 18, fontWeight: "500" }}>{props.item.text}</Text>
     </View>
+  );
+}
+
+/** FilterChip is one of the filters over the collection, marked with the tone of its standing. */
+function FilterChip(props: { label: string; filter: Filter; active: boolean; onPress: () => void }) {
+  const mark = () =>
+    props.filter === "all"
+      ? undefined
+      : props.filter === "due"
+        ? { bg: colors()["warn-soft"], border: colors().warn }
+        : { bg: standingTone(props.filter).bg, border: standingTone(props.filter).border };
+  return (
+    <View
+      role="button"
+      accessibilityLabel={props.label}
+      accessibilityState={{ selected: props.active }}
+      onPress={props.onPress}
+      style={{
+        alignItems: "center",
+        backgroundColor: props.active ? colors()["accent-soft"] : colors().surface,
+        borderColor: props.active ? colors().accent : colors().line,
+        borderRadius: 999,
+        borderWidth: 1,
+        flexDirection: "row",
+        gap: 6,
+        paddingHorizontal: 10,
+        paddingVertical: 5,
+      }}
+    >
+      <If when={mark()}>
+        {(t) => (
+          <View style={{ backgroundColor: t().bg, borderColor: t().border, borderRadius: 3, borderWidth: 1, height: 12, width: 12 }} />
+        )}
+      </If>
+      <Text style={{ color: props.active ? colors().accent : colors().muted, fontSize: 13 }}>{props.label}</Text>
+    </View>
+  );
+}
+
+/**
+ * RecallNext is what follows a By Heart session, as on the web: another round while items are left, or when the next
+ * fall due. A guardian sees only the latter.
+ */
+export function RecallNext(props: { courseId: string; outcome: RecallOutcome; guardian: boolean }) {
+  const busy = signal(false);
+  const error = signal("");
+  const now = Date.now();
+  const next = Number(props.outcome.nextDueAt);
+  const again = async () => {
+    if (busy()) return;
+    busy.set(true);
+    error.set("");
+    try {
+      const res = await learning.startByHeart({ courseId: props.courseId, timeZone: timeZone() });
+      if (res.session) nav.replace({ name: "session", sessionId: res.session.id });
+    } catch (e) {
+      error.set(isMovedOn(e) ? m().byHeartBusy : errorText(e));
+    } finally {
+      busy.set(false);
+    }
+  };
+  return (
+    <If
+      when={props.outcome.session > 0 && !props.guardian}
+      else={
+        <If when={next > now}>
+          <Muted>{m().byHeartNextAt(dueText(new Date(now), new Date(next), language()))}</Muted>
+        </If>
+      }
+    >
+      <View style={{ gap: 8 }}>
+        <Muted>{m().byHeartLeft(props.outcome.session)}</Muted>
+        <Quiet label={m().byHeartAnother} disabled={busy()} onPress={() => void again()} />
+        <If when={error()}>
+          <Text style={{ color: colors().bad, fontSize: 14 }}>{error()}</Text>
+        </If>
+      </View>
+    </If>
+  );
+}
+
+/** RecallMissed lists the items a By Heart session missed, each to open whole. */
+export function RecallMissed(props: { courseId: string; items: readonly ItemEntry[]; learnerId?: string }) {
+  const open = signal<string | undefined>(undefined);
+  return (
+    <If when={props.items.length > 0}>
+      <Card>
+        <Text style={{ color: colors().ink, fontSize: 17, fontWeight: "700" }}>{m().byHeartMissed}</Text>
+        <Muted>{m().byHeartMissedBody}</Muted>
+        <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 6 }}>
+          <Each of={[...props.items]} key={(i) => i.id}>
+            {(i) => <ItemChip item={i()} onOpen={() => open.set(i().id)} />}
+          </Each>
+        </View>
+      </Card>
+      <If when={open()}>
+        {(id) => (
+          <Opened
+            courseId={props.courseId}
+            itemId={id()}
+            {...(props.learnerId && { learnerId: props.learnerId })}
+            onClose={() => open.set(undefined)}
+          />
+        )}
+      </If>
+    </If>
   );
 }

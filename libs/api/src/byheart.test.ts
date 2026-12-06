@@ -165,6 +165,11 @@ describe("By Heart", () => {
     expect(last.item?.id).toBe("word-sun");
     const result = last.session?.step;
     expect(result?.case === "result" && [result.value.passed, result.value.asked, result.value.correct]).toEqual([true, 5, 4]);
+    // The end counts items, not their returns, names the miss, and says when the next falls due.
+    const outcome = result?.case === "result" ? result.value.recall : undefined;
+    expect(outcome).toMatchObject({ right: 3, graded: 4, due: 0, session: 0 });
+    expect(outcome?.missed.map((i) => i.id)).toEqual(["word-sun"]);
+    expect(Number(outcome?.nextDueAt)).toBeGreaterThan(now);
     // The event holds each item's first answer; the memory keeps the miss.
     const id = await learner();
     const log = await events(db, id, "words");

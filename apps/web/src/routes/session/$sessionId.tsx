@@ -38,6 +38,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { type ReactNode, useEffect, useRef, useState } from "react";
 
 import { AnswerInput, checkedByKey } from "../../components/AnswerInput.tsx";
+import { RecallMissed, RecallNext } from "../../components/ByHeartItems.tsx";
 import { CaptionedFigure, Explanation, FigureView } from "../../components/Figure.tsx";
 import { ItemCard } from "../../components/ItemCard.tsx";
 import { TopicIntro } from "../../components/LessonStep.tsx";
@@ -1232,11 +1233,15 @@ function ResultView({ session, result, learner, fresh }: { session: Session; res
   const { m, tx } = useI18n();
   const subjectId = useSubjectOfCourse(session.courseId)?.id ?? "";
   const kind = session.task?.kind.case;
+  // A By Heart session is scored by its items, each counted once, not by the returns of a miss.
+  const outcome = kind === "recall" ? result.recall : undefined;
   const headline =
     kind === "diagnostic"
       ? m.placedResult(result.placed)
       : kind === "recall"
-        ? m.byHeartDone
+        ? outcome && outcome.session > 0
+          ? m.byHeartRoundDone
+          : m.byHeartDone
         : kind === "lesson"
           ? result.passed
             ? m.lessonPassed
@@ -1244,7 +1249,9 @@ function ResultView({ session, result, learner, fresh }: { session: Session; res
           : result.passed
             ? m.passed
             : m.failed;
-  const total = result.asked + result.unanswered;
+  const total = outcome ? outcome.graded : result.asked + result.unanswered;
+  const correct = outcome ? outcome.right : result.correct;
+  const scored = outcome ? m.byHeartScore(correct, total) : m.score(correct, total);
   return (
     <div className="space-y-4">
       <Card className="space-y-5 py-8 text-center">
@@ -1261,10 +1268,10 @@ function ResultView({ session, result, learner, fresh }: { session: Session; res
           <div className="mx-auto flex max-w-md flex-wrap justify-center gap-3">
             {kind !== "diagnostic" && total > 0 && (
               <div className="flex min-w-40 flex-1 items-center gap-3 rounded-xl border border-line bg-page px-4 py-3 text-left">
-                <Ring value={result.correct / total} label={m.score(result.correct, total)}>
-                  <span className="text-[10px] font-semibold tabular-nums">{Math.round((result.correct / total) * 100)}%</span>
+                <Ring value={correct / total} label={scored}>
+                  <span className="text-[10px] font-semibold tabular-nums">{Math.round((correct / total) * 100)}%</span>
                 </Ring>
-                <span className="text-sm font-medium">{m.score(result.correct, total)}</span>
+                <span className="text-sm font-medium">{scored}</span>
               </div>
             )}
             {result.xp !== 0 && <EarnedTile result={result} fresh={fresh} />}
@@ -1282,6 +1289,7 @@ function ResultView({ session, result, learner, fresh }: { session: Session; res
         {kind === "quiz" && session.task?.kind.case === "quiz" && !session.task.kind.value.retake && result.correct < total && (
           <p className="mx-auto max-w-lg text-sm text-muted">{m.quizFollowUps}</p>
         )}
+        {outcome && <RecallNext courseId={session.courseId} outcome={outcome} guardian={!!learner} />}
         <div className="pt-1">
           {learner ? (
             <Link to="/guardian/$learnerId" params={{ learnerId: learner }} className={buttonClass("secondary", "px-8 py-2.5 text-base")}>
@@ -1294,6 +1302,7 @@ function ResultView({ session, result, learner, fresh }: { session: Session; res
           )}
         </div>
       </Card>
+      {outcome && <RecallMissed courseId={session.courseId} items={outcome.missed} {...(learner && { learnerId: learner })} />}
       {result.remedial.length > 0 && (
         <Card className="space-y-2 border-warn/40">
           <h3 className="font-semibold">{m.remedialTitle}</h3>

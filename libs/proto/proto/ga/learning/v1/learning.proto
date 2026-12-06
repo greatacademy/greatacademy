@@ -1140,6 +1140,22 @@ message Result {
   repeated TopicLink prerequisites = 12;
   // remedial are the key prerequisites a failed lesson waits for: reviewed first, then the lesson comes back.
   repeated TopicLink remedial = 13;
+  // recall is how a By Heart session left its items.
+  optional RecallOutcome recall = 14;
+}
+
+// RecallOutcome is how a By Heart session left its items, read when the result is shown.
+message RecallOutcome {
+  // right counts the items first answered right, of graded items; the returns of a missed item are not counted.
+  int32 right = 1;
+  int32 graded = 2;
+  // missed are the items first answered wrongly, as they stand now.
+  repeated ItemEntry missed = 3;
+  // due counts the items due now; session, the items a session started now would hold.
+  int32 due = 4;
+  int32 session = 5;
+  // next_due_at is when the next item not yet due falls due, in milliseconds since the epoch; 0 when there is none.
+  int64 next_due_at = 6;
 }
 
 message ResultItem {

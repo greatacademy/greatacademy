@@ -60,6 +60,8 @@ export interface Params {
   /** recallSessionItems is the most items a By Heart session holds; recallNewPerSession, the most of them never asked before. */
   readonly recallSessionItems: number;
   readonly recallNewPerSession: number;
+  /** recallNewPerDay is the most items met for the first time in a day, over all sessions. */
+  readonly recallNewPerDay: number;
   /** recallRetryAfter is how many items later a missed item comes back in its session; recallRetries, how often at most. */
   readonly recallRetryAfter: number;
   readonly recallRetries: number;
@@ -68,8 +70,9 @@ export interface Params {
   /** recallItemsPerXp is how many items first answered right earn one XP; recallXpShare, the share of the subject's XP beyond which By Heart earns none. */
   readonly recallItemsPerXp: number;
   readonly recallXpShare: number;
-  /** recallOfferDue is how many due items put By Heart's card on the Learn page. */
+  /** recallOfferDue is how many due items put By Heart's card on the Learn page; recallOfferFresh, how many items never asked a session would hold. */
   readonly recallOfferDue: number;
+  readonly recallOfferFresh: number;
   /** adviceMinTopics is the fewest topics of an earlier course a diagnostic must have resolved before it may point the learner to that course. */
   readonly adviceMinTopics: number;
   /** adviceWeakShare is the share of that XP the answers showed unknown that makes an earlier course the better start. */
@@ -192,12 +195,14 @@ export const defaultParams: Params = {
   recallFastSeconds: 8,
   recallSessionItems: 20,
   recallNewPerSession: 8,
+  recallNewPerDay: 16,
   recallRetryAfter: 4,
   recallRetries: 2,
   recallCredit: 1,
   recallItemsPerXp: 4,
   recallXpShare: 0.2,
   recallOfferDue: 10,
+  recallOfferFresh: 8,
   adviceMinTopics: 5,
   adviceWeakShare: 0.3,
   adviceAheadShare: 0.8,

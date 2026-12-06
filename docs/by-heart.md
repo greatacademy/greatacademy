@@ -71,11 +71,11 @@ These values come from FSRS's defaults and our judgment. Roadmap P10 fits them t
 
 A By Heart session is short and is always the learner's choice.
 
-- **What it holds.** Up to `recallSessionItems` items: the due ones, those likeliest forgotten first, then up to `recallNewPerSession` fresh ones while there is room, those lessons taught before those a diagnostic placed, in the order learned. A learner placed past a thousand characters is so not met with a thousand due.
+- **What it holds.** Up to `recallSessionItems` items: the due ones, those likeliest forgotten first, then up to `recallNewPerSession` fresh ones while there is room, those lessons taught before those a diagnostic placed, in the order learned. Fresh items are also held to `recallNewPerDay` over the sessions of a day, counted as the items first graded within the last 24 hours, so that a learner who runs session after session does not take in more than they can keep. A learner placed past a thousand characters is so not met with a thousand due.
 - **An answer.** The verdict comes at once, with the whole item: its picture, its recording played, its meaning and sentences, a character's stroke order, a line's neighbors. This is where the pictures and recordings already made are used, and where new ones go.
-- **A miss.** An item answered wrongly comes back `recallRetryAfter` items later on another face, up to `recallRetries` times, ungraded: the session ends with it said right, and the memory keeps the first answer.
+- **A miss.** An item answered wrongly comes back `recallRetryAfter` items later on another face, or at the end when fewer are left, up to `recallRetries` times, ungraded: the session ends with it said right, and the memory keeps the first answer.
 - **A text** is one item. Its `recall` asks a few of its lines, its `produce` all of them; the grade is Again when under half are right, Hard when not all are.
-- **The end.** How many were held, which were missed, and when the next are due.
+- **The end.** How many items were first answered right, of those graded, the returns of a miss not counted; the missed items, each to open whole; and either another round, when items are still due or new, or when the next fall due. The headline says the day's keeping is done only when nothing is left to ask.
 
 Nothing here is timed against the learner, and nothing is lost by stopping: the answers given are kept.
 
@@ -95,6 +95,7 @@ Nothing here is timed against the learner, and nothing is lost by stopping: the 
 | `recallRetention` | 0.85 | The low end of what FSRS recommends: at 0.9 a course's items are more than two sessions a day hold; at 0.85 they fit, and four answers in five are still right |
 | `recallMinGapHours` | 12 | No item is graded twice in a day; a miss is mended within its session, ungraded |
 | `recallNewPerSession` | 8 | About a lesson's items a day, so that fresh items do not crowd out due ones |
+| `recallNewPerDay` | 16 | Two sessions' worth: the reviews new items bring in the following days stay what two sessions a day hold |
 | `recallRecognizeDays`, `recallProduceDays` | 2, 21 | An item just met is recognized; one held three weeks is asked whole |
 | `recallSlowSeconds`, `recallSlowProduceSeconds`, `recallFastSeconds` | 10, 25, 8 | A known item comes quickly; writing takes longer |
 | `recallSessionItems` | 20 | About five minutes |
@@ -107,10 +108,10 @@ Nothing here is timed against the learner, and nothing is lost by stopping: the 
 A subject with items has a fourth page, **By Heart** (积累), beside Learn, Progress and Course ([Experience §3](experience.md#3-pages-of-a-subject)):
 
 - how many items are due, and a button to begin;
-- what has been gathered, by kind: characters, words, texts, each item lit by how firmly it is held, to open and look at whole, with its picture and recording;
-- how many are held, and how many are due in the coming week.
+- what has been gathered, by kind: characters, words, texts, each item lit by how firmly it is held, to open and look at whole, with its picture and recording, and when it is due, or that it is due now. A line says what each standing means: new is learned and not yet asked, kept is asked and coming back on schedule, held is stable for `recallProduceDays` or more and asked whole. The collection can be searched by an item or its reading, tone marks aside, and narrowed to the due items or one standing; it shows a few hundred items at first and more on request;
+- how many are held, and how many are due on each of the coming seven days, each day named.
 
-On the web, Learn shows a card for By Heart, after the tasks and marked optional, when at least `recallOfferDue` (10) items are due. The app, whose tab bar holds four, opens By Heart from that card, which it shows whenever a session has something to ask. A guardian sees the counts with the rest of the learner's progress.
+On the web, Learn shows a card for By Heart, after the tasks and marked optional, when at least `recallOfferDue` (10) items are due, or a session would hold at least `recallOfferFresh` (8) new ones, so that a learner who has only begun meets it too. The app, whose tab bar holds four, opens By Heart from that card, which it shows whenever a session has something to ask. A guardian sees the counts with the rest of the learner's progress.
 
 ## 8. Subjects
 

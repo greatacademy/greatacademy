@@ -385,7 +385,7 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
   /** described describes a session; for a guardian, a finished diagnostic lists its questions, which its learner's does not. */
   const described = async (db: Db, learnerId: string, row: SessionRow, guardian = false) => {
     const c = await course(row.courseId);
-    const { state: s } = await state(db, learnerId, c);
+    const { state: s, items: recall } = await state(db, learnerId, c);
     const run = row.state as RunState;
     if (essayRun(run) && run.pending && (row.status === "submitted" || row.status === "abandoned")) {
       const submitted = { response: run.pending.response, failed: row.status === "abandoned" };
@@ -406,7 +406,7 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
     }
     const j = run.pending ? await latestJudgment(db, row.id, questionIndex(run)) : undefined;
     const judging = j && { delayed: j.status === "pending" && j.error !== null, failed: j.status === "failed" };
-    return sessionMessage(c, row.id, run, s, judging, undefined, guardian);
+    return sessionMessage(c, row.id, run, s, judging, undefined, guardian, { recall, now: deps.now() });
   };
 
   /**

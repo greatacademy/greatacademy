@@ -16,6 +16,7 @@ import {
   graded,
   initialRecall,
   isRecallDue,
+  metToday,
   openFaces,
   otherFace,
   recallChance,
@@ -192,6 +193,20 @@ describe("a session", () => {
     const few = { ...rc, params: { ...p, recallSessionItems: 3, recallNewPerSession: 2 } };
     expect(recallPlan(few, state, recall, now).map((a) => a.item)).toEqual(["x2", "x1", "x3"]);
     expect(recallSummary(rc, state, recall, now)).toMatchObject({ due: 2, fresh: 3, kept: 3, held: 0 });
+  });
+  it("meets no more items for the first time in a day than recallNewPerDay", () => {
+    const state = learned(["a", "b"]);
+    const capped = { ...rc, params: { ...p, recallNewPerDay: 3 } };
+    const met = applyRecall(p, initialRecall, T0, [
+      { item: "x1", face: "recognize", grade: 3 },
+      { item: "x2", face: "recognize", grade: 3 },
+    ]);
+    expect(metToday(met, T0 + DAY / 2)).toBe(2);
+    expect(recallPlan(capped, state, met, T0 + DAY / 2).map((a) => a.item)).toEqual(["x3"]);
+    expect(metToday(met, T0 + DAY)).toBe(0);
+    expect(recallPlan(capped, state, met, T0 + DAY).map((a) => a.item)).toEqual(["x3", "x4", "y1"]);
+    const full = { ...rc, params: { ...p, recallNewPerDay: 2 } };
+    expect(recallPlan(full, state, met, T0 + DAY / 2)).toEqual([]);
   });
   it("never asks an item whose topics are not learned, and asks what lessons taught before what was placed", () => {
     const placed = learned(["a"], T0, true);
