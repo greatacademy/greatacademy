@@ -97,7 +97,7 @@ export function SpokenText({ input }: { input: Pick<SpeechInput, "mode" | "text"
 }
 
 /** CantSpeak is the button under a spoken question that turns speaking off for the day, with a note saying so. */
-export function CantSpeak({ onClick, disabled = false }: { onClick(): void; disabled?: boolean }) {
+function CantSpeak({ onClick, disabled = false }: { onClick(): void; disabled?: boolean }) {
   const { m } = useI18n();
   return (
     <div className="border-t border-line pt-3">

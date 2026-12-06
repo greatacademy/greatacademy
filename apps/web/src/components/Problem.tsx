@@ -9,7 +9,7 @@ import { heardText, SpokenText } from "./SpeechFlow.tsx";
 import { StrokesDrawing } from "./StrokesField.tsx";
 
 /** listenTo labels the recordings a problem plays to answer, numbered when there are several, without what they say. */
-export const listenTo = (paths: readonly string[], label: string) =>
+const listenTo = (paths: readonly string[], label: string) =>
   paths.map((audio, i) => ({ audio, text: paths.length > 1 ? `${label} ${i + 1}` : label }));
 
 /**

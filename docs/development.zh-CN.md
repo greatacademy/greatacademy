@@ -92,8 +92,6 @@ pnpm nx run web:dev                   # http://localhost:4700
 - `pnpm nx run web:build` 把 Worker 构建到 `.cloudflare/output`；`cf deploy` 负责部署。Worker 对外提供 `greatacademy.dev`，同样声明在这个文件里。首次部署前需把该域名作为 zone 加入 Cloudflare 账号，并创建 R2 存储桶 `ga-guardian-forms` 和 `greatacademy`。
 - `pnpm nx run server:build` 用 rolldown 把 API 服务器打包成 `apps/server/dist/server.mjs`，旁边附一份迁移。服务器从 `deploy/k8s` 部署到集群（[架构](architecture.zh-CN.md) §6、[它的 README](../deploy/k8s/README.zh-CN.md)）：`mise run k8s:push` 构建并推送镜像，`kubectl apply -k deploy/k8s` 应用清单，每个 API pod 在服务器启动前于 init 容器中执行迁移。
 
-`/dev/audio` 只在开发服务器上存在，用真实内容列出英语和语文里所有播放或录制声音的控件及其各种状态：朗读按钮、录音按钮行、文中的播放按钮、阅读文章、熟记卡片、录音器及其问题、口语题和口头写作，以及口语对话的麦克风检查。它用的是本机上的录音，只在云端的录音在这里会进入失败状态。
-
 管理后台位于 `/admin`。先在账号上以成年人身份回答年龄问题，再用 `pnpm nx run db:grant-admin -- <email>` 授予角色；在集群中用 `kubectl -n greatacademy exec deploy/api -- node server.mjs grant-admin <email>`。每个市场一开始都不向未成年人开放，所以试用儿童账号之前要先在后台开放一个市场。管理命令行用 `pnpm ga-admin login --api http://localhost:4700` 登录本地网站，由这位管理员在 `/device` 上批准；用 `XDG_CONFIG_HOME` 可以让本地登录与线上网站的登录分开保存。要运行一次每日的保存期限规则，或每刻钟一次的费用检查和文章判定：
 
 ```bash

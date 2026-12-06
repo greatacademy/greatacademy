@@ -141,7 +141,7 @@ export function Hear({ text }: { text?: Localized }) {
 }
 
 /** NoVoice is what Hear shows on a browser with no voice: a note that it cannot be heard, and the text to read instead. */
-export function NoVoice({ text }: { text: string }) {
+function NoVoice({ text }: { text: string }) {
   const { m } = useI18n();
   return (
     <div className="space-y-2 rounded-lg border border-line p-3">

@@ -114,7 +114,7 @@ export type RecorderState = "idle" | "recording" | "recorded";
  * RecorderView draws a Recorder in one state, with what it was told: the seconds recorded, the microphone's level from
  * 0 to 1 and any problem with the microphone. It holds nothing itself, so that every state can be shown as it is.
  */
-export function RecorderView({
+function RecorderView({
   max,
   busy,
   state,

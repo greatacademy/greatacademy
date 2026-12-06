@@ -55,7 +55,6 @@ import { Route as BlogIndexRouteImport } from './routes/blog/index'
 import { Route as BlogSlugRouteImport } from './routes/blog/$slug'
 import { Route as CoursesIndexRouteImport } from './routes/courses/index'
 import { Route as CoursesCourseIdRouteImport } from './routes/courses/$courseId'
-import { Route as DevAudioRouteImport } from './routes/dev/audio'
 import { Route as DocsSplatRouteImport } from './routes/docs/$'
 import { Route as GuardianIndexRouteImport } from './routes/guardian/index'
 import { Route as GuardianLearnerIdRouteImport } from './routes/guardian/$learnerId'
@@ -301,11 +300,6 @@ const CoursesCourseIdRoute = CoursesCourseIdRouteImport.update({
   path: '/courses/$courseId',
   getParentRoute: () => rootRouteImport,
 } as any)
-const DevAudioRoute = DevAudioRouteImport.update({
-  id: '/dev/audio',
-  path: '/dev/audio',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const DocsSplatRoute = DocsSplatRouteImport.update({
   id: '/docs/$',
   path: '/docs/$',
@@ -424,7 +418,6 @@ export interface FileRoutesByFullPath {
   '/audio/$': typeof AudioSplatRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/courses/$courseId': typeof CoursesCourseIdRoute
-  '/dev/audio': typeof DevAudioRoute
   '/docs/$': typeof DocsSplatRoute
   '/guardian/$learnerId': typeof GuardianLearnerIdRoute
   '/legal/$page': typeof LegalPageRoute
@@ -484,7 +477,6 @@ export interface FileRoutesByTo {
   '/audio/$': typeof AudioSplatRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/courses/$courseId': typeof CoursesCourseIdRoute
-  '/dev/audio': typeof DevAudioRoute
   '/docs/$': typeof DocsSplatRoute
   '/guardian/$learnerId': typeof GuardianLearnerIdRoute
   '/legal/$page': typeof LegalPageRoute
@@ -548,7 +540,6 @@ export interface FileRoutesById {
   '/audio/$': typeof AudioSplatRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/courses/$courseId': typeof CoursesCourseIdRoute
-  '/dev/audio': typeof DevAudioRoute
   '/docs/$': typeof DocsSplatRoute
   '/guardian/$learnerId': typeof GuardianLearnerIdRoute
   '/legal/$page': typeof LegalPageRoute
@@ -613,7 +604,6 @@ export interface FileRouteTypes {
     | '/audio/$'
     | '/blog/$slug'
     | '/courses/$courseId'
-    | '/dev/audio'
     | '/docs/$'
     | '/guardian/$learnerId'
     | '/legal/$page'
@@ -673,7 +663,6 @@ export interface FileRouteTypes {
     | '/audio/$'
     | '/blog/$slug'
     | '/courses/$courseId'
-    | '/dev/audio'
     | '/docs/$'
     | '/guardian/$learnerId'
     | '/legal/$page'
@@ -736,7 +725,6 @@ export interface FileRouteTypes {
     | '/audio/$'
     | '/blog/$slug'
     | '/courses/$courseId'
-    | '/dev/audio'
     | '/docs/$'
     | '/guardian/$learnerId'
     | '/legal/$page'
@@ -785,7 +773,6 @@ export interface RootRouteChildren {
   AudioSplatRoute: typeof AudioSplatRoute
   BlogSlugRoute: typeof BlogSlugRoute
   CoursesCourseIdRoute: typeof CoursesCourseIdRoute
-  DevAudioRoute: typeof DevAudioRoute
   DocsSplatRoute: typeof DocsSplatRoute
   GuardianLearnerIdRoute: typeof GuardianLearnerIdRoute
   LegalPageRoute: typeof LegalPageRoute
@@ -1120,13 +1107,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CoursesCourseIdRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/dev/audio': {
-      id: '/dev/audio'
-      path: '/dev/audio'
-      fullPath: '/dev/audio'
-      preLoaderRoute: typeof DevAudioRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/docs/$': {
       id: '/docs/$'
       path: '/docs/$'
@@ -1337,7 +1317,6 @@ const rootRouteChildren: RootRouteChildren = {
   AudioSplatRoute: AudioSplatRoute,
   BlogSlugRoute: BlogSlugRoute,
   CoursesCourseIdRoute: CoursesCourseIdRoute,
-  DevAudioRoute: DevAudioRoute,
   DocsSplatRoute: DocsSplatRoute,
   GuardianLearnerIdRoute: GuardianLearnerIdRoute,
   LegalPageRoute: LegalPageRoute,
