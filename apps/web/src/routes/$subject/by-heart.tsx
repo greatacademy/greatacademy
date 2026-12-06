@@ -7,13 +7,16 @@ import { useDeferredValue, useMemo, useState } from "react";
 import { dayName, ItemChip, ItemDialog, standingTone } from "../../components/ByHeartItems.tsx";
 import { LoadError } from "../../components/LoadError.tsx";
 import { Button, Card, Spinner } from "../../components/ui.tsx";
-import { useI18n } from "../../lib/i18n.tsx";
+import { type ItemKindName, useI18n } from "../../lib/i18n.tsx";
 import { isMovedOn, learning, timeZone } from "../../lib/rpc.ts";
 import { useSubjectPlace } from "../../lib/subject.tsx";
 
 export const Route = createFileRoute("/$subject/by-heart")({ component: ByHeart });
 
 const KINDS = [ItemKind.CHARACTER, ItemKind.WORD, ItemKind.TEXT] as const;
+
+/** kindKey names a kind of item for the messages. */
+const kindKey = (k: ItemKind): ItemKindName => (k === ItemKind.CHARACTER ? "character" : k === ItemKind.WORD ? "word" : "text");
 
 const DAY = 86_400_000;
 
@@ -93,7 +96,7 @@ function ByHeart() {
         <h1 className="flex items-center gap-2 text-2xl font-semibold tracking-tight">
           <Heart size={24} weight="fill" className="text-accent" /> {m.byHeart}
         </h1>
-        <p className="max-w-2xl text-muted">{m.byHeartIntro}</p>
+        <p className="max-w-2xl text-muted">{m.byHeartIntro(kinds.map(kindKey))}</p>
       </div>
       <Card className="flex flex-wrap items-center gap-x-8 gap-y-4">
         <div className="min-w-0 flex-1 space-y-1">

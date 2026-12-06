@@ -14,6 +14,9 @@ export interface Localized {
   readonly speak?: { readonly [locale: string]: string };
 }
 
+/** ItemKindName names a kind of item kept by heart, as By Heart's introduction lists those a learner has. */
+export type ItemKindName = "character" | "word" | "text";
+
 const messages = {
   en: {
     courses: "Course catalog",
@@ -61,8 +64,11 @@ const messages = {
     byHeart: "By Heart",
     byHeartBody: (n: number) => `${n} ${n === 1 ? "item" : "items"} you have learned, asked one by one to keep them.`,
     navByHeart: "By Heart",
-    byHeartIntro:
-      "The characters, words and texts your lessons have taught, kept one by one. A few minutes a day keeps them; nothing here is new.",
+    byHeartIntro: (kinds: readonly ItemKindName[]) => {
+      const names = kinds.map((k) => ({ character: "characters", word: "words", text: "texts" })[k]);
+      const what = names.length > 1 ? `${names.slice(0, -1).join(", ")} and ${names.at(-1)}` : (names[0] ?? "what");
+      return `${names.length > 0 ? `The ${what}` : "What"} your lessons have taught, kept one by one. A few minutes a day keeps them; nothing here is new.`;
+    },
     byHeartReady: (due: number, fresh: number) =>
       due > 0 && fresh > 0 ? `${due} due, ${fresh} new` : due > 0 ? `${due} due` : `${fresh} new to keep`,
     byHeartNothing: "Nothing to ask now",
@@ -789,7 +795,11 @@ const messages = {
     byHeart: "积累",
     byHeartBody: (n: number) => `${n} 个学过的条目，逐个提问，帮你记牢。`,
     navByHeart: "积累",
-    byHeartIntro: "课程教过的字、词和背诵篇目，在这里一个一个留住。每天几分钟就够；这里不教新内容。",
+    byHeartIntro: (kinds: readonly ItemKindName[]) => {
+      const names = kinds.map((k) => ({ character: "字", word: "词", text: "背诵篇目" })[k]);
+      const what = names.length > 1 ? `${names.slice(0, -1).join("、")}和${names.at(-1)}` : (names[0] ?? "内容");
+      return `课程教过的${what}，在这里一个一个留住。每天几分钟就够；这里不教新内容。`;
+    },
     byHeartReady: (due: number, fresh: number) =>
       due > 0 && fresh > 0 ? `${due} 个到期，${fresh} 个新的` : due > 0 ? `${due} 个到期` : `${fresh} 个新的要记`,
     byHeartNothing: "现在没有要问的",
