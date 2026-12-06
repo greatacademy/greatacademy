@@ -521,6 +521,17 @@ export interface ItemCard {
   readonly say?: string;
   /** sayLang is the language of `say`, as a BCP 47 tag such as "zh-CN". */
   readonly sayLang?: string;
+  /** accents are how it is said in each accent the subject teaches, as American and British English, shown instead of `reading`. */
+  readonly accents?: readonly ItemAccent[];
+}
+
+/** ItemAccent is an item said in one accent: its name, its language tag, its phonetic spelling and its recordings. */
+export interface ItemAccent {
+  readonly name: Text;
+  /** lang is a BCP 47 tag such as "en-GB", in which the device's voice says the item where it has no recording. */
+  readonly lang: string;
+  readonly reading: string;
+  readonly audio?: readonly string[];
 }
 
 /** ItemDef is one thing kept by heart after its topics have taught it. */

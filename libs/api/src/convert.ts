@@ -324,6 +324,7 @@ export function itemView(c: CourseEntry, item: ItemDef, m: ItemMemory | undefine
     audio: [...(card.audio ?? [])],
     say: card.say ?? "",
     sayLang: card.sayLang ?? "",
+    accents: (card.accents ?? []).map((a) => ({ name: text(a.name), lang: a.lang, reading: a.reading, audio: [...(a.audio ?? [])] })),
     standing: itemStanding(c, m),
     dueAt: BigInt(m ? Math.round(recallDueAt(c.ctx.params, m)) : 0),
   };

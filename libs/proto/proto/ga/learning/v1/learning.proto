@@ -330,6 +330,16 @@ message ItemView {
   int64 due_at = 11;
   // say_lang is the language of say, as a BCP 47 tag.
   string say_lang = 12;
+  // accents are how it is said in each accent the subject teaches, shown instead of reading.
+  repeated ItemAccent accents = 13;
+}
+
+// ItemAccent is an item said in one accent: its name, its BCP 47 language tag, its phonetic spelling and recordings.
+message ItemAccent {
+  ga.common.v1.Text name = 1;
+  string lang = 2;
+  string reading = 3;
+  repeated string audio = 4;
 }
 
 message GetByHeartRequest {

@@ -812,6 +812,13 @@ export declare type ItemView = Message<"ga.learning.v1.ItemView"> & {
    * @generated from field: string say_lang = 12;
    */
   sayLang: string;
+
+  /**
+   * accents are how it is said in each accent the subject teaches, shown instead of reading.
+   *
+   * @generated from field: repeated ga.learning.v1.ItemAccent accents = 13;
+   */
+  accents: ItemAccent[];
 };
 
 /**
@@ -819,6 +826,39 @@ export declare type ItemView = Message<"ga.learning.v1.ItemView"> & {
  * Use `create(ItemViewSchema)` to create a new message.
  */
 export declare const ItemViewSchema: GenMessage<ItemView>;
+
+/**
+ * ItemAccent is an item said in one accent: its name, its BCP 47 language tag, its phonetic spelling and recordings.
+ *
+ * @generated from message ga.learning.v1.ItemAccent
+ */
+export declare type ItemAccent = Message<"ga.learning.v1.ItemAccent"> & {
+  /**
+   * @generated from field: ga.common.v1.Text name = 1;
+   */
+  name?: Text | undefined;
+
+  /**
+   * @generated from field: string lang = 2;
+   */
+  lang: string;
+
+  /**
+   * @generated from field: string reading = 3;
+   */
+  reading: string;
+
+  /**
+   * @generated from field: repeated string audio = 4;
+   */
+  audio: string[];
+};
+
+/**
+ * Describes the message ga.learning.v1.ItemAccent.
+ * Use `create(ItemAccentSchema)` to create a new message.
+ */
+export declare const ItemAccentSchema: GenMessage<ItemAccent>;
 
 /**
  * @generated from message ga.learning.v1.GetByHeartRequest

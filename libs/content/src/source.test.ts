@@ -5,6 +5,7 @@ import {
   generateAt,
   type KnowledgePointDef,
   multistep,
+  type PassageDef,
   type ProblemPart,
   type TopicDef,
   t,
@@ -35,7 +36,7 @@ describe("topicSource", () => {
   });
 
   it("names the language the device reads a passage in only when it has no recording", async () => {
-    const units = (p: typeof passage) => [{ id: "u", title: t("U", "单元"), passages: [p] }];
+    const units = (p: PassageDef) => [{ id: "u", title: t("U", "单元"), passages: [p] }];
     await expect(topicSource([], [], units(passage), "en-US").passage("p")).resolves.toEqual({
       title: passage.title,
       body: passage.body,
