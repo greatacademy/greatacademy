@@ -25,6 +25,8 @@ describe("listening", () => {
   it("lists each recording the content asks for as it is now, so none is stale", () => {
     // tools/audio samples the problems read aloud to children before it lists what it made, and so does this check.
     askChineseRecordings();
+    // The items kept by heart ask for the recordings their cards play as they are built.
+    chinese.items?.();
     expect(recordings.filter((file) => !wantedRecordings().has(file))).toEqual([]);
   }, 60_000);
 
