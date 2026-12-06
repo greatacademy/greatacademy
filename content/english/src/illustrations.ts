@@ -1288,6 +1288,14 @@ export const illustrations: readonly string[] = [
   "word-lamb",
   "word-pack",
   "word-suitcase",
+  "word-postcard",
+  "word-castle",
+  "word-palace",
+  "word-tower",
+  "word-statue",
+  "word-desert",
+  "word-ocean",
+  "word-line",
 ];
 
 const known = new Set(illustrations);
