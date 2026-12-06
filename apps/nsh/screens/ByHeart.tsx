@@ -1,9 +1,9 @@
-import { type ItemEntry, ItemKind, ItemStanding, type RecallOutcome } from "@ga/proto/learning/v1/learning_pb";
+import { type ByHeartReview, type ItemEntry, ItemKind, ItemStanding, type RecallOutcome } from "@ga/proto/learning/v1/learning_pb";
 import { Image, signal, Text, View } from "nsh";
 import { Input, NavPage } from "nsh/base";
 import search from "../assets/icons/magnifying-glass.svg";
-import { dayName, dueText } from "../lib/dates.ts";
-import { errorText, language, m } from "../lib/i18n.ts";
+import { dayName, dueText, momentText } from "../lib/dates.ts";
+import { errorText, language, m, tx } from "../lib/i18n.ts";
 import { nav } from "../lib/nav.ts";
 import { query } from "../lib/query.ts";
 import { isMovedOn, learning, timeZone } from "../lib/rpc.ts";
@@ -86,6 +86,9 @@ export function Opened(props: { courseId: string; itemId: string; learnerId?: st
  */
 export function ByHeart(props: { courseId: string }) {
   const rpc = query(["by-heart", props.courseId], ({ signal }) => learning.getByHeart({ courseId: props.courseId }, { signal }));
+  const history = query(["by-heart-history", props.courseId], ({ signal }) =>
+    learning.listByHeartSessions({ courseId: props.courseId }, { signal }),
+  );
   const kind = signal<ItemKind | undefined>(undefined);
   const open = signal<string | undefined>(undefined);
   const filter = signal<Filter>("all");
@@ -94,15 +97,19 @@ export function ByHeart(props: { courseId: string }) {
   const now = Date.now();
   const busy = signal(false);
   const error = signal("");
-  const start = async () => {
+  const practiceError = signal("");
+  // A session of the items listed, chosen, says so when every one was asked too lately to ask again.
+  const start = async (itemIds: string[] = []) => {
     if (busy()) return;
     busy.set(true);
     error.set("");
+    practiceError.set("");
     try {
-      const res = await learning.startByHeart({ courseId: props.courseId, timeZone: timeZone() });
+      const res = await learning.startByHeart({ courseId: props.courseId, timeZone: timeZone(), itemIds });
       if (res.session) nav.push({ name: "session", sessionId: res.session.id });
     } catch (e) {
-      error.set(isMovedOn(e) ? m().byHeartBusy : errorText(e));
+      if (itemIds.length > 0) practiceError.set(isMovedOn(e) ? m().byHeartChosenNothing : errorText(e));
+      else error.set(errorText(e));
     } finally {
       busy.set(false);
     }
@@ -116,6 +123,7 @@ export function ByHeart(props: { courseId: string }) {
             const kinds = () => KINDS.filter((k) => data().items.some((i) => i.kind === k));
             const shown = () => kind() ?? kinds()[0];
             const session = () => s()?.session ?? 0;
+            const active = () => s()?.activeSessionId ?? "";
             const due = () => s()?.due ?? 0;
             const listed = () => {
               const n = folded(needle().trim());
@@ -124,19 +132,32 @@ export function ByHeart(props: { courseId: string }) {
             const week = () => s()?.week ?? [];
             const most = () => Math.max(1, ...week());
             return (
-              <PullScroll onRefresh={rpc.refetch} refreshing={rpc.state() === "refreshing"}>
+              <PullScroll
+                onRefresh={() => {
+                  rpc.refetch();
+                  history.refetch();
+                }}
+                refreshing={rpc.state() === "refreshing"}
+              >
                 <View style={{ gap: 12 }}>
                   <Muted>{m().byHeartIntro}</Muted>
                   <Card>
                     <View style={{ gap: 10 }}>
                       <Text style={{ color: colors().ink, fontSize: 18, fontWeight: "600" }}>
-                        {session() > 0 ? m().byHeartReady(due(), session() - due()) : m().byHeartNothing}
+                        {active() ? m().byHeartContinue : session() > 0 ? m().byHeartReady(due(), session() - due()) : m().byHeartNothing}
                       </Text>
-                      <Muted>{session() > 0 ? m().byHeartBody(session()) : m().byHeartNothingBody}</Muted>
+                      <Muted>
+                        {active() ? m().byHeartInProgress : session() > 0 ? m().byHeartBody(session()) : m().byHeartNothingBody}
+                      </Muted>
                       <If when={error()}>
                         <Text style={{ color: colors().bad, fontSize: 14 }}>{error()}</Text>
                       </If>
-                      <Action label={m().byHeartStart} disabled={session() === 0 || busy()} onPress={() => void start()} />
+                      <If
+                        when={active()}
+                        else={<Action label={m().byHeartStart} disabled={session() === 0 || busy()} onPress={() => void start()} />}
+                      >
+                        {(id) => <Action label={m().byHeartContinue} onPress={() => nav.push({ name: "session", sessionId: id() })} />}
+                      </If>
                     </View>
                   </Card>
                   <Card>
@@ -277,8 +298,52 @@ export function ByHeart(props: { courseId: string }) {
                           onPress={() => limit.set(limit() + PAGE)}
                         />
                       </If>
+                      {/* The items listed make a session of their own, the due and the new first. */}
+                      <If when={listed().length > 0 && !active()}>
+                        <View style={{ gap: 6 }}>
+                          <Quiet
+                            label={m().byHeartPractice(listed().length)}
+                            disabled={busy()}
+                            onPress={() => void start(listed().map((i) => i.id))}
+                          />
+                          <Text style={{ color: colors().muted, fontSize: 12 }}>{m().byHeartPracticeNote}</Text>
+                          <If when={practiceError()}>
+                            <Text style={{ color: colors().bad, fontSize: 14 }}>{practiceError()}</Text>
+                          </If>
+                        </View>
+                      </If>
                     </View>
                   </If>
+                  <Card>
+                    <Text style={{ color: colors().ink, fontSize: 15, fontWeight: "600" }}>{m().byHeartHistory}</Text>
+                    <If when={(history()?.sessions.length ?? 0) > 0} else={<Muted>{m().byHeartHistoryEmpty}</Muted>}>
+                      <Each of={history()?.sessions ?? []} key={(h) => h.id}>
+                        {(h) => (
+                          <View
+                            role="button"
+                            onPress={() => nav.push({ name: "session", sessionId: h().id })}
+                            style={{ borderColor: colors().line, borderTopWidth: 1, gap: 2, paddingVertical: 8 }}
+                          >
+                            <View style={{ flexDirection: "row", gap: 10 }}>
+                              <Text style={{ color: colors().muted, flex: 1, fontSize: 13 }}>
+                                {momentText(new Date(Number(h().completedAt)), language())}
+                              </Text>
+                              <Text style={{ color: colors().ink, fontSize: 13 }}>{m().byHeartScore(h().right, h().graded)}</Text>
+                            </View>
+                            <If when={h().reviews.length > 0}>
+                              <Text style={{ color: colors().good, fontSize: 13, numberOfLines: 2 }}>
+                                {`${m().byHeartReviewed(
+                                  h()
+                                    .reviews.map((r) => tx(r.title))
+                                    .join(language() === "zh-CN" ? "、" : ", "),
+                                )} · +${h().reviews.reduce((n, r) => n + r.xp, 0)} XP`}
+                              </Text>
+                            </If>
+                          </View>
+                        )}
+                      </Each>
+                    </If>
+                  </Card>
                 </View>
               </PullScroll>
             );
@@ -368,7 +433,7 @@ export function RecallNext(props: { courseId: string; outcome: RecallOutcome; gu
       const res = await learning.startByHeart({ courseId: props.courseId, timeZone: timeZone() });
       if (res.session) nav.replace({ name: "session", sessionId: res.session.id });
     } catch (e) {
-      error.set(isMovedOn(e) ? m().byHeartBusy : errorText(e));
+      error.set(errorText(e));
     } finally {
       busy.set(false);
     }
@@ -417,6 +482,27 @@ export function RecallMissed(props: { courseId: string; items: readonly ItemEntr
           />
         )}
       </If>
+    </If>
+  );
+}
+
+/** RecallReviews lists the reviews of topics a By Heart session made, each with its answers and its XP, as on the web. */
+export function RecallReviews(props: { reviews: readonly ByHeartReview[] }) {
+  return (
+    <If when={props.reviews.length > 0}>
+      <Card>
+        <Text style={{ color: colors().ink, fontSize: 17, fontWeight: "700" }}>{m().byHeartReviews}</Text>
+        <Muted>{m().byHeartReviewsBody}</Muted>
+        <Each of={[...props.reviews]} key={(r) => r.topicId}>
+          {(r) => (
+            <View style={{ alignItems: "center", flexDirection: "row", gap: 10 }}>
+              <Text style={{ color: colors().ink, flex: 1, fontSize: 14, fontWeight: "500", numberOfLines: 1 }}>{tx(r().title)}</Text>
+              <Text style={{ color: colors().muted, fontSize: 13 }}>{m().byHeartReviewLine(r().correct, r().total)}</Text>
+              <Text style={{ color: colors().good, fontSize: 13 }}>{`+${r().xp} XP`}</Text>
+            </View>
+          )}
+        </Each>
+      </Card>
     </If>
   );
 }

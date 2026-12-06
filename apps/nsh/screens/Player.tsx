@@ -41,7 +41,7 @@ import { isMovedOn, learning, timeZone } from "../lib/rpc.ts";
 import { SubjectMark, usePlace } from "../lib/subject.tsx";
 import { Action, Card, colors, ErrorNote, headerStyle, Icon, Loaded, Muted, Quiet, Ring } from "../lib/ui.tsx";
 import { AnswerInput, AnswerText, Prompt } from "./Answer.tsx";
-import { RecallMissed, RecallNext } from "./ByHeart.tsx";
+import { RecallMissed, RecallNext, RecallReviews } from "./ByHeart.tsx";
 import { Illustration } from "./Illustration.tsx";
 import { ItemCard } from "./ItemCard.tsx";
 import { Listen } from "./Listen.tsx";
@@ -1447,6 +1447,7 @@ function ResultView(props: {
         </If>
         <If when={outcome}>{(o) => <RecallNext courseId={props.session.courseId} outcome={o()} guardian={props.guardian} />}</If>
       </Card>
+      <If when={outcome}>{(o) => <RecallReviews reviews={o().reviews} />}</If>
       <If when={outcome}>
         {(o) => (
           <RecallMissed courseId={props.session.courseId} items={o().missed} {...(props.learnerId && { learnerId: props.learnerId })} />

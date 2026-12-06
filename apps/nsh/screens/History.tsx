@@ -55,6 +55,10 @@ export function openFinished(courseId: string, s: FinishedSession, learnerId?: s
  * HistoryLine is one finished task: what it was, when (only the time under its day), its XP against the full XP and its
  * score; it opens the task's result, read-only for a followed learner's guardian with learnerId.
  */
+/** sessionKey keys a finished session: a By Heart session is listed once for each review it made. */
+export const sessionKey = (s: FinishedSession): string =>
+  s.byHeart && s.task?.kind.case === "review" ? `${s.id}-${s.task.kind.value.topicId}` : s.id;
+
 export function HistoryLine(props: { courseId: string; session: FinishedSession; timeOnly?: boolean; learnerId?: string }) {
   const about = () => (props.session.task ? describeTask(props.session.task) : undefined);
   const tone = () => (props.session.blownOff ? colors().warn : props.session.passed ? colors().good : colors().bad);
@@ -71,6 +75,7 @@ export function HistoryLine(props: { courseId: string; session: FinishedSession;
         <Muted>
           {[
             about()?.label ?? "",
+            props.session.byHeart ? m().fromByHeart : "",
             props.timeOnly
               ? timeOf(props.session.completedAt)
               : `${dateOf(props.session.completedAt)} ${timeOf(props.session.completedAt)}`,
@@ -122,7 +127,7 @@ export function History(props: { courseId: string; learnerId?: string }) {
                           <Text style={{ color: colors().ink, fontSize: 15, fontWeight: "600" }}>{d().day}</Text>
                           <Text style={{ color: d().xp < 0 ? colors().bad : colors().muted, fontSize: 13 }}>{`${d().xp} XP`}</Text>
                         </View>
-                        <Each of={d().sessions} key={(session) => session.id}>
+                        <Each of={d().sessions} key={sessionKey}>
                           {(session) => <HistoryLine courseId={props.courseId} session={session()} timeOnly learnerId={props.learnerId} />}
                         </Each>
                       </Card>

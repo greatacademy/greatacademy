@@ -1,20 +1,21 @@
-import type { Essay, FinishedSession, GetDashboardResponse, Task } from "@ga/proto/learning/v1/learning_pb";
+import type { ByHeart, Essay, FinishedSession, GetDashboardResponse, Task } from "@ga/proto/learning/v1/learning_pb";
 import { computed, effect, type JSX, platform, type Resource, signal, Text, View, windowSize } from "nsh";
 import checkCircle from "../assets/icons/check-circle.svg";
 import lightning from "../assets/icons/lightning.svg";
 import play from "../assets/icons/play.svg";
 import xCircle from "../assets/icons/x-circle.svg";
 import { b } from "../lib/billing-text.ts";
-import { errorText, m, tx } from "../lib/i18n.ts";
+import { dueText } from "../lib/dates.ts";
+import { errorText, language, m, tx } from "../lib/i18n.ts";
 import { nav, openTab } from "../lib/nav.ts";
 import { markChanged, query } from "../lib/query.ts";
 import { learning, timeZone } from "../lib/rpc.ts";
 import { canBuy } from "../lib/store.ts";
 import { courseTitle, type Place, type PlaceSource, usePlace } from "../lib/subject.tsx";
-import { colors, ErrorNote, Icon, Loaded, Muted, PullScroll, Quiet, Ring, Skeleton } from "../lib/ui.tsx";
+import { Action, colors, ErrorNote, Icon, Loaded, Muted, PullScroll, Quiet, Ring, Skeleton } from "../lib/ui.tsx";
 import { CourseBar } from "./CourseMap.tsx";
 import { SubjectStart } from "./CourseTab.tsx";
-import { openFinished } from "./History.tsx";
+import { openFinished, sessionKey } from "./History.tsx";
 import { firstPageReady } from "./Launch.tsx";
 import { CourseDone, PlacementReport, Promoted, StartEarlier } from "./PlacementReport.tsx";
 import { FixedReports } from "./ReportProblem.tsx";
@@ -200,7 +201,7 @@ function RecentSteps(props: { courseId: string; learnerId: string; visible: () =
           </PathLabel>
         }
       >
-        <Each of={recent()} key={(session) => session.id}>
+        <Each of={recent()} key={sessionKey}>
           {(session) => {
             const about = () => (session().task ? describeTask(session().task as Task) : undefined);
             return (
@@ -208,6 +209,9 @@ function RecentSteps(props: { courseId: string; learnerId: string; visible: () =
                 <PathRow node={<PathNode state="done" passed={session().passed} />}>
                   <View style={{ alignItems: "center", flexDirection: "row", gap: 8, paddingHorizontal: 4 }}>
                     <Text style={{ color: colors().ink, flex: 1, fontSize: 14, numberOfLines: 1 }}>{about()?.title ?? ""}</Text>
+                    <If when={session().byHeart}>
+                      <FromByHeart />
+                    </If>
                     <If when={session().task?.kind.case !== "diagnostic"}>
                       <Text style={{ color: session().xp < 0 ? colors().bad : colors().muted, fontSize: 13 }}>
                         {session().fullXp > 0 ? m().earnedOf(session().xp, session().fullXp) : `${session().xp} XP`}
@@ -221,6 +225,79 @@ function RecentSteps(props: { courseId: string; learnerId: string; visible: () =
         </Each>
       </Path>
     </If>
+  );
+}
+
+/** FromByHeart marks a review that By Heart made, in a list of finished tasks. */
+function FromByHeart() {
+  return (
+    <View style={{ backgroundColor: colors().page, borderRadius: 999, paddingHorizontal: 8, paddingVertical: 2 }}>
+      <Text style={{ color: colors().muted, fontSize: 11, fontWeight: "600" }}>{m().fromByHeart}</Text>
+    </View>
+  );
+}
+
+/**
+ * ByHeartSection is By Heart on the Learn tab, as on the web: going on with a session under way, beginning one, or when
+ * the next item falls due once everything is kept, with the page to open beside.
+ */
+function ByHeartSection(props: { courseId: string; kept: ByHeart }) {
+  const busy = signal(false);
+  const error = signal("");
+  const now = Date.now();
+  const k = () => props.kept;
+  const start = async () => {
+    if (busy()) return;
+    busy.set(true);
+    error.set("");
+    try {
+      const res = await learning.startByHeart({ courseId: props.courseId, timeZone: timeZone() });
+      if (res.session) nav.push({ name: "session", sessionId: res.session.id });
+    } catch (e) {
+      error.set(errorText(e));
+    } finally {
+      busy.set(false);
+    }
+  };
+  const line = () => {
+    if (k().activeSessionId) return m().byHeartInProgress;
+    if (k().session > 0) return m().byHeartCard(k().due, Math.max(0, k().session - k().due));
+    const next = Number(k().nextDueAt);
+    return next > 0
+      ? `${m().byHeartAllKept}. ${m().byHeartAllKeptBody(dueText(new Date(now), new Date(next), language()))}`
+      : m().byHeartNothingBody;
+  };
+  return (
+    <View style={{ gap: 12, marginTop: 48 }}>
+      <View style={{ alignItems: "baseline", flexDirection: "row", gap: 8 }}>
+        <Text style={{ color: colors().ink, fontSize: 18, fontWeight: "600" }}>{m().byHeart}</Text>
+        <Muted>{m().byHeartOptional}</Muted>
+      </View>
+      <View
+        style={{
+          backgroundColor: colors().surface,
+          borderColor: colors().line,
+          borderRadius: 14,
+          borderWidth: 1,
+          gap: 12,
+          padding: 14,
+        }}
+      >
+        <Text style={{ color: colors().ink, fontSize: 15 }}>{line()}</Text>
+        <If when={error()}>
+          <Text style={{ color: colors().bad, fontSize: 14 }}>{error()}</Text>
+        </If>
+        <View style={{ alignItems: "center", flexDirection: "row", gap: 8 }}>
+          <If when={k().activeSessionId}>
+            {(id) => <Action label={m().byHeartContinue} onPress={() => nav.push({ name: "session", sessionId: id() })} />}
+          </If>
+          <If when={!k().activeSessionId && k().session > 0}>
+            <Action label={m().byHeartStart} disabled={busy()} onPress={() => void start()} />
+          </If>
+          <Quiet label={m().byHeartOpen} onPress={() => nav.push({ name: "by-heart", courseId: props.courseId })} />
+        </View>
+      </View>
+    </View>
   );
 }
 
@@ -445,39 +522,10 @@ function Today(props: {
               <View style={{ marginTop: 44 }}>
                 <RecentSteps courseId={d().courseId} learnerId={props.place.learnerId} visible={props.visible} />
               </View>
-              {/* By Heart is a section of its own, the learner's choice, set well apart from the path under a heading of
-                  the path's size: its card opens the page once there is something to keep. */}
-              <If when={!guarded() && d().active?.task?.kind.case !== "recall" ? d().byHeart : undefined}>
-                {(kept) => (
-                  <If when={kept().session > 0}>
-                    <View style={{ gap: 12, marginTop: 48 }}>
-                      <View style={{ alignItems: "baseline", flexDirection: "row", gap: 8 }}>
-                        <Text style={{ color: colors().ink, fontSize: 18, fontWeight: "600" }}>{m().byHeart}</Text>
-                        <Muted>{m().byHeartOptional}</Muted>
-                      </View>
-                      <View
-                        role="button"
-                        accessibilityLabel={m().byHeart}
-                        onPress={() => nav.push({ name: "by-heart", courseId: d().courseId })}
-                        style={{
-                          alignItems: "center",
-                          backgroundColor: colors().surface,
-                          borderColor: colors().line,
-                          borderRadius: 14,
-                          borderWidth: 1,
-                          flexDirection: "row",
-                          gap: 12,
-                          padding: 14,
-                        }}
-                      >
-                        <Text style={{ color: colors().ink, flex: 1, fontSize: 15 }}>
-                          {m().byHeartCard(kept().due, kept().session - kept().due)}
-                        </Text>
-                        <Text style={{ color: colors().muted, fontSize: 18 }}>›</Text>
-                      </View>
-                    </View>
-                  </If>
-                )}
+              {/* By Heart is a section of its own, the learner's choice beside the path, set well apart from it under a
+                  heading of the path's size: a session under way, one to begin, or when the next item falls due. */}
+              <If when={!guarded() && (d().byHeart?.open ?? 0) > 0 ? d().byHeart : undefined}>
+                {(kept) => <ByHeartSection courseId={d().courseId} kept={kept()} />}
               </If>
               {/* Essays are the learner's own words, not opened to a guardian. */}
               <If when={!guarded()}>
