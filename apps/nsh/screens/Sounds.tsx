@@ -4,10 +4,11 @@ import { type Text as Localized, TextSchema } from "@ga/proto/common/v1/text_pb"
 import type { Sound } from "@ga/proto/learning/v1/learning_pb";
 import { Speaker } from "ga/speech";
 import { AudioPlayer, cleanup, signal, Text, View } from "nsh";
+import { Button } from "nsh/base";
 
 import { ax, m, sx, tx } from "../lib/i18n.ts";
 import { SITE_URL } from "../lib/rpc.ts";
-import { colors, Quiet } from "../lib/ui.tsx";
+import { colors } from "../lib/ui.tsx";
 
 /** spokenPassage is a passage's body for the device to read aloud, alike in every locale, since it is in the language taught. */
 export function spokenPassage(body: string, speak: string): Localized {
@@ -24,10 +25,11 @@ const START_MS = 4000;
 /**
  * ReadAloud offers a text read aloud as a button that reads its paragraphs in turn: its recordings when it has them in
  * the language shown, else the device's own voice when the text asks for it (docs/content.md §2) and the device has one.
- * Pressed while reading, it stops, and it stops when the view goes. Compact, it shows only its sign, as beside an option;
- * label names the button in place of "Read it to me".
+ * Pressed while reading, it stops, and it stops when the view goes. Compact, it shows only its sign, as beside an option
+ * or a problem's prompt; label names the button in place of "Read it to me". Primary, it is the recording a problem asks
+ * about, drawn as the step's main button so that it stands apart from what only reads the text.
  */
-export function ReadAloud(props: { text: Localized | undefined; compact?: boolean; label?: string }) {
+export function ReadAloud(props: { text: Localized | undefined; compact?: boolean; primary?: boolean; label?: string }) {
   let player: AudioPlayer | undefined;
   let poll: ReturnType<typeof setInterval> | undefined;
   /** reading counts the readings started, so that a reading stopped does not end the one after it. */
@@ -101,8 +103,11 @@ export function ReadAloud(props: { text: Localized | undefined; compact?: boolea
     <If when={ax(props.text).length > 0 || voiced()}>
       <View style={{ gap: 4 }}>
         <View style={{ flexDirection: "row" }}>
-          <Quiet
-            label={props.compact ? (playing() ? "■" : "▶") : `${playing() ? "■" : "▶"} ${props.label ?? m().readToMe}`}
+          <SoundButton
+            label={props.label ?? m().readToMe}
+            compact={props.compact}
+            primary={props.primary}
+            playing={playing()}
             onPress={toggle}
           />
         </View>
@@ -115,10 +120,45 @@ export function ReadAloud(props: { text: Localized | undefined; compact?: boolea
 }
 
 /**
- * Sounds shows the recordings of a solution as buttons, each with what it says: a word, a sentence or the sounds of a
- * word. A recording loads only when it is first played; playing one stops the one before, and all stop when the view goes.
+ * SoundButton plays or stops a sound, its sign showing which. Primary is what a problem asks the learner to hear: large
+ * and filled with the accent. Compact shows only the sign, with label for screen readers. Else it is a quiet button.
  */
-export function Sounds(props: { sounds: readonly Pick<Sound, "text" | "audio">[] }) {
+function SoundButton(props: { label: string; playing: boolean; compact?: boolean; primary?: boolean; onPress: () => void }) {
+  const sign = () => (props.playing ? "■" : "▶");
+  return (
+    <Button
+      accessibilityLabel={props.label}
+      selected={props.playing}
+      onPress={props.onPress}
+      style={{
+        alignItems: "center",
+        backgroundColor: props.primary ? colors().accent : undefined,
+        borderColor: props.primary || props.playing ? colors().accent : colors().line,
+        borderRadius: props.primary ? 999 : 8,
+        borderWidth: props.primary && props.playing ? 3 : 1,
+        paddingHorizontal: props.primary ? 22 : props.compact ? 12 : 16,
+        paddingVertical: props.primary ? 14 : props.compact ? 8 : 12,
+      }}
+    >
+      <Text
+        style={{
+          color: props.primary ? colors()["on-accent"] : colors().ink,
+          fontSize: props.primary ? 17 : 15,
+          fontWeight: props.primary ? "700" : "500",
+        }}
+      >
+        {props.compact ? sign() : `${sign()} ${props.label}`}
+      </Text>
+    </Button>
+  );
+}
+
+/**
+ * Sounds shows recordings as buttons, each with what it says: a word, a sentence or the sounds of a word in a solution,
+ * or, primary, the recordings a problem asks the learner to hear. A recording loads only when it is first played;
+ * playing one stops the one before, and all stop when the view goes.
+ */
+export function Sounds(props: { sounds: readonly Pick<Sound, "text" | "audio">[]; primary?: boolean }) {
   let player: AudioPlayer | undefined;
   const playing = signal<number | undefined>(undefined);
   const failed = signal(false);
@@ -159,7 +199,14 @@ export function Sounds(props: { sounds: readonly Pick<Sound, "text" | "audio">[]
       <View style={{ gap: 4 }}>
         <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 8 }}>
           <Each of={props.sounds.map((_, i) => i)}>
-            {(i) => <Quiet label={`${playing() === i() ? "■" : "▶"} ${props.sounds[i()]?.text ?? ""}`} onPress={() => toggle(i())} />}
+            {(i) => (
+              <SoundButton
+                label={props.sounds[i()]?.text ?? ""}
+                primary={props.primary}
+                playing={playing() === i()}
+                onPress={() => toggle(i())}
+              />
+            )}
           </Each>
         </View>
         <If when={failed()}>

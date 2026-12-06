@@ -16,7 +16,7 @@ import { StrokesField } from "./StrokesField.tsx";
 
 /** listenTo labels the recordings a problem plays to answer, numbered when there are several, without what they say. */
 const listenTo = (paths: readonly string[]) =>
-  paths.map((audio, i) => ({ audio, text: paths.length > 1 ? `${m().listen} ${i + 1}` : m().listen }));
+  paths.map((audio, i) => ({ audio, text: paths.length > 1 ? `${m().listenRecording} ${i + 1}` : m().listenRecording }));
 
 /** Prompt shows a problem's picture, prompt, the recordings it plays and its drawing; while a plot is answered, the drawing is the input itself. */
 export function Prompt(props: { problem: ProblemView; answering?: boolean; apart?: boolean }) {
@@ -45,9 +45,14 @@ export function Prompt(props: { problem: ProblemView; answering?: boolean; apart
       </If>
       <Illustration path={props.problem.picture} />
       {/* A multistep part whose scenario shows apart asks only its own question. */}
-      <Rich source={tx(props.apart && props.problem.ask ? props.problem.ask : props.problem.prompt)} fontSize={18} />
-      <ReadAloud text={props.apart && props.problem.ask ? props.problem.ask : props.problem.prompt} />
-      <Sounds sounds={listenTo(props.problem.listen)} />
+      {/* Reading the question is a small button beside it, so that it is not taken for the recording to hear. */}
+      <View style={{ alignItems: "flex-start", flexDirection: "row", gap: 8 }}>
+        <View style={{ flex: 1, minWidth: 0 }}>
+          <Rich source={tx(props.apart && props.problem.ask ? props.problem.ask : props.problem.prompt)} fontSize={18} />
+        </View>
+        <ReadAloud text={props.apart && props.problem.ask ? props.problem.ask : props.problem.prompt} label={m().readQuestion} compact />
+      </View>
+      <Sounds sounds={listenTo(props.problem.listen)} primary />
       <Hear text={props.problem.hear} />
       <If when={figure}>{(drawn) => <FigureView figure={drawn()} />}</If>
       <If when={!props.answering && input?.case === "order"}>
@@ -324,7 +329,7 @@ export function Hear(props: { text: Localized | undefined }) {
             </Card>
           }
         >
-          <ReadAloud text={text()} label={m().hearIt} />
+          <ReadAloud text={text()} label={m().listenRecording} primary />
         </If>
       )}
     </If>
