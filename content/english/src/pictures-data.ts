@@ -742,6 +742,26 @@ export const notDrawn: readonly string[] = [
   "enemy",
   "victory",
   "appear",
+
+  "burn",
+  "disaster",
+  "rise",
+  "spread",
+  "king",
+  "prince",
+  "emperor",
+  "god",
+  "spirit",
+  "attack",
+  "kill",
+  "shoot",
+  "gun",
+  "guard",
+  "capital",
+  "citizen",
+  "foreign",
+  "nation",
+  "population",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
