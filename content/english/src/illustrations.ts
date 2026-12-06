@@ -628,6 +628,7 @@ export const illustrations: readonly string[] = [
   "word-granary",
   "word-grandma",
   "word-grandpa",
+  "word-grandparent",
   "word-grape",
   "word-grass",
   "word-greenhouse",
