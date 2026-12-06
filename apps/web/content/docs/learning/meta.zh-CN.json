@@ -1,4 +1,12 @@
 {
   "title": "学习方式",
-  "pages": ["how-a-course-works", "diagnostic", "lessons-and-reviews", "quizzes", "xp-goals-and-leagues", "writing-and-speaking"]
+  "pages": [
+    "how-a-course-works",
+    "diagnostic",
+    "lessons-and-reviews",
+    "quizzes",
+    "by-heart",
+    "xp-goals-and-leagues",
+    "writing-and-speaking"
+  ]
 }
