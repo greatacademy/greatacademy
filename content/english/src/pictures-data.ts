@@ -620,6 +620,16 @@ export const notDrawn: readonly string[] = [
   "everywhere",
   "nobody",
   "among",
+
+  "chip",
+  "dining",
+  "taste",
+  "delicious",
+  "sweet",
+  "sour",
+  "salty",
+  "spicy",
+  "fresh",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */

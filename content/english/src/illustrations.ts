@@ -1205,6 +1205,18 @@ export const illustrations: readonly string[] = [
   "word-cucumber",
   "word-pear",
   "word-strawberry",
+
+  "word-watermelon",
+  "word-tofu",
+  "word-yogurt",
+  "word-biscuit",
+  "word-pancake",
+  "word-porridge",
+  "word-hamburger",
+  "word-fridge",
+  "word-packet",
+  "word-basket",
+  "word-raw",
 ];
 
 const known = new Set(illustrations);
