@@ -1,6 +1,7 @@
 import type { ByHeart, Essay, FinishedSession, GetDashboardResponse, Task } from "@ga/proto/learning/v1/learning_pb";
-import { computed, effect, type JSX, platform, type Resource, signal, Text, View, windowSize } from "nsh";
+import { computed, effect, Image, type JSX, platform, type Resource, signal, Text, View, windowSize } from "nsh";
 import checkCircle from "../assets/icons/check-circle.svg";
+import heartFill from "../assets/icons/heart-fill.svg";
 import lightning from "../assets/icons/lightning.svg";
 import play from "../assets/icons/play.svg";
 import xCircle from "../assets/icons/x-circle.svg";
@@ -283,7 +284,11 @@ function ByHeartSection(props: { courseId: string; kept: ByHeart }) {
           padding: 14,
         }}
       >
-        <Text style={{ color: colors().ink, fontSize: 15 }}>{line()}</Text>
+        {/* The heart is By Heart's mark, as on the web's card and in the sidebar. */}
+        <View style={{ alignItems: "center", flexDirection: "row", gap: 12 }}>
+          <Image src={heartFill} style={{ flexShrink: 0, height: 24, tintColor: colors().accent, width: 24 }} />
+          <Text style={{ color: colors().ink, flex: 1, fontSize: 15 }}>{line()}</Text>
+        </View>
         <If when={error()}>
           <Text style={{ color: colors().bad, fontSize: 14 }}>{error()}</Text>
         </If>
@@ -522,9 +527,10 @@ function Today(props: {
               <View style={{ marginTop: 44 }}>
                 <RecentSteps courseId={d().courseId} learnerId={props.place.learnerId} visible={props.visible} />
               </View>
-              {/* By Heart is a section of its own, the learner's choice beside the path, set well apart from it under a
-                  heading of the path's size: a session under way, one to begin, or when the next item falls due. */}
-              <If when={!guarded() && (d().byHeart?.open ?? 0) > 0 ? d().byHeart : undefined}>
+              {/* On a phone By Heart is a section of its own, the learner's choice beside the path, set well apart from
+                  it under a heading of the path's size: a session under way, one to begin, or when the next item falls
+                  due. A desktop opens it from the sidebar instead, as the web does from its menu. */}
+              <If when={!platform.desktop && !guarded() && (d().byHeart?.open ?? 0) > 0 ? d().byHeart : undefined}>
                 {(kept) => <ByHeartSection courseId={d().courseId} kept={kept()} />}
               </If>
               {/* Essays are the learner's own words, not opened to a guardian. */}

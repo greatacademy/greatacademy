@@ -8,6 +8,8 @@ import bookOpenFill from "../assets/icons/book-open-fill.svg";
 import caretUpDown from "../assets/icons/caret-up-down.svg";
 import chartLineUp from "../assets/icons/chart-line-up.svg";
 import chartLineUpFill from "../assets/icons/chart-line-up-fill.svg";
+import heart from "../assets/icons/heart.svg";
+import heartFill from "../assets/icons/heart-fill.svg";
 import monitor from "../assets/icons/monitor.svg";
 import moon from "../assets/icons/moon.svg";
 import playCircle from "../assets/icons/play-circle.svg";
@@ -454,7 +456,7 @@ const SIDEBAR_ICONS: Record<TabId, [typeof sun, typeof sun]> = {
 /**
  * Sidebar is a desktop's navigation, laid out as the web's (docs/experience.md §4) without its logo, whose place the
  * title bar's row takes, with the window controls in it: the subject chip, which opens the switch to another, then the subject's three
- * pages, ⌘1 to ⌘3 (Ctrl on Windows and Linux) switching them, a page showing its key while the mouse is over it or ⌘
+ * pages and By Heart where the subject has items kept by heart, ⌘1 to ⌘4 (Ctrl on Windows and Linux) switching them, a page showing its key while the mouse is over it or ⌘
  * is held; then More: the league and the learners followed when there are any; at its foot who is
  * signed in, which opens the account menu, ⌘, opening the settings. It always shows in full, as wide as the learner
  * dragged its edge.
@@ -464,11 +466,16 @@ export function Sidebar() {
     keymap.bind(`mod+${index + 1}`, () => openTab(id));
   });
   keymap.bind("mod+,", () => openTab("me"));
+  // By Heart is the subject's fourth page where it has items (docs/by-heart.md §7), ⌘4 as the web's fourth link.
+  keymap.bind(`mod+${SIDEBAR.length + 1}`, () => {
+    const course = byHeartCourse();
+    if (course) nav.setRoutes([HOME, { name: "by-heart", courseId: course }]);
+  });
   const routes = () => nav.routes();
   const home = () => routes().length === 1;
   const top = () => routes().at(-1)?.name;
   const name = () => sessionUser()?.name ?? "";
-  const hovered = signal<TabId | null>(null);
+  const hovered = signal<TabId | "by-heart" | null>(null);
   const { place } = usePlace(() => true);
   const followed = query(["learners"], ({ signal: abort }) => account.listGuardedLearners({ timeZone: timeZone() }, { signal: abort }));
   const guards = () => (followed()?.learners.length ?? 0) > 0;
@@ -477,6 +484,8 @@ export function Sidebar() {
     return { bg: c.soft, fg: c.onSoft };
   };
   const otherTone = () => ({ bg: colors()["accent-soft"], fg: colors().accent });
+  /** byHeartCourse is the course whose By Heart the sidebar opens: the current one, in a subject with items kept by heart. */
+  const byHeartCourse = () => ((place()?.subject?.itemCount ?? 0) > 0 ? place()?.enrollment?.courseId : undefined) || undefined;
   return (
     <View
       role="navigation"
@@ -512,6 +521,21 @@ export function Sidebar() {
               </SidebarItem>
             )}
           </Each>
+          <If when={byHeartCourse()}>
+            {(course) => (
+              <SidebarItem
+                label={m().byHeart}
+                icon={heart}
+                iconChosen={heartFill}
+                chosen={top() === "by-heart"}
+                tone={subjectTone()}
+                onPress={() => nav.setRoutes([HOME, { name: "by-heart", courseId: course() }])}
+                onHover={(on) => hovered.set(on ? "by-heart" : null)}
+              >
+                <Hint index={SIDEBAR.length} hovered={hovered() === "by-heart"} />
+              </SidebarItem>
+            )}
+          </If>
         </View>
       </View>
       <View style={{ gap: 2 }}>
