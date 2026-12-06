@@ -1303,6 +1303,13 @@ export const illustrations: readonly string[] = [
   "word-landscape",
   "word-soil",
   "word-railway",
+  "word-subway",
+  "word-platform",
+  "word-seat",
+  "word-ferry",
+  "word-motorbike",
+  "word-helicopter",
+  "word-traffic",
 ];
 
 const known = new Set(illustrations);
