@@ -445,7 +445,7 @@ function Today(props: {
               <View style={{ marginTop: 44 }}>
                 <RecentSteps courseId={d().courseId} learnerId={props.place.learnerId} visible={props.visible} />
               </View>
-              {/* By Heart is the learner's choice, after the tasks: its card opens the page once there is something to keep. */}
+              {/* By Heart is the learner's choice, after the tasks and as far from the path's line as the cards below: its card opens the page once there is something to keep. */}
               <If when={!guarded() && d().active?.task?.kind.case !== "recall" ? d().byHeart : undefined}>
                 {(kept) => (
                   <If when={kept().session > 0}>
@@ -459,7 +459,7 @@ function Today(props: {
                         borderRadius: 14,
                         borderWidth: 1,
                         gap: 4,
-                        marginTop: 16,
+                        marginTop: 32,
                         padding: 14,
                       }}
                     >
