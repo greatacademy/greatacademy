@@ -252,17 +252,19 @@ function taskTitle(
 type BackTarget = { to: "/$subject"; params: { subject: string } } | { to: "/guardian/$learnerId"; params: { learnerId: string } };
 
 /**
- * BackLink leads out of a session to where it was opened from: back through history when that page is the entry just
- * before the session, or before sessions that followed it, so the page comes back scrolled as it was; ahead to it
- * otherwise.
+ * BackLink leads out of a session to its target: back through history when the target is the page the session was
+ * opened from, before any sessions that followed it, so the page comes back scrolled as it was; ahead to it otherwise.
+ * With `anywhere`, the page the session was opened from is the way back whatever it is, as By Heart's page or the
+ * history; the target is then only for a session opened on its own.
  */
 function BackLink({
   children,
   className,
   title,
   "aria-label": label,
+  anywhere,
   ...target
-}: BackTarget & { children: ReactNode; className: string; title?: string; "aria-label"?: string }) {
+}: BackTarget & { children: ReactNode; className: string; title?: string; "aria-label"?: string; anywhere?: boolean }) {
   const router = useRouter();
   const path = target.to === "/$subject" ? `/${target.params.subject}` : `/guardian/${target.params.learnerId}`;
   return (
@@ -272,7 +274,7 @@ function BackLink({
       title={title}
       aria-label={label}
       onClick={(e) => {
-        const steps = stepsBack(router, path);
+        const steps = stepsBack(router, anywhere ? undefined : path);
         if (steps === undefined || e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
         e.preventDefault();
         router.history.go(-steps);
@@ -285,7 +287,8 @@ function BackLink({
 
 /**
  * SessionBar is the bar a session keeps at the top of the screen in place of the site's header, so that nothing else
- * calls while a task is under way: the way out to the subject, and the session's progress, which stays in view.
+ * calls while a task is under way: the way out to the page it was opened from, and the session's progress, which stays
+ * in view.
  */
 function SessionBar({ subject, learner, children }: { subject: Subject; learner?: string; children?: ReactNode }) {
   const { m, tx } = useI18n();
@@ -294,11 +297,11 @@ function SessionBar({ subject, learner, children }: { subject: Subject; learner?
   return (
     <div className="sticky top-0 z-20 -mx-4 flex min-h-14 items-center gap-2 border-b border-line/70 bg-page/90 px-4 py-2 backdrop-blur sm:gap-3">
       {learner ? (
-        <BackLink to="/guardian/$learnerId" params={{ learnerId: learner }} aria-label={leave} title={leave} className={look}>
+        <BackLink to="/guardian/$learnerId" params={{ learnerId: learner }} anywhere aria-label={leave} title={leave} className={look}>
           <X size={20} weight="bold" />
         </BackLink>
       ) : (
-        <BackLink to="/$subject" params={{ subject: subject.id }} aria-label={leave} title={leave} className={look}>
+        <BackLink to="/$subject" params={{ subject: subject.id }} anywhere aria-label={leave} title={leave} className={look}>
           <X size={20} weight="bold" />
         </BackLink>
       )}
