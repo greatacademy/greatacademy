@@ -630,6 +630,22 @@ export const notDrawn: readonly string[] = [
   "salty",
   "spicy",
   "fresh",
+
+  "smell",
+  "bitter",
+  "piece",
+  "kilo",
+  "gram",
+  "liter",
+  "bit",
+  "few",
+  "enough",
+  "plenty",
+  "extra",
+  "bill",
+  "menu",
+  "accept",
+  "refuse",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
