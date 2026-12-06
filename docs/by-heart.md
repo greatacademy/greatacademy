@@ -114,7 +114,7 @@ A subject with items has a fourth page, **By Heart** (积累), beside Learn, Pro
 - how many are held, and how many are due on each of the coming seven days, each day named;
 - the recent sessions: when, how many items were first answered right, and the reviews each made.
 
-Learn shows By Heart as a section of its own after the path, marked optional, well apart from it under a heading of the path's size, whenever the subject has open items, on the web and in the app: the session in progress to go on with; or how many items are due and new, with a button to begin; or that everything is kept, and when the next item falls due. The app, whose tab bar holds four, opens the page from there, and on a phone shows it with no tab bar.
+On the web and on a desktop, By Heart is a page of the subject's own menu or sidebar, beside its other pages (⌘4 on a desktop), whenever the subject has items; Learn does not show it again. A phone's tab bar holds four, so there Learn shows By Heart as a section of its own after the path, marked optional, well apart from it under a heading of the path's size, whenever the subject has open items: its card, marked with a heart, offers the session in progress to go on with; or how many items are due and new, with a button to begin; or that everything is kept, and when the next item falls due. The phone opens the page from there and shows it with no tab bar.
 
 The recently completed tasks do not list By Heart sessions, which are not tasks; they list the reviews By Heart made, marked as by By Heart, with their XP. A guardian sees the counts with the rest of the learner's progress.
 

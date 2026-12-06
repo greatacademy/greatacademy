@@ -81,10 +81,6 @@ const messages = {
     byHeartNextDue: (when: string) => `Due ${when}`,
     byHeartDueAlready: "Due now",
     byHeartOptional: "Optional",
-    byHeartCard: (due: number, fresh: number) =>
-      due > 0
-        ? `${due} ${due === 1 ? "item" : "items"} you have learned ${due === 1 ? "is" : "are"} due. A few minutes keeps them.`
-        : `${fresh} ${fresh === 1 ? "item" : "items"} you have learned ${fresh === 1 ? "is" : "are"} ready to keep. A few minutes a day is enough.`,
     byHeartAgain: "Once more",
     byHeartDone: "Kept for today",
     byHeartRoundDone: "This round is done",
@@ -112,10 +108,7 @@ const messages = {
     faceProduce: "From memory",
     byHeartStep: (i: number, n: number) => `Item ${i} of ${n}`,
     byHeartContinue: "Go on",
-    byHeartOpen: "Open",
     byHeartInProgress: "A session is under way. Go on where you left it.",
-    byHeartAllKept: "Everything is kept",
-    byHeartAllKeptBody: (when: string) => `The next item falls due ${when}.`,
     byHeartPractice: (n: number) => `Practice these ${n}`,
     byHeartPracticeNote: "Shown items, the due and the new first, up to twenty at a time; none asked twice within twelve hours.",
     byHeartHistory: "Recent sessions",
@@ -815,8 +808,6 @@ const messages = {
     byHeartNextDue: (when: string) => `${when}到期`,
     byHeartDueAlready: "已到期",
     byHeartOptional: "可选",
-    byHeartCard: (due: number, fresh: number) =>
-      due > 0 ? `有 ${due} 个学过的条目到期了，花几分钟把它们留住。` : `有 ${fresh} 个学过的条目可以开始积累了，每天几分钟就够。`,
     byHeartAgain: "再来一次",
     byHeartDone: "今天的积累完成了",
     byHeartRoundDone: "这一轮完成了",
@@ -843,10 +834,7 @@ const messages = {
     faceProduce: "默",
     byHeartStep: (i: number, n: number) => `第 ${i} 个，共 ${n} 个`,
     byHeartContinue: "继续",
-    byHeartOpen: "打开",
     byHeartInProgress: "有一次积累正在进行，可以接着做。",
-    byHeartAllKept: "都已留住",
-    byHeartAllKeptBody: (when: string) => `下一个条目${when}到期。`,
     byHeartPractice: (n: number) => `练这 ${n} 个`,
     byHeartPracticeNote: "练显示的条目，先到期的和新的，每次最多二十个；十二小时内问过的不再问。",
     byHeartHistory: "最近的积累",
