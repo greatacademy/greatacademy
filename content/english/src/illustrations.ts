@@ -73,6 +73,7 @@ export const illustrations: readonly string[] = [
   "conversation-planetarium-report-questions",
   "conversation-planning-a-day-outdoors",
   "conversation-planning-a-green-project",
+  "conversation-planning-a-night-out",
   "conversation-planning-a-party",
   "conversation-poem-for-a-grandparent",
   "conversation-poetry-night-introduction",
