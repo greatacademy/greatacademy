@@ -69,24 +69,28 @@ These values come from FSRS's defaults and our judgment. Roadmap P10 fits them t
 
 ## 4. A session
 
-A By Heart session is short and is always the learner's choice.
+A By Heart session is short, is always the learner's choice, and may be had at any time, beside the path: a learner who finished a course long ago may still open its words again, as one opens a word book years after school.
 
-- **What it holds.** Up to `recallSessionItems` items: the due ones, those likeliest forgotten first, then up to `recallNewPerSession` fresh ones while there is room, those lessons taught before those a diagnostic placed, in the order learned. Fresh items are also held to `recallNewPerDay` over the sessions of a day, counted as the items first graded within the last 24 hours, so that a learner who runs session after session does not take in more than they can keep. A learner placed past a thousand characters is so not met with a thousand due.
+- **What it holds.** Up to `recallSessionItems` items, in this order:
+  1. **Topics due for review.** For each topic the path would review now, the likeliest forgotten first, its open items, each asked from a face of that topic, those asked before first, while enough of them fit to review it in the room the due items leave: answered well, they review the topic (§5). Its new items count against the session's new ones, so a review never makes the due items wait or brings in more new ones than a session holds.
+  2. **Due items,** the likeliest forgotten first.
+  3. **New items,** up to `recallNewPerSession`, those lessons taught before those a diagnostic placed, in the order learned. There is no cap over a day: a learner may run session after session, and a learner placed past a thousand characters still meets them eight at a time.
+- **A chosen set.** The learner may instead start a session over what the collection shows: a kind, a standing, the due items, or a search. It holds those items: the due ones, then the new ones, then the rest, the likeliest forgotten first, whether due or not.
+- **Never twice in a day.** An item graded within `recallMinGapHours` is not asked, in either kind of session.
+- **Beside a task.** Items of the topics of the task in progress are left out, as its questions ask them already. A task started while a session is in progress drops the items of its topics that the session has still to ask; the session goes on with the rest.
 - **An answer.** The verdict comes at once, with the whole item: its picture, its recording played, its meaning and sentences, a character's stroke order, a line's neighbors. This is where the pictures and recordings already made are used, and where new ones go.
 - **A miss.** An item answered wrongly comes back `recallRetryAfter` items later on another face, or at the end when fewer are left, up to `recallRetries` times, ungraded: the session ends with it said right, and the memory keeps the first answer.
 - **A text** is one item. Its `recall` asks a few of its lines, its `produce` all of them; the grade is Again when under half are right, Hard when not all are.
-- **The end.** How many items were first answered right, of those graded, the returns of a miss not counted; the missed items, each to open whole; and either another round, when items are still due or new, or when the next fall due. The headline says the day's keeping is done only when nothing is left to ask.
+- **The end.** How many items were first answered right, of those graded, the returns of a miss not counted; the reviews the session made, each with its XP; the missed items, each to open whole; and either another round, when items are still due or new, or when the next fall due. The headline says the day's keeping is done only when nothing is left to ask.
 
 Nothing here is timed against the learner, and nothing is lost by stopping: the answers given are kept.
 
 ## 5. With the rest of the engine
 
-- **Events.** A session ends as one `recall` event: each item, its face and its grade. Item memory is a fold over these events as topic memory is over the others ([Learning Engine §1](learning-engine.md#1-state-and-events)).
-- **Credit to topics.** A session gives each topic implicit credit of `recallCredit` × the share of that topic's items answered right in it, under the conditions of other implicit credit ([Learning Engine §4](learning-engine.md#4-repetitions-and-fire)): every item of a batch right is one repetition of the batch. A miss neither credits nor penalizes a topic: it is one item's lapse, and the item's own memory answers for it.
-- **In place of reviews.** Credit a few items at a time mostly arrives early and counts for little, so it does not by itself spare a batch its reviews. A topic is therefore **kept**, and not offered for review, while every one of its items has been asked and fewer than half of them are due: each item is then asked on its own schedule, from harder faces than a review's few questions, and a review of the batch would say nothing more. A learner who stops coming lets the items fall due, and the topic's reviews return. Remedial reviews, quizzes and the diagnostic are unchanged.
-- **Not a task.** By Heart is not among the tasks the engine offers, never precedes a lesson, is not quizzed or asked by a diagnostic, and no course's completion or promotion waits for it. The engine still chooses what is learned; By Heart only keeps it. One session runs at a time: By Heart does not start while a task is in progress, and a session in progress gives way to a task, ending with the answers it has.
-- **What it costs.** Keeping every item is more work than reviewing batches, which sample. Simulated on Chinese grade 1 at 30 XP a day, about 800 items, one session a day keeps half of them and leaves more due than a session holds on one day in eight; two sessions, about ten minutes, keep them all, with a third fewer reviews of batches, and the course takes about a tenth longer. That is the price of knowing each character rather than most of each batch, and why By Heart is the learner's choice.
-- **XP.** A session earns one XP for each `recallItemsPerXp` items first answered right, while By Heart's XP is below `recallXpShare` of the subject's; above that a session runs and earns nothing. The rule for blown-off tasks applies ([Learning Engine §10](learning-engine.md#10-xp)).
+- **Events.** A session ends as one `recall` event: each item, its face and its grade. Item memory is a fold over these events as topic memory is over the others ([Learning Engine §1](learning-engine.md#1-state-and-events)). A `recall` event changes no topic and earns no XP.
+- **Reviews by By Heart.** XP belongs to learning, so By Heart earns it only by doing what the path would ask: reviewing a topic. When a session ends, each topic due for review in the course's scope whose items it asked from the topic's own faces is reviewed if the first answers cover at least `reviewQuestions` items and `recallReviewCover` of the topic's items, and at least `recallReviewPass` of them are right. The review is a `review` event marked as by By Heart, its answers those first answers, folded as any passed review: a repetition of the topic with its implicit credit, a quiz's follow-up done, a conditional placement held. It earns a review's XP. Short of that it is nothing: a miss is one item's lapse, which its own memory answers for, and the topic stays on the path as it was. A session blown off reviews nothing.
+- **Beside the path.** By Heart is not among the tasks the engine offers, never precedes a lesson, is not quizzed or asked by a diagnostic, and no course's completion or promotion waits for it. The engine still chooses what is learned; By Heart only keeps it. One task and one By Heart session may be in progress at once, and neither ends the other.
+- **What it costs.** Keeping every item is more work than reviewing batches, which sample, and the work earns nothing but the reviews it makes. That is the price of knowing each character rather than most of each batch, and why By Heart is the learner's choice.
 
 ## 6. Parameters
 
@@ -94,24 +98,25 @@ Nothing here is timed against the learner, and nothing is lost by stopping: the 
 | :--- | :--- | :--- |
 | `recallRetention` | 0.85 | The low end of what FSRS recommends: at 0.9 a course's items are more than two sessions a day hold; at 0.85 they fit, and four answers in five are still right |
 | `recallMinGapHours` | 12 | No item is graded twice in a day; a miss is mended within its session, ungraded |
-| `recallNewPerSession` | 8 | About a lesson's items a day, so that fresh items do not crowd out due ones |
-| `recallNewPerDay` | 16 | Two sessions' worth: the reviews new items bring in the following days stay what two sessions a day hold |
+| `recallNewPerSession` | 8 | About a lesson's items, so that new items do not crowd out due ones |
 | `recallRecognizeDays`, `recallProduceDays` | 2, 21 | An item just met is recognized; one held three weeks is asked whole |
 | `recallSlowSeconds`, `recallSlowProduceSeconds`, `recallFastSeconds` | 10, 25, 8 | A known item comes quickly; writing takes longer |
-| `recallSessionItems` | 20 | About five minutes |
+| `recallSessionItems` | 20 | About five minutes, and room for a batch of twelve with the due items |
 | `recallRetryAfter`, `recallRetries` | 4, 2 | Far enough not to be an echo, near enough to mend |
-| `recallCredit` | 1 | Every item of a batch answered right, each on a harder face than a review asks, is a repetition of the batch |
-| `recallItemsPerXp`, `recallXpShare` | 4, 0.2 | XP is minutes of work; a fifth of the XP at most, so that keeping never crowds out learning |
+| `recallReviewCover`, `recallReviewPass` | 0.5, 0.8 | Half of a batch is more than a review's three to five questions ask; four in five right is above a review's bar, as one item is easier than a review's question |
 
 ## 7. What the learner sees
 
 A subject with items has a fourth page, **By Heart** (积累), beside Learn, Progress and Course ([Experience §3](experience.md#3-pages-of-a-subject)):
 
-- how many items are due, and a button to begin;
-- what has been gathered, by kind: characters, words, texts, each item lit by how firmly it is held, to open and look at whole, with its picture and recording, and when it is due, or that it is due now. A line says what each standing means: new is learned and not yet asked, kept is asked and coming back on schedule, held is stable for `recallProduceDays` or more and asked whole. The collection can be searched by an item or its reading, tone marks aside, and narrowed to the due items or one standing; it shows a few hundred items at first and more on request;
-- how many are held, and how many are due on each of the coming seven days, each day named.
+- how many items are due and how many are new, and a button to begin, or to go on with the session in progress;
+- what has been gathered, by kind: characters, words, texts, each item lit by how firmly it is held, to open and look at whole, with its picture and recording, and when it is due, or that it is due now. A line says what each standing means: new is learned and not yet asked, kept is asked and coming back on schedule, held is stable for `recallProduceDays` or more and asked whole. The collection can be searched by an item or its reading, tone marks aside, and narrowed to the due items or one standing; it shows a few hundred items at first and more on request. A button practices what it shows, as a chosen set (§4);
+- how many are held, and how many are due on each of the coming seven days, each day named;
+- the recent sessions: when, how many items were first answered right, and the reviews each made.
 
-On the web, Learn shows a card for By Heart, after the tasks and marked optional, when at least `recallOfferDue` (10) items are due, or a session would hold at least `recallOfferFresh` (8) new ones, so that a learner who has only begun meets it too. The app, whose tab bar holds four, opens By Heart from that card, which it shows whenever a session has something to ask, as a section of its own, well apart from the path, under a heading of the path's size; on a phone the page shows with no tab bar. A guardian sees the counts with the rest of the learner's progress.
+Learn shows By Heart as a section of its own after the path, marked optional, well apart from it under a heading of the path's size, whenever the subject has open items, on the web and in the app: the session in progress to go on with; or how many items are due and new, with a button to begin; or that everything is kept, and when the next item falls due. The app, whose tab bar holds four, opens the page from there, and on a phone shows it with no tab bar.
+
+The recently completed tasks do not list By Heart sessions, which are not tasks; they list the reviews By Heart made, marked as by By Heart, with their XP. A guardian sees the counts with the rest of the learner's progress.
 
 ## 8. Subjects
 
@@ -125,4 +130,4 @@ A recording may come from another vendor or voice than its neighbors; each recor
 
 ## 9. Checks
 
-`tools/simulate` runs students who use By Heart and who do not, and counts, beside what it counts already ([Field Notes §4](engine-field-notes.md#4-what-the-simulator-sees)): the reviews of batches saved, the items kept and held, the most items due on a day, and what a learner should never meet here: an item asked that was never taught, and the same item graded twice in a day. It also counts the days whose due items were more than the day's sessions hold, which two sessions a day keep to a day now and then.
+`tools/simulate` runs students who use By Heart and who do not, and counts, beside what it counts already ([Field Notes §4](engine-field-notes.md#4-what-the-simulator-sees)): the reviews By Heart made and those the path still asked, the items kept and held, the most items due on a day, and what a learner should never meet here: an item asked that was never taught, and the same item graded twice in a day. It also counts the days whose due items were more than the day's sessions hold, which two sessions a day keep to a day now and then.
