@@ -1269,6 +1269,19 @@ export const illustrations: readonly string[] = [
   "word-kitten",
   "word-cage",
   "word-feed",
+  "word-wing",
+  "word-wolf",
+  "word-deer",
+  "word-whale",
+  "word-dolphin",
+  "word-eagle",
+  "word-butterfly",
+  "word-spider",
+  "word-penguin",
+  "word-lay",
+  "word-dig",
+  "word-chase",
+  "word-bite",
 ];
 
 const known = new Set(illustrations);
