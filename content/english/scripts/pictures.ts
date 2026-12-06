@@ -6,11 +6,12 @@
 import { parseArgs } from "node:util";
 import { illustrations } from "../src/illustrations.ts";
 import { english } from "../src/index.ts";
+import { englishItems } from "../src/items.ts";
 import { wantedPictures } from "../src/pictures.ts";
 
 const { values } = parseArgs({ options: { limit: { type: "string" }, kind: { type: "string" }, all: { type: "boolean" } } });
 const drawn = new Set(illustrations);
-const left = wantedPictures(english.topics, english.courses, english.reading ?? [], english.conversations ?? []).filter(
+const left = wantedPictures(english.topics, english.courses, english.reading ?? [], english.conversations ?? [], englishItems()).filter(
   (p) => !drawn.has(p.name),
 );
 const batch = left[0]?.batch;

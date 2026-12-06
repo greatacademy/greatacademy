@@ -1,10 +1,18 @@
 // The pictures that help a learner understand (docs/english-development-plan.md E10.7), made by the agent of
 // docs/english-illustrations.md: one for each word a phonics or kindergarten problem shows, in color in place of its line
-// drawing; one beside each concrete word of the lists of grades 1 to 3, Pre-A1 and A1; one cover for each reading unit;
-// and one scene for each conversation. Each has a name from what it shows, so that it is matched without a list; until
+// drawing; one beside each concrete word of the lists of grades 1 to 3, Pre-A1 and A1; one on the By Heart card of each
+// concrete word of the later courses; one cover for each reading unit; and one scene for each conversation. Each has a name from what it shows, so that it is matched without a list; until
 // its file exists, its content is shown as before.
 
-import { type ConversationDraft, type CourseDef, pictureHtml, type ReadingUnitDef, type Text, type TopicDef } from "@ga/content";
+import {
+  type ConversationDraft,
+  type CourseDef,
+  type ItemDef,
+  pictureHtml,
+  type ReadingUnitDef,
+  type Text,
+  type TopicDef,
+} from "@ga/content";
 
 import { illustrations, wordPicture } from "./illustrations.ts";
 import { phonicsPictureWords, pictureName } from "./native/phonics/pictures.ts";
@@ -31,7 +39,59 @@ export const PICTURE_BATCHES: readonly (readonly string[])[] = [
     "english-toefl",
     "english-gaokao",
   ],
+  [
+    "english-c1",
+    "english-c2",
+    "english-adult-foundations",
+    "english-and-chinese-grammar-compared",
+    "english-zhongkao",
+    "english-cet-4",
+    "english-cet-6",
+    "english-ielts-fundamentals",
+    "english-ielts-advanced",
+    "english-toefl-fundamentals",
+    "english-cambridge-key",
+    "english-cambridge-preliminary",
+    "english-cambridge-advanced",
+  ],
 ];
+
+/**
+ * CARD_WORD_BATCHES are the courses whose words get a picture on their By Heart card, after PICTURE_BATCHES and in the
+ * order learners meet them: a word's picture belongs to the first of these batches with a course that teaches it. The
+ * words of the earlier courses have theirs from their lists.
+ */
+export const CARD_WORD_BATCHES: readonly (readonly string[])[] = [
+  ["english-a2", "english-grade-4", "english-grade-5", "english-adult-foundations"],
+  ["english-b1", "english-grade-6", "english-grade-7", "english-grade-8", "english-zhongkao"],
+  [
+    "english-b2",
+    "english-grade-9",
+    "english-grade-10",
+    "english-gaokao",
+    "english-cet-4",
+    "english-ielts-fundamentals",
+    "english-toefl-fundamentals",
+    "english-ielts",
+    "english-toefl",
+    "english-cambridge-key",
+    "english-cambridge-preliminary",
+    "english-cambridge-first",
+  ],
+  [
+    "english-c1",
+    "english-grade-11",
+    "english-grade-12",
+    "english-college-writing",
+    "english-cet-6",
+    "english-ielts-advanced",
+    "english-cambridge-advanced",
+  ],
+  ["english-c2", "english-and-chinese-grammar-compared"],
+];
+
+/** pictureBatches is how many batches there are: PICTURE_BATCHES, then CARD_WORD_BATCHES. */
+export const pictureBatches = PICTURE_BATCHES.length + CARD_WORD_BATCHES.length;
 
 /** PICTURE_WORD_COURSES are the courses whose problems show a word's picture, phonics and kindergarten. */
 const PICTURE_WORD_COURSES = new Set(["english-phonics", "english-kindergarten"]);
@@ -47,7 +107,7 @@ export interface WantedPicture {
   /** name is the file's name: `word-<word>`, `reading-<unit>` or `conversation-<id>`. */
   readonly name: string;
   readonly kind: PictureKind;
-  /** batch is the place of its batch in PICTURE_BATCHES, from 0. */
+  /** batch is the place of its batch, from 0: in PICTURE_BATCHES, then in CARD_WORD_BATCHES after them. */
   readonly batch: number;
   /** word is the word a word's picture shows. */
   readonly word?: string;
@@ -93,13 +153,15 @@ export const scenePicture = (conversation: string): string => `conversation-${co
 /**
  * wantedPictures are the pictures the content shows once their files exist, by batch and in course order: each word a
  * phonics or kindergarten problem shows, each word of the lists of LIST_WORD_COURSES not in notDrawn, each reading unit's
- * cover and each conversation's scene.
+ * cover and each conversation's scene; then the word of each card of `items` that the courses of CARD_WORD_BATCHES teach,
+ * not in notDrawn.
  */
 export function wantedPictures(
   topics: readonly TopicDef[],
   courses: readonly CourseDef[],
   reading: readonly ReadingUnitDef[],
   conversations: readonly ConversationDraft[],
+  items: readonly ItemDef[],
   skipped: ReadonlySet<string> = new Set(notDrawn),
 ): readonly WantedPicture[] {
   const byId = new Map(topics.map((t) => [t.id, t]));
@@ -143,6 +205,20 @@ export function wantedPictures(
         });
       }
     }
+  });
+  const teaching = new Map<string, ItemDef[]>();
+  for (const item of items)
+    if (item.kind === "word")
+      for (const topic of new Set(item.faces.map((f) => f.topic))) teaching.set(topic, [...(teaching.get(topic) ?? []), item]);
+  CARD_WORD_BATCHES.forEach((batch, place) => {
+    for (const course of batch.flatMap((id) => courses.filter((c) => c.id === id)))
+      for (const topic of topicsOf(course))
+        for (const item of teaching.get(topic) ?? []) {
+          const word = item.card.text;
+          if (!WORD.test(word) || skipped.has(word.toLowerCase())) continue;
+          const gloss = item.card.gloss ? `: ${plain(item.card.gloss.en)}` : "";
+          want({ name: wordPicture(word), kind: "word", batch: PICTURE_BATCHES.length + place, word, about: `${word}${gloss}` });
+        }
   });
   return out;
 }

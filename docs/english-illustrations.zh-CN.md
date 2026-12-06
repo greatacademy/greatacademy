@@ -254,6 +254,7 @@ Mia at a desk in her bedroom on a video call on a tablet. On the screen, Grandpa
 | :--- | :--- | :--- |
 | 拼读和幼儿园课程的单词 | `word-<单词>`，如 `word-cat` | 在它的题目中，代替现在的线条图（§9） |
 | 一至三年级、Pre-A1 和 A1 词表中的具体单词 | `word-<单词>`，如 `word-apple` | 在所属 topic 的每个词表中，放在该词那一行的末尾（§9） |
+| 之后课程中的具体单词 | `word-<单词>`，如 `word-volcano` | 在积累的单词卡上，提问时和打开时都显示（§9） |
 | 阅读单元 | `reading-<单元>` | 作为单元的封面（§10） |
 | 对话 | `conversation-<id>` | 和对话任务一起显示（§11） |
 
@@ -265,7 +266,7 @@ Mia at a desk in her bedroom on a video call on a tablet. On the screen, Grandpa
 
 所以 `ice cream` 的名称是 `word-ice-cream`。多门课程共用的单词只画一张。
 
-图片分批绘制，按最需要它们的学习者排先后（`PICTURE_BATCHES`）。第一批是拼读、幼儿园、一二年级和 Pre-A1。一张图归入第一个显示它的课程所在的批次。图片做好之前，内容照现在的样子显示，所以一批可以分几次提交。
+图片分批绘制，按最需要它们的学习者排先后。先是 `PICTURE_BATCHES` 的各批：第一批是拼读、幼儿园、一二年级和 Pre-A1，第六批是最后加入的课程（C1 和各门考试课程）的封面。之后是 `CARD_WORD_BATCHES` 的各批，只有单词，用在积累的单词卡上：A2 和四、五年级，然后 B1 和六到八年级，然后 B2、九和十年级以及这一级别的考试，然后 C1 和十一、十二年级，最后 C2。一张图归入第一个显示它的课程所在的批次。图片做好之前，内容照现在的样子显示，所以一批可以分几次提交。
 
 按以下顺序工作：
 
@@ -335,6 +336,8 @@ Mia at a desk in her bedroom on a video call on a tablet. On the screen, Grandpa
 - 抽象概念。
 
 把这样的单词按命令打印的顺序、用小写放进 `content/english/src/pictures-data.ts` 的 `notDrawn`。拿不准时不画：一张可能指好几个词的图会教错词。
+
+**之后课程的单词**，从 A2 和四年级起，按和词表单词相同的规则画。这些学习者年龄更大，单词更难，能画的要少得多：一批里大部分单词进 `notDrawn` 是正常的。只有当认识这个词的学习者单看图就会想到这个词时才画，如 *volcano*、*harbor*、*kneel*；需要一个场景或一段故事才能表现的词不画，如 *government*、*negotiate*。词义需要时，人物可以是青少年或成人，如 *surgeon*。
 
 提示词由三部分组成：
 

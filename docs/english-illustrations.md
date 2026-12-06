@@ -254,6 +254,7 @@ A child learning to read has no teacher beside them to point at a *cap* or a *ki
 | :--- | :--- | :--- |
 | A word of the phonics and kindergarten courses | `word-<word>`, such as `word-cat` | In its problems, in place of its current line drawing (§9) |
 | A concrete word of a list in grades 1 to 3, Pre-A1 and A1 | `word-<word>`, such as `word-apple` | At the end of its line in every list of its topic (§9) |
+| A concrete word of a later course | `word-<word>`, such as `word-volcano` | On its card in By Heart, when the word is asked and when it is opened (§9) |
 | A reading unit | `reading-<unit>` | As its cover (§10) |
 | A conversation | `conversation-<id>` | With its task (§11) |
 
@@ -265,7 +266,7 @@ A word's name is built from the word itself:
 
 So `ice cream` is `word-ice-cream`. A word shared by several courses has one picture.
 
-The pictures are drawn in batches, in the order of the learners who most need them (`PICTURE_BATCHES`). The first batch is phonics, kindergarten, grades 1 and 2, and Pre-A1. A picture belongs to the first batch whose courses show it. Until its picture exists, content is shown as it is now, so a batch can be committed in parts.
+The pictures are drawn in batches, in the order of the learners who most need them. The batches of `PICTURE_BATCHES` come first: the first is phonics, kindergarten, grades 1 and 2, and Pre-A1, and the sixth holds the covers of the courses added last, C1 and the exam courses. Then come the batches of `CARD_WORD_BATCHES`, which hold only words, for their By Heart cards: A2 with grades 4 and 5, then B1 with grades 6 to 8, then B2 with grades 9 and 10 and the exams of that level, then C1 with grades 11 and 12, then C2. A picture belongs to the first batch whose courses show it. Until its picture exists, content is shown as it is now, so a batch can be committed in parts.
 
 Work in this order:
 
@@ -335,6 +336,8 @@ Do not draw a word of a list that names nothing to see:
 - an idea.
 
 Put such a word in `notDrawn` in `content/english/src/pictures-data.ts`, in lowercase, in the order the command prints it. When unsure, do not draw the word: a picture that could mean several words teaches the wrong one.
+
+**The words of the later courses**, from A2 and grade 4 on, are drawn by the same rules as the words of the lists. Their learners are older and their words harder, so far fewer can be drawn: most of a batch goes into `notDrawn`, which is expected. Draw a word only when the picture alone would bring that word to mind for a learner who knows it, such as *volcano*, *harbor* or *kneel*; leave out a word that needs a scene or a story to show, such as *government* or *negotiate*. A person may be a teenager or an adult where the word calls for one, such as *surgeon*.
 
 A prompt joins three parts:
 

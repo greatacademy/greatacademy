@@ -4,10 +4,11 @@ import { readdirSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { illustrations } from "./illustrations.ts";
 import { english } from "./index.ts";
-import { PICTURE_BATCHES, wantedPictures, withListPictures } from "./pictures.ts";
+import { englishItems } from "./items.ts";
+import { CARD_WORD_BATCHES, PICTURE_BATCHES, pictureBatches, wantedPictures, withListPictures } from "./pictures.ts";
 import { finishedBatches } from "./pictures-data.ts";
 
-const wanted = wantedPictures(english.topics, english.courses, english.reading ?? [], english.conversations ?? []);
+const wanted = wantedPictures(english.topics, english.courses, english.reading ?? [], english.conversations ?? [], englishItems());
 
 const folder = new URL("../illustrations/", import.meta.url);
 
@@ -34,7 +35,22 @@ describe("illustrations", () => {
 
   it("wants each picture once, in batches", () => {
     expect(new Set(wanted.map((p) => p.name)).size).toBe(wanted.length);
-    expect(wanted.every((p) => p.batch >= 0 && p.batch < PICTURE_BATCHES.length)).toBe(true);
+    expect(wanted.every((p) => p.batch >= 0 && p.batch < pictureBatches)).toBe(true);
+  });
+
+  it("puts every course in a batch, and every course that teaches words in a batch of its words", () => {
+    const ids = english.courses.map((c) => c.id);
+    expect(ids.filter((id) => !PICTURE_BATCHES.flat().includes(id))).toEqual([]);
+    const lists = [
+      "english-phonics",
+      "english-kindergarten",
+      "english-grade-1",
+      "english-grade-2",
+      "english-grade-3",
+      "english-pre-a1",
+      "english-a1",
+    ];
+    expect(ids.filter((id) => !lists.includes(id) && !CARD_WORD_BATCHES.flat().includes(id))).toEqual([]);
   });
 
   it("has every picture of a finished batch", () => {
