@@ -27,6 +27,8 @@ test("dates name the days ahead and when something falls due", () => {
   expect(clockText(at, "zh-CN")).toBe("16:05");
   expect(dayName(at, new Date(2026, 10, 15, 23, 0), "zh-CN")).toBe("今天");
   expect(dayName(at, new Date(2026, 10, 16, 1, 0), "en")).toBe("Tomorrow");
+  expect(dayName(at, new Date(2026, 10, 16, 1, 0), "en", true)).toBe("Mon");
+  expect(dayName(at, new Date(2026, 10, 16, 1, 0), "zh-CN", true)).toBe("明天");
   expect(dayName(at, new Date(2026, 10, 18), "en")).toBe("Wed");
   expect(dayName(at, new Date(2026, 10, 18), "zh-CN")).toBe("周三");
   expect(dueText(at, new Date(2026, 10, 16, 9, 30), "zh-CN")).toBe("明天 9:30");

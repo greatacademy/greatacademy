@@ -55,11 +55,14 @@ export function daysFrom(now: Date, at: Date): number {
   return Math.round((start(at) - start(now)) / 86_400_000);
 }
 
-/** dayName names a day from now: "Today", "Tomorrow", then the weekday short, "Wed", "周三". */
-export function dayName(now: Date, at: Date, lang: Lang): string {
+/**
+ * dayName names a day from now: "Today", "Tomorrow", then the weekday short, "Wed", "周三". Short, for a narrow column,
+ * names tomorrow by its weekday in English, where "Tomorrow" does not fit.
+ */
+export function dayName(now: Date, at: Date, lang: Lang, short = false): string {
   const days = daysFrom(now, at);
   if (days <= 0) return lang === "zh-CN" ? "今天" : "Today";
-  if (days === 1) return lang === "zh-CN" ? "明天" : "Tomorrow";
+  if (days === 1 && (lang === "zh-CN" || !short)) return lang === "zh-CN" ? "明天" : "Tomorrow";
   return lang === "zh-CN" ? `周${"日一二三四五六"[at.getDay()]}` : (WEEKDAYS_EN[at.getDay()] ?? "").slice(0, 3);
 }
 

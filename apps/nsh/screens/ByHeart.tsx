@@ -175,8 +175,8 @@ export function ByHeart(props: { courseId: string }) {
                                 opacity: 0.6,
                               }}
                             />
-                            <Text style={{ color: colors().muted, fontSize: 11 }}>
-                              {dayName(new Date(now), new Date(now + d().i * DAY), language())}
+                            <Text style={{ color: colors().muted, fontSize: 11, numberOfLines: 1 }}>
+                              {dayName(new Date(now), new Date(now + d().i * DAY), language(), true)}
                             </Text>
                           </View>
                         )}
