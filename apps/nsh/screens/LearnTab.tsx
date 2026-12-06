@@ -445,29 +445,36 @@ function Today(props: {
               <View style={{ marginTop: 44 }}>
                 <RecentSteps courseId={d().courseId} learnerId={props.place.learnerId} visible={props.visible} />
               </View>
-              {/* By Heart is the learner's choice, after the tasks and as far from the path's line as the cards below: its card opens the page once there is something to keep. */}
+              {/* By Heart is a section of its own, the learner's choice, set well apart from the path under a heading of
+                  the path's size: its card opens the page once there is something to keep. */}
               <If when={!guarded() && d().active?.task?.kind.case !== "recall" ? d().byHeart : undefined}>
                 {(kept) => (
                   <If when={kept().session > 0}>
-                    <View
-                      role="button"
-                      accessibilityLabel={m().byHeart}
-                      onPress={() => nav.push({ name: "by-heart", courseId: d().courseId })}
-                      style={{
-                        backgroundColor: colors().surface,
-                        borderColor: colors().line,
-                        borderRadius: 14,
-                        borderWidth: 1,
-                        gap: 4,
-                        marginTop: 32,
-                        padding: 14,
-                      }}
-                    >
-                      <View style={{ alignItems: "center", flexDirection: "row", gap: 8 }}>
-                        <Text style={{ color: colors().ink, fontSize: 16, fontWeight: "600" }}>{m().byHeart}</Text>
+                    <View style={{ gap: 12, marginTop: 48 }}>
+                      <View style={{ alignItems: "baseline", flexDirection: "row", gap: 8 }}>
+                        <Text style={{ color: colors().ink, fontSize: 18, fontWeight: "600" }}>{m().byHeart}</Text>
                         <Muted>{m().byHeartOptional}</Muted>
                       </View>
-                      <Muted>{m().byHeartCard(kept().due, kept().session - kept().due)}</Muted>
+                      <View
+                        role="button"
+                        accessibilityLabel={m().byHeart}
+                        onPress={() => nav.push({ name: "by-heart", courseId: d().courseId })}
+                        style={{
+                          alignItems: "center",
+                          backgroundColor: colors().surface,
+                          borderColor: colors().line,
+                          borderRadius: 14,
+                          borderWidth: 1,
+                          flexDirection: "row",
+                          gap: 12,
+                          padding: 14,
+                        }}
+                      >
+                        <Text style={{ color: colors().ink, flex: 1, fontSize: 15 }}>
+                          {m().byHeartCard(kept().due, kept().session - kept().due)}
+                        </Text>
+                        <Text style={{ color: colors().muted, fontSize: 18 }}>›</Text>
+                      </View>
                     </View>
                   </If>
                 )}
