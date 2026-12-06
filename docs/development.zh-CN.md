@@ -140,7 +140,7 @@ pnpm nx run nsh:android               # 模拟器或真机；需要 Android SDK 
 - `nsh test` 在无界面模式下按 iOS 运行，系统标签栏在那里不接受点按，所以切换标签页的测试用 `platform: "macos"` 打开应用，并使用侧边栏。
 - 含公式和配图的文本显示在 Web 视图中，它们从 Web 应用的 `/embed` 加载 KaTeX 和 MathLive。`apps/web/vite.config.ts` 把它们复制到 `public/embed`，该目录被 git 忽略。纯文本使用原生视图。
 - 插图是 `content/<subject>/illustrations` 中的 WebP 文件。`apps/web/vite.config.ts` 把它们复制到 `public/illustrations/<subject>`（同样被 git 忽略），由 Worker 提供。API 给有插图的阅读单元的文章和有插图的对话附上图片的路径，网页从自己的源加载，原生应用从 `SITE_URL` 加载。
-- 在本机生成的录音位于 `content/<subject>/audio/files`。开发时 `apps/web/vite.config.ts` 把它们链接到 `public/audio/<subject>`（被 git 忽略），由 Vite 按范围提供；构建时不包含它们，因为 Worker 从 R2 存储桶 `greatacademy` 提供录音。
+- 在本机生成的录音位于 `content/<subject>/audio/files`。开发时 `apps/web/vite.config.ts` 把它们链接到 `public/audio/<subject>`（被 git 忽略），由 Vite 按范围提供；构建时不包含它们，因为 Worker 从 R2 存储桶 `greatacademy` 提供录音。本机没有、在别处生成并已上传的录音，开发服务器会从线上站点（`AUDIO_ORIGIN`，默认 `https://greatacademy.dev`）取来转交，包括按范围请求，所以连到它的网页和手机都能播放线上有的所有录音。
 - `nsh test` 不运行 Web 视图，所以作图题和数学输入框没有无头测试。
 - Web 视图中的页面如果加载不到 KaTeX 样式表，就改为显示每个公式的 MathML。在 `--target web` 下，页面是没有来源的沙箱框架，所以 `/embed` 允许任意来源。有些内嵌浏览器（例如 Claude 桌面应用的浏览器面板）会拒绝沙箱框架的所有请求，所以要在普通浏览器或原生目标上检查公式。
 - 桌面窗口不能缩小到 420×600 点以下（`nsh.json` 的 `window`）。

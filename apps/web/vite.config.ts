@@ -50,9 +50,19 @@ function illustrationAssets(): Plugin {
   };
 }
 
+/** AUDIO_ORIGIN is the site whose recordings development falls back to: the live one unless AUDIO_ORIGIN names another. */
+const AUDIO_ORIGIN = process.env.AUDIO_ORIGIN ?? "https://greatacademy.dev";
+
+/** passedOn are the headers of a request for a recording passed on to the live site. */
+const passedOn = ["range", "if-none-match", "if-modified-since"];
+/** passedBack are the headers of the live site's answer passed back to the browser or app. */
+const passedBack = ["content-type", "content-length", "content-range", "accept-ranges", "etag", "last-modified", "cache-control"];
+
 /**
  * audioFiles links public/audio/<subject> to the recordings made on this machine, content/<subject>/audio/files, so
- * that Vite serves them in development; a build leaves them out, since the Worker serves them from R2.
+ * that Vite serves them in development; a build leaves them out, since the Worker serves them from R2. A recording
+ * this machine lacks, made elsewhere and uploaded, is fetched from the live site and passed on, ranges included, so
+ * that a page or a phone on the dev server plays every recording the live site has.
  */
 function audioFiles(): Plugin {
   let serving = false;
@@ -60,6 +70,31 @@ function audioFiles(): Plugin {
     name: "audio-files",
     configResolved(config) {
       serving = config.command === "serve";
+    },
+    configureServer(server) {
+      server.middlewares.use("/audio", async (req, res, next) => {
+        const path = decodeURIComponent((req.url ?? "").split("?")[0] ?? "");
+        const [subject, file, ...rest] = path.split("/").filter(Boolean);
+        if (!subject || !file || rest.length > 0 || file.includes("..") || subject.includes("..")) return next();
+        if (existsSync(`../../content/${subject}/audio/files/${file}`)) return next();
+        try {
+          const headers = new Headers();
+          for (const name of passedOn) {
+            const value = req.headers[name];
+            if (typeof value === "string") headers.set(name, value);
+          }
+          const upstream = await fetch(`${AUDIO_ORIGIN}/audio/${subject}/${file}`, { headers });
+          res.statusCode = upstream.status;
+          for (const name of passedBack) {
+            const value = upstream.headers.get(name);
+            if (value) res.setHeader(name, value);
+          }
+          if (req.method === "HEAD" || !upstream.body) return res.end();
+          res.end(Buffer.from(await upstream.arrayBuffer()));
+        } catch (e) {
+          next(e);
+        }
+      });
     },
     buildStart() {
       rmSync("public/audio", { recursive: true, force: true });
