@@ -137,7 +137,7 @@ describe("By Heart", () => {
     await expectCode(learning.getItem({ courseId: COURSE, itemId: "word-sun" }), Code.NotFound);
     await learnFirst();
     const { summary, items: open } = await learning.getByHeart({ courseId: COURSE });
-    expect(summary).toMatchObject({ due: 0, fresh: 4, kept: 0, held: 0, session: 4, offered: false });
+    expect(summary).toMatchObject({ due: 0, fresh: 4, kept: 0, held: 0, session: 4, open: 4, activeSessionId: "" });
     expect(open.map((i) => [i.id, i.kind, i.standing])).toEqual(WORDS.map((w) => [`word-${w}`, ItemKind.WORD, ItemStanding.FRESH]));
     const { item } = await learning.getItem({ courseId: COURSE, itemId: "word-sun" });
     expect(item).toMatchObject({ text: "sun", say: "sun", standing: ItemStanding.FRESH });
@@ -167,7 +167,9 @@ describe("By Heart", () => {
     expect(result?.case === "result" && [result.value.passed, result.value.asked, result.value.correct]).toEqual([true, 5, 4]);
     // The end counts items, not their returns, names the miss, and says when the next falls due.
     const outcome = result?.case === "result" ? result.value.recall : undefined;
-    expect(outcome).toMatchObject({ right: 3, graded: 4, due: 0, session: 0 });
+    // Three of four right is short of the bar for a review of the words' topic: the session made none, and earned nothing.
+    expect(outcome).toMatchObject({ right: 3, graded: 4, due: 0, session: 0, reviews: [] });
+    expect(result?.case === "result" && result.value.xp).toBe(0);
     expect(outcome?.missed.map((i) => i.id)).toEqual(["word-sun"]);
     expect(Number(outcome?.nextDueAt)).toBeGreaterThan(now);
     // The event holds each item's first answer; the memory keeps the miss.
@@ -188,42 +190,67 @@ describe("By Heart", () => {
     const { summary, items: open } = await learning.getByHeart({ courseId: COURSE });
     expect(summary).toMatchObject({ due: 0, fresh: 0, kept: 4, session: 0 });
     expect(open.every((i) => i.standing === ItemStanding.KEPT && Number(i.dueAt) > now)).toBe(true);
-    // Half a day later the missed word is due again, and asked first.
+    // Half a day later the missed word is due again; the topic, still due for review, brings its other words with it.
     now += DAY / 2;
-    expect((await learning.getDashboard({ courseId: COURSE, timeZone: "UTC" })).byHeart).toMatchObject({ due: 1, session: 1 });
+    expect((await learning.getDashboard({ courseId: COURSE, timeZone: "UTC" })).byHeart).toMatchObject({ due: 1, session: 4 });
   });
 
-  it("keeps a topic's reviews away while its items are kept", async () => {
+  it("reviews a topic due for review from its items, and lists the review in its place with its XP", async () => {
     await learnFirst();
     now += DAY;
     const reviews = async () =>
       (await learning.getDashboard({ courseId: COURSE, timeZone: "UTC" })).tasks.filter((x) => x.kind.case === "review");
     expect((await reviews()).length).toBe(1);
-    await finish((await learning.startByHeart({ courseId: COURSE, timeZone: "UTC" })).session!);
+    const before = (await learning.listSessions({ courseId: COURSE })).sessions;
+    const end = await finish((await learning.startByHeart({ courseId: COURSE, timeZone: "UTC" })).session!);
+    const result = end.step.case === "result" ? end.step.value : undefined;
+    expect(result?.recall?.reviews.map((r) => [r.topicId, r.correct, r.total])).toEqual([["first", 4, 4]]);
+    expect(result?.xp).toBeGreaterThan(0);
+    expect(result?.xp).toBe(result?.recall?.reviews[0]?.xp);
+    const log = await events(db, await learner(), "words");
+    expect(log.slice(-2).map((e) => e.type)).toEqual(["recall", "review"]);
+    expect(log.at(-1)).toMatchObject({ topic: "first", correct: 4, total: 4, passed: true, byHeart: true });
     expect(await reviews()).toEqual([]);
-    // Left alone for a month, the items fall due and the topic's review returns.
+    // The history lists the review, not the session.
+    const { sessions } = await learning.listSessions({ courseId: COURSE });
+    expect(sessions.length).toBe(before.length + 1);
+    expect(sessions[0]).toMatchObject({ id: end.id, byHeart: true, passed: true, correct: 4, asked: 4, xp: result?.xp });
+    expect(sessions[0]?.task?.kind.case).toBe("review");
+    const { sessions: kept } = await learning.listByHeartSessions({ courseId: COURSE });
+    expect(kept.map((k) => [k.id, k.right, k.graded, k.reviews.length])).toEqual([[end.id, 4, 4, 1]]);
+    // Left alone for a month, the topic falls due again, and its review returns.
     now += 30 * DAY;
     expect((await reviews()).length).toBe(1);
   });
 
-  it("gives way to a task with the answers it has, and is refused while a task is in progress", async () => {
+  it("runs beside a task, leaving out the items of the task's topics", async () => {
     await learnFirst();
     now += DAY;
-    // Two of the session's items are answered, then a lesson is started instead.
+    const dashboard = () => learning.getDashboard({ courseId: COURSE, timeZone: "UTC" });
+    // The second set is learned too: its words are new, the first set's due for review.
+    await finish(
+      (await learning.startTask({ courseId: COURSE, task: (await dashboard()).tasks.find((x) => x.kind.case === "lesson") })).session!,
+    );
     let { session } = await learning.startByHeart({ courseId: COURSE, timeZone: "UTC" });
-    expect(question(session).recall?.steps).toBe(4);
+    expect(question(session).recall?.steps).toBe(8);
     expect((await learning.startByHeart({ courseId: COURSE, timeZone: "UTC" })).session?.id).toBe(session?.id);
     session = (await answer(session!)).session;
     session = (await answer(session!)).session;
-    const { tasks, active } = await learning.getDashboard({ courseId: COURSE, timeZone: "UTC" });
-    expect(active?.task?.kind.case).toBe("recall");
-    const lesson = await learning.startTask({ courseId: COURSE, task: tasks.find((x) => x.kind.case === "lesson") });
-    expect(lesson.session?.id).not.toBe(session?.id);
-    expect(lesson.session?.task?.kind.case).toBe("lesson");
-    const kept = (await events(db, await learner(), "words")).filter((e) => e.type === "recall");
-    expect(kept.length).toBe(1);
-    expect(kept[0]?.type === "recall" && kept[0].results.map((r) => r.item)).toEqual(["word-sun", "word-moon"]);
-    expect((await learning.getSession({ id: session!.id })).session?.step.case).toBe("result");
-    await expectCode(learning.startByHeart({ courseId: COURSE, timeZone: "UTC" }), Code.FailedPrecondition);
+    // A review of the first set starts beside it: the session drops the first set's words still to come.
+    const review = await learning.startTask({ courseId: COURSE, task: (await dashboard()).tasks.find((x) => x.kind.case === "review") });
+    expect(review.session?.task?.kind.case).toBe("review");
+    const { active, byHeart } = await dashboard();
+    expect(active?.id).toBe(review.session?.id);
+    expect(byHeart?.activeSessionId).toBe(session?.id);
+    session = (await learning.getSession({ id: session!.id })).session;
+    expect(question(session).recall).toMatchObject({ step: 2, steps: 7 });
+    session = await finish(session!);
+    expect(session.step.case).toBe("result");
+    // The review goes on, and a new session leaves out the first set's words.
+    expect((await learning.getSession({ id: review.session!.id })).session?.step.case).toBe("question");
+    now += DAY;
+    const next = (await learning.startByHeart({ courseId: COURSE, timeZone: "UTC" })).session!;
+    const run = (await getSession(db, await learner(), next.id))!.state as RunState;
+    expect(run.kind === "recall" && run.steps.every((s) => MORE.includes(s.item.slice(5)))).toBe(true);
   });
 });

@@ -1,0 +1,3 @@
+DROP INDEX "task_session_one_active";--> statement-breakpoint
+CREATE UNIQUE INDEX "task_session_one_recall" ON "task_session" USING btree ("learner_id","subject_id") WHERE "task_session"."status" = 'active' and "task_session"."kind" = 'recall';--> statement-breakpoint
+CREATE UNIQUE INDEX "task_session_one_active" ON "task_session" USING btree ("learner_id","course_id") WHERE "task_session"."status" = 'active' and "task_session"."kind" <> 'recall';

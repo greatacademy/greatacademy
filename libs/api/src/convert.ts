@@ -2,6 +2,7 @@ import type { MessageInitShape } from "@bufbuild/protobuf";
 import type { Figure, InputSpec, ItemDef, KnowledgePointLesson, PassageView, Problem, ProblemRef, Sound, Text } from "@ga/content";
 import { MAX_SPEECH_SECONDS } from "@ga/content";
 import {
+  byHeartPlan,
   diagnosticBound,
   diagnosticCandidates,
   diagnosticStart,
@@ -16,7 +17,6 @@ import {
   quizTimeLimitMs,
   type RecallState,
   recallDueAt,
-  recallPlan,
   recallSummary,
   reviewXp,
   supplementalCandidates,
@@ -26,6 +26,7 @@ import type { FigureSchema } from "@ga/proto/common/v1/figure_pb";
 import type { TextSchema } from "@ga/proto/common/v1/text_pb";
 import type {
   AnsweredPartSchema,
+  ByHeartReviewSchema,
   ByHeartSchema,
   FeedbackSchema,
   InputSchema,
@@ -332,24 +333,52 @@ export function itemView(c: CourseEntry, item: ItemDef, m: ItemMemory | undefine
   };
 }
 
-/** byHeartMessage counts a learner's items for the dashboard and the By Heart page; undefined in a subject without items. */
+/** nextDueAt is when the next open item not yet due falls due; 0 when there is none. */
+function nextDueAt(c: CourseEntry, state: LearnerState, recall: RecallState, now: number): number {
+  const p = c.ctx.params;
+  let next = 0;
+  for (const item of c.ctx.items?.order ?? []) {
+    const m = recall.items[item.id];
+    if (!m || isRecallDue(p, m, now) || openFaces(state, item).length === 0) continue;
+    const at = recallDueAt(p, m);
+    if (next === 0 || at < next) next = at;
+  }
+  return Math.round(next);
+}
+
+/**
+ * byHeartMessage counts a learner's items for the dashboard and the By Heart page, with the session in progress and
+ * the topics of the task in progress, which a session leaves out; undefined in a subject without items.
+ */
 export function byHeartMessage(
   c: CourseEntry,
   state: LearnerState,
   recall: RecallState,
   now: number,
+  active?: { readonly sessionId?: string; readonly busy?: ReadonlySet<string> },
 ): MessageInitShape<typeof ByHeartSchema> | undefined {
   if (!c.ctx.items) return undefined;
-  const rc = { params: c.ctx.params, items: c.ctx.items };
-  const summary = recallSummary(rc, state, recall, now);
-  const session = recallPlan(rc, state, recall, now).length;
-  const p = c.ctx.params;
+  const summary = recallSummary({ params: c.ctx.params, items: c.ctx.items }, state, recall, now);
+  const session = byHeartPlan(c.planner, c.ctx.items, state, recall, now, active?.busy ? { busy: active.busy } : {}).length;
   return {
     ...summary,
     week: [...summary.week],
     session,
-    offered: summary.due >= p.recallOfferDue || session - summary.due >= p.recallOfferFresh,
+    open: summary.kept + summary.fresh,
+    activeSessionId: active?.sessionId ?? "",
+    nextDueAt: BigInt(nextDueAt(c, state, recall, now)),
   };
+}
+
+/** recallReviews are the reviews a By Heart session made, as shown. */
+export function recallReviews(c: CourseEntry, run: Extract<RunState, { kind: "recall" }>): MessageInitShape<typeof ByHeartReviewSchema>[] {
+  return (run.reviews ?? []).map((r) => ({
+    topicId: r.topic,
+    title: text(c.subject.topics.get(r.topic)?.title ?? { en: r.topic, "zh-CN": r.topic }),
+    correct: r.correct,
+    total: r.total,
+    xp: r.xp,
+  }));
 }
 
 /** ItemsNow are a learner's items as they stand when a result is shown, for the outcome of a By Heart session. */
@@ -371,21 +400,14 @@ export function recallOutcome(
     const def = c.subject.items.get(id);
     return def ? [itemEntry(c, def, recall.items[id], now)] : [];
   });
-  let next = 0;
-  for (const item of c.ctx.items.order) {
-    const m = recall.items[item.id];
-    if (!m || isRecallDue(p, m, now) || openFaces(state, item).length === 0) continue;
-    const at = recallDueAt(p, m);
-    if (next === 0 || at < next) next = at;
-  }
-  const rc = { params: p, items: c.ctx.items };
   return {
     right: run.results.filter((r) => r.grade > 1).length,
     graded: run.results.length,
     missed,
-    due: recallSummary(rc, state, recall, now).due,
-    session: recallPlan(rc, state, recall, now).length,
-    nextDueAt: BigInt(Math.round(next)),
+    due: recallSummary({ params: p, items: c.ctx.items }, state, recall, now).due,
+    session: byHeartPlan(c.planner, c.ctx.items, state, recall, now).length,
+    nextDueAt: BigInt(nextDueAt(c, state, recall, now)),
+    reviews: recallReviews(c, run),
   };
 }
 

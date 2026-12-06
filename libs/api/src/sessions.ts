@@ -39,7 +39,7 @@ export async function settleAnswer(
   learnerId: string,
   c: CourseEntry,
   row: SessionRow,
-  answered: Pick<Answered, "run" | "event"> & { readonly verdict?: Answered["verdict"] },
+  answered: Pick<Answered, "run" | "event" | "follows"> & { readonly verdict?: Answered["verdict"] },
   at: number,
 ): Promise<SessionRow> {
   const asked = answered.run.asked;
@@ -64,6 +64,8 @@ export async function settleAnswer(
   }
   if (answered.event) {
     await appendTo(db, learnerId, c, answered.event, row.id);
+    // The reviews a By Heart session made follow its event, from the same session.
+    for (const e of answered.follows ?? []) await appendTo(db, learnerId, c, e, row.id);
     await joinLeague(db, learnerId, at);
   }
   const status = answered.event ? "completed" : "active";

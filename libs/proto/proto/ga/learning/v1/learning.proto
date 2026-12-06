@@ -86,9 +86,12 @@ service LearningService {
   rpc GetByHeart(GetByHeartRequest) returns (GetByHeartResponse);
   // GetItem reads one open item whole, to look at.
   rpc GetItem(GetItemRequest) returns (GetItemResponse);
-  // StartByHeart starts a By Heart session over the items due and a few never asked, or resumes the one in progress.
-  // It is refused while a task is in progress.
+  // StartByHeart starts a By Heart session, or resumes the one in progress: over the items of the topics due for review,
+  // the items due and a few never asked, or over a set the learner chose. It runs beside a task in progress, leaving out
+  // the items of the task's topics.
   rpc StartByHeart(StartByHeartRequest) returns (StartByHeartResponse);
+  // ListByHeartSessions lists a learner's recent By Heart sessions in the subject of a course, newest first.
+  rpc ListByHeartSessions(ListByHeartSessionsRequest) returns (ListByHeartSessionsResponse);
 }
 
 message GetProfileRequest {
@@ -269,8 +272,42 @@ message ByHeart {
   repeated int32 week = 5;
   // session is how many items a session started now would hold; 0 when nothing is to be asked.
   int32 session = 6;
-  // offered is true when enough items are due for the Learn page to show By Heart's card.
-  bool offered = 7;
+  reserved 7;
+  // active_session_id is the By Heart session in progress, to go on with; empty when there is none.
+  string active_session_id = 8;
+  // next_due_at is when the next item not yet due falls due, in milliseconds since the epoch; 0 when there is none.
+  int64 next_due_at = 9;
+  // open counts the open items: those taught, whether asked or not.
+  int32 open = 10;
+}
+
+// ByHeartReview is a review of a topic a By Heart session made at its end (docs/by-heart.md §5).
+message ByHeartReview {
+  string topic_id = 1;
+  ga.common.v1.Text title = 2;
+  int32 correct = 3;
+  int32 total = 4;
+  int32 xp = 5;
+}
+
+// ByHeartSession is one finished By Heart session: when, its items first answered right of those graded, and its reviews.
+message ByHeartSession {
+  string id = 1;
+  // completed_at is in milliseconds since the epoch.
+  int64 completed_at = 2;
+  int32 right = 3;
+  int32 graded = 4;
+  repeated ByHeartReview reviews = 5;
+}
+
+message ListByHeartSessionsRequest {
+  string course_id = 1;
+  // learner_id, when set, reads a learner the caller is a guardian of instead of the caller.
+  string learner_id = 2;
+}
+
+message ListByHeartSessionsResponse {
+  repeated ByHeartSession sessions = 1;
 }
 
 enum ItemKind {
@@ -367,6 +404,8 @@ message GetItemResponse {
 message StartByHeartRequest {
   string course_id = 1;
   string time_zone = 2;
+  // item_ids, when set, are a set the learner chose, as the collection shows it: the session asks only those, due or not.
+  repeated string item_ids = 3;
 }
 
 message StartByHeartResponse {
@@ -1114,6 +1153,8 @@ message FinishedSession {
   int32 full_xp = 8;
   // blown_off tells that the task was rushed through.
   bool blown_off = 9;
+  // by_heart marks a review a By Heart session made; id is then the session's.
+  bool by_heart = 10;
 }
 
 // Result ends a session.
@@ -1156,6 +1197,8 @@ message RecallOutcome {
   int32 session = 5;
   // next_due_at is when the next item not yet due falls due, in milliseconds since the epoch; 0 when there is none.
   int64 next_due_at = 6;
+  // reviews are the reviews of topics the session made, each with its XP.
+  repeated ByHeartReview reviews = 7;
 }
 
 message ResultItem {

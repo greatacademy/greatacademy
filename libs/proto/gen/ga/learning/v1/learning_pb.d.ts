@@ -674,11 +674,25 @@ export declare type ByHeart = Message<"ga.learning.v1.ByHeart"> & {
   session: number;
 
   /**
-   * offered is true when enough items are due for the Learn page to show By Heart's card.
+   * active_session_id is the By Heart session in progress, to go on with; empty when there is none.
    *
-   * @generated from field: bool offered = 7;
+   * @generated from field: string active_session_id = 8;
    */
-  offered: boolean;
+  activeSessionId: string;
+
+  /**
+   * next_due_at is when the next item not yet due falls due, in milliseconds since the epoch; 0 when there is none.
+   *
+   * @generated from field: int64 next_due_at = 9;
+   */
+  nextDueAt: bigint;
+
+  /**
+   * open counts the open items: those taught, whether asked or not.
+   *
+   * @generated from field: int32 open = 10;
+   */
+  open: number;
 };
 
 /**
@@ -686,6 +700,123 @@ export declare type ByHeart = Message<"ga.learning.v1.ByHeart"> & {
  * Use `create(ByHeartSchema)` to create a new message.
  */
 export declare const ByHeartSchema: GenMessage<ByHeart>;
+
+/**
+ * ByHeartReview is a review of a topic a By Heart session made at its end (docs/by-heart.md §5).
+ *
+ * @generated from message ga.learning.v1.ByHeartReview
+ */
+export declare type ByHeartReview = Message<"ga.learning.v1.ByHeartReview"> & {
+  /**
+   * @generated from field: string topic_id = 1;
+   */
+  topicId: string;
+
+  /**
+   * @generated from field: ga.common.v1.Text title = 2;
+   */
+  title?: Text | undefined;
+
+  /**
+   * @generated from field: int32 correct = 3;
+   */
+  correct: number;
+
+  /**
+   * @generated from field: int32 total = 4;
+   */
+  total: number;
+
+  /**
+   * @generated from field: int32 xp = 5;
+   */
+  xp: number;
+};
+
+/**
+ * Describes the message ga.learning.v1.ByHeartReview.
+ * Use `create(ByHeartReviewSchema)` to create a new message.
+ */
+export declare const ByHeartReviewSchema: GenMessage<ByHeartReview>;
+
+/**
+ * ByHeartSession is one finished By Heart session: when, its items first answered right of those graded, and its reviews.
+ *
+ * @generated from message ga.learning.v1.ByHeartSession
+ */
+export declare type ByHeartSession = Message<"ga.learning.v1.ByHeartSession"> & {
+  /**
+   * @generated from field: string id = 1;
+   */
+  id: string;
+
+  /**
+   * completed_at is in milliseconds since the epoch.
+   *
+   * @generated from field: int64 completed_at = 2;
+   */
+  completedAt: bigint;
+
+  /**
+   * @generated from field: int32 right = 3;
+   */
+  right: number;
+
+  /**
+   * @generated from field: int32 graded = 4;
+   */
+  graded: number;
+
+  /**
+   * @generated from field: repeated ga.learning.v1.ByHeartReview reviews = 5;
+   */
+  reviews: ByHeartReview[];
+};
+
+/**
+ * Describes the message ga.learning.v1.ByHeartSession.
+ * Use `create(ByHeartSessionSchema)` to create a new message.
+ */
+export declare const ByHeartSessionSchema: GenMessage<ByHeartSession>;
+
+/**
+ * @generated from message ga.learning.v1.ListByHeartSessionsRequest
+ */
+export declare type ListByHeartSessionsRequest = Message<"ga.learning.v1.ListByHeartSessionsRequest"> & {
+  /**
+   * @generated from field: string course_id = 1;
+   */
+  courseId: string;
+
+  /**
+   * learner_id, when set, reads a learner the caller is a guardian of instead of the caller.
+   *
+   * @generated from field: string learner_id = 2;
+   */
+  learnerId: string;
+};
+
+/**
+ * Describes the message ga.learning.v1.ListByHeartSessionsRequest.
+ * Use `create(ListByHeartSessionsRequestSchema)` to create a new message.
+ */
+export declare const ListByHeartSessionsRequestSchema: GenMessage<ListByHeartSessionsRequest>;
+
+/**
+ * @generated from message ga.learning.v1.ListByHeartSessionsResponse
+ */
+export declare type ListByHeartSessionsResponse = Message<"ga.learning.v1.ListByHeartSessionsResponse"> & {
+  /**
+   * @generated from field: repeated ga.learning.v1.ByHeartSession sessions = 1;
+   */
+  sessions: ByHeartSession[];
+};
+
+/**
+ * Describes the message ga.learning.v1.ListByHeartSessionsResponse.
+ * Use `create(ListByHeartSessionsResponseSchema)` to create a new message.
+ */
+export declare const ListByHeartSessionsResponseSchema: GenMessage<ListByHeartSessionsResponse>;
 
 /**
  * ItemEntry is an open item in the collection.
@@ -961,6 +1092,13 @@ export declare type StartByHeartRequest = Message<"ga.learning.v1.StartByHeartRe
    * @generated from field: string time_zone = 2;
    */
   timeZone: string;
+
+  /**
+   * item_ids, when set, are a set the learner chose, as the collection shows it: the session asks only those, due or not.
+   *
+   * @generated from field: repeated string item_ids = 3;
+   */
+  itemIds: string[];
 };
 
 /**
@@ -3639,6 +3777,13 @@ export declare type FinishedSession = Message<"ga.learning.v1.FinishedSession"> 
    * @generated from field: bool blown_off = 9;
    */
   blownOff: boolean;
+
+  /**
+   * by_heart marks a review a By Heart session made; id is then the session's.
+   *
+   * @generated from field: bool by_heart = 10;
+   */
+  byHeart: boolean;
 };
 
 /**
@@ -3793,6 +3938,13 @@ export declare type RecallOutcome = Message<"ga.learning.v1.RecallOutcome"> & {
    * @generated from field: int64 next_due_at = 6;
    */
   nextDueAt: bigint;
+
+  /**
+   * reviews are the reviews of topics the session made, each with its XP.
+   *
+   * @generated from field: repeated ga.learning.v1.ByHeartReview reviews = 7;
+   */
+  reviews: ByHeartReview[];
 };
 
 /**
@@ -4660,8 +4812,9 @@ export declare const LearningService: GenService<{
     output: typeof GetItemResponseSchema;
   },
   /**
-   * StartByHeart starts a By Heart session over the items due and a few never asked, or resumes the one in progress.
-   * It is refused while a task is in progress.
+   * StartByHeart starts a By Heart session, or resumes the one in progress: over the items of the topics due for review,
+   * the items due and a few never asked, or over a set the learner chose. It runs beside a task in progress, leaving out
+   * the items of the task's topics.
    *
    * @generated from rpc ga.learning.v1.LearningService.StartByHeart
    */
@@ -4669,6 +4822,16 @@ export declare const LearningService: GenService<{
     methodKind: "unary";
     input: typeof StartByHeartRequestSchema;
     output: typeof StartByHeartResponseSchema;
+  },
+  /**
+   * ListByHeartSessions lists a learner's recent By Heart sessions in the subject of a course, newest first.
+   *
+   * @generated from rpc ga.learning.v1.LearningService.ListByHeartSessions
+   */
+  listByHeartSessions: {
+    methodKind: "unary";
+    input: typeof ListByHeartSessionsRequestSchema;
+    output: typeof ListByHeartSessionsResponseSchema;
   },
 }>;
 

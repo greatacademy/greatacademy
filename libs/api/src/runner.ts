@@ -3,9 +3,13 @@ import {
   type Asking,
   answerDiagnostic,
   answerLesson,
+  applyEvent,
+  byHeartPlan,
+  byHeartReviews,
   type DiagnosticProgress,
   diagnosticCandidates,
   diagnosticStart,
+  type EngineItem,
   eventXp,
   faceTopic,
   finishDiagnostic,
@@ -25,7 +29,6 @@ import {
   type RecallState,
   readingPassed,
   recallGrade,
-  recallPlan,
   reviewDifficulty,
   reviewOutcome,
   reviewPlan,
@@ -167,7 +170,18 @@ export type RunState =
       readonly at: number;
       /** results are the items' first answers, by the grade read from each. */
       readonly results: readonly RecallResult[];
+      /** reviews are the reviews of topics the session made at its end, each with the XP it earned (docs/by-heart.md §5). */
+      readonly reviews?: readonly RecallReview[];
     });
+
+/** RecallReview is a review a By Heart session made of a topic due for review: its answers and the XP it earned. */
+export interface RecallReview {
+  readonly topic: string;
+  readonly correct: number;
+  readonly total: number;
+  readonly xp: number;
+  readonly full: number;
+}
 
 /** RecallStep is one asking of an item in a By Heart session: its face and the problems that ask it. */
 export interface RecallStep extends Asking {
@@ -296,10 +310,25 @@ function recallStep(c: CourseEntry, asking: Asking, retry?: number): RecallStep 
   return { ...asking, refs: itemProblems(c.subject, asking), ...(retry !== undefined && { retry }) };
 }
 
-/** startRecall begins a By Heart session over what the learner's items call for now; undefined when nothing is to be asked. */
-export function startRecall(c: CourseEntry, state: LearnerState, recall: RecallState, now: number): RunState | undefined {
+/** RecallChoice shapes a By Heart session: the topics of the task in progress, left out, and a set the learner chose. */
+export interface RecallChoice {
+  readonly busy?: ReadonlySet<string>;
+  readonly chosen?: (item: EngineItem) => boolean;
+}
+
+/**
+ * startRecall begins a By Heart session over what the learner's items call for now, the topics due for review first,
+ * or over a set they chose; undefined when nothing is to be asked.
+ */
+export function startRecall(
+  c: CourseEntry,
+  state: LearnerState,
+  recall: RecallState,
+  now: number,
+  choice: RecallChoice = {},
+): RunState | undefined {
   if (!c.ctx.items) return undefined;
-  const steps = recallPlan({ params: c.ctx.params, items: c.ctx.items }, state, recall, now).map((a) => recallStep(c, a));
+  const steps = byHeartPlan(c.planner, c.ctx.items, state, recall, now, choice).map((a) => recallStep(c, a));
   const first = steps[0];
   if (!first) return undefined;
   return { kind: "recall", steps, at: 0, results: [], asked: [], servedAt: now, current: first.refs[0]! };
@@ -316,15 +345,49 @@ export function recallEvent(run: Extract<RunState, { kind: "recall" }>, now: num
   return { type: "recall", at: now, results: run.results };
 }
 
-/** closeRecall ends a By Heart session, finished or left, with what it graded. */
+/**
+ * closeRecall ends a By Heart session, finished or left, with what it graded, and the reviews of topics it made, which
+ * follow its event in the log. The session's XP is theirs: a session earns nothing of its own.
+ */
 export function closeRecall(
   c: CourseEntry,
   run: Extract<RunState, { kind: "recall" }>,
   state: LearnerState,
   now: number,
-): { readonly run: RunState; readonly event: TaskEvent } {
+): { readonly run: RunState; readonly event: TaskEvent; readonly follows: readonly TaskEvent[] } {
   const right = run.results.filter((r) => r.grade > 1).length;
-  return closeRun(c, state, run, recallEvent(run, now), right * 2 >= run.results.length);
+  const closed = closeRun(c, state, run, recallEvent(run, now), right * 2 >= run.results.length);
+  const event = closed.event as Extract<TaskEvent, { type: "recall" }>;
+  const follows = c.ctx.items ? byHeartReviews(c.planner, c.ctx.items, state, event) : [];
+  let s = applyEvent(c.ctx, state, event);
+  const reviews = follows.map((r): RecallReview => {
+    const xp = eventXp(c.ctx, s, r);
+    s = applyEvent(c.ctx, s, r);
+    return { topic: r.topic, correct: r.correct, total: r.total, xp, full: fullXp(c.ctx, r) };
+  });
+  const result = closed.run.result!;
+  const sum = (f: (r: RecallReview) => number) => reviews.reduce((n, r) => n + f(r), 0);
+  return {
+    run: {
+      ...closed.run,
+      result: { ...result, xp: sum((r) => r.xp), full: sum((r) => r.full) },
+      ...(reviews.length > 0 && { reviews }),
+    } as RunState,
+    event,
+    follows,
+  };
+}
+
+/**
+ * dropRecallTopics takes out of a By Heart session the askings still to come of items of the given topics, those of a
+ * task just started, which asks them already. The asking under way stays.
+ */
+export function dropRecallTopics(c: CourseEntry, run: Extract<RunState, { kind: "recall" }>, topics: ReadonlySet<string>): RunState {
+  const items = c.ctx.items;
+  if (!items || topics.size === 0) return run;
+  const busy = (id: string) => items.byId.get(id)?.faces.some((f) => topics.has(f.topic)) === true;
+  const steps = run.steps.filter((s, i) => i <= run.at || !busy(s.item));
+  return steps.length === run.steps.length ? run : { ...run, steps };
 }
 
 /** Answered is the outcome of answering the current question of a run. */
@@ -335,6 +398,8 @@ export interface Answered {
   readonly skipped: boolean;
   /** event is set when the answer ends the run: the event to append to the log. */
   readonly event?: TaskEvent;
+  /** follows are the events appended after it: the reviews a By Heart session made. */
+  readonly follows?: readonly TaskEvent[];
 }
 
 /**
@@ -594,6 +659,13 @@ export function runTask(run: RunState): Task {
     case "recall":
       return { kind: "recall", items: run.steps.filter((s) => s.retry === undefined).length };
   }
+}
+
+/** runTopics are the topics a task in progress asks, whose items a By Heart session beside it leaves out. */
+export function runTopics(run: RunState | undefined): ReadonlySet<string> {
+  if (run?.kind === "lesson" || run?.kind === "review") return new Set([run.topic]);
+  if (run?.kind === "quiz") return new Set(run.topics);
+  return new Set();
 }
 
 /** closeRun ends a run with its event, whose asked answers are in it, and its result. */

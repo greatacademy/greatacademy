@@ -283,13 +283,53 @@ export async function xpByDay(db: Db, learnerId: string, since: Date, timeZone: 
 /** SessionRow is a stored task session. */
 export type SessionRow = typeof taskSession.$inferSelect;
 
-/** activeSession returns a learner's active session in a course, if any. */
+/** activeSession returns a learner's task in progress in a course, if any; a By Heart session beside it is activeRecall's. */
 export async function activeSession(db: Db, learnerId: string, courseId: string): Promise<SessionRow | undefined> {
   const [row] = await db
     .select()
     .from(taskSession)
-    .where(and(eq(taskSession.learnerId, learnerId), eq(taskSession.courseId, courseId), eq(taskSession.status, "active")));
+    .where(
+      and(
+        eq(taskSession.learnerId, learnerId),
+        eq(taskSession.courseId, courseId),
+        eq(taskSession.status, "active"),
+        ne(taskSession.kind, "recall"),
+      ),
+    );
   return row;
+}
+
+/** activeRecall returns a learner's By Heart session in progress in a subject, if any. */
+export async function activeRecall(db: Db, learnerId: string, subjectId: string): Promise<SessionRow | undefined> {
+  const [row] = await db
+    .select()
+    .from(taskSession)
+    .where(
+      and(
+        eq(taskSession.learnerId, learnerId),
+        eq(taskSession.subjectId, subjectId),
+        eq(taskSession.status, "active"),
+        eq(taskSession.kind, "recall"),
+      ),
+    );
+  return row;
+}
+
+/** recallSessions returns a learner's finished By Heart sessions in a subject, newest first. */
+export async function recallSessions(db: Db, learnerId: string, subjectId: string, limit: number): Promise<SessionRow[]> {
+  return db
+    .select()
+    .from(taskSession)
+    .where(
+      and(
+        eq(taskSession.learnerId, learnerId),
+        eq(taskSession.subjectId, subjectId),
+        eq(taskSession.kind, "recall"),
+        eq(taskSession.status, "completed"),
+      ),
+    )
+    .orderBy(desc(taskSession.completedAt))
+    .limit(limit);
 }
 
 /** lastSession returns the session a learner touched last, if any. */
@@ -303,12 +343,22 @@ export async function lastSession(db: Db, learnerId: string): Promise<Pick<Sessi
   return row;
 }
 
-/** completedSessions returns a learner's finished sessions in a course, newest first. */
+/**
+ * completedSessions returns a learner's finished sessions in a course, newest first: the tasks, and the By Heart
+ * sessions that reviewed topics, whose reviews the history lists in their place.
+ */
 export async function completedSessions(db: Db, learnerId: string, courseId: string, limit: number): Promise<SessionRow[]> {
   return db
     .select()
     .from(taskSession)
-    .where(and(eq(taskSession.learnerId, learnerId), eq(taskSession.courseId, courseId), eq(taskSession.status, "completed")))
+    .where(
+      and(
+        eq(taskSession.learnerId, learnerId),
+        eq(taskSession.courseId, courseId),
+        eq(taskSession.status, "completed"),
+        or(ne(taskSession.kind, "recall"), sql`jsonb_array_length(coalesce(${taskSession.state}->'reviews', '[]'::jsonb)) > 0`),
+      ),
+    )
     .orderBy(desc(taskSession.completedAt))
     .limit(limit);
 }

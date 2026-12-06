@@ -174,7 +174,11 @@ export const taskSession = pgTable(
     updatedAt: at("updated_at").notNull(),
     completedAt: at("completed_at"),
   },
-  (t) => [uniqueIndex("task_session_one_active").on(t.learnerId, t.courseId).where(sql`${t.status} = 'active'`)],
+  // A learner has at most one task in progress in a course, and one By Heart session in a subject, beside it.
+  (t) => [
+    uniqueIndex("task_session_one_active").on(t.learnerId, t.courseId).where(sql`${t.status} = 'active' and ${t.kind} <> 'recall'`),
+    uniqueIndex("task_session_one_recall").on(t.learnerId, t.subjectId).where(sql`${t.status} = 'active' and ${t.kind} = 'recall'`),
+  ],
 );
 
 /** answer is the append-only log of every response, judged on the server. */

@@ -1,6 +1,7 @@
 import { Code, ConnectError, type HandlerContext, type ServiceImpl } from "@connectrpc/connect";
 import { createRng, type Heard, type Judged, MAX_WRITING_CHARS, type Problem, type Rng, type SequenceDef, type Verdict } from "@ga/content";
 import {
+  activeRecall,
   activeSession,
   chooseCourse,
   completedSessions,
@@ -27,6 +28,7 @@ import {
   learnedTopics,
   learnerFor,
   placedEvent,
+  recallSessions,
   reopenPlacement,
   type SessionRow,
   saveDraft,
@@ -50,7 +52,6 @@ import {
   frontier,
   isKnown,
   keepsPace,
-  keptTopics,
   type LearnerState,
   memory,
   nextCourse,
@@ -80,6 +81,7 @@ import {
   itemEntry,
   itemView,
   knowledgePointIntro,
+  recallReviews,
   sessionMessage,
   sounds,
   taskMessage,
@@ -95,6 +97,7 @@ import {
   answerRun,
   canSkip,
   closeRecall,
+  dropRecallTopics,
   finishQuiz,
   freshen,
   type Given,
@@ -107,6 +110,7 @@ import {
   recentKeys,
   resumeRun,
   runTask,
+  runTopics,
   startRecall,
   startRun,
 } from "./runner.ts";
@@ -438,13 +442,10 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
     waiting: ReadonlySet<string>,
     drafted: readonly string[] = [],
     left = Number.POSITIVE_INFINITY,
-    recall?: RecallState,
     playable?: ReadonlySet<string>,
   ) => {
-    // The topics whose items By Heart keeps are not reviewed besides (keptTopics).
-    const kept = recall && c.ctx.items ? keptTopics({ params: c.ctx.params, items: c.ctx.items }, s, recall, now) : undefined;
     // Without a plan, lessons stop once the subject's free new topics are learned; reviews and quizzes go on.
-    const tasks = nextTasks(c.planner, s, now, undefined, kept, playable).filter(
+    const tasks = nextTasks(c.planner, s, now, undefined, playable).filter(
       (t) => !(t.kind === "lesson" && (waiting.has(t.topic) || left <= 0)),
     );
     if (drafted.length === 0 || tasks[0]?.kind === "diagnostic") return tasks;
@@ -466,6 +467,32 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
     if (isFree || !deps.voice || candidates.length === 0 || (await speakingOff(db, learnerId, now))) return undefined;
     const id = await playableConversation(db, c, learnerId, candidates, true, now);
     return id ? new Set([id]) : undefined;
+  };
+
+  /**
+   * keeping is the learner's By Heart session in progress in a course's subject. One left for longer than an item's
+   * least gap between gradings ends with the answers it has, so that its grades are not dated long after they were given.
+   */
+  const keeping = async (tx: Db, learnerId: string, c: CourseEntry, now: number) => {
+    const row = await activeRecall(tx, learnerId, c.subject.def.id);
+    if (!row || now - row.updatedAt.getTime() < c.ctx.params.recallMinGapHours * 3_600_000) return row;
+    await leaveRecall(tx, learnerId, await course(row.courseId), row, now);
+    return undefined;
+  };
+
+  /** byHeartNow counts a learner's items, with the By Heart session in progress and the topics of the task in progress. */
+  const byHeartNow = async (
+    db: Db,
+    learnerId: string,
+    c: CourseEntry,
+    s: LearnerState,
+    recall: RecallState,
+    now: number,
+    task?: RunState,
+  ) => {
+    const row = await activeRecall(db, learnerId, c.subject.def.id);
+    const live = row && now - row.updatedAt.getTime() < c.ctx.params.recallMinGapHours * 3_600_000 ? row.id : undefined;
+    return byHeartMessage(c, s, recall, now, { ...(live && { sessionId: live }), busy: runTopics(task) });
   };
 
   /** leaveRecall ends a By Heart session left before its end: what it graded is kept, and nothing is asked again for it. */
@@ -581,10 +608,9 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
         waiting,
         await draftTopics(db, learnerId, c.id),
         left,
-        recall,
         await playable(db, c, learnerId, s, isFree, now),
       ).map((t) => taskMessage(c, t, s)),
-      ...(c.ctx.items && { byHeart: byHeartMessage(c, s, recall, now) }),
+      ...(c.ctx.items && { byHeart: await byHeartNow(db, learnerId, c, s, recall, now, run) }),
       ...(isFree && { free: { lessons: freeLessons, lessonsLeft: left } }),
       essays: essays.map((row) => ({
         sessionId: row.id,
@@ -826,6 +852,20 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
         const run = row.state as RunState;
         const r = run.result;
         if (!r) return [];
+        // A By Heart session is no task: the history lists the reviews it made in its place, each with its XP.
+        if (run.kind === "recall")
+          return (run.reviews ?? []).map((v) => ({
+            id: row.id,
+            task: taskMessage(c, { kind: "review", topic: v.topic, covers: [] }, s),
+            completedAt: BigInt(row.completedAt?.getTime() ?? row.updatedAt.getTime()),
+            passed: true,
+            correct: v.correct,
+            asked: v.total,
+            xp: v.xp,
+            fullXp: v.full,
+            blownOff: false,
+            byHeart: true,
+          }));
         return [
           {
             id: row.id,
@@ -854,9 +894,7 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
       const timeLimit = age.dailyMinutes;
       const row = await db.transaction(async (tx) => {
         const active = await activeSession(tx, learnerId, c.id);
-        // A By Heart session in progress gives way to a task: it ends with the answers it has.
-        if (active && (active.state as RunState).kind === "recall") await leaveRecall(tx, learnerId, c, active, now);
-        else if (active) return active;
+        if (active) return active;
         if (timeLimit !== null && (await studiedToday(tx, learnerId, now, req.timeZone)) >= timeLimit * 60_000)
           throw new ConnectError("today's study time is used up", Code.ResourceExhausted);
         const waiting = new Set(
@@ -864,8 +902,8 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
             r.status === "submitted" && r.topicId ? [r.topicId] : [],
           ),
         );
-        const { state: s, items: recall } = await state(tx, learnerId, c, true);
-        const task = offered(c, s, now, waiting, await draftTopics(tx, learnerId, c.id), left, recall).find((t) => sameTask(req.task, t));
+        const { state: s } = await state(tx, learnerId, c, true);
+        const task = offered(c, s, now, waiting, await draftTopics(tx, learnerId, c.id), left).find((t) => sameTask(req.task, t));
         if (!task) throw new ConnectError("that task is not offered now", Code.FailedPrecondition);
         const started = startRun(c, task, s, now, rng());
         // A lesson or review does not ask again what the learner's latest ones on the topic asked.
@@ -878,6 +916,13 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
               )
             : [];
         const run = recent.length > 0 ? await freshen(c, { ...started, avoid: recent }) : started;
+        // A By Heart session in progress beside it no longer asks the items of the task's topics, which the task asks.
+        const keeping = await activeRecall(tx, learnerId, c.subject.def.id);
+        const kept = keeping?.state as RunState | undefined;
+        if (keeping && kept?.kind === "recall") {
+          const left = dropRecallTopics(c, kept, runTopics(run));
+          if (left !== kept) await updateSession(tx, keeping.id, left, "active", keeping.updatedAt);
+        }
         return createSession(tx, {
           learnerId,
           subjectId: c.subject.def.id,
@@ -955,6 +1000,9 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
       await db.transaction(async (tx) => {
         const active = await activeSession(tx, learnerId, c.id);
         if (active) await updateSession(tx, active.id, active.state, "abandoned", new Date(now));
+        // A By Heart session in progress ends with the answers it has, before the topics are forgotten.
+        const keeping = await activeRecall(tx, learnerId, c.subject.def.id);
+        if (keeping) await leaveRecall(tx, learnerId, await course(keeping.courseId), keeping, now);
         await append(tx, learnerId, c, { type: "reset", at: now });
         await reopenPlacement(tx, learnerId, c.id);
       });
@@ -1107,7 +1155,8 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
       const { db, c, learnerId } = await current(ctx, req.courseId, req.learnerId);
       const now = deps.now();
       const { state: s, items: recall } = await state(db, learnerId, c);
-      const summary = byHeartMessage(c, s, recall, now);
+      const task = (await activeSession(db, learnerId, c.id))?.state as RunState | undefined;
+      const summary = c.ctx.items && (await byHeartNow(db, learnerId, c, s, recall, now, task));
       if (!summary || !c.ctx.items) throw new ConnectError("the subject has nothing kept by heart", Code.FailedPrecondition);
       const items = c.ctx.items.order.flatMap((i) => {
         const def = c.subject.items.get(i.id);
@@ -1132,17 +1181,41 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
       const { age } = await requireStudy(db, learnerId, now);
       const timeLimit = age.dailyMinutes;
       const row = await db.transaction(async (tx) => {
-        const active = await activeSession(tx, learnerId, c.id);
-        if (active && (active.state as RunState).kind === "recall") return active;
-        if (active) throw new ConnectError("finish the task in progress first", Code.FailedPrecondition);
+        const kept = await keeping(tx, learnerId, c, now);
+        if (kept) return kept;
         if (timeLimit !== null && (await studiedToday(tx, learnerId, now, req.timeZone)) >= timeLimit * 60_000)
           throw new ConnectError("today's study time is used up", Code.ResourceExhausted);
         const { state: s, items: recall } = await state(tx, learnerId, c, true);
-        const run = startRecall(c, s, recall, now);
+        // It runs beside the task in progress, without the items of the task's topics.
+        const task = (await activeSession(tx, learnerId, c.id))?.state as RunState | undefined;
+        const chosen = req.itemIds.length > 0 ? new Set(req.itemIds) : undefined;
+        const run = startRecall(c, s, recall, now, { busy: runTopics(task), ...(chosen && { chosen: (i) => chosen.has(i.id) }) });
         if (!run) throw new ConnectError("nothing is to be asked now", Code.FailedPrecondition);
         return createSession(tx, { learnerId, subjectId: c.subject.def.id, courseId: c.id, kind: "recall", state: run, at: new Date(now) });
       });
       return { session: await view(db, learnerId, row) };
+    },
+
+    async listByHeartSessions(req, ctx) {
+      const { db, c, learnerId } = await current(ctx, req.courseId, req.learnerId);
+      const rows = await recallSessions(db, learnerId, c.subject.def.id, historyLength);
+      const sessions = await Promise.all(
+        rows.map(async (row) => {
+          const run = row.state as RunState;
+          if (run.kind !== "recall") return [];
+          const at = await course(row.courseId).catch(() => undefined);
+          return [
+            {
+              id: row.id,
+              completedAt: BigInt(row.completedAt?.getTime() ?? row.updatedAt.getTime()),
+              right: run.results.filter((r) => r.grade > 1).length,
+              graded: run.results.length,
+              reviews: at ? recallReviews(at, run) : [],
+            },
+          ];
+        }),
+      );
+      return { sessions: sessions.flat() };
     },
 
     async saveDraft(req, ctx) {
