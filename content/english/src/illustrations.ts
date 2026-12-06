@@ -1238,6 +1238,20 @@ export const illustrations: readonly string[] = [
   "word-prize",
   "word-medal",
   "word-goal",
+  "word-practice",
+  "word-cheer",
+  "word-throw",
+  "word-hit",
+  "word-climb",
+  "word-push",
+  "word-pull",
+  "word-lift",
+  "word-roll",
+  "word-hold",
+  "word-shout",
+  "word-gym",
+  "word-jog",
+  "word-athlete",
 ];
 
 const known = new Set(illustrations);

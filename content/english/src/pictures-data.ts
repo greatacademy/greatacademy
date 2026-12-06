@@ -653,6 +653,13 @@ export const notDrawn: readonly string[] = [
   "champion",
   "point",
   "against",
+
+  "beat",
+  "final",
+  "slip",
+  "fight",
+  "energy",
+  "active",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
