@@ -320,10 +320,10 @@ function ThemeButtons() {
 
 /**
  * AccountMenu is who is signed in at the sidebar's foot, a row across it as on the web, which opens the web's account
- * menu above it: the name and email beside the theme's switch, then the course catalog, the learners followed, the
- * settings and signing out.
+ * menu above it: the name and email beside the theme's switch, then the course catalog, the learners followed unless
+ * the sidebar lists them, the settings and signing out.
  */
-function AccountMenu(props: { name: string }) {
+function AccountMenu(props: { name: string; guards: boolean }) {
   const shown = signal(false);
   const email = () => sessionUser()?.email ?? "";
   const go = (run: () => void) => () => {
@@ -390,7 +390,10 @@ function AccountMenu(props: { name: string }) {
         <ThemeButtons />
       </View>
       <MenuItem label={m().courses} onPress={go(() => openPage("courses"))} />
-      <MenuItem label={p().guardedTitle} onPress={go(() => openPage("learners"))} />
+      {/* With learners to follow, the sidebar has a way to them of its own. */}
+      <If when={!props.guards}>
+        <MenuItem label={p().guardedTitle} onPress={go(() => openPage("learners"))} />
+      </If>
       <MenuItem label={m().settingsTab} onPress={go(() => openTab("me"))} />
       <MenuItem label={m().signOut} onPress={go(() => void confirmSignOut())} />
     </Popover>
@@ -563,7 +566,7 @@ export function Sidebar() {
       </View>
       <View style={{ flex: 1, marginTop: -24 }} />
       <View style={{ borderColor: colors().line, borderTopWidth: 1, paddingTop: 12 }}>
-        <AccountMenu name={name()} />
+        <AccountMenu name={name()} guards={guards()} />
       </View>
     </View>
   );

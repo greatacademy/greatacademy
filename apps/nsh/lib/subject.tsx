@@ -7,6 +7,7 @@ import { Popover, Sheet } from "nsh/base";
 
 import caretDown from "../assets/caret-down.svg";
 import check from "../assets/check.svg";
+import books from "../assets/icons/books.svg";
 import caretUpDown from "../assets/icons/caret-up-down.svg";
 import { m, tx } from "./i18n.ts";
 import { nav } from "./nav.ts";
@@ -233,23 +234,28 @@ function SubjectChoices(props: { place: Place; onChosen: () => void }) {
               style={{ alignItems: "center", borderRadius: 10, flexDirection: "row", gap: 12, minHeight: 44, paddingHorizontal: 8 }}
             >
               <SubjectMark subject={subject()} size={24} />
-              <Text style={{ color: colors().ink, fontSize: 15 }}>{tx(subject().title)}</Text>
+              <Text style={{ color: colors().ink, fontSize: 15, fontWeight: "600" }}>{tx(subject().title)}</Text>
             </View>
           )}
         </Each>
       </If>
       <View style={{ backgroundColor: colors().line, height: 1, marginVertical: 4 }} />
-      <Text
+      {/* The catalog, under the subjects as one of them: a plain mark where theirs stand, and a name of their weight. */}
+      <View
         role="button"
+        accessibilityLabel={m().allCourses}
         onPress={() => {
           props.onChosen();
           nav.push({ name: "courses" });
         }}
         hoverStyle={{ backgroundColor: colors().line }}
-        style={{ borderRadius: 10, color: colors().accent, fontSize: 15, paddingHorizontal: 8, paddingVertical: 10 }}
+        style={{ alignItems: "center", borderRadius: 10, flexDirection: "row", gap: 12, minHeight: 44, paddingHorizontal: 8 }}
       >
-        {m().allCourses}
-      </Text>
+        <View style={{ alignItems: "center", height: 32, justifyContent: "center", width: 32 }}>
+          <Image src={books} style={{ height: 20, tintColor: colors().muted, width: 20 }} />
+        </View>
+        <Text style={{ color: colors().ink, fontSize: 15, fontWeight: "600" }}>{m().allCourses}</Text>
+      </View>
     </View>
   );
 }
