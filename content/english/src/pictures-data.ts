@@ -611,6 +611,15 @@ export const notDrawn: readonly string[] = [
   "myself",
   "yourself",
   "himself",
+
+  "herself",
+  "itself",
+  "ourselves",
+  "themselves",
+  "away",
+  "everywhere",
+  "nobody",
+  "among",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */

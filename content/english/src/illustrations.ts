@@ -1171,6 +1171,19 @@ export const illustrations: readonly string[] = [
   "word-shut",
   "word-tap",
   "word-yard",
+
+  "word-add",
+  "word-bake",
+  "word-boil",
+  "word-bottom",
+  "word-circle",
+  "word-fry",
+  "word-inside",
+  "word-mix",
+  "word-pour",
+  "word-recipe",
+  "word-round",
+  "word-shape",
 ];
 
 const known = new Set(illustrations);
