@@ -537,6 +537,21 @@ export const notDrawn: readonly string[] = [
   "breath",
   "appointment",
   "problem",
+  "emergency",
+  "check",
+  "serious",
+  "terrible",
+  "illness",
+  "disease",
+  "virus",
+  "sore",
+  "medical",
+  "normal",
+  "safety",
+  "fat",
+  "avoid",
+  "benefit",
+  "cause",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
