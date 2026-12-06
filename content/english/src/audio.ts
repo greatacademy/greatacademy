@@ -9,6 +9,7 @@ import { type ConversationDraft, type PassageDef, type ReadingUnitDef, type Soun
 import { type Accent, accents } from "./accents.ts";
 
 import { recordings } from "./recordings.ts";
+import { wordAtlasBritish } from "./word-atlas.ts";
 
 export { recordings };
 
@@ -141,9 +142,10 @@ export const WAV: Format = { azure: "riff-16khz-16bit-mono-pcm", ext: "wav" };
 
 /**
  * RecordingKind is what a recording reads: a passage, a word, a sentence, the sounds of a word, a conversation's
- * opening, or a dialogue or announcement a listening problem plays.
+ * opening, a dialogue or announcement a listening problem plays, or a recording taken from elsewhere, which tools/audio
+ * copies in instead of making.
  */
-export type RecordingKind = "passage" | "word" | "sentence" | "sounds" | "opening" | "dialogue";
+export type RecordingKind = "passage" | "word" | "sentence" | "sounds" | "opening" | "dialogue" | "imported";
 
 /** Wanted is a recording the content asks for: what it reads, the SSML and format it is made in, and, for a passage, its unit. */
 export interface Wanted {
@@ -194,6 +196,44 @@ export function heard(said: string | readonly Line[]): string {
   const kind: RecordingKind = typeof said !== "string" ? "dialogue" : /\s/u.test(said.trim()) ? "sentence" : "word";
   want({ kind, ssml, format: MP3 });
   return `audio/english/${recordingName(ssml)}`;
+}
+
+/** britishVoice says a word in British English on its card where Word Atlas has no recording of it. */
+export const britishVoice: Voice = accentVoices.gb.voice;
+
+/**
+ * importedSsml stands for a recording taken from elsewhere in place of the SSML it would be made from: it names the
+ * source, its vendor and voice, and the entry, so that its name changes with any of them.
+ */
+export const importedSsml = (source: string, vendor: string, voice: string, entry: string): string =>
+  `<import source="${source}" vendor="${vendor}" voice="${voice}" entry="${escapeXml(entry)}"/>`;
+
+/** britishSsml is how the British recording of a word is had: from Word Atlas where it has the word, else made. */
+function britishSsml(word: string): { kind: RecordingKind; ssml: string } {
+  const entry = wordAtlasBritish[word];
+  return entry !== undefined
+    ? { kind: "imported", ssml: importedSsml("Word Atlas", "ElevenLabs", "Alice", entry) }
+    : { kind: "word", ssml: speak(britishVoice, escapeXml(word.trim())) };
+}
+
+/** saidBritish asks for the British recording of a word on its card and gives its path once it is made. */
+export function saidBritish(word: string): string | undefined {
+  const name = want({ ...britishSsml(word), format: MP3 });
+  return name && `audio/english/${name}`;
+}
+
+/** RecordingSource is who made a recording and in which voice, so that the subject can be recorded again in one voice. */
+export interface RecordingSource {
+  readonly vendor: string;
+  readonly voice: string;
+}
+
+/** recordingSource is the vendor and voice of a recording the content asks for, read from its SSML. */
+export function recordingSource(w: Wanted): RecordingSource {
+  const imported = /^<import source="[^"]*" vendor="([^"]+)" voice="([^"]+)"/u.exec(w.ssml);
+  if (imported) return { vendor: imported[1]!, voice: imported[2]! };
+  const voices = [...new Set([...w.ssml.matchAll(/<voice name="([^"]+)">/gu)].map((m) => m[1]!))];
+  return { vendor: "Azure AI Speech", voice: voices.join(" + ") };
 }
 
 /**

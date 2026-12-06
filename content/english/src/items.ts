@@ -6,10 +6,12 @@
 
 import { type Face, type ItemDef, type ItemFaceDef, type Text, t } from "@ga/content";
 
+import { saidBritish } from "./audio.ts";
 import { illustrations, wordPicture } from "./illustrations.ts";
 import { banksOf, wordsOf } from "./levels/words.ts";
 import { batchSpecOf } from "./native/batch.ts";
 import { englishPacks } from "./packs.ts";
+import { phonetics } from "./phonetics.ts";
 import { producedByPrefix, producedPoints } from "./produced.ts";
 import { heardListsOf } from "./sounds.ts";
 
@@ -106,6 +108,8 @@ function taughtWords(): readonly WordItem[] {
  * englishItems are the items of English: one for each word taught. A word taught by several topics is one item: it
  * shows what its first topic shows, and has the faces of every topic that teaches it. Its recording is the one the
  * list of its topic plays, which is known once the subject's topics are built (sounds.ts), and its picture the one drawn.
+ * Its card gives an American and a British phonetic spelling (phonetics.ts), each with its recording: the American one
+ * its list plays, the British one taken from Word Atlas or made in a British voice (audio.ts).
  */
 export const englishItems = (): readonly ItemDef[] => {
   const drawn = new Set(illustrations);
@@ -124,6 +128,9 @@ export const englishItems = (): readonly ItemDef[] => {
     const details = w.sentences.map((s) => `- ${s}`).join("\n");
     const picture = wordPicture(w.head);
     const audio = heard.get(w.topic)?.get(w.head)?.audio;
+    // A word read two ways has no recording of it alone, nor then a British one.
+    const british = audio !== undefined ? saidBritish(w.head) : undefined;
+    const said = phonetics.get(w.head);
     items.set(id, {
       id,
       kind: "word",
@@ -135,6 +142,12 @@ export const englishItems = (): readonly ItemDef[] => {
         ...(audio !== undefined && { audio: [audio] }),
         say: w.head,
         sayLang: "en-US",
+        ...(said && {
+          accents: [
+            { name: t("American", "美式"), lang: "en-US", reading: said[0], ...(audio !== undefined && { audio: [audio] }) },
+            { name: t("British", "英式"), lang: "en-GB", reading: said[1], ...(british !== undefined && { audio: [british] }) },
+          ],
+        }),
       },
       faces: w.faces,
     });

@@ -1,6 +1,6 @@
 import { topicSource } from "@ga/content";
 import { describe, expect, it } from "vitest";
-import { passageSsml, recordingName, soundsSsml, soundVoice, textSsml, voice, wantedRecordings } from "./audio.ts";
+import { passageSsml, recordingName, recordingSource, soundsSsml, soundVoice, textSsml, voice, wantedRecordings } from "./audio.ts";
 import { english } from "./index.ts";
 import { recordings } from "./recordings.ts";
 
@@ -14,9 +14,20 @@ describe("recordings", () => {
   });
 
   it("each are asked for by the content as it is now, so none is stale", () => {
+    // The items kept by heart ask for the recordings their cards play as they are built.
+    english.items?.();
     const wanted = wantedRecordings();
     expect(english.topics.length).toBeGreaterThan(0);
     expect(recordings.filter((file) => !wanted.has(file))).toEqual([]);
+  });
+
+  it("each name their vendor and voice, so that the subject can be recorded again in one voice", () => {
+    english.items?.();
+    const sources = [...wantedRecordings().values()].map(recordingSource);
+    expect(sources.filter((s) => !s.vendor || !s.voice)).toEqual([]);
+    const voices = new Set(sources.map((s) => `${s.vendor}: ${s.voice}`));
+    expect(voices).toContain("ElevenLabs: Alice");
+    expect(voices).toContain("Azure AI Speech: en-GB-Ada:DragonHDLatestNeural");
   });
 
   it("read a line in the HD voice and the sounds of a word in the voice that follows IPA, skipping silent letters", () => {

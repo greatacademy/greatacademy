@@ -18,14 +18,15 @@ export interface Choice {
 }
 
 /**
- * plan lists the recordings to make, in the order the content asks for them, of those chosen that are not made yet;
- * at most limit of them. Choosing nothing chooses all.
+ * plan lists the recordings to make, in the order the content asks for them, of those chosen that are not made yet and
+ * not taken from elsewhere; at most limit of them. Choosing nothing chooses all.
  */
 export function plan(wanted: ReadonlyMap<string, Wanted>, choice: Choice, made: ReadonlySet<string>, limit = Infinity): Job[] {
   const all = !choice.kinds?.size && !choice.units?.size;
   const jobs: Job[] = [];
   for (const [file, w] of wanted) {
-    if (made.has(file)) continue;
+    // A recording taken from elsewhere is copied in by its own command and never made.
+    if (made.has(file) || w.kind === "imported") continue;
     const chosen = all || choice.kinds?.has(w.kind) || (w.unit !== undefined && choice.units?.has(w.unit));
     if (!chosen) continue;
     if (jobs.length >= limit) break;

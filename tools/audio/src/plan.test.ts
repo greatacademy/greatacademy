@@ -20,6 +20,12 @@ describe("plan", () => {
     expect(plan(wanted, {}, new Set())[3]!.format).toBe(WAV);
   });
 
+  it("never makes a recording taken from elsewhere", () => {
+    const imported = new Map<string, Wanted>([...wanted, ["e.mp3", { kind: "imported", ssml: "<import/>", format: MP3 }]]);
+    expect(files(plan(imported, {}, new Set()))).not.toContain("e.mp3");
+    expect(current(imported, new Set(["e.mp3"]))).toEqual(["e.mp3"]);
+  });
+
   it("keeps only the recordings the content asks for now", () => {
     expect(current(wanted, new Set(["c.mp3", "old.mp3"]))).toEqual(["c.mp3"]);
   });

@@ -205,4 +205,14 @@ describe("items", { timeout: 300_000 }, () => {
     for (const topic of topics) expect(itemProblems(subject, { item: item.id, face: "produce", topic, n: 0 })[0]!.topic).toBe(topic);
     expect(itemProblems(subject, { item: item.id, face: "produce", n: 0 })[0]!.topic).toBe(topics[0]);
   });
+
+  it("gives every word an American and a British reading, each with a recording where the word has one", () => {
+    const words = items.filter((i) => i.kind === "word");
+    const unread = words.filter(
+      (i) => i.card.accents?.map((a) => a.lang).join() !== "en-US,en-GB" || i.card.accents.some((a) => !/^\/.+\/$/u.test(a.reading)),
+    );
+    expect(unread.map((i) => i.card.text)).toEqual([]);
+    const unheard = words.filter((i) => i.card.audio?.length && i.card.accents?.some((a) => !a.audio?.length));
+    expect(unheard.map((i) => i.card.text)).toEqual([]);
+  });
 });

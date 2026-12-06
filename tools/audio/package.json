@@ -7,6 +7,7 @@
   "scripts": {
     "make": "mise exec -- node src/main.ts",
     "upload": "mise exec -- node src/upload.ts",
+    "word-atlas": "mise exec -- node src/word-atlas.ts",
     "typecheck": "tsc -p tsconfig.json",
     "test": "vitest run",
     "lint": "biome check ."
