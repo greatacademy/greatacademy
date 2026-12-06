@@ -14,7 +14,7 @@ This document turns the design in [By Heart](by-heart.md) into milestones: what 
 | 4 Web | The By Heart page, the session, the card on Learn | Gate BG3 |
 | 5 More items | Chinese words and idioms, the words of the levels, English words | Each meets stage 1's checks |
 | 6 Apps | The same page and session in the Native Shell app | Its tests, and a run on the phones |
-| 7 Resources | Recordings, pictures, phonetic spellings, reciting aloud | Each as it is made |
+| 7 Resources | Recordings, phonetic spellings, British recordings, the missing recited texts | Each as it is made |
 | 8 Fitting | The memory's parameters fitted to real answers | Roadmap P10 |
 
 ```text
@@ -83,10 +83,10 @@ B1 items ─► BG1 ─► B2 memory ─► BG2 ─► B3 storage, API ─► B4
 | B5.1 | `content/chinese`: items for the native words and idioms and the words of the levels | L | Stage 1's checks; the levels' items use their recordings and pictures |
 | B5.2 | `content/english`: items for the words of the levels and the native courses | L | Stage 1's checks |
 | B6.1 | `apps/nsh`: the page, the session and the card, as on the web | M | Its tests pass; a session runs on the iPhone and the Android phone |
-| B7.1 | Recordings and pictures for the native Chinese words from the third grade on | L | Every such item has a recording; pictures follow [Chinese Illustrations](chinese-illustrations.md) |
-| B7.2 | Phonetic spellings for English words | M | Every English word item shows one |
-| B7.3 | Reciting aloud as a spoken `produce` | M | Under the rules for spoken answers; never asked of a learner without a speech route |
-| B7.4 | The recited texts the standard asks for and the courses lack | L | [Chinese Curriculum §18](chinese-curriculum.md) lists none missing |
+| B7.1 | `content/chinese`: recordings for the native words and idioms and for characters. 44 recordings already made for listening problems are given to the items that lack them; `tools/audio` makes the other 347 words and idioms, all from the third grade on (about 11 minutes), and the word each character item reads, 1,356 not yet made (about 42 minutes), in the subject's Azure voice | S | A test finds a recording on every Chinese word and character item |
+| B7.2 | `libs/content` and `content/english`: an item card shows a reading and a recording per accent, American and British. The spellings of the 5,402 words that [Word Atlas](https://github.com/designfuchen/word-atlas) shares are taken from it (CC BY 4.0, credited in `content/english/SOURCES.md`); the other 4,781 (phrases, inflected forms, American spellings, the words it leaves out) are made by one model in the same form and checked by a second; each of the 80 words read two ways has a spelling per meaning. A data file records where each spelling came from | M | A test finds both spellings on every English word item; the second model accepts each made spelling; [Content](content.md) describes the card |
+| B7.3 | After B7.2, British recordings of English words: the 5,402 recordings of Word Atlas (ElevenLabs, voice Alice) for its words, and an Azure en-GB voice for the other 4,781 (one to two hours). A list records each recording's vendor and voice, so that the subject can be recorded again in one voice later. The web and the app play either accent | M | Every English word item that has an American recording has a British one; the list names the source of each |
+| B7.4 | `content/chinese`: the 43 recited texts the standard asks for and the courses lack, all in primary school: 23 for grades 1 and 2, 11 for grades 3 and 4, 9 for grades 5 and 6. Each is a text the unified textbook of its grade asks to recite and in the public domain, chosen once the textbook's own list is checked; each is a topic like the others, with its item and its recording (8 to 13 minutes in all) | L | [Chinese Curriculum §18](chinese-curriculum.md) lists none missing; the new ids are in `published-ids.txt` |
 | B8.1 | The memory's parameters fitted to real `recall` events, by log loss on splits in time order ([FSRS §4](fsrs.md#4-what-to-take-from-it)) | M | Fitted parameters predict held-out answers better than the defaults, and replace them by replay |
 
 ## 7. Risks
@@ -104,9 +104,9 @@ B1 items ─► BG1 ─► B2 memory ─► BG2 ─► B3 storage, API ─► B4
 | 2 Memory | Done; gate BG2 met in the form given above |
 | 3 Storage and API | Done: the item state is stored beside the learner's (migration 0028), and the service's tests pass |
 | 4 Web | Built and checked in a browser against a local server, with characters and a text; gate BG3, two weeks of a learner's use on the live site, is still to come |
-| 5 More items | Done: the Chinese words and idioms, the words of the levels, and 7,847 English words |
+| 5 More items | Done: the Chinese words and idioms, the words of the levels, and 10,183 English words |
 | 6 Apps | Done: the app's tests pass, and the page and a session were run on the Android phone and on the iPhone against a local server |
-| 7 Resources | Not begun: recordings and pictures for the native Chinese words, phonetic spellings for English, reciting aloud, the recited texts the courses lack |
+| 7 Resources | Not begun. Pictures for the native Chinese words are decided once the pictures now being drawn are done |
 | 8 Fitting | Waits for real `recall` events |
 
 Two things differ from the plan as first written. A word that two courses teach is one item with a face from each ([By Heart §2](by-heart.md#2-items)), where the plan had one face of a kind. And the app opens By Heart from a card on Learn rather than from a tab of its own, since its tab bar holds four.

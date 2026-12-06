@@ -31,7 +31,7 @@ An **item** is one thing known by heart: a character, a word or idiom, or a text
 | :--- | :--- | :--- | :--- | :--- |
 | `recognize` | To know it on meeting it | Its reading, from its form | Its meaning, or the word for a picture or a recording | Which line has a meaning; which is written right |
 | `recall` | To bring it back from a cue | Its form among near ones, from its reading and a word | The word for a meaning, typed or spelled | The next line, the line before, the rest of a half line |
-| `produce` | To give it whole | Written by hand from memory | Written by hand or spelled with nothing shown | Every line in order, typed; later aloud |
+| `produce` | To give it whole | Written by hand from memory | Written by hand or spelled with nothing shown | Every line in order, typed |
 
 A face is a knowledge point's generator held to one item, so its problems, checkers, wrong answers and feedback are the ones the lessons use, and nothing is written twice. Each face belongs to the topic that teaches it: a character's `recognize` to its recognition batch, its `produce` to its writing batch, often a different grade. A word that two courses teach, as a native batch and a level of the language as a foreign one, is one item with a face from each, and a learner is asked from the topic they have learned. A generator that walks through its bank by seed asks an item at the seeds its place in the bank gives, which is how a face holds it to the item.
 
@@ -120,10 +120,12 @@ On the web, Learn shows a card for By Heart, after the tasks and marked optional
 
 **What is still to be made**, none of it needed to begin:
 
-- recordings for the words of the native Chinese grades from the third on, and pictures for them;
-- phonetic spellings for English words;
-- reciting aloud, as a spoken `produce`, under the rules for spoken answers;
-- the recited texts the standard asks for and the courses do not yet hold ([Chinese Curriculum §18](chinese-curriculum.md)).
+- recordings for the words and idioms of the native Chinese grades from the third on, and for the word each character item reads;
+- American and British phonetic spellings for English words, and British recordings of them;
+- the recited texts the standard asks for and the courses do not yet hold ([Chinese Curriculum §18](chinese-curriculum.md));
+- pictures for the native Chinese words, decided once the pictures now being drawn are done.
+
+A recording may come from another vendor or voice than its neighbors; each records where it came from, so that a subject can be recorded again in one voice later. Texts are recited by typing: typing every line in order already shows that a text is held, so By Heart never asks one aloud.
 
 ## 9. Checks
 
