@@ -692,6 +692,20 @@ export const notDrawn: readonly string[] = [
   "director",
   "role",
   "hero",
+
+  "novel",
+  "poem",
+  "quickly",
+  "slowly",
+  "carefully",
+  "quietly",
+  "loudly",
+  "easily",
+  "badly",
+  "loud",
+  "almost",
+  "quite",
+  "fur",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
