@@ -1184,6 +1184,27 @@ export const illustrations: readonly string[] = [
   "word-recipe",
   "word-round",
   "word-shape",
+
+  "word-heat",
+  "word-slice",
+  "word-oven",
+  "word-flour",
+  "word-butter",
+  "word-pepper",
+  "word-onion",
+  "word-garlic",
+  "word-carrot",
+  "word-bean",
+  "word-sauce",
+  "word-honey",
+  "word-lemon",
+  "word-beef",
+  "word-pork",
+  "word-mutton",
+  "word-cabbage",
+  "word-cucumber",
+  "word-pear",
+  "word-strawberry",
 ];
 
 const known = new Set(illustrations);
