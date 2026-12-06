@@ -762,6 +762,26 @@ export const notDrawn: readonly string[] = [
   "foreign",
   "nation",
   "population",
+
+  "east",
+  "north",
+  "south",
+  "west",
+  "africa",
+  "african",
+  "asia",
+  "asian",
+  "europe",
+  "european",
+  "america",
+  "american",
+  "pacific",
+  "australia",
+  "australian",
+  "canada",
+  "canadian",
+  "india",
+  "indian",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */

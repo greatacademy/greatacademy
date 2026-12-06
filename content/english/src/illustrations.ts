@@ -1297,6 +1297,7 @@ export const illustrations: readonly string[] = [
   "word-ocean",
   "word-line",
   "word-treasure",
+  "word-block",
 ];
 
 const known = new Set(illustrations);
