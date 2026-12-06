@@ -219,7 +219,7 @@ const words = {
     where: "Where: ",
     readAloud: "Read aloud (ReadAloud)",
     readAloudNote:
-      "Under a prompt, an explanation or a passage without a recording. It plays the recordings, or reads with the device's voice.",
+      "Under an explanation or a passage without a recording, and as a small button beside a prompt to read the question. It plays the recordings, or reads with the device's voice.",
     recorded: "With a recording",
     deviceEn: "Device voice, English",
     deviceZh: "Device voice, Chinese",
@@ -234,7 +234,7 @@ const words = {
     hearOff: "The device has no voice",
     whereHear: "Listening problems in English: following a speaker",
     sounds: "Rows of recordings (Sounds)",
-    soundsNote: "After an answer, the word and its sentence; in a listening problem, what to listen to. Only one plays at a time.",
+    soundsNote: "After an answer, the word and its sentence; in a listening problem, what to listen to, as the step's main button. Only one plays at a time.",
     wordSentence: "English: a word and its sentence",
     phonics: "English phonics: the word and its sounds one at a time",
     many: "English: several words",
@@ -312,7 +312,7 @@ const words = {
     language: "English",
     where: "出现在：",
     readAloud: "朗读按钮（ReadAloud）",
-    readAloudNote: "在题目、讲解或没有录音的文章下方。有录音就播放录音，否则用设备语音朗读。",
+    readAloudNote: "在讲解或没有录音的文章下方；在题目旁是读题的小按钮。有录音就播放录音，否则用设备语音朗读。",
     recorded: "有录音",
     deviceEn: "设备语音，英文",
     deviceZh: "设备语音，中文",
@@ -327,7 +327,7 @@ const words = {
     hearOff: "设备没有语音",
     whereHear: "英语听力题：听懂讲话者的观点",
     sounds: "录音按钮行（Sounds）",
-    soundsNote: "答题后，播放词和例句；听力题里，是要听的录音。同一时间只播放一个。",
+    soundsNote: "答题后，播放词和例句；听力题里，是要听的录音，作为这一步的主按钮。同一时间只播放一个。",
     wordSentence: "英语：词和例句",
     phonics: "英语拼读：整词和逐个发音",
     many: "英语：多个词",
@@ -530,13 +530,13 @@ function AudioShowcase() {
           />
         </Sample>
         <Sample label={w.listenOne}>
-          <Sounds sounds={listenTo([en("466f3a89ca068c36")], m.listen)} />
+          <Sounds sounds={listenTo([en("466f3a89ca068c36")], m.listenRecording)} primary />
         </Sample>
         <Sample label={w.listenTwo}>
-          <Sounds sounds={listenTo([en("f7df6b7b17eeb875"), en("ca2f7af4c997ccc4")], m.listen)} />
+          <Sounds sounds={listenTo([en("f7df6b7b17eeb875"), en("ca2f7af4c997ccc4")], m.listenRecording)} primary />
         </Sample>
         <Sample label={w.zhListen}>
-          <Sounds sounds={listenTo([zh("cc5a1054d7b13b44")], m.listen)} />
+          <Sounds sounds={listenTo([zh("cc5a1054d7b13b44")], m.listenRecording)} primary />
         </Sample>
         <Sample label={w.rowFailing}>
           <Sounds

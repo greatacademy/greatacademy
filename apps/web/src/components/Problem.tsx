@@ -36,9 +36,12 @@ export function ProblemPrompt({ problem, answering, apart }: { problem?: Problem
         <DifficultyBadge difficulty={problem?.difficulty ?? ""} />
       </div>
       <Illustration path={problem?.picture ?? ""} className="w-full" />
-      <Markdown source={tx(apart && problem?.ask ? problem.ask : problem?.prompt)} className="text-lg" />
-      <ReadAloud text={apart && problem?.ask ? problem.ask : problem?.prompt} />
-      <Sounds sounds={listenTo(problem?.listen ?? [], m.listen)} />
+      {/* Reading the question is a small button beside it, so that it is not taken for the recording to hear. */}
+      <div className="flex items-start gap-2">
+        <Markdown source={tx(apart && problem?.ask ? problem.ask : problem?.prompt)} className="min-w-0 flex-1 text-lg" />
+        <ReadAloud text={apart && problem?.ask ? problem.ask : problem?.prompt} label={m.readQuestion} compact className="shrink-0" />
+      </div>
+      <Sounds sounds={listenTo(problem?.listen ?? [], m.listenRecording)} primary />
       <Hear text={problem?.hear} />
       <FigureView figure={figure} />
       {items.length > 0 && (

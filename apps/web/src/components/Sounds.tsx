@@ -14,17 +14,20 @@ const deviceVoice = (): SpeechSynthesis | undefined =>
  * ReadAloud offers a text read aloud, as a button that reads its paragraphs in turn; pressed while reading, it stops.
  * It plays the text's recordings in the locale shown, or, where the text is to be read by the device and has none,
  * says its paragraphs with the browser's own voice in the text's language. Compact, it shows only its icon, as beside an
- * option of a choice; label names the button in place of "Read it to me".
+ * option of a choice or a problem's prompt; label names the button in place of "Read it to me". Primary, it is the
+ * recording a problem asks about, drawn as the step's main button so that it stands apart from what only reads the text.
  */
 export function ReadAloud({
   text,
   className = "",
   compact = false,
+  primary = false,
   label,
 }: {
   text?: Localized;
   className?: string;
   compact?: boolean;
+  primary?: boolean;
   label?: string;
 }) {
   const { ax, sx, tx, m } = useI18n();
@@ -106,11 +109,16 @@ export function ReadAloud({
         type="button"
         onClick={toggle}
         aria-pressed={playing}
-        className={`inline-flex items-center gap-1.5 rounded-full border ${compact ? "p-2" : "px-3 py-1"} text-sm transition-colors ${
-          playing ? "border-accent bg-accent-soft text-accent" : "border-line hover:border-accent/50"
-        }`}
+        title={compact ? (label ?? m.readToMe) : undefined}
+        className={
+          primary
+            ? soundClass(true, playing)
+            : `inline-flex items-center gap-1.5 rounded-full border ${compact ? "p-2" : "px-3 py-1"} text-sm transition-colors ${
+                playing ? "border-accent bg-accent-soft text-accent" : "border-line hover:border-accent/50"
+              }`
+        }
       >
-        <SpeakerHigh size={16} weight={playing ? "fill" : "regular"} aria-hidden />
+        <SpeakerHigh size={primary ? 22 : 16} weight={playing || primary ? "fill" : "regular"} aria-hidden />
         {compact ? <span className="sr-only">{label ?? m.readToMe}</span> : <span>{label ?? m.readToMe}</span>}
       </button>
       {failed && <p className="mt-1 text-sm text-bad">{m.listenFailed}</p>}
@@ -128,7 +136,7 @@ export function Hear({ text }: { text?: Localized }) {
   // The voice is looked for once mounted, so that the page drawn on the server matches the first one drawn here.
   useEffect(() => setVoiced(deviceVoice() !== undefined), []);
   if (!text || !sx(text)) return null;
-  if (voiced) return <ReadAloud text={text} label={m.hearIt} />;
+  if (voiced) return <ReadAloud text={text} label={m.listenRecording} primary />;
   return <NoVoice text={tx(text)} />;
 }
 
@@ -144,10 +152,33 @@ export function NoVoice({ text }: { text: string }) {
 }
 
 /**
- * Sounds shows the recordings of a solution as buttons, each with what it says: a word, a sentence or the sounds of a
- * word. A recording loads only when it is first played, and playing one stops any other of the row.
+ * soundClass styles a button that plays a sound: primary for what a problem asks the learner to hear, large and filled;
+ * else a small outlined one, as a recording of a solution.
  */
-export function Sounds({ sounds, className = "" }: { sounds: readonly Pick<Sound, "text" | "audio">[]; className?: string }) {
+function soundClass(primary: boolean, playing: boolean): string {
+  if (primary)
+    return `inline-flex items-center gap-2 rounded-full bg-accent-fill px-5 py-2.5 text-base font-semibold text-on-accent-fill shadow-sm transition hover:brightness-110 ${
+      playing ? "ring-4 ring-accent/30" : ""
+    }`;
+  return `inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-sm transition-colors ${
+    playing ? "border-accent bg-accent-soft text-accent" : "border-line hover:border-accent/50"
+  }`;
+}
+
+/**
+ * Sounds shows recordings as buttons, each with what it says: a word, a sentence or the sounds of a word in a solution,
+ * or, primary, the recordings a problem asks the learner to hear. A recording loads only when it is first played, and
+ * playing one stops any other of the row.
+ */
+export function Sounds({
+  sounds,
+  className = "",
+  primary = false,
+}: {
+  sounds: readonly Pick<Sound, "text" | "audio">[];
+  className?: string;
+  primary?: boolean;
+}) {
   const { m } = useI18n();
   const player = useRef<HTMLAudioElement | null>(null);
   const [playing, setPlaying] = useState<number | undefined>();
@@ -179,12 +210,11 @@ export function Sounds({ sounds, className = "" }: { sounds: readonly Pick<Sound
             key={key}
             type="button"
             onClick={() => play(i, sound)}
-            aria-label={sound.text.startsWith(m.listen) ? sound.text : `${m.listen}: ${sound.text}`}
-            className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-sm transition-colors ${
-              playing === i ? "border-accent bg-accent-soft text-accent" : "border-line hover:border-accent/50"
-            }`}
+            aria-label={primary || sound.text.startsWith(m.listen) ? sound.text : `${m.listen}: ${sound.text}`}
+            aria-pressed={playing === i}
+            className={soundClass(primary, playing === i)}
           >
-            <SpeakerHigh size={16} weight={playing === i ? "fill" : "regular"} aria-hidden />
+            <SpeakerHigh size={primary ? 22 : 16} weight={playing === i || primary ? "fill" : "regular"} aria-hidden />
             <span>{sound.text}</span>
           </button>
         ))}
