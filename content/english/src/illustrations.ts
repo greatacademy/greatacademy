@@ -1160,6 +1160,17 @@ export const illustrations: readonly string[] = [
   "word-xylophone",
   "word-young",
   "word-zoo",
+
+  "word-alarm",
+  "word-housework",
+  "word-key",
+  "word-knock",
+  "word-mess",
+  "word-mirror",
+  "word-rubbish",
+  "word-shut",
+  "word-tap",
+  "word-yard",
 ];
 
 const known = new Set(illustrations);

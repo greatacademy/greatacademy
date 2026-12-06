@@ -600,6 +600,17 @@ export const notDrawn: readonly string[] = [
   "noisy",
   "dangerous",
   "pretty",
+
+  "ugly",
+  "danger",
+  "mine",
+  "yours",
+  "hers",
+  "ours",
+  "theirs",
+  "myself",
+  "yourself",
+  "himself",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
