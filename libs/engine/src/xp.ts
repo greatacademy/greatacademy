@@ -1,8 +1,7 @@
 import type { EngineContext, EngineEvent, TaskEvent } from "./events.ts";
 import type { Params } from "./params.ts";
-import { recallFullXp } from "./recall.ts";
 import { creditedCorrect, reviewPassed } from "./review.ts";
-import { type LearnerState, studyXp } from "./state.ts";
+import type { LearnerState } from "./state.ts";
 
 /** reviewXp is the full XP of a review of a topic: a third of its lesson, at least 3. */
 export function reviewXp(topicXp: number): number {
@@ -24,7 +23,8 @@ export function fullXp(ctx: EngineContext, e: TaskEvent): number {
     case "reading":
       return ctx.graph.graph.passages.get(e.passage)?.xp ?? 0;
     case "recall":
-      return recallFullXp(ctx.params, e.results);
+      // XP belongs to learning: By Heart earns only by the reviews it makes, events of their own.
+      return 0;
     case "conversation":
       return e.minutes;
   }
@@ -59,8 +59,7 @@ function earnedXp(ctx: EngineContext, state: LearnerState, e: TaskEvent): number
     case "reading":
       return readingPassed(e) ? full : Math.round(full * p.readingFailedXpShare);
     case "recall":
-      // By Heart earns while its XP is below its share of the subject's, so that keeping never crowds out learning.
-      return (state.recallXp ?? 0) < p.recallXpShare * studyXp(state) ? full : 0;
+      return 0;
     case "conversation":
       // As a lesson: full once every criterion is met, a little when at least half are, else nothing.
       if (conversationDone(e)) return full;
@@ -100,12 +99,13 @@ export function eventXp(ctx: EngineContext, state: LearnerState, e: EngineEvent)
 /** nextBlowOffs is the count of recent blown-off tasks after an event: one more after a blown-off task, a little less after a passed one. */
 export function nextBlowOffs(p: Params, state: LearnerState, e: EngineEvent): number {
   if (e.type === "reset") return 0;
-  if (e.type === "placed" || e.type === "retake" || e.type === "skip") return state.blowOffs;
+  // A By Heart session earns nothing, and so neither counts as a task blown off nor makes up for one.
+  if (e.type === "placed" || e.type === "retake" || e.type === "skip" || e.type === "recall") return state.blowOffs;
   if (e.blownOff) return state.blowOffs + 1;
   return taskPassed(e) ? Math.max(0, state.blowOffs - p.blowOffDecay) : state.blowOffs;
 }
 
-function taskPassed(e: Exclude<TaskEvent, { type: "placed" }>): boolean {
+function taskPassed(e: Exclude<TaskEvent, { type: "placed" } | { type: "recall" }>): boolean {
   switch (e.type) {
     case "lesson":
       return e.passed;
@@ -115,8 +115,6 @@ function taskPassed(e: Exclude<TaskEvent, { type: "placed" }>): boolean {
       return e.results.filter((r) => r.correct).length * 2 >= e.results.length;
     case "reading":
       return readingPassed(e);
-    case "recall":
-      return e.results.filter((r) => r.grade > 1).length * 2 >= e.results.length;
     case "conversation":
       return conversationDone(e);
   }

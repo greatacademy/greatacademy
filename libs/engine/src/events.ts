@@ -2,7 +2,7 @@ import { applyRepetition, credited } from "./fire.ts";
 import { type EngineGraph, remedialSet } from "./graph.ts";
 import { lessonSpeed } from "./lesson.ts";
 import type { Params } from "./params.ts";
-import { applyRecall, type EngineItems, type RecallResult, type RecallState, recallShares } from "./recall.ts";
+import { applyRecall, type EngineItems, type RecallResult, type RecallState } from "./recall.ts";
 import { creditedCorrect, reviewPassed, reviewResult } from "./review.ts";
 import { clampSpeed, heldSince, type LearnerState, newTopicState, type TopicState } from "./state.ts";
 import { conversationDone, eventXp, nextBlowOffs, readingPassed } from "./xp.ts";
@@ -51,6 +51,8 @@ export type TaskEvent =
       readonly referenced?: number;
       /** blownOff marks a task rushed through rather than attempted; see isBlownOff. */
       readonly blownOff?: boolean;
+      /** byHeart marks a review a By Heart session made of a topic due for review, at its end (byHeartReviews). */
+      readonly byHeart?: boolean;
     }
   /** reading ends a passage: how many of its comprehension questions were answered correctly. */
   | {
@@ -278,19 +280,10 @@ function applyTask(ctx: EngineContext, state: LearnerState, e: TaskEvent): Learn
       const done = conversationDone(e) && !state.talked?.includes(e.conversation);
       return { ...state, xp, conversationXp, ...(done && { talked: [...(state.talked ?? []), e.conversation] }) };
     }
-    case "recall": {
-      const recallXp = (state.recallXp ?? 0) + Math.max(0, xp - state.xp);
-      const topics: Record<string, TopicState> = { ...state.topics };
-      // Items answered right are light practice of the topics that teach them, in the share of each topic's items; a
-      // miss is one item's lapse, which its own memory answers for.
-      if (ctx.items && !e.blownOff) {
-        for (const [topic, share] of recallShares(ctx.items, e.results)) {
-          const s = topics[topic];
-          if (s?.learned && s.speed >= 1) topics[topic] = credited(p, s, p.recallCredit * share, e.at);
-        }
-      }
-      return { ...state, topics, xp, recallXp };
-    }
+    case "recall":
+      // A By Heart session keeps its items, a state of their own (applyRecallEvent); it changes no topic and earns
+      // nothing. The reviews it makes follow it as review events of their own (byHeartReviews).
+      return state;
     case "quiz": {
       let next = state;
       for (const r of e.results) next = applyRepetition(p, g, next, r.topic, r.correct ? p.quizCredit : 0, e.at);

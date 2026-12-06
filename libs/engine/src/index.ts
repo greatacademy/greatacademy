@@ -1,3 +1,4 @@
+export * from "./byheart.ts";
 export * from "./courses.ts";
 export * from "./diagnostic.ts";
 export * from "./difficulty.ts";

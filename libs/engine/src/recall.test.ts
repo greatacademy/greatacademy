@@ -1,7 +1,8 @@
 import { describe, expect, it } from "vitest";
 
+import { byHeartPlan, byHeartReviews } from "./byheart.ts";
 import { applyEvent, applyRecallEvent, type EngineEvent, replay, replayRecall } from "./events.ts";
-import { ctx as base } from "./fixture.test-util.ts";
+import { ctx as base, planner } from "./fixture.test-util.ts";
 import { DAY, defaultParams as p } from "./params.ts";
 import {
   applyRecall,
@@ -16,13 +17,11 @@ import {
   graded,
   initialRecall,
   isRecallDue,
-  metToday,
   openFaces,
   otherFace,
   recallChance,
   recallGrade,
   recallPlan,
-  recallShares,
   recallSummary,
 } from "./recall.ts";
 import { initialState, type LearnerState, newTopicState } from "./state.ts";
@@ -162,8 +161,6 @@ describe("the face asked", () => {
     expect(faceTopic(learned(["s"]), twice, "recall")).toBe("s");
     expect(faceTopic(learned(["b", "s"]), twice, "recall")).toBe("b");
     expect(faceTopic(learned([]), twice, "recall")).toBeUndefined();
-    const results = [{ item: "y1", face: "recall" as const, grade: 3 as const, topic: "s" }];
-    expect([...recallShares(items, results)]).toEqual([["s", 1]]);
   });
   it("gives a missed item another open face, the nearest", () => {
     expect(otherFace("recall", ["recognize", "recall", "produce"])).toBe("recognize");
@@ -194,19 +191,34 @@ describe("a session", () => {
     expect(recallPlan(few, state, recall, now).map((a) => a.item)).toEqual(["x2", "x1", "x3"]);
     expect(recallSummary(rc, state, recall, now)).toMatchObject({ due: 2, fresh: 3, kept: 3, held: 0 });
   });
-  it("meets no more items for the first time in a day than recallNewPerDay", () => {
+  it("has no cap over a day, and grades no item twice within the gap", () => {
     const state = learned(["a", "b"]);
-    const capped = { ...rc, params: { ...p, recallNewPerDay: 3 } };
     const met = applyRecall(p, initialRecall, T0, [
-      { item: "x1", face: "recognize", grade: 3 },
+      { item: "x1", face: "recognize", grade: 1 },
       { item: "x2", face: "recognize", grade: 3 },
     ]);
-    expect(metToday(met, T0 + DAY / 2)).toBe(2);
-    expect(recallPlan(capped, state, met, T0 + DAY / 2).map((a) => a.item)).toEqual(["x3"]);
-    expect(metToday(met, T0 + DAY)).toBe(0);
-    expect(recallPlan(capped, state, met, T0 + DAY).map((a) => a.item)).toEqual(["x3", "x4", "y1"]);
-    const full = { ...rc, params: { ...p, recallNewPerDay: 2 } };
-    expect(recallPlan(full, state, met, T0 + DAY / 2)).toEqual([]);
+    // x1 was forgotten and is due by its memory, but it was graded within recallMinGapHours.
+    expect(recallPlan(rc, state, met, T0 + DAY / 4).map((a) => a.item)).toEqual(["x3", "x4", "y1", "y2"]);
+    expect(recallPlan(rc, state, met, T0 + DAY).map((a) => a.item)).toEqual(["x1", "x3", "x4", "y1", "y2"]);
+  });
+  it("leaves out the items of the task's topics", () => {
+    const state = learned(["a", "b"]);
+    expect(recallPlan(rc, state, initialRecall, T0, { busy: new Set(["a"]) }).map((a) => a.item)).toEqual(["y1", "y2"]);
+    // An item taught by a busy topic is left out even when asked from another topic's face.
+    expect(recallPlan(rc, learned(["a", "c"]), initialRecall, T0, { busy: new Set(["c"]) })).toEqual([]);
+  });
+  it("holds a chosen set, due or not, the due first, then the new, then the likeliest forgotten", () => {
+    const state = learned(["a", "b"]);
+    const recall = applyRecall(p, initialRecall, T0, [
+      { item: "x1", face: "recognize", grade: 4 },
+      { item: "x2", face: "recognize", grade: 1 },
+      { item: "y1", face: "recall", grade: 3 },
+    ]);
+    const now = T0 + DAY;
+    const characters = (i: EngineItem) => i.kind === "character";
+    expect(recallPlan(rc, state, recall, now, { chosen: characters }).map((a) => a.item)).toEqual(["x2", "x3", "x4", "x1"]);
+    const asked = (i: EngineItem) => !!recall.items[i.id];
+    expect(recallPlan(rc, state, recall, now, { chosen: asked }).map((a) => a.item)).toEqual(["x2", "y1", "x1"]);
   });
   it("never asks an item whose topics are not learned, and asks what lessons taught before what was placed", () => {
     const placed = learned(["a"], T0, true);
@@ -245,25 +257,10 @@ describe("the recall event", () => {
       { item: "y2", face: "recall", grade: 3 },
     ],
   };
-  it("gives each topic implicit credit by the share of its items answered right, and no penalty for a miss", () => {
-    expect([...recallShares(items, event.results)]).toEqual([
-      ["a", 0.5],
-      ["b", 1],
-    ]);
-    const after = applyEvent(ctx, start, event);
-    // Both topics were due a day after their lesson: every item of a topic right is a repetition of it, half of them half of one.
-    expect(after.topics.b!.repNum).toBeCloseTo(1);
-    expect(after.topics.a!.repNum).toBeCloseTo(0.5);
-    const slow = { ...start, topics: { ...start.topics, b: { ...start.topics.b!, speed: 0.9 } } };
-    expect(applyEvent(ctx, slow, event).topics.b!.repNum).toBe(0);
-    expect(applyEvent(ctx, start, { ...event, blownOff: true }).topics.b!.repNum).toBe(0);
-  });
-  it("earns an XP for every four items right, while By Heart is below its share of the XP", () => {
-    const after = applyEvent(ctx, start, event);
-    expect([after.xp, after.recallXp]).toEqual([101, 1]);
-    const full = { ...start, recallXp: 20 };
-    expect(applyEvent(ctx, full, event).xp).toBe(100);
-    expect(applyEvent(ctx, { ...start, xp: 0 }, event).xp).toBe(0);
+  it("changes no topic and earns nothing, blown off or not", () => {
+    expect(applyEvent(ctx, start, event)).toEqual(start);
+    const blowing = { ...start, blowOffs: 2 };
+    expect(applyEvent(ctx, blowing, { ...event, blownOff: true })).toEqual(blowing);
   });
   it("folds into the item state, and replays to the same states", () => {
     const events: EngineEvent[] = [event, { type: "reset", at: T0 + 2 * DAY }, { ...event, at: T0 + 5 * DAY }];
@@ -279,5 +276,55 @@ describe("the recall event", () => {
     expect(recall.items.x1!.reps).toBe(2);
     expect(state.topics).toEqual({});
     expect(recallPlan(rc, state, recall, T0 + 30 * DAY)).toEqual([]);
+  });
+});
+
+describe("reviews by By Heart", () => {
+  // Topics a and b, learned at T0, are due for review a day later; a has four items, b two, too few to review it.
+  const state = learned(["a", "b"]);
+  const at = T0 + DAY;
+  const answers = (grades: readonly (1 | 2 | 3 | 4)[]) =>
+    grades.map((grade, i) => ({ item: `x${i + 1}`, face: "recognize" as const, grade, topic: "a" }));
+  it("asks the items of the topics due for review first, from their own faces", () => {
+    const recall = applyRecall(p, initialRecall, T0 - DAY, [{ item: "y1", face: "recall", grade: 1 }]);
+    expect(byHeartPlan(planner, items, state, recall, at)).toEqual([
+      { item: "x1", face: "recognize", topic: "a", n: 0 },
+      { item: "x2", face: "recognize", topic: "a", n: 0 },
+      { item: "x3", face: "recognize", topic: "a", n: 0 },
+      { item: "x4", face: "recognize", topic: "a", n: 0 },
+      { item: "y1", face: "recall", topic: "b", n: 1 },
+      { item: "y2", face: "recall", topic: "b", n: 0 },
+    ]);
+    // Not before the topic is due, nor while a task asks it.
+    expect(byHeartPlan(planner, items, state, recall, T0).map((a) => a.item)).toEqual(["y1", "x1", "x2", "x3", "x4", "y2"]);
+    expect(byHeartPlan(planner, items, state, recall, at, { busy: new Set(["a"]) }).map((a) => a.item)).toEqual(["y1", "y2"]);
+  });
+  it("reviews only in the room the due items leave, its new items counted among the session's", () => {
+    const recall = applyRecall(p, initialRecall, T0 - DAY, [{ item: "y1", face: "recall", grade: 1 }]);
+    const with_ = (o: Partial<typeof p>) => ({ ...planner, params: { ...p, ...o } });
+    // a needs three answers: two places beside the due y1 are too few, and so are two new items; a waits for the path.
+    expect(byHeartPlan(with_({ recallSessionItems: 4 }), items, state, recall, at).map((a) => a.item)).toEqual(["x1", "x2", "x3", "y1"]);
+    expect(byHeartPlan(with_({ recallSessionItems: 3 }), items, state, recall, at).map((a) => a.item)).toEqual(["y1", "x1", "x2"]);
+    expect(byHeartPlan(with_({ recallNewPerSession: 2 }), items, state, recall, at).map((a) => a.item)).toEqual(["y1", "x1", "x2"]);
+  });
+  it("reviews a due topic whose items are covered and mostly right, as a passed review that earns its XP", () => {
+    const [review, ...none] = byHeartReviews(planner, items, state, { at, results: answers([3, 4, 2, 3]) });
+    expect(none).toEqual([]);
+    expect(review).toEqual({ type: "review", at, topic: "a", correct: 4, total: 4, passed: true, byHeart: true });
+    const after = applyEvent(ctx, { ...state, xp: 100 }, review!);
+    expect(after.topics.a!.repNum).toBeGreaterThan(0);
+    expect(after.topics.a!.explicitReviews).toBe(1);
+    expect(after.xp).toBeGreaterThan(100);
+  });
+  it("makes nothing of a topic short of the bar, not due, too thinly covered, or of a session blown off", () => {
+    expect(byHeartReviews(planner, items, state, { at, results: answers([3, 3, 3, 1]) })).toEqual([]);
+    expect(byHeartReviews(planner, items, state, { at: T0, results: answers([3, 3, 3, 3]) })).toEqual([]);
+    expect(byHeartReviews(planner, items, state, { at, results: answers([3, 3]) })).toEqual([]);
+    expect(byHeartReviews(planner, items, state, { at, results: answers([3, 3, 3, 3]), blownOff: true })).toEqual([]);
+    const words = [
+      { item: "y1", face: "recall" as const, grade: 3 as const },
+      { item: "y2", face: "recall" as const, grade: 3 as const },
+    ];
+    expect(byHeartReviews(planner, items, state, { at, results: words })).toEqual([]);
   });
 });

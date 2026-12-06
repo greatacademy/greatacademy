@@ -201,6 +201,8 @@ describe("students who keep their items by heart", () => {
     // Two sessions a day hold what falls due, but for a day now and then.
     expect(twice.byHeart!.beyond).toBeLessThanOrEqual(2);
     expect(twice.byHeart!.kept).toBeGreaterThan(300);
+    // Its answers review topics, and the path asks fewer reviews of its own.
+    expect(twice.byHeart!.reviews).toBeGreaterThan(0);
     // Its minutes come out of the day, so fewer lessons are learned in the same days, with fewer reviews for each.
     expect(twice.reviewsPerTopic).toBeLessThan(without.reviewsPerTopic);
     const once = run(1);

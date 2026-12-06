@@ -4,6 +4,8 @@ import {
   answerLesson,
   applyEvent,
   applyRecallEvent,
+  byHeartPlan,
+  byHeartReviews,
   chanceNow,
   courseScope,
   DAY,
@@ -16,7 +18,6 @@ import {
   finishDiagnostic,
   initialRecall,
   initialState,
-  keptTopics,
   type LearnerState,
   memory,
   newTopicState,
@@ -28,14 +29,15 @@ import {
   quizPlan,
   type RecallResult,
   type RecallState,
-  recallFullXp,
-  recallPlan,
   recallSummary,
   retakeEvent,
   reviewOutcome,
   startLesson,
   supplementalCandidates,
 } from "@ga/engine";
+
+/** ITEMS_PER_MINUTE is how many items a By Heart session asks in a minute, the time it takes from the day. */
+const ITEMS_PER_MINUTE = 4;
 
 /** Student describes a simulated learner. */
 export interface Student {
@@ -68,6 +70,8 @@ export interface ByHeart {
   readonly sessions: number;
   /** graded counts the items graded; kept, the items ever asked; held, those stable enough to be given whole. */
   readonly graded: number;
+  /** reviews counts the reviews of topics the sessions made; the path's own are the report's. */
+  readonly reviews: number;
   readonly kept: number;
   readonly held: number;
   /** mostDue is the most items due at the start of a study day. */
@@ -148,7 +152,7 @@ export function simulate(
   const ctx = { params, graph, items };
   const rc = { params, items };
   let recall: RecallState = initialRecall;
-  const kept = { sessions: 0, graded: 0, mostDue: 0, untaught: 0, twice: 0, beyond: 0 };
+  const kept = { sessions: 0, graded: 0, reviews: 0, mostDue: 0, untaught: 0, twice: 0, beyond: 0 };
   const rng: Rng = createRng(seed);
   const knows = new Set([...(student.knows ?? []), ...(student.learned ?? [])]);
   const start = Date.UTC(2026, 0, 5, 16);
@@ -183,10 +187,11 @@ export function simulate(
   };
   /**
    * byHeart runs one By Heart session: an item asked before is recalled with the chance its memory gives, scaled by
-   * ability, and a new one as a lesson's question is answered. It returns the minutes it took beyond the XP it earned.
+   * ability, and a new one as a lesson's question is answered; the topics its answers covered well enough are reviewed.
+   * It returns the minutes it took beyond the XP its reviews earned.
    */
   const byHeart = (now: number): number => {
-    const plan = recallPlan(rc, state, recall, now);
+    const plan = byHeartPlan(pl, items, state, recall, now);
     if (plan.length === 0) return 0;
     const results: RecallResult[] = plan.map((a) => {
       const item = items.byId.get(a.item)!;
@@ -198,10 +203,14 @@ export function simulate(
       return { item: a.item, face: a.face, grade: right ? 3 : 1 };
     });
     const before = state.xp;
+    // As the API's runner does: the reviews follow the session's event, judged on the state before it.
+    const made = byHeartReviews(pl, items, state, { at: now, results });
     record({ type: "recall", at: now, results });
+    for (const r of made) record(r);
     kept.sessions++;
     kept.graded += results.length;
-    return plan.length / params.recallItemsPerXp - (state.xp - before);
+    kept.reviews += made.length;
+    return plan.length / ITEMS_PER_MINUTE - (state.xp - before);
   };
   const chance = (topic: string, now: number) => {
     const s = state.topics[topic];
@@ -224,7 +233,7 @@ export function simulate(
     }
     let guard = 0;
     while (state.xp < xpGoal && guard++ < 50) {
-      const task = nextTasks(pl, state, now, 6, student.byHeart ? keptTopics(rc, state, recall, now) : undefined)[0];
+      const task = nextTasks(pl, state, now)[0];
       if (!task) break;
       if (task.kind === "diagnostic") {
         // As the API's runner does: a supplemental diagnostic asks only about the gaps, and the event lists what was asked about.
@@ -282,7 +291,7 @@ export function simulate(
         }
         reviews++;
         favor.set(task.topic, outcome === "passed");
-        if (nextTasks(pl, state, now, 6, student.byHeart ? keptTopics(rc, state, recall, now) : undefined).some((x) => x.kind === "lesson"))
+        if (nextTasks(pl, state, now).some((x) => x.kind === "lesson"))
           met.reviewsInARow = Math.max(met.reviewsInARow, ++reviewRun);
         record({ type: "review", at: now, topic: task.topic, correct, total, passed: outcome === "passed" });
       } else if (task.kind === "reading") {

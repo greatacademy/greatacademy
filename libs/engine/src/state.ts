@@ -64,8 +64,6 @@ export interface LearnerState {
   readonly read?: readonly string[];
   /** readingXp is the XP earned by reading; absent until the first passage. */
   readonly readingXp?: number;
-  /** recallXp is the XP earned in By Heart sessions; absent until the first. */
-  readonly recallXp?: number;
   /**
    * conversationXp is the XP earned in spoken conversations; absent until the first. Conversations are optional, so it
    * counts toward goals and leagues but not toward when the next quiz comes or how much reading and By Heart are worth.
@@ -92,7 +90,7 @@ export const initialState: LearnerState = {
   blowOffs: 0,
 };
 
-/** studyXp is the XP total without the XP of conversations: what the schedule of quizzes and the shares of reading and By Heart are measured on. */
+/** studyXp is the XP total without the XP of conversations: what the schedule of quizzes and the share of reading are measured on. */
 export function studyXp(state: LearnerState): number {
   return state.xp - (state.conversationXp ?? 0);
 }

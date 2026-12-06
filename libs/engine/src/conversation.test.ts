@@ -108,12 +108,12 @@ describe("conversations", () => {
     const s = taught(["a", "b"]);
     const without = nextTasks(planner, s, T0, 2);
     expect(without.some((x) => x.kind === "conversation")).toBe(false);
-    const offered = nextTasks(planner, s, T0, 2, undefined, new Set(["talk-1"]));
+    const offered = nextTasks(planner, s, T0, 2, new Set(["talk-1"]));
     expect(offered.slice(0, -1)).toEqual(without);
     expect(offered.at(-1)).toEqual({ kind: "conversation", conversation: "talk-1" });
     // The first playable candidate: one that cannot be had now gives way to the next.
     const both = taught(["a", "b", "c", "d"]);
-    expect(nextTasks(planner, both, T0, 6, undefined, new Set(["talk-2"])).at(-1)).toEqual({
+    expect(nextTasks(planner, both, T0, 6, new Set(["talk-2"])).at(-1)).toEqual({
       kind: "conversation",
       conversation: "talk-2",
     });
@@ -121,7 +121,7 @@ describe("conversations", () => {
 
   it("are never offered during the diagnostic", () => {
     const s = { ...taught(["a", "b"]), diagnosed: [] };
-    expect(nextTasks(planner, s, T0, 6, undefined, new Set(["talk-1", "talk-2"]))).toEqual([{ kind: "diagnostic" }]);
+    expect(nextTasks(planner, s, T0, 6, new Set(["talk-1", "talk-2"]))).toEqual([{ kind: "diagnostic" }]);
   });
 
   it("earn the minutes they last when done, a little when half the criteria are met, and nothing below", () => {

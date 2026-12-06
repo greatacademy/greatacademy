@@ -233,29 +233,85 @@ export function dueItems(ctx: RecallContext, state: LearnerState, recall: Recall
     .map((x) => x.item);
 }
 
-/** metToday counts the items first graded within the day before now: graded once, that once in the last day. */
-export function metToday(recall: RecallState, now: number): number {
-  let n = 0;
-  for (const m of Object.values(recall.items)) if (m.reps === 1 && now - m.last < DAY) n++;
-  return n;
+/** PlanOptions shape a session: the topics it may review, those it leaves to a task, and a set the learner chose. */
+export interface PlanOptions {
+  /** reviewing are the topics due for review, the likeliest forgotten first, whose items come first so as to review them. */
+  readonly reviewing?: readonly string[];
+  /** busy are the topics of the task in progress: their items are left out, as its questions ask them already. */
+  readonly busy?: ReadonlySet<string>;
+  /** chosen, when given, is the set the learner chose to practice: only its items are asked, due or not. */
+  readonly chosen?: (item: EngineItem) => boolean;
+}
+
+/** reviewNeed is how many first answers on a topic's items review it: reviewQuestions, and recallReviewCover of its items. */
+export function reviewNeed(ctx: RecallContext, topic: string): number {
+  const p = ctx.params;
+  return Math.max(p.reviewQuestions, Math.ceil(p.recallReviewCover * (ctx.items.of.get(topic)?.length ?? 0)));
 }
 
 /**
- * recallPlan is what a session holds: the due items, the likeliest forgotten first, then items never asked, up to
- * recallNewPerSession of them and recallNewPerDay in a day, recallSessionItems in all. Each is asked from the face
- * its memory calls for.
+ * recallPlan is what a session holds, recallSessionItems at most, none graded within recallMinGapHours and none of a
+ * busy topic. By default: the items of each topic being reviewed, asked from its own faces, those asked before first,
+ * while enough of them fit to review it in the room the due items leave; then the due items, the likeliest forgotten
+ * first; then items never asked, up to recallNewPerSession with those a review took. A
+ * chosen set holds its due items, then its items never asked, then the rest, the likeliest forgotten first. Each is
+ * asked from the face its memory calls for.
  */
-export function recallPlan(ctx: RecallContext, state: LearnerState, recall: RecallState, now: number): Asking[] {
+export function recallPlan(ctx: RecallContext, state: LearnerState, recall: RecallState, now: number, o: PlanOptions = {}): Asking[] {
   const p = ctx.params;
-  const due = dueItems(ctx, state, recall, now).slice(0, p.recallSessionItems);
-  const room = Math.min(p.recallNewPerSession, p.recallNewPerDay - metToday(recall, now), p.recallSessionItems - due.length);
-  const fresh = room > 0 ? freshItems(ctx, state, recall).slice(0, room) : [];
-  return [...due, ...fresh].flatMap((item) => {
+  const gap = p.recallMinGapHours * (DAY / 24);
+  const askable = (item: EngineItem) => {
     const m = recall.items[item.id];
-    const face = faceFor(p, m, openFaces(state, item));
-    const topic = face && faceTopic(state, item, face);
-    return face && topic ? [{ item: item.id, face, topic, n: m?.reps ?? 0 }] : [];
-  });
+    if (m && now - m.last < gap) return false;
+    if (o.busy && item.faces.some((f) => o.busy!.has(f.topic))) return false;
+    return (!o.chosen || o.chosen(item)) && openFaces(state, item).length > 0;
+  };
+  const out: Asking[] = [];
+  const taken = new Set<string>();
+  const add = (item: EngineItem, faces: readonly Face[]) => {
+    const m = recall.items[item.id];
+    const face = faceFor(p, m, faces);
+    if (!face || taken.has(item.id) || out.length >= p.recallSessionItems) return;
+    const from = faceTopic(state, item, face);
+    if (!from) return;
+    taken.add(item.id);
+    out.push({ item: item.id, face, topic: from, n: m?.reps ?? 0 });
+  };
+  const chance = (item: EngineItem) => chanceNow(p, recall.items[item.id]!, now);
+  const due = dueItems(ctx, state, recall, now).filter(askable);
+  const fresh = freshItems(ctx, state, recall).filter(askable);
+  if (o.chosen) {
+    const rest = ctx.items.order
+      .filter((i) => recall.items[i.id] && !isRecallDue(p, recall.items[i.id]!, now) && askable(i))
+      .sort((a, b) => chance(a) - chance(b));
+    for (const item of [...due, ...fresh, ...rest]) add(item, openFaces(state, item));
+    return out;
+  }
+  // A topic due for review takes only the room its due items and the other due items leave, the items asked before
+  // first, and its new items count against the session's new ones: the due never wait for a review.
+  let freshLeft = p.recallNewPerSession;
+  for (const topic of o.reviewing ?? []) {
+    const own = (ctx.items.of.get(topic) ?? []).filter((i) => !taken.has(i.id) && askable(i));
+    const mine = new Set(own.map((i) => i.id));
+    const others = due.filter((i) => !taken.has(i.id) && !mine.has(i.id)).length;
+    const room = p.recallSessionItems - out.length - others;
+    const asked = own.filter((i) => recall.items[i.id]);
+    const novel = own.filter((i) => !recall.items[i.id]).slice(0, freshLeft);
+    const items = [...asked, ...novel].slice(0, room);
+    if (items.length < reviewNeed(ctx, topic)) continue;
+    for (const item of items) {
+      const faces = FACE_ORDER.filter((f) => item.faces.some((x) => x.face === f && x.topic === topic));
+      const m = recall.items[item.id];
+      const face = faceFor(p, m, faces);
+      if (!face) continue;
+      if (!m) freshLeft--;
+      taken.add(item.id);
+      out.push({ item: item.id, face, topic, n: m?.reps ?? 0 });
+    }
+  }
+  for (const item of due) add(item, openFaces(state, item));
+  for (const item of fresh.filter((i) => !taken.has(i.id)).slice(0, Math.max(0, freshLeft))) add(item, openFaces(state, item));
+  return out;
 }
 
 /** RecallSummary counts a learner's items for the By Heart page. */
@@ -301,7 +357,7 @@ export interface RecallResult {
   readonly item: string;
   readonly face: Face;
   readonly grade: Grade;
-  /** topic is the topic whose face was asked, which the answer credits; the item's first with the face when absent. */
+  /** topic is the topic whose face was asked, which the answer may review; the item's first with the face when absent. */
   readonly topic?: string;
 }
 
@@ -315,45 +371,4 @@ export function applyRecall(p: Params, recall: RecallState, at: number, results:
     items[r.item] = graded(p, items[r.item], r.grade, at);
   }
   return { items };
-}
-
-/** recallShares are, for each topic a session's results touch, the share of the topic's items answered right in it. */
-export function recallShares(items: EngineItems, results: readonly RecallResult[]): Map<string, number> {
-  const right = new Map<string, number>();
-  for (const r of results) {
-    if (r.grade === 1) continue;
-    const topic = r.topic ?? items.byId.get(r.item)?.faces.find((f) => f.face === r.face)?.topic;
-    if (topic) right.set(topic, (right.get(topic) ?? 0) + 1);
-  }
-  return new Map([...right].map(([topic, n]) => [topic, Math.min(1, n / Math.max(1, items.of.get(topic)?.length ?? 1))]));
-}
-
-/** recallFullXp is the XP a session's results are worth: one for each recallItemsPerXp items first answered right. */
-export function recallFullXp(p: Params, results: readonly RecallResult[]): number {
-  return Math.floor(results.filter((r) => r.grade > 1).length / p.recallItemsPerXp);
-}
-
-/**
- * keptTopics are the topics By Heart keeps in place of their reviews: every item of the topic has been asked, and
- * fewer than half of them are due. Each of its items is then asked on its own schedule, from harder faces than a
- * review's few questions, so a review of the batch would say nothing more. A learner who stops coming lets the items
- * fall due, and the topic's own reviews return.
- */
-export function keptTopics(ctx: RecallContext, state: LearnerState, recall: RecallState, now: number): Set<string> {
-  const out = new Set<string>();
-  for (const [topic, items] of ctx.items.of) {
-    if (state.topics[topic]?.learned !== true || items.length === 0) continue;
-    let due = 0;
-    let all = true;
-    for (const item of items) {
-      const m = recall.items[item.id];
-      if (!m) {
-        all = false;
-        break;
-      }
-      if (isRecallDue(ctx.params, m, now)) due++;
-    }
-    if (all && due * 2 < items.length) out.add(topic);
-  }
-  return out;
 }
