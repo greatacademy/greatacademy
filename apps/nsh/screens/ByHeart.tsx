@@ -3,7 +3,7 @@ import { Image, signal, Text, View } from "nsh";
 import { Input, NavPage } from "nsh/base";
 import search from "../assets/icons/magnifying-glass.svg";
 import { dayName, dueText, momentText } from "../lib/dates.ts";
-import { errorText, language, m, tx } from "../lib/i18n.ts";
+import { errorText, type ItemKindName, language, m, tx } from "../lib/i18n.ts";
 import { nav } from "../lib/nav.ts";
 import { query } from "../lib/query.ts";
 import { isMovedOn, learning, timeZone } from "../lib/rpc.ts";
@@ -12,6 +12,9 @@ import { Header } from "./Header.tsx";
 import { ItemCard } from "./ItemCard.tsx";
 
 const KINDS = [ItemKind.CHARACTER, ItemKind.WORD, ItemKind.TEXT] as const;
+
+/** kindKey names a kind of item for the messages. */
+const kindKey = (k: ItemKind): ItemKindName => (k === ItemKind.CHARACTER ? "character" : k === ItemKind.WORD ? "word" : "text");
 
 const DAY = 86_400_000;
 
@@ -140,7 +143,7 @@ export function ByHeart(props: { courseId: string }) {
                 refreshing={rpc.state() === "refreshing"}
               >
                 <View style={{ gap: 12 }}>
-                  <Muted>{m().byHeartIntro}</Muted>
+                  <Muted>{m().byHeartIntro(kinds().map(kindKey))}</Muted>
                   <Card>
                     <View style={{ gap: 10 }}>
                       <Text style={{ color: colors().ink, fontSize: 18, fontWeight: "600" }}>
