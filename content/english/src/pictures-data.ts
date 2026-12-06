@@ -660,6 +660,25 @@ export const notDrawn: readonly string[] = [
   "fight",
   "energy",
   "active",
+
+  "brave",
+  "creative",
+  "lazy",
+  "responsible",
+  "wise",
+  "activity",
+  "training",
+  "teamwork",
+  "duty",
+  "voluntary",
+  "olympic",
+  "aim",
+  "forward",
+  "rule",
+  "partner",
+  "level",
+  "online",
+  "video",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
