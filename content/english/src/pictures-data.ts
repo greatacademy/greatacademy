@@ -874,6 +874,19 @@ export const notDrawn: readonly string[] = [
   "suit",
   "smooth",
   "medium",
+  "pound",
+  "ton",
+  "wide",
+  "narrow",
+  "plastic",
+  "metal",
+  "material",
+  "thick",
+  "glue",
+  "cover",
+  "hang",
+  "stick",
+  "set",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */

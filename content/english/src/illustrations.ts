@@ -1348,6 +1348,13 @@ export const illustrations: readonly string[] = [
   "word-handbag",
   "word-blouse",
   "word-silk",
+  "word-cotton",
+  "word-wool",
+  "word-leather",
+  "word-gold",
+  "word-silver",
+  "word-scissors",
+  "word-wooden",
 ];
 
 const known = new Set(illustrations);
