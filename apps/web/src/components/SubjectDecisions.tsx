@@ -1,5 +1,6 @@
+import { Popover } from "@base-ui/react/popover";
 import type { GetDashboardResponse } from "@ga/proto/learning/v1/learning_pb";
-import { ArrowCounterClockwise, CalendarCheck, CaretDown, Flag } from "@phosphor-icons/react";
+import { ArrowCounterClockwise, CalendarCheck, CaretDown, Flag, Info } from "@phosphor-icons/react";
 import { useMutation, useQueryClient } from "@tanstack/react-query";
 import { useState } from "react";
 
@@ -89,6 +90,18 @@ export function ForecastCard({ d, learnerId }: { d: GetDashboardResponse; learne
       <div className="flex items-center justify-between gap-2 text-sm text-muted">
         <span className="flex items-center gap-2">
           <CalendarCheck size={18} /> {m.forecast}
+          <Popover.Root>
+            <Popover.Trigger aria-label={m.forecastHowLabel} className="text-muted hover:text-ink">
+              <Info size={16} />
+            </Popover.Trigger>
+            <Popover.Portal>
+              <Popover.Positioner side="bottom" align="start" sideOffset={4} className="z-50">
+                <Popover.Popup className="max-w-72 rounded-xl border border-line bg-surface p-3 text-sm text-ink shadow-lg outline-none">
+                  {m.forecastHow}
+                </Popover.Popup>
+              </Popover.Positioner>
+            </Popover.Portal>
+          </Popover.Root>
         </span>
         {d.canDecide && !d.finished && (
           <button

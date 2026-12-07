@@ -494,6 +494,9 @@ const messages = {
     goalDone: "Goal reached",
     // Forecast.
     forecast: "When you will finish",
+    forecastHowLabel: "How it is estimated",
+    forecastHow:
+      "The lessons still to learn, with about as much again for reviews and quizzes, divided by the XP earned a day on average over the last two weeks.",
     forecastAtPace: (pace: number, date: string) => `At your recent ${pace} XP a day: around ${date}`,
     forecastNoPace: "Earn some XP to see an estimate at your own pace.",
     forecastRemaining: (xp: number) => `About ${xp} XP to go, reviews included`,
@@ -1210,6 +1213,8 @@ const messages = {
     goalDone: "目标已达成",
     // 预测。
     forecast: "预计学完时间",
+    forecastHowLabel: "怎么估算的",
+    forecastHow: "按还没学的课估算：这些课的 XP，再加上差不多同样多的复习和测验，除以最近两周平均每天挣的 XP。",
     forecastAtPace: (pace: number, date: string) => `按你最近每天 ${pace} XP 的速度：约 ${date}`,
     forecastNoPace: "得到一些 XP 后，就能看到按你自己速度的估计。",
     forecastRemaining: (xp: number) => `还需约 ${xp} XP，含复习`,

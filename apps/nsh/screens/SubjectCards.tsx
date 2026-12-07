@@ -4,6 +4,7 @@ import calendarCheck from "../assets/icons/calendar-check.svg";
 import caretDown from "../assets/icons/caret-down.svg";
 import caretRight from "../assets/icons/caret-right.svg";
 import flag from "../assets/icons/flag.svg";
+import info from "../assets/icons/info.svg";
 import lightning from "../assets/icons/lightning.svg";
 import trophy from "../assets/icons/trophy.svg";
 import { dayText, grouped } from "../lib/dates.ts";
@@ -52,11 +53,31 @@ export function Bar(props: { share: number; color: string; height?: number }) {
 }
 
 /** CardTitle is the small heading of a card with its icon, and an optional note or action at its right, as on the web. */
-export function CardTitle(props: { icon: ImageAsset; title: string; note?: string; action?: string; onAction?: () => void }) {
+export function CardTitle(props: {
+  icon: ImageAsset;
+  title: string;
+  note?: string;
+  action?: string;
+  onAction?: () => void;
+  /** hint, when given, puts an info button after the title that shows and hides how the card's figure is reached. */
+  hint?: { label: string; open: boolean; onToggle: () => void };
+}) {
   return (
     <View style={{ alignItems: "center", flexDirection: "row", gap: 8 }}>
       <Icon src={props.icon} />
-      <Text style={{ color: colors().muted, flex: 1, fontSize: 14 }}>{props.title}</Text>
+      <Text style={{ color: colors().muted, fontSize: 14 }}>{props.title}</Text>
+      <If when={props.hint}>
+        <View
+          role="button"
+          accessibilityLabel={props.hint?.label ?? ""}
+          accessibilityState={{ expanded: props.hint?.open ?? false }}
+          onPress={() => props.hint?.onToggle()}
+          style={{ padding: 2 }}
+        >
+          <Icon src={info} size={16} color={props.hint?.open ? colors().accent : colors().muted} />
+        </View>
+      </If>
+      <View style={{ flex: 1 }} />
       <If when={props.note}>
         <Text style={{ color: colors().muted, fontSize: 12 }}>{props.note ?? ""}</Text>
       </If>
@@ -273,6 +294,7 @@ export function ForecastCard(props: { place: Place; dash: GetDashboardResponse; 
   const d = () => props.dash;
   const busy = signal(false);
   const editing = signal(false);
+  const how = signal(false);
   const error = signal("");
   const color = () => tint(props.place.subject);
   const needed = () => (d().endDate ? Math.ceil(d().remainingXp / daysUntil(d().endDate, Date.now())) : 0);
@@ -301,7 +323,11 @@ export function ForecastCard(props: { place: Place; dash: GetDashboardResponse; 
         title={m().forecast}
         action={d().endDate ? m().endDateChange : m().endDateSet}
         onAction={d().canDecide && !d().finished && !editing() ? () => editing.set(true) : undefined}
+        hint={{ label: m().forecastHowLabel, open: how(), onToggle: () => how.set(!how()) }}
       />
+      <If when={how()}>
+        <Muted>{m().forecastHow}</Muted>
+      </If>
       <If when={!d().finished} else={<Text style={{ color: colors().good, fontSize: 15 }}>{m().forecastDone}</Text>}>
         <If when={d().endDate}>
           <View style={{ backgroundColor: color().soft, borderRadius: 10, gap: 4, padding: 12 }}>
