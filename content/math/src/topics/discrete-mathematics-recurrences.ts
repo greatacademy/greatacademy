@@ -116,7 +116,6 @@ export const introductionToRecurrenceRelations: TopicDef = {
   ),
   prerequisites: ["recursive-sequences"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -285,7 +284,6 @@ export const firstOrderRecurrenceRelations: TopicDef = {
   ),
   prerequisites: ["introduction-to-recurrence-relations", "recursive-formulas-for-geometric-sequences"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -439,7 +437,6 @@ export const firstOrderRecurrenceRelationsWithPolynomialForcing: TopicDef = {
   ),
   prerequisites: ["first-order-recurrence-relations", "finite-linear-series"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -639,7 +636,6 @@ export const firstOrderRecurrenceRelationsWithExponentialForcing: TopicDef = {
   ),
   prerequisites: ["first-order-recurrence-relations"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -841,7 +837,6 @@ export const secondOrderHomogeneousRecurrenceRelationsWithDistinctRealRoots: Top
   ),
   prerequisites: ["first-order-recurrence-relations", "the-quadratic-formula"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1056,7 +1051,6 @@ export const secondOrderHomogeneousRecurrenceRelationsWithRepeatedRoots: TopicDe
   ),
   prerequisites: ["second-order-homogeneous-recurrence-relations-with-distinct-real-roots"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1304,7 +1298,6 @@ export const secondOrderHomogeneousRecurrenceRelationsWithComplexRoots: TopicDef
     "solving-quadratic-equations-with-complex-roots",
   ],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1469,7 +1462,6 @@ export const secondOrderRecurrenceRelationsWithPolynomialForcing: TopicDef = {
     "first-order-recurrence-relations-with-polynomial-forcing",
   ],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1665,7 +1657,6 @@ export const secondOrderRecurrenceRelationsWithExponentialForcing: TopicDef = {
     "first-order-recurrence-relations-with-exponential-forcing",
   ],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1852,7 +1843,6 @@ export const generatingFunctions: TopicDef = {
   ),
   prerequisites: ["introduction-to-recurrence-relations", "representing-functions-as-power-series"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2015,7 +2005,6 @@ export const generatingFunctionsOfHomogeneousRecurrenceRelations: TopicDef = {
   ),
   prerequisites: ["generating-functions", "second-order-homogeneous-recurrence-relations-with-distinct-real-roots"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2227,7 +2216,6 @@ export const determiningTheGeneralTermOfASequenceFromItsGeneratingFunction: Topi
   ),
   prerequisites: ["generating-functions", "expressing-rational-functions-as-sums-of-partial-fractions"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2396,7 +2384,6 @@ export const solvingHomogeneousRecurrenceRelationsUsingGeneratingFunctions: Topi
     "determining-the-general-term-of-a-sequence-from-its-generating-function",
   ],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2611,7 +2598,6 @@ export const generatingFunctionsForInhomogeneousRecurrenceRelations: TopicDef = 
     "first-order-recurrence-relations-with-exponential-forcing",
   ],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {

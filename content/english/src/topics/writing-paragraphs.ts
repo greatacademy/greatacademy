@@ -461,7 +461,6 @@ export const paragraphTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["combining-with-conjunctions"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       point(
         "finding-the-topic-sentence",
@@ -524,7 +523,6 @@ export const paragraphTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["identifying-topic-sentences"],
     encompasses: [{ topic: "identifying-topic-sentences", weight: 0.3 }],
-    xp: 12,
     knowledgePoints: [
       point(
         "ordering-by-time",
@@ -572,7 +570,6 @@ export const paragraphTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["ordering-sentences-in-a-paragraph"],
     encompasses: [{ topic: "ordering-sentences-in-a-paragraph", weight: 0.2 }],
-    xp: 10,
     knowledgePoints: [
       point(
         "transitions-of-meaning",
@@ -622,7 +619,6 @@ export const paragraphTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["identifying-topic-sentences"],
     encompasses: [{ topic: "identifying-topic-sentences", weight: 0.4 }],
-    xp: 10,
     knowledgePoints: [
       point(
         "plainly-off-topic",

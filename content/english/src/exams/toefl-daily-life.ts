@@ -503,7 +503,6 @@ export const dailyLifeReading: TopicDef = examTopic({
     { topic: "reading-workplace-documents", weight: 0.2 },
     { topic: "making-inferences", weight: 0.2 },
   ],
-  xp: 12,
   points: [
     point(
       "toefl-daily-life-details",

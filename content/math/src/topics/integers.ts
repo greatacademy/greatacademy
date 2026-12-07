@@ -54,7 +54,6 @@ export const integersAndOpposites: TopicDef = {
   summary: t("Place integers on the number line, find opposites, and compare integers.", "在数轴上表示整数，求相反数，比较整数大小。"),
   prerequisites: [],
   encompasses: [],
-  xp: 10,
   standards: ["CCSS.6.NS.C.5", "CCSS.6.NS.C.6", "CCSS.6.NS.C.7"],
   knowledgePoints: [
     point(
@@ -188,7 +187,6 @@ export const absoluteValue: TopicDef = {
   summary: t("Find the distance of an integer from zero.", "求整数到零的距离。"),
   prerequisites: ["integers-and-opposites"],
   encompasses: [{ topic: "integers-and-opposites", weight: 0.3 }],
-  xp: 8,
   standards: ["CCSS.6.NS.C.7.C"],
   knowledgePoints: [
     point(
@@ -415,7 +413,6 @@ export const addingIntegers: TopicDef = withIntro(
     summary: t("Add integers with the same sign and with different signs.", "同号整数相加与异号整数相加。"),
     prerequisites: ["absolute-value"],
     encompasses: [{ topic: "absolute-value", weight: 0.5 }],
-    xp: 12,
     standards: ["CCSS.7.NS.A.1"],
     knowledgePoints: [
       {
@@ -538,7 +535,6 @@ export const subtractingIntegers: TopicDef = withIntro(
     summary: t("Subtract integers by adding the opposite.", "把减法化为加上相反数来计算整数减法。"),
     prerequisites: ["adding-integers"],
     encompasses: [{ topic: "adding-integers", weight: 1 }],
-    xp: 12,
     standards: ["CCSS.7.NS.A.1.C"],
     knowledgePoints: [
       {
@@ -725,7 +721,6 @@ export const multiplyingIntegers: TopicDef = withIntro(
     summary: t("Multiply integers using the sign rules.", "运用符号法则做整数乘法。"),
     prerequisites: ["integers-and-opposites"],
     encompasses: [],
-    xp: 10,
     standards: ["CCSS.7.NS.A.2"],
     knowledgePoints: [
       lesson(
@@ -932,7 +927,6 @@ export const dividingIntegers: TopicDef = withIntro(
     summary: t("Divide integers using the sign rules.", "运用符号法则做整数除法。"),
     prerequisites: ["multiplying-integers"],
     encompasses: [{ topic: "multiplying-integers", weight: 0.5 }],
-    xp: 10,
     standards: ["CCSS.7.NS.A.2.B"],
     knowledgePoints: [
       {
@@ -1136,7 +1130,6 @@ export const powersOfIntegers: TopicDef = withIntro(
     summary: t("Evaluate powers with negative bases, and tell $(-a)^n$ from $-a^n$.", "计算底数为负数的乘方，区分 $(-a)^n$ 与 $-a^n$。"),
     prerequisites: ["multiplying-integers"],
     encompasses: [{ topic: "multiplying-integers", weight: 0.5 }],
-    xp: 10,
     standards: ["CCSS.6.EE.A.1"],
     knowledgePoints: [
       {
@@ -1358,7 +1351,6 @@ export const orderOfOperationsWithIntegers: TopicDef = withIntro(
       { topic: "dividing-integers", weight: 0.5 },
       { topic: "powers-of-integers", weight: 0.5 },
     ],
-    xp: 15,
     standards: ["CCSS.7.NS.A.3"],
     knowledgePoints: [
       {

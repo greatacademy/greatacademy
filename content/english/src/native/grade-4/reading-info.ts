@@ -743,7 +743,6 @@ export const infoTopics4: readonly TopicDef[] = [
     ),
     prerequisites: ["cause-and-effect-in-texts"],
     encompasses: [{ topic: "cause-and-effect-in-texts", weight: 0.3 }],
-    xp: 14,
     strand: "reading",
     knowledgePoints: [
       point(
@@ -779,7 +778,6 @@ export const infoTopics4: readonly TopicDef[] = [
     ),
     prerequisites: after("steps-in-a-procedure", "sequence-in-texts"),
     encompasses: [{ topic: "sequence-in-texts", weight: 0.2 }],
-    xp: 14,
     strand: "reading",
     knowledgePoints: [
       point(
@@ -815,7 +813,6 @@ export const infoTopics4: readonly TopicDef[] = [
     ),
     prerequisites: after("reading-a-table"),
     encompasses: [],
-    xp: 14,
     strand: "reading",
     knowledgePoints: [
       point(
@@ -851,7 +848,6 @@ export const infoTopics4: readonly TopicDef[] = [
     ),
     prerequisites: ["text-features"],
     encompasses: [{ topic: "text-features", weight: 0.2 }],
-    xp: 14,
     strand: "reading",
     knowledgePoints: [
       point(
@@ -887,7 +883,6 @@ export const infoTopics4: readonly TopicDef[] = [
       { topic: "main-idea", weight: 0.2 },
       { topic: "supporting-details", weight: 0.3 },
     ],
-    xp: 14,
     strand: "reading",
     knowledgePoints: [
       point(
@@ -923,7 +918,6 @@ export const infoTopics4: readonly TopicDef[] = [
     ),
     prerequisites: after("two-texts-on-one-topic"),
     encompasses: [],
-    xp: 14,
     strand: "reading",
     knowledgePoints: [
       point(

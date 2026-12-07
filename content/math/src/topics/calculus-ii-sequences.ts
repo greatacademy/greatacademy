@@ -326,7 +326,6 @@ export const limitsOfSequences: TopicDef = {
   ),
   prerequisites: ["introduction-to-sequences", "limits-at-infinity-and-horizontal-asymptotes-of-rational-functions"],
   encompasses: [{ topic: "limits-at-infinity-and-horizontal-asymptotes-of-rational-functions", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -521,7 +520,6 @@ export const convergenceOfGeometricSequences: TopicDef = {
   ),
   prerequisites: ["limits-of-sequences", "nth-term-of-a-geometric-sequence"],
   encompasses: [{ topic: "limits-of-sequences", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -685,7 +683,6 @@ export const furtherConvergenceOfGeometricSequences: TopicDef = {
   ),
   prerequisites: ["convergence-of-geometric-sequences"],
   encompasses: [{ topic: "convergence-of-geometric-sequences", weight: 0.5 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -878,7 +875,6 @@ export const limitsOfSequencesWithFactorials: TopicDef = {
   ),
   prerequisites: ["limits-of-sequences", "factorials-in-variable-expressions"],
   encompasses: [{ topic: "limits-of-sequences", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1069,7 +1065,6 @@ export const determiningLimitsOfSequencesUsingRelativeMagnitudes: TopicDef = {
     "evaluating-limits-at-infinity-by-comparing-relative-magnitudes-of-functions",
   ],
   encompasses: [{ topic: "limits-of-sequences-with-factorials", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1271,7 +1266,6 @@ export const furtherDeterminingLimitsOfSequencesUsingRelativeMagnitudes: TopicDe
   ),
   prerequisites: ["determining-limits-of-sequences-using-relative-magnitudes"],
   encompasses: [{ topic: "determining-limits-of-sequences-using-relative-magnitudes", weight: 0.5 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1524,7 +1518,6 @@ export const monotonicSequences: TopicDef = {
   ),
   prerequisites: ["limits-of-sequences"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1727,7 +1720,6 @@ export const identifyingMonotonicSequencesUsingDifferentiation: TopicDef = {
   ),
   prerequisites: ["monotonic-sequences", "determining-intervals-on-which-a-function-is-increasing-or-decreasing"],
   encompasses: [{ topic: "monotonic-sequences", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1955,7 +1947,6 @@ export const identifyingMonotonicSequencesUsingRatios: TopicDef = {
   ),
   prerequisites: ["monotonic-sequences", "limits-of-sequences-with-factorials"],
   encompasses: [{ topic: "monotonic-sequences", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2105,7 +2096,6 @@ export const infiniteSeriesAndPartialSums: TopicDef = {
   ),
   prerequisites: ["sigma-notation", "limits-of-sequences"],
   encompasses: [{ topic: "sigma-notation", weight: 0.2 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2339,7 +2329,6 @@ export const convergentAndDivergentInfiniteSeries: TopicDef = {
   ),
   prerequisites: ["infinite-series-and-partial-sums"],
   encompasses: [{ topic: "infinite-series-and-partial-sums", weight: 0.4 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2458,7 +2447,6 @@ export const propertiesOfInfiniteSeries: TopicDef = {
   ),
   prerequisites: ["convergent-and-divergent-infinite-series", "properties-of-finite-series"],
   encompasses: [{ topic: "convergent-and-divergent-infinite-series", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2675,7 +2663,6 @@ export const furtherPropertiesOfInfiniteSeries: TopicDef = {
   ),
   prerequisites: ["properties-of-infinite-series"],
   encompasses: [{ topic: "properties-of-infinite-series", weight: 0.5 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2839,7 +2826,6 @@ export const telescopingSeries: TopicDef = {
   ),
   prerequisites: ["convergent-and-divergent-infinite-series", "expressing-rational-functions-as-sums-of-partial-fractions"],
   encompasses: [{ topic: "convergent-and-divergent-infinite-series", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -3036,7 +3022,6 @@ export const findingTheSumOfAnInfiniteGeometricSeries: TopicDef = {
   ),
   prerequisites: ["convergent-and-divergent-infinite-series", "the-sum-of-a-finite-geometric-series", "convergence-of-geometric-sequences"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -3182,7 +3167,6 @@ export const writingAnInfiniteGeometricSeriesInSigmaNotation: TopicDef = {
   ),
   prerequisites: ["finding-the-sum-of-an-infinite-geometric-series", "writing-geometric-series-in-sigma-notation"],
   encompasses: [{ topic: "writing-geometric-series-in-sigma-notation", weight: 0.4 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -3344,7 +3328,6 @@ export const sumsOfInfiniteGeometricSeriesGivenInSigmaNotation: TopicDef = {
     "properties-of-infinite-series",
   ],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -3520,7 +3503,6 @@ export const convergenceOfGeometricSeries: TopicDef = {
   ),
   prerequisites: ["sums-of-infinite-geometric-series-given-in-sigma-notation"],
   encompasses: [{ topic: "sums-of-infinite-geometric-series-given-in-sigma-notation", weight: 0.2 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -3661,7 +3643,6 @@ export const repeatingDecimalsAsInfiniteGeometricSeries: TopicDef = {
   ),
   prerequisites: ["finding-the-sum-of-an-infinite-geometric-series"],
   encompasses: [{ topic: "finding-the-sum-of-an-infinite-geometric-series", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {

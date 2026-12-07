@@ -189,7 +189,6 @@ export const symmetricMatrices: TopicDef = {
   ),
   prerequisites: ["calculating-the-eigenvalues-of-a-2x2-matrix"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "symmetric-matrices-properties",
@@ -348,7 +347,6 @@ export const diagonalizationOf2x2SymmetricMatrices: TopicDef = {
   ),
   prerequisites: ["symmetric-matrices"],
   encompasses: [],
-  xp: 15,
   knowledgePoints: [
     {
       id: "orthogonal-diagonalization-2x2",
@@ -571,7 +569,6 @@ export const diagonalizationOf3x3SymmetricMatrices: TopicDef = {
   ),
   prerequisites: ["diagonalization-of-2x2-symmetric-matrices"],
   encompasses: [],
-  xp: 16,
   knowledgePoints: [
     {
       id: "orthogonal-diagonalization-3x3",
@@ -767,7 +764,6 @@ export const spectralTheorem: TopicDef = {
   ),
   prerequisites: ["diagonalization-of-3x3-symmetric-matrices"],
   encompasses: [],
-  xp: 15,
   knowledgePoints: [
     {
       id: "spectral-decomposition",
@@ -993,7 +989,6 @@ export const bilinearForms: TopicDef = {
   ),
   prerequisites: ["spectral-theorem"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "bilinear-forms-matrix",
@@ -1213,7 +1208,6 @@ export const quadraticForms: TopicDef = {
   ),
   prerequisites: ["bilinear-forms"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "quadratic-forms-symmetric-matrix",
@@ -1445,7 +1439,6 @@ export const changeOfVariablesInQuadraticForms: TopicDef = {
   ),
   prerequisites: ["quadratic-forms"],
   encompasses: [],
-  xp: 15,
   knowledgePoints: [
     {
       id: "change-of-variables-congruence",
@@ -1693,7 +1686,6 @@ export const canonicalFormOfAQuadraticFormUsingLagrangesMethod: TopicDef = {
   ),
   prerequisites: ["change-of-variables-in-quadratic-forms"],
   encompasses: [],
-  xp: 15,
   knowledgePoints: [
     {
       id: "lagrange-completing-the-square",
@@ -1841,7 +1833,6 @@ export const canonicalFormOfAQuadraticFormUsingOrthogonalTransformations: TopicD
   ),
   prerequisites: ["canonical-form-of-a-quadratic-form-using-lagranges-method"],
   encompasses: [],
-  xp: 15,
   knowledgePoints: [
     {
       id: "orthogonal-transformation-canonical-form",
@@ -2036,7 +2027,6 @@ export const positiveDefiniteAndNegativeDefiniteQuadraticForms: TopicDef = {
   ),
   prerequisites: ["canonical-form-of-a-quadratic-form-using-orthogonal-transformations"],
   encompasses: [],
-  xp: 15,
   knowledgePoints: [
     {
       id: "quadratic-forms-definiteness",
@@ -2294,7 +2284,6 @@ export const reducingAQuadraticCurveToItsPrincipalAxes: TopicDef = {
   ),
   prerequisites: ["positive-definite-and-negative-definite-quadratic-forms"],
   encompasses: [],
-  xp: 15,
   knowledgePoints: [
     {
       id: "principal-axes-reduction",
@@ -2482,7 +2471,6 @@ export const classifyingQuadraticCurves: TopicDef = {
   ),
   prerequisites: ["reducing-a-quadratic-curve-to-its-principal-axes"],
   encompasses: [],
-  xp: 15,
   knowledgePoints: [
     {
       id: "quadratic-curve-classification",
@@ -2714,7 +2702,6 @@ export const constrainedOptimizationOfQuadraticForms: TopicDef = {
   ),
   prerequisites: ["classifying-quadratic-curves"],
   encompasses: [],
-  xp: 15,
   knowledgePoints: [
     {
       id: "constrained-extrema-unit-sphere",
@@ -2881,7 +2868,6 @@ export const constrainedOptimizationOfQuadraticFormsDeterminingWhereExtremaAreAt
   ),
   prerequisites: ["constrained-optimization-of-quadratic-forms"],
   encompasses: [],
-  xp: 15,
   knowledgePoints: [
     {
       id: "where-extrema-are-attained",
@@ -3075,7 +3061,6 @@ export const singularValuesOfAMatrix: TopicDef = {
   ),
   prerequisites: ["constrained-optimization-of-quadratic-forms-determining-where-extrema-are-attained"],
   encompasses: [],
-  xp: 15,
   knowledgePoints: [
     {
       id: "singular-values-definition-properties",
@@ -3301,7 +3286,6 @@ export const computingTheSingularValuesOfAMatrix: TopicDef = {
   ),
   prerequisites: ["singular-values-of-a-matrix"],
   encompasses: [],
-  xp: 15,
   knowledgePoints: [
     {
       id: "compute-singular-values",
@@ -3550,7 +3534,6 @@ export const singularValueDecompositionOf2x2Matrices: TopicDef = {
   ),
   prerequisites: ["computing-the-singular-values-of-a-matrix"],
   encompasses: [],
-  xp: 16,
   knowledgePoints: [
     {
       id: "svd-2x2-full-rank",
@@ -3801,7 +3784,6 @@ export const singularValueDecompositionOf2x2MatricesWithZeroOrRepeatedEigenvalue
   ),
   prerequisites: ["singular-value-decomposition-of-2x2-matrices"],
   encompasses: [],
-  xp: 16,
   knowledgePoints: [
     {
       id: "svd-2x2-rank-one",
@@ -3978,7 +3960,6 @@ export const singularValueDecompositionOfLargerMatrices: TopicDef = {
   ),
   prerequisites: ["singular-value-decomposition-of-2x2-matrices-with-zero-or-repeated-eigenvalues"],
   encompasses: [],
-  xp: 16,
   knowledgePoints: [
     {
       id: "svd-outer-product-expansion",
@@ -4248,7 +4229,6 @@ export const singularValueDecompositionAndThePseudoinverseMatrix: TopicDef = {
   ),
   prerequisites: ["singular-value-decomposition-of-larger-matrices"],
   encompasses: [],
-  xp: 16,
   knowledgePoints: [
     {
       id: "moore-penrose-pseudoinverse",
@@ -4465,7 +4445,6 @@ export const leastSquaresSolutionOfALinearSystemWithoutCollinearity: TopicDef = 
   ),
   prerequisites: ["singular-value-decomposition-and-the-pseudoinverse-matrix"],
   encompasses: [],
-  xp: 15,
   knowledgePoints: [
     {
       id: "least-squares-normal-equations",
@@ -4666,7 +4645,6 @@ export const leastSquaresSolutionOfALinearSystemWithCollinearity: TopicDef = {
   ),
   prerequisites: ["least-squares-solution-of-a-linear-system-without-collinearity"],
   encompasses: [],
-  xp: 15,
   knowledgePoints: [
     {
       id: "least-squares-collinear-min-norm",
@@ -4855,7 +4833,6 @@ export const findingALeastSquaresSolutionUsingQrFactorization: TopicDef = {
   ),
   prerequisites: ["least-squares-solution-of-a-linear-system-with-collinearity"],
   encompasses: [],
-  xp: 15,
   knowledgePoints: [
     {
       id: "least-squares-qr-solution",
@@ -5048,7 +5025,6 @@ export const weightedLeastSquares: TopicDef = {
   ),
   prerequisites: ["finding-a-least-squares-solution-using-qr-factorization"],
   encompasses: [],
-  xp: 15,
   knowledgePoints: [
     {
       id: "weighted-least-squares-equations",
@@ -5216,7 +5192,6 @@ export const markovChains: TopicDef = {
   ),
   prerequisites: ["weighted-least-squares"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "markov-chains-transition",
@@ -5450,7 +5425,6 @@ export const steadyStateVectors: TopicDef = {
   ),
   prerequisites: ["markov-chains"],
   encompasses: [],
-  xp: 15,
   knowledgePoints: [
     {
       id: "markov-steady-state-vector",
@@ -5661,7 +5635,6 @@ export const linearRegressionWithMatrices: TopicDef = {
   ),
   prerequisites: ["steady-state-vectors"],
   encompasses: [],
-  xp: 15,
   knowledgePoints: [
     {
       id: "matrix-linear-regression",
@@ -5891,7 +5864,6 @@ export const polynomialRegressionWithMatrices: TopicDef = {
   ),
   prerequisites: ["linear-regression-with-matrices"],
   encompasses: [],
-  xp: 15,
   knowledgePoints: [
     {
       id: "matrix-polynomial-regression",
@@ -6137,7 +6109,6 @@ export const multipleLinearRegressionWithMatrices: TopicDef = {
   ),
   prerequisites: ["polynomial-regression-with-matrices"],
   encompasses: [],
-  xp: 16,
   knowledgePoints: [
     {
       id: "multiple-regression-hat-matrix",

@@ -43,7 +43,6 @@ export const fractionsAndDecimals: TopicDef = withIntro(
     summary: t("Convert terminating decimals to fractions and fractions to decimals.", "有限小数化分数，分数化小数。"),
     prerequisites: ["equivalent-fractions"],
     encompasses: [{ topic: "equivalent-fractions", weight: 0.4 }],
-    xp: 10,
     standards: ["CCSS.4.NF.C.6", "CCSS.7.NS.A.2.D"],
     knowledgePoints: [
       lesson(
@@ -177,7 +176,6 @@ export const decimalArithmetic: TopicDef = withIntro(
     summary: t("Line up decimal points to add and subtract; count decimal places to multiply.", "加减时对齐小数点；乘法时数小数位数。"),
     prerequisites: [],
     encompasses: [],
-    xp: 10,
     standards: ["CCSS.6.NS.B.3"],
     knowledgePoints: [
       lesson(
@@ -309,7 +307,6 @@ export const percents: TopicDef = withIntro(
     summary: t("Convert between percents, decimals and fractions.", "百分数、小数与分数互化。"),
     prerequisites: ["fractions-and-decimals"],
     encompasses: [{ topic: "fractions-and-decimals", weight: 0.4 }],
-    xp: 10,
     standards: ["CCSS.6.RP.A.3.C"],
     knowledgePoints: [
       lesson(
@@ -457,7 +454,6 @@ export const percentOfANumber: TopicDef = withIntro(
       { topic: "decimal-arithmetic", weight: 0.3 },
       { topic: "multiplying-fractions", weight: 0.3 },
     ],
-    xp: 14,
     standards: ["CCSS.6.RP.A.3.C"],
     knowledgePoints: [
       lesson(
@@ -682,7 +678,6 @@ export const percentChange: TopicDef = withIntro(
     ),
     prerequisites: ["percent-of-a-number"],
     encompasses: [{ topic: "percent-of-a-number", weight: 0.6 }],
-    xp: 12,
     standards: ["CCSS.7.RP.A.3"],
     knowledgePoints: [
       lesson(

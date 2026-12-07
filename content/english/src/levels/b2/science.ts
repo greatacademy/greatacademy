@@ -1679,7 +1679,6 @@ const deduction: TopicDef = {
   ),
   prerequisites: ["may-might-and-could"],
   encompasses: [{ topic: "may-might-and-could", weight: 0.3 }],
-  xp: 30,
   strand: "grammar",
   knowledgePoints: [
     point(
@@ -1870,7 +1869,6 @@ const pastModals: TopicDef = {
     { topic: "modals-of-deduction", weight: 0.4 },
     { topic: "present-perfect-or-past-simple", weight: 0.1 },
   ],
-  xp: 30,
   strand: "grammar",
   knowledgePoints: [
     point(

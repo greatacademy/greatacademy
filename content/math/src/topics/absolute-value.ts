@@ -290,7 +290,6 @@ export const absoluteValueExpressions: TopicDef = {
     { topic: "absolute-value", weight: 0.5 },
     { topic: "order-of-operations-with-integers", weight: 0.3 },
   ],
-  xp: 12,
   standards: ["CCSS.6.NS.C.7.C", "CCSS.7.NS.A.1.C"],
   intro: t(
     `The absolute value of a number is its distance from $0$ on the number line: $|-5| = 5$ and $|5| = 5$, because both numbers are $5$ steps from $0$. A distance has a size but no direction, so an absolute value is never negative.
@@ -569,7 +568,6 @@ export const rulesOfAbsoluteValue: TopicDef = {
   ),
   prerequisites: ["absolute-value-expressions", "operations-with-rational-numbers"],
   encompasses: [],
-  xp: 12,
   intro: t(
     `We can already evaluate $|-3 \\cdot 4|$: the product is $-12$, and $|-12| = 12$. Notice that $|-3| \\cdot |4| = 3 \\cdot 4 = 12$ as well. This is no accident. When we multiply two numbers, the **size** of the product is the product of the sizes, and the **sign** is decided separately, by how many of the numbers are negative. The absolute value keeps the size and throws the sign away, so
 
@@ -803,7 +801,6 @@ export const furtherRulesOfAbsoluteValue: TopicDef = {
     { topic: "rules-of-absolute-value", weight: 0.4 },
     { topic: "simplifying-expressions", weight: 0.3 },
   ],
-  xp: 14,
   intro: t(
     `The product rule $|ab| = |a| \\cdot |b|$ has a quiet consequence. Take $a = -1$: then $|-u| = |-1| \\cdot |u| = |u|$. A number and its opposite have the same absolute value, which makes sense, since they are the same distance from $0$.
 
@@ -1094,7 +1091,6 @@ export const absoluteValueEquations: TopicDef = {
   ),
   prerequisites: ["absolute-value-expressions", "two-step-equations"],
   encompasses: [{ topic: "two-step-equations", weight: 0.5 }],
-  xp: 14,
   standards: ["CCSS.HSA.CED.A.1"],
   intro: t(
     `The absolute value of a number is its distance from $0$. So the equation $|x| = 5$ asks: which numbers are $5$ units from $0$? There are two, one on each side:
@@ -1331,7 +1327,6 @@ export const furtherAbsoluteValueEquations: TopicDef = {
     { topic: "absolute-value-equations", weight: 0.7 },
     { topic: "equations-with-variables-on-both-sides", weight: 0.4 },
   ],
-  xp: 15,
   standards: ["CCSS.HSA.CED.A.1"],
   intro: t(
     `We can solve $|ax + b| = c$ by splitting it into $ax + b = c$ or $ax + b = -c$. The split works because the right side, $c$, is the value of the absolute value.
@@ -1620,7 +1615,6 @@ export const equationsConnectingAbsoluteValueAndLinearFunctions: TopicDef = {
   ),
   prerequisites: ["further-absolute-value-equations"],
   encompasses: [],
-  xp: 15,
   standards: ["CCSS.HSA.REI.A.1"],
   intro: t(
     `So far the right side of an absolute value equation has been a number, as in $|2x - 3| = 7$, or another absolute value. Now it may contain $x$, as in
@@ -1812,7 +1806,6 @@ export const absoluteValueEquationsWithExtraneousSolutions: TopicDef = {
   ),
   prerequisites: ["equations-connecting-absolute-value-and-linear-functions"],
   encompasses: [{ topic: "equations-connecting-absolute-value-and-linear-functions", weight: 0.8 }],
-  xp: 15,
   standards: ["CCSS.HSA.REI.A.2"],
   intro: t(
     `We solve $|ax + b| = cx + d$ by splitting it into two cases. Try it on $|x - 3| = 2x + 3$:
@@ -2077,7 +2070,6 @@ export const absoluteValueInequalities: TopicDef = {
     { topic: "compound-and-inequalities", weight: 0.4 },
     { topic: "compound-or-inequalities", weight: 0.4 },
   ],
-  xp: 18,
   standards: ["CCSS.HSA.CED.A.1"],
   intro: t(
     `The equation $|x| = 3$ picks out the two numbers $3$ units from $0$. An inequality asks for a whole range of distances instead.
@@ -2421,7 +2413,6 @@ export const absoluteValueGraphs: TopicDef = {
   ),
   prerequisites: ["absolute-value-expressions", "graphs-of-functions"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSF.IF.C.7.B", "CCSS.HSF.BF.B.3"],
   intro: t(
     `We graph a function by plotting points $(x, y)$. For $y = |x|$, a few values are
@@ -2612,7 +2603,6 @@ export const verticalReflectionsOfAbsoluteValueGraphs: TopicDef = {
   ),
   prerequisites: ["absolute-value-graphs"],
   encompasses: [{ topic: "absolute-value-graphs", weight: 0.6 }],
-  xp: 12,
   standards: ["CCSS.HSF.BF.B.3"],
   intro: t(
     `The graph of $y = |x - h| + k$ is the V of $y = |x|$ moved so that its vertex is at $(h, k)$. It always opens upward, because an absolute value is never negative.
@@ -2797,7 +2787,6 @@ export const stretchesOfAbsoluteValueGraphs: TopicDef = {
     { topic: "absolute-value-graphs", weight: 0.6 },
     { topic: "slope-of-a-line", weight: 0.2 },
   ],
-  xp: 14,
   standards: ["CCSS.HSF.BF.B.3"],
   intro: t(
     `The V of $y = |x|$ has two straight arms: to the right of $0$ it is the line $y = x$, with slope $1$, and to the left the line $y = -x$, with slope $-1$. Moving the V changes where it sits, but not how steep it is.
@@ -3036,7 +3025,6 @@ export const combiningTransformationsOfAbsoluteValueGraphs: TopicDef = {
     { topic: "stretches-of-absolute-value-graphs", weight: 0.3 },
     { topic: "absolute-value-graphs", weight: 0.4 },
   ],
-  xp: 16,
   standards: ["CCSS.HSF.BF.B.3", "CCSS.HSF.IF.C.7.B"],
   intro: t(
     `We have met three moves on the graph of $y = |x|$ one at a time: a minus sign in front reflects it in the $x$-axis, a factor $a$ stretches it vertically, and $|x - h| + k$ moves its vertex to $(h, k)$. One equation can make all three moves at once.
@@ -3341,7 +3329,6 @@ export const domainAndRangeOfAbsoluteValueFunctions: TopicDef = {
   ),
   prerequisites: ["combining-transformations-of-absolute-value-graphs", "range-of-a-function"],
   encompasses: [{ topic: "range-of-a-function", weight: 0.4 }],
-  xp: 15,
   standards: ["CCSS.HSF.IF.B.5"],
   intro: t(
     `The **domain** of a function is the set of inputs it accepts, and its **range** is the set of outputs it produces. We also know that the graph of $f(x) = a|x - h| + k$ is a V with vertex $(h, k)$, opening upward when $a > 0$ and downward when $a < 0$.
@@ -3673,7 +3660,6 @@ export const rootsOfAbsoluteValueFunctions: TopicDef = {
     { topic: "further-absolute-value-equations", weight: 0.4 },
     { topic: "roots-of-a-function", weight: 0.4 },
   ],
-  xp: 15,
   standards: ["CCSS.HSF.IF.C.7.B", "CCSS.HSA.REI.D.11"],
   intro: t(
     `A **root** of a function $f$ is an input $x$ with $f(x) = 0$; on the graph it is where the curve meets the $x$-axis. For an absolute value function, finding the roots means solving an absolute value equation, which we already know how to do: get the absolute value alone, then split.

@@ -65,7 +65,6 @@ export const theLimitOfANullSequence: TopicDef = {
   ),
   prerequisites: ["limits-of-sequences", "nested-quantifiers"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -222,7 +221,6 @@ export const provingTheLimitOfANullSequence: TopicDef = {
   ),
   prerequisites: ["the-limit-of-a-null-sequence"],
   encompasses: [{ topic: "the-limit-of-a-null-sequence", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -391,7 +389,6 @@ export const provingTheFiniteLimitOfASequence: TopicDef = {
   ),
   prerequisites: ["proving-the-limit-of-a-null-sequence"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -562,7 +559,6 @@ export const infiniteLimitsOfSequences: TopicDef = {
   ),
   prerequisites: ["the-limit-of-a-null-sequence"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -783,7 +779,6 @@ export const provingASequenceHasAnInfiniteLimit: TopicDef = {
   ),
   prerequisites: ["infinite-limits-of-sequences", "proving-the-limit-of-a-null-sequence"],
   encompasses: [{ topic: "infinite-limits-of-sequences", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1014,7 +1009,6 @@ export const injections: TopicDef = {
   ),
   prerequisites: ["sets-and-functions", "one-to-one-functions"],
   encompasses: [{ topic: "one-to-one-functions", weight: 0.2 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1177,7 +1171,6 @@ export const provingInjectivity: TopicDef = {
   ),
   prerequisites: ["injections", "direct-proof"],
   encompasses: [{ topic: "injections", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1428,7 +1421,6 @@ export const surjections: TopicDef = {
   ),
   prerequisites: ["sets-and-functions"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1614,7 +1606,6 @@ export const intoFunctions: TopicDef = {
   ),
   prerequisites: ["surjections"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1824,7 +1815,6 @@ export const provingSurjectivity: TopicDef = {
   ),
   prerequisites: ["surjections", "direct-proof"],
   encompasses: [{ topic: "surjections", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2081,7 +2071,6 @@ export const bijections: TopicDef = {
   ),
   prerequisites: ["proving-injectivity", "proving-surjectivity"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2341,7 +2330,6 @@ export const theFloorAndCeilingFunctions: TopicDef = {
   ),
   prerequisites: ["introduction-to-functions"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2574,7 +2562,6 @@ export const discreteInfiniteSetsWithEqualCardinality: TopicDef = {
   ),
   prerequisites: ["bijections", "cardinality-of-finite-sets"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2791,7 +2778,6 @@ export const continuousInfiniteSetsWithEqualCardinality: TopicDef = {
   ),
   prerequisites: ["bijections", "interval-notation"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2950,7 +2936,6 @@ export const cardinalityOfTheNaturalNumbersIntegersAndRationals: TopicDef = {
   ),
   prerequisites: ["discrete-infinite-sets-with-equal-cardinality"],
   encompasses: [{ topic: "discrete-infinite-sets-with-equal-cardinality", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -3202,7 +3187,6 @@ export const cantorsDiagonalArgument: TopicDef = {
   ),
   prerequisites: ["cardinality-of-the-natural-numbers-integers-and-rationals", "proof-by-contradiction"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -3365,7 +3349,6 @@ export const theCantorBernsteinSchroderTheorem: TopicDef = {
   ),
   prerequisites: ["continuous-infinite-sets-with-equal-cardinality", "cardinality-of-the-natural-numbers-integers-and-rationals"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -3588,7 +3571,6 @@ export const theCardinalityOfThePowerSetOfNaturalNumbers: TopicDef = {
   ),
   prerequisites: ["cantors-diagonal-argument", "power-sets"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -3783,7 +3765,6 @@ export const cantorsTheorem: TopicDef = {
   ),
   prerequisites: ["the-cardinality-of-the-power-set-of-natural-numbers", "the-cantor-bernstein-schroder-theorem"],
   encompasses: [{ topic: "cantors-diagonal-argument", weight: 0.2 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {

@@ -89,7 +89,6 @@ export const theAntiderivative: TopicDef = {
   ),
   prerequisites: ["differentiating-trigonometric-functions"],
   encompasses: [],
-  xp: 10,
   standards: [],
   intro: t(
     `Differentiation takes a function to its rate of change. Run it backwards and ask which function has derivative $\\cos x$. We know that the derivative of $\\sin x$ is $\\cos x$, so $\\sin x$ is one answer. So is $\\sin x + 5$, because a constant differentiates to $0$.
@@ -335,7 +334,6 @@ export const theConstantMultipleRuleForIndefiniteIntegrals: TopicDef = {
   summary: t("Integrate constant multiples of powers of x.", "求 x 的幂的常数倍的不定积分。"),
   prerequisites: ["the-antiderivative"],
   encompasses: [{ topic: "the-antiderivative", weight: 0.5 }],
-  xp: 8,
   standards: [],
   intro: t(
     `The power rule gives $\\int x^{2} \\, dx = \\frac{x^{3}}{3} + C$. A constant factor in front of the power stays as a factor: $\\int 5x^{2} \\, dx = \\frac{5x^{3}}{3} + C$.
@@ -462,7 +460,6 @@ export const theSumRuleForIndefiniteIntegrals: TopicDef = {
   ),
   prerequisites: ["the-constant-multiple-rule-for-indefinite-integrals"],
   encompasses: [{ topic: "the-constant-multiple-rule-for-indefinite-integrals", weight: 0.5 }],
-  xp: 10,
   standards: [],
   intro: t(
     `By the constant multiple rule, $\\int 6x^{2} \\, dx = 2x^{3} + C$ and $\\int 4x \\, dx = 2x^{2} + C$. The integral of $6x^{2} + 4x$ is the sum of these, $2x^{3} + 2x^{2} + C$, with a single constant.
@@ -621,7 +618,6 @@ export const integratingTheReciprocalFunction: TopicDef = {
   summary: t("Integrate 1/x as ln|x|, alone and within sums and quotients.", "把 1/x 积分为 ln|x|，包括在和式与商中的情形。"),
   prerequisites: ["the-sum-rule-for-indefinite-integrals"],
   encompasses: [{ topic: "the-sum-rule-for-indefinite-integrals", weight: 0.3 }],
-  xp: 8,
   standards: [],
   intro: t(
     `The power rule integrates every power of $x$ except one. For $x^{-1}$ the new exponent would be $0$, and the rule would divide by $0$. Another function steps in: the derivative of $\\ln x$ is $\\frac{1}{x}$, so $\\ln x$ is an antiderivative of $\\frac{1}{x}$ for $x > 0$.
@@ -761,7 +757,6 @@ export const integratingExponentialFunctions: TopicDef = {
   summary: t("Integrate natural and general exponential functions.", "求自然指数函数和一般指数函数的积分。"),
   prerequisites: ["the-sum-rule-for-indefinite-integrals"],
   encompasses: [],
-  xp: 8,
   standards: [],
   intro: t(
     `The derivative of $e^{x}$ is $e^{x}$, so $e^{x}$ is its own antiderivative: $\\int e^{x} \\, dx = e^{x} + C$. With the sum rule, $\\int (e^{x} + 2x) \\, dx = e^{x} + x^{2} + C$.
@@ -955,7 +950,6 @@ export const integratingTrigonometricFunctions: TopicDef = {
   ),
   prerequisites: ["the-sum-rule-for-indefinite-integrals"],
   encompasses: [{ topic: "the-sum-rule-for-indefinite-integrals", weight: 0.3 }],
-  xp: 10,
   standards: [],
   intro: t(
     `Each derivative rule for a trigonometric function gives an integral. The derivative of $\\sin x$ is $\\cos x$, so $\\int \\cos x \\, dx = \\sin x + C$. With the sum rule, $\\int (\\cos x + 2x) \\, dx = \\sin x + x^{2} + C$.
@@ -1018,7 +1012,6 @@ export const integrationUsingInverseTrigonometricFunctions: TopicDef = {
   ),
   prerequisites: ["integrating-trigonometric-functions", "differentiating-inverse-reciprocal-trigonometric-functions"],
   encompasses: [],
-  xp: 10,
   standards: [],
   intro: t(
     `The derivative of $\\arctan x$ is $\\frac{1}{1 + x^{2}}$. Reversed, this gives $\\int \\frac{1}{1 + x^{2}} \\, dx = \\arctan x + C$: an integrand with no power, exponential or trigonometric antiderivative still has a simple one.
@@ -1177,7 +1170,6 @@ export const integratingHyperbolicFunctions: TopicDef = {
   ),
   prerequisites: ["integrating-exponential-functions", "differentiating-reciprocal-hyperbolic-functions"],
   encompasses: [],
-  xp: 10,
   standards: [],
   intro: t(
     `Since $\\sinh x = \\frac{e^{x} - e^{-x}}{2}$, integrating the two exponentials gives $\\frac{e^{x} + e^{-x}}{2}$, which is $\\cosh x$. So $\\int \\sinh x \\, dx = \\cosh x + C$.
@@ -1269,7 +1261,6 @@ export const integrationUsingInverseHyperbolicFunctions: TopicDef = {
     "differentiating-inverse-hyperbolic-functions",
   ],
   encompasses: [],
-  xp: 10,
   standards: [],
   intro: t(
     `The arcsine rule gives $\\int \\frac{1}{\\sqrt{1 - x^{2}}} \\, dx = \\arcsin x + C$. Change the sign under the root and the inverse hyperbolic sine answers instead: the derivative of $\\operatorname{arsinh} x$ is $\\frac{1}{\\sqrt{x^{2} + 1}}$, so $\\int \\frac{1}{\\sqrt{x^{2} + 1}} \\, dx = \\operatorname{arsinh} x + C$.
@@ -1477,7 +1468,6 @@ export const integrationUsingInverseReciprocalHyperbolicFunctions: TopicDef = {
   ),
   prerequisites: ["integration-using-inverse-hyperbolic-functions", "differentiating-inverse-reciprocal-hyperbolic-functions"],
   encompasses: [],
-  xp: 10,
   standards: [],
   intro: t(
     `The derivative of $\\operatorname{arsech} x$ is $-\\frac{1}{x\\sqrt{1 - x^{2}}}$ for $0 < x < 1$. Reversed, $\\int \\frac{1}{x\\sqrt{1 - x^{2}}} \\, dx = -\\operatorname{arsech} x + C$, with a minus sign.

@@ -273,7 +273,6 @@ export const multipleMatching: TopicDef = examTopic({
   strand: "reading",
   prerequisites: ["making-inferences"],
   encompasses: [{ topic: "making-inferences", weight: 0.3 }],
-  xp: 10,
   points: [
     point(
       "fce-matching-facts",

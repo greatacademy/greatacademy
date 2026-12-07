@@ -35,7 +35,6 @@ export function topic(
     summary: text(summary),
     prerequisites: [...prerequisites],
     encompasses: encompasses.map(([encompassed, weight]) => ({ topic: encompassed, weight })),
-    xp: 10,
     standards: [],
     knowledgePoints: [...knowledgePoints],
   };

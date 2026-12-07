@@ -589,7 +589,6 @@ export const literaryAnalysisTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["point-of-view"],
     encompasses: [{ topic: "point-of-view", weight: 0.4 }],
-    xp: 12,
     knowledgePoints: [
       point(
         "limited-or-omniscient",
@@ -637,7 +636,6 @@ export const literaryAnalysisTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["theme"],
     encompasses: [{ topic: "theme", weight: 0.2 }],
-    xp: 16,
     knowledgePoints: [
       point(
         "reading-a-symbol",
@@ -675,7 +673,6 @@ export const literaryAnalysisTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["plot-and-conflict"],
     encompasses: [],
-    xp: 16,
     knowledgePoints: [
       point(
         "three-kinds-of-irony",
@@ -699,7 +696,6 @@ export const literaryAnalysisTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["plot-and-conflict"],
     encompasses: [{ topic: "plot-and-conflict", weight: 0.2 }],
-    xp: 14,
     knowledgePoints: [
       point(
         "hints-and-memories",
@@ -728,7 +724,6 @@ export const literaryAnalysisTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["theme"],
     encompasses: [{ topic: "theme", weight: 0.2 }],
-    xp: 14,
     knowledgePoints: [
       point(
         "the-quotation-that-proves",

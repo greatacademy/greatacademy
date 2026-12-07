@@ -458,7 +458,6 @@ export const findingTrigonometricRatiosOfQuadrantalAngles: TopicDef = {
   ),
   prerequisites: ["extending-the-trigonometric-ratios-using-angles-in-radians"],
   encompasses: [{ topic: "extending-the-trigonometric-ratios-using-the-unit-circle", weight: 0.3 }],
-  xp: 12,
   standards: ["CCSS.HSF.TF.A.2"],
   intro: t(
     `For any angle $\\theta$ in standard position, the terminal side meets the unit circle at the point $(\\cos \\theta, \\sin \\theta)$, and the other four ratios are quotients of those two coordinates. For most angles finding that point takes a triangle. When the terminal side lies on an axis, no triangle is needed: the point is one of the four places where the circle crosses the axes, and every coordinate is $0$, $1$ or $-1$.
@@ -616,7 +615,6 @@ export const trigonometricRatiosOfQuadrantalAnglesOutsideTheStandardRange: Topic
     { topic: "extending-the-trigonometric-ratios-to-large-angles", weight: 0.3 },
     { topic: "coterminal-angles", weight: 0.3 },
   ],
-  xp: 12,
   standards: ["CCSS.HSF.TF.A.2"],
   intro: t(
     `The ratios of $0^\\circ$, $90^\\circ$, $180^\\circ$ and $270^\\circ$ come straight from the points where the unit circle crosses the axes. An angle such as $630^\\circ$ or $-90^\\circ$ also ends on an axis, and its ratios depend only on where its terminal side ends. Coterminal angles, which differ by whole turns, end in the same place, so they have the same ratios.
@@ -702,7 +700,6 @@ export const findingTrigonometricRatiosOfSpecialAnglesUsingTheUnitCircle: TopicD
     { topic: "extending-the-trigonometric-ratios-using-angles-in-radians", weight: 0.3 },
     { topic: "special-trigonometric-ratios", weight: 0.4 },
   ],
-  xp: 15,
   standards: ["CCSS.HSF.TF.A.2", "CCSS.HSF.TF.A.3"],
   intro: t(
     `The special right triangles give the exact sides for $30^\\circ$, $45^\\circ$ and $60^\\circ$: with hypotenuse $1$, the legs of the $30^\\circ$–$60^\\circ$–$90^\\circ$ triangle are $\\frac{1}{2}$ and $\\frac{\\sqrt{3}}{2}$, and those of the $45^\\circ$–$45^\\circ$–$90^\\circ$ triangle are both $\\frac{\\sqrt{2}}{2}$. On the unit circle the hypotenuse is a radius, so these legs are the coordinates of a point. That gives exact values at every multiple of $30^\\circ$ and $45^\\circ$, not just in Quadrant I.
@@ -929,7 +926,6 @@ export const evaluatingTrigonometricExpressions: TopicDef = {
     "finding-trigonometric-ratios-of-quadrantal-angles",
   ],
   encompasses: [{ topic: "finding-trigonometric-ratios-of-special-angles-using-the-unit-circle", weight: 0.6 }],
-  xp: 14,
   standards: ["CCSS.HSF.TF.A.3"],
   intro: t(
     `Every special and quadrantal angle now has exact ratios: numbers such as $\\frac{1}{2}$, $\\frac{\\sqrt{3}}{2}$ or $-1$. An expression in these ratios is therefore an expression in numbers, and it can be simplified exactly, where a calculator would only give a rounded decimal.
@@ -1070,7 +1066,6 @@ export const furtherExtensionsOfTheSpecialTrigonometricRatios: TopicDef = {
     { topic: "finding-trigonometric-ratios-of-special-angles-using-the-unit-circle", weight: 0.6 },
     { topic: "the-reciprocal-trigonometric-ratios", weight: 0.3 },
   ],
-  xp: 15,
   standards: ["CCSS.HSF.TF.A.2", "CCSS.HSF.TF.A.3"],
   intro: t(
     `The sine, cosine and tangent of every special angle come from its point on the unit circle. The other three ratios are their reciprocals, $\\csc \\theta = \\frac{1}{\\sin \\theta}$, $\\sec \\theta = \\frac{1}{\\cos \\theta}$ and $\\cot \\theta = \\frac{1}{\\tan \\theta}$, so the same point gives all six.
@@ -1521,7 +1516,6 @@ export const graphingSineAndCosine: TopicDef = {
     { topic: "finding-trigonometric-ratios-of-quadrantal-angles", weight: 0.3 },
     { topic: "periodic-functions", weight: 0.3 },
   ],
-  xp: 15,
   standards: ["CCSS.HSF.IF.C.7e", "CCSS.HSF.TF.A.2"],
   intro: t(
     `As an angle $x$ turns, its point $(\\cos x, \\sin x)$ travels around the unit circle, and after a full turn of $2\\pi$ it starts over. Plotting the height $\\sin x$ against $x$ turns that circular motion into a graph, a wave that repeats every $2\\pi$.
@@ -1584,7 +1578,6 @@ export const graphingTangentAndCotangent: TopicDef = {
   ),
   prerequisites: ["graphing-sine-and-cosine", "further-extensions-of-the-special-trigonometric-ratios"],
   encompasses: [{ topic: "further-extensions-of-the-special-trigonometric-ratios", weight: 0.3 }],
-  xp: 15,
   standards: ["CCSS.HSF.IF.C.7e"],
   intro: t(
     `The graphs of sine and cosine show both coordinates of the point on the unit circle. Their quotient $\\tan x = \\frac{\\sin x}{\\cos x}$ has a graph of a new kind: wherever $\\cos x = 0$ there is nothing to plot, and near those places the quotient becomes huge.
@@ -1646,7 +1639,6 @@ export const graphingSecantAndCosecant: TopicDef = {
   ),
   prerequisites: ["graphing-tangent-and-cotangent"],
   encompasses: [{ topic: "graphing-sine-and-cosine", weight: 0.3 }],
-  xp: 15,
   standards: ["CCSS.HSF.IF.C.7e"],
   intro: t(
     `The secant and cosecant are the reciprocals of cosine and sine, so each of their graphs is built from a wave you already know: take the reciprocal of every height. Where the wave is $0$ the reciprocal does not exist, which gives an asymptote; where the wave is $1$ or $-1$ the reciprocal is the same number.
@@ -2467,7 +2459,6 @@ export const describingPropertiesOfTheSineFunction: TopicDef = {
     { topic: "local-extrema", weight: 0.2 },
     { topic: "periodic-functions", weight: 0.2 },
   ],
-  xp: 16,
   standards: ["CCSS.HSF.IF.B.4", "CCSS.HSF.TF.A.4"],
   intro: t(
     `You have drawn the graph of $y = \\sin x$ and met even and odd functions and local extrema. Now read those features off the graph and say them precisely: the inputs and outputs it allows, how it repeats, its symmetry, where it is $0$, highest or lowest, and where it rises or falls. These properties let you answer questions about sine without drawing it each time.
@@ -2511,7 +2502,6 @@ export const describingPropertiesOfTheCosineFunction: TopicDef = {
     { topic: "even-and-odd-functions", weight: 0.2 },
     { topic: "local-extrema", weight: 0.2 },
   ],
-  xp: 15,
   standards: ["CCSS.HSF.IF.B.4", "CCSS.HSF.TF.A.4"],
   intro: t(
     `You can now describe sine: its range, period, symmetry, zeros, extrema and monotony. Cosine has the same shape, shifted, so every property of sine carries over once you know the shift. Knowing them lets you answer questions about cosine at once.
@@ -2551,7 +2541,6 @@ export const describingPropertiesOfTheTangentFunction: TopicDef = {
   ),
   prerequisites: ["describing-properties-of-the-cosine-function", "graphing-tangent-and-cotangent"],
   encompasses: [{ topic: "graphing-tangent-and-cotangent", weight: 0.4 }],
-  xp: 15,
   standards: ["CCSS.HSF.IF.B.4", "CCSS.HSF.TF.A.4"],
   intro: t(
     `You know the properties of sine and cosine and have graphed $y = \\tan x$. Since $\\tan x = \\frac{\\sin x}{\\cos x}$, its properties follow from theirs, but they look different: tangent has gaps, takes every value, and repeats twice as often. Describing them precisely tells you where tangent can be used and what it does there.
@@ -2591,7 +2580,6 @@ export const describingPropertiesOfTheSecantFunction: TopicDef = {
   ),
   prerequisites: ["describing-properties-of-the-tangent-function", "graphing-secant-and-cosecant"],
   encompasses: [{ topic: "graphing-secant-and-cosecant", weight: 0.4 }],
-  xp: 15,
   standards: ["CCSS.HSF.IF.B.4"],
   intro: t(
     `You know the properties of cosine and have graphed $y = \\sec x$. Since $\\sec x = \\frac{1}{\\cos x}$, each property of secant comes from one of cosine: where cosine is $0$ secant is not defined, where cosine is large secant is small, and the other way around. Describing them lets you answer questions about secant from what you know of cosine.
@@ -2631,7 +2619,6 @@ export const describingPropertiesOfTheCosecantFunction: TopicDef = {
   ),
   prerequisites: ["describing-properties-of-the-secant-function"],
   encompasses: [{ topic: "graphing-secant-and-cosecant", weight: 0.3 }],
-  xp: 15,
   standards: ["CCSS.HSF.IF.B.4"],
   intro: t(
     `You have described secant from cosine. Cosecant is to sine what secant is to cosine: $\\csc x = \\frac{1}{\\sin x}$. So its properties come from those of sine in the same way, and you can find them without new work.
@@ -2671,7 +2658,6 @@ export const describingPropertiesOfTheCotangentFunction: TopicDef = {
   ),
   prerequisites: ["describing-properties-of-the-tangent-function"],
   encompasses: [{ topic: "graphing-tangent-and-cotangent", weight: 0.3 }],
-  xp: 15,
   standards: ["CCSS.HSF.IF.B.4"],
   intro: t(
     `You have described tangent. Cotangent is its reciprocal, $\\cot x = \\frac{\\cos x}{\\sin x}$, so the zeros and asymptotes of the two trade places, and where tangent rises cotangent falls. These properties let you work with cotangent directly.

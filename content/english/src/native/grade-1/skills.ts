@@ -24,7 +24,6 @@ const whoAndWhere = topic("reading", {
     "你给朋友讲动画片时，朋友总会问两个问题：*里面有谁？* 和 *在哪里发生？* 读故事也是一样！这节课我们来找出短故事里的人物和地点。",
   ],
   after: ["starting-a-sentence-with-a-capital"],
-  xp: 10,
   points: [
     choose(
       "who-is-in-the-story",
@@ -139,7 +138,6 @@ const order = topic("reading", {
     "想想下雨天出门：你总是先穿上雨靴，再去踩水坑！故事也讲究先后顺序——先发生什么、再发生什么、最后发生什么。这节课我们来理清故事的顺序。",
   ],
   after: ["who-and-where-in-a-story"],
-  xp: 10,
   points: [
     choose(
       "what-happens-first",
@@ -254,7 +252,6 @@ const facts = topic("reading", {
     "翻开一本讲青蛙的书，你会读到：*Frogs have long sticky tongues.*（青蛙有又长又黏的舌头。）这是一条**事实**——真实世界里真的如此。这节课我们来在短文里找事实，并分辨故事和事实。",
   ],
   after: ["reading-sight-words"],
-  xp: 10,
   points: [
     choose(
       "answers-in-the-text",
@@ -378,7 +375,6 @@ const rhymes = topic("reading", {
     "念一句童谣：*One, two, buckle my shoe!* 注意到了吗，*two* 和 *shoe* 结尾的发音一样？这就是**押韵**。这节课我们来找押韵词，并把小诗的韵脚补全。",
   ],
   after: ["reading-short-vowel-words"],
-  xp: 10,
   points: [
     choose(
       "which-word-rhymes",
@@ -493,7 +489,6 @@ const syllables = topic("reading", {
     "慢慢念自己的名字，每读一拍就拍一下手——*Li-ly* 拍两下，*Sam* 拍一下！每个词都有节奏，叫做**音节**。拍出音节，就能把长词拆成小块来读。",
   ],
   after: ["reading-words-with-blends"],
-  xp: 10,
   points: [
     choose(
       "how-many-claps",
@@ -617,7 +612,6 @@ const whole = topic("writing", {
     "想象朋友跑过来只说了一句：*The brown puppy.* 你一定会眨眨眼问：*小狗怎么了？* 要把意思说完整，一个句子必须既有**谁**，又有**做什么**。",
   ],
   after: ["action-words"],
-  xp: 10,
   points: [
     choose(
       "is-it-a-whole-sentence",
@@ -738,7 +732,6 @@ const more = topic("writing", {
     "比一比这两句话：*I saw a bug.* 和 *I saw a **shiny** bug.* 加上一个描述词，平淡的句子立刻有了画面感！这节课我们来把描述词放到对的位置，并选出贴切的词。",
   ],
   after: ["a-sentence-tells-a-whole-idea", "describing-words"],
-  xp: 10,
   points: [
     choose(
       "the-sentence-that-tells-more",
@@ -859,7 +852,6 @@ const steps = topic("writing", {
     "想教朋友折纸飞机吗？你得把步骤按顺序讲清楚——先折这一步，再折那一步！**First**、**Next**、**Then**、**Last** 就像路标，带着读者从头做到尾。",
   ],
   after: ["what-happens-first-next-and-last", "a-sentence-tells-a-whole-idea"],
-  xp: 10,
   points: [
     choose(
       "the-order-word",

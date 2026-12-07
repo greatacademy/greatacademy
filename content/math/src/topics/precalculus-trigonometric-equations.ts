@@ -835,7 +835,6 @@ export const elementaryTrigonometricEquationsContainingSine: TopicDef = {
   ),
   prerequisites: ["graphing-the-inverse-sine-function"],
   encompasses: [],
-  xp: 16,
   standards: ["CCSS.HSF.TF.C.9"],
   intro: t(
     `Where is $\\sin x = \\frac{1}{2}$? On the unit circle sine is the height of the point, and the horizontal line at height $\\frac{1}{2}$ meets the circle twice: at $30^{\\circ}$ in Quadrant I, and at its mirror image $180^{\\circ} - 30^{\\circ} = 150^{\\circ}$ in Quadrant II.
@@ -1014,7 +1013,6 @@ export const elementaryTrigonometricEquationsContainingCosine: TopicDef = {
   ),
   prerequisites: ["elementary-trigonometric-equations-containing-sine"],
   encompasses: [],
-  xp: 16,
   standards: ["CCSS.HSF.TF.C.9"],
   intro: t(
     `Where is $\\cos x = \\frac{1}{2}$? Cosine is the first coordinate of the point on the unit circle, and the vertical line through $\\frac{1}{2}$ meets the circle twice: at $60^{\\circ}$ above the axis, and at its mirror image $360^{\\circ} - 60^{\\circ} = 300^{\\circ}$ below it.
@@ -1192,7 +1190,6 @@ export const elementaryTrigonometricEquationsContainingTangent: TopicDef = {
   ),
   prerequisites: ["elementary-trigonometric-equations-containing-sine"],
   encompasses: [],
-  xp: 16,
   standards: ["CCSS.HSF.TF.C.9"],
   intro: t(
     `Solve $\\tan x = 1$. Tangent is sine over cosine, so we need sine and cosine to be equal. That happens at $45^{\\circ}$, where both are $\\frac{\\sqrt{2}}{2}$, and half a turn later at $225^{\\circ}$, where both are $-\\frac{\\sqrt{2}}{2}$.
@@ -1358,7 +1355,6 @@ export const elementaryTrigonometricEquationsContainingSecant: TopicDef = {
   ),
   prerequisites: ["elementary-trigonometric-equations-containing-cosine"],
   encompasses: [{ topic: "elementary-trigonometric-equations-containing-cosine", weight: 0.5 }],
-  xp: 16,
   standards: ["CCSS.HSF.TF.C.9"],
   intro: t(
     `Solve $\\sec x = 2$. Secant is one over cosine, so the equation says $\\cos x = \\frac{1}{2}$, which holds at $x = \\frac{\\pi}{3}$ and $x = \\frac{5\\pi}{3}$. But $\\sec x = \\frac{1}{2}$ would need $\\cos x = 2$, which never happens.
@@ -1536,7 +1532,6 @@ export const elementaryTrigonometricEquationsContainingCosecant: TopicDef = {
   summary: t("Solve csc(x) = c by converting to sin(x) = 1/c.", "通过将 csc(x) = c 转化为 sin(x) = 1/c 求解三角方程。"),
   prerequisites: ["elementary-trigonometric-equations-containing-sine"],
   encompasses: [{ topic: "elementary-trigonometric-equations-containing-sine", weight: 0.5 }],
-  xp: 16,
   standards: ["CCSS.HSF.TF.C.9"],
   intro: t(
     `Solve $\\csc x = -2$. Cosecant is one over sine, so this says $\\sin x = -\\frac{1}{2}$, which holds at $x = \\frac{7\\pi}{6}$ and $x = \\frac{11\\pi}{6}$.
@@ -1717,7 +1712,6 @@ export const elementaryTrigonometricEquationsContainingCotangent: TopicDef = {
   ),
   prerequisites: ["elementary-trigonometric-equations-containing-tangent"],
   encompasses: [{ topic: "elementary-trigonometric-equations-containing-tangent", weight: 0.5 }],
-  xp: 16,
   standards: ["CCSS.HSF.TF.C.9"],
   intro: t(
     `Solve $\\cot x = \\sqrt{3}$. Cotangent is one over tangent, so $\\tan x = \\frac{1}{\\sqrt{3}} = \\frac{\\sqrt{3}}{3}$, which holds at $\\frac{\\pi}{6}$ and half a turn later at $\\frac{7\\pi}{6}$.
@@ -1891,7 +1885,6 @@ export const generalSolutionsOfElementaryTrigonometricEquations: TopicDef = {
   ),
   prerequisites: ["elementary-trigonometric-equations-containing-cosine", "elementary-trigonometric-equations-containing-tangent"],
   encompasses: [],
-  xp: 16,
   standards: ["CCSS.HSF.TF.C.9"],
   intro: t(
     `In one turn, $\\sin x = \\frac{1}{2}$ holds at $x = \\frac{\\pi}{6}$ and $x = \\frac{5\\pi}{6}$. Sine repeats every $2\\pi$, so adding any whole number of turns gives another solution, and every real solution is one of
@@ -2055,7 +2048,6 @@ export const generalSolutionsOfTrigonometricEquationsWithTransformedFunctions: T
   ),
   prerequisites: ["general-solutions-of-elementary-trigonometric-equations"],
   encompasses: [{ topic: "general-solutions-of-elementary-trigonometric-equations", weight: 0.5 }],
-  xp: 18,
   standards: ["CCSS.HSF.TF.C.9"],
   intro: t(
     `Solve $\\tan(2x) = 1$ for all real $x$. Treat $2x$ as one angle: tangent is $1$ at $\\frac{\\pi}{4}$ and every $\\pi$ from there, so $2x = \\frac{\\pi}{4} + k\\pi$. Dividing by $2$ divides the spacing too:
@@ -2203,7 +2195,6 @@ export const trigonometricEquationsContainingTransformedSineFunctions: TopicDef 
   ),
   prerequisites: ["general-solutions-of-trigonometric-equations-with-transformed-functions"],
   encompasses: [{ topic: "general-solutions-of-trigonometric-equations-with-transformed-functions", weight: 0.5 }],
-  xp: 18,
   standards: ["CCSS.HSF.TF.C.9"],
   intro: t(
     `Solve $\\sin(2x) = \\frac{1}{2}$ for $x$ in $[0, 2\\pi)$. As $x$ runs over $[0, 2\\pi)$, the inner angle $2x$ runs over $[0, 4\\pi)$, two full turns. Sine is $\\frac{1}{2}$ twice in each turn:
@@ -2336,7 +2327,6 @@ export const trigonometricEquationsContainingTransformedCosineFunctions: TopicDe
   ),
   prerequisites: ["general-solutions-of-trigonometric-equations-with-transformed-functions"],
   encompasses: [{ topic: "general-solutions-of-trigonometric-equations-with-transformed-functions", weight: 0.5 }],
-  xp: 18,
   standards: ["CCSS.HSF.TF.C.9"],
   intro: t(
     `Solve $\\cos(2x) = 0$ for $x$ in $[0, 2\\pi)$. The inner angle $2x$ runs over $[0, 4\\pi)$, and cosine is $0$ at the top and bottom of the circle in each of the two turns:
@@ -2470,7 +2460,6 @@ export const trigonometricEquationsContainingTransformedTangentFunctions: TopicD
   ),
   prerequisites: ["general-solutions-of-trigonometric-equations-with-transformed-functions"],
   encompasses: [{ topic: "general-solutions-of-trigonometric-equations-with-transformed-functions", weight: 0.5 }],
-  xp: 18,
   standards: ["CCSS.HSF.TF.C.9"],
   intro: t(
     `Solve $\\tan(2x) = \\sqrt{3}$ for $x$ in $[0, \\pi)$. The inner angle $2x$ runs over $[0, 2\\pi)$, two periods of tangent, and tangent is $\\sqrt{3}$ once in each:
@@ -2602,7 +2591,6 @@ export const solvingTrigonometricEquationsUsingTheSinCosTanIdentity: TopicDef = 
     "writing-sums-of-trigonometric-functions-in-amplitude-phase-form",
   ],
   encompasses: [{ topic: "elementary-trigonometric-equations-containing-tangent", weight: 0.5 }],
-  xp: 18,
   standards: ["CCSS.HSF.TF.C.9"],
   intro: t(
     `Solve $\\sin x = \\sqrt{3}\\cos x$ on $[0, 2\\pi)$. Where $\\cos x = 0$, $\\sin x = \\pm 1$, so the left side is not zero while the right side is; those angles are not solutions. Everywhere else we may divide by $\\cos x$:
@@ -2792,7 +2780,6 @@ export const solvingTrigonometricEquationsUsingTheZeroProductProperty: TopicDef 
     { topic: "elementary-trigonometric-equations-containing-sine", weight: 0.3 },
     { topic: "elementary-trigonometric-equations-containing-cosine", weight: 0.3 },
   ],
-  xp: 18,
   standards: ["CCSS.HSF.TF.C.9"],
   intro: t(
     `Solve $2\\sin x\\cos x - \\sin x = 0$ on $[0, 2\\pi)$. Factor out $\\sin x$:
@@ -3084,7 +3071,6 @@ export const quadraticTrigonometricEquationsContainingSineOrCosine: TopicDef = {
     "simplifying-expressions-using-the-pythagorean-identity",
   ],
   encompasses: [{ topic: "solving-trigonometric-equations-using-the-zero-product-property", weight: 0.5 }],
-  xp: 20,
   standards: ["CCSS.HSF.TF.C.9"],
   intro: t(
     `Solve $2\\sin^2 x - \\sin x - 1 = 0$ on $[0, 2\\pi)$. With $t = \\sin x$ this is the quadratic $2t^2 - t - 1 = 0$, which factors:
@@ -3422,7 +3408,6 @@ export const quadraticTrigonometricEquationsContainingTangentOrCotangent: TopicD
     "simplifying-expressions-using-the-secant-tangent-identity",
   ],
   encompasses: [{ topic: "quadratic-trigonometric-equations-containing-sine-or-cosine", weight: 0.3 }],
-  xp: 20,
   standards: ["CCSS.HSF.TF.C.9"],
   intro: t(
     `Solve $\\tan^2 x - 1 = 0$ on $[0, 2\\pi)$. Factor as a difference of squares:

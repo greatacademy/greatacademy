@@ -1188,7 +1188,6 @@ export const sentenceTopics: readonly TopicDef[] = [
     ),
     prerequisites: [],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       point(
         "complete-subject",
@@ -1283,7 +1282,6 @@ export const sentenceTopics: readonly TopicDef[] = [
     ),
     prerequisites: [],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       point(
         "nouns",
@@ -1351,7 +1349,6 @@ export const sentenceTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["subjects-and-predicates"],
     encompasses: [{ topic: "subjects-and-predicates", weight: 0.4 }],
-    xp: 12,
     knowledgePoints: [
       point(
         "missing-part",
@@ -1419,7 +1416,6 @@ export const sentenceTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["subjects-and-predicates"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       point(
         "choosing-tense",
@@ -1470,7 +1466,6 @@ export const sentenceTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["simple-verb-tenses"],
     encompasses: [{ topic: "simple-verb-tenses", weight: 0.2 }],
-    xp: 12,
     knowledgePoints: [
       point(
         "basic-agreement",
@@ -1520,7 +1515,6 @@ export const sentenceTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["nouns-and-pronouns"],
     encompasses: [{ topic: "nouns-and-pronouns", weight: 0.3 }],
-    xp: 10,
     knowledgePoints: [
       point(
         "matching-antecedent",

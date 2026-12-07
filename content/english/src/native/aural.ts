@@ -321,7 +321,6 @@ function listeningTopic(
     intro: intro.listening,
     prerequisites,
     encompasses: [],
-    xp: 15,
     strand: "listening",
     knowledgePoints: [
       point("passages", t("Passages you hear", "听到的篇章"), watched(listeningExplanation(band), watch?.passages), listen),
@@ -381,7 +380,6 @@ function readingAloudTopic(
     intro: intro.aloud,
     prerequisites: [listening],
     encompasses: [],
-    xp: 10,
     strand: "speaking",
     spoken: LANGUAGE,
     knowledgePoints: [
@@ -481,7 +479,6 @@ function fluencyTopic(grade: string, readingUnits: readonly ReadingUnitDef[], pr
     ),
     prerequisites: [prerequisite],
     encompasses: [],
-    xp: 10,
     strand: "speaking",
     spoken: LANGUAGE,
     knowledgePoints: [

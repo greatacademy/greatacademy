@@ -110,7 +110,6 @@ export const batchSpec = (b: BatchLines): BatchSpec => {
     prerequisites: ["context-clues"],
     encompasses: fromClues,
     words,
-    xp: Math.max(10, Math.round(words.length * 1.5)),
   };
 };
 

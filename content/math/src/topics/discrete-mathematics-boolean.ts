@@ -321,7 +321,6 @@ export const booleanFunctions: TopicDef = {
   ),
   prerequisites: ["truth-tables"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -597,7 +596,6 @@ export const booleanFunctionsAndLogicalOperations: TopicDef = {
   ),
   prerequisites: ["boolean-functions", "logical-equivalence"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -857,7 +855,6 @@ export const disjunctiveNormalForms: TopicDef = {
   ),
   prerequisites: ["boolean-functions-and-logical-operations", "de-morgans-laws-for-logic"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1006,7 +1003,6 @@ export const principalDisjunctiveNormalForms: TopicDef = {
   ),
   prerequisites: ["disjunctive-normal-forms"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1044,7 +1040,6 @@ export const conjunctiveNormalForms: TopicDef = {
   ),
   prerequisites: ["disjunctive-normal-forms"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1082,7 +1077,6 @@ export const principalConjunctiveNormalForms: TopicDef = {
   ),
   prerequisites: ["conjunctive-normal-forms", "principal-disjunctive-normal-forms"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1120,7 +1114,6 @@ export const booleanPolynomials: TopicDef = {
   ),
   prerequisites: ["boolean-functions-and-logical-operations"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1267,7 +1260,6 @@ export const simplifyingLogicalExpressionsUsingKarnaughMaps: TopicDef = {
   ),
   prerequisites: ["principal-disjunctive-normal-forms"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1408,7 +1400,6 @@ export const truthPreservingBooleanFunctions: TopicDef = {
   ),
   prerequisites: ["boolean-functions-and-logical-operations"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1599,7 +1590,6 @@ export const selfDualBooleanFunctions: TopicDef = {
   ),
   prerequisites: ["truth-preserving-boolean-functions"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1751,7 +1741,6 @@ export const monotonicBooleanFunctions: TopicDef = {
   ),
   prerequisites: ["truth-preserving-boolean-functions"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1910,7 +1899,6 @@ export const affineBooleanFunctions: TopicDef = {
   ),
   prerequisites: ["boolean-polynomials"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2204,7 +2192,6 @@ export const functionallyCompleteSets: TopicDef = {
   ),
   prerequisites: ["principal-disjunctive-normal-forms"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2362,7 +2349,6 @@ export const postsFunctionalCompletenessTheorem: TopicDef = {
   ),
   prerequisites: ["functionally-complete-sets", "self-dual-boolean-functions", "monotonic-boolean-functions", "affine-boolean-functions"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2583,7 +2569,6 @@ export const introductionToLogicCircuits: TopicDef = {
   ),
   prerequisites: ["boolean-functions-and-logical-operations"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2683,7 +2668,6 @@ export const logicGatesAndCombinationalCircuits: TopicDef = {
   ),
   prerequisites: ["introduction-to-logic-circuits"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2836,7 +2820,6 @@ export const simplifyingLogicCircuits: TopicDef = {
   ),
   prerequisites: ["logic-gates-and-combinational-circuits", "simplifying-logical-expressions-using-karnaugh-maps"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {

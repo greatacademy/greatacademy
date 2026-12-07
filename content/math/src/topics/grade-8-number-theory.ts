@@ -23,7 +23,7 @@ function topic(
   standards: string[],
   knowledgePoints: KnowledgePointDef[],
 ): TopicDef {
-  return { id, title, summary, prerequisites, encompasses: [], xp: 10, standards: ccss(...standards), knowledgePoints };
+  return { id, title, summary, prerequisites, encompasses: [], standards: ccss(...standards), knowledgePoints };
 }
 
 /** Factors is a prime factorization: [prime, exponent] pairs in increasing order of the primes. */

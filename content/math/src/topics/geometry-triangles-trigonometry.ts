@@ -643,7 +643,6 @@ export const theExteriorAngleTheorem: TopicDef = {
     { topic: "exterior-angles-of-triangles", weight: 0.6 },
     { topic: "equations-with-variables-on-both-sides", weight: 0.3 },
   ],
-  xp: 12,
   standards: ["CCSS.HSG.CO.C.10"],
   intro: t(
     `Extending a side of a triangle past a vertex makes an **exterior angle** there. It sits on a straight line with the interior angle beside it, so the two add up to $180^\\circ$. Take the triangle below, with $\\angle A = 50^\\circ$ and $\\angle C = 70^\\circ$, and side $AB$ extended past $B$ to $D$:
@@ -1050,7 +1049,6 @@ export const thePythagoreanTheorem: TopicDef = {
   ),
   prerequisites: ["solving-equations-with-square-roots", "classifying-triangles"],
   encompasses: [{ topic: "solving-equations-with-square-roots", weight: 0.3 }],
-  xp: 15,
   standards: ["CCSS.8.G.B.7", "CCSS.8.G.B.6"],
   intro: t(
     `In a right triangle, the side opposite the right angle is the **hypotenuse**, the longest side; the two sides that form the right angle are the **legs**. Knowing two sides, can we find the third? Take legs $3$ and $4$, and draw a square outward on each side:
@@ -1611,7 +1609,6 @@ export const isoscelesRightTriangles: TopicDef = {
   ),
   prerequisites: ["the-pythagorean-theorem", "isosceles-triangles", "rationalizing-denominators"],
   encompasses: [{ topic: "rationalizing-denominators", weight: 0.2 }],
-  xp: 14,
   standards: ["CCSS.HSG.SRT.C.8"],
   intro: t(
     `Cut a square along a diagonal and you get two copies of a special triangle. Take a square of side $5$:
@@ -1937,7 +1934,6 @@ export const thirtySixtyNinetyTriangles: TopicDef = {
   ),
   prerequisites: ["the-pythagorean-theorem", "isosceles-triangles", "rationalizing-denominators"],
   encompasses: [{ topic: "rationalizing-denominators", weight: 0.2 }],
-  xp: 15,
   standards: ["CCSS.HSG.SRT.C.8"],
   intro: t(
     `The other special right triangle comes from an equilateral triangle. All its angles are $60^\\circ$. Draw the height from the top, and it cuts the triangle into two halves that are mirror images. Take side $6$:
@@ -2257,7 +2253,6 @@ export const areaOfIsoscelesRightTriangles: TopicDef = {
     { topic: "isosceles-right-triangles", weight: 0.5 },
     { topic: "area-of-triangles", weight: 0.3 },
   ],
-  xp: 10,
   standards: ["CCSS.HSG.SRT.C.8"],
   intro: t(
     `The area of a triangle is half a base times the height to it. In a right triangle the legs are perpendicular, so either leg is a base and the other is the height to it. In an isosceles right triangle the two legs are equal, which makes the area especially simple. With legs $4$:
@@ -2563,7 +2558,6 @@ export const areaOfThirtySixtyNinetyTriangles: TopicDef = {
     { topic: "thirty-sixty-ninety-triangles", weight: 0.5 },
     { topic: "area-of-triangles", weight: 0.3 },
   ],
-  xp: 12,
   standards: ["CCSS.HSG.SRT.C.8"],
   intro: t(
     `As in every right triangle, the two legs of a $30^\\circ$-$60^\\circ$-$90^\\circ$ triangle are perpendicular, so they serve as base and height. The ratio $1 : \\sqrt{3} : 2$ gives both legs from any one side. Take shorter leg $2$: the longer leg is $2\\sqrt{3}$ and the hypotenuse $4$.
@@ -2878,7 +2872,6 @@ export const areaOfEquilateralTriangles: TopicDef = {
     { topic: "thirty-sixty-ninety-triangles", weight: 0.3 },
     { topic: "area-of-triangles", weight: 0.3 },
   ],
-  xp: 12,
   standards: ["CCSS.HSG.SRT.C.8"],
   intro: t(
     `To find the area of a triangle we need a base and the height to it. An equilateral triangle gives its sides but not its height. The height can be found, though, because it cuts the triangle into two $30^\\circ$-$60^\\circ$-$90^\\circ$ halves. Take side $4$:
@@ -3453,7 +3446,6 @@ export const provingTriangleTheorems: TopicDef = {
     { topic: "angles-of-a-triangle", weight: 0.2 },
     { topic: "parallel-lines-and-transversals", weight: 0.2 },
   ],
-  xp: 14,
   standards: ["CCSS.HSG.CO.C.10"],
   intro: t(
     `We have used the angle sum $180^\\circ$ and the exterior angle theorem many times. A **proof** shows why they must hold in every triangle, not only in the ones we measured. It is a chain of statements, each with a reason: a given fact, a definition, or a theorem proved earlier. A **two-column proof** writes the statements on the left and the reasons on the right.
@@ -3831,7 +3823,6 @@ export const proofsInvolvingIsoscelesTriangles: TopicDef = {
   ),
   prerequisites: ["proving-triangle-theorems", "isosceles-triangles"],
   encompasses: [{ topic: "equations-with-variables-on-both-sides", weight: 0.2 }],
-  xp: 16,
   standards: ["CCSS.HSG.CO.C.10"],
   intro: t(
     `We know that an isosceles triangle has equal base angles. One way to see it is to fold. Take legs of $5$ and a base of $6$, and fold along the line from the top to the middle of the base:
@@ -4168,7 +4159,6 @@ export const mediansAndCentroids: TopicDef = {
   ),
   prerequisites: ["the-coordinate-plane", "equations-with-parentheses"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSG.CO.C.10", "CCSS.HSG.GPE.B.4"],
   intro: t(
     `A midpoint splits a segment into two equal halves. Join a vertex of a triangle to the midpoint of the side across from it and you get a **median**. Every triangle has three, and something surprising happens: they always cross at one point, the **centroid**. A triangle cut from card balances on the tip of a pencil placed at its centroid.
@@ -4620,7 +4610,6 @@ export const proofsInvolvingMediansAndCentroids: TopicDef = {
   ),
   prerequisites: ["medians-and-centroids", "proofs-involving-isosceles-triangles", "area-of-triangles"],
   encompasses: [{ topic: "medians-and-centroids", weight: 0.4 }],
-  xp: 15,
   standards: ["CCSS.HSG.CO.C.10", "CCSS.HSG.GPE.B.6"],
   intro: t(
     `So far we have used the facts about medians; now we see why they hold. The tools are the ones from the earlier proofs: coordinates, congruent triangles and the area formula. Start with the area. Take $B(0, 0)$, $C(8, 0)$ and $A(2, 5)$, with the median $AM$ to $M(4, 0)$:

@@ -167,7 +167,6 @@ const readingWords = phonicsTopic({
   ),
   prerequisites: ["reading-words-with-silent-e"],
   encompasses: [{ topic: "reading-words-with-silent-e", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     point(
       "choosing-the-word-with-a-vowel-team",
@@ -238,7 +237,6 @@ const spellingWords = phonicsTopic({
     { topic: "reading-words-with-vowel-teams", weight: 0.3 },
     { topic: "spelling-words-with-silent-e", weight: 0.3 },
   ],
-  xp: 10,
   knowledgePoints: [
     point(
       "the-missing-vowel-team",

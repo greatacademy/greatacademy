@@ -25,7 +25,7 @@ function topic(
   standards: string[],
   knowledgePoints: KnowledgePointDef[],
 ): TopicDef {
-  return { id, title, summary, prerequisites, encompasses: [], xp: 10, standards: ccss(...standards), knowledgePoints };
+  return { id, title, summary, prerequisites, encompasses: [], standards: ccss(...standards), knowledgePoints };
 }
 
 /** times writes k(ax + b), the product of a number and a linear expression. */

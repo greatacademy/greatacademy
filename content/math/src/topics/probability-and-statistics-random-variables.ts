@@ -34,7 +34,6 @@ export const probabilityAndStatisticsRandomVariablesTopics: TopicDef[] = [
     ),
     prerequisites: ["calculating-probabilities-with-continuous-random-variables"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "evaluating-cdf-from-pdf",
@@ -179,7 +178,6 @@ export const probabilityAndStatisticsRandomVariablesTopics: TopicDef[] = [
     ),
     prerequisites: ["cumulative-distribution-functions-for-continuous-random-variables"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "median-of-continuous-random-variable",
@@ -312,7 +310,6 @@ export const probabilityAndStatisticsRandomVariablesTopics: TopicDef[] = [
     ),
     prerequisites: ["probability-density-functions-of-continuous-random-variables"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "mode-of-polynomial-pdf",
@@ -446,7 +443,6 @@ export const probabilityAndStatisticsRandomVariablesTopics: TopicDef[] = [
     ),
     prerequisites: ["calculating-probabilities-with-continuous-random-variables"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "continuity-correction-interval",
@@ -589,7 +585,6 @@ export const probabilityAndStatisticsRandomVariablesTopics: TopicDef[] = [
     ),
     prerequisites: ["cumulative-distribution-functions-for-continuous-random-variables"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "inverse-transform-sampling-method",
@@ -734,7 +729,6 @@ export const probabilityAndStatisticsRandomVariablesTopics: TopicDef[] = [
       "cumulative-distribution-functions-for-continuous-random-variables",
     ],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "evaluating-cdf-of-transformed-variable",
@@ -874,7 +868,6 @@ export const probabilityAndStatisticsRandomVariablesTopics: TopicDef[] = [
     ),
     prerequisites: ["the-distribution-function-method"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "change-of-variables-scale-transformation",
@@ -1027,7 +1020,6 @@ export const probabilityAndStatisticsRandomVariablesTopics: TopicDef[] = [
     ),
     prerequisites: ["the-distribution-function-method", "many-to-one-transformations-of-discrete-random-variables"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "many-to-one-cdf-formulation",

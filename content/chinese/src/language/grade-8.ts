@@ -77,7 +77,6 @@ export const gradeEightLanguage: readonly GradeTopic[] = [
       ),
       prerequisites: ["inquiry-5-sources"],
       encompasses: [],
-      xp: 12,
       strand: "reading",
       knowledgePoints: [
         point(

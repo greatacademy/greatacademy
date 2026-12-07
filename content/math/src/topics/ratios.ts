@@ -55,7 +55,6 @@ export const ratios: TopicDef = withIntro(
     summary: t("Write ratios in lowest terms and find missing values of equivalent ratios.", "把比化成最简整数比，求等值比中缺少的数。"),
     prerequisites: ["equivalent-fractions"],
     encompasses: [{ topic: "equivalent-fractions", weight: 0.4 }],
-    xp: 10,
     standards: ["CCSS.6.RP.A.1", "CCSS.6.RP.A.3.A"],
     knowledgePoints: [
       lesson(
@@ -194,7 +193,6 @@ export const unitRates: TopicDef = withIntro(
     summary: t("Find a rate per one unit and use unit rates to compare.", "求每一个单位的量，用单位率进行比较。"),
     prerequisites: ["ratios", "decimal-arithmetic"],
     encompasses: [],
-    xp: 10,
     standards: ["CCSS.6.RP.A.2", "CCSS.6.RP.A.3.B"],
     knowledgePoints: [
       lesson(
@@ -346,7 +344,6 @@ export const proportions: TopicDef = withIntro(
     summary: t("Solve proportions by cross-multiplying, and use them in word problems.", "用交叉相乘解比例，并用于应用题。"),
     prerequisites: ["ratios", "one-step-equations-multiplication"],
     encompasses: [{ topic: "one-step-equations-multiplication", weight: 0.4 }],
-    xp: 12,
     standards: ["CCSS.7.RP.A.2.C"],
     knowledgePoints: [
       {

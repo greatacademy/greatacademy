@@ -44,7 +44,6 @@ export const squareRootsAndCubeRoots: TopicDef = withIntro(
     summary: t("Take square roots of perfect squares and cube roots of perfect cubes.", "求完全平方数的平方根和完全立方数的立方根。"),
     prerequisites: ["powers-of-rational-numbers"],
     encompasses: [{ topic: "powers-of-rational-numbers", weight: 0.3 }],
-    xp: 10,
     standards: ["CCSS.8.EE.A.2"],
     knowledgePoints: [
       lesson(
@@ -363,7 +362,6 @@ export const simplifyingSquareRoots: TopicDef = withIntro(
     summary: t("Write square roots in simplest radical form, and multiply them.", "把平方根化成最简根式，并进行根式乘法。"),
     prerequisites: ["square-roots-and-cube-roots"],
     encompasses: [{ topic: "square-roots-and-cube-roots", weight: 0.4 }],
-    xp: 12,
     standards: ["CCSS.8.EE.A.2", "CCSS.HSN.RN.A.2"],
     knowledgePoints: [
       {
@@ -587,7 +585,6 @@ export const addingAndSubtractingRadicals: TopicDef = withIntro(
       { topic: "simplifying-square-roots", weight: 0.4 },
       { topic: "combining-like-terms", weight: 0.2 },
     ],
-    xp: 12,
     standards: ["CCSS.HSN.RN.B.3"],
     knowledgePoints: [
       {
@@ -833,7 +830,6 @@ export const rationalizingDenominators: TopicDef = withIntro(
     summary: t("Remove a square root from a denominator by multiplying by the root.", "通过乘以根式去掉分母中的平方根。"),
     prerequisites: ["simplifying-square-roots"],
     encompasses: [],
-    xp: 12,
     standards: ["CCSS.HSN.RN.A.2"],
     knowledgePoints: [
       {

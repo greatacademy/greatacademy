@@ -31,7 +31,6 @@ export const probabilityAndStatisticsDiscreteDistributionTopics: TopicDef[] = [
     ),
     prerequisites: ["the-binomial-distribution"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "evaluating-binomial-cdf-small-n",
@@ -199,7 +198,6 @@ export const probabilityAndStatisticsDiscreteDistributionTopics: TopicDef[] = [
     ),
     prerequisites: ["the-poisson-distribution"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "evaluating-poisson-cdf-sum",
@@ -338,7 +336,6 @@ export const probabilityAndStatisticsDiscreteDistributionTopics: TopicDef[] = [
     ),
     prerequisites: ["the-negative-binomial-distribution"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "evaluating-negative-binomial-mean-and-variance",

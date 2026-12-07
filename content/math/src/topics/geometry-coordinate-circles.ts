@@ -343,7 +343,6 @@ export const circlesInTheCoordinatePlane: TopicDef = {
     { topic: "circles", weight: 0.3 },
     { topic: "the-coordinate-plane", weight: 0.3 },
   ],
-  xp: 14,
   standards: ["CCSS.HSG.GPE.A.1"],
   intro: t(
     `A circle is the set of all points at the same distance, the **radius**, from one point, the **center**. On the coordinate plane we can measure that distance with coordinates.
@@ -694,7 +693,6 @@ export const equationsOfCirclesCenteredAtTheOrigin: TopicDef = {
   ),
   prerequisites: ["circles-in-the-coordinate-plane"],
   encompasses: [],
-  xp: 12,
   standards: ["CCSS.HSG.GPE.A.1"],
   intro: t(
     `An equation in $x$ and $y$ describes the points whose coordinates make it true. A circle should then have an equation that its points satisfy and no other point does.
@@ -944,7 +942,6 @@ export const equationsOfCircles: TopicDef = {
     { topic: "equations-of-circles-centered-at-the-origin", weight: 0.5 },
     { topic: "midpoints-in-the-coordinate-plane", weight: 0.2 },
   ],
-  xp: 16,
   standards: ["CCSS.HSG.GPE.A.1"],
   intro: t(
     `When the center is not the origin, the run and the rise of a radius are no longer the coordinates of its end: they are differences from the center.
@@ -1348,7 +1345,6 @@ export const determiningCirclePropertiesByCompletingTheSquare: TopicDef = {
     { topic: "equations-of-circles", weight: 0.6 },
     { topic: "completing-the-square", weight: 0.6 },
   ],
-  xp: 16,
   standards: ["CCSS.HSG.GPE.A.1"],
   intro: t(
     `Expanding the standard form of a circle hides its center and radius. The circle with center $(-2, 1)$ and radius $3$ is $(x + 2)^{2} + (y - 1)^{2} = 9$; multiplying out the squares gives
@@ -1829,7 +1825,6 @@ export const calculatingCircleIntercepts: TopicDef = {
     { topic: "solving-equations-with-square-roots", weight: 0.4 },
     { topic: "solving-quadratic-equations-by-factoring", weight: 0.3 },
   ],
-  xp: 14,
   standards: ["CCSS.HSG.GPE.A.1"],
   intro: t(
     `Where does a circle cross the axes? A point is on the $x$-axis exactly when its $y$-coordinate is $0$, and it is on the circle when it satisfies the circle's equation. So the crossings satisfy both: put $y = 0$ into the equation and solve for $x$.
@@ -2043,7 +2038,6 @@ export const intersectionsOfCirclesWithLines: TopicDef = {
     { topic: "calculating-circle-intercepts", weight: 0.6 },
     { topic: "solving-systems-of-nonlinear-equations", weight: 0.5 },
   ],
-  xp: 16,
   standards: ["CCSS.HSA.REI.C.7"],
   intro: t(
     `A point where a line meets a circle lies on both, so its coordinates satisfy both equations at once. That makes the crossing points the solutions of a system, and **substitution** solves it: the line says what $y$ is, so put that into the circle.
@@ -2342,7 +2336,6 @@ export const equationsOfTangentLinesToCircles: TopicDef = {
     { topic: "equations-of-circles", weight: 0.4 },
     { topic: "slope-intercept-form", weight: 0.3 },
   ],
-  xp: 15,
   standards: ["CCSS.HSG.C.A.2", "CCSS.HSG.GPE.B.5"],
   intro: t(
     `A **tangent line** touches a circle at exactly one point. In geometry we proved that it is **perpendicular to the radius** at that point: if it leaned toward the center, it would cut into the circle and meet it twice. On the coordinate plane, perpendicular lines have slopes whose product is $-1$, so the radius tells us the tangent's slope.
@@ -2613,7 +2606,6 @@ export const perpendicularBisectorsOfDiametersInTheCoordinatePlane: TopicDef = {
     { topic: "equations-of-circles", weight: 0.4 },
     { topic: "midpoints-in-the-coordinate-plane", weight: 0.3 },
   ],
-  xp: 15,
   standards: ["CCSS.HSG.GPE.B.5", "CCSS.HSG.GPE.B.4"],
   intro: t(
     `A **diameter** is a chord through the center, so the center is its midpoint: the step from one end to the center repeats from the center to the other end.
@@ -2945,7 +2937,6 @@ export const perpendicularBisectorsOfChords: TopicDef = {
   ),
   prerequisites: ["circles", "the-pythagorean-theorem"],
   encompasses: [{ topic: "the-pythagorean-theorem", weight: 0.6 }],
-  xp: 14,
   standards: ["CCSS.HSG.C.A.2"],
   intro: t(
     `The center $O$ of a circle is equally far from the two ends of any chord $AB$, since $OA$ and $OB$ are both radii. The points equally far from $A$ and $B$ are exactly the points of the **perpendicular bisector** of $AB$, so that line passes through $O$. Turned around: the perpendicular from the center to a chord meets it at its **midpoint** $M$.
@@ -3229,7 +3220,6 @@ export const perpendicularBisectorsOfChordsInTheCoordinatePlane: TopicDef = {
     "intersection-of-two-lines",
   ],
   encompasses: [{ topic: "perpendicular-bisectors-of-chords", weight: 0.5 }],
-  xp: 17,
   standards: ["CCSS.HSG.C.A.2", "CCSS.HSG.GPE.B.5"],
   intro: t(
     `Every point of the perpendicular bisector of a chord $PQ$ is equally far from $P$ and $Q$, and the center of the circle is such a point, since $CP$ and $CQ$ are radii. So **the perpendicular bisector of every chord passes through the center**. On the coordinate plane we can watch this happen.
@@ -3614,7 +3604,6 @@ export const thalesTheoremInTheCoordinatePlane: TopicDef = {
     { topic: "the-pythagorean-theorem", weight: 0.3 },
     { topic: "midpoints-in-the-coordinate-plane", weight: 0.2 },
   ],
-  xp: 15,
   standards: ["CCSS.HSG.C.A.2", "CCSS.HSG.GPE.B.4"],
   intro: t(
     `**Thales' theorem** says that an angle drawn from the ends of a diameter to any other point of the circle is a right angle. Here is why. If $M$ is the center, then $MA$, $MB$ and $MP$ are radii, so the triangles $AMP$ and $BMP$ are isosceles: the angles at $A$ and $P$ in one are equal, say $\\alpha$, and the angles at $B$ and $P$ in the other are equal, say $\\beta$. The angles of triangle $APB$ are then $\\alpha$, $\\beta$ and $\\alpha + \\beta$, which add to $180^\\circ$, so $\\angle APB = \\alpha + \\beta = 90^\\circ$. The converse holds too: a right angle $APB$ puts $P$ on the circle with diameter $AB$.

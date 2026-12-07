@@ -23,7 +23,7 @@ function topic(
   standards: string[],
   knowledgePoints: KnowledgePointDef[],
 ): TopicDef {
-  return { id, title, summary, prerequisites, encompasses: [], xp: 10, standards: ccss(...standards), knowledgePoints };
+  return { id, title, summary, prerequisites, encompasses: [], standards: ccss(...standards), knowledgePoints };
 }
 
 /** frac writes n/d as a fraction, followed by its lowest terms when they differ: "\frac{6}{8} = \frac{3}{4}". */

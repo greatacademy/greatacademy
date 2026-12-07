@@ -297,7 +297,6 @@ function buildHandTopic(
     summary: t(`Writing ${joined} by hand, stroke by stroke in the standard order.`, `按笔顺一笔一笔写“${joined}”。`),
     prerequisites: [...prerequisites],
     encompasses: [],
-    xp: chars.length,
     strand: "characters",
     intro: t(
       `These ${chars.length} characters are ones you already read; now you write them. Take ${c}, ${task.cue.en}: it has ${n} strokes, and ${first.en}. You trace each character first, then write it from memory, always in the standard order, and count the strokes as you go.\n\n${list.en}`,

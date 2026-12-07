@@ -190,7 +190,6 @@ export const introductionToMatrices: TopicDef = {
   ),
   prerequisites: ["evaluating-expressions"],
   encompasses: [],
-  xp: 10,
   standards: ["CCSS.HSN.VM.C.6"],
   intro: t(
     "You can work with numbers and expressions one at a time. A matrix keeps many numbers together in a rectangle, so that a whole table, such as the sales of several items over several days, can be handled as one object. Its size is given by how many rows run across it and how many columns run down it.\n\nThe sales of three items over two days might be\n\n$$S = \\begin{pmatrix} 3 & 0 & 5 \\\\ 1 & 2 & 4 \\end{pmatrix}$$\n\nwith one row for each day and one column for each item. It has $2$ rows and $3$ columns, so it is a $2 \\times 3$ matrix, and it holds $2 \\cdot 3 = 6$ numbers. The number $4$ sits in row $2$ and column $3$: on day $2$, four of the third item were sold.",
@@ -326,7 +325,6 @@ export const indexNotationForMatrices: TopicDef = {
   ),
   prerequisites: ["introduction-to-matrices"],
   encompasses: [],
-  xp: 10,
   standards: ["CCSS.HSN.VM.C.6"],
   intro: t(
     "You know that a matrix has rows and columns. To talk about one of its numbers, or to describe all of them by a rule, each entry gets a name with two indices: $a_{ij}$ is the entry of $A$ in row $i$ and column $j$. This is how a spreadsheet names a cell by its row and column.\n\nFor\n\n$$B = \\begin{pmatrix} 4 & -1 & 7 \\\\ 2 & 0 & 5 \\end{pmatrix}$$\n\nthe entry $b_{13}$ is in row $1$ and column $3$, so $b_{13} = 7$, while $b_{21} = 2$. There is no entry $b_{31}$, because $B$ has only $2$ rows.",
@@ -496,7 +494,6 @@ export const addingAndSubtractingMatrices: TopicDef = {
   ),
   prerequisites: ["introduction-to-matrices"],
   encompasses: [],
-  xp: 10,
   standards: ["CCSS.HSN.VM.C.8"],
   intro: t(
     "You know how to read the size and the entries of a matrix. Two tables of the same shape, such as the sales of the same items in two weeks, combine entry by entry: the totals for both weeks are the sums of the matching entries. This is matrix addition, and subtraction works the same way.\n\nFor example,\n\n$$\\begin{pmatrix} 1 & 4 \\\\ 0 & -2 \\end{pmatrix} + \\begin{pmatrix} 3 & -1 \\\\ 5 & 2 \\end{pmatrix} = \\begin{pmatrix} 4 & 3 \\\\ 5 & 0 \\end{pmatrix}$$\n\nEach entry of the result comes from the entries in the same place: the top left is $1 + 3 = 4$, and the bottom right is $-2 + 2 = 0$. Matrices of different sizes have entries with no partner, so they cannot be added.",
@@ -745,7 +742,6 @@ export const propertiesOfMatrixAddition: TopicDef = {
   ),
   prerequisites: ["adding-and-subtracting-matrices"],
   encompasses: [{ topic: "adding-and-subtracting-matrices", weight: 0.4 }],
-  xp: 10,
   standards: ["CCSS.HSN.VM.C.8", "CCSS.HSN.VM.C.10"],
   intro: t(
     "You can add matrices of the same size entry by entry. Because each entry is an ordinary sum of numbers, the rules of addition for numbers carry over: the order and the grouping do not matter, adding the zero matrix changes nothing, and every matrix has an opposite. These rules let you rearrange and solve matrix equations the way you do with numbers.\n\nFor example,\n\n$$\\begin{pmatrix} 2 & -1 \\\\ 0 & 3 \\end{pmatrix} + \\begin{pmatrix} 4 & 5 \\\\ -2 & 1 \\end{pmatrix} = \\begin{pmatrix} 6 & 4 \\\\ -2 & 4 \\end{pmatrix}$$\n\nand adding in the other order gives the same matrix, since $2 + 4 = 4 + 2$, $-1 + 5 = 5 + (-1)$, and so on for every entry.",
@@ -890,7 +886,6 @@ export const scalarMultiplicationOfMatrices: TopicDef = {
   ),
   prerequisites: ["adding-and-subtracting-matrices"],
   encompasses: [],
-  xp: 11,
   standards: ["CCSS.HSN.VM.C.7", "CCSS.HSN.VM.C.8"],
   intro: t(
     "You can add matrices entry by entry. Adding a matrix to itself several times multiplies each entry by the same number, and this is scalar multiplication: a price list scaled by a tax rate, or a recipe table doubled, changes every entry by one factor. With it and addition, you can build combinations such as $2A - 3B$.\n\nFor example,\n\n$$3 \\begin{pmatrix} 2 & -1 \\\\ 0 & 4 \\end{pmatrix} = \\begin{pmatrix} 6 & -3 \\\\ 0 & 12 \\end{pmatrix}$$\n\nEvery entry is multiplied by $3$. This is the same as adding the matrix to itself three times, since $2 + 2 + 2 = 6$ and $-1 + (-1) + (-1) = -3$.",
@@ -1026,7 +1021,6 @@ export const zeroSquareDiagonalAndIdentityMatrices: TopicDef = {
   ),
   prerequisites: ["introduction-to-matrices"],
   encompasses: [{ topic: "introduction-to-matrices", weight: 0.2 }],
-  xp: 11,
   standards: ["CCSS.HSN.VM.C.6", "CCSS.HSN.VM.C.10"],
   intro: t(
     "You can read the size and the entries of a matrix. A few shapes come up so often that they have names: square matrices, whose rows and columns are equally many; diagonal matrices, which are square with zeros off the main diagonal; the identity matrix, a diagonal matrix with ones on the diagonal; and the zero matrix, all of whose entries are $0$. The identity and the zero matrix play the parts of $1$ and $0$ in matrix arithmetic.\n\nThe matrix\n\n$$D = \\begin{pmatrix} 5 & 0 & 0 \\\\ 0 & -2 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$$\n\nis square, $3 \\times 3$, and every entry off the main diagonal is $0$, so it is diagonal. It is not the identity $I_3$, because its diagonal entries $5$ and $-2$ are not $1$.",
@@ -1263,7 +1257,6 @@ export const theTransposeOfAMatrix: TopicDef = {
   ),
   prerequisites: ["index-notation-for-matrices"],
   encompasses: [],
-  xp: 11,
   standards: ["CCSS.HSN.VM.C.6"],
   intro: t(
     "You can name each entry of a matrix by its row and column, $a_{ij}$. The transpose swaps these two roles: the entry in row $i$ and column $j$ moves to row $j$ and column $i$. A table with one row for each day and one column for each item becomes a table with one row for each item, and the transpose is needed later for symmetric matrices and for fitting products together.\n\nFor example,\n\n$$\\begin{pmatrix} 1 & 2 & 3 \\\\ 4 & 5 & 6 \\end{pmatrix}^T = \\begin{pmatrix} 1 & 4 \\\\ 2 & 5 \\\\ 3 & 6 \\end{pmatrix}$$\n\nThe first row $1, 2, 3$ has become the first column, and the $2 \\times 3$ matrix has become $3 \\times 2$.",
@@ -1405,7 +1398,6 @@ export const multiplyingAMatrixByAColumnVector: TopicDef = {
   ),
   prerequisites: ["scalar-multiplication-of-matrices"],
   encompasses: [],
-  xp: 12,
   standards: ["CCSS.HSN.VM.C.8"],
   intro: t(
     "You can scale and add vectors and matrices. Multiplying a matrix by a column vector combines both: each row of the matrix is multiplied entry by entry with the vector and the products are added. This is how a table of prices times a list of quantities gives the totals, and it is the first step toward multiplying matrices.\n\nFor example,\n\n$$\\begin{pmatrix} 2 & 1 \\\\ -1 & 3 \\end{pmatrix} \\begin{pmatrix} 4 \\\\ 1 \\end{pmatrix} = \\begin{pmatrix} 9 \\\\ -1 \\end{pmatrix}$$\n\nsince row $1$ gives $2 \\cdot 4 + 1 \\cdot 1 = 9$ and row $2$ gives $-1 \\cdot 4 + 3 \\cdot 1 = -1$. The same vector is $4$ times the first column plus $1$ times the second: $4 \\cdot 2 + 1 = 9$ and $4 \\cdot (-1) + 3 = -1$.",
@@ -1563,7 +1555,6 @@ export const multiplyingSquareMatrices: TopicDef = {
   summary: t("Multiply 2x2 square matrices using row-by-column dot products.", "通过行乘列点积的方法计算 2x2 方阵的乘积。"),
   prerequisites: ["multiplying-a-matrix-by-a-column-vector"],
   encompasses: [{ topic: "multiplying-a-matrix-by-a-column-vector", weight: 0.4 }],
-  xp: 12,
   standards: ["CCSS.HSN.VM.C.8"],
   intro: t(
     "You can multiply a matrix by a column vector, row by column. A second matrix is just several columns side by side, so multiplying two matrices multiplies the first by each column of the second. Products of matrices describe doing one change after another, such as two steps of a process or two moves of the plane.\n\nFor example,\n\n$$\\begin{pmatrix} 1 & 2 \\\\ 0 & 1 \\end{pmatrix} \\begin{pmatrix} 3 & 0 \\\\ 1 & 2 \\end{pmatrix} = \\begin{pmatrix} 5 & 4 \\\\ 1 & 2 \\end{pmatrix}$$\n\nThe top left entry is row $1$ times column $1$, $1 \\cdot 3 + 2 \\cdot 1 = 5$, and the top right entry is row $1$ times column $2$, $1 \\cdot 0 + 2 \\cdot 2 = 4$. The bottom row comes from row $2$ in the same way.",
@@ -1719,7 +1710,6 @@ export const conformabilityForMatrixMultiplication: TopicDef = {
   ),
   prerequisites: ["multiplying-square-matrices"],
   encompasses: [],
-  xp: 12,
   standards: ["CCSS.HSN.VM.C.8"],
   intro: t(
     "You can multiply square matrices, row by column. For that to work with any matrices, each row of the first must have as many entries as each column of the second, so that they pair up. This tells you before any arithmetic whether a product exists and how large it is.\n\nIf $A$ is $2 \\times 3$ and $B$ is $3 \\times 4$, write the sizes side by side as $(2 \\times 3)(3 \\times 4)$. The inner numbers are both $3$, so $AB$ exists, and the outer numbers give its size, $2 \\times 4$. In the other order, $(3 \\times 4)(2 \\times 3)$ has inner numbers $4$ and $2$, so $BA$ does not exist.",
@@ -1897,7 +1887,6 @@ export const multiplyingMatrices: TopicDef = {
   ),
   prerequisites: ["conformability-for-matrix-multiplication"],
   encompasses: [{ topic: "conformability-for-matrix-multiplication", weight: 0.4 }],
-  xp: 13,
   standards: ["CCSS.HSN.VM.C.8"],
   intro: t(
     "You can tell when a product of two matrices exists and how large it is, and you can multiply square matrices. The same row-by-column rule works for any sizes that fit: each entry is a row of the first matrix times a column of the second, with as many products as the shared inner size. This is the product that combines tables of different shapes, such as amounts per recipe times costs per ingredient.\n\nFor example,\n\n$$\\begin{pmatrix} 1 & 0 & 2 \\\\ -1 & 3 & 1 \\end{pmatrix} \\begin{pmatrix} 3 & 1 \\\\ 2 & 1 \\\\ 1 & 0 \\end{pmatrix} = \\begin{pmatrix} 5 & 1 \\\\ 4 & 2 \\end{pmatrix}$$\n\nA $2 \\times 3$ matrix times a $3 \\times 2$ matrix is $2 \\times 2$. The top left entry is $1 \\cdot 3 + 0 \\cdot 2 + 2 \\cdot 1 = 5$, with three products because the inner size is $3$.",
@@ -2053,7 +2042,6 @@ export const powersOfMatrices: TopicDef = {
   ),
   prerequisites: ["multiplying-square-matrices"],
   encompasses: [{ topic: "multiplying-square-matrices", weight: 0.4 }],
-  xp: 13,
   standards: ["CCSS.HSN.VM.C.8"],
   intro: t(
     "You can multiply square matrices. A square matrix can be multiplied by itself, again and again, and this gives its powers $A^2 = AA$, $A^3 = A^2A$ and so on. Powers describe a change applied several times, such as a population model run for several years.\n\nFor\n\n$$A = \\begin{pmatrix} 1 & 1 \\\\ 1 & 0 \\end{pmatrix}$$\n\nRow by column, $A^2 = \\begin{pmatrix} 2 & 1 \\\\ 1 & 1 \\end{pmatrix}$. Multiplying by $A$ once more gives $A^3 = \\begin{pmatrix} 3 & 2 \\\\ 2 & 1 \\end{pmatrix}$. Its top left entry is $2 \\cdot 1 + 1 \\cdot 1 = 3$, not $1^3$.",
@@ -2325,7 +2313,6 @@ export const multiplyingAMatrixByTheIdentityMatrix: TopicDef = {
   ),
   prerequisites: ["zero-square-diagonal-and-identity-matrices", "multiplying-matrices"],
   encompasses: [],
-  xp: 12,
   standards: ["CCSS.HSN.VM.C.10"],
   intro: t(
     "You know the identity matrix and how to multiply matrices. Multiplying by the identity changes nothing, just as multiplying a number by $1$ does, and this is what lets you simplify matrix expressions and, later, define inverse matrices.\n\nFor example,\n\n$$\\begin{pmatrix} 2 & -1 \\\\ 3 & 4 \\end{pmatrix} \\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\end{pmatrix} = \\begin{pmatrix} 2 & -1 \\\\ 3 & 4 \\end{pmatrix}$$\n\nThe top left entry is $2 \\cdot 1 + (-1) \\cdot 0 = 2$: each column of the identity has a single $1$, so it picks out one entry of each row and nothing else.",
@@ -2581,7 +2568,6 @@ export const propertiesOfMatrixMultiplication: TopicDef = {
   ),
   prerequisites: ["multiplying-matrices"],
   encompasses: [{ topic: "multiplying-matrices", weight: 0.4 }],
-  xp: 13,
   standards: ["CCSS.HSN.VM.C.9"],
   intro: t(
     "You can multiply matrices of any sizes that fit. Unlike numbers, matrices usually give different products in the two orders, so expressions must keep every product in its order. The other familiar rules survive: grouping does not matter, and multiplication distributes over addition.\n\nFor\n\n$$A = \\begin{pmatrix} 1 & 1 \\\\ 0 & 1 \\end{pmatrix}, \\quad B = \\begin{pmatrix} 1 & 0 \\\\ 1 & 1 \\end{pmatrix}$$\n\nRow by column, $AB = \\begin{pmatrix} 2 & 1 \\\\ 1 & 1 \\end{pmatrix}$ but $BA = \\begin{pmatrix} 1 & 1 \\\\ 1 & 2 \\end{pmatrix}$. The top left entries are $1 \\cdot 1 + 1 \\cdot 1 = 2$ and $1 \\cdot 1 + 0 \\cdot 0 = 1$.",
@@ -2754,7 +2740,6 @@ export const representing2x2SystemsOfEquationsUsingAMatrixProduct: TopicDef = {
   ),
   prerequisites: ["multiplying-a-matrix-by-a-column-vector"],
   encompasses: [{ topic: "multiplying-a-matrix-by-a-column-vector", weight: 0.2 }],
-  xp: 12,
   standards: ["CCSS.HSA.REI.C.8"],
   intro: t(
     "You can multiply a matrix by a column vector: each row of the matrix times the column gives one entry. The left sides of a system of two linear equations have exactly that shape, so the whole system can be written as one matrix equation $A\\mathbf{x} = \\mathbf{b}$. This puts all the coefficients into one matrix, which is the form that inverses and determinants later solve.\n\nFor example, the system with equations $3x - y = 4$ and $x + 2y = 6$ becomes\n\n$$\\begin{pmatrix} 3 & -1 \\\\ 1 & 2 \\end{pmatrix} \\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\begin{pmatrix} 4 \\\\ 6 \\end{pmatrix}$$\n\nRow $1$ times the column gives $3x - y$, the left side of the first equation. The coefficient $1$ of $x$ in the second equation is written out.",
@@ -2931,7 +2916,6 @@ export const representing3x3SystemsOfEquationsUsingAMatrixProduct: TopicDef = {
   ),
   prerequisites: ["representing-2x2-systems-of-equations-using-a-matrix-product"],
   encompasses: [{ topic: "representing-2x2-systems-of-equations-using-a-matrix-product", weight: 0.4 }],
-  xp: 13,
   standards: ["CCSS.HSA.REI.C.8"],
   intro: t(
     "You can write a system of two equations as $A\\mathbf{x} = \\mathbf{b}$. Three equations in $x$, $y$, $z$ work the same way, with a $3 \\times 3$ coefficient matrix and columns of three entries. This is the form that inverses and Cramer's rule work on. The new point is a missing variable: its coefficient is $0$, and that $0$ must be written in the matrix.\n\nFor example, the system with equations $x + 2y - z = 3$, $4y + z = 1$ and $2x - 3z = 5$ becomes\n\n$$\\begin{pmatrix} 1 & 2 & -1 \\\\ 0 & 4 & 1 \\\\ 2 & 0 & -3 \\end{pmatrix} \\begin{pmatrix} x \\\\ y \\\\ z \\end{pmatrix} = \\begin{pmatrix} 3 \\\\ 1 \\\\ 5 \\end{pmatrix}$$\n\nThe second equation has no $x$ and the third has no $y$, so those places hold $0$.",
@@ -3117,7 +3101,6 @@ export const theDeterminantOfA2x2Matrix: TopicDef = {
   ),
   prerequisites: ["multiplying-square-matrices"],
   encompasses: [],
-  xp: 12,
   standards: ["CCSS.HSN.VM.C.10", "CCSS.HSN.VM.C.12"],
   intro: t(
     "You can multiply $2 \\times 2$ matrices. Every square matrix has one number, its determinant, that tells whether the matrix can be undone: a $2 \\times 2$ matrix has an inverse exactly when its determinant is not $0$. For a $2 \\times 2$ matrix the determinant is the product of the main diagonal minus the product of the other diagonal.\n\nFor example,\n\n$$\\det \\begin{pmatrix} 4 & -3 \\\\ 2 & 5 \\end{pmatrix} = 4 \\cdot 5 - (-3) \\cdot 2 = 20 + 6 = 26$$\n\nThe minus sign of the formula and the negative entry together give $+6$.",
@@ -3251,7 +3234,6 @@ export const theGeometricInterpretationOfThe2x2Determinant: TopicDef = {
   ),
   prerequisites: ["the-determinant-of-a-2x2-matrix"],
   encompasses: [{ topic: "the-determinant-of-a-2x2-matrix", weight: 0.4 }],
-  xp: 13,
   standards: ["CCSS.HSN.VM.C.12"],
   intro: t(
     "You can compute a $2 \\times 2$ determinant. It also measures area. The columns of the matrix are two vectors, and the absolute value of the determinant is the area of the parallelogram they span. Its sign tells which way you turn from the first vector to the second. This is how a matrix is seen as a map of the plane that scales every area by the same factor.\n\nFor example, the vectors $\\langle 3, 1 \\rangle$ and $\\langle 1, 2 \\rangle$ give\n\n$$\\det \\begin{pmatrix} 3 & 1 \\\\ 1 & 2 \\end{pmatrix} = 3 \\cdot 2 - 1 \\cdot 1 = 5$$\n\nThe parallelogram has area $5$, and the positive sign means that turning from $\\langle 3, 1 \\rangle$ to $\\langle 1, 2 \\rangle$ is counterclockwise.",
@@ -3493,7 +3475,6 @@ export const theMinorsOfA3x3Matrix: TopicDef = {
   ),
   prerequisites: ["the-determinant-of-a-2x2-matrix"],
   encompasses: [{ topic: "the-determinant-of-a-2x2-matrix", weight: 0.4 }],
-  xp: 13,
   standards: ["CCSS.HSN.VM.C.10"],
   intro: t(
     "You can compute a $2 \\times 2$ determinant. A $3 \\times 3$ determinant is built from $2 \\times 2$ ones. Deleting the row and the column of an entry leaves a $2 \\times 2$ matrix, and its determinant is the minor of that entry. With a checkerboard sign attached, the minor becomes a cofactor, and cofactors are the pieces from which the $3 \\times 3$ determinant is assembled.\n\nFor example, take\n\n$$A = \\begin{pmatrix} 2 & 1 & 0 \\\\ 3 & -1 & 4 \\\\ 1 & 5 & 2 \\end{pmatrix}$$\n\nDeleting row $1$ and column $2$ leaves the rows $3, 4$ and $1, 2$, so $M_{12} = 3 \\cdot 2 - 4 \\cdot 1 = 2$. Position $(1, 2)$ has the sign $-$ on the checkerboard, so $C_{12} = -2$.",
@@ -3632,7 +3613,6 @@ export const theDeterminantOfA3x3Matrix: TopicDef = {
   ),
   prerequisites: ["the-minors-of-a-3x3-matrix"],
   encompasses: [{ topic: "the-minors-of-a-3x3-matrix", weight: 0.4 }],
-  xp: 14,
   standards: ["CCSS.HSN.VM.C.10"],
   intro: t(
     "You can find the minors and cofactors of a $3 \\times 3$ matrix. The determinant of the matrix is any row times its cofactors, added up. A zero in that row removes a whole term, so it pays to expand along the row or column with the most zeros. The rule of Sarrus gives the same number from six diagonal products. Like the $2 \\times 2$ determinant, it tells whether the matrix has an inverse and by how much it scales volume.\n\nFor example,\n\n$$\\det \\begin{pmatrix} 1 & 0 & 2 \\\\ 3 & 1 & 0 \\\\ 0 & 2 & 1 \\end{pmatrix} = 1 \\cdot (1 \\cdot 1 - 0 \\cdot 2) - 0 \\cdot M_{12} + 2 \\cdot (3 \\cdot 2 - 1 \\cdot 0) = 1 + 12 = 13$$\n\nThe zero in the first row removes the middle term.",

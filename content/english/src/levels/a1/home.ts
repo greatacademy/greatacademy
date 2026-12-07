@@ -473,7 +473,6 @@ const thereIsAndThereAre: TopicDef = {
     { topic: "plural-nouns-with-s", weight: 0.3 },
     { topic: "a1-words-home", weight: 0.2 },
   ],
-  xp: 20,
   strand: "grammar",
   knowledgePoints: [
     point(
@@ -657,7 +656,6 @@ const prepositionsOfPlace: TopicDef = {
     { topic: "in-on-and-under", weight: 0.4 },
     { topic: "a1-words-things-at-home", weight: 0.3 },
   ],
-  xp: 20,
   strand: "grammar",
   knowledgePoints: [
     point(
@@ -754,7 +752,6 @@ const writingAboutARoom: TopicDef = {
     { topic: "there-is-and-there-are", weight: 0.3 },
     { topic: "prepositions-of-place", weight: 0.3 },
   ],
-  xp: 20,
   strand: "writing",
   knowledgePoints: [
     point(

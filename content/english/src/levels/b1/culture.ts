@@ -1106,7 +1106,6 @@ const articles: TopicDef = {
     { topic: "the-article-the", weight: 0.3 },
     { topic: "countable-and-uncountable-nouns", weight: 0.1 },
   ],
-  xp: 25,
   strand: "grammar",
   knowledgePoints: [
     point(

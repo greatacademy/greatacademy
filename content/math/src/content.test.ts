@@ -1,4 +1,4 @@
-import { CompileError, createRng, figureIssue, formatIssue, locales, type Text } from "@ga/content";
+import { CompileError, createRng, figureIssue, formatIssue, handPriced, locales, stalePrices, type Text } from "@ga/content";
 import { describe, expect, it } from "vitest";
 
 import { inferredEncompassings } from "./encompassings.ts";
@@ -30,6 +30,12 @@ describe("math content", () => {
       }
     }
   });
+
+  it("prices by hand only the judged topics, and keeps the prices of the others current", () => {
+    expect(handPriced(math)).toEqual([]);
+    // After a change to a topic's texts or problems, `pnpm nx run audit:prices` writes its new price.
+    expect(stalePrices(math)).toEqual([]);
+  }, 60_000);
 
   it("compiles without warnings", () => {
     try {

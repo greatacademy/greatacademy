@@ -132,7 +132,6 @@ export function idiomTopic(after: string): TopicDef {
     ),
     prerequisites: [after],
     encompasses: [],
-    xp: 12,
     strand: "words",
     practiceOnly: true,
     knowledgePoints: [

@@ -89,7 +89,6 @@ export const interpretingTheMeaningOfTheDerivativeInContext: TopicDef = {
   ),
   prerequisites: ["selecting-procedures-for-calculating-derivatives"],
   encompasses: [],
-  xp: 8,
   standards: [],
   knowledgePoints: [
     {
@@ -243,7 +242,6 @@ export const ratesOfChangeInAppliedContexts: TopicDef = {
   ),
   prerequisites: ["interpreting-the-meaning-of-the-derivative-in-context"],
   encompasses: [{ topic: "interpreting-the-meaning-of-the-derivative-in-context", weight: 0.4 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -672,7 +670,6 @@ export const estimatingDerivativesUsingAForwardDifferenceQuotient: TopicDef = {
   ),
   prerequisites: ["calculating-derivatives-from-data-and-tables"],
   encompasses: [],
-  xp: 8,
   standards: [],
   knowledgePoints: [
     {
@@ -710,7 +707,6 @@ export const estimatingDerivativesUsingABackwardDifferenceQuotient: TopicDef = {
   ),
   prerequisites: ["estimating-derivatives-using-a-forward-difference-quotient"],
   encompasses: [],
-  xp: 8,
   standards: [],
   knowledgePoints: [
     {
@@ -748,7 +744,6 @@ export const estimatingDerivativesUsingACentralDifferenceQuotient: TopicDef = {
   ),
   prerequisites: ["estimating-derivatives-using-a-backward-difference-quotient"],
   encompasses: [],
-  xp: 8,
   standards: [],
   knowledgePoints: [
     {
@@ -792,7 +787,6 @@ export const introductionToRelatedRates: TopicDef = {
     { topic: "implicit-differentiation", weight: 0.3 },
     { topic: "the-chain-rule-for-differentiation", weight: 0.3 },
   ],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -951,7 +945,6 @@ export const relatedRatesWithImplicitFunctions: TopicDef = {
     { topic: "introduction-to-related-rates", weight: 0.4 },
     { topic: "implicit-differentiation", weight: 0.2 },
   ],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1189,7 +1182,6 @@ export const calculatingRelatedRatesWithCirclesAndSpheres: TopicDef = {
   ),
   prerequisites: ["introduction-to-related-rates", "volumes-of-spheres"],
   encompasses: [{ topic: "introduction-to-related-rates", weight: 0.4 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1434,7 +1426,6 @@ export const calculatingRelatedRatesWithSquares: TopicDef = {
   ),
   prerequisites: ["introduction-to-related-rates"],
   encompasses: [{ topic: "introduction-to-related-rates", weight: 0.4 }],
-  xp: 8,
   standards: [],
   knowledgePoints: [
     {
@@ -1587,7 +1578,6 @@ export const calculatingRelatedRatesWithRectangularSolids: TopicDef = {
   ),
   prerequisites: ["calculating-related-rates-with-squares", "volumes-of-rectangular-solids"],
   encompasses: [{ topic: "the-product-rule-for-differentiation", weight: 0.2 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1791,7 +1781,6 @@ export const calculatingRelatedRatesUsingThePythagoreanTheorem: TopicDef = {
   ),
   prerequisites: ["related-rates-with-implicit-functions"],
   encompasses: [{ topic: "related-rates-with-implicit-functions", weight: 0.4 }],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {
@@ -2005,7 +1994,6 @@ export const calculatingRelatedRatesUsingSimilarTriangles: TopicDef = {
   ),
   prerequisites: ["introduction-to-related-rates", "the-aa-similarity-criterion"],
   encompasses: [{ topic: "introduction-to-related-rates", weight: 0.4 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2142,7 +2130,6 @@ export const calculatingRelatedRatesUsingTrigonometry: TopicDef = {
     { topic: "introduction-to-related-rates", weight: 0.3 },
     { topic: "differentiating-trigonometric-functions", weight: 0.2 },
   ],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {
@@ -2294,7 +2281,6 @@ export const calculatingRelatedRatesWithCones: TopicDef = {
     { topic: "calculating-related-rates-using-similar-triangles", weight: 0.4 },
     { topic: "volumes-of-right-cones", weight: 0.1 },
   ],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {
@@ -2472,7 +2458,6 @@ export const lhopitalsRule: TopicDef = {
   ),
   prerequisites: ["selecting-procedures-for-calculating-derivatives"],
   encompasses: [],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {
@@ -2729,7 +2714,6 @@ export const lhopitalsRuleAppliedToTables: TopicDef = {
   ),
   prerequisites: ["lhopitals-rule"],
   encompasses: [{ topic: "lhopitals-rule", weight: 0.5 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {

@@ -34,7 +34,6 @@ export const parametricSurfaces: TopicDef = {
   ),
   prerequisites: ["tangent-planes-to-surfaces"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "evaluating-and-identifying-parametric-surfaces",
@@ -166,7 +165,6 @@ export const tangentPlanesToParametricSurfaces: TopicDef = {
   ),
   prerequisites: ["parametric-surfaces"],
   encompasses: [{ topic: "parametric-surfaces", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "finding-normal-vectors-and-tangent-planes-for-parametric-surfaces",
@@ -313,7 +311,6 @@ export const parametrizationsOfEllipsoidsAndCones: TopicDef = {
   ),
   prerequisites: ["parametric-surfaces"],
   encompasses: [{ topic: "parametric-surfaces", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "parameterizing-ellipsoidal-and-conical-surfaces",
@@ -539,7 +536,6 @@ export const parametrizationsOfParaboloidsAndHyperboloids: TopicDef = {
   ),
   prerequisites: ["parametric-surfaces"],
   encompasses: [{ topic: "parametric-surfaces", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "parameterizing-paraboloids-and-hyperbolic-surfaces",
@@ -660,7 +656,6 @@ export const parametrizationsOfCylinders: TopicDef = {
   ),
   prerequisites: ["parametric-surfaces"],
   encompasses: [{ topic: "parametric-surfaces", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "parameterizing-cylindrical-surfaces",
@@ -812,7 +807,6 @@ export const areasOfParametricSurfaces: TopicDef = {
   ),
   prerequisites: ["tangent-planes-to-parametric-surfaces", "double-integrals-over-rectangular-domains"],
   encompasses: [{ topic: "tangent-planes-to-parametric-surfaces", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "evaluating-area-of-parametric-surfaces",
@@ -949,7 +943,6 @@ export const surfacesOfRevolution: TopicDef = {
   ),
   prerequisites: ["surface-areas-of-revolution-rotation-about-the-x-axis", "parametric-surfaces"],
   encompasses: [{ topic: "surface-areas-of-revolution-rotation-about-the-x-axis", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "area-of-general-surfaces-of-revolution",
@@ -1075,7 +1068,6 @@ export const areasOfSurfaces: TopicDef = {
   ),
   prerequisites: ["double-integrals-over-rectangular-domains", "tangent-planes-to-surfaces"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "computing-surface-area-for-graphs-z-equals-f-of-x-y",
@@ -1231,7 +1223,6 @@ export const surfaceIntegralsOverParametricSurfaces: TopicDef = {
   ),
   prerequisites: ["areas-of-parametric-surfaces"],
   encompasses: [{ topic: "areas-of-parametric-surfaces", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "evaluating-scalar-surface-integrals-over-parametric-surfaces",
@@ -1398,7 +1389,6 @@ export const surfaceIntegralsOverCartesianSurfaces: TopicDef = {
   ),
   prerequisites: ["areas-of-surfaces"],
   encompasses: [{ topic: "areas-of-surfaces", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "integrating-scalar-functions-over-graphs-z-equals-g-of-x-y",
@@ -1539,7 +1529,6 @@ export const fluxInThreeDimensionalVectorFields: TopicDef = {
   ),
   prerequisites: ["surface-integrals-over-cartesian-surfaces"],
   encompasses: [{ topic: "surface-integrals-over-cartesian-surfaces", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "definition-and-orientation-of-vector-flux",
@@ -1674,7 +1663,6 @@ export const fluxThroughClosedSurfaces: TopicDef = {
   ),
   prerequisites: ["flux-in-three-dimensional-vector-fields"],
   encompasses: [{ topic: "flux-in-three-dimensional-vector-fields", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "outward-orientation-and-net-flux-through-closed-surfaces",
@@ -1818,7 +1806,6 @@ export const calculatingFluxThroughParametricSurfaces: TopicDef = {
   ),
   prerequisites: ["flux-in-three-dimensional-vector-fields", "tangent-planes-to-parametric-surfaces"],
   encompasses: [{ topic: "flux-in-three-dimensional-vector-fields", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "flux-computations-using-surface-parametrizations",
@@ -1981,7 +1968,6 @@ export const calculatingFluxThroughCartesianSurfaces: TopicDef = {
   ),
   prerequisites: ["flux-in-three-dimensional-vector-fields"],
   encompasses: [{ topic: "surface-integrals-over-cartesian-surfaces", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "flux-through-explicit-surfaces-z-equals-g-of-x-y",
@@ -2137,7 +2123,6 @@ export const calculatingFluxThroughClosedSurfaces: TopicDef = {
   ),
   prerequisites: ["flux-through-closed-surfaces", "calculating-flux-through-cartesian-surfaces"],
   encompasses: [{ topic: "flux-through-closed-surfaces", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "summing-flux-over-piecewise-smooth-boundaries",
@@ -2294,7 +2279,6 @@ export const theDivergenceTheorem: TopicDef = {
     "triple-integrals-over-rectangular-domains",
   ],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "applying-the-divergence-theorem-in-three-dimensions",
@@ -2488,7 +2472,6 @@ export const stokesTheorem: TopicDef = {
   ),
   prerequisites: ["greens-theorem-in-circulation-curl-form", "the-curl-of-a-vector-field", "calculating-flux-through-cartesian-surfaces"],
   encompasses: [{ topic: "greens-theorem-in-circulation-curl-form", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "evaluating-line-and-surface-integrals-via-stokes-theorem",

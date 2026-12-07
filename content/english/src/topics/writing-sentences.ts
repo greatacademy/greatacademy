@@ -1099,7 +1099,6 @@ export const sentenceWritingTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["complete-sentences-and-fragments"],
     encompasses: [{ topic: "complete-sentences-and-fragments", weight: 0.3 }],
-    xp: 8,
     knowledgePoints: [
       point(
         "capitals",
@@ -1150,7 +1149,6 @@ export const sentenceWritingTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["coordinating-conjunctions"],
     encompasses: [{ topic: "coordinating-conjunctions", weight: 0.2 }],
-    xp: 8,
     knowledgePoints: [
       point(
         "adding-series-commas",
@@ -1210,7 +1208,6 @@ export const sentenceWritingTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["coordinating-conjunctions"],
     encompasses: [{ topic: "coordinating-conjunctions", weight: 0.3 }],
-    xp: 10,
     knowledgePoints: [
       point(
         "matching-the-ending",
@@ -1283,7 +1280,6 @@ export const sentenceWritingTopics: readonly TopicDef[] = [
       { topic: "subordinating-conjunctions", weight: 0.5 },
       { topic: "expanding-with-because-but-so", weight: 0.3 },
     ],
-    xp: 12,
     knowledgePoints: [
       point(
         "combining-coordinating",
@@ -1335,7 +1331,6 @@ export const sentenceWritingTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["run-ons-and-comma-splices"],
     encompasses: [{ topic: "run-ons-and-comma-splices", weight: 0.5 }],
-    xp: 10,
     knowledgePoints: [
       point(
         "fixing-with-a-period",
@@ -1390,7 +1385,6 @@ export const sentenceWritingTopics: readonly TopicDef[] = [
       { topic: "relative-clauses", weight: 0.5 },
       { topic: "combining-with-conjunctions", weight: 0.2 },
     ],
-    xp: 12,
     knowledgePoints: [
       point(
         "clauses-that-identify",
@@ -1445,7 +1439,6 @@ export const sentenceWritingTopics: readonly TopicDef[] = [
       { topic: "appositives", weight: 0.5 },
       { topic: "combining-with-relative-clauses", weight: 0.2 },
     ],
-    xp: 10,
     knowledgePoints: [
       point(
         "folding-into-an-appositive",
@@ -1500,7 +1493,6 @@ export const sentenceWritingTopics: readonly TopicDef[] = [
       { topic: "prepositional-phrases", weight: 0.2 },
       { topic: "participial-phrases", weight: 0.2 },
     ],
-    xp: 10,
     knowledgePoints: [
       point(
         "opening-with-a-phrase",
@@ -1552,7 +1544,6 @@ export const sentenceWritingTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["active-and-passive-voice"],
     encompasses: [{ topic: "active-and-passive-voice", weight: 0.3 }],
-    xp: 10,
     knowledgePoints: [
       point(
         "replacing-filler",

@@ -1052,7 +1052,6 @@ const usedTo: TopicDef = {
     { topic: "past-simple-irregular", weight: 0.1 },
     { topic: "past-simple-questions-and-negatives", weight: 0.3 },
   ],
-  xp: 20,
   strand: "grammar",
   knowledgePoints: [
     point(
@@ -1268,7 +1267,6 @@ const presentPerfectContinuous: TopicDef = {
     { topic: "present-perfect-or-past-simple", weight: 0.3 },
     { topic: "present-continuous", weight: 0.2 },
   ],
-  xp: 25,
   strand: "grammar",
   knowledgePoints: [
     point(

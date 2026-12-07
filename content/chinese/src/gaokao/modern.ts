@@ -236,7 +236,6 @@ export function modernTopics(spec: ModernSpec): readonly [TopicDef, TopicDef] {
       ),
       prerequisites: [...spec.prerequisites],
       encompasses: [],
-      xp: 16,
       strand: "reading",
       practiceOnly: true,
       knowledgePoints: [

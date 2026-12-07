@@ -22,7 +22,7 @@ function topic(
   standards: string[],
   knowledgePoints: KnowledgePointDef[],
 ): TopicDef {
-  return { id, title, summary, prerequisites, encompasses: [], xp: 10, standards: ccss(...standards), knowledgePoints };
+  return { id, title, summary, prerequisites, encompasses: [], standards: ccss(...standards), knowledgePoints };
 }
 
 /** gcd is the greatest common divisor of two positive whole numbers. */

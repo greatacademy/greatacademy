@@ -144,7 +144,6 @@ export const introductionToGraphs: TopicDef = {
   ),
   prerequisites: ["relations-on-finite-sets", "combinations"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -303,7 +302,6 @@ export const walksTrailsPathsAndDistances: TopicDef = {
   ),
   prerequisites: ["introduction-to-graphs"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -508,7 +506,6 @@ export const walksPathsAndDistancesInDirectedGraphs: TopicDef = {
   ),
   prerequisites: ["walks-trails-paths-and-distances", "graphical-representations-of-relations"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -694,7 +691,6 @@ export const theDegreeOfAVertex: TopicDef = {
   ),
   prerequisites: ["introduction-to-graphs"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -848,7 +844,6 @@ export const theHandshakingLemma: TopicDef = {
   ),
   prerequisites: ["the-degree-of-a-vertex"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -984,7 +979,6 @@ export const subgraphsAndGraphComplements: TopicDef = {
   ),
   prerequisites: ["the-degree-of-a-vertex"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1226,7 +1220,6 @@ export const completeAndBipartiteGraphs: TopicDef = {
   ),
   prerequisites: ["the-degree-of-a-vertex"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1409,7 +1402,6 @@ export const regularGraphs: TopicDef = {
   ),
   prerequisites: ["the-handshaking-lemma"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1630,7 +1622,6 @@ export const planarGraphs: TopicDef = {
   ),
   prerequisites: ["the-handshaking-lemma"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1828,7 +1819,6 @@ export const cyclesInGraphs: TopicDef = {
   ),
   prerequisites: ["walks-trails-paths-and-distances"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1987,7 +1977,6 @@ export const connectedGraphs: TopicDef = {
   ),
   prerequisites: ["walks-trails-paths-and-distances"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2165,7 +2154,6 @@ export const cutVerticesAndCutEdges: TopicDef = {
   ),
   prerequisites: ["connected-graphs", "cycles-in-graphs"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2326,7 +2314,6 @@ export const treesAndForests: TopicDef = {
   ),
   prerequisites: ["connected-graphs", "cycles-in-graphs"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2490,7 +2477,6 @@ export const countingTrees: TopicDef = {
   ),
   prerequisites: ["trees-and-forests", "permutations-with-repetition"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {

@@ -596,7 +596,6 @@ export const conditionalProbabilitiesFromVennDiagrams: TopicDef = {
   ),
   prerequisites: ["fractions-and-decimals"],
   encompasses: [{ topic: "equivalent-fractions", weight: 0.2 }],
-  xp: 12,
   standards: ["CCSS.HSS.CP.A.3"],
   intro: t(
     `When all outcomes are equally likely, a probability is a count of favorable outcomes over a count of possible ones. In a group of $25$ people, $15$ drink tea ($T$) and $13$ drink coffee ($C$); $6$ of them drink both. A person picked from the whole group drinks tea with probability $\\frac{15}{25} = \\frac{3}{5}$.
@@ -948,7 +947,6 @@ export const conditionalProbabilitiesFromTables: TopicDef = {
   ),
   prerequisites: ["conditional-probabilities-from-venn-diagrams"],
   encompasses: [{ topic: "conditional-probabilities-from-venn-diagrams", weight: 0.2 }],
-  xp: 12,
   standards: ["CCSS.HSS.CP.A.4", "CCSS.HSS.CP.B.6"],
   intro: t(
     `A Venn diagram of two events has four regions: both, the first only, the second only, and neither. A **two-way table** holds the same four counts in a grid, one characteristic along the rows and the other along the columns, often with the totals added:
@@ -1195,7 +1193,6 @@ export const theMultiplicationLawForConditionalProbability: TopicDef = {
     { topic: "multiplying-fractions", weight: 0.4 },
     { topic: "dividing-fractions", weight: 0.2 },
   ],
-  xp: 14,
   standards: ["CCSS.HSS.CP.B.8"],
   intro: t(
     `A conditional probability divides: $P(B \\mid A) = \\frac{P(A \\cap B)}{P(A)}$. Often we know the conditional probability and want the probability that both events happen, so we turn the division around.
@@ -1671,7 +1668,6 @@ export const theLawOfTotalProbability: TopicDef = {
     { topic: "decimal-arithmetic", weight: 0.3 },
     { topic: "percents", weight: 0.2 },
   ],
-  xp: 14,
   standards: ["CCSS.HSS.CP.B.8"],
   intro: t(
     `The multiplication law gives the probability of one path through a tree: first $A$, then $B$ given $A$. Sometimes an event can be reached along several paths, and we want its probability in all.
@@ -1912,7 +1908,6 @@ export const treeDiagramsForDependentEvents: TopicDef = {
     { topic: "the-law-of-total-probability", weight: 0.3 },
     { topic: "the-multiplication-law-for-conditional-probability", weight: 0.5 },
   ],
-  xp: 14,
   standards: ["CCSS.HSS.CP.B.8"],
   intro: t(
     `The multiplication law and the law of total probability both follow paths through a tree. A tree diagram puts every path of a process in one picture, so we can read off any of them.
@@ -2321,7 +2316,6 @@ export const treeDiagramsForDependentEventsApplications: TopicDef = {
   ),
   prerequisites: ["tree-diagrams-for-dependent-events"],
   encompasses: [{ topic: "tree-diagrams-for-dependent-events", weight: 0.7 }],
-  xp: 16,
   standards: ["CCSS.HSS.CP.B.8", "CCSS.HSS.CP.A.3"],
   intro: t(
     `So far the tree was given. In a word problem, draw it yourself: one stage for each draw or event, two branches from every point, and conditional probabilities on the second stage. Then the question decides which paths to add.
@@ -2652,7 +2646,6 @@ export const independentEvents: TopicDef = {
     { topic: "the-multiplication-law-for-conditional-probability", weight: 0.3 },
     { topic: "conditional-probabilities-from-tables", weight: 0.3 },
   ],
-  xp: 14,
   standards: ["CCSS.HSS.CP.A.2", "CCSS.HSS.CP.A.5"],
   intro: t(
     `A condition usually changes a probability: knowing that a visitor is a child made popcorn more likely. Sometimes it does not, and then the two events are called **independent**.
@@ -3129,7 +3122,6 @@ export const treeDiagramsForIndependentEvents: TopicDef = {
     { topic: "independent-events", weight: 0.6 },
     { topic: "powers-of-rational-numbers", weight: 0.2 },
   ],
-  xp: 14,
   standards: ["CCSS.HSS.CP.A.2", "CCSS.HSS.CP.B.8"],
   intro: t(
     `In a tree for drawing without replacement, the second-stage branches changed with the first draw. When the two events are independent, they do not: the second stage is the same after every first branch, and the tree is quicker to draw.
@@ -3652,7 +3644,6 @@ export const theRulesOfSumAndProduct: TopicDef = {
   ),
   prerequisites: ["order-of-operations-with-integers"],
   encompasses: [],
-  xp: 10,
   standards: ["CCSS.HSS.CP.B.9"],
   intro: t(
     `Counting by listing works for small cases but soon becomes slow. Two rules let us count without listing: multiply when the choices are made one after another, and add when one choice is made from separate groups.
@@ -4124,7 +4115,6 @@ export const factorials: TopicDef = {
   summary: t("Evaluate factorials, including 0!, and simplify quotients of factorials.", "计算阶乘（包括 0!），并化简阶乘的商。"),
   prerequisites: ["the-rules-of-sum-and-product", "equivalent-fractions"],
   encompasses: [],
-  xp: 10,
   standards: ["CCSS.HSS.CP.B.9"],
   intro: t(
     `In how many orders can $3$ books $A$, $B$ and $C$ stand on a shelf? List them by the first book:
@@ -4534,7 +4524,6 @@ export const factorialsInVariableExpressions: TopicDef = {
     { topic: "factorials", weight: 0.5 },
     { topic: "multiplying-binomials", weight: 0.2 },
   ],
-  xp: 12,
   standards: ["CCSS.HSS.CP.B.9"],
   intro: t(
     `With numbers, a quotient of factorials cancels to the factors between them: $\\frac{10!}{9!} = 10$, since $10! = 10 \\cdot 9!$, and $\\frac{10!}{8!} = 10 \\cdot 9 = 90$, since $10! = 10 \\cdot 9 \\cdot 8!$.
@@ -4820,7 +4809,6 @@ export const orderingObjects: TopicDef = {
     { topic: "factorials", weight: 0.4 },
     { topic: "the-rules-of-sum-and-product", weight: 0.4 },
   ],
-  xp: 12,
   standards: ["CCSS.HSS.CP.B.9"],
   intro: t(
     `A gallery hangs $5$ different paintings in a row. Think of the row as $5$ empty places, filled from the left:
@@ -5177,7 +5165,6 @@ export const permutations: TopicDef = {
     { topic: "ordering-objects", weight: 0.5 },
     { topic: "factorials", weight: 0.4 },
   ],
-  xp: 12,
   standards: ["CCSS.HSS.CP.B.9"],
   intro: t(
     `Sometimes only some of the objects are put in order. Lea has $6$ photos and $3$ frames in a row on a wall. The first frame can hold any of the $6$ photos, the second any of the $5$ left, the third any of the $4$ left:
@@ -5584,7 +5571,6 @@ export const combinations: TopicDef = {
     { topic: "permutations", weight: 0.5 },
     { topic: "factorials", weight: 0.4 },
   ],
-  xp: 14,
   standards: ["CCSS.HSS.CP.B.9"],
   intro: t(
     `Permutations count selections where the order matters. Often it does not: choosing $2$ of $4$ friends $A$, $B$, $C$ and $D$ to carry a table, $A$ with $B$ is the same as $B$ with $A$.
@@ -5957,7 +5943,6 @@ export const computingProbabilitiesUsingCombinatorics: TopicDef = {
     { topic: "combinations", weight: 0.7 },
     { topic: "ordering-objects", weight: 0.2 },
   ],
-  xp: 14,
   standards: ["CCSS.HSS.CP.B.9"],
   intro: t(
     `When every outcome is equally likely, a probability is a count divided by a count, and the counting rules do the work.

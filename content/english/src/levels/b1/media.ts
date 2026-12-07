@@ -975,7 +975,6 @@ const reportedSpeech: TopicDef = {
   ),
   prerequisites: ["past-simple-irregular", "object-pronouns"],
   encompasses: [{ topic: "past-simple-irregular", weight: 0.2 }],
-  xp: 25,
   strand: "grammar",
   knowledgePoints: [
     point(

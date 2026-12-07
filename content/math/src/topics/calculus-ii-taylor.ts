@@ -314,7 +314,6 @@ export const secondDegreeTaylorPolynomials: TopicDef = {
   ),
   prerequisites: ["approximating-functions-using-local-linearity-and-linearization"],
   encompasses: [{ topic: "approximating-functions-using-local-linearity-and-linearization", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -359,7 +358,6 @@ export const analyzingSecondDegreeTaylorPolynomials: TopicDef = {
   ),
   prerequisites: ["second-degree-taylor-polynomials", "the-second-derivative-test"],
   encompasses: [{ topic: "second-degree-taylor-polynomials", weight: 0.4 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -614,7 +612,6 @@ export const thirdDegreeTaylorPolynomials: TopicDef = {
   ),
   prerequisites: ["second-degree-taylor-polynomials"],
   encompasses: [{ topic: "second-degree-taylor-polynomials", weight: 0.5 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -652,7 +649,6 @@ export const higherDegreeTaylorPolynomials: TopicDef = {
   ),
   prerequisites: ["third-degree-taylor-polynomials"],
   encompasses: [{ topic: "third-degree-taylor-polynomials", weight: 0.5 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -791,7 +787,6 @@ export const theLagrangeErrorBound: TopicDef = {
   ),
   prerequisites: ["higher-degree-taylor-polynomials"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1057,7 +1052,6 @@ export const radiusOfConvergenceOfPowerSeriesCenteredAtTheOrigin: TopicDef = {
   ),
   prerequisites: ["the-ratio-test", "higher-degree-taylor-polynomials"],
   encompasses: [{ topic: "the-ratio-test", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1266,7 +1260,6 @@ export const radiusOfConvergenceOfPowerSeries: TopicDef = {
   ),
   prerequisites: ["radius-of-convergence-of-power-series-centered-at-the-origin", "absolute-and-conditional-convergence"],
   encompasses: [{ topic: "radius-of-convergence-of-power-series-centered-at-the-origin", weight: 0.5 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1449,7 +1442,6 @@ export const maclaurinSeries: TopicDef = {
   ),
   prerequisites: ["radius-of-convergence-of-power-series-centered-at-the-origin"],
   encompasses: [{ topic: "higher-degree-taylor-polynomials", weight: 0.4 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1601,7 +1593,6 @@ export const taylorSeries: TopicDef = {
   ),
   prerequisites: ["maclaurin-series", "radius-of-convergence-of-power-series"],
   encompasses: [{ topic: "maclaurin-series", weight: 0.5 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1829,7 +1820,6 @@ export const representingFunctionsAsPowerSeries: TopicDef = {
   ),
   prerequisites: ["maclaurin-series", "radius-of-convergence-of-power-series"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1974,7 +1964,6 @@ export const recognizingStandardMaclaurinSeries: TopicDef = {
   ),
   prerequisites: ["representing-functions-as-power-series"],
   encompasses: [{ topic: "representing-functions-as-power-series", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2169,7 +2158,6 @@ export const recognizingStandardMaclaurinSeriesForTrigonometricFunctions: TopicD
   ),
   prerequisites: ["recognizing-standard-maclaurin-series"],
   encompasses: [{ topic: "recognizing-standard-maclaurin-series", weight: 0.4 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2339,7 +2327,6 @@ export const differentiatingTaylorSeries: TopicDef = {
   ),
   prerequisites: ["representing-functions-as-power-series"],
   encompasses: [{ topic: "representing-functions-as-power-series", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2574,7 +2561,6 @@ export const approximatingIntegralsUsingTaylorSeries: TopicDef = {
   ),
   prerequisites: ["recognizing-standard-maclaurin-series-for-trigonometric-functions", "differentiating-taylor-series"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {

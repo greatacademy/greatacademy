@@ -427,10 +427,12 @@ describe("LearningService", () => {
     expect(wrong.feedback?.solution?.values.en).not.toBe("");
 
     const done = await finish(wrong.session!);
-    expect(done.step.case === "result" && done.step.value).toMatchObject({ passed: true, xp: 13 });
+    // One slip in five or fewer earns the lesson's full XP, its price.
+    const price = compiled.topics.get("integers-and-opposites")!.xp;
+    expect(done.step.case === "result" && done.step.value).toMatchObject({ passed: true, xp: price });
     const after = await learning.getDashboard({ courseId: COURSE, timeZone: "Asia/Shanghai" });
     expect(after.active).toBeUndefined();
-    expect(after.xp).toMatchObject({ total: 13, today: 13 });
+    expect(after.xp).toMatchObject({ total: price, today: price });
     expect(after.xp?.days).toHaveLength(14);
     expect(after.stats?.learned).toBe(1);
   });

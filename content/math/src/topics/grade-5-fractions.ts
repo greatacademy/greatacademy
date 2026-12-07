@@ -39,7 +39,6 @@ function topic(
     summary,
     prerequisites,
     encompasses: [],
-    xp: 10,
     standards: ccss(...standards),
     knowledgePoints,
     ...(intro && { intro }),

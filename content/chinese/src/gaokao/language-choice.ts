@@ -139,7 +139,6 @@ export function languageChoiceTopic(after: readonly string[]): TopicDef {
     ),
     prerequisites: [...after],
     encompasses: [],
-    xp: 12,
     strand: "grammar",
     practiceOnly: true,
     knowledgePoints: [

@@ -318,7 +318,6 @@ export const introductionToFunctions: TopicDef = {
     { topic: "evaluating-expressions", weight: 0.3 },
     { topic: "two-step-equations", weight: 0.2 },
   ],
-  xp: 14,
   standards: ["CCSS.HSF.IF.A.1", "CCSS.HSF.IF.A.2"],
   intro: t(
     `You already know how to evaluate an expression such as $2x + 3$: put in a number for $x$ and work out the result. Suppose a taxi charges $3$ dollars to start and $2$ dollars per kilometer. A ride of $x$ kilometers costs $2x + 3$ dollars, so a ride of $4$ kilometers costs $2(4) + 3 = 11$ dollars. Each distance we put in gives back **one** cost:
@@ -538,7 +537,6 @@ export const representationsOfFunctions: TopicDef = {
   summary: t("Read functions given by tables of values and by mapping diagrams.", "读懂用数值表和映射图表示的函数。"),
   prerequisites: ["introduction-to-functions"],
   encompasses: [],
-  xp: 10,
   standards: ["CCSS.HSF.IF.A.1", "CCSS.HSF.IF.A.2"],
   intro: t(
     `A function is a rule that gives each input exactly one output. So far the rule came as a formula, such as $f(x) = 2x + 3$. But a function is really just its input–output pairs, and the pairs can be shown without any formula. A table puts each input above its output:
@@ -798,7 +796,6 @@ export const graphsOfFunctions: TopicDef = {
   ),
   prerequisites: ["representations-of-functions", "the-coordinate-plane"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSF.IF.A.2", "CCSS.HSA.REI.D.10"],
   intro: t(
     `A table of values lists input–output pairs, and in the coordinate plane every pair $(x, y)$ is a point. Put the two together: each column of a table becomes a point whose $x$-coordinate is the input and whose $y$-coordinate is the output. Here is a table of $f(x) = x^{2} - 4$:
@@ -1097,7 +1094,6 @@ export const domainOfAFunction: TopicDef = {
   ),
   prerequisites: ["graphs-of-functions", "unions-of-intervals", "square-roots-and-cube-roots"],
   encompasses: [{ topic: "unbounded-intervals", weight: 0.2 }],
-  xp: 16,
   standards: ["CCSS.HSF.IF.A.1", "CCSS.HSF.IF.B.5"],
   intro: t(
     `A function gives each input one output, but not every number has to be an input. Try a few inputs in $g(x) = \\sqrt{x - 2}$:
@@ -1629,7 +1625,6 @@ export const verticalLineTest: TopicDef = {
   summary: t("Decide from a graph whether it is the graph of a function.", "根据图象判断它是否是函数的图象。"),
   prerequisites: ["graphs-of-functions"],
   encompasses: [{ topic: "introduction-to-functions", weight: 0.3 }],
-  xp: 10,
   standards: ["CCSS.HSF.IF.A.1"],
   intro: t(
     `A relation is a function when each input has exactly one output. For a list of pairs we checked this by looking for a repeated first coordinate. For a graph there is a quicker way to look.
@@ -1829,7 +1824,6 @@ export const globalExtrema: TopicDef = {
   ),
   prerequisites: ["graphs-of-functions"],
   encompasses: [{ topic: "graphs-of-functions", weight: 0.3 }],
-  xp: 12,
   standards: ["CCSS.HSF.IF.B.4"],
   intro: t(
     `On the graph of a function, the height of the point above or below each input is its output. So questions about the **largest** and **smallest** outputs become questions about the highest and lowest points of the graph.
@@ -2103,7 +2097,6 @@ export const endBehavior: TopicDef = {
   ),
   prerequisites: ["graphs-of-functions", "degree-of-a-polynomial"],
   encompasses: [{ topic: "degree-of-a-polynomial", weight: 0.3 }],
-  xp: 12,
   standards: ["CCSS.HSF.IF.C.7.C"],
   intro: t(
     `A graph on a page shows only a window of a function. What happens far beyond it, to the right and to the left? Take $f(x) = x^{3} - 4x$ and try large inputs:
@@ -2315,7 +2308,6 @@ export const rangeOfAFunction: TopicDef = {
   ),
   prerequisites: ["domain-of-a-function", "global-extrema"],
   encompasses: [],
-  xp: 15,
   standards: ["CCSS.HSF.IF.A.1", "CCSS.HSF.IF.B.5"],
   intro: t(
     `The domain of a function is the set of its **inputs**: on a graph, the stretch of the $x$-axis the graph lies over. The other half of the picture is the set of its **outputs**, called the **range**: on a graph, the stretch of the $y$-axis the graph covers, from its lowest point to its highest.
@@ -2613,7 +2605,6 @@ export const rangeAdvancedCases: TopicDef = {
   ),
   prerequisites: ["range-of-a-function"],
   encompasses: [{ topic: "range-of-a-function", weight: 0.7 }],
-  xp: 15,
   standards: ["CCSS.HSF.IF.B.5"],
   intro: t(
     `So far the range has been read from one unbroken graph: from its lowest point to its highest. Two kinds of function need more care.
@@ -2839,7 +2830,6 @@ export const rootsOfAFunction: TopicDef = {
   ),
   prerequisites: ["graphs-of-functions", "properties-of-lines-in-slope-intercept-form"],
   encompasses: [{ topic: "two-step-equations", weight: 0.3 }],
-  xp: 12,
   standards: ["CCSS.HSF.IF.B.4", "CCSS.HSF.IF.C.7.A"],
   intro: t(
     `You can read a function's output for any input, and solve an equation such as $2x - 6 = 0$. Putting the two together answers a question that comes up all the time: **which inputs make the output zero?**
@@ -3111,7 +3101,6 @@ export const increasingAndDecreasing: TopicDef = {
   summary: t("Find the intervals on which a function increases, decreases or stays constant.", "求函数递增、递减或保持不变的区间。"),
   prerequisites: ["domain-of-a-function", "slope-of-a-line"],
   encompasses: [],
-  xp: 12,
   standards: ["CCSS.HSF.IF.B.4"],
   intro: t(
     `A line with positive slope goes up from left to right, and one with negative slope goes down. Most graphs do both: they rise in some places and fall in others, and describing **where** is one of the most useful things to know about a function.
@@ -3304,7 +3293,6 @@ export const piecewiseFunctions: TopicDef = {
     { topic: "inequalities-and-solutions", weight: 0.3 },
     { topic: "evaluating-expressions", weight: 0.4 },
   ],
-  xp: 14,
   standards: ["CCSS.HSF.IF.C.7.B"],
   intro: t(
     `A function needs one output for each input, but nothing says one formula must produce them all. Many rules in daily life change partway: a parcel service charges a flat $5$ dollars up to $2$ kilograms, and $2$ dollars per kilogram plus $1$ above that. As one function of the weight $x$:
@@ -3671,7 +3659,6 @@ export const modelingWithLinearFunctions: TopicDef = {
     { topic: "introduction-to-functions", weight: 0.4 },
     { topic: "interpreting-linear-expressions", weight: 0.4 },
   ],
-  xp: 14,
   standards: ["CCSS.HSF.LE.B.5", "CCSS.HSF.IF.A.2"],
   intro: t(
     `A line $y = mx + b$ starts at height $b$ and changes by $m$ for each step to the right. Many real quantities behave exactly like this: they start at some amount and change at a steady rate. A function of that form describing a situation is a **linear model**.
@@ -3876,7 +3863,6 @@ export const constructingLinearFunctions: TopicDef = {
     { topic: "representations-of-functions", weight: 0.3 },
     { topic: "slope-of-a-line", weight: 0.3 },
   ],
-  xp: 16,
   standards: ["CCSS.HSF.LE.A.2", "CCSS.HSF.BF.A.1.A"],
   intro: t(
     `Using a linear model means starting from its formula. Usually the formula is not given: you know the situation, a few measurements or a table, and must **build** the function yourself. Every linear function is $f(x) = mx + b$, so building one means finding two numbers: the rate $m$ and the starting value $b$.
@@ -4120,7 +4106,6 @@ export const arithmeticOfFunctions: TopicDef = {
     { topic: "adding-and-subtracting-polynomials", weight: 0.5 },
     { topic: "introduction-to-functions", weight: 0.3 },
   ],
-  xp: 15,
   standards: ["CCSS.HSF.BF.A.1.B"],
   intro: t(
     `You can add, subtract and multiply polynomials. Since the outputs of functions are numbers, two functions can be combined the same way, **input by input**, to make a new function.
@@ -4409,7 +4394,6 @@ export const functionComposition: TopicDef = {
   ),
   prerequisites: ["arithmetic-of-functions", "representations-of-functions", "squaring-binomials"],
   encompasses: [{ topic: "introduction-to-functions", weight: 0.5 }],
-  xp: 16,
   standards: ["CCSS.HSF.BF.A.1.C"],
   intro: t(
     `Adding or multiplying two functions combines their outputs side by side. There is another way to combine functions: **one after the other**, feeding the output of the first in as the input of the second.
@@ -4695,7 +4679,6 @@ export const describingFunctionComposition: TopicDef = {
   ),
   prerequisites: ["function-composition"],
   encompasses: [{ topic: "function-composition", weight: 0.6 }],
-  xp: 12,
   standards: ["CCSS.HSF.BF.A.1.C"],
   intro: t(
     `We can already compute $f(g(x))$ from the formulas of $f$ and $g$. This lesson reads compositions the other way: as a **recipe of steps**, and as a way to break a complicated function into simple pieces.
@@ -4988,7 +4971,6 @@ export const introductionToInverseFunctions: TopicDef = {
   ),
   prerequisites: ["function-composition", "rearranging-formulas"],
   encompasses: [],
-  xp: 16,
   standards: ["CCSS.HSF.BF.B.4.A"],
   intro: t(
     `A function takes an input to an output, and composing functions runs them one after the other. Often the question goes the other way: we know the **output** and want the input that produced it.

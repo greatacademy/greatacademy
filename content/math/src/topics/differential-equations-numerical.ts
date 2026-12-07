@@ -58,7 +58,6 @@ export const differentialEquationsNumericalTopics: TopicDef[] = [
     ),
     prerequisites: ["introduction-to-recurrence-relations"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "taylor-series-second-derivative",
@@ -195,7 +194,6 @@ export const differentialEquationsNumericalTopics: TopicDef[] = [
     ),
     prerequisites: ["taylor-series-solutions-of-differential-equations"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "power-series-recurrence-step",
@@ -355,7 +353,6 @@ export const differentialEquationsNumericalTopics: TopicDef[] = [
     ),
     prerequisites: ["power-series-solutions-of-differential-equations"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "identifying-regular-singular-point",
@@ -491,7 +488,6 @@ export const differentialEquationsNumericalTopics: TopicDef[] = [
     ),
     prerequisites: ["regular-singular-points"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "frobenius-indicial-root",
@@ -637,7 +633,6 @@ export const differentialEquationsNumericalTopics: TopicDef[] = [
     ),
     prerequisites: ["the-method-of-frobenius"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "frobenius-first-recurrence-step",
@@ -753,7 +748,6 @@ export const differentialEquationsNumericalTopics: TopicDef[] = [
     ),
     prerequisites: ["finding-recurrence-relations-for-the-coefficients-of-a-frobenius-solution"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "frobenius-non-integer-root-difference",
@@ -901,7 +895,6 @@ export const differentialEquationsNumericalTopics: TopicDef[] = [
     ),
     prerequisites: ["eulers-method-calculating-multiple-steps"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "modified-euler-predictor-corrector-step",
@@ -1023,7 +1016,6 @@ export const differentialEquationsNumericalTopics: TopicDef[] = [
     ),
     prerequisites: ["the-modified-euler-method"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "vector-euler-step-component",
@@ -1191,7 +1183,6 @@ export const differentialEquationsNumericalTopics: TopicDef[] = [
     ),
     prerequisites: ["eulers-method-for-systems-of-odes"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "second-order-euler-position-update",
@@ -1325,7 +1316,6 @@ export const differentialEquationsNumericalTopics: TopicDef[] = [
     ),
     prerequisites: ["the-modified-euler-method"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "rk4-weighted-average-step",
@@ -1473,7 +1463,6 @@ export const differentialEquationsNumericalTopics: TopicDef[] = [
     ),
     prerequisites: ["the-rk4-method"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "ab2-predictor-formula",
@@ -1603,7 +1592,6 @@ export const differentialEquationsNumericalTopics: TopicDef[] = [
     ),
     prerequisites: ["eulers-method-calculating-multiple-steps"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "implicit-euler-decay-step",
@@ -1733,7 +1721,6 @@ export const differentialEquationsNumericalTopics: TopicDef[] = [
     ),
     prerequisites: ["the-implicit-euler-method"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "trapezoidal-amplification-denominator",
@@ -1878,7 +1865,6 @@ export const differentialEquationsNumericalTopics: TopicDef[] = [
     ),
     prerequisites: ["the-implicit-euler-method"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "implicit-euler-newton-jacobian",
@@ -1991,7 +1977,6 @@ export const differentialEquationsNumericalTopics: TopicDef[] = [
     ),
     prerequisites: ["the-trapezoidal-method", "using-the-implicit-euler-method-with-newtons-method"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "trapezoidal-newton-jacobian",
@@ -2112,7 +2097,6 @@ export const differentialEquationsNumericalTopics: TopicDef[] = [
     ),
     prerequisites: ["big-o-notation"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "local-vs-global-error-order",
@@ -2250,7 +2234,6 @@ export const differentialEquationsNumericalTopics: TopicDef[] = [
     ),
     prerequisites: ["error-in-numerical-methods"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "order-convergence-ratio",
@@ -2365,7 +2348,6 @@ export const differentialEquationsNumericalTopics: TopicDef[] = [
     ),
     prerequisites: ["order-of-numerical-methods", "the-implicit-euler-method"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "explicit-euler-stability-limit",

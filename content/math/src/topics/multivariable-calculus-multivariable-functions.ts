@@ -99,7 +99,6 @@ export const interiorAndBoundaryPoints: TopicDef = {
   ),
   prerequisites: ["describing-sets-using-set-builder-notation"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "classifying-points-relative-to-regions",
@@ -276,7 +275,6 @@ export const interiorsAndBoundariesOfSets: TopicDef = {
   ),
   prerequisites: ["interior-and-boundary-points"],
   encompasses: [{ topic: "interior-and-boundary-points", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "finding-the-boundary-curve-of-a-set",
@@ -419,7 +417,6 @@ export const openAndClosedSets: TopicDef = {
   ),
   prerequisites: ["interiors-and-boundaries-of-sets"],
   encompasses: [{ topic: "interiors-and-boundaries-of-sets", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "classifying-open-closed-neither",
@@ -673,7 +670,6 @@ export const theDomainOfAMultivariableFunction: TopicDef = {
   ),
   prerequisites: ["open-and-closed-sets"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "determining-the-domain-of-a-multivariable-function",
@@ -846,7 +842,6 @@ export const levelCurves: TopicDef = {
   ),
   prerequisites: ["the-domain-of-a-multivariable-function"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "finding-equations-of-level-curves",
@@ -986,7 +981,6 @@ export const levelSurfaces: TopicDef = {
   ),
   prerequisites: ["level-curves"],
   encompasses: [{ topic: "level-curves", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "finding-equations-of-level-surfaces",
@@ -1150,7 +1144,6 @@ export const limitsAndContinuityOfMultivariableFunctions: TopicDef = {
   ),
   prerequisites: ["level-surfaces", "the-finite-limit-of-a-function"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "evaluating-limits-along-linear-paths",
@@ -1300,7 +1293,6 @@ export const ellipsoids: TopicDef = {
   ),
   prerequisites: ["level-surfaces"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "intercepts-and-semi-axes-of-ellipsoids",
@@ -1422,7 +1414,6 @@ export const hyperboloids: TopicDef = {
   ),
   prerequisites: ["ellipsoids"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "counting-sheets-of-hyperboloids",
@@ -1569,7 +1560,6 @@ export const paraboloids: TopicDef = {
   ),
   prerequisites: ["hyperboloids"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "classifying-paraboloids",
@@ -1712,7 +1702,6 @@ export const ellipticCones: TopicDef = {
   ),
   prerequisites: ["paraboloids"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "analyzing-traces-of-elliptic-cones",
@@ -1849,7 +1838,6 @@ export const cylinders: TopicDef = {
   ),
   prerequisites: ["elliptic-cones"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "identifying-cylinders-and-their-rulings",
@@ -1983,7 +1971,6 @@ export const intersectionsOfLinesAndPlanesWithSurfaces: TopicDef = {
   ),
   prerequisites: ["cylinders"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "calculating-radius-of-circular-traces",
@@ -2227,7 +2214,6 @@ export const identifyingQuadricSurfaces: TopicDef = {
   ),
   prerequisites: ["intersections-of-lines-and-planes-with-surfaces"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "recognizing-quadric-surfaces-from-equations",
@@ -2320,7 +2306,6 @@ export const introductionToPartialDerivatives: TopicDef = {
   ),
   prerequisites: ["identifying-quadric-surfaces", "defining-the-derivative-using-derivative-notation"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "evaluating-first-partial-derivatives-at-a-point",
@@ -2454,7 +2439,6 @@ export const computingPartialDerivativesUsingTheRulesOfDifferentiation: TopicDef
   ),
   prerequisites: ["introduction-to-partial-derivatives"],
   encompasses: [{ topic: "introduction-to-partial-derivatives", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "symbolic-partial-differentiation",
@@ -2592,7 +2576,6 @@ export const geometricInterpretationsOfPartialDerivatives: TopicDef = {
   ),
   prerequisites: ["introduction-to-partial-derivatives"],
   encompasses: [{ topic: "introduction-to-partial-derivatives", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "slopes-of-surface-cross-sections",
@@ -2732,7 +2715,6 @@ export const partialDifferentiabilityOfMultivariableFunctions: TopicDef = {
   ),
   prerequisites: ["computing-partial-derivatives-using-the-rules-of-differentiation"],
   encompasses: [{ topic: "computing-partial-derivatives-using-the-rules-of-differentiation", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "sufficient-condition-for-differentiability",
@@ -2872,7 +2854,6 @@ export const higherOrderPartialDerivatives: TopicDef = {
   ),
   prerequisites: ["computing-partial-derivatives-using-the-rules-of-differentiation"],
   encompasses: [{ topic: "computing-partial-derivatives-using-the-rules-of-differentiation", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "computing-second-pure-partial-derivatives",
@@ -3016,7 +2997,6 @@ export const equalityOfMixedPartialDerivatives: TopicDef = {
   ),
   prerequisites: ["higher-order-partial-derivatives"],
   encompasses: [{ topic: "higher-order-partial-derivatives", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "applying-clairauts-theorem",
@@ -3155,7 +3135,6 @@ export const tangentPlanesToSurfaces: TopicDef = {
   ),
   prerequisites: ["computing-partial-derivatives-using-the-rules-of-differentiation", "the-cartesian-equation-of-a-plane"],
   encompasses: [{ topic: "computing-partial-derivatives-using-the-rules-of-differentiation", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "finding-equations-of-tangent-planes",
@@ -3321,7 +3300,6 @@ export const linearizationOfMultivariableFunctions: TopicDef = {
   ),
   prerequisites: ["tangent-planes-to-surfaces"],
   encompasses: [{ topic: "tangent-planes-to-surfaces", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "computing-linearizations",
@@ -3467,7 +3445,6 @@ export const differentiatingUnderTheIntegralSign: TopicDef = {
   ),
   prerequisites: ["computing-partial-derivatives-using-the-rules-of-differentiation", "integrating-vector-valued-functions"],
   encompasses: [{ topic: "computing-partial-derivatives-using-the-rules-of-differentiation", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "applying-leibniz-integral-rule",
@@ -3622,7 +3599,6 @@ export const theGradientVector: TopicDef = {
   ),
   prerequisites: ["computing-partial-derivatives-using-the-rules-of-differentiation", "three-dimensional-vectors-in-component-form"],
   encompasses: [{ topic: "computing-partial-derivatives-using-the-rules-of-differentiation", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "calculating-the-gradient-vector",
@@ -3769,7 +3745,6 @@ export const theGradientAsANormalVector: TopicDef = {
   ),
   prerequisites: ["the-gradient-vector", "tangent-planes-to-surfaces"],
   encompasses: [{ topic: "the-gradient-vector", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "normal-vectors-to-level-surfaces",
@@ -3921,7 +3896,6 @@ export const tangentLinesToLevelCurves: TopicDef = {
   ),
   prerequisites: ["the-gradient-vector"],
   encompasses: [{ topic: "the-gradient-vector", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "finding-tangent-lines-to-level-curves",
@@ -4075,7 +4049,6 @@ export const tangentPlanesToLevelSurfaces: TopicDef = {
   ),
   prerequisites: ["the-gradient-as-a-normal-vector"],
   encompasses: [{ topic: "the-gradient-as-a-normal-vector", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "computing-tangent-planes-to-implicit-surfaces",
@@ -4230,7 +4203,6 @@ export const directionalDerivatives: TopicDef = {
   ),
   prerequisites: ["the-gradient-vector"],
   encompasses: [{ topic: "the-gradient-vector", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "computing-directional-derivatives",
@@ -4377,7 +4349,6 @@ export const theMultivariableMeanValueTheorem: TopicDef = {
   ),
   prerequisites: ["directional-derivatives"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "understanding-the-multivariable-mean-value-theorem",
@@ -4537,7 +4508,6 @@ export const theMultivariableChainRule: TopicDef = {
   ),
   prerequisites: ["the-gradient-vector"],
   encompasses: [{ topic: "the-gradient-vector", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "computing-derivatives-via-multivariable-chain-rule",
@@ -4668,7 +4638,6 @@ export const theMultivariableChainRuleWithPolarCoordinates: TopicDef = {
   ),
   prerequisites: ["the-multivariable-chain-rule"],
   encompasses: [{ topic: "the-multivariable-chain-rule", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "radial-derivatives-in-polar-coordinates",
@@ -4829,7 +4798,6 @@ export const theMultivariableChainRuleInVectorForm: TopicDef = {
   ),
   prerequisites: ["the-multivariable-chain-rule"],
   encompasses: [{ topic: "the-multivariable-chain-rule", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "gradient-dot-product-formula-for-chain-rule",
@@ -4980,7 +4948,6 @@ export const differentials: TopicDef = {
   ),
   prerequisites: ["the-multivariable-chain-rule"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "approximating-changes-using-differentials",
@@ -5125,7 +5092,6 @@ export const affineTransformations: TopicDef = {
   ),
   prerequisites: ["introduction-to-linear-transformations", "the-parametric-equations-of-a-plane"],
   encompasses: [{ topic: "introduction-to-linear-transformations", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "evaluating-affine-transformations-on-points",
@@ -5270,7 +5236,6 @@ export const theImageOfAnAffineTransformation: TopicDef = {
   ),
   prerequisites: ["affine-transformations"],
   encompasses: [{ topic: "affine-transformations", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "area-scaling-by-affine-maps",
@@ -5406,7 +5371,6 @@ export const theInverseOfAnAffineTransformation: TopicDef = {
   ),
   prerequisites: ["affine-transformations"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "inverting-affine-maps",
@@ -5550,7 +5514,6 @@ export const nonlinearTransformationsOfPlaneRegions: TopicDef = {
   ),
   prerequisites: ["affine-transformations"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "mapping-points-under-nonlinear-transformations",
@@ -5677,7 +5640,6 @@ export const polarCoordinateTransformations: TopicDef = {
   ),
   prerequisites: ["nonlinear-transformations-of-plane-regions"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "jacobian-of-polar-coordinate-transformation",
@@ -5840,7 +5802,6 @@ export const transformationsOfRegionsBetweenCurves: TopicDef = {
   ),
   prerequisites: ["nonlinear-transformations-of-plane-regions"],
   encompasses: [{ topic: "nonlinear-transformations-of-plane-regions", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "mapping-hyperbolic-regions-to-rectangles",
@@ -5972,7 +5933,6 @@ export const theJacobian: TopicDef = {
   ),
   prerequisites: ["polar-coordinate-transformations"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "calculating-2d-jacobian-determinants",
@@ -6114,7 +6074,6 @@ export const theInverseFunctionTheorem: TopicDef = {
   ),
   prerequisites: ["the-jacobian"],
   encompasses: [{ topic: "the-jacobian", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "reciprocal-property-of-inverse-jacobians",
@@ -6276,7 +6235,6 @@ export const theJacobianOfAThreeDimensionalTransformation: TopicDef = {
   ),
   prerequisites: ["the-jacobian"],
   encompasses: [{ topic: "the-jacobian", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "cylindrical-and-spherical-jacobians",
@@ -6446,7 +6404,6 @@ export const theDerivativeOfAMultivariableFunction: TopicDef = {
   ),
   prerequisites: ["the-jacobian"],
   encompasses: [{ topic: "the-jacobian", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "evaluating-jacobian-matrix-entries",
@@ -6600,7 +6557,6 @@ export const theSecondDerivativeOfAMultivariableFunction: TopicDef = {
   ),
   prerequisites: ["equality-of-mixed-partial-derivatives", "the-derivative-of-a-multivariable-function"],
   encompasses: [{ topic: "equality-of-mixed-partial-derivatives", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "computing-hessian-determinants",
@@ -6739,7 +6695,6 @@ export const secondDegreeTaylorPolynomialsOfMultivariableFunctions: TopicDef = {
   ),
   prerequisites: ["the-second-derivative-of-a-multivariable-function"],
   encompasses: [{ topic: "the-second-derivative-of-a-multivariable-function", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "constructing-multivariable-taylor-polynomials",
@@ -6971,7 +6926,6 @@ export const globalVsLocalExtremaAndCriticalPointsOfMultivariableFunctions: Topi
   ),
   prerequisites: ["the-gradient-vector"],
   encompasses: [{ topic: "the-gradient-vector", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "finding-critical-points-of-surfaces",
@@ -7115,7 +7069,6 @@ export const theSecondPartialDerivativesTest: TopicDef = {
     "the-second-derivative-of-a-multivariable-function",
   ],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "classifying-critical-points-using-discriminant",
@@ -7312,7 +7265,6 @@ export const calculatingGlobalExtremaOfMultivariableFunctions: TopicDef = {
   ),
   prerequisites: ["the-second-partial-derivatives-test"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "finding-global-maximum-on-disks",
@@ -7447,7 +7399,6 @@ export const lagrangeMultipliersWithOneConstraint: TopicDef = {
   ),
   prerequisites: ["calculating-global-extrema-of-multivariable-functions", "the-gradient-as-a-normal-vector"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "optimizing-linear-functions-on-circles-using-lagrange",
@@ -7596,7 +7547,6 @@ export const lagrangeMultipliersWithMultipleConstraints: TopicDef = {
   ),
   prerequisites: ["lagrange-multipliers-with-one-constraint"],
   encompasses: [{ topic: "lagrange-multipliers-with-one-constraint", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "formulating-multiple-constraint-lagrange-equations",
@@ -7734,7 +7684,6 @@ export const optimizingMultivariableFunctionsUsingLagrangeMultipliers: TopicDef 
   ),
   prerequisites: ["lagrange-multipliers-with-one-constraint"],
   encompasses: [{ topic: "lagrange-multipliers-with-one-constraint", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "maximizing-products-under-linear-constraints",
@@ -7889,7 +7838,6 @@ export const newtonsMethodForMultivariableFunctions: TopicDef = {
   ),
   prerequisites: ["the-derivative-of-a-multivariable-function"],
   encompasses: [{ topic: "the-derivative-of-a-multivariable-function", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "performing-multivariable-newton-step",
@@ -8047,7 +7995,6 @@ export const newtonsMethodForOptimizingMultivariableFunctions: TopicDef = {
   ),
   prerequisites: ["newtons-method-for-multivariable-functions", "the-second-derivative-of-a-multivariable-function"],
   encompasses: [{ topic: "newtons-method-for-multivariable-functions", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "performing-newton-optimization-step",

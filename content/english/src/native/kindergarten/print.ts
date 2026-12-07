@@ -70,7 +70,6 @@ const conceptsOfPrint = topic("reading", {
     "看一页书。上面小小的符号是**字母**。几个字母站在一起组成一个**词**，两个词之间有空格。很多词排成一行组成一个**句子**，句子用大写字母开头，用一个点结尾。我们从左往右读这一行。",
   ],
   after: [],
-  xp: 8,
   points: [
     choose(
       "which-one-is-a-sentence",
@@ -201,7 +200,6 @@ const partsOfABook = topic("reading", {
     "拿起一本书，看看它的**封面**。上面的大字是**书名**，也就是书的名字。下面是**作者**和**插画家**的名字：作者写文字，插画家画图画。",
   ],
   after: ["concepts-of-print"],
-  xp: 8,
   points: [
     label(
       "who-made-the-book",
@@ -281,7 +279,6 @@ const storybookOrPoem = topic("reading", {
     "有的书讲**故事**：*Pip the pup lost his ball…* 有的是**诗**，一行行短短的、押着韵：*The cat sat on a mat…* 还有的是**知识书**，讲真实的东西：*Bees make honey.* 我们来分一分。",
   ],
   after: ["parts-of-a-book"],
-  xp: 8,
   points: [
     label(
       "what-kind-of-text",
@@ -382,7 +379,6 @@ const questionWords = topic("grammar", {
     "问题常用特别的词开头。**Who** is at the door? 奶奶！**Where** is my hat? 在床上！每个疑问词要的回答都不一样：一个人、一样东西、一个地方、一个时间、一个原因或一种方式。",
   ],
   after: [],
-  xp: 8,
   points: [
     label(
       "choose-the-question-word",
@@ -483,7 +479,6 @@ const commonPrepositions = topic("grammar", {
     "猫在哪里？它可能在盒子**里面**（in）、**上面**（on）、**下面**（under）、**后面**（behind）、**旁边**（next to）或**前面**（in front of）。这些小词告诉我们东西在哪里。把一个玩具藏起来试一试！",
   ],
   after: ["question-words"],
-  xp: 8,
   points: [
     label(
       "the-word-for-where",
@@ -587,7 +582,6 @@ const sortingWords = topic("vocabulary", {
     "狗、猫和牛都是**动物**。苹果、面包和奶酪都是**食物**。词可以分组，就像玩具放进不同的盒子。每个词该放进哪个盒子呢？",
   ],
   after: [],
-  xp: 8,
   points: [
     label(
       "which-group",

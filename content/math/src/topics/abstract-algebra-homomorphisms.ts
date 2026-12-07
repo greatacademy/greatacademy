@@ -52,7 +52,6 @@ export const groupHomomorphisms: TopicDef = {
   ),
   prerequisites: ["normal-subgroups"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -174,7 +173,6 @@ export const theImageOfAGroupHomomorphism: TopicDef = {
   ),
   prerequisites: ["group-homomorphisms"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -326,7 +324,6 @@ export const theKernelOfAGroupHomomorphism: TopicDef = {
   ),
   prerequisites: ["the-image-of-a-group-homomorphism"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -493,7 +490,6 @@ export const groupIsomorphisms: TopicDef = {
   ),
   prerequisites: ["group-homomorphisms", "cyclic-direct-product-groups"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -648,7 +644,6 @@ export const theFirstIsomorphismTheorem: TopicDef = {
   ),
   prerequisites: ["the-kernel-of-a-group-homomorphism", "group-isomorphisms", "quotient-groups"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -871,7 +866,6 @@ export const theSecondIsomorphismTheorem: TopicDef = {
   ),
   prerequisites: ["the-first-isomorphism-theorem", "internal-direct-products"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1079,7 +1073,6 @@ export const theThirdIsomorphismTheorem: TopicDef = {
   ),
   prerequisites: ["the-first-isomorphism-theorem"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {

@@ -274,7 +274,6 @@ export const theCoordinatePlane: TopicDef = {
   ),
   prerequisites: ["integers-and-opposites"],
   encompasses: [],
-  xp: 10,
   standards: ["CCSS.5.G.A.1", "CCSS.6.NS.C.6", "CCSS.6.NS.C.8"],
   intro: t(
     `A number line gives every number a place: positive numbers to the right of $0$, negative numbers to the left. One number line can only describe positions along a line, though. To describe a position on a flat surface, like a square on a map, we need two numbers: how far across and how far up.
@@ -559,7 +558,6 @@ export const slopeOfALine: TopicDef = {
     { topic: "the-coordinate-plane", weight: 0.3 },
     { topic: "subtracting-integers", weight: 0.3 },
   ],
-  xp: 15,
   standards: ["CCSS.8.EE.B.6", "CCSS.8.F.B.4"],
   intro: t(
     `In the coordinate plane, a straight line can be gentle or steep, and it can climb or fall as we read it from left to right. To compare lines, we want one number that measures this tilt.
@@ -1004,7 +1002,6 @@ export const slopeInterceptForm: TopicDef = {
   ),
   prerequisites: ["slope-of-a-line", "evaluating-expressions"],
   encompasses: [{ topic: "evaluating-expressions", weight: 0.3 }],
-  xp: 15,
   standards: ["CCSS.8.EE.B.6", "CCSS.8.F.A.3"],
   intro: t(
     `A slope tells how a line tilts, but many lines share a tilt: they are parallel copies of one another. To pin down one line we also need a point, and the most convenient point is where the line crosses the $y$-axis, its **$y$-intercept** $(0, b)$.
@@ -1301,7 +1298,6 @@ export const propertiesOfLinesInSlopeInterceptForm: TopicDef = {
     { topic: "slope-intercept-form", weight: 0.5 },
     { topic: "two-step-equations", weight: 0.4 },
   ],
-  xp: 15,
   standards: ["CCSS.8.F.B.4", "CCSS.HSA.CED.A.4"],
   intro: t(
     `Slope-intercept form, $y = mx + b$, is useful because the numbers we care about can be read straight off it: the coefficient of $x$ is the slope, and the constant is where the line meets the $y$-axis. Other facts take one short calculation, such as where the line meets the $x$-axis.
@@ -1594,7 +1590,6 @@ export const pointSlopeForm: TopicDef = {
     { topic: "slope-intercept-form", weight: 0.4 },
     { topic: "distributive-property", weight: 0.3 },
   ],
-  xp: 18,
   standards: ["CCSS.HSA.CED.A.2", "CCSS.8.F.B.4"],
   intro: t(
     `In slope-intercept form, $y = mx + b$, a line is written from its slope $m$ and the point where it crosses the $y$-axis. Often, though, what we know is a different point. Suppose a line passes through $(3, 1)$ and rises $2$ for every $1$ it moves right. Its $y$-intercept is not given, yet the line is completely determined: one point and a direction fix it.
@@ -1878,7 +1873,6 @@ export const standardForm: TopicDef = {
   ),
   prerequisites: ["point-slope-form", "equations-with-variables-on-both-sides"],
   encompasses: [{ topic: "slope-of-a-line", weight: 0.3 }],
-  xp: 18,
   standards: ["CCSS.HSA.CED.A.2", "CCSS.HSA.CED.A.4"],
   intro: t(
     `Slope-intercept form, $y = mx + b$, and point-slope form, $y - y_1 = m(x - x_1)$, both need a slope. A vertical line has none, so neither form can describe it. There is a form that covers every line, and it often comes straight out of a problem: a ticket costs $2$ for a child and $3$ for an adult, and the tickets sold brought in $12$. With $x$ children and $y$ adults,
@@ -2114,7 +2108,6 @@ export const propertiesOfLinesInStandardForm: TopicDef = {
   summary: t("Find the intercepts and the slope of a line $Ax + By = C$.", "求直线 $Ax + By = C$ 的截距和斜率。"),
   prerequisites: ["standard-form", "properties-of-lines-in-slope-intercept-form"],
   encompasses: [{ topic: "standard-form", weight: 0.4 }],
-  xp: 15,
   standards: ["CCSS.8.F.B.4", "CCSS.HSA.CED.A.4"],
   intro: t(
     `A line in standard form, $Ax + By = C$, does not show its slope or $y$-intercept the way $y = mx + b$ does. It has its own advantage: the places where the line crosses the axes come out in one step each, because on an axis one of the variables is $0$.
@@ -2397,7 +2390,6 @@ export const parallelLinesInTheCoordinatePlane: TopicDef = {
   ),
   prerequisites: ["properties-of-lines-in-standard-form"],
   encompasses: [],
-  xp: 15,
   standards: ["CCSS.HSG.GPE.B.5"],
   intro: t(
     `Two lines in a plane either cross or never meet. Slopes tell which. Take $y = 2x + 1$ and $y = 2x - 3$. Both rise $2$ for every step of $1$ to the right, so as we move along them, they climb at exactly the same rate. The first starts $4$ higher on the $y$-axis, and since neither ever gains on the other, it stays $4$ higher everywhere:
@@ -2655,7 +2647,6 @@ export const perpendicularLinesInTheCoordinatePlane: TopicDef = {
   summary: t("Use negative reciprocal slopes to recognize and write perpendicular lines.", "用互为负倒数的斜率识别并写出垂线。"),
   prerequisites: ["parallel-lines-in-the-coordinate-plane"],
   encompasses: [],
-  xp: 15,
   standards: ["CCSS.HSG.GPE.B.5"],
   intro: t(
     `Parallel lines have equal slopes. Perpendicular lines, which meet at a right angle, have slopes related in another way, and a slope triangle shows how.
@@ -2921,7 +2912,6 @@ export const systemsOfLinearEquations: TopicDef = {
   ),
   prerequisites: ["slope-intercept-form"],
   encompasses: [{ topic: "evaluating-expressions", weight: 0.3 }],
-  xp: 12,
   standards: ["CCSS.8.EE.C.8.A", "CCSS.HSA.REI.C.6"],
   intro: t(
     `An equation such as $y = x + 1$ has many solutions, the points of its line. Often a question puts two conditions on the same two numbers at once, and then we need a pair that satisfies both equations together. Such a pair of equations is a **system**.
@@ -3099,7 +3089,6 @@ export const introductionToElimination: TopicDef = {
   ),
   prerequisites: ["systems-of-linear-equations", "two-step-equations"],
   encompasses: [{ topic: "two-step-equations", weight: 0.5 }],
-  xp: 15,
   standards: ["CCSS.8.EE.C.8.B", "CCSS.HSA.REI.C.6"],
   intro: t(
     `Reading a solution from a graph works when the lines cross at a grid point, but $x = \\frac{7}{3}$ is hard to see on a grid. We can already solve an equation in one unknown, such as $2x = 6$, so the idea is to combine the two equations into one in which a variable has disappeared.
@@ -3208,7 +3197,6 @@ export const eliminationWithOneTransformation: TopicDef = {
   ),
   prerequisites: ["introduction-to-elimination"],
   encompasses: [{ topic: "introduction-to-elimination", weight: 0.7 }],
-  xp: 15,
   standards: ["CCSS.8.EE.C.8.B", "CCSS.HSA.REI.C.5"],
   intro: t(
     `Adding or subtracting the equations eliminates a variable when its coefficients are already opposite or equal. In $\\begin{cases} x + 3y = 9 \\\\ 2x - y = 4 \\end{cases}$ they are not: adding gives $3x + 2y = 13$, which still has two unknowns.
@@ -3322,7 +3310,6 @@ export const eliminationWithTwoTransformations: TopicDef = {
   ),
   prerequisites: ["elimination-with-one-transformation"],
   encompasses: [{ topic: "elimination-with-one-transformation", weight: 0.7 }],
-  xp: 18,
   standards: ["CCSS.8.EE.C.8.B", "CCSS.HSA.REI.C.5"],
   intro: t(
     `Multiplying one equation works when one coefficient is a multiple of the other, like $2$ and $6$. In $\\begin{cases} 4x + 3y = 18 \\\\ 5x - 2y = 11 \\end{cases}$ no coefficient divides its partner: $4$ and $5$, $3$ and $-2$. Multiplying one equation alone cannot make a pair match.
@@ -3493,7 +3480,6 @@ export const systemsWithFractionalCoefficients: TopicDef = {
     { topic: "elimination-with-two-transformations", weight: 0.6 },
     { topic: "operations-with-rational-numbers", weight: 0.3 },
   ],
-  xp: 15,
   standards: ["CCSS.HSA.REI.C.6"],
   intro: t(
     `Elimination is easiest with whole-number coefficients, and fractions make every step heavier. But we already know that multiplying both sides of an equation by a nonzero number keeps its solutions. If we multiply by a number that every denominator divides, the fractions disappear.
@@ -3614,7 +3600,6 @@ export const systemsWithDecimalCoefficients: TopicDef = {
     { topic: "elimination-with-two-transformations", weight: 0.6 },
     { topic: "decimal-arithmetic", weight: 0.2 },
   ],
-  xp: 15,
   standards: ["CCSS.HSA.REI.C.6"],
   intro: t(
     `A decimal is a fraction whose denominator is a power of ten: $0.3 = \\frac{3}{10}$ and $0.25 = \\frac{25}{100}$. So clearing decimals is clearing fractions, and the multiplier is simply $10$ for tenths or $100$ for hundredths.
@@ -3797,7 +3782,6 @@ export const systemsWithNoSolutionOrInfinitelyManySolutions: TopicDef = {
   ),
   prerequisites: ["elimination-with-one-transformation", "properties-of-lines-in-slope-intercept-form"],
   encompasses: [],
-  xp: 15,
   standards: ["CCSS.8.EE.C.8.B"],
   intro: t(
     `Two lines in a plane usually cross at one point, and that point is the one solution of their system. But lines with the same slope never cross unless they are the same line. So some systems have no solution, and some have infinitely many.
@@ -4004,7 +3988,6 @@ export const consistencyAndDependency: TopicDef = {
   summary: t("Classify a system as consistent or inconsistent, dependent or independent.", "判断方程组是否相容、是否相关。"),
   prerequisites: ["systems-with-no-solution-or-infinitely-many-solutions"],
   encompasses: [{ topic: "systems-with-no-solution-or-infinitely-many-solutions", weight: 0.6 }],
-  xp: 10,
   standards: ["CCSS.HSA.REI.C.6"],
   intro: t(
     `A system of two linear equations has exactly one solution, none, or infinitely many, as its two lines cross, are parallel, or coincide. These three cases come up often enough to have names, which sort them by two questions: is there any solution at all, and are the equations really two different conditions?
@@ -4159,7 +4142,6 @@ export const solvingSystemsBySubstitution: TopicDef = {
   ),
   prerequisites: ["systems-of-linear-equations", "equations-with-parentheses"],
   encompasses: [{ topic: "equations-with-parentheses", weight: 0.6 }],
-  xp: 15,
   standards: ["CCSS.8.EE.C.8.B", "CCSS.HSA.REI.C.6"],
   intro: t(
     `Elimination combines two equations to remove a variable. Sometimes there is a more direct way: when one equation already says what a variable equals, that value can be used in the other equation.
@@ -4321,7 +4303,6 @@ export const intersectionOfTwoLines: TopicDef = {
     { topic: "solving-systems-by-substitution", weight: 0.5 },
     { topic: "slope-of-a-line", weight: 0.3 },
   ],
-  xp: 15,
   standards: ["CCSS.HSA.REI.C.6", "CCSS.HSA.REI.D.11"],
   intro: t(
     `A point lies on a line exactly when its coordinates satisfy the line's equation. So the point where two lines meet is the one pair that satisfies both equations: the solution of their system. Reading it from a graph works only when it falls on grid points; solving the system finds it exactly.
@@ -4611,7 +4592,6 @@ export const modelingWithSystems: TopicDef = {
   summary: t("Write and solve systems of equations for problems about two unknown quantities.", "为含两个未知量的问题列出并解方程组。"),
   prerequisites: ["solving-systems-by-substitution", "elimination-with-one-transformation"],
   encompasses: [{ topic: "solving-systems-by-substitution", weight: 0.4 }],
-  xp: 18,
   standards: ["CCSS.8.EE.C.8.C", "CCSS.HSA.CED.A.3"],
   intro: t(
     `We can now solve any system of two linear equations, by elimination or by substitution. Many questions in words are about two unknown quantities tied together by two facts, and each fact becomes one equation.
@@ -4814,7 +4794,6 @@ export const coinProblems: TopicDef = {
   summary: t("Find how many coins of each kind make up a sum of money.", "求一笔钱由每种硬币各多少枚组成。"),
   prerequisites: ["modeling-with-systems", "decimal-arithmetic"],
   encompasses: [{ topic: "modeling-with-systems", weight: 0.6 }],
-  xp: 15,
   standards: ["CCSS.HSA.CED.A.3"],
   intro: t(
     `A pile of coins has a count and a value, and these give the two equations of a system, just as tickets do. The value of a group of coins is the value of one coin times their number: $8$ coins of $25$ cents are worth $8 \\cdot 25 = 200$ cents.

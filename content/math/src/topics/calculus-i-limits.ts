@@ -164,7 +164,6 @@ export const theFiniteLimitOfAFunction: TopicDef = {
   ),
   prerequisites: ["piecewise-functions"],
   encompasses: [],
-  xp: 12,
   standards: [],
   intro: t(
     `A piecewise function can give a point its own value, apart from the formula around it. For example,
@@ -373,7 +372,6 @@ export const theLeftAndRightSidedLimitsOfAFunction: TopicDef = {
   summary: t("Read left- and right-sided limits from graphs and tables.", "从图像和数值表读出左极限和右极限。"),
   prerequisites: ["the-finite-limit-of-a-function"],
   encompasses: [{ topic: "the-finite-limit-of-a-function", weight: 0.3 }],
-  xp: 10,
   standards: [],
   intro: t(
     `The limit of $f$ at $a$ is the height its values approach as $x$ closes in on $a$. Near a jump, the two sides close in on different heights. For example,
@@ -509,7 +507,6 @@ export const findingTheExistenceOfALimitUsingOneSidedLimits: TopicDef = {
   summary: t("Decide whether a limit exists by comparing the left- and right-sided limits.", "比较左极限与右极限，判断极限是否存在。"),
   prerequisites: ["the-left-and-right-sided-limits-of-a-function"],
   encompasses: [{ topic: "the-left-and-right-sided-limits-of-a-function", weight: 0.6 }],
-  xp: 10,
   standards: [],
   intro: t(
     `The left-sided limit uses only $x < a$ and the right-sided limit only $x > a$. For example, with
@@ -696,7 +693,6 @@ export const limitsAtInfinityFromGraphs: TopicDef = {
     { topic: "the-finite-limit-of-a-function", weight: 0.3 },
     { topic: "end-behavior", weight: 0.2 },
   ],
-  xp: 10,
   standards: [],
   intro: t(
     `A limit at a point reads the height that $f(x)$ approaches as $x$ closes in on a number. The same idea works as $x$ grows without bound. For example, the values of
@@ -850,7 +846,6 @@ export const infiniteLimitsFromGraphs: TopicDef = {
     { topic: "the-left-and-right-sided-limits-of-a-function", weight: 0.3 },
     { topic: "unbounded-behavior-of-functions-near-a-point", weight: 0.3 },
   ],
-  xp: 10,
   standards: [],
   intro: t(
     `One-sided limits read what $f(x)$ does as $x$ closes in on $a$ from each side. Near a vertical asymptote the values do not settle at all: they grow or fall without bound. For example,
@@ -1105,7 +1100,6 @@ export const limitsOfPowerFunctionsAndTheConstantRuleForLimits: TopicDef = {
   summary: t("Evaluate limits of constants and of power functions cxⁿ by substitution.", "用代入法求常数和幂函数 cxⁿ 的极限。"),
   prerequisites: ["the-finite-limit-of-a-function"],
   encompasses: [],
-  xp: 8,
   standards: [],
   intro: t(
     `A limit can be estimated from a table of values near the point. For example, for $f(x) = x^{2}$ near $x = 3$,
@@ -1262,7 +1256,6 @@ export const theSumRuleForLimits: TopicDef = {
   ),
   prerequisites: ["limits-of-power-functions-and-the-constant-rule-for-limits"],
   encompasses: [{ topic: "limits-of-power-functions-and-the-constant-rule-for-limits", weight: 0.5 }],
-  xp: 10,
   standards: [],
   intro: t(
     `The power and constant rules give $\\lim_{x \\to 2} 3x^{2} = 12$ and $\\lim_{x \\to 2} 5 = 5$. A table of the sum $3x^{2} + 5$ near $x = 2$ shows
@@ -1391,7 +1384,6 @@ export const theProductAndQuotientRulesForLimits: TopicDef = {
   ),
   prerequisites: ["the-sum-rule-for-limits"],
   encompasses: [],
-  xp: 10,
   standards: [],
   intro: t(
     `The sum rule adds known limits: $\\lim_{x \\to 2} x = 2$ and $\\lim_{x \\to 2} (x + 3) = 5$. Products behave the same way. A table of $x(x + 3)$ near $x = 2$ shows
@@ -1534,7 +1526,6 @@ export const thePowerAndRootRulesForLimits: TopicDef = {
   ),
   prerequisites: ["the-product-and-quotient-rules-for-limits"],
   encompasses: [],
-  xp: 10,
   standards: [],
   intro: t(
     `The product rule multiplies known limits, so a function multiplied by itself has the square of its limit. With $\\lim_{x \\to 3} (x - 1) = 2$, the cube $(x - 1)^{3} = (x - 1)(x - 1)(x - 1)$ has limit $2 \\cdot 2 \\cdot 2 = 8$. A table near $x = 3$ agrees:
@@ -1689,7 +1680,6 @@ export const limitsAtInfinityOfPolynomials: TopicDef = {
   summary: t("Find the limits of a polynomial as x → ±∞ from its leading term.", "由首项求多项式在 x → ±∞ 时的极限。"),
   prerequisites: ["limits-at-infinity-from-graphs"],
   encompasses: [],
-  xp: 10,
   standards: [],
   intro: t(
     `A limit at infinity reads where $f(x)$ heads as $x$ grows without bound. Some graphs level off; a polynomial never does. For example, $f(x) = x^{2} - 10x$ starts negative, but
@@ -1868,7 +1858,6 @@ export const limitsOfReciprocalFunctions: TopicDef = {
   ),
   prerequisites: ["infinite-limits-from-graphs", "limits-at-infinity-from-graphs"],
   encompasses: [],
-  xp: 10,
   standards: [],
   intro: t(
     `On a graph, an infinite limit shows as a curve shooting up or down beside a vertical asymptote, and a limit at infinity as a curve levelling off. The formula
@@ -2089,7 +2078,6 @@ export const limitsOfExponentialFunctions: TopicDef = {
   summary: t("Find limits of a·bˣ + c as x → ±∞ and at a point.", "求 a·bˣ + c 在 x → ±∞ 时以及在一点处的极限。"),
   prerequisites: ["limits-at-infinity-from-graphs", "properties-of-transformed-exponential-functions"],
   encompasses: [],
-  xp: 10,
   standards: [],
   intro: t(
     `The graph of a transformed exponential function such as $f(x) = 2^{x} + 1$ has a horizontal asymptote, here $y = 1$, which it approaches at the far left. In the language of limits this is $\\lim_{x \\to -\\infty} f(x) = 1$, because
@@ -2271,7 +2259,6 @@ export const limitsOfLogarithmicFunctions: TopicDef = {
   ),
   prerequisites: ["infinite-limits-from-graphs", "properties-of-transformed-logarithmic-functions"],
   encompasses: [],
-  xp: 10,
   standards: [],
   intro: t(
     `The graph of $y = \\ln x$ has the vertical asymptote $x = 0$: just right of it the graph falls without bound. As an infinite limit this is $\\lim_{x \\to 0^{+}} \\ln x = -\\infty$, because
@@ -2452,7 +2439,6 @@ export const limitsOfRadicalFunctions: TopicDef = {
   ),
   prerequisites: ["the-power-and-root-rules-for-limits", "finding-the-existence-of-a-limit-using-one-sided-limits"],
   encompasses: [{ topic: "the-power-and-root-rules-for-limits", weight: 0.4 }],
-  xp: 10,
   standards: [],
   intro: t(
     `The root rule takes the root of a limit: since $\\lim_{x \\to 5} (x + 4) = 9$, we get $\\lim_{x \\to 5} \\sqrt{x + 4} = \\sqrt{9} = 3$. A table agrees:
@@ -2700,7 +2686,6 @@ export const limitsOfTrigonometricFunctions: TopicDef = {
   ),
   prerequisites: ["infinite-limits-from-graphs", "graphing-tangent-and-cotangent"],
   encompasses: [{ topic: "finding-trigonometric-ratios-of-special-angles-using-the-unit-circle", weight: 0.3 }],
-  xp: 10,
   standards: [],
   intro: t(
     `The graph of $y = \\tan x$ has a vertical asymptote at $x = \\frac{\\pi}{2} \\approx 1.571$: it shoots up just to the left and comes up from far below just to the right. A table shows the infinite limits
@@ -2937,7 +2922,6 @@ export const limitsOfReciprocalTrigonometricFunctions: TopicDef = {
     { topic: "limits-of-trigonometric-functions", weight: 0.4 },
     { topic: "graphing-secant-and-cosecant", weight: 0.2 },
   ],
-  xp: 10,
   standards: [],
   intro: t(
     `Sine and cosine have no breaks, so $\\lim_{x \\to \\frac{\\pi}{3}} \\cos x = \\frac{1}{2}$. The quotient rule then gives the limit of the reciprocal:
@@ -3143,7 +3127,6 @@ export const limitsOfInverseTrigonometricFunctions: TopicDef = {
     "graphing-the-inverse-tangent-function",
   ],
   encompasses: [],
-  xp: 10,
   standards: [],
   intro: t(
     `An inverse trigonometric value is an angle: $\\arcsin \\frac{1}{2} = \\frac{\\pi}{6}$, because $\\sin \\frac{\\pi}{6} = \\frac{1}{2}$ and $\\frac{\\pi}{6}$ lies in the range $\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$. Near $x = \\frac{1}{2}$ the values of $\\arcsin x$ stay close to that angle:
@@ -3301,7 +3284,6 @@ export const limitsOfPiecewiseFunctions: TopicDef = {
     { topic: "finding-the-existence-of-a-limit-using-one-sided-limits", weight: 0.4 },
     { topic: "the-sum-rule-for-limits", weight: 0.3 },
   ],
-  xp: 12,
   standards: [],
   intro: t(
     `A limit exists when the two one-sided limits agree. A piecewise function uses a different formula on each side of a point, so each side is read from its own formula. For

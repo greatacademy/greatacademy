@@ -108,7 +108,6 @@ export const relationsOnFiniteSets: TopicDef = {
   ),
   prerequisites: ["the-cartesian-product"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -258,7 +257,6 @@ export const relationsOnInfiniteSets: TopicDef = {
   ),
   prerequisites: ["relations-on-finite-sets"],
   encompasses: [{ topic: "relations-on-finite-sets", weight: 0.2 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -689,7 +687,6 @@ export const theDomainAndRangeOfARelation: TopicDef = {
   ),
   prerequisites: ["relations-on-infinite-sets"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -862,7 +859,6 @@ export const graphicalRepresentationsOfRelations: TopicDef = {
   ),
   prerequisites: ["relations-on-finite-sets"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1089,7 +1085,6 @@ export const operationsOnRelations: TopicDef = {
   ),
   prerequisites: ["the-domain-and-range-of-a-relation"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1245,7 +1240,6 @@ export const nAryRelations: TopicDef = {
   ),
   prerequisites: ["relations-on-finite-sets"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1532,7 +1526,6 @@ export const functionalRelations: TopicDef = {
   ),
   prerequisites: ["the-domain-and-range-of-a-relation", "sets-and-functions"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1680,7 +1673,6 @@ export const reflexiveAndIrreflexiveRelations: TopicDef = {
   ),
   prerequisites: ["graphical-representations-of-relations", "relations-on-infinite-sets"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1962,7 +1954,6 @@ export const symmetricAndAntisymmetricRelations: TopicDef = {
   ),
   prerequisites: ["reflexive-and-irreflexive-relations"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2207,7 +2198,6 @@ export const transitiveRelations: TopicDef = {
   ),
   prerequisites: ["symmetric-and-antisymmetric-relations"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2390,7 +2380,6 @@ export const equivalenceRelations: TopicDef = {
     { topic: "symmetric-and-antisymmetric-relations", weight: 0.2 },
     { topic: "transitive-relations", weight: 0.2 },
   ],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2666,7 +2655,6 @@ export const provingARelationIsAnEquivalenceRelation: TopicDef = {
   ),
   prerequisites: ["equivalence-relations", "proving-properties-of-modular-congruence"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2982,7 +2970,6 @@ export const residueClasses: TopicDef = {
   ),
   prerequisites: ["equivalence-relations", "modular-residues"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -3180,7 +3167,6 @@ export const equivalenceClasses: TopicDef = {
   ),
   prerequisites: ["residue-classes"],
   encompasses: [{ topic: "residue-classes", weight: 0.2 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -3297,7 +3283,6 @@ export const theIntegersModuloN: TopicDef = {
   ),
   prerequisites: ["equivalence-classes", "multiplicative-inverses-modulo-n"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {

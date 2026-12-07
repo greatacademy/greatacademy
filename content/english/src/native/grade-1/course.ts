@@ -2,7 +2,7 @@
 // reading unit on the theme, whose passages the unit's listening plays and whose sentences its speaking reads aloud.
 // The phonics topics are those of the phonics course and keep their ids.
 
-import { type CourseDef, type Text, t, type UnitDef } from "@ga/content";
+import { type CourseDef, type Text, t, type UnitDef, YOUNG_PACE } from "@ga/content";
 
 const phonics = t("Phonics", "自然拼读");
 const grammar = t("Grammar", "语法");
@@ -111,6 +111,7 @@ const units: readonly UnitDef[] = [
 /** courseGrade1 is the English course of grade 1. */
 export const courseGrade1: CourseDef = {
   id: "english-grade-1",
+  pace: YOUNG_PACE,
   title: t("English, Grade 1", "英语：一年级"),
   description: t(
     "Grade 1 English for native speakers, with an adult nearby, in six themes from *All About Me* to *Bugs and Growing Things*. Each theme teaches phonics, from letters and short vowels to digraphs, blends and sight words; building sentences, with capitals, end marks and commas, word order, naming, action and describing words, plurals, owning with *'s*, verbs that match, the past with *-ed*, *this* and *that*, *he*, *she*, *it* and *they*, words for where and when, commands and exclamations, and joining with *and*, *but*, *or*, *so* and *because*; words, by their sentence, their endings, their group and their strength; reading short stories and texts of facts, for who and where, who tells it, the order of events, the message, feelings and senses, two characters compared, fiction or facts, the main topic, headings, pictures, reasons, links and two texts compared; and writing whole sentences, adding detail and telling steps in order, then an opinion, facts and what happened, judged on what they say. Each theme closes by listening to its passages read aloud and reading its sentences aloud.",

@@ -1,4 +1,4 @@
-import { CompileError, createRng, formatIssue, type Problem, sampleGenerators, type Text } from "@ga/content";
+import { CompileError, createRng, formatIssue, handPriced, type Problem, sampleGenerators, stalePrices, type Text } from "@ga/content";
 import { describe, expect, it } from "vitest";
 
 import { compileEnglish, english } from "./index.ts";
@@ -11,6 +11,12 @@ const unescapedDollar = /(?<!\\)\$/;
 const texts = (p: Problem): readonly Text[] => [p.prompt, p.solution];
 
 describe("english content", () => {
+  it("prices by hand only the judged topics, and keeps the prices of the others current", () => {
+    expect(handPriced(english)).toEqual([]);
+    // After a change to a topic's texts or problems, `pnpm nx run audit:prices` writes its new price.
+    expect(stalePrices(english)).toEqual([]);
+  }, 60_000);
+
   it("compiles without warnings", () => {
     try {
       expect(compileEnglish().warnings.map(formatIssue)).toEqual([]);

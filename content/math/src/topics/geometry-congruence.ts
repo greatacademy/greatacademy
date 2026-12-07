@@ -643,7 +643,6 @@ export const theAsaCongruenceCriterion: TopicDef = {
   ),
   prerequisites: ["identifying-angle-theorems", "angles-of-a-triangle"],
   encompasses: [{ topic: "two-step-equations", weight: 0.2 }],
-  xp: 14,
   standards: ["CCSS.HSG.CO.B.7", "CCSS.HSG.CO.B.8"],
   intro: t(
     "Two triangles are congruent when all six pairs of parts match: three pairs of sides and three pairs of angles. Checking all six is slow, and the angle sum already ties a triangle's angles together, so fewer pairs are enough. The **congruence criteria** name which three pairs will do. The first is **ASA**: two angles and the side between them.\n\nTake $\\triangle ABC$ with $m\\angle A = 40^\\circ$, $m\\angle B = 60^\\circ$, $AB = 5$, and $\\triangle DEF$ with $m\\angle D = 40^\\circ$, $m\\angle E = 60^\\circ$, $DE = 5$.\n\n{{figure 0}}\n\n$\\overline{AB}$ joins the vertices of the two angles, and so does $\\overline{DE}$, so ASA gives $\\triangle ABC \\cong \\triangle DEF$. Congruence promises that the unmarked parts match too, and the third angles agree: $m\\angle C = 180^\\circ - 40^\\circ - 60^\\circ = 80^\\circ$ and $m\\angle F = 180^\\circ - 40^\\circ - 60^\\circ = 80^\\circ$.",
@@ -970,7 +969,6 @@ export const theAasCongruenceCriterion: TopicDef = {
   ),
   prerequisites: ["the-asa-congruence-criterion"],
   encompasses: [{ topic: "two-step-equations", weight: 0.2 }],
-  xp: 13,
   standards: ["CCSS.HSG.CO.B.8", "CCSS.HSG.SRT.B.5"],
   intro: t(
     "ASA needs the side between the two congruent angles. Often the side that is known lies elsewhere, across from one of them. The angle sum of a triangle closes the gap: once two angles match, the third angles match too, and then the known side does lie between two matching angles. That is the **AAS** criterion.\n\nTake $\\triangle ABC$ and $\\triangle DEF$ with $m\\angle A = m\\angle D = 45^\\circ$, $m\\angle B = m\\angle E = 70^\\circ$ and $BC = EF = 6$.\n\n{{figure 0}}\n\n$\\overline{BC}$ is opposite $\\angle A$, not between $\\angle A$ and $\\angle B$, so ASA does not apply directly. But $m\\angle C = 180^\\circ - 45^\\circ - 70^\\circ = 65^\\circ$ and $m\\angle F = 180^\\circ - 45^\\circ - 70^\\circ = 65^\\circ$. Now $\\overline{BC}$ lies between $\\angle B$ and $\\angle C$, and $\\overline{EF}$ between their partners $\\angle E$ and $\\angle F$, so ASA gives $\\triangle ABC \\cong \\triangle DEF$.",
@@ -1203,7 +1201,6 @@ export const theSasCongruenceCriterion: TopicDef = {
   ),
   prerequisites: ["the-asa-congruence-criterion"],
   encompasses: [{ topic: "two-step-equations", weight: 0.2 }],
-  xp: 13,
   standards: ["CCSS.HSG.CO.B.8", "CCSS.HSG.SRT.B.5"],
   intro: t(
     "ASA and AAS start from two angles. Often two sides are known instead. Two sides alone leave the triangle free to open and close like a hinge at the vertex they share; fixing the angle at that hinge fixes the whole triangle. That is the **SAS** criterion: two sides and the angle between them.\n\nTake $\\triangle ABC$ with $AB = 4$, $BC = 6$, $m\\angle B = 50^\\circ$, and $\\triangle DEF$ with $DE = 4$, $EF = 6$, $m\\angle E = 50^\\circ$.\n\n{{figure 0}}\n\n$\\overline{AB}$ and $\\overline{BC}$ both end at $B$, so $\\angle B$ is the angle between them, and in the same way $\\angle E$ lies between $\\overline{DE}$ and $\\overline{EF}$. So SAS gives $\\triangle ABC \\cong \\triangle DEF$. Had the $50^\\circ$ been at $A$ and $D$ instead, the angle would not lie between the two sides, and the triangles would not be proved congruent.",
@@ -1553,7 +1550,6 @@ export const theSssCongruenceCriterion: TopicDef = {
   ),
   prerequisites: ["the-sas-congruence-criterion"],
   encompasses: [{ topic: "two-step-equations", weight: 0.2 }],
-  xp: 13,
   standards: ["CCSS.HSG.CO.B.8", "CCSS.HSG.SRT.B.5"],
   intro: t(
     "SAS fixed a triangle by two sides and the angle at their hinge. Three sides fix it without any angle: once the three lengths are chosen, the triangle cannot flex, just as a frame of three rods is rigid. That is the **SSS** criterion. The work is in matching the sides by length and then reading off which vertices correspond.\n\nTake $\\triangle ABC$ with $BC = 8$, $CA = 6$, $AB = 5$, and $\\triangle QRP$ with $RP = 8$, $PQ = 6$, $QR = 5$.\n\n{{figure 0}}\n\nSorted, both have sides $5, 6, 8$, so SSS applies. The sides pair as $\\overline{AB} \\leftrightarrow \\overline{QR}$, $\\overline{BC} \\leftrightarrow \\overline{RP}$ and $\\overline{CA} \\leftrightarrow \\overline{PQ}$. $B$ is where $\\overline{AB}$ and $\\overline{BC}$ meet, so it matches $R$, where $\\overline{QR}$ and $\\overline{RP}$ meet; in the same way $A \\leftrightarrow Q$ and $C \\leftrightarrow P$. So $\\triangle ABC \\cong \\triangle QRP$, and reading the statement back, $AB = QR = 5$, $BC = RP = 8$ and $CA = PQ = 6$.",
@@ -1868,7 +1864,6 @@ export const theHlCongruenceCriterion: TopicDef = {
   summary: t("Prove right triangles congruent from their hypotenuses and a pair of legs.", "由斜边和一组直角边证明直角三角形全等。"),
   prerequisites: ["the-sss-congruence-criterion", "the-pythagorean-theorem"],
   encompasses: [{ topic: "two-step-equations", weight: 0.2 }],
-  xp: 13,
   standards: ["CCSS.HSG.SRT.B.5"],
   intro: t(
     "SSS needs all three pairs of sides. For right triangles two pairs are enough, provided one of them is the pair of hypotenuses: the Pythagorean theorem then supplies the third. In general two sides and an angle that is not between them (SSA) do not fix a triangle, but when that angle is a right angle they do. That is the **HL** criterion: the hypotenuse and a leg.\n\nTake right triangles $ABC$ and $DEF$ with right angles at $C$ and $F$, hypotenuses $AB = DE = 10$ and legs $AC = DF = 6$.\n\n{{figure 0}}\n\nThe other legs follow from the Pythagorean theorem: $BC = \\sqrt{10^2 - 6^2} = \\sqrt{64} = 8$, and in the same way $EF = \\sqrt{10^2 - 6^2} = 8$.\n\n{{figure 1}}\n\nNow all three pairs of sides match, so SSS gives $\\triangle ABC \\cong \\triangle DEF$. The same argument works for any hypotenuse and leg, which is why HL may be used directly, without finding the third sides.",
@@ -2193,7 +2188,6 @@ export const combiningCongruenceCriteriaForTriangles: TopicDef = {
     { topic: "the-hl-congruence-criterion", weight: 0.2 },
     { topic: "vertical-angles", weight: 0.2 },
   ],
-  xp: 15,
   standards: ["CCSS.HSG.SRT.B.5"],
   intro: t(
     "The five criteria, SSS, SAS, ASA, AAS and HL, each name three pairs of parts. In a figure the work is to sort the pairs at hand, see where they sit and pick the criterion they fit. Often one pair is not marked at all: the figure itself supplies it, as a side that two triangles share or as the vertical angles where two segments cross.\n\nIn quadrilateral $PQRS$ the diagonal $\\overline{PR}$ cuts out $\\triangle PRQ$ and $\\triangle PRS$, with $\\overline{PQ} \\cong \\overline{PS}$ and $\\overline{RQ} \\cong \\overline{RS}$ marked.\n\n{{figure 0}}\n\nTwo pairs of sides are not enough for any criterion. But $\\overline{PR}$ belongs to both triangles, and $\\overline{PR} \\cong \\overline{PR}$ by the Reflexive Property.\n\n{{figure 1}}\n\nNow there are three pairs of sides, $\\overline{PQ} \\cong \\overline{PS}$, $\\overline{RQ} \\cong \\overline{RS}$ and $\\overline{PR} \\cong \\overline{PR}$, so $\\triangle PRQ \\cong \\triangle PRS$ by SSS.",
@@ -2546,7 +2540,6 @@ export const rigidMotionsAndCongruence: TopicDef = {
     "dilations-of-geometric-figures",
   ],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSG.CO.B.6", "CCSS.HSG.CO.B.7"],
   intro: t(
     "Translations, rotations and reflections move a figure without stretching it: every length and every angle stays the same. Such transformations are **rigid motions**, and they give congruence its exact meaning: two figures are congruent when a sequence of rigid motions maps one onto the other. The criteria SSS, SAS, ASA, AAS and HL are shortcuts: they guarantee that such a motion exists without finding it.\n\nReflect $\\triangle ABC$ with $A(1, 1)$, $B(4, 1)$, $C(1, 3)$ across the $y$-axis by $(x, y) \\to (-x, y)$. The images are $A'(-1, 1)$, $B'(-4, 1)$ and $C'(-1, 3)$.\n\n{{figure 0}}\n\nThe lengths survive: $AB = 4 - 1 = 3$ and $A'B' = -1 - (-4) = 3$; $AC = 3 - 1 = 2$ and $A'C' = 3 - 1 = 2$. The motion sends $A$ to $A'$, $B$ to $B'$ and $C$ to $C'$, so $\\triangle ABC \\cong \\triangle A'B'C'$ with the vertices in that order, and each part of one triangle equals the part it is sent to. Mapping back confirms the motion: $(x, y) \\to (-x, y)$ sends $B'(-4, 1)$ to $(4, 1)$, which is $B$.",
@@ -2938,7 +2931,6 @@ export const propertiesOfCongruence: TopicDef = {
   ),
   prerequisites: ["the-asa-congruence-criterion"],
   encompasses: [{ topic: "equations-with-variables-on-both-sides", weight: 0.2 }],
-  xp: 11,
   standards: ["CCSS.HSG.CO.C.9"],
   intro: t(
     "Congruent segments have equal lengths and congruent angles equal measures, so congruence behaves much like equality. Three of its rules come up again and again as the reasons for steps in a proof: every figure is congruent to itself (**reflexive**), a congruence can be read from either end (**symmetric**), and two congruences through a common figure combine into one (**transitive**).\n\nSuppose $\\overline{AB} \\cong \\overline{CD}$, with $AB = 5$.\n\n{{figure 0}}\n\nIf also $\\overline{CD} \\cong \\overline{EF}$, then $\\overline{AB}$ and $\\overline{EF}$ are both congruent to $\\overline{CD}$, so $\\overline{AB} \\cong \\overline{EF}$ by the Transitive Property, and $EF = AB = 5$.\n\n{{figure 1}}\n\nRead from the other end, the same fact is $\\overline{EF} \\cong \\overline{AB}$, by the Symmetric Property; and $\\overline{AB} \\cong \\overline{AB}$ by the Reflexive Property, as for any segment.",
@@ -4021,7 +4013,6 @@ export const provingCongruenceStatements: TopicDef = {
     { topic: "combining-congruence-criteria-for-triangles", weight: 0.5 },
     { topic: "properties-of-congruence", weight: 0.3 },
   ],
-  xp: 18,
   standards: ["CCSS.HSG.SRT.B.5", "CCSS.HSG.CO.C.10"],
   intro: t(
     "Choosing a criterion and spotting shared sides and vertical angles is the heart of a congruence argument. A **two-column proof** writes the whole argument down, one statement per line, each beside the definition, property or theorem that justifies it. A typical proof collects three pairs of congruent parts, names the criterion they fit, and then uses **CPCTC** (corresponding parts of congruent triangles are congruent) to reach the fact that was asked for.\n\n**Given:** $\\overline{PQ} \\cong \\overline{PS}$, and $\\overline{PR}$ bisects $\\angle QPS$. **Prove:** $\\overline{QR} \\cong \\overline{SR}$.\n\n{{figure 0}}\n\n1. $\\overline{PQ} \\cong \\overline{PS}$ —— Given\n2. $\\overline{PR}$ bisects $\\angle QPS$ —— Given\n3. $\\angle QPR \\cong \\angle SPR$ —— Definition of angle bisector\n4. $\\overline{PR} \\cong \\overline{PR}$ —— Reflexive Property of Congruence\n\n{{figure 1}}\n\n5. $\\triangle PQR \\cong \\triangle PSR$ —— SAS Congruence Criterion, since the angles at $P$ lie between $\\overline{PQ}$, $\\overline{PS}$ and the shared side $\\overline{PR}$\n6. $\\overline{QR} \\cong \\overline{SR}$ —— Corresponding parts of congruent triangles are congruent\n\n{{figure 2}}\n\nStep 6 is allowed because $\\overline{QR}$ and $\\overline{SR}$ sit in the same places, the last two letters, of $\\triangle PQR$ and $\\triangle PSR$.",

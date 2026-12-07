@@ -363,7 +363,6 @@ function buildUnitListeningTopic(spec: UnitSpeechSpec): TopicDef {
     ),
     prerequisites: [spec.after],
     encompasses: [],
-    xp: 10,
     strand: "listening",
     knowledgePoints: [
       point(`${id}-words`, t("Words You Hear", "听词语"), wordsExplanation(example), fromBank(hearWord)),
@@ -670,7 +669,6 @@ function buildUnitSpeakingTopic(spec: UnitSpeechSpec): TopicDef {
     ),
     prerequisites: [levelListeningId(spec.level, spec.unit)],
     encompasses: [],
-    xp: 10,
     strand: "speaking",
     spoken: LANGUAGE,
     knowledgePoints: [

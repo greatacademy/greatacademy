@@ -1091,7 +1091,6 @@ export const wordTopics: readonly TopicDef[] = [
     ),
     prerequisites: [],
     encompasses: [],
-    xp: 8,
     knowledgePoints: [
       point(
         "finding-the-base",
@@ -1161,7 +1160,6 @@ export const wordTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["base-words-and-affixes"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       point(
         "prefix-meanings",
@@ -1230,7 +1228,6 @@ export const wordTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["base-words-and-affixes"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       point(
         "suffix-meanings",
@@ -1299,7 +1296,6 @@ export const wordTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["common-suffixes"],
     encompasses: [{ topic: "common-suffixes", weight: 0.4 }],
-    xp: 10,
     knowledgePoints: [
       point(
         "telling-the-class",
@@ -1350,7 +1346,6 @@ export const wordTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["common-prefixes"],
     encompasses: [{ topic: "common-prefixes", weight: 0.3 }],
-    xp: 10,
     knowledgePoints: [
       point(
         "number-and-position-meanings",
@@ -1403,7 +1398,6 @@ export const wordTopics: readonly TopicDef[] = [
       { topic: "common-prefixes", weight: 0.1 },
       { topic: "common-suffixes", weight: 0.1 },
     ],
-    xp: 12,
     knowledgePoints: [
       point(
         "latin-1-meanings",
@@ -1453,7 +1447,6 @@ export const wordTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["latin-roots-1"],
     encompasses: [{ topic: "latin-roots-1", weight: 0.2 }],
-    xp: 12,
     knowledgePoints: [
       point(
         "latin-2-meanings",
@@ -1506,7 +1499,6 @@ export const wordTopics: readonly TopicDef[] = [
       { topic: "common-prefixes", weight: 0.1 },
       { topic: "common-suffixes", weight: 0.1 },
     ],
-    xp: 12,
     knowledgePoints: [
       point(
         "greek-meanings",
@@ -1556,7 +1548,6 @@ export const wordTopics: readonly TopicDef[] = [
     ),
     prerequisites: [],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       point(
         "definition-clues",
@@ -1627,7 +1618,6 @@ export const wordTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["context-clues"],
     encompasses: [{ topic: "context-clues", weight: 0.3 }],
-    xp: 12,
     knowledgePoints: [
       point(
         "academic-meanings",
@@ -1677,7 +1667,6 @@ export const wordTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["academic-words-1"],
     encompasses: [{ topic: "academic-words-1", weight: 0.2 }],
-    xp: 10,
     knowledgePoints: [
       point(
         "connotation",

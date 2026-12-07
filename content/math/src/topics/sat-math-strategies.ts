@@ -21,7 +21,6 @@ export const satLinearSystemsUnknownConstants: TopicDef = {
   ),
   prerequisites: ["systems-with-no-solution-or-infinitely-many-solutions"],
   encompasses: [],
-  xp: 8,
   standards: ["CCSS.HSA.REI.C.6"],
   intro: t(
     "The equations $2x + 3y = 6$ and $4x + 6y = 15$ have left sides that differ by a factor of $2$, but $2 \\times 6 = 12$, not $15$. So their lines are parallel and distinct, and the system has no solution.\n\nCheck: both lines have slope $-\\frac{2}{3}$, and their $y$-intercepts are $2$ and $\\frac{5}{2}$.\n\nIn this lesson we find the constants that give a system no solution, infinitely many solutions, or a given solution.",
@@ -143,7 +142,6 @@ export const satEquatingPolynomialCoefficients: TopicDef = {
   ),
   prerequisites: ["equating-polynomial-coefficients"],
   encompasses: [{ topic: "equating-polynomial-coefficients", weight: 1 }],
-  xp: 8,
   standards: ["CCSS.HSA.SSE.A.2"],
   intro: t(
     "The product $(x + 3)(2x - 1)$ equals $2x^2 + 5x - 3$ for every $x$. Two polynomials that are always equal have the same coefficients, term by term, so an unknown coefficient can be read off after expanding.\n\nCheck: at $x = 1$, the left side is $4 \\times 1 = 4$ and the right side is $2 + 5 - 3 = 4$.\n\nIn this lesson we expand products and match coefficients to find unknown constants.",
@@ -254,7 +252,6 @@ export const satMarginOfErrorInterpretation: TopicDef = {
   ),
   prerequisites: ["sampling"],
   encompasses: [],
-  xp: 8,
   standards: ["CCSS.HSS.IC.B.4"],
   intro: t(
     "A poll of a random sample finds that $48\\%$ of residents support a new park, with a margin of error of $3$ percentage points. So the share of all residents who support it is plausibly between $45\\%$ and $51\\%$.\n\nCheck: $48 - 3 = 45$ and $48 + 3 = 51$, and the estimate $48$ sits in the middle.\n\nIn this lesson we turn a margin of error into a range of plausible values and see how the sample size affects it.",
@@ -383,7 +380,6 @@ export const satExponentialModelRewriting: TopicDef = {
   ),
   prerequisites: ["exponential-functions"],
   encompasses: [],
-  xp: 8,
   standards: ["CCSS.HSF.IF.C.8b"],
   intro: t(
     "A town of $2000$ people grows by $3\\%$ a year, so its population is $P(t) = 2000(1.03)^t$ after $t$ years, and after one year it has $2060$ people.\n\nCheck: $2000 \\times 0.03 = 60$, and $2000 + 60 = 2060$.\n\nIn this lesson we read the percent change from an exponential model and rewrite the model for a shorter period.",
@@ -508,7 +504,6 @@ export const satQuadraticVertexAndConstants: TopicDef = {
   ),
   prerequisites: ["the-vertex-form-of-a-parabola"],
   encompasses: [],
-  xp: 8,
   standards: ["CCSS.HSA.CED.A.1", "CCSS.HSF.IF.C.8a"],
   intro: t(
     "A ball's height is $h(t) = -5(t - 2)^2 + 20$ meters after $t$ seconds. The square is never negative and is subtracted, so the ball is highest, at $20$ meters, when $t = 2$.\n\nCheck: $h(1) = h(3) = -5 + 20 = 15$, lower than $20$.\n\nIn this lesson we find the largest or smallest value of a quadratic and the constants that place its vertex.",

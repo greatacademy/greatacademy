@@ -32,7 +32,6 @@ const capitals = topic("grammar", {
     "你在自己的画下面写了一句话：*My dog runs fast.* 看最前面那个字母——它是个大写的 **M**，告诉看画的人新的一句话从这里开始。这节课，你会练习句首大写，以及把 **I** 永远写成大写。",
   ],
   after: ["first-and-last-letters"],
-  xp: 10,
   points: [
     choose(
       "the-first-letter",
@@ -153,7 +152,6 @@ const names = topic("grammar", {
     "看看教室里收纳格上的名字牌：*Maya*、*Leo*、*Nora*。每个名字都以大写字母开头，因为它属于某一个特别的人。星期几和地名也一样要大写！",
   ],
   after: ["starting-a-sentence-with-a-capital"],
-  xp: 10,
   points: [
     choose(
       "names-of-people-and-pets",
@@ -277,7 +275,6 @@ const marks = topic("grammar", {
     "吃午饭时，米娅说：*I have an apple.* 接着利奥问：*Can I have a slice?* 一句是在告诉你一件事，另一句是在等回答。这节课，你会区分这两种句子，并选对句末标点。",
   ],
   after: ["starting-a-sentence-with-a-capital"],
-  xp: 10,
   points: [
     label(
       "telling-or-asking",
@@ -407,7 +404,6 @@ const order = topic("grammar", {
     "假如你的单词卡片掉在了地上：*hops / bunny / the*。照这样读出来会怪怪的！先把“谁”放前面，再把“做什么”放后面，就成了 *The bunny hops.* 这节课我们来排好陈述句和疑问句的词序。",
   ],
   after: ["telling-and-asking-sentences"],
-  xp: 10,
   points: [
     choose(
       "who-then-what",
@@ -571,7 +567,6 @@ const naming = topic("grammar", {
     "看看你的房间，指一指三样东西：*bed*、*lamp*、*book*。你刚才说出的每个词都是**名称词**。名称词用来称呼人、动物、地方和东西。",
   ],
   after: ["starting-a-sentence-with-a-capital"],
-  xp: 10,
   points: [
     label(
       "is-it-a-naming-word",
@@ -683,7 +678,6 @@ const actions = topic("grammar", {
     "课间休息时，米娅跳起来，利奥踢球，一只小鸟落在篱笆上。每个说出“做什么”的词都是**动作词**。没有动作词，画面就动不起来啦！",
   ],
   after: ["naming-words"],
-  xp: 10,
   points: [
     choose(
       "finding-the-action-word",
@@ -804,7 +798,6 @@ const describing = topic("grammar", {
     "假如朋友说：*I lost my hat.* 你会问：*哪一顶？* 朋友说：*My **yellow** hat!* 单词 **yellow** 一下子画出了样子。说明颜色、大小、触感或数量的词就是**描述词**。",
   ],
   after: ["naming-words"],
-  xp: 10,
   points: [
     label(
       "naming-action-or-describing",
@@ -916,7 +909,6 @@ const plurals = topic("grammar", {
     "桌上放着 *one cup*（一个杯子）。妈妈又拿来一个，现在是 *two cups*（两个杯子）。在词尾加上一点变化，就能告诉读者是一个还是多个！",
   ],
   after: ["naming-words"],
-  xp: 10,
   points: [
     choose(
       "adding-s",
@@ -1037,7 +1029,6 @@ const articles = topic("grammar", {
     "试着快一点读 *a apple*——两个元音撞在一起，嘴巴会卡一下！中间加上一个 *n* 读 *an apple*，一下子就顺口了。这就是我们要看后面词的开头来选 **a** 还是 **an** 的原因。",
   ],
   after: ["naming-words", "reading-short-vowel-words"],
-  xp: 10,
   points: [
     choose(
       "a-or-an-before-a-word",
@@ -1159,7 +1150,6 @@ const pronouns = topic("grammar", {
     "听听这段话：*Maya got a kite. Maya ran up the hill. Maya flew the kite.* 一遍遍重复 *Maya* 好拗口！换成 **she**——*She ran up the hill*——故事一下子就顺畅多了。",
   ],
   after: ["naming-words"],
-  xp: 10,
   points: [
     choose(
       "the-word-that-takes-its-place",
@@ -1279,7 +1269,6 @@ const joining = topic("grammar", {
     "写 *Maya swims. Leo swims.* 显得两句话一顿一顿的。用 **and** 把两个名字粘在一起：*Maya and Leo swim.* 一句顺畅的话就全说明白了！",
   ],
   after: ["action-words", "describing-words"],
-  xp: 10,
   points: [
     choose(
       "two-into-one",

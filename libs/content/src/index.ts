@@ -3,6 +3,7 @@ export * from "./compile.ts";
 export * from "./figure.ts";
 export * from "./manifest.ts";
 export * from "./passages.ts";
+export * from "./pricing.ts";
 export * from "./problems.ts";
 export * from "./published.ts";
 export * from "./rng.ts";

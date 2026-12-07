@@ -30,7 +30,6 @@ function topic(
     summary,
     prerequisites,
     encompasses: [],
-    xp: 10,
     standards: standards.map((s) => `CCSS.${s}`),
     knowledgePoints,
     ...(intro && { intro: introduced(...intro) }),

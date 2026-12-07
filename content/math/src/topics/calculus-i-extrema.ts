@@ -254,7 +254,6 @@ export const theMeanValueTheorem: TopicDef = {
     { topic: "continuity-and-differentiability-of-functions", weight: 0.2 },
     { topic: "the-average-rate-of-change-of-a-function", weight: 0.2 },
   ],
-  xp: 12,
   standards: [],
   intro: t(
     `The average rate of change of $f(x) = x^{2}$ on $[1, 3]$ is
@@ -497,7 +496,6 @@ export const globalVsLocalExtremaAndCriticalPoints: TopicDef = {
   summary: t("Read global and local extrema from graphs, and recognize critical points.", "由图像读出全局极值和局部极值，并识别临界点。"),
   prerequisites: ["the-mean-value-theorem", "calculating-derivatives-from-graphs"],
   encompasses: [],
-  xp: 10,
   standards: [],
   intro: t(
     `The slope of a graph can be read off where it turns. On $[-1, 2]$, the graph of $f(x) = x^{2}$ falls to its lowest point $(0, 0)$, where the tangent is horizontal and $f'(0) = 0$, and then rises to its highest point $(2, 4)$, at the right endpoint.
@@ -627,7 +625,6 @@ export const theExtremeValueTheorem: TopicDef = {
   ),
   prerequisites: ["global-vs-local-extrema-and-critical-points"],
   encompasses: [{ topic: "global-vs-local-extrema-and-critical-points", weight: 0.3 }],
-  xp: 10,
   standards: [],
   intro: t(
     `On the closed interval $[-1, 2]$, $f(x) = x^{2}$ has a global maximum $4$, at $x = 2$, and a global minimum $0$, at $x = 0$. On the open interval $(-1, 2)$ the endpoint $2$ is left out, and the values approach $4$ without reaching it, so there is no global maximum.
@@ -769,7 +766,6 @@ export const usingDifferentiationToCalculateCriticalPoints: TopicDef = {
   summary: t("Find critical points, where the derivative is zero or does not exist.", "求临界点，即导数为零或不存在的点。"),
   prerequisites: ["global-vs-local-extrema-and-critical-points"],
   encompasses: [],
-  xp: 10,
   standards: [],
   intro: t(
     `Local extrema occur where the graph turns, and on a smooth graph the tangent there is horizontal. For $f(x) = x^{2} - 6x$, $f'(x) = 2x - 6$, which is $0$ at $x = 3$, and the lowest point of the graph is $(3, -9)$.
@@ -967,7 +963,6 @@ export const determiningIntervalsOnWhichAFunctionIsIncreasingOrDecreasing: Topic
   ),
   prerequisites: ["using-differentiation-to-calculate-critical-points"],
   encompasses: [{ topic: "using-differentiation-to-calculate-critical-points", weight: 0.4 }],
-  xp: 10,
   standards: [],
   intro: t(
     `$f(x) = x^{2} - 4x$ has one critical point: $f'(x) = 2x - 4$ is $0$ at $x = 2$. For $x < 2$, $f'(x) < 0$, so the graph falls; for $x > 2$, $f'(x) > 0$, so it rises. So $f$ decreases on $(-\\infty, 2)$ and increases on $(2, \\infty)$.
@@ -1151,7 +1146,6 @@ export const usingTheFirstDerivativeTestToClassifyLocalExtrema: TopicDef = {
   ),
   prerequisites: ["determining-intervals-on-which-a-function-is-increasing-or-decreasing"],
   encompasses: [{ topic: "determining-intervals-on-which-a-function-is-increasing-or-decreasing", weight: 0.5 }],
-  xp: 10,
   standards: [],
   intro: t(
     `$f(x) = x^{2} - 4x$ decreases on $(-\\infty, 2)$ and increases on $(2, \\infty)$. A graph that falls and then rises has a low point where it turns, so $f$ has a local minimum at $x = 2$, with value $f(2) = -4$.
@@ -1326,7 +1320,6 @@ export const theCandidatesTest: TopicDef = {
   ),
   prerequisites: ["using-the-first-derivative-test-to-classify-local-extrema", "the-extreme-value-theorem"],
   encompasses: [{ topic: "using-differentiation-to-calculate-critical-points", weight: 0.3 }],
-  xp: 12,
   standards: [],
   intro: t(
     `A continuous function on a closed interval has a global maximum and a global minimum, and each is either at a critical point or at an endpoint. For $f(x) = x^{2} - 2x$ on $[0, 3]$, the only critical point is $x = 1$, and
@@ -1483,7 +1476,6 @@ export const intervalsOfConcavity: TopicDef = {
   ),
   prerequisites: ["determining-intervals-on-which-a-function-is-increasing-or-decreasing", "second-and-higher-order-derivatives"],
   encompasses: [],
-  xp: 10,
   standards: [],
   intro: t(
     `The sign of $f'$ tells whether $f$ rises or falls; how $f'$ changes tells how the graph bends. For $f(x) = x^{3}$, $f'(x) = 3x^{2}$ decreases on $(-\\infty, 0)$ and increases on $(0, \\infty)$: the slopes get smaller and then larger, so the graph bends down like a cap and then up like a cup.
@@ -1666,7 +1658,6 @@ export const relatingConcavityToTheSecondDerivative: TopicDef = {
   ),
   prerequisites: ["intervals-of-concavity"],
   encompasses: [{ topic: "intervals-of-concavity", weight: 0.3 }],
-  xp: 10,
   standards: [],
   intro: t(
     `$f$ is concave up where $f'$ increases, and $f'$ increases where its own derivative $f''$ is positive. For $f(x) = x^{3} - 3x^{2}$, $f''(x) = 6x - 6$, which is negative for $x < 1$ and positive for $x > 1$: $f$ is concave down on $(-\\infty, 1)$ and concave up on $(1, \\infty)$.
@@ -1841,7 +1832,6 @@ export const pointsOfInflection: TopicDef = {
   ),
   prerequisites: ["relating-concavity-to-the-second-derivative"],
   encompasses: [{ topic: "relating-concavity-to-the-second-derivative", weight: 0.5 }],
-  xp: 10,
   standards: [],
   intro: t(
     `$f(x) = x^{3} - 3x^{2}$ is concave down on $(-\\infty, 1)$ and concave up on $(1, \\infty)$. At $(1, -2)$ the graph switches from bending down to bending up; such a point is a point of inflection.
@@ -2013,7 +2003,6 @@ export const theSecondDerivativeTest: TopicDef = {
   ),
   prerequisites: ["points-of-inflection", "using-the-first-derivative-test-to-classify-local-extrema"],
   encompasses: [{ topic: "relating-concavity-to-the-second-derivative", weight: 0.3 }],
-  xp: 10,
   standards: [],
   intro: t(
     `At a critical point the tangent is horizontal. If the graph bends up there, the point is a low point; if it bends down, a high point. For $f(x) = x^{3} - 3x$, the critical points are $\\pm 1$ and $f''(x) = 6x$: $f''(1) = 6 > 0$, so $x = 1$ gives a local minimum, and $f''(-1) = -6 < 0$, so $x = -1$ gives a local maximum.

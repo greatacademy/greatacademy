@@ -312,7 +312,6 @@ export const graphingCurvesDefinedParametrically: TopicDef = {
   ),
   prerequisites: ["equations-of-circles"],
   encompasses: [],
-  xp: 16,
   standards: ["CCSS.HSF.IF.C.7", "CCSS.HSN.VM.A.1"],
   intro: t(
     `A graph $y = f(x)$ gives one coordinate from the other. A moving point is often easier to describe by giving both coordinates from a third variable, the time $t$. Say an ant is at $x = t + 1$, $y = t^{2}$ at time $t$. A table of times gives its positions:
@@ -459,7 +458,6 @@ export const cartesianEquationsOfParametricCurves: TopicDef = {
   ),
   prerequisites: ["graphing-curves-defined-parametrically"],
   encompasses: [],
-  xp: 16,
   standards: ["CCSS.HSF.IF.C.7", "CCSS.HSG.GPE.A.3"],
   intro: t(
     `Parametric equations say where a point is at each value of $t$; an equation in $x$ and $y$ alone says which points the curve contains. To get the second from the first, remove $t$. Take $x = t - 3$, $y = 2t$. The first equation gives $t = x + 3$, and putting that into the second gives
@@ -593,7 +591,6 @@ export const findingInterceptsOfCurvesDefinedParametrically: TopicDef = {
   ),
   prerequisites: ["cartesian-equations-of-parametric-curves"],
   encompasses: [],
-  xp: 16,
   standards: ["CCSS.HSF.IF.C.7"],
   intro: t(
     `A curve crosses the $y$-axis where its $x$-coordinate is $0$, and the $x$-axis where its $y$-coordinate is $0$. With parametric equations, each of these is an equation in $t$. Take $x = t - 2$, $y = t^{2} - 1$. Then $x = 0$ at $t = 2$, where $y = 3$: the curve crosses the $y$-axis at $(0, 3)$. And $y = 0$ at $t = \\pm 1$, where $x = -1$ and $x = -3$: it crosses the $x$-axis at $(-1, 0)$ and $(-3, 0)$.
@@ -781,7 +778,6 @@ export const findingIntersectionsOfParametricCurvesAndLines: TopicDef = {
   ),
   prerequisites: ["finding-intercepts-of-curves-defined-parametrically"],
   encompasses: [{ topic: "finding-intercepts-of-curves-defined-parametrically", weight: 0.4 }],
-  xp: 16,
   standards: ["CCSS.HSG.GPE.B.7", "CCSS.HSA.REI.C.7"],
   intro: t(
     `A point of a parametric curve lies on a line when its coordinates satisfy the line's equation. Putting $x(t)$ and $y(t)$ into that equation leaves one equation in $t$, and each root is a point where they meet. Take the curve $x = t$, $y = t^{2}$ and the line $y = x + 2$:
@@ -973,7 +969,6 @@ export const parametricEquationsOfCircles: TopicDef = {
   ),
   prerequisites: ["cartesian-equations-of-parametric-curves"],
   encompasses: [{ topic: "equations-of-circles", weight: 0.4 }],
-  xp: 16,
   standards: ["CCSS.HSG.GPE.A.1"],
   intro: t(
     `On the unit circle, the point at angle $\\theta$ is $(\\cos\\theta, \\sin\\theta)$. A circle of radius $r$ about $(h, k)$ is the unit circle stretched by $r$ and moved by $(h, k)$, so its point at angle $\\theta$ is $(h + r\\cos\\theta, k + r\\sin\\theta)$. For the circle $(x - 1)^{2} + (y + 2)^{2} = 9$, with center $(1, -2)$ and radius $3$, the angle $\\theta = \\frac{\\pi}{2}$ gives
@@ -1144,7 +1139,6 @@ export const parametricEquationsOfEllipses: TopicDef = {
   ),
   prerequisites: ["parametric-equations-of-circles"],
   encompasses: [{ topic: "parametric-equations-of-circles", weight: 0.3 }],
-  xp: 16,
   standards: ["CCSS.HSG.GPE.A.3"],
   intro: t(
     `An ellipse is a circle stretched by different amounts across and up. Starting from the unit circle $(\\cos\\theta, \\sin\\theta)$ and stretching by $4$ across and $2$ up gives $x = 4\\cos\\theta$, $y = 2\\sin\\theta$. At $\\theta = 0$ the point is $(4, 0)$ and at $\\theta = \\frac{\\pi}{2}$ it is $(0, 2)$: the ends of the two semi-axes.
@@ -1320,7 +1314,6 @@ export const parametricEquationsOfParabolas: TopicDef = {
   ),
   prerequisites: ["cartesian-equations-of-parametric-curves"],
   encompasses: [{ topic: "cartesian-equations-of-parametric-curves", weight: 0.4 }],
-  xp: 16,
   standards: ["CCSS.HSG.GPE.A.2"],
   intro: t(
     `In $x^{2} = 4py$ one variable is squared and the other is not. Parametric equations can make that visible: let the variable that is not squared grow like $t^{2}$ and the squared one like $t$. For $x^{2} = 8y$, so $4p = 8$ and $p = 2$, take $x = 4t$ and $y = 2t^{2}$. Then
@@ -1618,7 +1611,6 @@ export const parametricEquationsOfParabolasCenteredAtHk: TopicDef = {
   ),
   prerequisites: ["parametric-equations-of-parabolas"],
   encompasses: [],
-  xp: 16,
   standards: ["CCSS.HSG.GPE.A.2"],
   intro: t(
     `Moving a parabola moves every point by the same amount, so its parametric equations just gain the shift. The parabola $x = 2t$, $y = t^{2}$ has vertex $(0, 0)$; moved to the vertex $(2, -1)$ it becomes $x = 2 + 2t$, $y = -1 + t^{2}$, and $t = 0$ still gives the vertex. Eliminating $t = \\frac{x - 2}{2}$ gives
@@ -1774,7 +1766,6 @@ export const parametricEquationsOfHorizontalHyperbolas: TopicDef = {
   ),
   prerequisites: ["cartesian-equations-of-parametric-curves"],
   encompasses: [],
-  xp: 16,
   standards: ["CCSS.HSG.GPE.A.3"],
   intro: t(
     `A circle uses $\\cos^{2}\\theta + \\sin^{2}\\theta = 1$; a hyperbola uses the identity with a minus sign, $\\sec^{2}\\theta - \\tan^{2}\\theta = 1$. Take $x = 3\\sec\\theta$ and $y = 2\\tan\\theta$. Then
@@ -1938,7 +1929,6 @@ export const parametricEquationsOfVerticalHyperbolas: TopicDef = {
   ),
   prerequisites: ["parametric-equations-of-horizontal-hyperbolas"],
   encompasses: [],
-  xp: 16,
   standards: ["CCSS.HSG.GPE.A.3"],
   intro: t(
     `A hyperbola that opens up and down has its positive term in $y$, so the secant moves into $y$. Take $x = 2\\tan\\theta$ and $y = 3\\sec\\theta$. Then
@@ -2105,7 +2095,6 @@ export const introductionToPolarCoordinates: TopicDef = {
   ),
   prerequisites: ["cartesian-equations-of-parametric-curves"],
   encompasses: [],
-  xp: 16,
   standards: ["CCSS.HSN.CN.B.4"],
   intro: t(
     `Polar coordinates name a point by how far it is from the pole and which way it lies. The point $(4, \\frac{\\pi}{6})$ is $4$ from the pole along the ray at angle $\\frac{\\pi}{6}$ from the polar axis. Half a turn further on, the point $(4, \\frac{7\\pi}{6})$ is $4$ along the opposite ray, and a negative radius names the same point: $(-4, \\frac{\\pi}{6})$ means $4$ backward along the ray at $\\frac{\\pi}{6}$.
@@ -2356,7 +2345,6 @@ export const convertingFromPolarCoordinatesToCartesianCoordinates: TopicDef = {
   ),
   prerequisites: ["introduction-to-polar-coordinates"],
   encompasses: [],
-  xp: 16,
   standards: ["CCSS.HSN.CN.B.4"],
   intro: t(
     `A point can be named by $(x, y)$ or by $(r, \\theta)$, and a right triangle with the radius as its hypotenuse links the two. For the polar point $(2, \\frac{\\pi}{3})$:
@@ -2567,7 +2555,6 @@ export const polarEquationsOfCirclesCenteredAtTheOrigin: TopicDef = {
   ),
   prerequisites: ["introduction-to-polar-coordinates"],
   encompasses: [],
-  xp: 16,
   standards: ["CCSS.HSG.GPE.A.1", "CCSS.HSN.CN.B.4"],
   intro: t(
     `The equation $r = 3$ says nothing about the angle, so it holds for $(3, 0)$, $(3, \\frac{\\pi}{2})$, $(3, \\pi)$ and every other direction: all the points $3$ from the pole. That is the circle of radius $3$ centered at the pole. Squaring gives $r^{2} = 9$, and since $r^{2} = x^{2} + y^{2}$, its Cartesian equation is $x^{2} + y^{2} = 9$.
@@ -2684,7 +2671,6 @@ export const polarEquationsOfRadialLines: TopicDef = {
   ),
   prerequisites: ["introduction-to-polar-coordinates"],
   encompasses: [{ topic: "introduction-to-polar-coordinates", weight: 0.3 }],
-  xp: 16,
   standards: ["CCSS.HSN.CN.B.4"],
   intro: t(
     `The equation $\\theta = \\frac{\\pi}{4}$ says nothing about $r$. With $r = 2$ it gives $(2, \\frac{\\pi}{4})$, the Cartesian point $(\\sqrt{2}, \\sqrt{2})$; with $r = -2$ it gives the point $2$ the other way, $(-\\sqrt{2}, -\\sqrt{2})$. All these points have $y = x$, so the graph is the whole line $y = x$ through the pole, with slope $\\tan\\frac{\\pi}{4} = 1$.
@@ -3144,7 +3130,6 @@ export const polarEquationsOfCirclesCenteredOnTheCoordinateAxes: TopicDef = {
   ),
   prerequisites: ["polar-equations-of-circles-centered-at-the-origin", "converting-from-polar-coordinates-to-cartesian-coordinates"],
   encompasses: [],
-  xp: 16,
   standards: ["CCSS.HSG.GPE.A.1", "CCSS.HSN.CN.B.4"],
   intro: t(
     `Take $r = 4\\cos\\theta$. Multiplying by $r$ gives $r^{2} = 4r\\cos\\theta$, and since $r^{2} = x^{2} + y^{2}$ and $r\\cos\\theta = x$, this is $x^{2} + y^{2} = 4x$. Completing the square gives $(x - 2)^{2} + y^{2} = 4$: the circle with center $(2, 0)$ and radius $2$, which passes through the pole.
@@ -3374,7 +3359,6 @@ export const findingIntersectionsOfPolarCurves: TopicDef = {
   ),
   prerequisites: ["polar-equations-of-circles-centered-on-the-coordinate-axes"],
   encompasses: [],
-  xp: 16,
   standards: ["CCSS.HSN.CN.B.4"],
   intro: t(
     `Where do $r = 2$ and $r = 4\\sin\\theta$ meet? Setting the radii equal gives $4\\sin\\theta = 2$, so $\\sin\\theta = \\frac{1}{2}$ and $\\theta = \\frac{\\pi}{6}$ or $\\frac{5\\pi}{6}$: the points $(2, \\frac{\\pi}{6})$ and $(2, \\frac{5\\pi}{6})$. The pole needs a test of its own: $r = 4\\sin\\theta$ passes through it at $\\theta = 0$, but $r = 2$ never does, so there are no more.

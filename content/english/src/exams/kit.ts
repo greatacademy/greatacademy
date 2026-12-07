@@ -48,7 +48,6 @@ export interface ExamTopicSpec {
   readonly strand: Strand;
   readonly prerequisites: readonly string[];
   readonly encompasses: readonly EncompassingDef[];
-  readonly xp: number;
   readonly points: readonly [KnowledgePointDef, KnowledgePointDef];
 }
 
@@ -62,7 +61,6 @@ export function examTopic(spec: ExamTopicSpec): TopicDef {
     strand: spec.strand,
     prerequisites: spec.prerequisites,
     encompasses: spec.encompasses,
-    xp: spec.xp,
     practiceOnly: true,
     knowledgePoints: spec.points,
   };

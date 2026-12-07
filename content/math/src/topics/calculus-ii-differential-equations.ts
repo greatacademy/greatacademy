@@ -167,7 +167,6 @@ export const introductionToDifferentialEquations: TopicDef = {
   ),
   prerequisites: ["second-and-higher-order-derivatives"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -295,7 +294,6 @@ export const verifyingSolutionsOfDifferentialEquations: TopicDef = {
   ),
   prerequisites: ["introduction-to-differential-equations"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -471,7 +469,6 @@ export const solvingFirstOrderOdesUsingDirectIntegration: TopicDef = {
   ),
   prerequisites: ["introduction-to-differential-equations", "the-sum-rule-for-indefinite-integrals"],
   encompasses: [{ topic: "the-sum-rule-for-indefinite-integrals", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -645,7 +642,6 @@ export const solvingFirstOrderOdesUsingSeparationOfVariables: TopicDef = {
   ),
   prerequisites: ["solving-first-order-odes-using-direct-integration", "verifying-solutions-of-differential-equations"],
   encompasses: [{ topic: "solving-first-order-odes-using-direct-integration", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -799,7 +795,6 @@ export const solvingFirstOrderIvpsUsingSeparationOfVariables: TopicDef = {
   ),
   prerequisites: ["solving-first-order-odes-using-separation-of-variables"],
   encompasses: [{ topic: "solving-first-order-odes-using-separation-of-variables", weight: 0.5 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1123,7 +1118,6 @@ export const modelingWithFirstOrderOdes: TopicDef = {
   ),
   prerequisites: ["introduction-to-differential-equations"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1282,7 +1276,6 @@ export const furtherModelingWithFirstOrderOdes: TopicDef = {
   ),
   prerequisites: ["modeling-with-first-order-odes"],
   encompasses: [{ topic: "modeling-with-first-order-odes", weight: 0.4 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1436,7 +1429,6 @@ export const qualitativeAnalysisOfFirstOrderOdes: TopicDef = {
   ),
   prerequisites: ["introduction-to-differential-equations", "implicit-differentiation"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1587,7 +1579,6 @@ export const equilibriumSolutionsOfFirstOrderOdes: TopicDef = {
   ),
   prerequisites: ["qualitative-analysis-of-first-order-odes"],
   encompasses: [{ topic: "qualitative-analysis-of-first-order-odes", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1818,7 +1809,6 @@ export const exponentialGrowthAndDecayModelsWithFirstOrderOdes: TopicDef = {
   ),
   prerequisites: ["solving-first-order-ivps-using-separation-of-variables", "modeling-with-first-order-odes"],
   encompasses: [{ topic: "solving-first-order-ivps-using-separation-of-variables", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1964,7 +1954,6 @@ export const exponentialGrowthAndDecayModelsWithFirstOrderOdesCalculatingUnknown
   ),
   prerequisites: ["exponential-growth-and-decay-models-with-first-order-odes"],
   encompasses: [{ topic: "exponential-growth-and-decay-models-with-first-order-odes", weight: 0.5 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2104,7 +2093,6 @@ export const exponentialGrowthAndDecayModelsWithFirstOrderOdesHalfLifeProblems: 
       weight: 0.4,
     },
   ],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2258,7 +2246,6 @@ export const logisticGrowthModelsWithFirstOrderOdes: TopicDef = {
   ),
   prerequisites: ["exponential-growth-and-decay-models-with-first-order-odes", "equilibrium-solutions-of-first-order-odes"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2422,7 +2409,6 @@ export const qualitativeAnalysisOfTheLogisticGrowthEquation: TopicDef = {
   ),
   prerequisites: ["logistic-growth-models-with-first-order-odes"],
   encompasses: [{ topic: "logistic-growth-models-with-first-order-odes", weight: 0.4 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2580,7 +2566,6 @@ export const solvingTheLogisticGrowthEquation: TopicDef = {
   ),
   prerequisites: ["qualitative-analysis-of-the-logistic-growth-equation", "integrating-rational-functions-using-partial-fractions"],
   encompasses: [{ topic: "qualitative-analysis-of-the-logistic-growth-equation", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2893,7 +2878,6 @@ export const slopeFieldsForDirectlyIntegrableDifferentialEquations: TopicDef = {
   ),
   prerequisites: ["solving-first-order-odes-using-direct-integration", "qualitative-analysis-of-first-order-odes"],
   encompasses: [{ topic: "qualitative-analysis-of-first-order-odes", weight: 0.2 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2940,7 +2924,6 @@ export const slopeFieldsForAutonomousDifferentialEquations: TopicDef = {
   ),
   prerequisites: ["slope-fields-for-directly-integrable-differential-equations", "equilibrium-solutions-of-first-order-odes"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2987,7 +2970,6 @@ export const slopeFieldsForNonautonomousDifferentialEquations: TopicDef = {
   ),
   prerequisites: ["slope-fields-for-autonomous-differential-equations"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -3033,7 +3015,6 @@ export const analyzingSlopeFieldsForDirectlyIntegrableDifferentialEquations: Top
   ),
   prerequisites: ["slope-fields-for-directly-integrable-differential-equations"],
   encompasses: [{ topic: "slope-fields-for-directly-integrable-differential-equations", weight: 0.4 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -3175,7 +3156,6 @@ export const analyzingSlopeFieldsForAutonomousDifferentialEquations: TopicDef = 
     "analyzing-slope-fields-for-directly-integrable-differential-equations",
   ],
   encompasses: [{ topic: "slope-fields-for-autonomous-differential-equations", weight: 0.4 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -3331,7 +3311,6 @@ export const analyzingSlopeFieldsForNonautonomousDifferentialEquations: TopicDef
   ),
   prerequisites: ["slope-fields-for-nonautonomous-differential-equations", "analyzing-slope-fields-for-autonomous-differential-equations"],
   encompasses: [{ topic: "slope-fields-for-nonautonomous-differential-equations", weight: 0.4 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -3578,7 +3557,6 @@ export const eulersMethodCalculatingOneStep: TopicDef = {
     "approximating-functions-using-local-linearity-and-linearization",
   ],
   encompasses: [{ topic: "approximating-functions-using-local-linearity-and-linearization", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -3616,7 +3594,6 @@ export const eulersMethodCalculatingMultipleSteps: TopicDef = {
   ),
   prerequisites: ["eulers-method-calculating-one-step"],
   encompasses: [{ topic: "eulers-method-calculating-one-step", weight: 0.6 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {

@@ -310,7 +310,6 @@ function topic(
     ...(intro && { intro }),
     prerequisites,
     encompasses: [],
-    xp: 10,
     standards: ccss(...standards),
     knowledgePoints,
   };

@@ -182,7 +182,6 @@ export const graphingElementaryQuadraticFunctions: TopicDef = {
   ),
   prerequisites: ["graphs-of-functions"],
   encompasses: [{ topic: "evaluating-expressions", weight: 0.3 }],
-  xp: 10,
   standards: ["CCSS.HSF.IF.C.7.A"],
   intro: t(
     `We graph a function by computing outputs for several inputs and plotting the points $(x, y)$. For a linear function the points line up, so two of them are enough. Squaring behaves differently. Take $y = x^{2}$ and the inputs $-2$ to $2$:
@@ -425,7 +424,6 @@ export const verticalReflectionsOfQuadraticFunctions: TopicDef = {
   ),
   prerequisites: ["graphing-elementary-quadratic-functions"],
   encompasses: [{ topic: "graphing-elementary-quadratic-functions", weight: 0.5 }],
-  xp: 10,
   standards: ["CCSS.HSF.BF.B.3", "CCSS.HSF.IF.C.7.A"],
   intro: t(
     `So far $a$ in $y = ax^{2}$ has been positive: the parabola opens upward, with its vertex $(0, 0)$ as its lowest point, and a larger $a$ makes it narrower. Now let $a$ be negative. Compare $y = x^{2}$ with $y = -x^{2}$:
@@ -693,7 +691,6 @@ export const graphsOfGeneralQuadraticFunctions: TopicDef = {
     { topic: "vertical-reflections-of-quadratic-functions", weight: 0.4 },
     { topic: "evaluating-expressions", weight: 0.3 },
   ],
-  xp: 12,
   standards: ["CCSS.HSF.IF.C.7.A"],
   intro: t(
     `The graphs of $y = ax^{2}$ are parabolas with their vertex at the origin, opening upward when $a > 0$ and downward when $a < 0$. A general **quadratic function** adds a term in $x$ and a constant: $y = ax^{2} + bx + c$, with $a \\ne 0$. Its graph is still a parabola, of the same shape as $y = ax^{2}$, only moved.
@@ -953,7 +950,6 @@ export const rootsOfQuadraticFunctions: TopicDef = {
     { topic: "roots-of-a-function", weight: 0.4 },
     { topic: "the-quadratic-formula", weight: 0.3 },
   ],
-  xp: 15,
   standards: ["CCSS.HSF.IF.C.8.A", "CCSS.HSA.APR.B.3"],
   intro: t(
     `A **root** of a function $f$ is an input where $f(x) = 0$; on the graph it is an $x$-intercept, a point where the graph meets the $x$-axis. For a quadratic function $f(x) = ax^{2} + bx + c$, finding the roots means solving the quadratic equation $ax^{2} + bx + c = 0$, and we already know how: by factoring, or with the quadratic formula.
@@ -1227,7 +1223,6 @@ export const theDiscriminantOfAQuadraticFunction: TopicDef = {
     { topic: "the-discriminant-of-a-quadratic-equation", weight: 0.5 },
     { topic: "quadratic-equations-with-one-real-solution", weight: 0.3 },
   ],
-  xp: 12,
   standards: ["CCSS.HSA.REI.B.4.B", "CCSS.HSF.IF.C.8.A"],
   intro: t(
     `The $x$-intercepts of $y = ax^{2} + bx + c$ are the real solutions of $ax^{2} + bx + c = 0$, and we know that the **discriminant** $b^{2} - 4ac$, the number under the square root in the quadratic formula, counts those solutions: two when it is positive, one when it is zero, none when it is negative. So the discriminant also tells how many times a parabola meets the $x$-axis, without drawing it or solving anything.
@@ -1501,7 +1496,6 @@ export const theAxisOfSymmetryOfAParabola: TopicDef = {
   ),
   prerequisites: ["graphs-of-general-quadratic-functions"],
   encompasses: [],
-  xp: 12,
   standards: ["CCSS.HSF.IF.C.7.A", "CCSS.HSF.IF.B.4"],
   intro: t(
     `The graph of $y = x^{2}$ is a mirror image of itself across the $y$-axis, because $x$ and $-x$ have the same square. Every parabola has such a mirror line: the vertical line through its vertex, called its **axis of symmetry**. Folding the graph along it makes the two halves match, so points at the same height come in pairs, one on each side, at the same distance from the line.
@@ -1754,7 +1748,6 @@ export const theAverageOfTheRootsFormula: TopicDef = {
   ),
   prerequisites: ["the-axis-of-symmetry-of-a-parabola", "roots-of-quadratic-functions"],
   encompasses: [{ topic: "the-axis-of-symmetry-of-a-parabola", weight: 0.4 }],
-  xp: 12,
   standards: ["CCSS.HSF.IF.C.8.A", "CCSS.HSA.APR.B.3"],
   intro: t(
     `The axis of symmetry of a parabola lies halfway between any two of its points at the same height. The two $x$-intercepts are such a pair: both are at height $0$. So when the roots of a quadratic function are known, its axis of symmetry is simply their **average**, with no formula in $a$ and $b$ needed.
@@ -1963,7 +1956,6 @@ export const theVertexFormOfAParabola: TopicDef = {
   ),
   prerequisites: ["the-axis-of-symmetry-of-a-parabola", "squaring-binomials"],
   encompasses: [{ topic: "squaring-binomials", weight: 0.3 }],
-  xp: 12,
   standards: ["CCSS.HSF.IF.C.8.A", "CCSS.HSF.BF.B.3"],
   intro: t(
     `So far the vertex of $y = ax^{2} + bx + c$ took two steps: find the axis $x = -\\frac{b}{2a}$, then substitute it to get the height. A quadratic function can also be written so that the vertex can simply be **read off**. This is the **vertex form**
@@ -2188,7 +2180,6 @@ export const writingTheEquationOfAParabolaInVertexForm: TopicDef = {
   ),
   prerequisites: ["the-vertex-form-of-a-parabola", "completing-the-square-with-leading-coefficients"],
   encompasses: [{ topic: "the-vertex-form-of-a-parabola", weight: 0.4 }],
-  xp: 15,
   standards: ["CCSS.HSF.IF.C.8.A"],
   intro: t(
     `Vertex form $y = a(x - h)^{2} + k$ shows the vertex at a glance, and we can already expand it to standard form. Now we go the other way. Completing the square turns $x^{2} + bx + c$ into a perfect square plus a constant, and that is exactly vertex form.
@@ -2470,7 +2461,6 @@ export const domainAndRangeOfQuadraticFunctions: TopicDef = {
     { topic: "range-of-a-function", weight: 0.4 },
     { topic: "the-axis-of-symmetry-of-a-parabola", weight: 0.3 },
   ],
-  xp: 12,
   standards: ["CCSS.HSF.IF.A.1", "CCSS.HSF.IF.B.5"],
   intro: t(
     `The domain of a function is the set of inputs it accepts, and its range is the set of outputs it produces. For a quadratic function the first is easy, and vertex form makes the second easy too: the vertex is the lowest or the highest point, so its height is where the outputs stop.
@@ -2696,7 +2686,6 @@ export const solvingSystemsOfNonlinearEquations: TopicDef = {
     { topic: "solving-systems-by-substitution", weight: 0.5 },
     { topic: "solving-quadratic-equations-by-factoring", weight: 0.5 },
   ],
-  xp: 15,
   standards: ["CCSS.HSA.REI.C.7"],
   intro: t(
     `A system of two linear equations is solved by substitution: replace $y$ in one equation by its expression from the other, and solve for $x$. The same move works when one of the equations is **quadratic**. The equation for $x$ is then quadratic too, so it can have two solutions, which we already know how to find.
@@ -2959,7 +2948,6 @@ export const findingIntersectionsOfLinesAndQuadraticFunctions: TopicDef = {
     { topic: "the-discriminant-of-a-quadratic-function", weight: 0.3 },
     { topic: "quadratic-equations-with-one-real-solution", weight: 0.2 },
   ],
-  xp: 15,
   standards: ["CCSS.HSA.REI.C.7", "CCSS.HSA.REI.D.11"],
   intro: t(
     `Solving a system of a quadratic and a linear equation finds the points the two graphs have in common. Geometrically, these are the points where a line meets a parabola. The equation for $x$ is quadratic, and its discriminant tells how many solutions it has. So the discriminant also tells, without solving, whether the line crosses the parabola twice, touches it once, or misses it.
@@ -3218,7 +3206,6 @@ export const modelingDownwardsVerticalMotion: TopicDef = {
     { topic: "modeling-with-quadratic-equations", weight: 0.4 },
     { topic: "solving-perfect-square-quadratic-equations", weight: 0.3 },
   ],
-  xp: 12,
   standards: ["CCSS.HSF.IF.B.4", "CCSS.HSA.CED.A.1"],
   intro: t(
     `We have modeled situations with quadratic equations and solved equations like $t^{2} = 9$ by taking square roots. A falling object is one of the most important such situations. Gravity makes it fall faster and faster, so the distance it has fallen is not proportional to the time but to the **square** of the time. Its height is therefore a quadratic function of time.
@@ -3425,7 +3412,6 @@ export const modelingUpwardsVerticalMotion: TopicDef = {
     { topic: "the-axis-of-symmetry-of-a-parabola", weight: 0.4 },
     { topic: "modeling-with-quadratic-equations", weight: 0.3 },
   ],
-  xp: 15,
   standards: ["CCSS.HSF.IF.B.4", "CCSS.HSA.CED.A.1"],
   intro: t(
     `A dropped object has height $h = -5t^{2} + h_{0}$ meters, and an object thrown down gets an extra term $-vt$. An object thrown **upward** at $v$ meters per second gains $v$ meters of height each second from its throw, so the term becomes $+vt$:
@@ -3669,7 +3655,6 @@ export const verticalMotion: TopicDef = {
     { topic: "modeling-upwards-vertical-motion", weight: 0.5 },
     { topic: "the-quadratic-formula", weight: 0.3 },
   ],
-  xp: 15,
   standards: ["CCSS.HSA.CED.A.2", "CCSS.HSF.IF.B.4"],
   intro: t(
     `Dropped, thrown down and thrown up, the objects of the last two lessons all follow one model. Only the sign and the size of the starting velocity $v_{0}$ change: it is $0$ for a drop, negative for a throw downward and positive for a throw upward. With $g$ the acceleration of gravity,
@@ -3904,7 +3889,6 @@ export const revenueCostAndProfitFunctions: TopicDef = {
   ),
   prerequisites: ["arithmetic-of-functions", "modeling-with-linear-functions"],
   encompasses: [{ topic: "arithmetic-of-functions", weight: 0.4 }],
-  xp: 12,
   standards: ["CCSS.HSF.BF.A.1.B", "CCSS.HSA.CED.A.2"],
   intro: t(
     `We can model a quantity that grows at a constant rate with a linear function, and we can subtract one function from another. A business needs both. The money it takes in and the money it spends are two functions of the number of items it sells, and what it keeps is their difference.
@@ -4086,7 +4070,6 @@ export const constructingRevenueCostAndProfitFunctions: TopicDef = {
     { topic: "constructing-linear-functions", weight: 0.3 },
     { topic: "multiplying-binomials", weight: 0.2 },
   ],
-  xp: 15,
   standards: ["CCSS.HSF.BF.A.1", "CCSS.HSA.CED.A.2"],
   intro: t(
     `So far the revenue and cost functions were given, and we computed with them. A real business starts from facts instead: what it pays every month, what each item costs to make, what it charges. Turning those facts into functions is what makes the questions answerable.
@@ -4279,7 +4262,6 @@ export const maximizingProfitAndBreakEvenPoints: TopicDef = {
     { topic: "the-axis-of-symmetry-of-a-parabola", weight: 0.4 },
     { topic: "roots-of-quadratic-functions", weight: 0.4 },
   ],
-  xp: 15,
   standards: ["CCSS.HSF.IF.B.4", "CCSS.HSA.SSE.B.3"],
   intro: t(
     `When a lower price is needed to sell more, revenue is a quadratic function of the number sold, and so is profit. Its graph is a downward parabola, and everything we know about parabolas now answers business questions. The vertex is the **most profitable** quantity, and its height is the **maximum profit**. The roots are the **break-even points**, where profit is $0$. By the average of the roots formula, the vertex lies halfway between them.

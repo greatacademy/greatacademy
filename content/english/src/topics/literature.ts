@@ -490,7 +490,6 @@ export const literatureTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["similes-and-metaphors"],
     encompasses: [{ topic: "similes-and-metaphors", weight: 0.2 }],
-    xp: 12,
     knowledgePoints: [
       point(
         "naming-the-device",
@@ -539,7 +538,6 @@ export const literatureTopics: readonly TopicDef[] = [
     ),
     prerequisites: [],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       point(
         "alliteration-onomatopoeia-rhyme",
@@ -584,7 +582,6 @@ export const literatureTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["characters"],
     encompasses: [{ topic: "characters", weight: 0.2 }],
-    xp: 12,
     knowledgePoints: [
       point(
         "stages-of-plot",
@@ -626,7 +623,6 @@ export const literatureTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["lesson-of-a-story"],
     encompasses: [{ topic: "lesson-of-a-story", weight: 0.3 }],
-    xp: 12,
     knowledgePoints: [
       point(
         "theme-topic-or-plot",
@@ -686,7 +682,6 @@ export const literatureTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["characters"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       point(
         "identifying-tone",

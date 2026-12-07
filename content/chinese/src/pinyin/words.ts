@@ -221,7 +221,6 @@ export const pinyinNeutralTone: TopicDef = {
   ),
   prerequisites: ["pinyin-hearing"],
   encompasses: [],
-  xp: 6,
   strand: "pinyin",
   knowledgePoints: [
     point(
@@ -259,7 +258,6 @@ export const pinyinTonePairs: TopicDef = {
   ),
   prerequisites: ["pinyin-neutral-tone", "pinyin-third-tones"],
   encompasses: [],
-  xp: 6,
   strand: "pinyin",
   knowledgePoints: [
     point(

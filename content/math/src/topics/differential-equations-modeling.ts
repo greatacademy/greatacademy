@@ -49,7 +49,6 @@ export const modelingMixtureProblemsWithFirstOrderSeparableOdes: TopicDef = {
       weight: 0.3,
     },
   ],
-  xp: 10,
   knowledgePoints: [
     {
       id: "mixture-problems-with-equal-inflow-and-outflow-rates",
@@ -173,7 +172,6 @@ export const modelingMixtureProblemsWithFirstOrderLinearOdes: TopicDef = {
   ),
   prerequisites: ["modeling-mixture-problems-with-first-order-separable-odes", "general-solutions-of-first-order-linear-odes"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "mixture-problems-with-inflow-concentration-or-variable-volume",
@@ -311,7 +309,6 @@ export const orthogonalTrajectories: TopicDef = {
   ),
   prerequisites: ["general-solutions-of-first-order-linear-odes"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "finding-orthogonal-trajectories-of-a-family-of-curves",
@@ -437,7 +434,6 @@ export const inhibitedGrowthModelsWithFirstOrderOdes: TopicDef = {
   ),
   prerequisites: ["further-modeling-with-first-order-odes"],
   encompasses: [{ topic: "further-modeling-with-first-order-odes", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "von-bertalanffy-and-monod-inhibited-growth",
@@ -550,7 +546,6 @@ export const inhibitedDecayModelsWithFirstOrderOdes: TopicDef = {
   ),
   prerequisites: ["inhibited-growth-models-with-first-order-odes"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "newtons-law-of-cooling",
@@ -694,7 +689,6 @@ export const fallingBodyProblemsWithLinearDrag: TopicDef = {
   ),
   prerequisites: ["determining-properties-of-objects-described-as-functions-of-displacement"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "terminal-velocity-with-linear-air-resistance",
@@ -817,7 +811,6 @@ export const fallingBodyProblemsWithQuadraticDrag: TopicDef = {
   ),
   prerequisites: ["falling-body-problems-with-linear-drag"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "terminal-velocity-with-quadratic-air-resistance",
@@ -933,7 +926,6 @@ export const newtonsLawOfUniversalGravitation: TopicDef = {
   ),
   prerequisites: ["falling-body-problems-with-linear-drag"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "inverse-square-gravitational-force-and-acceleration",
@@ -1049,7 +1041,6 @@ export const modelingEscapeVelocityWithFirstOrderOdes: TopicDef = {
   ),
   prerequisites: ["newtons-law-of-universal-gravitation"],
   encompasses: [{ topic: "newtons-law-of-universal-gravitation", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "deriving-escape-velocity-via-chain-rule",
@@ -1191,7 +1182,6 @@ export const modelingRlCircuitsWithFirstOrderOdes: TopicDef = {
   ),
   prerequisites: ["general-solutions-of-first-order-linear-odes"],
   encompasses: [{ topic: "general-solutions-of-first-order-linear-odes", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "rl-circuit-transient-and-steady-state-current",
@@ -1315,7 +1305,6 @@ export const modelingRcCircuitsWithFirstOrderOdes: TopicDef = {
   ),
   prerequisites: ["general-solutions-of-first-order-linear-odes"],
   encompasses: [{ topic: "general-solutions-of-first-order-linear-odes", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "rc-circuit-charging-and-discharging",

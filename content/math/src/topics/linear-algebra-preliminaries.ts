@@ -197,7 +197,6 @@ export const specialSets: TopicDef = {
   ),
   prerequisites: ["evaluating-expressions"],
   encompasses: [],
-  xp: 10,
   standards: ["CCSS.HSN.Q.A.1"],
   knowledgePoints: [
     {
@@ -454,7 +453,6 @@ export const statementsAndPredicates: TopicDef = {
   ),
   prerequisites: ["special-sets"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -844,7 +842,6 @@ export const equivalentSets: TopicDef = {
   ),
   prerequisites: ["special-sets"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1000,7 +997,6 @@ export const theConstructiveDefinitionOfASet: TopicDef = {
   ),
   prerequisites: ["special-sets"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1149,7 +1145,6 @@ export const theConditionalDefinitionOfASet: TopicDef = {
   ),
   prerequisites: ["the-constructive-definition-of-a-set"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1310,7 +1305,6 @@ export const describingSetsUsingSetBuilderNotation: TopicDef = {
   ),
   prerequisites: ["the-conditional-definition-of-a-set"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1471,7 +1465,6 @@ export const describingPlanarRegionsUsingSetBuilderNotation: TopicDef = {
   ),
   prerequisites: ["describing-sets-using-set-builder-notation"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1625,7 +1618,6 @@ export const cardinalityOfFiniteSets: TopicDef = {
   ),
   prerequisites: ["the-constructive-definition-of-a-set"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1806,7 +1798,6 @@ export const infiniteSets: TopicDef = {
   ),
   prerequisites: ["cardinality-of-finite-sets"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1982,7 +1973,6 @@ export const subsets: TopicDef = {
   ),
   prerequisites: ["special-sets"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2183,7 +2173,6 @@ export const theDifferenceOfSets: TopicDef = {
   ),
   prerequisites: ["subsets"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2366,7 +2355,6 @@ export const setComplements: TopicDef = {
   ),
   prerequisites: ["the-difference-of-sets"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2517,7 +2505,6 @@ export const theCartesianProduct: TopicDef = {
   ),
   prerequisites: ["subsets"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2655,7 +2642,6 @@ export const visualizingCartesianProducts: TopicDef = {
   ),
   prerequisites: ["the-cartesian-product"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2808,7 +2794,6 @@ export const indexedSets: TopicDef = {
   ),
   prerequisites: ["set-complements"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2949,7 +2934,6 @@ export const setsAndFunctions: TopicDef = {
   ),
   prerequisites: ["the-cartesian-product"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -3091,7 +3075,6 @@ export const theVectorEquationOfALine: TopicDef = {
   ),
   prerequisites: ["calculating-the-magnitude-of-cartesian-vectors-in-3d"],
   encompasses: [],
-  xp: 10,
   standards: ["CCSS.HSN.VM.C.6"],
   knowledgePoints: [
     {
@@ -3243,7 +3226,6 @@ export const theParametricEquationsOfALine: TopicDef = {
   ),
   prerequisites: ["the-vector-equation-of-a-line"],
   encompasses: [],
-  xp: 10,
   standards: ["CCSS.HSN.VM.C.6"],
   knowledgePoints: [
     {
@@ -3389,7 +3371,6 @@ export const theCartesianEquationOfALine: TopicDef = {
   ),
   prerequisites: ["the-parametric-equations-of-a-line"],
   encompasses: [],
-  xp: 10,
   standards: ["CCSS.HSN.VM.C.6"],
   knowledgePoints: [
     {
@@ -3573,7 +3554,6 @@ export const theVectorEquationOfAPlane: TopicDef = {
   ),
   prerequisites: ["the-cross-product-of-two-vectors"],
   encompasses: [],
-  xp: 10,
   standards: ["CCSS.HSN.VM.C.6"],
   knowledgePoints: [
     {
@@ -3732,7 +3712,6 @@ export const theCartesianEquationOfAPlane: TopicDef = {
   ),
   prerequisites: ["the-vector-equation-of-a-plane"],
   encompasses: [],
-  xp: 10,
   standards: ["CCSS.HSN.VM.C.6"],
   knowledgePoints: [
     {
@@ -3887,7 +3866,6 @@ export const theParametricEquationsOfAPlane: TopicDef = {
   ),
   prerequisites: ["the-vector-equation-of-a-plane"],
   encompasses: [],
-  xp: 10,
   standards: ["CCSS.HSN.VM.C.6"],
   knowledgePoints: [
     {
@@ -4036,7 +4014,6 @@ export const theIntersectionOfTwoPlanes: TopicDef = {
   ),
   prerequisites: ["the-cartesian-equation-of-a-plane"],
   encompasses: [],
-  xp: 10,
   standards: ["CCSS.HSN.VM.C.6"],
   knowledgePoints: [
     {
@@ -4201,7 +4178,6 @@ export const theShortestDistanceBetweenAPlaneAndAPoint: TopicDef = {
   ),
   prerequisites: ["the-cartesian-equation-of-a-plane"],
   encompasses: [],
-  xp: 10,
   standards: ["CCSS.HSN.VM.C.6"],
   knowledgePoints: [
     {
@@ -4371,7 +4347,6 @@ export const theIntersectionBetweenALineAndAPlane: TopicDef = {
   ),
   prerequisites: ["the-parametric-equations-of-a-line", "the-cartesian-equation-of-a-plane"],
   encompasses: [],
-  xp: 10,
   standards: ["CCSS.HSN.VM.C.6"],
   knowledgePoints: [
     {

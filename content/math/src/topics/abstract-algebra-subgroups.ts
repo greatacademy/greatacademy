@@ -49,7 +49,6 @@ export const subgroupsOfScalarGroups: TopicDef = {
   ),
   prerequisites: ["real-rational-and-complex-groups"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -231,7 +230,6 @@ export const subgroupsOfMatrixGroups: TopicDef = {
   ),
   prerequisites: ["matrix-groups", "subgroups-of-scalar-groups"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -463,7 +461,6 @@ export const subgroupsOfFunctionGroups: TopicDef = {
   ),
   prerequisites: ["function-groups", "subgroups-of-scalar-groups"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -620,7 +617,6 @@ export const propertiesOfSubgroups: TopicDef = {
   ),
   prerequisites: ["subgroups-of-scalar-groups"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -742,7 +738,6 @@ export const finiteCyclicGroups: TopicDef = {
   ),
   prerequisites: ["orders-of-group-elements"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -857,7 +852,6 @@ export const cyclicGroups: TopicDef = {
   ),
   prerequisites: ["finite-cyclic-groups", "properties-of-subgroups"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1014,7 +1008,6 @@ export const cyclicSubgroups: TopicDef = {
   ),
   prerequisites: ["cyclic-groups"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1152,7 +1145,6 @@ export const cyclicSubgroupsInTheComplexPlane: TopicDef = {
   ),
   prerequisites: ["cyclic-subgroups", "properties-of-roots-of-unity"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1320,7 +1312,6 @@ export const generatorsOfCyclicGroups: TopicDef = {
   ),
   prerequisites: ["cyclic-subgroups"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1460,7 +1451,6 @@ export const propertiesOfCyclicGroups: TopicDef = {
   ),
   prerequisites: ["generators-of-cyclic-groups"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1610,7 +1600,6 @@ export const generatingSets: TopicDef = {
   ),
   prerequisites: ["properties-of-cyclic-groups", "cayley-tables"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1752,7 +1741,6 @@ export const freeGroups: TopicDef = {
   ),
   prerequisites: ["generating-sets"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1890,7 +1878,6 @@ export const universalPropertyOfFreeGroups: TopicDef = {
   ),
   prerequisites: ["free-groups"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2067,7 +2054,6 @@ export const presentationsOfGroups: TopicDef = {
   ),
   prerequisites: ["universal-property-of-free-groups"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {

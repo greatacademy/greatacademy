@@ -294,7 +294,6 @@ export function sentenceTopic(spec: SentenceSpec): TopicDef {
       ...(spec.id ? (spec.previous ? [spec.previous] : []) : spec.n > 1 ? [levelSentencesId(spec.level, spec.n - 1)] : []),
     ],
     encompasses: [],
-    xp: 12,
     intro: sentencesIntro(short),
     strand: "writing",
     knowledgePoints: [

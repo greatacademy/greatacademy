@@ -225,7 +225,6 @@ export const determiningContinuityFromGraphs: TopicDef = {
   ),
   prerequisites: ["finding-the-existence-of-a-limit-using-one-sided-limits"],
   encompasses: [{ topic: "finding-the-existence-of-a-limit-using-one-sided-limits", weight: 0.4 }],
-  xp: 10,
   standards: [],
   intro: t(
     `A limit exists at $a$ when the two one-sided limits agree. For example, let $f(x) = x + 1$ for $x < 2$ and $f(x) = 5 - x$ for $x > 2$. From both sides the values head to $3$, so $\\lim_{x \\to 2} f(x) = 3$. Whether the graph is unbroken at $x = 2$ depends on one thing more: the point at $x = 2$ must sit at that height.
@@ -464,7 +463,6 @@ export const definingContinuityAtAPoint: TopicDef = {
     { topic: "determining-continuity-from-graphs", weight: 0.5 },
     { topic: "limits-of-piecewise-functions", weight: 0.3 },
   ],
-  xp: 12,
   standards: [],
   intro: t(
     `The limit of a piecewise function at a break point comes from its two one-sided limits. For example, let $f(x) = x^{2}$ for $x < 2$ and $f(x) = x + 2$ for $x \\ge 2$. From the left $x^{2}$ heads to $4$ and from the right $x + 2$ heads to $4$, so $\\lim_{x \\to 2} f(x) = 4$. The value $f(2) = 2 + 2 = 4$ is the same number.
@@ -801,7 +799,6 @@ export const leftAndRightContinuity: TopicDef = {
   summary: t("Decide whether a function is continuous from the left or from the right at a point.", "判断函数在一点处是否左连续或右连续。"),
   prerequisites: ["defining-continuity-at-a-point"],
   encompasses: [{ topic: "defining-continuity-at-a-point", weight: 0.5 }],
-  xp: 10,
   standards: [],
   intro: t(
     `Continuity at $a$ asks that $\\lim_{x \\to a} f(x) = f(a)$. For example, let $f(x) = x + 1$ for $x \\le 2$ and $f(x) = x^{2}$ for $x > 2$. Then $f(2) = 3$, the left side heads to $3$ and the right side heads to $4$, so the limit does not exist and $f$ is not continuous at $2$. Still, the left side does land on the point $(2, 3)$.
@@ -912,7 +909,6 @@ export const furtherContinuityOfPiecewiseFunctions: TopicDef = {
   ),
   prerequisites: ["left-and-right-continuity"],
   encompasses: [{ topic: "left-and-right-continuity", weight: 0.4 }],
-  xp: 12,
   standards: [],
   intro: t(
     `A piecewise function is continuous at its break point when it is continuous from both sides there. For example, let $f(x) = 2x + 1$ for $x < 3$ and $f(x) = x^{2} - 2$ for $x \\ge 3$. Then $f(3) = 9 - 2 = 7$, the right side starts at $7$, and the left side heads to $2(3) + 1 = 7$ as well, so $f$ is continuous at $3$.
@@ -1067,7 +1063,6 @@ export const pointDiscontinuities: TopicDef = {
     { topic: "defining-continuity-at-a-point", weight: 0.3 },
     { topic: "calculating-limits-of-rational-functions-by-factoring", weight: 0.3 },
   ],
-  xp: 10,
   standards: [],
   intro: t(
     `Factoring finds a limit that substitution cannot:
@@ -1201,7 +1196,6 @@ export const jumpDiscontinuities: TopicDef = {
     { topic: "defining-continuity-at-a-point", weight: 0.3 },
     { topic: "limits-of-absolute-value-functions", weight: 0.3 },
   ],
-  xp: 10,
   standards: [],
   intro: t(
     `$\\frac{|x|}{x}$ equals $-1$ for every $x < 0$ and $1$ for every $x > 0$, so its left-sided limit at $0$ is $-1$ and its right-sided limit is $1$. Its graph steps up by $2$ at $x = 0$, and no value at $0$ could join the two sides.
@@ -1350,7 +1344,6 @@ export const discontinuitiesDueToVerticalAsymptotes: TopicDef = {
     { topic: "jump-discontinuities", weight: 0.3 },
     { topic: "vertical-asymptotes-of-rational-functions", weight: 0.3 },
   ],
-  xp: 12,
   standards: [],
   intro: t(
     `$\\frac{1}{x - 2}$ has a vertical asymptote at $x = 2$: as $x \\to 2^{+}$ the values grow without bound, and as $x \\to 2^{-}$ they fall without bound. Neither one-sided limit is a number, so no value of $f(2)$ could join the two sides.
@@ -1596,7 +1589,6 @@ export const continuityOverAnInterval: TopicDef = {
     { topic: "discontinuities-due-to-vertical-asymptotes", weight: 0.4 },
     { topic: "left-and-right-continuity", weight: 0.2 },
   ],
-  xp: 12,
   standards: [],
   intro: t(
     `$\\sqrt{x}$ is continuous at every $a > 0$, but at $0$ it has only a right side. There $\\lim_{x \\to 0^{+}} \\sqrt{x} = 0 = \\sqrt{0}$, so it is continuous from the right, and that is all an endpoint of an interval can ask for.
@@ -1757,7 +1749,6 @@ export const continuityOfFunctions: TopicDef = {
   ),
   prerequisites: ["continuity-over-an-interval", "limits-of-logarithmic-functions", "limits-of-radical-functions"],
   encompasses: [{ topic: "continuity-over-an-interval", weight: 0.4 }],
-  xp: 12,
   standards: [],
   intro: t(
     `For a root, the limit at a point inside the domain is found by substituting: $\\lim_{x \\to 4} \\sqrt{x} = \\sqrt{4} = 2$. That is exactly continuity, because the limit equals the value. The same holds for logarithms, exponentials, sines and cosines wherever they are defined.
@@ -2066,7 +2057,6 @@ export const theIntermediateValueTheorem: TopicDef = {
   ),
   prerequisites: ["continuity-over-an-interval"],
   encompasses: [{ topic: "continuity-over-an-interval", weight: 0.3 }],
-  xp: 12,
   standards: [],
   intro: t(
     `$f(x) = x^{2}$ is continuous on $[1, 2]$, with $f(1) = 1$ and $f(2) = 4$. Its graph is unbroken, so on the way from height $1$ to height $4$ it must pass height $2$; it does so at $x = \\sqrt{2}$.
@@ -2282,7 +2272,6 @@ export const removingPointDiscontinuities: TopicDef = {
     { topic: "point-discontinuities", weight: 0.4 },
     { topic: "calculating-limits-of-radical-functions-using-conjugate-multiplication", weight: 0.2 },
   ],
-  xp: 12,
   standards: [],
   intro: t(
     `$\\frac{\\sqrt{x} - 2}{x - 4}$ is $\\frac{0}{0}$ at $x = 4$. Multiplying top and bottom by the conjugate $\\sqrt{x} + 2$ turns it into $\\frac{1}{\\sqrt{x} + 2}$ for $x \\ne 4$, so its limit at $4$ is $\\frac{1}{4}$. The graph has a hole at $\\left(4, \\frac{1}{4}\\right)$, waiting to be filled.
@@ -2436,7 +2425,6 @@ export const removingJumpDiscontinuities: TopicDef = {
     { topic: "jump-discontinuities", weight: 0.3 },
     { topic: "further-continuity-of-piecewise-functions", weight: 0.5 },
   ],
-  xp: 14,
   standards: [],
   intro: t(
     `A constant in one piece moves that whole piece up or down. For example, to make $f(x) = 2x + k$ for $x < 1$ and $f(x) = x^{2} + 4$ for $x \\ge 1$ continuous, the left piece must arrive at $f(1) = 5$: $2 + k = 5$, so $k = 3$.
@@ -2597,7 +2585,6 @@ export const removingDiscontinuitiesFromRationalFunctions: TopicDef = {
     { topic: "removing-point-discontinuities", weight: 0.4 },
     { topic: "discontinuities-due-to-vertical-asymptotes", weight: 0.4 },
   ],
-  xp: 12,
   standards: [],
   intro: t(
     `$\\frac{x - 1}{(x - 1)(x + 2)}$ has two zeros of the denominator. The factor $x - 1$ cancels, leaving $\\frac{1}{x + 2}$, so $x = 1$ is a hole; the factor $x + 2$ stays, so $x = -2$ is a vertical asymptote.

@@ -892,7 +892,6 @@ export function readingTopicOf(spec: ReadingSpec, known: readonly TopicDef[] = [
       known,
     ),
     encompasses: [],
-    xp: 15,
     strand: "reading",
     knowledgePoints: spec.points.map(([suffix, title, explanation, wording], k) =>
       point(`${spec.id}-${suffix}`, title, explanation, pieceGenerator(pieces, k, spec.kind, wording)),

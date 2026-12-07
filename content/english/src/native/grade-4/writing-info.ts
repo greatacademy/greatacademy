@@ -1003,7 +1003,6 @@ export const infoWritingTopics4: readonly TopicDef[] = [
     ),
     prerequisites: after("taking-notes-from-a-text", "complete-sentences-and-fragments"),
     encompasses: [{ topic: "complete-sentences-and-fragments", weight: 0.2 }],
-    xp: 14,
     strand: "writing",
     knowledgePoints: [
       point(
@@ -1039,7 +1038,6 @@ export const infoWritingTopics4: readonly TopicDef[] = [
     ),
     prerequisites: ["choosing-transitions"],
     encompasses: [{ topic: "choosing-transitions", weight: 0.3 }],
-    xp: 14,
     strand: "writing",
     knowledgePoints: [
       point(
@@ -1080,7 +1078,6 @@ export const infoWritingTopics4: readonly TopicDef[] = [
     ),
     prerequisites: after("grouping-related-facts"),
     encompasses: [{ topic: "main-idea", weight: 0.2 }],
-    xp: 14,
     strand: "writing",
     knowledgePoints: [
       point(
@@ -1113,7 +1110,6 @@ export const infoWritingTopics4: readonly TopicDef[] = [
     ),
     prerequisites: ["supporting-details"],
     encompasses: [{ topic: "supporting-details", weight: 0.2 }],
-    xp: 14,
     strand: "writing",
     knowledgePoints: [
       point(
@@ -1159,7 +1155,6 @@ export const infoWritingTopics4: readonly TopicDef[] = [
     ),
     prerequisites: ["ordering-sentences-in-a-paragraph"],
     encompasses: [{ topic: "ordering-sentences-in-a-paragraph", weight: 0.3 }],
-    xp: 14,
     strand: "writing",
     knowledgePoints: [
       point(
@@ -1195,7 +1190,6 @@ export const infoWritingTopics4: readonly TopicDef[] = [
     ),
     prerequisites: after("taking-notes-from-a-text"),
     encompasses: [],
-    xp: 14,
     strand: "writing",
     knowledgePoints: [
       point(
@@ -1231,7 +1225,6 @@ export const infoWritingTopics4: readonly TopicDef[] = [
     ),
     prerequisites: ["fact-and-opinion"],
     encompasses: [{ topic: "fact-and-opinion", weight: 0.2 }],
-    xp: 14,
     strand: "writing",
     knowledgePoints: [
       point(
@@ -1267,7 +1260,6 @@ export const infoWritingTopics4: readonly TopicDef[] = [
     ),
     prerequisites: after("choosing-a-story-opening", "identifying-topic-sentences"),
     encompasses: [{ topic: "identifying-topic-sentences", weight: 0.2 }],
-    xp: 14,
     strand: "writing",
     knowledgePoints: [
       point(
@@ -1308,7 +1300,6 @@ export const infoWritingTopics4: readonly TopicDef[] = [
     ),
     prerequisites: ["choosing-headings"],
     encompasses: [{ topic: "choosing-headings", weight: 0.2 }],
-    xp: 14,
     strand: "writing",
     knowledgePoints: [
       point(
@@ -1344,7 +1335,6 @@ export const infoWritingTopics4: readonly TopicDef[] = [
     ),
     prerequisites: ["capitalizing-names-and-titles"],
     encompasses: [{ topic: "capitalizing-names-and-titles", weight: 0.2 }],
-    xp: 14,
     strand: "writing",
     knowledgePoints: [
       point(

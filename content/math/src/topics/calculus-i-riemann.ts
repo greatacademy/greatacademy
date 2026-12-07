@@ -307,7 +307,6 @@ export const approximatingAreasWithTheLeftRiemannSum: TopicDef = {
   ),
   prerequisites: ["the-antiderivative"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -360,7 +359,6 @@ export const approximatingAreasWithTheRightRiemannSum: TopicDef = {
   ),
   prerequisites: ["approximating-areas-with-the-left-riemann-sum", "determining-intervals-on-which-a-function-is-increasing-or-decreasing"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -462,7 +460,6 @@ export const approximatingAreasWithTheMidpointRiemannSum: TopicDef = {
   ),
   prerequisites: ["approximating-areas-with-the-right-riemann-sum"],
   encompasses: [],
-  xp: 8,
   standards: [],
   knowledgePoints: [
     {
@@ -497,7 +494,6 @@ export const approximatingAreasWithTheTrapezoidalRule: TopicDef = {
   ),
   prerequisites: ["approximating-areas-with-the-right-riemann-sum"],
   encompasses: [{ topic: "approximating-areas-with-the-right-riemann-sum", weight: 0.3 }],
-  xp: 8,
   standards: [],
   knowledgePoints: [
     {
@@ -596,7 +592,6 @@ export const leftAndRightRiemannSumsInSigmaNotation: TopicDef = {
     { topic: "approximating-areas-with-the-right-riemann-sum", weight: 0.2 },
     { topic: "sigma-notation", weight: 0.3 },
   ],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -754,7 +749,6 @@ export const midpointAndTrapezoidalRulesInSigmaNotation: TopicDef = {
     "approximating-areas-with-the-trapezoidal-rule",
   ],
   encompasses: [{ topic: "left-and-right-riemann-sums-in-sigma-notation", weight: 0.4 }],
-  xp: 8,
   standards: [],
   knowledgePoints: [
     {
@@ -959,7 +953,6 @@ export const approximatingAreasUnderGraphsOfCompositeFunctions: TopicDef = {
   ),
   prerequisites: ["approximating-areas-with-the-midpoint-riemann-sum", "approximating-areas-with-the-trapezoidal-rule"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1176,7 +1169,6 @@ export const definingDefiniteIntegralsUsingLeftAndRightRiemannSums: TopicDef = {
   ),
   prerequisites: ["left-and-right-riemann-sums-in-sigma-notation", "limits-at-infinity-and-horizontal-asymptotes-of-rational-functions"],
   encompasses: [{ topic: "left-and-right-riemann-sums-in-sigma-notation", weight: 0.4 }],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {
@@ -1370,7 +1362,6 @@ export const theFundamentalTheoremOfCalculus: TopicDef = {
   ),
   prerequisites: ["defining-definite-integrals-using-left-and-right-riemann-sums", "the-sum-rule-for-indefinite-integrals"],
   encompasses: [{ topic: "the-sum-rule-for-indefinite-integrals", weight: 0.4 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1568,7 +1559,6 @@ export const applyingTheFundamentalTheoremToExponentialAndTrigonometricFunctions
     { topic: "integrating-exponential-functions", weight: 0.3 },
     { topic: "integrating-trigonometric-functions", weight: 0.3 },
   ],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1826,7 +1816,6 @@ export const theSumAndConstantMultipleRulesForDefiniteIntegrals: TopicDef = {
   ),
   prerequisites: ["the-fundamental-theorem-of-calculus"],
   encompasses: [],
-  xp: 8,
   standards: [],
   knowledgePoints: [
     {
@@ -1982,7 +1971,6 @@ export const propertiesOfDefiniteIntegralsInvolvingTheLimitsOfIntegration: Topic
   ),
   prerequisites: ["the-sum-and-constant-multiple-rules-for-definite-integrals"],
   encompasses: [{ topic: "the-sum-and-constant-multiple-rules-for-definite-integrals", weight: 0.4 }],
-  xp: 8,
   standards: [],
   knowledgePoints: [
     {

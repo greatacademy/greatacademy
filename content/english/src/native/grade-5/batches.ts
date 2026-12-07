@@ -102,7 +102,6 @@ export const batch = (
     prerequisites: [prerequisite],
     encompasses: [{ topic: prerequisite, weight: 0.1 }],
     words,
-    xp: 15,
   };
 };
 

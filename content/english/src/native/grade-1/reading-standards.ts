@@ -22,7 +22,6 @@ const centralMessage = topic("reading", {
     "利奥读了一个故事：小蚂蚁整个夏天都在存粮食，蟋蟀却一直在玩。冬天到了，蚂蚁有吃的，蟋蟀没有。利奥说：*所以，要在需要之前先做好准备！* 整个故事教给我们的这个道理，就是它的**中心思想**。",
   ],
   after: ["what-happens-first-next-and-last"],
-  xp: 10,
   points: [
     choose(
       "the-lesson-it-teaches",
@@ -85,7 +84,6 @@ const feelingsAndSenses = topic("reading", {
     "阿玛拉读到：*The soup smelled warm and spicy. Grandpa Wei smiled, happy to see her.* 这里有两个小词作用很大：**smelled** 说的是感官，**happy** 说的是感受。作者挑这样的词，让我们也能感受到故事。",
   ],
   after: ["who-and-where-in-a-story"],
-  xp: 10,
   points: [
     choose(
       "the-word-that-tells",
@@ -162,7 +160,6 @@ const whoTells = topic("reading", {
     "佐伊读了两个故事。一个开头是：*I found a frog in my boot!* 另一个开头是：*Sam found a frog in his boot.* 第一个故事里有 **I**，佐伊知道是故事里的人物在讲；第二个是故事外的人在讲 Sam 的事。",
   ],
   after: ["who-and-where-in-a-story"],
-  xp: 10,
   points: [
     label(
       "a-character-or-someone-outside",
@@ -259,7 +256,6 @@ const twoCharacters = topic("reading", {
     "米娅读了一只小鸭在雨里迷路的故事，又读了一只小狗在雪里迷路的故事。她说：*它们都迷路了！可一个是在雨里，一个是在雪里。* 米娅在比较：她找出了**相同**的地方和**不同**的地方。",
   ],
   after: ["who-and-where-in-a-story"],
-  xp: 10,
   points: [
     choose(
       "the-same-or-different",
@@ -316,7 +312,6 @@ const connected = topic("reading", {
     "利奥读到：*The sun came out. The snowman melted.* 他问：*雪人为什么化了？* 因为太阳晒暖了它！太阳和融化是**联系**在一起的：一个让另一个发生。知识短文里到处都是这样的联系。",
   ],
   after: ["finding-facts-in-a-text"],
-  xp: 10,
   points: [
     choose(
       "the-link",
@@ -373,7 +368,6 @@ const contents = topic("reading", {
     "佐伊想知道猫头鹰吃什么。她的猫头鹰书前面有**目录**：*What Owls Look Like, page 2 · What Owls Eat, page 6 · Where Owls Live, page 10.* 她直接翻到了第 6 页！目录和**小标题**告诉你该到哪里找。",
   ],
   after: ["finding-facts-in-a-text"],
-  xp: 10,
   points: [
     choose(
       "where-to-look",
@@ -450,7 +444,6 @@ const picturesOrWords = topic("reading", {
     "阿玛拉的书上写着：*Zebras live in groups.* 图片里是几匹黑白条纹的斑马在河边喝水。**文字**告诉她斑马成群生活，**图片**让她看到了它们的条纹。两者都在教，只是方式不同。",
   ],
   after: ["finding-facts-in-a-text"],
-  xp: 10,
   points: [
     label(
       "where-the-fact-comes-from",
@@ -501,7 +494,6 @@ const reasons = topic("reading", {
     "魏爷爷给米娅读了一页：*Cats make good pets. They are clean, and they like to cuddle.* 米娅问：*书上为什么说猫是好宠物？* 魏爷爷指着第二句：那就是作者给出的**理由**。",
   ],
   after: ["finding-facts-in-a-text"],
-  xp: 10,
   points: [
     choose(
       "the-reason-for-the-point",
@@ -564,7 +556,6 @@ const twoTexts = topic("reading", {
     "利奥读了两页讲鲨鱼的短文。一页说：*Sharks have many teeth. They swim fast.* 另一页说：*Sharks have many teeth. Some sharks are as small as your hand.* 两页都讲到了**牙齿**，但只有第二页说有些鲨鱼很**小**。",
   ],
   after: ["finding-facts-in-a-text"],
-  xp: 10,
   points: [
     choose(
       "what-both-say",

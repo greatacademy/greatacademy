@@ -38,7 +38,7 @@ function topic(
   standards: string[],
   knowledgePoints: KnowledgePointDef[],
 ): TopicDef {
-  return { id, title, summary, prerequisites, encompasses: [], xp: 10, standards: ccss(...standards), knowledgePoints };
+  return { id, title, summary, prerequisites, encompasses: [], standards: ccss(...standards), knowledgePoints };
 }
 
 /** frac is the exact quotient a / b, for the values that mistakes produce. */

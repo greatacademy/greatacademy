@@ -730,7 +730,6 @@ export const anglesInTheCoordinatePlane: TopicDef = {
   ),
   prerequisites: ["the-coordinate-plane", "angles-and-angle-measures"],
   encompasses: [],
-  xp: 12,
   standards: ["CCSS.HSF.TF.A.2"],
   intro: t(
     `You know how to measure an angle with a protractor and how to place points in the coordinate plane. Putting an angle on the plane, with its vertex at the origin and one side along the positive $x$-axis, lets an angle be any amount of turning, not only up to $180^\\circ$. This is how the trigonometric ratios will be defined for every angle.
@@ -830,7 +829,6 @@ export const negativeAnglesInTheCoordinatePlane: TopicDef = {
   ),
   prerequisites: ["angles-in-the-coordinate-plane"],
   encompasses: [{ topic: "angles-in-the-coordinate-plane", weight: 0.6 }],
-  xp: 12,
   standards: ["CCSS.HSF.TF.A.2"],
   intro: t(
     `You can place a positive angle in standard position by turning counterclockwise from the positive $x$-axis. Turning the other way, clockwise, gives a negative angle. Both directions are needed, for example to describe a wheel turning backward or to measure the shorter way round.
@@ -1000,7 +998,6 @@ export const coterminalAngles: TopicDef = {
   ),
   prerequisites: ["negative-angles-in-the-coordinate-plane", "introduction-to-radians"],
   encompasses: [{ topic: "negative-angles-in-the-coordinate-plane", weight: 0.3 }],
-  xp: 13,
   standards: ["CCSS.HSF.TF.A.2"],
   intro: t(
     `You can place positive and negative angles in standard position, and you know that radians measure a full turn as $2\\pi$. An angle can also turn more than once around. Angles that end on the same terminal side are coterminal, and replacing an angle by its coterminal angle in one turn makes any angle easy to place.
@@ -1170,7 +1167,6 @@ export const calculatingReferenceAngles: TopicDef = {
   ),
   prerequisites: ["coterminal-angles"],
   encompasses: [],
-  xp: 13,
   standards: ["CCSS.HSF.TF.A.2"],
   intro: t(
     `You can bring any angle into one turn and name the quadrant of its terminal side. The reference angle measures how far the terminal side is from the $x$-axis, as an acute angle. It is what lets the ratios of any angle be found from the ratios of an acute angle.
@@ -1269,7 +1265,6 @@ export const propertiesOfTheUnitCircleInTheFirstQuadrant: TopicDef = {
   ),
   prerequisites: ["angles-in-the-coordinate-plane", "special-trigonometric-ratios", "equations-of-circles-centered-at-the-origin"],
   encompasses: [{ topic: "special-trigonometric-ratios", weight: 0.2 }],
-  xp: 14,
   standards: ["CCSS.HSF.TF.A.2"],
   intro: t(
     `You know the trigonometric ratios of a right triangle, the special values for $30^\\circ$, $45^\\circ$ and $60^\\circ$, and the equation $x^2 + y^2 = r^2$ of a circle centered at the origin. On the circle of radius $1$, the hypotenuse is $1$, so the sine and cosine become plain coordinates. This is the first step to defining the ratios for every angle.
@@ -1426,7 +1421,6 @@ export const extendingTheTrigonometricRatiosUsingTheUnitCircle: TopicDef = {
   ),
   prerequisites: ["properties-of-the-unit-circle-in-the-first-quadrant", "calculating-reference-angles"],
   encompasses: [{ topic: "properties-of-the-unit-circle-in-the-first-quadrant", weight: 0.3 }],
-  xp: 15,
   standards: ["CCSS.HSF.TF.A.2"],
   intro: t(
     `You know that in the first quadrant the point on the unit circle is $(\\cos \\theta, \\sin \\theta)$, and you can find reference angles. Using the coordinates as the definition for every angle extends sine, cosine and tangent beyond $90^\\circ$, with signs that come from the quadrant. This is what lets trigonometry describe rotation all the way round.
@@ -1575,7 +1569,6 @@ export const extendingTheTrigonometricRatiosUsingAnglesInRadians: TopicDef = {
     { topic: "extending-the-trigonometric-ratios-using-the-unit-circle", weight: 0.6 },
     { topic: "trigonometric-ratios-with-radians", weight: 0.3 },
   ],
-  xp: 14,
   standards: ["CCSS.HSF.TF.A.2"],
   intro: t(
     `You can find the ratios of any angle in degrees from the unit circle, and you know the ratios of acute angles in radians. The same work goes through in radians, with $\\pi$ in place of $180^\\circ$. Radians are the measure used for graphs of the trigonometric functions and in calculus, so this is where the ratios will mostly be used.
@@ -1684,7 +1677,6 @@ export const extendingTheTrigonometricRatiosToNegativeAngles: TopicDef = {
     { topic: "extending-the-trigonometric-ratios-using-angles-in-radians", weight: 0.5 },
     { topic: "negative-angles-in-the-coordinate-plane", weight: 0.3 },
   ],
-  xp: 14,
   standards: ["CCSS.HSF.TF.A.2", "CCSS.HSF.TF.A.4"],
   intro: t(
     `You can find the ratios of angles from $0$ to $2\\pi$, in degrees or radians, from the quadrant and the reference angle. A negative angle has a terminal side too, so its ratios are defined the same way. They are needed whenever a rotation runs clockwise, and they lead to simple rules relating $\\theta$ and $-\\theta$.
@@ -1804,7 +1796,6 @@ export const extendingTheTrigonometricRatiosToLargeAngles: TopicDef = {
   ),
   prerequisites: ["extending-the-trigonometric-ratios-to-negative-angles"],
   encompasses: [{ topic: "coterminal-angles", weight: 0.3 }],
-  xp: 14,
   standards: ["CCSS.HSF.TF.A.2"],
   intro: t(
     `You can find coterminal angles and the ratios of any angle in one turn, positive or negative. An angle of more than one turn has the same terminal side as an angle in one turn, so it has the same ratios. This is why the trigonometric functions repeat, which is what makes them model anything periodic.
@@ -1882,7 +1873,6 @@ export const usingThePythagoreanIdentityInTheFirstQuadrant: TopicDef = {
   ),
   prerequisites: ["properties-of-the-unit-circle-in-the-first-quadrant"],
   encompasses: [{ topic: "properties-of-the-unit-circle-in-the-first-quadrant", weight: 0.4 }],
-  xp: 14,
   standards: ["CCSS.HSF.TF.C.8"],
   intro: t(
     `You know that the point $(\\cos \\theta, \\sin \\theta)$ lies on the unit circle $x^2 + y^2 = 1$. Writing that equation in terms of the ratios gives the Pythagorean identity, $\\sin^2 \\theta + \\cos^2 \\theta = 1$. It finds one ratio from another without finding the angle, which is often impossible to do exactly.
@@ -2074,7 +2064,6 @@ export const extendingThePythagoreanIdentityToAllQuadrants: TopicDef = {
     { topic: "using-the-pythagorean-identity-in-the-first-quadrant", weight: 0.6 },
     { topic: "extending-the-trigonometric-ratios-using-angles-in-radians", weight: 0.3 },
   ],
-  xp: 15,
   standards: ["CCSS.HSF.TF.C.8"],
   intro: t(
     `You can use $\\sin^2 \\theta + \\cos^2 \\theta = 1$ for acute angles, and you know the signs of the ratios in each quadrant, in degrees and radians. For other angles the identity gives two square roots, and the quadrant decides which one is right. This completes the toolkit for finding every ratio of an angle from just one.

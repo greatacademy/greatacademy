@@ -46,7 +46,6 @@ export const equivalentFractions: TopicDef = {
   ),
   prerequisites: ["greatest-common-factor"],
   encompasses: [{ topic: "greatest-common-factor", weight: 0.2 }],
-  xp: 10,
   standards: ["CCSS.4.NF.A.1"],
   intro: t(
     "Two friends have pizzas of the same size. Mia cuts hers into 4 slices and eats 2. Leo cuts his into 8 slices and eats 4. They ate the same amount: $\\frac{2}{4} = \\frac{4}{8}$.\n\nCheck: 2 of 4 slices and 4 of 8 slices are both half a pizza.\n\nIn this lesson we make equal fractions by multiplying, simplify fractions by dividing, and spot a fraction that is not equal.",
@@ -287,7 +286,6 @@ export const addingAndSubtractingFractions: TopicDef = {
     { topic: "equivalent-fractions", weight: 0.5 },
     { topic: "least-common-multiple", weight: 0.4 },
   ],
-  xp: 14,
   standards: ["CCSS.5.NF.A.1"],
   knowledgePoints: [
     point(
@@ -450,7 +448,6 @@ export const mixedNumbers: TopicDef = withIntro(
     ),
     prerequisites: ["adding-and-subtracting-fractions"],
     encompasses: [],
-    xp: 12,
     standards: ["CCSS.4.NF.B.3.C", "CCSS.5.NF.A.1"],
     knowledgePoints: [
       lesson(
@@ -681,7 +678,6 @@ export const multiplyingFractions: TopicDef = {
   summary: t("Multiply fractions and find a fraction of a whole number.", "分数相乘，求一个整数的几分之几。"),
   prerequisites: ["equivalent-fractions"],
   encompasses: [{ topic: "equivalent-fractions", weight: 0.4 }],
-  xp: 10,
   standards: ["CCSS.5.NF.B.4", "CCSS.5.NF.B.6"],
   knowledgePoints: [
     point(
@@ -780,7 +776,6 @@ export const dividingFractions: TopicDef = {
   summary: t("Find reciprocals and divide by a fraction by multiplying by its reciprocal.", "求倒数，除以一个分数等于乘它的倒数。"),
   prerequisites: ["multiplying-fractions"],
   encompasses: [{ topic: "multiplying-fractions", weight: 0.6 }],
-  xp: 12,
   standards: ["CCSS.6.NS.A.1"],
   knowledgePoints: [
     point(
@@ -1075,7 +1070,6 @@ export const operationsWithRationalNumbers: TopicDef = withIntro(
       { topic: "subtracting-integers", weight: 0.3 },
       { topic: "dividing-integers", weight: 0.3 },
     ],
-    xp: 14,
     standards: ["CCSS.7.NS.A.1", "CCSS.7.NS.A.2"],
     knowledgePoints: [
       {

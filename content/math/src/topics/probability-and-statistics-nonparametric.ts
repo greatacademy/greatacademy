@@ -26,7 +26,6 @@ export const probabilityAndStatisticsNonparametricTopics: TopicDef[] = [
     ),
     prerequisites: ["the-chi-square-distribution", "introduction-to-hypothesis-testing"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "evaluating-chi-square-goodness-of-fit-statistic",
@@ -176,7 +175,6 @@ export const probabilityAndStatisticsNonparametricTopics: TopicDef[] = [
     ),
     prerequisites: ["introduction-to-chi-square-goodness-of-fit", "the-binomial-distribution"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "binomial-expected-cell-count",
@@ -327,7 +325,6 @@ export const probabilityAndStatisticsNonparametricTopics: TopicDef[] = [
     ),
     prerequisites: ["introduction-to-chi-square-goodness-of-fit", "the-poisson-distribution"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "poisson-gof-df-calculation",
@@ -476,7 +473,6 @@ export const probabilityAndStatisticsNonparametricTopics: TopicDef[] = [
     ),
     prerequisites: ["introduction-to-chi-square-goodness-of-fit", "the-continuous-uniform-distribution"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "continuous-uniform-equal-bins-expected",
@@ -596,7 +592,6 @@ export const probabilityAndStatisticsNonparametricTopics: TopicDef[] = [
     ),
     prerequisites: ["introduction-to-chi-square-goodness-of-fit"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "normal-gof-df-calculation",
@@ -743,7 +738,6 @@ export const probabilityAndStatisticsNonparametricTopics: TopicDef[] = [
     ),
     prerequisites: ["introduction-to-chi-square-goodness-of-fit"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "contingency-table-expected-cell-calc",
@@ -897,7 +891,6 @@ export const probabilityAndStatisticsNonparametricTopics: TopicDef[] = [
     ),
     prerequisites: ["joint-distributions-for-continuous-random-variables"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "uniform-order-statistic-expectation",

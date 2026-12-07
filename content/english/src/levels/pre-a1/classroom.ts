@@ -467,7 +467,6 @@ const thisThatTheseThose: TopicDef = {
     { topic: "pre-a1-words-this-and-that", weight: 0.4 },
     { topic: "plural-nouns-with-s", weight: 0.3 },
   ],
-  xp: 15,
   strand: "grammar",
   knowledgePoints: [
     point(
@@ -550,7 +549,6 @@ const inOnAndUnder: TopicDef = {
   ),
   prerequisites: ["pre-a1-words-this-and-that", "pre-a1-words-classroom"],
   encompasses: [{ topic: "pre-a1-words-this-and-that", weight: 0.3 }],
-  xp: 15,
   strand: "grammar",
   knowledgePoints: [
     point(
@@ -667,7 +665,6 @@ const imperatives: TopicDef = {
   ),
   prerequisites: ["pre-a1-words-classroom-actions"],
   encompasses: [{ topic: "pre-a1-words-classroom-actions", weight: 0.4 }],
-  xp: 15,
   strand: "grammar",
   knowledgePoints: [
     point(
@@ -845,7 +842,6 @@ const wordsInOrder: TopicDef = {
   ),
   prerequisites: ["writing-capitals-and-periods"],
   encompasses: [{ topic: "writing-capitals-and-periods", weight: 0.3 }],
-  xp: 15,
   strand: "writing",
   knowledgePoints: [
     point(

@@ -48,7 +48,6 @@ export const doubleSummations: TopicDef = {
   ),
   prerequisites: ["left-and-right-riemann-sums-in-sigma-notation"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "evaluating-separable-double-summations",
@@ -194,7 +193,6 @@ export const partitionsOfIntervals: TopicDef = {
   ),
   prerequisites: ["double-summations"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "mesh-of-regular-interval-partitions",
@@ -329,7 +327,6 @@ export const calculatingDoubleSummationsOverPartitions: TopicDef = {
   ),
   prerequisites: ["partitions-of-intervals"],
   encompasses: [{ topic: "partitions-of-intervals", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "area-of-subrectangles-in-grid-partitions",
@@ -478,7 +475,6 @@ export const approximatingVolumesUsingLowerRiemannSums: TopicDef = {
   ),
   prerequisites: ["calculating-double-summations-over-partitions"],
   encompasses: [{ topic: "calculating-double-summations-over-partitions", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "computing-lower-riemann-sums-for-monotone-surfaces",
@@ -630,7 +626,6 @@ export const approximatingVolumesUsingUpperRiemannSums: TopicDef = {
   ),
   prerequisites: ["approximating-volumes-using-lower-riemann-sums"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "computing-upper-riemann-sums-for-monotone-surfaces",
@@ -795,7 +790,6 @@ export const lowerRiemannSumsOverGeneralRectangularPartitions: TopicDef = {
   ),
   prerequisites: ["approximating-volumes-using-lower-riemann-sums"],
   encompasses: [{ topic: "approximating-volumes-using-lower-riemann-sums", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "lower-sum-with-unequal-subinterval-widths",
@@ -955,7 +949,6 @@ export const upperRiemannSumsOverGeneralRectangularPartitions: TopicDef = {
   ),
   prerequisites: ["approximating-volumes-using-upper-riemann-sums"],
   encompasses: [{ topic: "approximating-volumes-using-upper-riemann-sums", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "upper-sum-with-unequal-subinterval-widths",
@@ -1131,7 +1124,6 @@ export const definingDoubleIntegralsUsingLowerAndUpperRiemannSums: TopicDef = {
     { topic: "lower-riemann-sums-over-general-rectangular-partitions", weight: 0.3 },
     { topic: "upper-riemann-sums-over-general-rectangular-partitions", weight: 0.3 },
   ],
-  xp: 10,
   knowledgePoints: [
     {
       id: "riemann-integrability-criterion-for-double-integrals",
@@ -1280,7 +1272,6 @@ export const doubleIntegralsOverRectangularDomains: TopicDef = {
   ),
   prerequisites: ["defining-double-integrals-using-lower-and-upper-riemann-sums"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "evaluating-iterated-integrals-over-rectangles",
@@ -1439,7 +1430,6 @@ export const doubleIntegralsOverNonRectangularDomains: TopicDef = {
   ),
   prerequisites: ["double-integrals-over-rectangular-domains"],
   encompasses: [{ topic: "double-integrals-over-rectangular-domains", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "integrating-over-triangular-domains",
@@ -1585,7 +1575,6 @@ export const propertiesOfDoubleIntegrals: TopicDef = {
   ),
   prerequisites: ["double-integrals-over-non-rectangular-domains"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "linearity-and-decomposition-of-double-integrals",
@@ -1730,7 +1719,6 @@ export const typeIAndIiRegionsInTwoDimensionalSpace: TopicDef = {
   ),
   prerequisites: ["properties-of-double-integrals"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "identifying-type-i-and-type-ii-regions",
@@ -1880,7 +1868,6 @@ export const doubleIntegralsOverTypeIRegions: TopicDef = {
   ),
   prerequisites: ["type-i-and-ii-regions-in-two-dimensional-space"],
   encompasses: [{ topic: "type-i-and-ii-regions-in-two-dimensional-space", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "evaluating-double-integrals-over-parabolic-regions",
@@ -2022,7 +2009,6 @@ export const doubleIntegralsOverTypeIiRegions: TopicDef = {
   ),
   prerequisites: ["type-i-and-ii-regions-in-two-dimensional-space"],
   encompasses: [{ topic: "type-i-and-ii-regions-in-two-dimensional-space", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "evaluating-double-integrals-with-horizontal-strips",
@@ -2163,7 +2149,6 @@ export const doubleIntegralsOverPartitionedRegions: TopicDef = {
   ),
   prerequisites: ["double-integrals-over-type-i-regions", "double-integrals-over-type-ii-regions"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "evaluating-double-integrals-by-domain-decomposition",
@@ -2322,7 +2307,6 @@ export const changingTheOrderOfIntegrationInDoubleIntegrals: TopicDef = {
   ),
   prerequisites: ["double-integrals-over-partitioned-regions"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "reversing-order-to-enable-integration",
@@ -2459,7 +2443,6 @@ export const repeatedIntegralsInThreeDimensions: TopicDef = {
   ),
   prerequisites: ["double-integrals-over-rectangular-domains"],
   encompasses: [{ topic: "double-integrals-over-rectangular-domains", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "evaluating-iterated-triple-integrals",
@@ -2600,7 +2583,6 @@ export const tripleIntegralsOverRectangularDomains: TopicDef = {
   ),
   prerequisites: ["repeated-integrals-in-three-dimensions"],
   encompasses: [{ topic: "repeated-integrals-in-three-dimensions", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "product-property-of-separable-triple-integrals",
@@ -2743,7 +2725,6 @@ export const typeIIiAndIiiRegionsInThreeDimensionalSpace: TopicDef = {
   ),
   prerequisites: ["triple-integrals-over-rectangular-domains"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "classifying-3d-regions-by-bounding-surfaces",
@@ -2900,7 +2881,6 @@ export const tripleIntegralsOverTypeIRegions: TopicDef = {
   ),
   prerequisites: ["type-i-ii-and-iii-regions-in-three-dimensional-space"],
   encompasses: [{ topic: "type-i-ii-and-iii-regions-in-three-dimensional-space", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "integrating-under-a-surface-over-a-rectangle",
@@ -3033,7 +3013,6 @@ export const tripleIntegralsOverTypeIiRegions: TopicDef = {
   ),
   prerequisites: ["type-i-ii-and-iii-regions-in-three-dimensional-space"],
   encompasses: [{ topic: "type-i-ii-and-iii-regions-in-three-dimensional-space", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "integrating-with-respect-to-y-first",
@@ -3170,7 +3149,6 @@ export const tripleIntegralsOverTypeIiiRegions: TopicDef = {
   ),
   prerequisites: ["type-i-ii-and-iii-regions-in-three-dimensional-space"],
   encompasses: [{ topic: "type-i-ii-and-iii-regions-in-three-dimensional-space", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "integrating-with-respect-to-x-first",
@@ -3304,7 +3282,6 @@ export const calculatingVolumesOfSolidsUsingTripleIntegrals: TopicDef = {
   ),
   prerequisites: ["triple-integrals-over-type-i-regions"],
   encompasses: [{ topic: "triple-integrals-over-type-i-regions", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "volume-of-a-standard-simplex",
@@ -3446,7 +3423,6 @@ export const changingTheOrderOfIntegrationInTripleIntegralsChangingProjection: T
       weight: 0.3,
     },
   ],
-  xp: 10,
   knowledgePoints: [
     {
       id: "reprojecting-triple-integrals-from-xy-to-xz-plane",
@@ -3600,7 +3576,6 @@ export const changingTheOrderOfIntegrationInTripleIntegralsChangingRegion: Topic
       weight: 0.3,
     },
   ],
-  xp: 10,
   knowledgePoints: [
     {
       id: "permuting-limits-of-integration-in-iterated-integrals",
@@ -3745,7 +3720,6 @@ export const doubleIntegralsInPlanePolarCoordinates: TopicDef = {
   ),
   prerequisites: ["changing-the-order-of-integration-in-double-integrals", "polar-coordinate-transformations"],
   encompasses: [{ topic: "polar-coordinate-transformations", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "integrating-radial-functions-over-disks",
@@ -3874,7 +3848,6 @@ export const doubleIntegralsBetweenPolarCurves: TopicDef = {
   ),
   prerequisites: ["double-integrals-in-plane-polar-coordinates"],
   encompasses: [{ topic: "double-integrals-in-plane-polar-coordinates", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "integrating-over-annular-polar-regions",
@@ -4065,7 +4038,6 @@ export const computingAreasUsingAChangeOfVariables: TopicDef = {
     { topic: "the-image-of-an-affine-transformation", weight: 0.3 },
     { topic: "the-jacobian", weight: 0.3 },
   ],
-  xp: 10,
   knowledgePoints: [
     {
       id: "area-of-elliptical-regions-via-affine-substitution",
@@ -4221,7 +4193,6 @@ export const computingDoubleIntegralsUsingAChangeOfVariables: TopicDef = {
   ),
   prerequisites: ["computing-areas-using-a-change-of-variables", "double-integrals-in-plane-polar-coordinates"],
   encompasses: [{ topic: "computing-areas-using-a-change-of-variables", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "integrating-over-parallelograms-via-linear-coordinates",
@@ -4366,7 +4337,6 @@ export const cylindricalPolarCoordinates: TopicDef = {
   ),
   prerequisites: ["the-jacobian-of-a-three-dimensional-transformation"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "converting-cartesian-points-to-cylindrical-coordinates",
@@ -4504,7 +4474,6 @@ export const surfacesInCylindricalPolarCoordinates: TopicDef = {
   ),
   prerequisites: ["cylindrical-polar-coordinates"],
   encompasses: [{ topic: "cylindrical-polar-coordinates", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "identifying-surfaces-given-in-cylindrical-coordinates",
@@ -4749,7 +4718,6 @@ export const sphericalPolarCoordinates: TopicDef = {
   ),
   prerequisites: ["the-jacobian-of-a-three-dimensional-transformation"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "converting-cartesian-points-to-spherical-coordinates",
@@ -4902,7 +4870,6 @@ export const surfacesInSphericalPolarCoordinates: TopicDef = {
   ),
   prerequisites: ["spherical-polar-coordinates"],
   encompasses: [{ topic: "spherical-polar-coordinates", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "identifying-surfaces-given-in-spherical-coordinates",
@@ -5150,7 +5117,6 @@ export const tripleIntegralsInCylindricalPolarCoordinates: TopicDef = {
       weight: 0.3,
     },
   ],
-  xp: 10,
   knowledgePoints: [
     {
       id: "volume-of-cylindrical-solid-via-triple-integral",
@@ -5295,7 +5261,6 @@ export const tripleIntegralsInSphericalPolarCoordinates: TopicDef = {
       weight: 0.3,
     },
   ],
-  xp: 10,
   knowledgePoints: [
     {
       id: "volume-of-spherical-ball-via-triple-integral",
@@ -5439,7 +5404,6 @@ export const computingTripleIntegralsUsingAChangeOfVariables: TopicDef = {
       weight: 0.3,
     },
   ],
-  xp: 10,
   knowledgePoints: [
     {
       id: "volume-of-ellipsoids-via-scaled-spherical-coordinates",

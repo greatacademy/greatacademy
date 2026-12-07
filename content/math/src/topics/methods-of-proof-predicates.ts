@@ -54,7 +54,6 @@ export const truthSetsOfPredicates: TopicDef = {
   ),
   prerequisites: ["statements-and-predicates", "describing-sets-using-set-builder-notation"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -279,7 +278,6 @@ export const theAndAndOrConnectivesWithPredicates: TopicDef = {
   ),
   prerequisites: ["truth-sets-of-predicates", "the-and-and-or-connectives"],
   encompasses: [{ topic: "truth-sets-of-predicates", weight: 0.4 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -349,7 +347,6 @@ export const theNotConnectiveWithPredicates: TopicDef = {
   ),
   prerequisites: ["the-and-and-or-connectives-with-predicates", "set-complements"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -471,7 +468,6 @@ export const simplifyingPredicateExpressionsUsingDeMorgansLaws: TopicDef = {
   ),
   prerequisites: ["the-not-connective-with-predicates", "de-morgans-laws-for-logic"],
   encompasses: [{ topic: "the-not-connective-with-predicates", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -602,7 +598,6 @@ export const conditionalStatementsWithPredicates: TopicDef = {
   ),
   prerequisites: ["the-not-connective-with-predicates", "conditional-statements"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -704,7 +699,6 @@ export const necessaryAndSufficientConditions: TopicDef = {
   ),
   prerequisites: ["biconditional-statements"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1015,7 +1009,6 @@ export const grammaticalConstructionsForConditionalStatements: TopicDef = {
   ),
   prerequisites: ["necessary-and-sufficient-conditions"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1180,7 +1173,6 @@ export const translatingBetweenLogicalAndSetOperations: TopicDef = {
   ),
   prerequisites: ["simplifying-predicate-expressions-using-de-morgans-laws", "conditional-statements-with-predicates"],
   encompasses: [{ topic: "simplifying-predicate-expressions-using-de-morgans-laws", weight: 0.2 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1529,7 +1521,6 @@ export const universalAndExistentialQuantifiers: TopicDef = {
   ),
   prerequisites: ["truth-sets-of-predicates"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1655,7 +1646,6 @@ export const negatingQuantifiedStatements: TopicDef = {
   ),
   prerequisites: ["universal-and-existential-quantifiers", "simplifying-predicate-expressions-using-de-morgans-laws"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1975,7 +1965,6 @@ export const nestedQuantifiers: TopicDef = {
   ),
   prerequisites: ["universal-and-existential-quantifiers"],
   encompasses: [{ topic: "universal-and-existential-quantifiers", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2074,7 +2063,6 @@ export const formalAndInformalLanguage: TopicDef = {
   ),
   prerequisites: ["nested-quantifiers"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2171,7 +2159,6 @@ export const negatingStatementsWithNestedQuantifiers: TopicDef = {
   ),
   prerequisites: ["formal-and-informal-language", "negating-quantified-statements"],
   encompasses: [{ topic: "negating-quantified-statements", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2331,7 +2318,6 @@ export const prenexNormalForm: TopicDef = {
   ),
   prerequisites: ["negating-statements-with-nested-quantifiers"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2611,7 +2597,6 @@ export const implicationEliminationAndDenyingTheConsequent: TopicDef = {
   ),
   prerequisites: ["converse-inverse-and-contrapositive", "tautologies-and-contradictions"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2733,7 +2718,6 @@ export const disjunctiveSyllogismAndTransitivityOfImplication: TopicDef = {
   ),
   prerequisites: ["implication-elimination-and-denying-the-consequent"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2955,7 +2939,6 @@ export const additionalRulesOfLogicalInference: TopicDef = {
   ),
   prerequisites: ["disjunctive-syllogism-and-transitivity-of-implication"],
   encompasses: [{ topic: "disjunctive-syllogism-and-transitivity-of-implication", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {

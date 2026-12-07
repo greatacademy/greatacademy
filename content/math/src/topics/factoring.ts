@@ -89,7 +89,6 @@ export const factoringPolynomialsUsingGcfs: TopicDef = {
   ),
   prerequisites: ["greatest-common-factor-of-monomials", "distributive-law-for-polynomials"],
   encompasses: [{ topic: "greatest-common-factor-of-monomials", weight: 0.6 }],
-  xp: 14,
   standards: ["CCSS.HSA.SSE.A.2"],
   intro: t(
     `The distributive law multiplies a factor into a sum: $5x^{2}(2x + 3) = 10x^{3} + 15x^{2}$. **Factoring** runs it backwards. Given $10x^{3} + 15x^{2}$, we look for the factor that every term shares, the greatest common factor of the terms, which we already know how to find: here $5x^{2}$. Dividing each term by it leaves $2x$ and $3$, so
@@ -413,7 +412,6 @@ export const factoringPerfectSquareTrinomials: TopicDef = {
   ),
   prerequisites: ["squaring-binomials", "factoring-polynomials-using-gcfs"],
   encompasses: [],
-  xp: 12,
   standards: ["CCSS.HSA.SSE.A.2"],
   intro: t(
     `Squaring a binomial gives a trinomial with a recognizable shape: $(x + 6)^{2} = x^{2} + 12x + 36$. Its first and last terms are squares, and its middle term is twice the product of their roots, $2 \\cdot x \\cdot 6 = 12x$. A trinomial of this shape is a **perfect square trinomial**, and factoring it is the square formula read backwards. In $x^{2} - 16x + 64$, the outer terms are the squares of $x$ and $8$, and the middle term is $-2 \\cdot x \\cdot 8$, so
@@ -590,7 +588,6 @@ export const factoringPerfectSquareTrinomialsWithLeadingCoefficients: TopicDef =
   ),
   prerequisites: ["factoring-perfect-square-trinomials"],
   encompasses: [{ topic: "factoring-perfect-square-trinomials", weight: 0.7 }],
-  xp: 12,
   standards: ["CCSS.HSA.SSE.A.2"],
   intro: t(
     `So far the perfect squares began with $x^{2}$. The same pattern works when the first term is a square with a coefficient, such as $25x^{2} = (5x)^{2}$: the roots are whole terms, coefficient included. In $25x^{2} - 30x + 9$ the outer terms are the squares of $5x$ and $3$, and twice their product is $2 \\cdot 5x \\cdot 3 = 30x$, the middle term without its sign, so
@@ -755,7 +752,6 @@ export const factoringDifferencesOfSquares: TopicDef = {
   summary: t("Factor $a^{2} - b^{2}$ as $(a + b)(a - b)$.", "把 $a^{2} - b^{2}$ 分解为 $(a + b)(a - b)$。"),
   prerequisites: ["difference-of-squares-formula", "factoring-polynomials-using-gcfs"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSA.SSE.A.2"],
   intro: t(
     `Multiplying a sum by a difference of the same two terms gives a difference of squares, because the middle products cancel: $(x + 8)(x - 8) = x^{2} - 64$. Factoring reads this backwards. Whenever a binomial is one square minus another,
@@ -1078,7 +1074,6 @@ export const factoringTrinomials: TopicDef = {
   ),
   prerequisites: ["multiplying-binomials", "factoring-polynomials-using-gcfs"],
   encompasses: [],
-  xp: 15,
   standards: ["CCSS.HSA.SSE.A.2"],
   intro: t(
     `Multiplying two binomials, $(x + 3)(x + 5) = x^{2} + 5x + 3x + 15 = x^{2} + 8x + 15$. The middle coefficient $8$ is the sum $3 + 5$, and the constant $15$ is the product $3 \\cdot 5$. Factoring a trinomial $x^{2} + bx + c$ runs this backwards: find two numbers whose product is $c$ and whose sum is $b$, and they are the constants of the factors. For $x^{2} + 8x + 15$, the pairs with product $15$ are $1, 15$ and $3, 5$, and only $3 + 5 = 8$, so
@@ -1216,7 +1211,6 @@ export const factoringTrinomialsUsingCommonFactors: TopicDef = {
     { topic: "factoring-trinomials", weight: 0.7 },
     { topic: "factoring-polynomials-using-gcfs", weight: 0.4 },
   ],
-  xp: 12,
   standards: ["CCSS.HSA.SSE.A.2"],
   intro: t(
     `The sum and product method needs a trinomial that starts with $x^{2}$. Many trinomials start with something else, such as $5x^{2} - 5x - 30$, yet every term shares a factor. Taking it out first, as in factoring with the greatest common factor, leaves a trinomial we can factor:
@@ -1387,7 +1381,6 @@ export const factoringTrinomialsWithLeadingCoefficients: TopicDef = {
     { topic: "factoring-trinomials", weight: 0.3 },
     { topic: "factoring-polynomials-using-gcfs", weight: 0.3 },
   ],
-  xp: 18,
   standards: ["CCSS.HSA.SSE.A.2"],
   intro: t(
     `When the leading coefficient is not $1$ and cannot be taken out, the sum and product method needs one more idea. Multiplying $(4x + 3)(x + 2)$ gives four products before they are collected:
@@ -1547,7 +1540,6 @@ export const furtherFactoringTrinomialsWithLeadingCoefficients: TopicDef = {
     { topic: "factoring-trinomials-with-leading-coefficients", weight: 0.7 },
     { topic: "factoring-trinomials-using-common-factors", weight: 0.4 },
   ],
-  xp: 15,
   standards: ["CCSS.HSA.SSE.A.2"],
   intro: t(
     `The $ac$ method factors $ax^{2} + bx + c$, and taking out a common factor makes a trinomial simpler. Real problems often need both. In $6x^{2} + 15x + 6$ every coefficient is a multiple of $3$; taking out $3$ first leaves $2x^{2} + 5x + 2$, with smaller numbers for the $ac$ method, and keeps the factor $3$ in front so the result is complete:

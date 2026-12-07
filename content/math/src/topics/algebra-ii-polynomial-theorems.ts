@@ -333,7 +333,6 @@ export const dividingPolynomialsUsingSyntheticDivision: TopicDef = {
   ),
   prerequisites: ["splitting-rational-expressions-into-terms", "multiplying-polynomials"],
   encompasses: [],
-  xp: 15,
   standards: ["CCSS.HSA.APR.D.6"],
   intro: t(
     `Multiplying a polynomial by $x - c$ is a matter of expanding. Dividing undoes it, and the coefficients alone carry everything needed. Look at a product you can check by expanding:
@@ -473,7 +472,6 @@ export const dividingPolynomialsByLinearBinomialsUsingLongDivision: TopicDef = {
   ),
   prerequisites: ["dividing-polynomials-using-synthetic-division"],
   encompasses: [],
-  xp: 16,
   standards: ["CCSS.HSA.APR.D.6"],
   intro: t(
     `Synthetic division only divides by $x - c$. To divide by $2x + 1$, or to see every term as it is subtracted, use **long division**. It works like long division of numbers: to divide $693$ by $3$, you find how many $3$s fit into the leading digit, multiply, subtract, and carry on with what is left.
@@ -587,7 +585,6 @@ export const dividingPolynomialsUsingLongDivision: TopicDef = {
   ),
   prerequisites: ["dividing-polynomials-by-linear-binomials-using-long-division"],
   encompasses: [{ topic: "dividing-polynomials-by-linear-binomials-using-long-division", weight: 0.6 }],
-  xp: 17,
   standards: ["CCSS.HSA.APR.D.6"],
   intro: t(
     `Long division by $x + b$ removes the leading term at each round until a constant is left. The same rounds work for any divisor: divide the leading terms, multiply, subtract. Only the stopping point changes, because the division ends when what is left has a lower degree than the divisor.
@@ -776,7 +773,6 @@ export const dividingPolynomialsByManipulatingRationalExpressions: TopicDef = {
   ),
   prerequisites: ["dividing-polynomials-by-linear-binomials-using-long-division"],
   encompasses: [{ topic: "splitting-rational-expressions-into-terms", weight: 0.5 }],
-  xp: 15,
   standards: ["CCSS.HSA.APR.D.6"],
   intro: t(
     `A fraction whose numerator is a sum splits into one fraction per term: $\\frac{a + b}{c} = \\frac{a}{c} + \\frac{b}{c}$. With numbers, this is how $\\frac{17}{5}$ becomes a mixed number: write $17 = 3 \\cdot 5 + 2$, so $\\frac{17}{5} = 3 + \\frac{2}{5}$.
@@ -924,7 +920,6 @@ export const determiningTheRootsOfPolynomials: TopicDef = {
   ),
   prerequisites: ["roots-of-a-function", "solving-quadratic-equations-using-a-difference-of-squares"],
   encompasses: [{ topic: "zero-product-rule", weight: 0.6 }],
-  xp: 12,
   standards: ["CCSS.HSA.APR.B.3"],
   intro: t(
     `A root of a function is an input where its value is $0$, a place where its graph meets the $x$-axis. For a polynomial in factored form, the roots can be read off without expanding, because of one fact about numbers: a product is $0$ exactly when one of its factors is $0$.
@@ -1150,7 +1145,6 @@ export const solvingPolynomialEquationsUsingTheGcf: TopicDef = {
     { topic: "solving-quadratic-equations-by-factoring", weight: 0.5 },
     { topic: "factoring-polynomials-using-gcfs", weight: 0.4 },
   ],
-  xp: 14,
   standards: ["CCSS.HSA.APR.B.3", "CCSS.HSA.SSE.A.2"],
   intro: t(
     `A quadratic equation with no constant term, such as $x^{2} = 5x$, is solved by moving everything to one side and taking out $x$: $x(x - 5) = 0$, so $x = 0$ or $x = 5$. Higher-degree equations whose terms share a factor are solved the same way: take out the greatest common factor, factor what is left, and set each factor equal to zero.
@@ -1379,7 +1373,6 @@ export const solvingCubicEquationsByGrouping: TopicDef = {
     { topic: "factoring-cubic-expressions-by-grouping", weight: 0.7 },
     { topic: "determining-the-roots-of-polynomials", weight: 0.5 },
   ],
-  xp: 14,
   standards: ["CCSS.HSA.APR.B.3", "CCSS.HSA.SSE.A.2"],
   intro: t(
     `A cubic with four terms and no common factor can still be factored when its terms pair up: each pair has a common factor, and what is left in the two pairs is the same binomial. That binomial then comes out of the whole expression, by the distributive law used backwards.
@@ -1563,7 +1556,6 @@ export const solvingBiquadraticEquations: TopicDef = {
     { topic: "factoring-biquadratic-expressions", weight: 0.7 },
     { topic: "determining-the-roots-of-polynomials", weight: 0.5 },
   ],
-  xp: 14,
   standards: ["CCSS.HSA.APR.B.3", "CCSS.HSA.SSE.A.2"],
   intro: t(
     `A **biquadratic** equation has only the powers $x^{4}$, $x^{2}$ and a constant. Since $x^{4} = (x^{2})^{2}$, it is a quadratic equation in disguise: write $u$ for $x^{2}$, and the factoring of quadratics applies.
@@ -1733,7 +1725,6 @@ export const theFactorTheorem: TopicDef = {
   ),
   prerequisites: ["dividing-polynomials-using-synthetic-division", "determining-the-roots-of-polynomials"],
   encompasses: [],
-  xp: 13,
   standards: ["CCSS.HSA.APR.B.2"],
   intro: t(
     `Dividing $p(x)$ by $x - c$ always gives a quotient $q(x)$ and a number $r$ left over, with $p(x) = (x - c)q(x) + r$. This is an identity, true for every $x$, so we may put in the one value that makes the divisor vanish, $x = c$:
@@ -2054,7 +2045,6 @@ export const determiningPolynomialCoefficientsUsingTheFactorTheorem: TopicDef = 
     { topic: "the-factor-theorem", weight: 0.6 },
     { topic: "elimination-with-two-transformations", weight: 0.2 },
   ],
-  xp: 14,
   standards: ["CCSS.HSA.APR.B.2"],
   intro: t(
     `The factor theorem says that $x - c$ is a factor of $p(x)$ exactly when $p(c) = 0$. So far we used it with a known polynomial, to test a factor. It also works backwards: when a factor is known but a coefficient is not, the condition $p(c) = 0$ becomes an equation for the missing coefficient.
@@ -2301,7 +2291,6 @@ export const factoringCubicPolynomialsUsingTheFactorTheorem: TopicDef = {
     { topic: "factoring-trinomials", weight: 0.5 },
     { topic: "factoring-trinomials-with-leading-coefficients", weight: 0.3 },
   ],
-  xp: 16,
   standards: ["CCSS.HSA.APR.B.2", "CCSS.HSA.APR.B.3"],
   intro: t(
     `We can factor quadratics, and the factor theorem tells us that a root $c$ of a polynomial gives a factor $x - c$. Together they factor a cubic: one root splits off a linear factor, the quotient is a quadratic, and the quadratic we already know how to factor. Factored, a cubic shows its roots, which is what we need to solve cubic equations and to sketch cubic graphs.
@@ -2491,7 +2480,6 @@ export const factoringQuarticPolynomialsUsingTheFactorTheorem: TopicDef = {
   ),
   prerequisites: ["factoring-cubic-polynomials-using-the-factor-theorem"],
   encompasses: [{ topic: "factoring-cubic-polynomials-using-the-factor-theorem", weight: 0.8 }],
-  xp: 17,
   standards: ["CCSS.HSA.APR.B.2", "CCSS.HSA.APR.B.3"],
   intro: t(
     `To factor a cubic we split off one linear factor with the factor theorem and factored the quadratic quotient. A quartic needs one more round: each linear factor we divide out lowers the degree by one, so two divisions bring a quartic down to a quadratic.
@@ -2719,7 +2707,6 @@ export const multiplicitiesOfTheRootsOfPolynomials: TopicDef = {
   ),
   prerequisites: ["determining-the-roots-of-polynomials"],
   encompasses: [],
-  xp: 11,
   standards: ["CCSS.HSA.APR.B.3"],
   intro: t(
     `We can read the roots of a factored polynomial: each factor that can be zero gives a root. Two polynomials can have exactly the same roots and still be different, though. Compare
@@ -2883,7 +2870,6 @@ export const findingMultiplicitiesOfTheRootsOfQuarticPolynomialsByFactoring: Top
     { topic: "multiplicities-of-the-roots-of-polynomials", weight: 0.7 },
     { topic: "factoring-quartic-polynomials-using-the-factor-theorem", weight: 0.3 },
   ],
-  xp: 15,
   standards: ["CCSS.HSA.APR.B.3"],
   intro: t(
     `Multiplicities are exponents in the factored form, so we can read them only once a polynomial is factored. An expanded polynomial hides them: nothing in $x^{3} - 4x^{2} + 4x$ shows that one of its roots is double. To find out, factor it with the methods we already have. Here the terms share the factor $x$, and what is left is a perfect square:
@@ -3159,7 +3145,6 @@ export const theRemainderTheorem: TopicDef = {
   ),
   prerequisites: ["the-factor-theorem"],
   encompasses: [{ topic: "evaluating-expressions", weight: 0.3 }],
-  xp: 12,
   standards: ["CCSS.HSA.APR.B.2"],
   intro: t(
     `The factor theorem came from the identity $p(x) = (x - c)q(x) + r$. Putting $x = c$ makes the first term zero, so $p(c) = r$. We used only the case $r = 0$. The same identity says more: whatever the remainder is, it equals $p(c)$. So a remainder can be found by evaluating, which is often quicker than dividing.
@@ -3322,7 +3307,6 @@ export const theRationalRootsTheorem: TopicDef = {
   ),
   prerequisites: ["factoring-cubic-polynomials-using-the-factor-theorem"],
   encompasses: [{ topic: "factoring-cubic-polynomials-using-the-factor-theorem", weight: 0.5 }],
-  xp: 16,
   standards: ["CCSS.HSA.APR.B.3"],
   intro: t(
     `To factor a cubic we tested divisors of the constant term for integer roots. That works when the leading coefficient is $1$, but a polynomial such as $3x^{2} + 5x - 2$ has a root that is a fraction:

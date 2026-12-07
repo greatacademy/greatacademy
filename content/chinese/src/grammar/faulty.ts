@@ -129,7 +129,6 @@ export function faultyTopic(spec: FaultySpec): TopicDef {
     intro: spec.notes.intro,
     prerequisites: [...spec.prerequisites],
     encompasses: [],
-    xp: n,
     strand: "grammar",
     knowledgePoints: [
       point(

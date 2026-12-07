@@ -85,7 +85,6 @@ export const theChainRuleForDifferentiation: TopicDef = {
     { topic: "the-power-rule-for-differentiation", weight: 0.3 },
     { topic: "function-composition", weight: 0.2 },
   ],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {
@@ -381,7 +380,6 @@ export const theChainRuleWithExponentialFunctions: TopicDef = {
     { topic: "the-chain-rule-for-differentiation", weight: 0.4 },
     { topic: "differentiating-exponential-functions", weight: 0.4 },
   ],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -539,7 +537,6 @@ export const theChainRuleWithLogarithmicFunctions: TopicDef = {
     { topic: "the-chain-rule-for-differentiation", weight: 0.4 },
     { topic: "differentiating-logarithmic-functions", weight: 0.4 },
   ],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -754,7 +751,6 @@ export const theChainRuleWithTrigonometricFunctions: TopicDef = {
     { topic: "the-chain-rule-for-differentiation", weight: 0.4 },
     { topic: "differentiating-trigonometric-functions", weight: 0.4 },
   ],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {
@@ -919,7 +915,6 @@ export const calculatingDerivativesFromDataUsingTheChainRule: TopicDef = {
     { topic: "the-chain-rule-for-differentiation", weight: 0.3 },
     { topic: "calculating-derivatives-from-data-and-tables", weight: 0.4 },
   ],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {
@@ -1155,7 +1150,6 @@ export const calculatingDerivativesFromGraphsUsingTheChainRule: TopicDef = {
     { topic: "calculating-derivatives-from-data-using-the-chain-rule", weight: 0.4 },
     { topic: "calculating-derivatives-from-graphs", weight: 0.4 },
   ],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {
@@ -1351,7 +1345,6 @@ export const selectingProceduresForCalculatingDerivatives: TopicDef = {
     { topic: "the-chain-rule-with-trigonometric-functions", weight: 0.2 },
     { topic: "the-product-rule-for-differentiation", weight: 0.2 },
   ],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {

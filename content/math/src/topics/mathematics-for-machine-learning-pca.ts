@@ -22,7 +22,6 @@ export const mathematicsForMachineLearningPcaTopics: TopicDef[] = [
     ),
     prerequisites: ["multiple-linear-regression-with-matrices"],
     encompasses: [],
-    xp: 12,
     intro: t(
       "Readings from $4$ sensors have a covariance matrix with eigenvalues $12, 5, 2, 1$. The total variance is $20$, and the first two principal components carry $12 + 5 = 17$ of it, a share of $\\frac{17}{20}$, so two new features keep most of the information in four.\n\nCheck: $12 + 5 + 2 + 1 = 20$, and $\\frac{17}{20} = \\frac{85}{100}$, which is $85\\%$.\n\nIn this lesson we compute the total variance, the share of it that leading components explain, and how many components to keep.",
       "$4$ 个传感器的读数的协方差矩阵有特征值 $12, 5, 2, 1$。总方差为 $20$，前两个主成分承载了其中的 $12 + 5 = 17$，占比 $\\frac{17}{20}$，所以两个新特征就保留了四个特征中的大部分信息。\n\n检验：$12 + 5 + 2 + 1 = 20$，且 $\\frac{17}{20} = \\frac{85}{100}$，即 $85\\%$。\n\n本课我们计算总方差、前几个主成分解释的方差占比，以及应保留几个主成分。",
@@ -240,7 +239,6 @@ export const mathematicsForMachineLearningPcaTopics: TopicDef[] = [
     ),
     prerequisites: ["introduction-to-principal-component-analysis"],
     encompasses: [],
-    xp: 12,
     intro: t(
       "The heights and weights of a class have the covariance matrix $S = \\begin{pmatrix} 5 & 2 \\\\ 2 & 2 \\end{pmatrix}$. Its eigenvalues are $6$ and $1$, so the first principal component carries variance $6$, along the eigenvector direction $(2, 1)$.\n\nCheck: $6 + 1 = 7$ is the trace $5 + 2$, and $6 \\times 1 = 6$ is the determinant $5 \\times 2 - 2^2$.\n\nIn this lesson we find the eigenvalues of a $2 \\times 2$ covariance matrix and the direction of its first principal component.",
       "一个班级身高与体重的协方差矩阵为 $S = \\begin{pmatrix} 5 & 2 \\\\ 2 & 2 \\end{pmatrix}$。它的特征值是 $6$ 和 $1$，所以第一主成分的方差为 $6$，方向是特征向量 $(2, 1)$。\n\n检验：$6 + 1 = 7$ 等于迹 $5 + 2$，$6 \\times 1 = 6$ 等于行列式 $5 \\times 2 - 2^2$。\n\n本课我们求 $2 \\times 2$ 协方差矩阵的特征值及其第一主成分的方向。",
@@ -413,7 +411,6 @@ export const mathematicsForMachineLearningPcaTopics: TopicDef[] = [
     ),
     prerequisites: ["computing-principal-components"],
     encompasses: [],
-    xp: 12,
     intro: t(
       "A centered data matrix of $n = 11$ readings has largest singular value $\\sigma_1 = 20$. Without forming the covariance matrix at all, the first principal component has variance $\\lambda_1 = \\frac{20^2}{11 - 1} = 40$.\n\nCheck: $40 \\times 10 = 400$, which is $20^2$.\n\nIn this lesson we turn the singular values of centered data into principal component variances and into shares of the total variance.",
       "一个由 $n = 11$ 个读数组成的中心化数据矩阵，最大奇异值为 $\\sigma_1 = 20$。完全不必构造协方差矩阵，第一主成分的方差就是 $\\lambda_1 = \\frac{20^2}{11 - 1} = 40$。\n\n检验：$40 \\times 10 = 400$，正是 $20^2$。\n\n本课我们把中心化数据的奇异值化为主成分的方差，以及总方差中的占比。",
@@ -555,7 +552,6 @@ export const mathematicsForMachineLearningPcaTopics: TopicDef[] = [
     ),
     prerequisites: ["the-connection-between-pca-and-svd"],
     encompasses: [],
-    xp: 12,
     intro: t(
       "A centered point with two features, $\\mathbf{x}_c = (5, 10)$, is compressed onto the first principal direction $\\mathbf{v}_1 = (\\frac{3}{5}, \\frac{4}{5})$. Its score is $z_1 = 3 + 8 = 11$, one number in place of two.\n\nCheck: $\\frac{3}{5} \\times 5 = 3$ and $\\frac{4}{5} \\times 10 = 8$.\n\nIn this lesson we compute principal component scores and the squared error of rebuilding a point from its first score alone.",
       "一个有两个特征的中心化数据点 $\\mathbf{x}_c = (5, 10)$ 被压缩到第一主方向 $\\mathbf{v}_1 = (\\frac{3}{5}, \\frac{4}{5})$ 上。它的得分是 $z_1 = 3 + 8 = 11$，用一个数代替了两个数。\n\n检验：$\\frac{3}{5} \\times 5 = 3$，$\\frac{4}{5} \\times 10 = 8$。\n\n本课我们计算主成分得分，以及只用第一得分重构数据点时的平方误差。",

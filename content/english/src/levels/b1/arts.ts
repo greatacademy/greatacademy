@@ -1142,7 +1142,6 @@ const phrasalVerbs: TopicDef = {
   ),
   prerequisites: ["b1-words-little-words-5", "present-perfect-or-past-simple"],
   encompasses: [{ topic: "b1-words-little-words-5", weight: 0.1 }],
-  xp: 25,
   strand: "grammar",
   knowledgePoints: [
     point(

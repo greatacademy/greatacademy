@@ -196,7 +196,6 @@ export const dotProductInNDimensionalEuclideanSpace: TopicDef = {
   ),
   prerequisites: ["vectors-in-n-dimensional-euclidean-space"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "compute-dot-product-rn",
@@ -338,7 +337,6 @@ export const normOfAVectorInNDimensionalEuclideanSpace: TopicDef = {
   ),
   prerequisites: ["dot-product-in-n-dimensional-euclidean-space"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "euclidean-norm-rn",
@@ -486,7 +484,6 @@ export const innerProductSpaces: TopicDef = {
   ),
   prerequisites: ["dot-product-in-n-dimensional-euclidean-space"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "inner-product-polynomial-integral",
@@ -668,7 +665,6 @@ export const innerProductInVectorSpacesOverTheComplexNumbers: TopicDef = {
   ),
   prerequisites: ["inner-product-spaces", "vectors-over-the-complex-numbers"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "complex-inner-product-evaluation",
@@ -820,7 +816,6 @@ export const normOfAVectorInInnerProductSpaces: TopicDef = {
   ),
   prerequisites: ["norm-of-a-vector-in-n-dimensional-euclidean-space", "inner-product-spaces"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "induced-norm-weighted-space",
@@ -955,7 +950,6 @@ export const orthogonalVectorsInEuclideanSpaces: TopicDef = {
   ),
   prerequisites: ["dot-product-in-n-dimensional-euclidean-space"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "solve-orthogonal-parameter-rn",
@@ -1102,7 +1096,6 @@ export const orthogonalVectorsInInnerProductSpaces: TopicDef = {
   ),
   prerequisites: ["orthogonal-vectors-in-euclidean-spaces", "inner-product-spaces"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "orthogonality-in-polynomial-space",
@@ -1235,7 +1228,6 @@ export const cauchySchwarzInequalityAndAngleBetweenTwoVectors: TopicDef = {
   ),
   prerequisites: ["norm-of-a-vector-in-inner-product-spaces"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "angle-cosine-cauchy-schwarz",
@@ -1440,7 +1432,6 @@ export const pythagoreanTheoremAndTriangleInequalityInInnerProductSpaces: TopicD
   ),
   prerequisites: ["cauchy-schwarz-inequality-and-angle-between-two-vectors", "orthogonal-vectors-in-inner-product-spaces"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "pythagorean-orthogonal-norm",
@@ -1583,7 +1574,6 @@ export const orthogonalComplements: TopicDef = {
   ),
   prerequisites: ["orthogonal-vectors-in-euclidean-spaces", "subspaces-of-n-dimensional-space"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "orthogonal-complement-dimension-basis",
@@ -1735,7 +1725,6 @@ export const orthogonalSetsInEuclideanSpaces: TopicDef = {
   ),
   prerequisites: ["orthogonal-vectors-in-euclidean-spaces", "linear-dependence-and-independence"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "verifying-orthogonal-set-rn",
@@ -1895,7 +1884,6 @@ export const orthogonalSetsInInnerProductSpaces: TopicDef = {
   ),
   prerequisites: ["orthogonal-sets-in-euclidean-spaces", "orthogonal-vectors-in-inner-product-spaces"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "normalizing-orthogonal-polynomial",
@@ -2051,7 +2039,6 @@ export const orthogonalMatrices: TopicDef = {
   ),
   prerequisites: ["orthogonal-sets-in-euclidean-spaces"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "orthogonal-matrix-inverse-properties",
@@ -2288,7 +2275,6 @@ export const orthogonalLinearTransformations: TopicDef = {
   ),
   prerequisites: ["orthogonal-matrices", "standard-matrix-of-a-linear-transformation-in-terms-of-the-standard-basis"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "orthogonal-transformation-preserves-geometry",
@@ -2441,7 +2427,6 @@ export const fourFundamentalSubspacesOfAMatrix: TopicDef = {
   ),
   prerequisites: ["orthogonal-complements", "the-column-space-of-a-matrix", "the-null-space-of-a-matrix"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "fundamental-subspaces-orthogonal-complements",
@@ -2614,7 +2599,6 @@ export const projectingVectorsOntoOneDimensionalSubspaces: TopicDef = {
   ),
   prerequisites: ["orthogonal-vectors-in-euclidean-spaces"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "vector-projection-onto-line-formula",
@@ -2786,7 +2770,6 @@ export const componentsOfAVectorWithRespectToAnOrthogonalOrOrthonormalBasis: Top
   ),
   prerequisites: ["projecting-vectors-onto-one-dimensional-subspaces", "orthogonal-sets-in-euclidean-spaces"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "coordinates-relative-to-orthogonal-basis",
@@ -2945,7 +2928,6 @@ export const projectingVectorsOntoSubspacesInEuclideanSpacesOrthogonalBases: Top
   ),
   prerequisites: ["components-of-a-vector-with-respect-to-an-orthogonal-or-orthonormal-basis"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "projecting-onto-subspace-orthogonal-basis",
@@ -3118,7 +3100,6 @@ export const projectingVectorsOntoSubspacesInEuclideanSpacesArbitraryBases: Topi
   ),
   prerequisites: ["projecting-vectors-onto-subspaces-in-euclidean-spaces-orthogonal-bases"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "least-squares-normal-equations-solution",
@@ -3314,7 +3295,6 @@ export const projectingVectorsOntoSubspacesInEuclideanSpacesArbitraryBasesApplic
   ),
   prerequisites: ["projecting-vectors-onto-subspaces-in-euclidean-spaces-arbitrary-bases"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "shortest-distance-to-subspace",
@@ -3492,7 +3472,6 @@ export const projectionMatricesLinearTransformationsAndTheirProperties: TopicDef
   ),
   prerequisites: ["projecting-vectors-onto-subspaces-in-euclidean-spaces-arbitrary-bases"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "properties-of-orthogonal-projector",
@@ -3638,7 +3617,6 @@ export const projectingVectorsOntoSubspacesInInnerProductSpaces: TopicDef = {
   ),
   prerequisites: ["projecting-vectors-onto-subspaces-in-euclidean-spaces-orthogonal-bases", "orthogonal-sets-in-inner-product-spaces"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "polynomial-best-approximation-inner-product",
@@ -3797,7 +3775,6 @@ export const gramSchmidtProcessForTwoVectors: TopicDef = {
   ),
   prerequisites: ["projecting-vectors-onto-one-dimensional-subspaces"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "gram-schmidt-step-two-vectors",
@@ -3968,7 +3945,6 @@ export const gramSchmidtProcessInTheGeneralCase: TopicDef = {
   ),
   prerequisites: ["gram-schmidt-process-for-two-vectors", "projecting-vectors-onto-subspaces-in-euclidean-spaces-orthogonal-bases"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "gram-schmidt-three-vectors-formula",
@@ -4164,7 +4140,6 @@ export const qrFactorization: TopicDef = {
   ),
   prerequisites: ["gram-schmidt-process-in-the-general-case", "orthogonal-matrices"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "qr-decomposition-r-matrix",

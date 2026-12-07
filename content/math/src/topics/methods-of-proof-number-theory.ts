@@ -72,7 +72,6 @@ export const parity: TopicDef = {
   ),
   prerequisites: ["even-and-odd-numbers"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -267,7 +266,6 @@ export const integerDivisibility: TopicDef = {
   ),
   prerequisites: ["proving-divisibility"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -505,7 +503,6 @@ export const theDivisionAlgorithm: TopicDef = {
   ),
   prerequisites: ["integer-divisibility"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -657,7 +654,6 @@ export const theEuclideanAlgorithm: TopicDef = {
   ),
   prerequisites: ["the-division-algorithm", "greatest-common-factor"],
   encompasses: [{ topic: "greatest-common-factor", weight: 0.2 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -770,7 +766,6 @@ export const theExtendedEuclideanAlgorithm: TopicDef = {
   ),
   prerequisites: ["the-euclidean-algorithm"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -905,7 +900,6 @@ export const linearDiophantineEquations: TopicDef = {
   ),
   prerequisites: ["the-extended-euclidean-algorithm"],
   encompasses: [{ topic: "the-extended-euclidean-algorithm", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1258,7 +1252,6 @@ export const propertiesOfIntegerDivisibility: TopicDef = {
   ),
   prerequisites: ["integer-divisibility", "least-common-multiple"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1362,7 +1355,6 @@ export const propertiesOfPrimeDivisibility: TopicDef = {
   ),
   prerequisites: ["properties-of-integer-divisibility", "linear-diophantine-equations"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1549,7 +1541,6 @@ export const mathematicalInduction: TopicDef = {
   ),
   prerequisites: ["direct-proof", "sigma-notation"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1708,7 +1699,6 @@ export const provingInequalitiesUsingInduction: TopicDef = {
   ),
   prerequisites: ["mathematical-induction"],
   encompasses: [{ topic: "mathematical-induction", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1885,7 +1875,6 @@ export const provingDivisibilityUsingInduction: TopicDef = {
   ),
   prerequisites: ["mathematical-induction", "properties-of-integer-divisibility"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2036,7 +2025,6 @@ export const provingMatrixIdentitiesUsingInduction: TopicDef = {
   ),
   prerequisites: ["mathematical-induction", "powers-of-matrices"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2228,7 +2216,6 @@ export const strongInductionAndRecurrenceRelations: TopicDef = {
   ),
   prerequisites: ["mathematical-induction", "recursive-sequences"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {

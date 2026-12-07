@@ -199,7 +199,6 @@ const rhymes: TopicDef = {
   ),
   prerequisites: [],
   encompasses: [],
-  xp: 8,
   strand: "listening",
   knowledgePoints: [
     point(
@@ -264,7 +263,6 @@ const syllables: TopicDef = {
   ),
   prerequisites: [],
   encompasses: [],
-  xp: 8,
   strand: "listening",
   knowledgePoints: [
     point(
@@ -384,7 +382,6 @@ const onsetAndRime: TopicDef = {
   ),
   prerequisites: ["hearing-rhymes"],
   encompasses: [],
-  xp: 8,
   strand: "listening",
   knowledgePoints: [
     point(
@@ -538,7 +535,6 @@ const isolating: TopicDef = {
   ),
   prerequisites: ["onset-and-rime"],
   encompasses: [],
-  xp: 10,
   strand: "listening",
   knowledgePoints: [
     point(
@@ -627,7 +623,6 @@ const changing: TopicDef = {
   ),
   prerequisites: ["isolating-sounds-in-words"],
   encompasses: [],
-  xp: 10,
   strand: "listening",
   knowledgePoints: [
     point(

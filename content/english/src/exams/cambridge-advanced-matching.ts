@@ -337,7 +337,6 @@ export const caeMultipleMatching: TopicDef = examTopic({
   strand: "reading",
   prerequisites: ["fce-multiple-matching"],
   encompasses: [{ topic: "fce-multiple-matching", weight: 0.3 }],
-  xp: 10,
   points: [
     point(
       "cae-matching-details",

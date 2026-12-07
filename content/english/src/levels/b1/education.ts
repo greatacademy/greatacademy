@@ -938,7 +938,6 @@ const presentPerfectOrPastSimple: TopicDef = {
     { topic: "present-perfect-with-just-already-and-yet", weight: 0.3 },
     { topic: "past-simple-questions-and-negatives", weight: 0.2 },
   ],
-  xp: 20,
   strand: "grammar",
   knowledgePoints: [
     point(

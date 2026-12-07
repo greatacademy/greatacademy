@@ -453,7 +453,6 @@ const heSheAndIt: TopicDef = {
   ),
   prerequisites: ["pre-a1-words-family", "the-verb-be"],
   encompasses: [{ topic: "the-verb-be", weight: 0.2 }],
-  xp: 15,
   strand: "grammar",
   knowledgePoints: [
     point(
@@ -612,7 +611,6 @@ const myYourHisHer: TopicDef = {
     { topic: "pre-a1-words-my-and-your", weight: 0.4 },
     { topic: "he-she-and-it", weight: 0.3 },
   ],
-  xp: 15,
   strand: "grammar",
   knowledgePoints: [
     point(
@@ -730,7 +728,6 @@ const haveAndHas: TopicDef = {
   ),
   prerequisites: ["pre-a1-words-people", "he-she-and-it"],
   encompasses: [{ topic: "pre-a1-words-people", weight: 0.3 }],
-  xp: 15,
   strand: "grammar",
   knowledgePoints: [
     point(

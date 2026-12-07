@@ -508,7 +508,6 @@ export const solvingElementaryQuadraticInequalities: TopicDef = {
     { topic: "solving-equations-with-square-roots", weight: 0.4 },
     { topic: "compound-or-inequalities", weight: 0.3 },
   ],
-  xp: 14,
   standards: ["CCSS.HSA.REI.B.4"],
   intro: t(
     `You can solve $x^{2} = 16$ by taking square roots, which gives $x = 4$ or $x = -4$, and you can write an *or* inequality such as "$x < -4$ or $x > 4$" as a union of intervals. A quadratic inequality asks where a square is above or below a number, as when an area or a distance must stay within a limit. The square roots of the number mark the boundary, and the two signs give two sides of it.
@@ -789,7 +788,6 @@ export const solvingQuadraticInequalitiesFromGraphs: TopicDef = {
   ),
   prerequisites: ["solving-elementary-quadratic-inequalities", "roots-of-quadratic-functions"],
   encompasses: [],
-  xp: 12,
   standards: ["CCSS.HSA.REI.D.11"],
   intro: t(
     `You can find the roots of a quadratic function, which are the $x$-intercepts of its graph, and you can solve $x^{2} < 9$ by taking square roots. A graph shows at a glance where a function is positive, negative or above some level, as when the height of a thrown ball must stay above a fence. Reading an inequality from a graph turns a question about numbers into a question about which part of the curve lies above or below a line.
@@ -923,7 +921,6 @@ export const solvingQuadraticInequalitiesUsingTheGraphicalMethod: TopicDef = {
     { topic: "solving-quadratic-inequalities-from-graphs", weight: 0.5 },
     { topic: "solving-quadratic-equations-by-factoring", weight: 0.3 },
   ],
-  xp: 15,
   standards: ["CCSS.HSA.REI.B.4"],
   intro: t(
     `You can read the solution of a quadratic inequality from a drawn parabola, and you can factor quadratics to find their roots. Usually no graph is given, and drawing one carefully is slow. The roots and the sign of the coefficient of $x^{2}$ are all you need: they tell you where the parabola crosses the $x$-axis and which way it opens, which is enough to picture where it is above or below the axis.
@@ -1141,7 +1138,6 @@ export const solvingQuadraticInequalitiesUsingTheSignTableMethod: TopicDef = {
   ),
   prerequisites: ["solving-quadratic-inequalities-using-the-graphical-method"],
   encompasses: [{ topic: "solving-quadratic-inequalities-using-the-graphical-method", weight: 0.5 }],
-  xp: 15,
   standards: ["CCSS.HSA.REI.B.4"],
   intro: t(
     `You can solve a factored quadratic inequality by picturing its parabola. That picture is harder to hold in mind once a factor points the other way, such as $3 - x$, or once there are more factors. A sign table puts the same reasoning on paper: each linear factor changes sign only at its root, so one test number in each interval gives the sign of every factor there, and the rule of signs gives the sign of the product.
@@ -1438,7 +1434,6 @@ export const determiningUnknownParametersInQuadraticEquationsWithRealSolutions: 
     { topic: "the-discriminant-of-a-quadratic-equation", weight: 0.5 },
     { topic: "solving-multi-step-inequalities", weight: 0.3 },
   ],
-  xp: 14,
   standards: ["CCSS.HSA.REI.B.4.B"],
   intro: t(
     `You know that the discriminant $b^{2} - 4ac$ tells how many real solutions $ax^{2} + bx + c = 0$ has, and you can solve inequalities in one unknown. When a coefficient is an unknown number $k$, as when a design has a dimension still to be chosen, the question turns around: for which $k$ does the equation have solutions? The discriminant becomes an expression in $k$, and the number of solutions becomes an inequality for it.
@@ -1489,7 +1484,6 @@ export const determiningUnknownParametersInQuadraticEquationsWithNoRealSolutions
   ),
   prerequisites: ["determining-unknown-parameters-in-quadratic-equations-with-real-solutions"],
   encompasses: [{ topic: "determining-unknown-parameters-in-quadratic-equations-with-real-solutions", weight: 0.5 }],
-  xp: 14,
   standards: ["CCSS.HSA.REI.B.4.B"],
   intro: t(
     `You can find the values of $k$ for which a quadratic equation has real solutions, from $b^{2} - 4ac \\ge 0$. The opposite question matters just as much: when does the equation have no real solutions, or, said with the graph, when does a parabola never reach the $x$-axis? That is what keeps a quantity such as a cost or a height above zero for every input. It happens exactly when the discriminant is negative.
@@ -1593,7 +1587,6 @@ export const determiningUnknownParametersInQuadraticEquationsAdvancedCases: Topi
     { topic: "determining-unknown-parameters-in-quadratic-equations-with-no-real-solutions", weight: 0.5 },
     { topic: "solving-quadratic-inequalities-using-the-graphical-method", weight: 0.4 },
   ],
-  xp: 18,
   standards: ["CCSS.HSA.REI.B.4.B"],
   intro: t(
     `You can find the values of $k$ that give a quadratic equation real solutions, or none, when $k$ sits in one coefficient, and you can solve quadratic inequalities by factoring. Real problems are often less tidy: $k$ may appear in several coefficients, which makes the discriminant a quadratic in $k$, or it may multiply $x^{2}$, so that one value of $k$ makes the equation stop being quadratic. Both cases come up whenever a model has a parameter that is not yet fixed.
@@ -1801,7 +1794,6 @@ export const inequalitiesInvolvingPowersOfBinomials: TopicDef = {
   ),
   prerequisites: ["solving-elementary-quadratic-inequalities", "solving-even-power-equations"],
   encompasses: [{ topic: "solving-elementary-quadratic-inequalities", weight: 0.4 }],
-  xp: 15,
   standards: ["CCSS.HSA.REI.B.4"],
   intro: t(
     `You can solve $(x - 2)^{2} \\le 16$ by taking square roots, and you can solve equations such as $x^{4} = 81$, remembering both $3$ and $-3$. Higher powers of a binomial work the same way once you know one fact about them: an even power is never negative and has two roots, while an odd power keeps the sign of what it raises and has one root. Powers like these appear in growth and volume formulas, and later inside longer products.
@@ -1989,7 +1981,6 @@ export const solvingPolynomialInequalitiesUsingAGraphicalMethod: TopicDef = {
     "inequalities-involving-powers-of-binomials",
   ],
   encompasses: [{ topic: "solving-quadratic-inequalities-using-the-graphical-method", weight: 0.3 }],
-  xp: 16,
   standards: ["CCSS.HSA.REI.B.4"],
   intro: t(
     `You can solve a quadratic inequality from the roots and the direction of its parabola, you can sketch a polynomial from its roots and end behavior, and you know that an even power of a binomial never changes sign. Put together, these solve inequalities of any degree: the roots split the $x$-axis into intervals, the end behavior fixes the sign on the far right, and each root either flips the sign or, at an even multiplicity, keeps it.
@@ -2108,7 +2099,6 @@ export const solvingPolynomialInequalitiesUsingSpecialFactoringTechniquesAndTheG
     "factoring-higher-order-polynomials-as-a-difference-of-squares",
   ],
   encompasses: [{ topic: "solving-polynomial-inequalities-using-a-graphical-method", weight: 0.5 }],
-  xp: 16,
   standards: ["CCSS.HSA.REI.B.4"],
   intro: t(
     `You can solve a polynomial inequality once the polynomial is a product of linear factors: the roots split the $x$-axis, and the end behavior and the multiplicities give the sign on each piece. You can also factor a difference of squares, even one of higher powers. This topic is about the step in between, turning an expanded polynomial into factors: by taking out a common monomial, by grouping terms in pairs, or by treating a quartic as a quadratic in $x^{2}$.
@@ -2274,7 +2264,6 @@ export const solvingPolynomialInequalitiesUsingTheSignTableMethod: TopicDef = {
   ),
   prerequisites: ["solving-quadratic-inequalities-using-the-sign-table-method", "solving-polynomial-inequalities-using-a-graphical-method"],
   encompasses: [{ topic: "solving-quadratic-inequalities-using-the-sign-table-method", weight: 0.5 }],
-  xp: 16,
   standards: ["CCSS.HSA.REI.B.4"],
   intro: t(
     `You can solve a quadratic inequality with a sign table, a row for each of its two factors, and you can read a polynomial inequality from a sketch of the graph. A sign table works just as well for three factors or more, and it needs no sketch: each row records where one factor is negative, and the bottom row multiplies the signs in each column.
@@ -2381,7 +2370,6 @@ export const solvingRadicalInequalities: TopicDef = {
   ),
   prerequisites: ["solving-radical-equations", "solving-elementary-quadratic-inequalities"],
   encompasses: [],
-  xp: 16,
   standards: ["CCSS.HSA.REI.A.2"],
   intro: t(
     `You can solve a radical equation by squaring both sides and then checking for extraneous roots, and you can solve simple quadratic inequalities. A radical inequality needs the same care plus one more thing: the square root exists only where the radicand is at least $0$, and squaring keeps the direction of an inequality only when both sides are at least $0$. So every answer is the solution of the squared inequality, cut down to the values where squaring was allowed.
@@ -2531,7 +2519,6 @@ export const solvingInequalitiesInvolvingExponentialFunctions: TopicDef = {
   ),
   prerequisites: ["solving-exponential-equations", "solving-elementary-quadratic-inequalities"],
   encompasses: [{ topic: "solving-exponential-equations", weight: 0.3 }],
-  xp: 15,
   standards: ["CCSS.HSA.CED.A.1"],
   intro: t(
     `You can solve an exponential equation by writing both sides as powers of the same base and setting the exponents equal. An inequality works the same way, with one question added: does the exponential grow or shrink as the exponent grows? With a base above $1$ it grows, so the inequality between the exponents points the same way. With a base between $0$ and $1$ it shrinks, so the inequality reverses.
@@ -2720,7 +2707,6 @@ export const solvingInequalitiesInvolvingLogarithmicFunctions: TopicDef = {
   ),
   prerequisites: ["solving-logarithmic-equations", "solving-inequalities-involving-exponential-functions"],
   encompasses: [{ topic: "solving-logarithmic-equations", weight: 0.3 }],
-  xp: 16,
   standards: ["CCSS.HSA.CED.A.1"],
   intro: t(
     `You can solve a logarithmic equation by rewriting it in exponential form and checking that every argument stays positive, and you know that an exponential inequality reverses when the base is between $0$ and $1$. A logarithmic inequality combines the two. A logarithm with a base above $1$ is increasing, so it keeps the direction; with a base between $0$ and $1$ it is decreasing, so it reverses it. Either way the argument must stay positive, and that condition often gives one end of the answer.
@@ -2858,7 +2844,6 @@ export const solvingInequalitiesInvolvingExponentialFunctionsAndPolynomials: Top
   ),
   prerequisites: ["solving-inequalities-involving-exponential-functions", "solving-polynomial-inequalities-using-the-sign-table-method"],
   encompasses: [],
-  xp: 16,
   standards: ["CCSS.HSA.CED.A.1"],
   intro: t(
     `You can solve an exponential inequality such as $3^{x} < 9$, and you can solve a product inequality with a sign table. When a product mixes the two kinds of factor, each needs only its sign. A power such as $3^{x}$ is positive for every $x$, so it never changes the sign of a product. A factor such as $3^{x} - 9$ changes sign once, where $3^{x} = 9$.
@@ -2992,7 +2977,6 @@ export const solvingInequalitiesInvolvingPositiveAndNegativeFactors: TopicDef = 
     "determining-unknown-parameters-in-quadratic-equations-with-no-real-solutions",
   ],
   encompasses: [{ topic: "solving-polynomial-inequalities-using-the-sign-table-method", weight: 0.3 }],
-  xp: 15,
   standards: ["CCSS.HSA.REI.B.4"],
   intro: t(
     `You can solve a product inequality with a sign table, and you know that a quadratic with a negative discriminant has no real roots, so it keeps one sign for every $x$. Such a factor needs no row in the table. If it is always positive, dividing by it leaves the inequality as it is; if it is always negative, dividing by it reverses the inequality.
@@ -3122,7 +3106,6 @@ export const solvingInequalitiesInvolvingGeometricSequences: TopicDef = {
   ),
   prerequisites: ["nth-term-of-a-geometric-sequence", "solving-inequalities-involving-exponential-functions"],
   encompasses: [{ topic: "nth-term-of-a-geometric-sequence", weight: 0.4 }],
-  xp: 15,
   standards: ["CCSS.HSF.BF.A.2"],
   intro: t(
     "You know the $n$-th term of a geometric sequence, $a_{n} = a_{1} r^{n-1}$, and you can solve an exponential inequality by comparing powers. Together they answer questions such as when a quantity that grows by a fixed factor first passes a target. Because $n$ counts terms, the answer is the smallest whole number that works, found by comparing nearby powers.\n\nFor $a_{1} = 5$ and $r = 3$, find the smallest $n$ with $a_{n} > 1000$:\n\n$$5 \\cdot 3^{n-1} > 1000 \\implies 3^{n-1} > 200$$\n\nSince $3^{4} = 81$ and $3^{5} = 243$, the exponent $n - 1$ must be at least $5$, so $n = 6$. Indeed $a_{5} = 405$ is below $1000$ and $a_{6} = 1215$ is above it.",
@@ -3234,7 +3217,6 @@ export const solvingRationalInequalities: TopicDef = {
   ),
   prerequisites: ["solving-polynomial-inequalities-using-the-sign-table-method", "vertical-asymptotes-of-rational-functions"],
   encompasses: [{ topic: "solving-polynomial-inequalities-using-the-sign-table-method", weight: 0.4 }],
-  xp: 16,
   standards: ["CCSS.HSA.REI.B.4"],
   intro: t(
     "You can solve a polynomial inequality with a sign table, and you know that a rational function is not defined where its denominator is zero. A quotient can change sign only where its numerator or its denominator is zero, so the same sign table works, with one difference: a zero of the denominator is never a solution. Rational inequalities answer questions such as when an average cost per item falls below a target.\n\nSolve $\\frac{x + 2}{x - 4} > 0$. The critical points are $x = -2$, where the numerator is zero, and $x = 4$, where the denominator is zero. Test one number on each interval:\n\n$$x = -3: \\frac{-1}{-7} > 0, \\quad x = 0: \\frac{2}{-4} < 0, \\quad x = 5: \\frac{7}{1} > 0$$\n\nSo the solution is $(-\\infty, -2) \\cup (4, \\infty)$. Neither critical point belongs to it: the quotient is $0$ at $-2$ and is not defined at $4$.",
@@ -3331,7 +3313,6 @@ export const furtherSolvingOfRationalInequalities: TopicDef = {
   ),
   prerequisites: ["solving-rational-inequalities"],
   encompasses: [{ topic: "solving-rational-inequalities", weight: 0.5 }],
-  xp: 16,
   standards: ["CCSS.HSA.REI.B.4"],
   intro: t(
     "You can solve a rational inequality with $0$ on one side by a sign table. When the other side is not $0$, first bring everything to one side and combine it into a single fraction; then the sign table applies as before. Multiplying both sides by the denominator does not work, because the denominator can be positive or negative.\n\nSolve $\\frac{3}{x - 1} < 1$. Subtract $1$ and combine:\n\n$$\\frac{3}{x - 1} - 1 < 0 \\implies \\frac{3 - (x - 1)}{x - 1} < 0 \\implies \\frac{4 - x}{x - 1} < 0$$\n\nThe critical points are $x = 4$ and $x = 1$. At $x = 0$ the fraction is $\\frac{4}{-1} < 0$, at $x = 2$ it is $\\frac{2}{1} > 0$, and at $x = 5$ it is $\\frac{-1}{4} < 0$. So the solution is $(-\\infty, 1) \\cup (4, \\infty)$. For instance, $x = 5$ gives $\\frac{3}{4} < 1$ in the original inequality.",
@@ -3443,7 +3424,6 @@ export const solvingTwoVariableNonlinearInequalities: TopicDef = {
   ),
   prerequisites: ["graphing-non-strict-linear-inequalities", "roots-of-quadratic-functions"],
   encompasses: [{ topic: "graphing-non-strict-linear-inequalities", weight: 0.4 }],
-  xp: 15,
   standards: ["CCSS.HSA.REI.D.12"],
   intro: t(
     "You can graph a linear inequality in two variables: draw the boundary line, solid or dashed, and shade the side whose points make the inequality true. The same method works when the boundary is a curve, such as the parabola from a quadratic function. Such regions describe, for example, the heights a thrown ball stays under.\n\nGraph $y \\le 4 - x^{2}$. The boundary $y = 4 - x^{2}$ is a parabola opening down, with vertex $(0, 4)$ and roots $\\pm 2$. It is solid, because $\\le$ includes it. Test the origin:\n\n$$0 \\le 4 - 0^{2} = 4$$\n\nThis is true, so the region is the side of the curve that holds the origin, the points on or below the parabola. A point above it, such as $(0, 5)$, gives $5 \\le 4$, which is false.",
@@ -3580,7 +3560,6 @@ export const furtherSolvingOfTwoVariableNonlinearInequalities: TopicDef = {
   ),
   prerequisites: ["solving-two-variable-nonlinear-inequalities", "systems-of-linear-inequalities"],
   encompasses: [{ topic: "solving-two-variable-nonlinear-inequalities", weight: 0.5 }],
-  xp: 16,
   standards: ["CCSS.HSA.REI.D.12"],
   intro: t(
     "You can graph one nonlinear inequality in two variables, and you can solve a system of linear inequalities by taking the points that satisfy all of them. Putting the two together, a system with curved boundaries has as its solution the overlap of the regions, often bounded by the points where the boundaries meet. Such systems describe, for example, the area between a cable and a road.\n\nSolve the system $y \\ge x^{2} - 1$ and $y \\le 3$. The first region is on or above the parabola, the second on or below the horizontal line. They meet where $x^{2} - 1 = 3$, that is at $x = \\pm 2$, so the overlap is the region between the curves from $(-2, 3)$ to $(2, 3)$. The origin is in it:\n\n$$0 \\ge 0^{2} - 1 = -1, \\quad 0 \\le 3$$\n\nThe point $(3, 2)$ is not, since $2 \\ge 3^{2} - 1 = 8$ is false.",

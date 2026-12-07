@@ -9,6 +9,7 @@
     "stats": "mise exec -- node src/stats-main.ts",
     "ids": "mise exec -- node src/ids-main.ts",
     "figures": "mise exec -- node src/figures-main.ts",
+    "prices": "mise exec -- node src/prices-main.ts && biome format --write ../../content/math/src/prices.ts ../../content/english/src/prices.ts ../../content/chinese/src/prices.ts",
     "typecheck": "tsc -p tsconfig.json",
     "test": "vitest run",
     "lint": "biome check ."

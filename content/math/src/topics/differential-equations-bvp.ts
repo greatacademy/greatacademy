@@ -70,7 +70,6 @@ export const differentialEquationsBvpTopics: TopicDef[] = [
     ),
     prerequisites: ["second-order-homogeneous-initial-value-problems"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "bvp-midpoint-solution",
@@ -265,7 +264,6 @@ export const differentialEquationsBvpTopics: TopicDef[] = [
     ),
     prerequisites: ["introduction-to-boundary-value-problems"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "dirichlet-neumann-mixed-bvp",
@@ -435,7 +433,6 @@ export const differentialEquationsBvpTopics: TopicDef[] = [
     ),
     prerequisites: ["second-order-homogeneous-boundary-value-problems"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "inhomogeneous-bvp-solution",
@@ -567,7 +564,6 @@ export const differentialEquationsBvpTopics: TopicDef[] = [
     ),
     prerequisites: ["second-order-inhomogeneous-boundary-value-problems"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "dirichlet-eigenvalues",
@@ -704,7 +700,6 @@ export const differentialEquationsBvpTopics: TopicDef[] = [
     ),
     prerequisites: ["introduction-to-integration-by-parts"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "fourier-constant-coefficient",
@@ -841,7 +836,6 @@ export const differentialEquationsBvpTopics: TopicDef[] = [
     ),
     prerequisites: ["introduction-to-fourier-series"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "fourier-orthogonality-integral",
@@ -969,7 +963,6 @@ export const differentialEquationsBvpTopics: TopicDef[] = [
     ),
     prerequisites: ["properties-of-fourier-series"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "fourier-sine-coefficient-pure-tone",
@@ -1116,7 +1109,6 @@ export const differentialEquationsBvpTopics: TopicDef[] = [
     ),
     prerequisites: ["fourier-sine-series"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "fourier-cosine-coefficient-pure-tone",
@@ -1261,7 +1253,6 @@ export const differentialEquationsBvpTopics: TopicDef[] = [
     ),
     prerequisites: ["fourier-cosine-series"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "fundamental-period-and-frequency",
@@ -1392,7 +1383,6 @@ export const differentialEquationsBvpTopics: TopicDef[] = [
     ),
     prerequisites: ["fourier-series-of-arbitrary-period"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "dirichlet-jump-convergence",
@@ -1558,7 +1548,6 @@ export const differentialEquationsBvpTopics: TopicDef[] = [
     ),
     prerequisites: ["convergence-of-fourier-series"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "term-by-term-differentiation-coefficient",
@@ -1695,7 +1684,6 @@ export const differentialEquationsBvpTopics: TopicDef[] = [
     ),
     prerequisites: ["differentiating-and-integrating-fourier-series"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "fourier-mode-amplitude",
@@ -1820,7 +1808,6 @@ export const differentialEquationsBvpTopics: TopicDef[] = [
     ),
     prerequisites: ["solving-odes-using-fourier-series"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "fourier-ivp-constant-determination",
@@ -1950,7 +1937,6 @@ export const differentialEquationsBvpTopics: TopicDef[] = [
     ),
     prerequisites: ["solving-ivps-using-fourier-series"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "fourier-bvp-sine-expansion",

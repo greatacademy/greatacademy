@@ -469,7 +469,6 @@ export const cet6BankedCloze: TopicDef = examTopic({
   strand: "vocabulary",
   prerequisites: ["cet-4-banked-cloze"],
   encompasses: [{ topic: "cet-4-banked-cloze", weight: 0.3 }],
-  xp: 10,
   points: [
     point(
       "cet-6-banked-cloze-kinds",

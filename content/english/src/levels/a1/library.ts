@@ -392,7 +392,6 @@ const objectPronouns: TopicDef = {
     { topic: "my-your-his-her", weight: 0.3 },
     { topic: "a1-words-books", weight: 0.2 },
   ],
-  xp: 20,
   strand: "grammar",
   knowledgePoints: [
     point(
@@ -589,7 +588,6 @@ const theArticleThe: TopicDef = {
     { topic: "a-and-an", weight: 0.4 },
     { topic: "a1-words-library", weight: 0.2 },
   ],
-  xp: 20,
   strand: "grammar",
   knowledgePoints: [
     point(

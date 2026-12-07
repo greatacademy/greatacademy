@@ -352,7 +352,6 @@ const theVerbBe: TopicDef = {
   ),
   prerequisites: ["pre-a1-words-i-and-you"],
   encompasses: [{ topic: "pre-a1-words-i-and-you", weight: 0.5 }],
-  xp: 15,
   strand: "grammar",
   knowledgePoints: [
     point(

@@ -103,7 +103,6 @@ export const approximatingSolutionsToSystemsOfLinearEquations: TopicDef = {
   ),
   prerequisites: ["solving-systems-by-substitution"],
   encompasses: [],
-  xp: 12,
   standards: ["CCSS.HSA.REI.D.11", "CCSS.8.EE.C.8.B"],
   intro: t(
     `The solution of a system of two linear equations is the point where their lines cross, and substitution finds it exactly. Often, though, we first meet a system as a graph or a table, and the crossing does not land on a grid point. Then the graph or table still tells us roughly where the solution is, which is useful for checking an exact answer and is sometimes all a problem needs.
@@ -334,7 +333,6 @@ export const approximatingSolutionsToSystemsOfNonlinearEquations: TopicDef = {
   ),
   prerequisites: ["solving-systems-of-nonlinear-equations-using-graphs", "approximating-solutions-to-systems-of-linear-equations"],
   encompasses: [{ topic: "solving-systems-of-nonlinear-equations-using-graphs", weight: 0.4 }],
-  xp: 12,
   standards: ["CCSS.HSA.REI.D.11"],
   intro: t(
     `We have solved systems of a parabola and a line by reading their crossings from a graph, and we have estimated the solution of two lines that cross between grid points. A parabola and a line often cross between grid points too, and then their coordinates are usually irrational: no graph shows them exactly, so an estimate is the practical answer.

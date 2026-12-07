@@ -67,7 +67,6 @@ export const introductionToSystemsOfLinearOdes: TopicDef = {
   ),
   prerequisites: ["general-solutions-of-linear-odes"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "matrix-form-of-first-order-linear-systems",
@@ -173,7 +172,6 @@ export const expressingHomogeneousOdesAsFirstOrderSystems: TopicDef = {
   ),
   prerequisites: ["introduction-to-systems-of-linear-odes"],
   encompasses: [{ topic: "introduction-to-systems-of-linear-odes", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "companion-matrix-of-scalar-homogeneous-odes",
@@ -308,7 +306,6 @@ export const expressingInhomogeneousOdesAsFirstOrderSystems: TopicDef = {
       weight: 0.3,
     },
   ],
-  xp: 10,
   knowledgePoints: [
     {
       id: "forcing-vector-in-first-order-companion-systems",
@@ -422,7 +419,6 @@ export const linearIndependenceForHomogeneousSystemsOfOdes: TopicDef = {
   ),
   prerequisites: ["expressing-homogeneous-odes-as-first-order-systems"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "wronskian-of-vector-solutions",
@@ -521,7 +517,6 @@ export const generalSolutionsOfFirstOrderLinearSystemsOfOdes: TopicDef = {
   ),
   prerequisites: ["linear-independence-for-homogeneous-systems-of-odes"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "fundamental-set-and-superposition-of-vector-solutions",
@@ -642,7 +637,6 @@ export const solvingDecoupledHomogeneousSystemsOfOdes: TopicDef = {
       weight: 0.3,
     },
   ],
-  xp: 10,
   knowledgePoints: [
     {
       id: "independent-exponential-solutions-of-diagonal-systems",
@@ -768,7 +762,6 @@ export const solvingHomogeneousSystemsOfOdesWithDistinctEigenvalues: TopicDef = 
   ),
   prerequisites: ["solving-decoupled-homogeneous-systems-of-odes"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "eigenvalue-eigenvector-method-for-linear-systems",
@@ -884,7 +877,6 @@ export const solvingHomogeneousSystemsOfOdesWithDistinctEigenvaluesAndInitialCon
       weight: 0.3,
     },
   ],
-  xp: 10,
   knowledgePoints: [
     {
       id: "initial-value-problems-for-diagonalizable-systems",
@@ -1026,7 +1018,6 @@ export const solvingHomogeneousSystemsOfOdesWithRepeatedEigenvalues: TopicDef = 
       weight: 0.3,
     },
   ],
-  xp: 10,
   knowledgePoints: [
     {
       id: "generalized-eigenvectors-for-defective-systems",
@@ -1167,7 +1158,6 @@ export const solvingHomogeneousSystemsOfOdesWithComplexEigenvalues: TopicDef = {
       weight: 0.3,
     },
   ],
-  xp: 10,
   knowledgePoints: [
     {
       id: "real-solutions-from-complex-eigenvalues",
@@ -1295,7 +1285,6 @@ export const solvingInhomogeneousSystemsOfOdes: TopicDef = {
   ),
   prerequisites: ["solving-homogeneous-systems-of-odes-with-distinct-eigenvalues"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "undetermined-coefficients-for-constant-forcing-vectors",
@@ -1425,7 +1414,6 @@ export const phasePlanesAndPhasePortraits: TopicDef = {
       weight: 0.3,
     },
   ],
-  xp: 10,
   knowledgePoints: [
     {
       id: "direction-fields-and-trajectories-in-the-phase-plane",
@@ -1528,7 +1516,6 @@ export const equilibriumPointsAndStabilityForSystemsOfOdes: TopicDef = {
   ),
   prerequisites: ["phase-planes-and-phase-portraits"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "classification-of-isolated-critical-points",
@@ -1655,7 +1642,6 @@ export const phasePortraitsForDecoupledLinearSystems: TopicDef = {
   ),
   prerequisites: ["phase-planes-and-phase-portraits"],
   encompasses: [{ topic: "phase-planes-and-phase-portraits", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "trajectories-of-decoupled-systems",
@@ -1792,7 +1778,6 @@ export const phasePortraitsForLinearSystemsWithRealDistinctEigenvalues: TopicDef
   ),
   prerequisites: ["phase-portraits-for-decoupled-linear-systems"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "saddle-points-and-nodes-classification",
@@ -1935,7 +1920,6 @@ export const phasePortraitsForLinearSystemsWithRepeatedEigenvalues: TopicDef = {
   ),
   prerequisites: ["phase-portraits-for-linear-systems-with-real-distinct-eigenvalues"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "degenerate-nodes-and-proper-nodes",
@@ -2095,7 +2079,6 @@ export const phasePortraitsForLinearSystemsWithZeroEigenvalues: TopicDef = {
   ),
   prerequisites: ["phase-portraits-for-linear-systems-with-real-distinct-eigenvalues"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "lines-of-equilibria-when-determinant-is-zero",
@@ -2215,7 +2198,6 @@ export const phasePortraitsForLinearSystemsWithComplexEigenvalues: TopicDef = {
   ),
   prerequisites: ["phase-portraits-for-linear-systems-with-real-distinct-eigenvalues"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "centers-and-spiral-points",
@@ -2398,7 +2380,6 @@ export const shiftedSystemsOfOdes: TopicDef = {
       weight: 0.3,
     },
   ],
-  xp: 10,
   knowledgePoints: [
     {
       id: "translation-of-equilibrium-to-the-origin",
@@ -2518,7 +2499,6 @@ export const linearApproximationsNearEquilibria: TopicDef = {
   ),
   prerequisites: ["shifted-systems-of-odes"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "jacobian-matrix-and-local-linearization",
@@ -2655,7 +2635,6 @@ export const matrixExponentials: TopicDef = {
   ),
   prerequisites: ["solving-homogeneous-systems-of-odes-with-distinct-eigenvalues"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "definition-and-properties-of-matrix-exponentials",
@@ -2787,7 +2766,6 @@ export const fundamentalMatrices: TopicDef = {
   ),
   prerequisites: ["matrix-exponentials"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "the-fundamental-matrix-solution",
@@ -2927,7 +2905,6 @@ export const solvingHomogeneousSystemsOfOdesUsingMatrixMethods: TopicDef = {
   ),
   prerequisites: ["fundamental-matrices"],
   encompasses: [{ topic: "fundamental-matrices", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "solution-via-matrix-exponential",
@@ -3070,7 +3047,6 @@ export const solvingInhomogeneousSystemsOfOdesUsingMatrixMethods: TopicDef = {
       weight: 0.3,
     },
   ],
-  xp: 10,
   knowledgePoints: [
     {
       id: "matrix-variation-of-parameters-formula",
@@ -3225,7 +3201,6 @@ export const solvingSystemsOfOdesUsingVariationOfParameters: TopicDef = {
       weight: 0.3,
     },
   ],
-  xp: 10,
   knowledgePoints: [
     {
       id: "vector-variation-of-parameters-system",
@@ -3446,7 +3421,6 @@ export const theLotkaVolterraPredatorPreyModel: TopicDef = {
   ),
   prerequisites: ["linear-approximations-near-equilibria"],
   encompasses: [{ topic: "linear-approximations-near-equilibria", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "coexistence-equilibrium-in-predator-prey-systems",
@@ -3583,7 +3557,6 @@ export const theLotkaVolterraModelWithCarryingCapacity: TopicDef = {
   ),
   prerequisites: ["the-lotka-volterra-predator-prey-model"],
   encompasses: [{ topic: "the-lotka-volterra-predator-prey-model", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "predator-prey-dynamics-with-logistic-prey-growth",

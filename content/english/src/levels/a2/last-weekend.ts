@@ -737,7 +737,6 @@ const pastSimpleRegular: TopicDef = {
     { topic: "was-and-were", weight: 0.2 },
     { topic: "present-simple", weight: 0.2 },
   ],
-  xp: 20,
   strand: "grammar",
   knowledgePoints: [
     point(
@@ -871,7 +870,6 @@ const pastSimpleIrregular: TopicDef = {
   ),
   prerequisites: ["past-simple-regular"],
   encompasses: [{ topic: "past-simple-regular", weight: 0.3 }],
-  xp: 20,
   strand: "grammar",
   knowledgePoints: [
     point(
@@ -1018,7 +1016,6 @@ const pastQuestionsAndNegatives: TopicDef = {
     { topic: "past-simple-irregular", weight: 0.4 },
     { topic: "present-simple-questions", weight: 0.3 },
   ],
-  xp: 20,
   strand: "grammar",
   knowledgePoints: [
     point(
@@ -1150,7 +1147,6 @@ const writingSentencesInThePast: TopicDef = {
     { topic: "past-simple-irregular", weight: 0.4 },
     { topic: "writing-sentences-about-routines", weight: 0.2 },
   ],
-  xp: 20,
   strand: "writing",
   knowledgePoints: [
     point(

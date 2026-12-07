@@ -626,7 +626,6 @@ export const thinkingReadingTopics: readonly TopicDef[] = [
     ),
     prerequisites: [],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       point(
         "inferring-from-clues",
@@ -676,7 +675,6 @@ export const thinkingReadingTopics: readonly TopicDef[] = [
     ),
     prerequisites: [],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       point(
         "spotting-facts",
@@ -724,7 +722,6 @@ export const thinkingReadingTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["fact-and-opinion"],
     encompasses: [{ topic: "fact-and-opinion", weight: 0.2 }],
-    xp: 10,
     knowledgePoints: [
       point(
         "inform-persuade-entertain",
@@ -775,7 +772,6 @@ export const thinkingReadingTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["nouns-and-pronouns"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       point(
         "first-or-third-person",
@@ -827,7 +823,6 @@ export const thinkingReadingTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["making-inferences"],
     encompasses: [{ topic: "making-inferences", weight: 0.3 }],
-    xp: 12,
     knowledgePoints: [
       point(
         "character-traits",
@@ -874,7 +869,6 @@ export const thinkingReadingTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["how-characters-feel"],
     encompasses: [{ topic: "how-characters-feel", weight: 0.2 }],
-    xp: 12,
     knowledgePoints: [
       point(
         "finding-the-lesson",
@@ -922,7 +916,6 @@ export const thinkingReadingTopics: readonly TopicDef[] = [
     ),
     prerequisites: [],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       point(
         "similes",
@@ -969,7 +962,6 @@ export const thinkingReadingTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["similes-and-metaphors"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       point(
         "what-idioms-mean",

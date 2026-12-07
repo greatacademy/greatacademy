@@ -368,7 +368,6 @@ export const threeDimensionalVectorsInComponentForm: TopicDef = {
   ),
   prerequisites: ["two-dimensional-vectors-expressed-in-component-form"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSN.VM.A.1", "CCSS.HSN.VM.A.2"],
   intro: t(
     `In the plane a vector has two components, $\\langle 3, -2 \\rangle = 3\\mathbf{i} - 2\\mathbf{j}$: how far it goes along $x$ and along $y$. Space adds a third axis, $z$, and a third unit vector $\\mathbf{k}$ along it. The arrow from $A(1, 2, 0)$ to $B(4, 0, 5)$ goes $3$ along $x$, $-2$ along $y$ and $5$ along $z$, so
@@ -522,7 +521,6 @@ export const additionAndScalarMultiplicationOfCartesianVectorsIn3D: TopicDef = {
   ),
   prerequisites: ["three-dimensional-vectors-in-component-form"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSN.VM.B.4", "CCSS.HSN.VM.B.5"],
   intro: t(
     `A vector in space is a list of three components, one for each axis. Moving by $\\langle 1, 2, 0 \\rangle$ and then by $\\langle 3, -1, 4 \\rangle$ moves $1 + 3$ along $x$, $2 - 1$ along $y$ and $0 + 4$ along $z$:
@@ -689,7 +687,6 @@ export const calculatingTheMagnitudeOfCartesianVectorsIn3D: TopicDef = {
   ),
   prerequisites: ["addition-and-scalar-multiplication-of-cartesian-vectors-in-3d"],
   encompasses: [],
-  xp: 15,
   standards: ["CCSS.HSN.VM.A.1", "CCSS.HSN.VM.B.5.b"],
   intro: t(
     `In the plane the length of $\\langle 3, 4 \\rangle$ is $\\sqrt{3^2 + 4^2} = 5$, by the Pythagorean theorem. In space, $\\langle 3, 4, 12 \\rangle$ is the diagonal of a box $3$ by $4$ by $12$. The diagonal of its base is $5$, and that diagonal with the height $12$ makes another right triangle, so the length is $\\sqrt{5^2 + 12^2} = 13$. Both steps together add all three squares:
@@ -851,7 +848,6 @@ export const calculatingTheDotProductUsingAngleAndMagnitude: TopicDef = {
   ),
   prerequisites: ["calculating-the-magnitude-of-cartesian-vectors-in-2d"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSN.VM.C.11"],
   intro: t(
     `A vector has a magnitude, and two vectors drawn from one point also make an angle $\\theta$. The dot product joins the two: it multiplies the magnitudes and the cosine of the angle. For magnitudes $4$ and $5$ at $60^\\circ$:
@@ -1027,7 +1023,6 @@ export const calculatingTheDotProductUsingComponents: TopicDef = {
   ),
   prerequisites: ["calculating-the-dot-product-using-angle-and-magnitude"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSN.VM.C.11"],
   intro: t(
     `The formula $\\mathbf{u} \\cdot \\mathbf{v} = \\|\\mathbf{u}\\| \\|\\mathbf{v}\\| \\cos\\theta$ needs the angle. For the unit vectors along the axes it gives $\\mathbf{i} \\cdot \\mathbf{i} = 1 \\cdot 1 \\cdot \\cos 0^\\circ = 1$ and $\\mathbf{i} \\cdot \\mathbf{j} = 1 \\cdot 1 \\cdot \\cos 90^\\circ = 0$. So when two vectors written with $\\mathbf{i}$, $\\mathbf{j}$ and $\\mathbf{k}$ are multiplied out, only the matching pairs survive:
@@ -1205,7 +1200,6 @@ export const theAngleBetweenTwoVectors: TopicDef = {
   ),
   prerequisites: ["calculating-the-dot-product-using-components"],
   encompasses: [{ topic: "calculating-the-dot-product-using-components", weight: 0.4 }],
-  xp: 15,
   standards: ["CCSS.HSN.VM.C.11"],
   intro: t(
     `Components give the dot product, components give the magnitudes, and $\\mathbf{u} \\cdot \\mathbf{v} = \\|\\mathbf{u}\\| \\|\\mathbf{v}\\| \\cos\\theta$ ties them to the angle. So the angle can be found from components alone. For $\\langle 1, 0, 0 \\rangle$ and $\\langle 1, 1, 0 \\rangle$ the dot product is $1$ and the magnitudes are $1$ and $\\sqrt{2}$, so
@@ -1362,7 +1356,6 @@ export const calculatingAScalarProjection: TopicDef = {
   ),
   prerequisites: ["the-angle-between-two-vectors"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSN.VM.C.11"],
   intro: t(
     `Drop a perpendicular from the tip of $\\mathbf{u}$ onto the line of $\\mathbf{v}$. The foot marks how far $\\mathbf{u}$ reaches along $\\mathbf{v}$: in the right triangle that forms, the side along $\\mathbf{v}$ is $\\|\\mathbf{u}\\|\\cos\\theta$. Since $\\mathbf{u} \\cdot \\mathbf{v} = \\|\\mathbf{u}\\|\\|\\mathbf{v}\\|\\cos\\theta$, that length is $\\frac{\\mathbf{u} \\cdot \\mathbf{v}}{\\|\\mathbf{v}\\|}$. For $\\mathbf{u} = \\langle 3, 4, 0 \\rangle$ along $\\mathbf{v} = \\langle 2, 0, 0 \\rangle$:
@@ -1552,7 +1545,6 @@ export const calculatingAVectorProjection: TopicDef = {
   ),
   prerequisites: ["calculating-a-scalar-projection"],
   encompasses: [{ topic: "calculating-a-scalar-projection", weight: 0.4 }],
-  xp: 15,
   standards: ["CCSS.HSN.VM.C.11"],
   intro: t(
     `The scalar projection $\\frac{\\mathbf{u} \\cdot \\mathbf{v}}{\\|\\mathbf{v}\\|}$ says how far $\\mathbf{u}$ reaches along $\\mathbf{v}$, but not as a vector. Multiplying it by the unit vector $\\frac{\\mathbf{v}}{\\|\\mathbf{v}\\|}$ turns that signed length into an arrow along $\\mathbf{v}$. For $\\mathbf{u} = \\langle 2, 3, 4 \\rangle$ along $\\mathbf{v} = \\langle 0, 0, 1 \\rangle$ the scalar projection is $4$, and the arrow is
@@ -1701,7 +1693,6 @@ export const theCrossProductOfTwoVectors: TopicDef = {
   ),
   prerequisites: ["calculating-the-magnitude-of-cartesian-vectors-in-3d", "calculating-the-dot-product-using-components"],
   encompasses: [],
-  xp: 15,
   standards: ["CCSS.HSN.VM.C.11"],
   intro: t(
     `The dot product turns two vectors into a number. In three dimensions there is also a product that gives a vector: it points at right angles to both factors, and its length is the area of the parallelogram they span. For $\\mathbf{u} = \\langle 2, 0, 0 \\rangle$ and $\\mathbf{v} = \\langle 0, 3, 0 \\rangle$ the parallelogram is a $2$ by $3$ rectangle in the $xy$-plane, so this product is
@@ -1880,7 +1871,6 @@ export const propertiesOfTheCrossProduct: TopicDef = {
   ),
   prerequisites: ["the-cross-product-of-two-vectors"],
   encompasses: [{ topic: "the-cross-product-of-two-vectors", weight: 0.4 }],
-  xp: 14,
   standards: ["CCSS.HSN.VM.C.11"],
   intro: t(
     `The basis products already show how the cross product differs from ordinary multiplication. Swapping the factors flips the direction, and a vector crossed with itself spans no area at all:
@@ -2109,7 +2099,6 @@ export const calculatingTheCrossProductUsingDeterminants: TopicDef = {
   ),
   prerequisites: ["properties-of-the-cross-product"],
   encompasses: [],
-  xp: 15,
   standards: ["CCSS.HSN.VM.C.11"],
   intro: t(
     `Every vector is a combination of $\\mathbf{i}$, $\\mathbf{j}$ and $\\mathbf{k}$, so distributivity and the basis products are enough to cross any two vectors. For $\\langle 1, 2, 0 \\rangle = \\mathbf{i} + 2\\mathbf{j}$ and $\\langle 0, 1, 0 \\rangle = \\mathbf{j}$:
@@ -2281,7 +2270,6 @@ export const findingAreasUsingTheCrossProduct: TopicDef = {
   ),
   prerequisites: ["calculating-the-cross-product-using-determinants"],
   encompasses: [{ topic: "calculating-the-cross-product-using-determinants", weight: 0.4 }],
-  xp: 15,
   standards: ["CCSS.HSN.VM.C.11"],
   intro: t(
     `The length of $\\mathbf{u} \\times \\mathbf{v}$ is $\\|\\mathbf{u}\\| \\|\\mathbf{v}\\| \\sin\\theta$, which is base times height for the parallelogram on $\\mathbf{u}$ and $\\mathbf{v}$. The determinant gives the cross product from components, so it gives that area too. For $\\mathbf{u} = \\langle 3, 0, 0 \\rangle$ and $\\mathbf{v} = \\langle 1, 4, 0 \\rangle$:
@@ -2417,7 +2405,6 @@ export const theScalarTripleProduct: TopicDef = {
   ),
   prerequisites: ["calculating-the-cross-product-using-determinants"],
   encompasses: [{ topic: "calculating-the-cross-product-using-determinants", weight: 0.4 }],
-  xp: 15,
   standards: ["CCSS.HSN.VM.C.11"],
   intro: t(
     `The determinant turns two vectors into their cross product, and the dot product turns two vectors into a number. Doing both, crossing $\\mathbf{v}$ with $\\mathbf{w}$ and then dotting with $\\mathbf{u}$, turns three vectors into one number. For $\\mathbf{u} = \\langle 1, 1, 1 \\rangle$, $\\mathbf{v} = \\mathbf{i}$ and $\\mathbf{w} = \\mathbf{j}$:
@@ -2634,7 +2621,6 @@ export const volumesOfParallelepipeds: TopicDef = {
   ),
   prerequisites: ["the-scalar-triple-product"],
   encompasses: [{ topic: "the-scalar-triple-product", weight: 0.5 }],
-  xp: 15,
   standards: ["CCSS.HSN.VM.C.11"],
   intro: t(
     `A parallelepiped is a slanted box whose three edges from one corner are $\\mathbf{u}$, $\\mathbf{v}$ and $\\mathbf{w}$. Its volume is base area times height. The base on $\\mathbf{v}$ and $\\mathbf{w}$ has area $\\|\\mathbf{v} \\times \\mathbf{w}\\|$, and the height is the length of the projection of $\\mathbf{u}$ onto $\\mathbf{v} \\times \\mathbf{w}$. Multiplying the two gives the size of the scalar triple product. For the box with edges $2\\mathbf{i}$, $3\\mathbf{j}$ and $4\\mathbf{k}$:
@@ -2769,7 +2755,6 @@ export const findingVolumesOfTetrahedronsAndPyramidsUsingVectorProducts: TopicDe
   ),
   prerequisites: ["volumes-of-parallelepipeds"],
   encompasses: [{ topic: "volumes-of-parallelepipeds", weight: 0.5 }],
-  xp: 15,
   standards: ["CCSS.HSN.VM.C.11"],
   intro: t(
     `A parallelepiped on $\\mathbf{u}$, $\\mathbf{v}$, $\\mathbf{w}$ has volume $|\\mathbf{u} \\cdot (\\mathbf{v} \\times \\mathbf{w})|$, which is base area times height. A pyramid with the same base and the same height has one third of that volume. If its base is only the triangle on two of the edges, half the parallelogram, it has one sixth. For the edges $2\\mathbf{i}$, $3\\mathbf{j}$ and $6\\mathbf{k}$ the box has volume $36$, so the tetrahedron on these edges has volume $6$.

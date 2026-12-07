@@ -92,7 +92,6 @@ export const finiteLinearSeries: TopicDef = {
   ),
   prerequisites: ["properties-of-finite-series"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -253,7 +252,6 @@ export const finiteQuadraticSeries: TopicDef = {
   ),
   prerequisites: ["finite-linear-series"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -444,7 +442,6 @@ export const finiteCubicSeries: TopicDef = {
   ),
   prerequisites: ["finite-quadratic-series"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -669,7 +666,6 @@ export const theGeneralizedBinomialTheorem: TopicDef = {
   ),
   prerequisites: ["the-special-case-of-the-binomial-theorem", "convergent-and-divergent-infinite-series"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -849,7 +845,6 @@ export const workingWithTheGeneralizedBinomialTheorem: TopicDef = {
   ),
   prerequisites: ["the-generalized-binomial-theorem"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1044,7 +1039,6 @@ export const determiningRangesOfValidityForGeneralizedBinomialExpansions: TopicD
   ),
   prerequisites: ["working-with-the-generalized-binomial-theorem"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1254,7 +1248,6 @@ export const approximatingValuesUsingTheGeneralizedBinomialTheorem: TopicDef = {
   ),
   prerequisites: ["working-with-the-generalized-binomial-theorem"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1414,7 +1407,6 @@ export const theMultinomialTheorem: TopicDef = {
   ),
   prerequisites: ["expanding-a-binomial-using-binomial-coefficients", "permutations-with-repetition"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1572,7 +1564,6 @@ export const countingTermsInMultinomialExpansions: TopicDef = {
   ),
   prerequisites: ["the-multinomial-theorem", "counting-integer-solutions-of-a-constrained-equation"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {

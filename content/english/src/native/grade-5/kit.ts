@@ -18,7 +18,6 @@ export interface TopicSpec {
   readonly after: readonly string[];
   /** covers are the prerequisites (or their ancestors) it encompasses with weight 0.2; the first prerequisite unless given. */
   readonly covers?: readonly string[];
-  readonly xp?: number;
   readonly points: readonly KnowledgePointDef[];
 }
 
@@ -32,7 +31,6 @@ export const topic = (strand: Strand, spec: TopicSpec): TopicDef => {
     ...(spec.intro ? { intro: t(...spec.intro) } : {}),
     prerequisites,
     encompasses: covers(0.2, ...(spec.covers ?? prerequisites.slice(0, 1))),
-    xp: spec.xp ?? 14,
     strand,
     knowledgePoints: [...spec.points],
   };

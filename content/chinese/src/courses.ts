@@ -1,5 +1,5 @@
 import type { CourseDef, ModuleDef } from "@ga/content";
-import { t } from "@ga/content";
+import { t, YOUNG_PACE } from "@ga/content";
 
 import { bookTopics } from "./books/index.ts";
 import { dictionaryTopics } from "./characters/dictionary.ts";
@@ -251,6 +251,7 @@ function seniorCourse(grade: number, id: string, title: CourseDef["title"], desc
 function gradeCourse(grade: number, description: CourseDef["description"]): CourseDef {
   return {
     id: `chinese-grade-${grade}`,
+    ...(grade <= 2 && { pace: YOUNG_PACE }),
     title: t(`Chinese, Grade ${grade}`, `语文 ${NUMERALS[grade]}年级`),
     description,
     group: t("Chinese", "语文"),

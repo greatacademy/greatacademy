@@ -108,7 +108,6 @@ export function examTopic(exam: Exam, spec: ExamSpec, lessons: Readonly<Record<s
     ),
     prerequisites: [...spec.base],
     encompasses: spec.base.filter((topic) => !unpracticed.includes(topic)).map((topic) => ({ topic, weight: 0.5 })),
-    xp: 8,
     ...(lesson.intro && { intro: lesson.intro }),
     practiceOnly: true,
     knowledgePoints: [

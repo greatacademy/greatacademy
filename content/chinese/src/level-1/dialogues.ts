@@ -73,7 +73,6 @@ export function unitDialogueTopics(spec: DialogueSpec): readonly TopicDef[] {
       ),
       prerequisites: [levelListeningId(spec.level, unit)],
       encompasses: [],
-      xp: 12,
       strand: "listening",
       knowledgePoints: [
         point(

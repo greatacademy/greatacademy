@@ -247,7 +247,6 @@ export const sigmaNotation: TopicDef = {
     { topic: "introduction-to-sequences", weight: 0.4 },
     { topic: "evaluating-expressions", weight: 0.3 },
   ],
-  xp: 12,
   intro: t(
     "You know that a sequence is a list of terms $a_1, a_2, a_3, \\ldots$ given by a rule. Often you need the total of many terms, and writing them all out is slow. Sigma notation names the rule and the first and last values of the index, and stands for the sum of all those terms.\n\nTake $a_k = 2k + 1$. Its first five terms are $3$, $5$, $7$, $9$ and $11$, and their sum is\n\n$$\\sum_{k=1}^{5} (2k + 1) = 3 + 5 + 7 + 9 + 11 = 35$$\n\nThe symbol $\\Sigma$ is the capital Greek letter sigma, for sum.",
     "你知道数列是按规则给出的一列项 $a_1, a_2, a_3, \\ldots$。常常要求很多项的总和，而逐项写出很慢。求和符号写出规则以及下标的第一个值和最后一个值，表示所有这些项之和。\n\n取 $a_k = 2k + 1$。它的前五项是 $3$、$5$、$7$、$9$、$11$，它们的和是\n\n$$\\sum_{k=1}^{5} (2k + 1) = 3 + 5 + 7 + 9 + 11 = 35$$\n\n符号 $\\Sigma$ 是希腊大写字母西格马，表示求和。",
@@ -414,7 +413,6 @@ export const propertiesOfFiniteSeries: TopicDef = {
   ),
   prerequisites: ["sigma-notation"],
   encompasses: [{ topic: "sigma-notation", weight: 0.5 }],
-  xp: 14,
   intro: t(
     "You can evaluate a sum in sigma notation term by term. When the sum is long, or when only some sums are known, it helps to break it into simpler pieces first. A constant can be taken out, a sum of two parts can be split into two sums, and the range can be cut into pieces. Each rule only regroups the same terms.\n\nTake\n\n$$\\sum_{k=1}^{3} (k + 5) = 6 + 7 + 8 = 21$$\n\nRegroup the same terms as $(1 + 2 + 3) + (5 + 5 + 5)$. That is $6 + 15 = 21$ again. The constant $5$ is counted once for each of the $3$ terms.",
     "你会逐项计算用求和符号表示的和。当和很长，或者只知道某些和时，先把它拆成简单的部分会更方便。常数可以提出，两部分之和可以拆成两个和，求和范围也可以切成几段。每条规则只是把同样的项重新组合。\n\n取\n\n$$\\sum_{k=1}^{3} (k + 5) = 6 + 7 + 8 = 21$$\n\n把同样的项重新组合成 $(1 + 2 + 3) + (5 + 5 + 5)$，得 $6 + 15 = 21$，结果相同。常数 $5$ 在 $3$ 项中每项都算了一次。",
@@ -585,7 +583,6 @@ export const expressingAnArithmeticSeriesInSigmaNotation: TopicDef = {
     { topic: "index-of-a-term-in-an-arithmetic-sequence", weight: 0.5 },
     { topic: "nth-term-of-an-arithmetic-sequence", weight: 0.5 },
   ],
-  xp: 14,
   intro: t(
     "You can find the $n$th term of an arithmetic sequence and the position of a given term, and you can read sigma notation. Together they let you write a long arithmetic series in a few symbols: the general term goes after $\\Sigma$, and the position of the last term goes on top.\n\nTake $10 + 12 + 14 + \\cdots + 40$. Its first term is $10$ and its common difference is $2$, so its $k$th term is $10 + 2(k - 1) = 2k + 8$. The last term comes from $2k + 8 = 40$, which gives $k = 16$. So\n\n$$10 + 12 + 14 + \\cdots + 40 = \\sum_{k=1}^{16} (2k + 8)$$",
     "你会求等差数列的第 $n$ 项和某一项的位置，也会读求和符号。把它们合起来，就能用几个符号写出很长的等差级数：通项写在 $\\Sigma$ 后面，末项的位置写在上面。\n\n取 $10 + 12 + 14 + \\cdots + 40$。它的首项是 $10$，公差是 $2$，所以第 $k$ 项是 $10 + 2(k - 1) = 2k + 8$。由 $2k + 8 = 40$ 得 $k = 16$，这就是末项的位置。所以\n\n$$10 + 12 + 14 + \\cdots + 40 = \\sum_{k=1}^{16} (2k + 8)$$",
@@ -780,7 +777,6 @@ export const findingTheSumOfAnArithmeticSeries: TopicDef = {
   ),
   prerequisites: ["expressing-an-arithmetic-series-in-sigma-notation", "properties-of-finite-series"],
   encompasses: [],
-  xp: 16,
   standards: ["CCSS.HSA.SSE.B.4"],
   intro: t(
     "You can write an arithmetic series in sigma notation and add its terms one by one. For a long series that is slow, but the terms of an arithmetic series pair up: the first and last add to the same total as the second and the second to last, and so on.\n\nTake $1 + 2 + 3 + \\cdots + 100$. Pair $1$ with $100$, $2$ with $99$, and so on. Each pair adds to $101$, and the $100$ terms make $50$ pairs, so\n\n$$1 + 2 + 3 + \\cdots + 100 = 50 \\cdot 101 = 5050$$\n\nThe same idea gives a formula for every arithmetic series.",
@@ -992,7 +988,6 @@ export const findingTheFirstTermOfAnArithmeticSeries: TopicDef = {
     { topic: "finding-the-sum-of-an-arithmetic-series", weight: 0.5 },
     { topic: "two-step-equations", weight: 0.3 },
   ],
-  xp: 14,
   standards: ["CCSS.HSA.SSE.B.4"],
   intro: t(
     "You can find the sum of an arithmetic series from its number of terms and either its two ends or its first term and common difference. Each formula links the sum to the other quantities, so when the sum is known and one quantity is missing, the formula becomes an equation for it.\n\nTake an arithmetic series of $10$ terms with sum $150$ and last term $24$. Substituting into $S_n = \\frac{n}{2}(a_1 + a_n)$ gives $150 = 5(a_1 + 24)$. Dividing by $5$ gives $a_1 + 24 = 30$, so\n\n$$a_1 = 6$$\n\nThe series runs $6 + 8 + 10 + \\cdots + 24$.",
@@ -1153,7 +1148,6 @@ export const calculatingTheNumberOfTermsInAnArithmeticSeries: TopicDef = {
     { topic: "finding-the-sum-of-an-arithmetic-series", weight: 0.5 },
     { topic: "the-quadratic-formula", weight: 0.3 },
   ],
-  xp: 16,
   standards: ["CCSS.HSA.SSE.B.4", "CCSS.HSA.REI.B.4"],
   intro: t(
     "You can find the sum of an arithmetic series when you know how many terms it has, and you can solve quadratic equations. Sometimes the sum is given and the number of terms is the unknown. If the last term is known, $n$ appears once in the formula. If it is not, $n$ appears twice, in $\\frac{n}{2}$ and in $(n - 1)d$, and the equation is quadratic.\n\nHow many terms of $2 + 4 + 6 + \\cdots$ add to $30$? Here $S_n = \\frac{n}{2}\\big(4 + 2(n - 1)\\big) = n(n + 1)$, so\n\n$$n^{2} + n - 30 = 0 \\implies (n - 5)(n + 6) = 0$$\n\nA number of terms is positive, so $n = 5$. Indeed $2 + 4 + 6 + 8 + 10 = 30$.",
@@ -1404,7 +1398,6 @@ export const modelingWithArithmeticSeries: TopicDef = {
     { topic: "finding-the-first-term-of-an-arithmetic-series", weight: 0.4 },
     { topic: "modeling-with-arithmetic-sequences", weight: 0.4 },
   ],
-  xp: 16,
   standards: ["CCSS.HSA.SSE.B.4", "CCSS.HSF.LE.A.2"],
   intro: t(
     "You can model an amount that changes by a fixed step with an arithmetic sequence, and you can find the sum, the first term or the number of terms of an arithmetic series. When a situation asks for a total over many steps, that total is an arithmetic series. Name $a_1$, $d$ and $n$ from the words, then use the formula you know.\n\nA pile of logs has $12$ logs in the bottom layer, and each layer above has one log fewer, up to a single log on top. The layers form an arithmetic sequence with $a_1 = 12$, $d = -1$ and $n = 12$, so the pile holds\n\n$$S_{12} = \\frac{12}{2}(12 + 1) = 78 \\text{ logs}$$",
@@ -1625,7 +1618,6 @@ export const theSumOfAFiniteGeometricSeries: TopicDef = {
     { topic: "index-of-a-term-in-a-geometric-sequence", weight: 0.3 },
     { topic: "powers-of-rational-numbers", weight: 0.3 },
   ],
-  xp: 16,
   standards: ["CCSS.HSA.SSE.B.4"],
   intro: t(
     "You know that a geometric sequence multiplies by the same ratio $r$ at each step, and you can find the position of a term. Adding many of its terms one by one is slow, and the terms do not pair up as in an arithmetic series. Instead, multiply the series by $r$: almost every term appears again, and subtracting cancels them.\n\nTake $S = 1 + 3 + 9 + 27$. Then $3S = 3 + 9 + 27 + 81$. Subtracting the first line from the second leaves only the two ends:\n\n$$3S - S = 81 - 1 \\implies 2S = 80 \\implies S = 40$$\n\nIndeed $1 + 3 + 9 + 27 = 40$.",
@@ -1764,7 +1756,6 @@ export const theSumOfTheFirstNTermsOfAGeometricSeries: TopicDef = {
   ),
   prerequisites: ["the-sum-of-a-finite-geometric-series", "geometric-sequences-from-two-terms"],
   encompasses: [{ topic: "the-sum-of-a-finite-geometric-series", weight: 0.6 }],
-  xp: 14,
   standards: ["CCSS.HSA.SSE.B.4"],
   intro: t(
     "You can add a geometric series once you know its first term, its ratio and its number of terms, and you can find a geometric sequence from two of its terms. Often the sequence is not written out but given by a formula for $a_n$ or by two terms. Then the first job is to find $a_1$ and $r$; the sum formula does the rest.\n\nTake $a_n = 3 \\cdot 2^{n+1}$. Substituting $n = 1$ gives $a_1 = 3 \\cdot 2^{2} = 12$, and the base gives $r = 2$. The first $4$ terms add to\n\n$$S_4 = \\frac{12(1 - 2^{4})}{1 - 2} = 180$$\n\nIndeed $12 + 24 + 48 + 96 = 180$.",
@@ -1961,7 +1952,6 @@ export const writingGeometricSeriesInSigmaNotation: TopicDef = {
     { topic: "index-of-a-term-in-a-geometric-sequence", weight: 0.5 },
     { topic: "nth-term-of-a-geometric-sequence", weight: 0.5 },
   ],
-  xp: 14,
   intro: t(
     "You can write an arithmetic series in sigma notation by finding its $k$th term and its number of terms, and you can add a geometric series with the sum formula. A geometric series is written in sigma notation the same way. Only its $k$th term is a power: with first term $a_1$ and common ratio $r$, the $k$th term is $a_1r^{k-1}$.\n\nTake $5 + 15 + 45 + 135 + 405$. The first term is $5$, the ratio is $15 \\div 5 = 3$ and there are $5$ terms, so\n\n$$5 + 15 + 45 + 135 + 405 = \\sum_{k=1}^{5} 5 \\cdot 3^{k-1}$$\n\nSubstituting $k = 5$ gives back the last term: $5 \\cdot 3^{4} = 405$.",
     "你会通过求第 $k$ 项和项数，用求和符号表示等差级数，也会用求和公式求等比级数的和。等比级数也用同样的方法写成求和符号，只是它的第 $k$ 项是一个乘方：首项为 $a_1$、公比为 $r$ 时，第 $k$ 项是 $a_1r^{k-1}$。\n\n取 $5 + 15 + 45 + 135 + 405$。首项是 $5$，公比是 $15 \\div 5 = 3$，共 $5$ 项，所以\n\n$$5 + 15 + 45 + 135 + 405 = \\sum_{k=1}^{5} 5 \\cdot 3^{k-1}$$\n\n代入 $k = 5$ 又得到末项：$5 \\cdot 3^{4} = 405$。",
@@ -2161,7 +2151,6 @@ export const sumsOfFiniteGeometricSeriesGivenInSigmaNotation: TopicDef = {
   ),
   prerequisites: ["writing-geometric-series-in-sigma-notation", "the-sum-of-the-first-n-terms-of-a-geometric-series"],
   encompasses: [{ topic: "the-sum-of-the-first-n-terms-of-a-geometric-series", weight: 0.5 }],
-  xp: 14,
   standards: ["CCSS.HSA.SSE.B.4"],
   intro: t(
     "You can write a geometric series in sigma notation, and you can add its first $n$ terms with $S_n = \\frac{a_1(1 - r^{n})}{1 - r}$. To evaluate a sum given in sigma notation, read the three numbers the formula needs from it: the first term, by substituting the lower limit; the ratio, which is the base of the power; and the number of terms.\n\nTake the sum of $5 \\cdot 2^{k-1}$ from $k = 1$ to $4$. The first term is $5 \\cdot 2^{0} = 5$, the ratio is $2$ and there are $4$ terms:\n\n$$\\sum_{k=1}^{4} 5 \\cdot 2^{k-1} = \\frac{5(1 - 2^{4})}{1 - 2} = 75$$\n\nIndeed $5 + 10 + 20 + 40 = 75$.",
@@ -2341,7 +2330,6 @@ export const solvingGeometricSeriesProblemsUsingExponentialEquationsAndInequalit
     { topic: "the-sum-of-the-first-n-terms-of-a-geometric-series", weight: 0.5 },
     { topic: "solving-exponential-equations-using-logarithms", weight: 0.5 },
   ],
-  xp: 18,
   standards: ["CCSS.HSA.SSE.B.4", "CCSS.HSF.LE.A.4"],
   intro: t(
     "You can add the first $n$ terms of a geometric series, and you can solve an equation such as $3^{x} = 50$ with logarithms. Now the unknown is the number of terms $n$ itself. It sits in the exponent of the sum formula, so first isolate the power $r^{n}$, then solve for $n$: by writing both sides as powers of $r$, or by taking logarithms.\n\nHow many terms of $1 + 2 + 4 + \\cdots$ add to $255$? With $a_1 = 1$ and $r = 2$, the sum formula gives\n\n$$\\frac{2^{n} - 1}{2 - 1} = 255$$\n\n$$2^{n} = 256 = 2^{8}$$\n\nSo $n = 8$. Indeed $1 + 2 + 4 + \\cdots + 128 = 255$.",
@@ -2580,7 +2568,6 @@ export const modelingWithGeometricSeries: TopicDef = {
     { topic: "modeling-exponential-growth-with-functions", weight: 0.3 },
     { topic: "the-sum-of-the-first-n-terms-of-a-geometric-series", weight: 0.5 },
   ],
-  xp: 18,
   standards: ["CCSS.HSA.SSE.B.4", "CCSS.HSF.LE.A.2"],
   intro: t(
     "You can model an amount that grows by a fixed percentage with an exponential function, and you can add a geometric series or solve for its number of terms. When a question asks for a **total** of such amounts, such as the pay over several years or the distance run over several weeks, the amounts are the terms of a geometric series and the total is its sum.\n\nA runner runs $10$ km in the first week and $10\\%$ more each week after that. The weekly distances $10, 11, 12.1, \\ldots$ have ratio $1.1$, so the total over $4$ weeks is\n\n$$S_4 = \\frac{10(1.1^{4} - 1)}{1.1 - 1} = 46.41 \\text{ km}$$\n\nIndeed $10 + 11 + 12.1 + 13.31 = 46.41$.",
@@ -2787,7 +2774,6 @@ export const modelingFinancialProblemsUsingGeometricSeries: TopicDef = {
     { topic: "modeling-with-geometric-series", weight: 0.5 },
     { topic: "modeling-with-compound-interest", weight: 0.5 },
   ],
-  xp: 18,
   standards: ["CCSS.HSA.SSE.B.4"],
   intro: t(
     "You can find what one amount grows to with compound interest, $P(1 + i)^{t}$, and you can add a geometric series. A savings plan makes many deposits, and each one earns interest for a different number of years. The balance is the sum of what they have each grown to, and these amounts form a geometric series with ratio $1 + i$.\n\nDeposit $\\$100$ at the end of each year at $10\\%$. Right after the $3$rd deposit, the three deposits have grown for $2$, $1$ and $0$ years:\n\n$$100 \\cdot 1.1^{2} + 100 \\cdot 1.1 + 100 = 121 + 110 + 100 = 331$$\n\nThe sum formula gives the same balance: $\\frac{100(1.1^{3} - 1)}{0.1} = 331$.",
@@ -2989,7 +2975,6 @@ export const pascalsTriangleAndTheBinomialCoefficients: TopicDef = {
   ),
   prerequisites: ["combinations", "expanding-binomials-using-pascals-triangle"],
   encompasses: [{ topic: "combinations", weight: 0.4 }],
-  xp: 14,
   standards: ["CCSS.HSA.APR.C.5"],
   intro: t(
     "You can count combinations with $\\binom{n}{k} = \\frac{n!}{k!\\,(n - k)!}$, and you can expand $(a + b)^{n}$ with a row of Pascal's triangle. These are the same numbers: the entries of Pascal's triangle are the binomial coefficients. So any entry can be found without building the rows above it, and facts about the triangle become facts about $\\binom{n}{k}$.\n\nRow $4$ of the triangle is $1, 4, 6, 4, 1$. Counting gives the same numbers:\n\n$$\\binom{4}{0} = 1, \\quad \\binom{4}{1} = 4, \\quad \\binom{4}{2} = 6, \\quad \\binom{4}{3} = 4, \\quad \\binom{4}{4} = 1$$\n\nFor example, there are $\\frac{4!}{2!\\,2!} = 6$ ways to choose $2$ of $4$ letters, and $6$ is the middle entry of row $4$.",
@@ -3238,7 +3223,6 @@ export const expandingABinomialUsingBinomialCoefficients: TopicDef = {
     { topic: "expanding-binomials-using-pascals-triangle", weight: 0.6 },
     { topic: "power-rules", weight: 0.3 },
   ],
-  xp: 16,
   standards: ["CCSS.HSA.APR.C.5"],
   intro: t(
     "You know that row $n$ of Pascal's triangle lists the binomial coefficients $\\binom{n}{0}, \\binom{n}{1}, \\ldots, \\binom{n}{n}$, and that these rows give the coefficients when a binomial is expanded. With the binomial coefficients there is no need to write out the rows: in $(a + b)^{n}$, the term with $b^{k}$ is $\\binom{n}{k}a^{n-k}b^{k}$, for any $n$. One term can even be found on its own.\n\nFor $(x + 2)^{3}$ the coefficients are row $3$, namely $1, 3, 3, 1$:\n\n$$(x + 2)^{3} = x^{3} + 3x^{2}(2) + 3x(2)^{2} + 2^{3} = x^{3} + 6x^{2} + 12x + 8$$\n\nSubstituting $x = 1$ checks it. The left side is $3^{3} = 27$, and the right side is $1 + 6 + 12 + 8 = 27$.",
@@ -3443,7 +3427,6 @@ export const theSpecialCaseOfTheBinomialTheorem: TopicDef = {
   ),
   prerequisites: ["expanding-a-binomial-using-binomial-coefficients", "sigma-notation"],
   encompasses: [{ topic: "expanding-a-binomial-using-binomial-coefficients", weight: 0.5 }],
-  xp: 14,
   standards: ["CCSS.HSA.APR.C.5"],
   intro: t(
     "You can expand $(a + b)^{n}$ with the binomial theorem, and you can write sums in sigma notation. The most used case has $a = 1$. Every power of $1$ is $1$, so only the binomial coefficients and the powers of $x$ are left:\n\n$$(1 + x)^{n} = \\sum_{k=0}^{n} \\binom{n}{k}x^{k}$$\n\nFor $n = 4$ the coefficients are row $4$ of Pascal's triangle:\n\n$$(1 + x)^{4} = 1 + 4x + 6x^{2} + 4x^{3} + x^{4}$$\n\nSubstituting $x = 1$ gives $2^{4} = 16$, and indeed $1 + 4 + 6 + 4 + 1 = 16$.",
@@ -3619,7 +3602,6 @@ export const approximatingValuesUsingTheBinomialTheorem: TopicDef = {
     { topic: "the-special-case-of-the-binomial-theorem", weight: 0.5 },
     { topic: "decimal-arithmetic", weight: 0.3 },
   ],
-  xp: 12,
   standards: ["CCSS.HSA.APR.C.5"],
   intro: t(
     "You can write the first terms of $(1 + x)^{n}$ in ascending powers of $x$. When $x$ is a small number, each power of it is much smaller than the one before. So the first few terms already give the value of the whole power to several decimal places, without multiplying it out.\n\nTake $1.01^{5} = (1 + 0.01)^{5}$. The first three terms are\n\n$$1 + 5(0.01) + 10(0.01)^{2} = 1 + 0.05 + 0.001 = 1.051$$\n\nThe true value is $1.0510100501$. The terms left out add only about $0.00001$.",

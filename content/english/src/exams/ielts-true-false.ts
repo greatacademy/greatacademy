@@ -457,7 +457,6 @@ export const trueFalseNotGiven: TopicDef = examTopic({
     { topic: "fact-and-opinion", weight: 0.2 },
     { topic: "making-inferences", weight: 0.2 },
   ],
-  xp: 10,
   points: [
     point(
       "true-false-not-given",

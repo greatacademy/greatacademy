@@ -87,7 +87,6 @@ export const introductionToBinaryOperations: TopicDef = {
   ),
   prerequisites: ["functional-relations"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -269,7 +268,6 @@ export const associativeBinaryOperations: TopicDef = {
   ),
   prerequisites: ["introduction-to-binary-operations"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -395,7 +393,6 @@ export const commutativeBinaryOperations: TopicDef = {
   ),
   prerequisites: ["introduction-to-binary-operations"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -534,7 +531,6 @@ export const identitiesOfBinaryOperations: TopicDef = {
   ),
   prerequisites: ["commutative-binary-operations"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -674,7 +670,6 @@ export const inversesUnderBinaryOperations: TopicDef = {
   ),
   prerequisites: ["identities-of-binary-operations"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -852,7 +847,6 @@ export const introductionToGroups: TopicDef = {
   ),
   prerequisites: ["associative-binary-operations", "inverses-under-binary-operations"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1057,7 +1051,6 @@ export const realRationalAndComplexGroups: TopicDef = {
   ),
   prerequisites: ["introduction-to-groups", "dividing-complex-numbers"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1270,7 +1263,6 @@ export const matrixGroups: TopicDef = {
   ),
   prerequisites: ["introduction-to-groups", "inverses-of-2x2-matrices"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1515,7 +1507,6 @@ export const functionGroups: TopicDef = {
   ),
   prerequisites: ["introduction-to-groups", "function-composition", "bijections"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1658,7 +1649,6 @@ export const generalGroups: TopicDef = {
   ),
   prerequisites: ["real-rational-and-complex-groups", "matrix-groups", "function-groups"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1850,7 +1840,6 @@ export const theOrderOfAGroup: TopicDef = {
   ),
   prerequisites: ["introduction-to-groups", "eulers-totient-function"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1984,7 +1973,6 @@ export const ordersOfGroupElements: TopicDef = {
   ),
   prerequisites: ["the-order-of-a-group"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2120,7 +2108,6 @@ export const computingInversesOfElementsInZn: TopicDef = {
   ),
   prerequisites: ["orders-of-group-elements", "multiplicative-inverses-modulo-n"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2254,7 +2241,6 @@ export const cayleyTables: TopicDef = {
   ),
   prerequisites: ["introduction-to-groups"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2442,7 +2428,6 @@ export const cayleyDiagrams: TopicDef = {
   ),
   prerequisites: ["cayley-tables", "orders-of-group-elements"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2617,7 +2602,6 @@ export const abelianGroups: TopicDef = {
   ),
   prerequisites: ["cayley-tables", "general-groups"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {

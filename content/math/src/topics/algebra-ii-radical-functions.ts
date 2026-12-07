@@ -246,7 +246,6 @@ export const simplifyingSquareRootExpressionsUsingPolynomialFactorization: Topic
     { topic: "factoring-perfect-square-trinomials-with-leading-coefficients", weight: 0.4 },
     { topic: "simplifying-square-roots-with-variables", weight: 0.3 },
   ],
-  xp: 14,
   standards: ["CCSS.HSA.SSE.A.2", "CCSS.HSN.RN.A.2"],
   intro: t(
     `You know two facts that work together here. A perfect-square trinomial factors as a square, such as $x^{2} + 10x + 25 = (x + 5)^{2}$, and the square root of a square is an absolute value, $\\sqrt{u^{2}} = |u|$. Putting them together turns a root of a long polynomial into a short expression without a root, which makes it easier to evaluate, to graph and to solve equations with.
@@ -552,7 +551,6 @@ export const solvingAdvancedRadicalEquations: TopicDef = {
     { topic: "solving-radical-equations", weight: 0.6 },
     { topic: "solving-quadratic-equations-by-factoring", weight: 0.4 },
   ],
-  xp: 20,
   standards: ["CCSS.HSA.REI.A.2"],
   intro: t(
     `You have solved radical equations by isolating the root and squaring, and quadratic equations by factoring. Many radical equations need both: after squaring, the equation becomes a quadratic. Such equations come up whenever a length found with the Pythagorean theorem is set equal to another length.
@@ -797,7 +795,6 @@ export const graphingTheSquareRootFunction: TopicDef = {
   ),
   prerequisites: ["range-of-a-function", "simplifying-square-roots"],
   encompasses: [],
-  xp: 12,
   standards: ["CCSS.HSF.IF.C.7.B"],
   intro: t(
     `You know how to simplify square roots and how to find the range of a function. Now treat the square root as a function, $f(x) = \\sqrt{x}$, and draw its graph. It describes, for example, the side of a square from its area: a square of area $x$ has side $\\sqrt{x}$.
@@ -1033,7 +1030,6 @@ export const graphTransformationsOfSquareRootFunctions: TopicDef = {
   ),
   prerequisites: ["graphing-the-square-root-function", "combining-reflections-with-other-graph-transformations"],
   encompasses: [{ topic: "combining-reflections-with-other-graph-transformations", weight: 0.4 }],
-  xp: 16,
   standards: ["CCSS.HSF.IF.C.7.B", "CCSS.HSF.BF.B.3"],
   intro: t(
     `From transformations of graphs you know that $y = a f(x - h) + k$ is the graph of $y = f(x)$ stretched by $a$, reflected when $a < 0$, and moved $h$ right and $k$ up. Applied to $f(x) = \\sqrt{x}$, this lets you draw any transformed square-root graph from the three points $(0, 0)$, $(1, 1)$ and $(4, 2)$, without making a new table of values.
@@ -1287,7 +1283,6 @@ export const graphingTheCubeRootFunction: TopicDef = {
   ),
   prerequisites: ["graph-transformations-of-square-root-functions", "cube-roots-of-algebraic-perfect-cubes"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSF.IF.C.7.B", "CCSS.HSF.BF.B.3"],
   intro: t(
     `You know how to take cube roots of perfect cubes and how to transform square-root graphs. The cube root is a function too, $f(x) = \\sqrt[3]{x}$, and it gives the edge of a cube from its volume. Unlike the square root, it accepts negative inputs, so its graph extends to both sides.
@@ -1554,7 +1549,6 @@ export const propertiesOfTransformedSquareRootFunctions: TopicDef = {
     { topic: "graph-transformations-of-square-root-functions", weight: 0.4 },
     { topic: "increasing-and-decreasing", weight: 0.3 },
   ],
-  xp: 14,
   standards: ["CCSS.HSF.IF.C.7.B", "CCSS.HSF.IF.B.4"],
   intro: t(
     `You know how to draw $y = a\\sqrt{x - h} + k$ from its endpoint, and what it means for a function to increase or decrease. Reading these properties straight from the equation, without drawing, tells you at once where the function is smallest or largest and whether it crosses the $y$-axis.
@@ -1780,7 +1774,6 @@ export const theDomainOfATransformedRadicalFunction: TopicDef = {
     "intersections-of-intervals",
   ],
   encompasses: [{ topic: "domain-of-a-function", weight: 0.4 }],
-  xp: 14,
   standards: ["CCSS.HSF.IF.A.1", "CCSS.HSF.IF.B.5"],
   intro: t(
     `You know that the domain of a function is the set of inputs where it is defined, and that a square root needs a radicand that is not negative. For a transformed radical function, that one condition becomes a linear inequality. Knowing the domain tells you where the graph exists before you draw it.
@@ -1992,7 +1985,6 @@ export const theRangeOfATransformedRadicalFunction: TopicDef = {
   ),
   prerequisites: ["the-domain-of-a-transformed-radical-function"],
   encompasses: [{ topic: "range-of-a-function", weight: 0.3 }],
-  xp: 14,
   standards: ["CCSS.HSF.IF.A.1", "CCSS.HSF.IF.C.7.B"],
   intro: t(
     `You know how to find the domain of a transformed radical function, and that the range is the set of outputs. The range tells you which equations $f(x) = T$ can be solved at all, and for a radical function it can be read from just two numbers in the equation.
@@ -2185,7 +2177,6 @@ export const rootsOfTransformedRadicalFunctions: TopicDef = {
     { topic: "solving-radical-equations", weight: 0.4 },
     { topic: "roots-of-a-function", weight: 0.3 },
   ],
-  xp: 14,
   standards: ["CCSS.HSA.REI.A.2", "CCSS.HSF.IF.C.7.B"],
   intro: t(
     `You know that a root of a function is an input where its value is $0$, how to solve radical equations, and how to find the range of a radical function. A root is where the graph meets the $x$-axis, so finding it is solving the equation $f(x) = 0$, and the range tells you in advance whether there is one.
@@ -2396,7 +2387,6 @@ export const inversesOfRadicalFunctions: TopicDef = {
     { topic: "domain-and-range-of-inverse-functions", weight: 0.4 },
     { topic: "the-range-of-a-transformed-radical-function", weight: 0.3 },
   ],
-  xp: 16,
   standards: ["CCSS.HSF.BF.B.4.A", "CCSS.HSF.BF.B.4.C"],
   intro: t(
     `You have found inverses of quadratic functions by swapping $x$ and $y$ and solving, keeping only half of the parabola. Radical functions work the other way round: squaring undoes a square root, so the inverse of a square-root function is half of a parabola. An inverse answers the reverse question, which input gives a chosen output.
@@ -2591,7 +2581,6 @@ export const findingIntersectionsOfLinesAndRadicalFunctions: TopicDef = {
   ),
   prerequisites: ["roots-of-transformed-radical-functions", "finding-intersections-of-lines-and-quadratic-functions"],
   encompasses: [{ topic: "solving-advanced-radical-equations", weight: 0.5 }],
-  xp: 16,
   standards: ["CCSS.HSA.REI.D.11", "CCSS.HSA.REI.A.2"],
   intro: t(
     `You have found where a line meets a parabola by setting the two expressions for $y$ equal, and you have solved radical equations that become quadratics, rejecting extraneous roots. A line and the graph of a square root meet exactly where their $y$ values agree, so the same work gives their common points.

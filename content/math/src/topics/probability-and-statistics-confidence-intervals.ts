@@ -58,7 +58,6 @@ export const probabilityAndStatisticsConfidenceIntervalTopics: TopicDef[] = [
     ),
     prerequisites: ["the-central-limit-theorem", "percentage-points-of-the-standard-normal-distribution"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "margin-of-error-known-variance",
@@ -205,7 +204,6 @@ export const probabilityAndStatisticsConfidenceIntervalTopics: TopicDef[] = [
     ),
     prerequisites: ["confidence-intervals-for-one-mean-known-population-variance", "the-students-t-distribution"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "t-confidence-interval-degrees-of-freedom",
@@ -349,7 +347,6 @@ export const probabilityAndStatisticsConfidenceIntervalTopics: TopicDef[] = [
     ),
     prerequisites: ["confidence-intervals-for-one-mean-known-population-variance", "finite-population-corrections-for-sample-means"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "fpc-confidence-interval-margin-reduction",
@@ -499,7 +496,6 @@ export const probabilityAndStatisticsConfidenceIntervalTopics: TopicDef[] = [
     ),
     prerequisites: ["point-estimates-of-population-proportions", "confidence-intervals-for-one-mean-known-population-variance"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "wald-proportion-variance-evaluation",
@@ -653,7 +649,6 @@ export const probabilityAndStatisticsConfidenceIntervalTopics: TopicDef[] = [
     ),
     prerequisites: ["confidence-intervals-for-one-proportion", "finite-population-corrections-for-sample-proportions"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "fpc-proportion-standard-error-formula",
@@ -814,7 +809,6 @@ export const probabilityAndStatisticsConfidenceIntervalTopics: TopicDef[] = [
     ),
     prerequisites: ["the-sample-variance", "the-chi-square-distribution"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "chi-square-variance-confidence-bounds",
@@ -983,7 +977,6 @@ export const probabilityAndStatisticsConfidenceIntervalTopics: TopicDef[] = [
     ),
     prerequisites: ["confidence-intervals-for-one-mean-known-population-variance"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "two-mean-known-variance-se",
@@ -1143,7 +1136,6 @@ export const probabilityAndStatisticsConfidenceIntervalTopics: TopicDef[] = [
     ),
     prerequisites: ["pooled-variance", "confidence-intervals-for-differences-between-two-means-known-population-variances"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "pooled-t-degrees-of-freedom",
@@ -1281,7 +1273,6 @@ export const probabilityAndStatisticsConfidenceIntervalTopics: TopicDef[] = [
       "confidence-intervals-for-one-mean-unknown-population-variance",
     ],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "welch-standard-error-formula",
@@ -1448,7 +1439,6 @@ export const probabilityAndStatisticsConfidenceIntervalTopics: TopicDef[] = [
     ),
     prerequisites: ["confidence-intervals-for-one-mean-known-population-variance"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "paired-known-variance-margin-of-error",
@@ -1600,7 +1590,6 @@ export const probabilityAndStatisticsConfidenceIntervalTopics: TopicDef[] = [
       "confidence-intervals-for-one-mean-unknown-population-variance",
     ],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "paired-differences-mean-calculation",
@@ -1765,7 +1754,6 @@ export const probabilityAndStatisticsConfidenceIntervalTopics: TopicDef[] = [
     ),
     prerequisites: ["confidence-intervals-for-one-proportion"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "two-proportion-variance-evaluation",
@@ -1925,7 +1913,6 @@ export const probabilityAndStatisticsConfidenceIntervalTopics: TopicDef[] = [
     ),
     prerequisites: ["confidence-intervals-for-one-mean-known-population-variance"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "evaluating-required-sample-size-mean",
@@ -2085,7 +2072,6 @@ export const probabilityAndStatisticsConfidenceIntervalTopics: TopicDef[] = [
     ),
     prerequisites: ["sample-size-determination-for-estimating-means", "finite-population-corrections-for-sample-means"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "evaluating-finite-sample-size-means",
@@ -2216,7 +2202,6 @@ export const probabilityAndStatisticsConfidenceIntervalTopics: TopicDef[] = [
     ),
     prerequisites: ["confidence-intervals-for-one-proportion", "sample-size-determination-for-estimating-means"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "conservative-sample-size-proportion",
@@ -2359,7 +2344,6 @@ export const probabilityAndStatisticsConfidenceIntervalTopics: TopicDef[] = [
       "sample-size-determination-for-estimating-means-finite-populations",
     ],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "evaluating-finite-sample-size-proportions",

@@ -96,7 +96,6 @@ export const spec = (b: Grade3Batch): BatchSpec => ({
   prerequisites: ["context-clues"],
   encompasses: fromClues,
   words: wordLines(b.lines, b.notes),
-  xp: 15,
 });
 
 /** batchesOf builds the topics and the word lists of batches. */

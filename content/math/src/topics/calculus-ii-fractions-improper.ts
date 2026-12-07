@@ -137,7 +137,6 @@ export const expressingRationalFunctionsAsSumsOfPartialFractions: TopicDef = {
   ),
   prerequisites: ["adding-rational-expressions-with-unlike-denominators"],
   encompasses: [],
-  xp: 10,
   standards: [],
   intro: t(
     `Fractions over unlike denominators add over the product of the denominators: $\\frac{2}{x - 1} + \\frac{3}{x + 1}$ has numerator $2(x + 1) + 3(x - 1)$ over $(x - 1)(x + 1)$, and that numerator is $5x - 1$.
@@ -272,7 +271,6 @@ export const expressingRationalFunctionsWithRepeatedFactorsAsSumsOfPartialFracti
   ),
   prerequisites: ["expressing-rational-functions-as-sums-of-partial-fractions"],
   encompasses: [{ topic: "expressing-rational-functions-as-sums-of-partial-fractions", weight: 0.5 }],
-  xp: 10,
   standards: [],
   intro: t(
     `Over distinct linear factors, a fraction splits by substituting the roots. For $\\frac{x + 5}{(x - 1)(x + 2)}$, write $x + 5 = A(x + 2) + B(x - 1)$: setting $x = 1$ gives $6 = 3A$, so $A = 2$, and setting $x = -2$ gives $3 = -3B$, so $B = -1$.
@@ -415,7 +413,6 @@ export const expressingRationalFunctionsWithIrreducibleQuadraticFactorsAsSumsOfP
   ),
   prerequisites: ["expressing-rational-functions-as-sums-of-partial-fractions"],
   encompasses: [{ topic: "expressing-rational-functions-as-sums-of-partial-fractions", weight: 0.5 }],
-  xp: 10,
   standards: [],
   intro: t(
     `A fraction over distinct linear factors splits by substituting the roots. For $\\frac{3x + 1}{x(x + 1)}$, write $3x + 1 = A(x + 1) + Bx$: setting $x = 0$ gives $A = 1$, and setting $x = -1$ gives $-2 = -B$, so $B = 2$.
@@ -511,7 +508,6 @@ export const integratingRationalFunctionsUsingPartialFractions: TopicDef = {
     { topic: "expressing-rational-functions-as-sums-of-partial-fractions", weight: 0.5 },
     { topic: "integrating-linear-rational-functions-using-substitution", weight: 0.3 },
   ],
-  xp: 10,
   standards: [],
   intro: t(
     `A constant over a linear expression integrates to a logarithm: with $u = x + 2$, $\\int \\frac{3}{x + 2} \\, dx$ is $3\\ln|x + 2| + C$.
@@ -651,7 +647,6 @@ export const integratingRationalFunctionsWithRepeatedFactors: TopicDef = {
     { topic: "integrating-rational-functions-using-partial-fractions", weight: 0.4 },
     { topic: "expressing-rational-functions-with-repeated-factors-as-sums-of-partial-fractions", weight: 0.4 },
   ],
-  xp: 10,
   standards: [],
   intro: t(
     `A fraction over a squared factor splits with one term for each power: $\\frac{3x - 4}{(x - 2)^{2}}$ is $\\frac{3}{x - 2} + \\frac{2}{(x - 2)^{2}}$, since $3(x - 2) + 2$ is $3x - 4$.
@@ -792,7 +787,6 @@ export const integratingRationalFunctionsWithIrreducibleQuadraticFactors: TopicD
     { topic: "expressing-rational-functions-with-irreducible-quadratic-factors-as-sums-of-partial-fractions", weight: 0.4 },
     { topic: "integration-by-substitution-with-inverse-trigonometric-functions", weight: 0.2 },
   ],
-  xp: 12,
   standards: [],
   intro: t(
     `A constant over $x^{2} + m^{2}$ integrates to an arctangent: with $x = 3u$, $\\int \\frac{1}{x^{2} + 9} \\, dx$ is $\\frac{1}{3}\\arctan\\frac{x}{3} + C$.
@@ -938,7 +932,6 @@ export const improperIntegrals: TopicDef = {
     { topic: "the-fundamental-theorem-of-calculus", weight: 0.3 },
     { topic: "limits-at-infinity-and-horizontal-asymptotes-of-rational-functions", weight: 0.2 },
   ],
-  xp: 10,
   standards: [],
   intro: t(
     `The fundamental theorem evaluates a definite integral from an antiderivative: $\\int_{1}^{4} \\frac{1}{x^{2}} \\, dx$ is $\\left[-\\frac{1}{x}\\right]_{1}^{4}$, which is $-\\frac{1}{4} + 1$, or $\\frac{3}{4}$.
@@ -1174,7 +1167,6 @@ export const improperIntegralsInvolvingExponentialFunctions: TopicDef = {
     { topic: "improper-integrals", weight: 0.5 },
     { topic: "integrating-exponential-functions-using-linear-substitution", weight: 0.3 },
   ],
-  xp: 10,
   standards: [],
   intro: t(
     `An integral over an infinite interval is a limit: $\\int_{1}^{\\infty} \\frac{1}{x^{2}} \\, dx$ is the limit of $1 - \\frac{1}{t}$ as $t \\to \\infty$, which is $1$.
@@ -1360,7 +1352,6 @@ export const improperIntegralsInvolvingArctangent: TopicDef = {
     { topic: "improper-integrals", weight: 0.5 },
     { topic: "integration-by-substitution-with-inverse-trigonometric-functions", weight: 0.3 },
   ],
-  xp: 10,
   standards: [],
   intro: t(
     `A constant over $x^{2} + m^{2}$ integrates to an arctangent: with $x = 2u$, $\\int \\frac{1}{x^{2} + 4} \\, dx$ is $\\frac{1}{2}\\arctan\\frac{x}{2} + C$.
@@ -1494,7 +1485,6 @@ export const improperIntegralsOverTheRealLine: TopicDef = {
     { topic: "improper-integrals-involving-arctangent", weight: 0.5 },
     { topic: "integrating-functions-by-completing-the-square", weight: 0.3 },
   ],
-  xp: 10,
   standards: [],
   intro: t(
     `Over a half line the arctangent gives a finite area: $\\int_{0}^{\\infty} \\frac{1}{x^{2} + 9} \\, dx$ is $\\frac{1}{3}\\left(\\frac{\\pi}{2} - 0\\right)$, which is $\\frac{\\pi}{6}$.
@@ -1633,7 +1623,6 @@ export const improperIntegralsOfTheSecondKind: TopicDef = {
   ),
   prerequisites: ["improper-integrals"],
   encompasses: [{ topic: "improper-integrals", weight: 0.5 }],
-  xp: 10,
   standards: [],
   intro: t(
     `Over an infinite interval, an integral is a limit: $\\int_{1}^{\\infty} \\frac{1}{x^{2}} \\, dx$ is the limit of $\\int_{1}^{t} \\frac{1}{x^{2}} \\, dx$ as $t \\to \\infty$, which is $1$.
@@ -1879,7 +1868,6 @@ export const improperIntegralsOfTheSecondKindDiscontinuitiesAtInteriorPoints: To
   ),
   prerequisites: ["improper-integrals-of-the-second-kind"],
   encompasses: [{ topic: "improper-integrals-of-the-second-kind", weight: 0.6 }],
-  xp: 10,
   standards: [],
   intro: t(
     `An integrand that is unbounded at an endpoint gives a limit: $\\int_{0}^{4} \\frac{1}{\\sqrt{x}} \\, dx$ is the limit of $\\left[2\\sqrt{x}\\right]_{t}^{4}$ as $t \\to 0^{+}$, which is $4$.

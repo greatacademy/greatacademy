@@ -758,7 +758,6 @@ const tooAndEnough: TopicDef = {
     { topic: "adjectives-before-nouns", weight: 0.2 },
     { topic: "a2-words-quantities", weight: 0.2 },
   ],
-  xp: 20,
   strand: "grammar",
   knowledgePoints: [
     point(
@@ -927,7 +926,6 @@ const oneAndOnes: TopicDef = {
     { topic: "adjectives-before-nouns", weight: 0.3 },
     { topic: "too-and-enough", weight: 0.1 },
   ],
-  xp: 20,
   strand: "grammar",
   knowledgePoints: [
     point(

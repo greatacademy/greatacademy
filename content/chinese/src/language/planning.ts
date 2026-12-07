@@ -155,7 +155,6 @@ export const planningTopics: readonly GradeTopic[] = [
       ),
       prerequisites: ["revising-6"],
       encompasses: [],
-      xp: 12,
       strand: "writing",
       knowledgePoints: [
         point(

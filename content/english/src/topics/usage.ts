@@ -1103,7 +1103,6 @@ export const usageTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["adjectives-and-adverbs"],
     encompasses: [{ topic: "adjectives-and-adverbs", weight: 0.2 }],
-    xp: 10,
     knowledgePoints: [
       point(
         "er-and-est",
@@ -1182,7 +1181,6 @@ export const usageTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["nouns-and-pronouns"],
     encompasses: [{ topic: "nouns-and-pronouns", weight: 0.2 }],
-    xp: 10,
     knowledgePoints: [
       point(
         "singular-possessive",
@@ -1259,7 +1257,6 @@ export const usageTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["nouns-and-pronouns"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       point(
         "there-their-theyre",
@@ -1361,7 +1358,6 @@ export const usageTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["simple-verb-tenses"],
     encompasses: [{ topic: "simple-verb-tenses", weight: 0.3 }],
-    xp: 10,
     knowledgePoints: [
       point(
         "spotting-shifts",

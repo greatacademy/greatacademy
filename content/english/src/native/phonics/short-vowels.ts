@@ -98,7 +98,6 @@ const readingWords = phonicsTopic({
   ),
   prerequisites: ["first-and-last-letters"],
   encompasses: [{ topic: "first-and-last-letters", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     point(
       "choosing-the-word-for-a-picture",
@@ -162,7 +161,6 @@ const spellingWords = phonicsTopic({
   ),
   prerequisites: ["reading-short-vowel-words"],
   encompasses: [{ topic: "reading-short-vowel-words", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     point(
       "the-missing-vowel",

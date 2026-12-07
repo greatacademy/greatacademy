@@ -250,7 +250,6 @@ export const gradeFiveLanguage: readonly GradeTopic[] = [
       ),
       prerequisites: ["language-3-similar-characters"],
       encompasses: [],
-      xp: 12,
       strand: "characters",
       knowledgePoints: [
         point(
@@ -295,7 +294,6 @@ export const gradeFiveLanguage: readonly GradeTopic[] = [
       ),
       prerequisites: ["dictionary-words"],
       encompasses: [],
-      xp: 12,
       strand: "reading",
       knowledgePoints: [
         point(

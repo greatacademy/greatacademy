@@ -327,7 +327,6 @@ export const definingVectorValuedFunctions: TopicDef = {
     "calculating-limits-of-rational-functions-by-factoring",
   ],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -516,7 +515,6 @@ export const differentiatingVectorValuedFunctions: TopicDef = {
     "the-chain-rule-with-trigonometric-functions",
   ],
   encompasses: [{ topic: "defining-vector-valued-functions", weight: 0.4 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -659,7 +657,6 @@ export const integratingVectorValuedFunctions: TopicDef = {
   ),
   prerequisites: ["differentiating-vector-valued-functions", "the-fundamental-theorem-of-calculus"],
   encompasses: [{ topic: "the-fundamental-theorem-of-calculus", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -820,7 +817,6 @@ export const calculatingVelocityForPlaneMotionUsingDifferentiation: TopicDef = {
     "velocity-and-acceleration-for-plane-motion",
   ],
   encompasses: [{ topic: "differentiating-vector-valued-functions", weight: 0.4 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -977,7 +973,6 @@ export const calculatingAccelerationForPlaneMotionUsingDifferentiation: TopicDef
     "calculating-acceleration-for-straight-line-motion-using-differentiation",
   ],
   encompasses: [{ topic: "calculating-velocity-for-plane-motion-using-differentiation", weight: 0.5 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1169,7 +1164,6 @@ export const findingVelocityVectorsInTwoDimensionsUsingIntegration: TopicDef = {
     "calculating-velocity-using-integration",
   ],
   encompasses: [{ topic: "integrating-vector-valued-functions", weight: 0.4 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1297,7 +1291,6 @@ export const findingDisplacementVectorsInTwoDimensionsUsingIntegration: TopicDef
     "calculating-the-displacement-of-a-particle-using-integration",
   ],
   encompasses: [{ topic: "finding-velocity-vectors-in-two-dimensions-using-integration", weight: 0.5 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1431,7 +1424,6 @@ export const applyingNewtonsSecondLawInThePlane: TopicDef = {
   ),
   prerequisites: ["finding-velocity-vectors-in-two-dimensions-using-integration", "newtons-second-law"],
   encompasses: [{ topic: "newtons-second-law", weight: 0.4 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {

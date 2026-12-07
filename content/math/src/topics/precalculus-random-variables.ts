@@ -156,7 +156,6 @@ const probabilityMassFunctions: TopicDef = {
   ),
   prerequisites: ["mutually-exclusive-events"],
   encompasses: [],
-  xp: 16,
   standards: ["CCSS.HSS.MD.A.1"],
   intro: t(
     `Toss two fair coins and let $X$ be the number of heads. The four equally likely outcomes HH, HT, TH and TT give $X = 2, 1, 1, 0$, so $X$ takes the value $0$ with probability $\\frac{1}{4}$, the value $1$ with probability $\\frac{2}{4} = \\frac{1}{2}$ and the value $2$ with probability $\\frac{1}{4}$.
@@ -356,7 +355,6 @@ const cumulativeDistributionFunctions: TopicDef = {
   ),
   prerequisites: ["probability-mass-functions-of-discrete-random-variables"],
   encompasses: [{ topic: "probability-mass-functions-of-discrete-random-variables", weight: 0.5 }],
-  xp: 16,
   standards: ["CCSS.HSS.MD.A.1"],
   intro: t(
     `$X$ takes the values $1, 2, 3$ with probabilities $0.2, 0.5, 0.3$. Keeping a running total gives the chance that $X$ is at most each value: $0.2$ up to $1$, then $0.2 + 0.5 = 0.7$ up to $2$, then $0.7 + 0.3 = 1$ up to $3$.
@@ -631,7 +629,6 @@ const expectedValues: TopicDef = {
     { topic: "probability-mass-functions-of-discrete-random-variables", weight: 0.2 },
     { topic: "mean-of-a-data-set", weight: 0.2 },
   ],
-  xp: 18,
   standards: ["CCSS.HSS.MD.A.2", "CCSS.HSS.MD.B.5"],
   intro: t(
     `A spinner lands on $0$ half the time, on $1$ three tenths of the time and on $4$ the rest of the time, two tenths. Over $100$ spins we expect about $50$ zeros, $30$ ones and $20$ fours, whose total is $0 + 30 + 80 = 110$, an average of $1.1$ per spin.
@@ -817,7 +814,6 @@ const theBinomialDistribution: TopicDef = {
     { topic: "combinations", weight: 0.3 },
     { topic: "tree-diagrams-for-independent-events", weight: 0.2 },
   ],
-  xp: 20,
   standards: ["CCSS.HSS.MD.A.3", "CCSS.HSS.MD.A.4"],
   intro: t(
     `A fair coin is tossed $3$ times. Exactly two heads happen in three orders, HHT, HTH and THH, and each order has probability $\\frac{1}{2} \\cdot \\frac{1}{2} \\cdot \\frac{1}{2} = \\frac{1}{8}$, so $P(\\text{two heads}) = \\frac{3}{8}$.
@@ -1194,7 +1190,6 @@ const modelingWithTheBinomialDistribution: TopicDef = {
   ),
   prerequisites: ["the-binomial-distribution"],
   encompasses: [{ topic: "the-binomial-distribution", weight: 0.6 }],
-  xp: 18,
   standards: ["CCSS.HSS.MD.A.3", "CCSS.HSS.MD.B.6"],
   intro: t(
     `A student guesses all $4$ answers of a quiz in which each question has $4$ options. Each guess is right with probability $\\frac{1}{4}$, independently, so the number right is $X \\sim B\\left(4, \\frac{1}{4}\\right)$, and the chance of getting every question wrong is $P(X = 0) = \\left(\\frac{3}{4}\\right)^4 = \\frac{81}{256}$.
@@ -1490,7 +1485,6 @@ const theGeometricDistribution: TopicDef = {
   ),
   prerequisites: ["the-binomial-distribution", "the-sum-of-the-first-n-terms-of-a-geometric-series"],
   encompasses: [{ topic: "tree-diagrams-for-independent-events", weight: 0.2 }],
-  xp: 18,
   standards: ["CCSS.HSS.MD.A.3"],
   intro: t(
     `A die is rolled until the first six. The first six comes on the third roll when the first two rolls are not sixes and the third is: $\\frac{5}{6} \\cdot \\frac{5}{6} \\cdot \\frac{1}{6} = \\frac{25}{216}$.
@@ -1775,7 +1769,6 @@ const modelingWithTheGeometricDistribution: TopicDef = {
   ),
   prerequisites: ["the-geometric-distribution"],
   encompasses: [{ topic: "the-geometric-distribution", weight: 0.6 }],
-  xp: 18,
   standards: ["CCSS.HSS.MD.A.3"],
   intro: t(
     `An archer hits the target with each arrow with probability $0.4$ and shoots until the first hit. The chance that she needs more than $2$ arrows is the chance that the first two miss, $0.6 \\cdot 0.6 = 0.36$, so she hits within $2$ arrows with probability $0.64$.
@@ -2063,7 +2056,6 @@ const theStandardNormalDistribution: TopicDef = {
   ),
   prerequisites: ["cumulative-distribution-functions-for-discrete-random-variables"],
   encompasses: [{ topic: "the-complement-of-an-event", weight: 0.2 }],
-  xp: 16,
   standards: ["CCSS.HSS.ID.A.4"],
   intro: t(
     `The heights of a large group are spread in a bell shape around their average. After rescaling to mean $0$ and standard deviation $1$, the curve is the standard normal curve, and probabilities are areas under it. A table gives $\\Phi(1) = 0.8413$: $84.13\\%$ of the area lies to the left of $1$, so $15.87\\%$ lies to the right.
@@ -2176,7 +2168,6 @@ const symmetryOfTheStandardNormal: TopicDef = {
   ),
   prerequisites: ["the-standard-normal-distribution"],
   encompasses: [{ topic: "the-standard-normal-distribution", weight: 0.6 }],
-  xp: 16,
   standards: ["CCSS.HSS.ID.A.4"],
   intro: t(
     `Fold the standard normal curve along the vertical line at $0$: the two halves match. So the area to the left of $-1$ equals the area to the right of $1$, and with $\\Phi(1) = 0.8413$, $P(Z < -1) = 1 - 0.8413 = 0.1587$.
@@ -2349,7 +2340,6 @@ const theNormalDistribution: TopicDef = {
   ),
   prerequisites: ["symmetry-properties-of-the-standard-normal-distribution"],
   encompasses: [],
-  xp: 18,
   standards: ["CCSS.HSS.ID.A.4"],
   intro: t(
     `Test scores are normal with mean $70$ and standard deviation $10$. A score of $85$ is $\\frac{85 - 70}{10} = 1.5$ standard deviations above the mean, so the fraction of scores below $85$ is the area to the left of $1.5$ under the standard normal curve, $\\Phi(1.5) = 0.9332$.
@@ -2522,7 +2512,6 @@ const meanAndVarianceOfTheNormal: TopicDef = {
   ),
   prerequisites: ["the-normal-distribution"],
   encompasses: [],
-  xp: 18,
   standards: ["CCSS.HSS.ID.A.4"],
   intro: t(
     `A machine fills bags whose masses are normal with mean $500$ g and standard deviation $5$ g, written $N(500, 25)$: the second number is the variance $5^2 = 25$. If $P(X < 510) = 0.9772 = \\Phi(2)$, then $510$ lies $2$ standard deviations above the mean, and indeed $500 + 2 \\cdot 5 = 510$.
@@ -2719,7 +2708,6 @@ const percentagePoints: TopicDef = {
   ),
   prerequisites: ["symmetry-properties-of-the-standard-normal-distribution"],
   encompasses: [{ topic: "symmetry-properties-of-the-standard-normal-distribution", weight: 0.4 }],
-  xp: 16,
   standards: ["CCSS.HSS.ID.A.4"],
   intro: t(
     `So far we have gone from a value to a probability: $\\Phi(1.2) = 0.8849$. Now we go the other way. Which value $a$ has $P(Z < a) = 0.8849$? Find $0.8849$ among the values of $\\Phi$ in the table and read off $a = 1.2$.
@@ -2932,7 +2920,6 @@ const modelingWithTheNormalDistribution: TopicDef = {
     { topic: "the-normal-distribution", weight: 0.6 },
     { topic: "percentage-points-of-the-standard-normal-distribution", weight: 0.4 },
   ],
-  xp: 20,
   standards: ["CCSS.HSS.ID.A.4"],
   intro: t(
     `Apples from an orchard have masses that are normal with mean $180$ g and standard deviation $20$ g. An apple heavier than $210$ g is $\\frac{210 - 180}{20} = 1.5$ standard deviations above the mean, so the chance that a random apple is that heavy is $1 - \\Phi(1.5) = 0.0668$, and in a crate of $500$ apples about $500 \\cdot 0.0668 = 33.4$ are expected to be.
@@ -3178,7 +3165,6 @@ const theEmpiricalRule: TopicDef = {
   ),
   prerequisites: ["the-normal-distribution"],
   encompasses: [{ topic: "the-normal-distribution", weight: 0.3 }],
-  xp: 16,
   standards: ["CCSS.HSS.ID.A.4"],
   intro: t(
     `IQ scores are normal with mean $100$ and standard deviation $15$. Without any table, about $68\\%$ of people score between $85$ and $115$, one standard deviation either side of the mean, and about $95\\%$ between $70$ and $130$.

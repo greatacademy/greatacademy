@@ -96,7 +96,6 @@ export const theDomainOfAVectorValuedFunction: TopicDef = {
   ),
   prerequisites: ["defining-vector-valued-functions", "describing-sets-using-set-builder-notation"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "finding-the-domain-of-a-vector-valued-function",
@@ -266,7 +265,6 @@ export const limitsOfVectorValuedFunctions: TopicDef = {
   ),
   prerequisites: ["the-domain-of-a-vector-valued-function", "special-limits-involving-cosine"],
   encompasses: [{ topic: "defining-vector-valued-functions", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "limits-component-by-component",
@@ -552,7 +550,6 @@ export const continuityAndDifferentiabilityOfVectorValuedFunctions: TopicDef = {
   ),
   prerequisites: ["defining-vector-valued-functions", "defining-continuity-at-a-point"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "identifying-points-of-discontinuity-or-non-differentiability",
@@ -698,7 +695,6 @@ export const differentiationRulesForVectorValuedFunctions: TopicDef = {
   ),
   prerequisites: ["differentiating-vector-valued-functions", "the-cross-product-of-two-vectors"],
   encompasses: [{ topic: "differentiating-vector-valued-functions", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "derivative-of-dot-and-cross-products",
@@ -862,7 +858,6 @@ export const integrationRulesForVectorValuedFunctions: TopicDef = {
   ),
   prerequisites: ["integrating-vector-valued-functions"],
   encompasses: [{ topic: "integrating-vector-valued-functions", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "evaluating-definite-integrals-of-vector-functions",
@@ -1025,7 +1020,6 @@ export const theArcLengthOfAVectorValuedFunction: TopicDef = {
   ),
   prerequisites: ["differentiating-vector-valued-functions", "the-arc-length-of-a-planar-curve"],
   encompasses: [{ topic: "the-arc-length-of-a-planar-curve", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "computing-arc-length-of-a-space-curve",
@@ -1176,7 +1170,6 @@ export const tangentVectorsAndTangentLinesToCurves: TopicDef = {
   ),
   prerequisites: ["differentiating-vector-valued-functions", "the-vector-equation-of-a-line"],
   encompasses: [{ topic: "differentiating-vector-valued-functions", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "finding-tangent-vectors-to-space-curves",
@@ -1327,7 +1320,6 @@ export const unitTangentVectors: TopicDef = {
   ),
   prerequisites: ["tangent-vectors-and-tangent-lines-to-curves"],
   encompasses: [{ topic: "tangent-vectors-and-tangent-lines-to-curves", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "calculating-unit-tangent-vectors",
@@ -1508,7 +1500,6 @@ export const principalNormalVectors: TopicDef = {
   ),
   prerequisites: ["unit-tangent-vectors"],
   encompasses: [{ topic: "unit-tangent-vectors", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "calculating-principal-normal-vectors",
@@ -1677,7 +1668,6 @@ export const binormalVectors: TopicDef = {
   ),
   prerequisites: ["principal-normal-vectors", "the-cross-product-of-two-vectors"],
   encompasses: [{ topic: "principal-normal-vectors", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "computing-binormal-vectors",
@@ -1833,7 +1823,6 @@ export const theOsculatingPlane: TopicDef = {
   ),
   prerequisites: ["binormal-vectors", "the-cartesian-equation-of-a-plane"],
   encompasses: [{ topic: "binormal-vectors", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "finding-the-equation-of-the-osculating-plane",
@@ -1988,7 +1977,6 @@ export const parameterizationByArcLength: TopicDef = {
   ),
   prerequisites: ["the-arc-length-of-a-vector-valued-function"],
   encompasses: [{ topic: "the-arc-length-of-a-vector-valued-function", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "reparameterizing-curves-by-arc-length",
@@ -2146,7 +2134,6 @@ export const introductionToCurvature: TopicDef = {
   ),
   prerequisites: ["unit-tangent-vectors", "the-arc-length-of-a-vector-valued-function"],
   encompasses: [{ topic: "unit-tangent-vectors", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "defining-and-calculating-curvature",
@@ -2297,7 +2284,6 @@ export const findingCurvatureUsingTheCrossProduct: TopicDef = {
   ),
   prerequisites: ["introduction-to-curvature", "the-cross-product-of-two-vectors"],
   encompasses: [{ topic: "introduction-to-curvature", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "computing-curvature-via-cross-product",
@@ -2454,7 +2440,6 @@ export const radiusOfCurvature: TopicDef = {
   ),
   prerequisites: ["introduction-to-curvature"],
   encompasses: [{ topic: "introduction-to-curvature", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "calculating-the-radius-of-curvature",
@@ -2595,7 +2580,6 @@ export const theCurvatureOfAPlaneCurve: TopicDef = {
   ),
   prerequisites: ["introduction-to-curvature", "second-and-higher-order-derivatives"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "computing-curvature-of-function-graphs",
@@ -2749,7 +2733,6 @@ export const vectorFields: TopicDef = {
   ),
   prerequisites: ["defining-vector-valued-functions", "three-dimensional-vectors-in-component-form"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "evaluating-vector-fields-at-points",
@@ -2892,7 +2875,6 @@ export const visualizingVectorFields: TopicDef = {
   ),
   prerequisites: ["vector-fields"],
   encompasses: [{ topic: "vector-fields", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "interpreting-vector-field-plots",
@@ -3127,7 +3109,6 @@ export const gradientVectorFields: TopicDef = {
   ),
   prerequisites: ["vector-fields"],
   encompasses: [{ topic: "vector-fields", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "computing-gradient-fields",
@@ -3263,7 +3244,6 @@ export const conservativeVectorFieldsInTheCartesianPlane: TopicDef = {
   ),
   prerequisites: ["gradient-vector-fields"],
   encompasses: [{ topic: "gradient-vector-fields", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "testing-for-conservative-vector-fields",
@@ -3402,7 +3382,6 @@ export const calculatingPotentialFunctions: TopicDef = {
   ),
   prerequisites: ["conservative-vector-fields-in-the-cartesian-plane"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "finding-potential-functions-by-integration",
@@ -3547,7 +3526,6 @@ export const connectedAndSimplyConnectedRegions: TopicDef = {
   ),
   prerequisites: ["conservative-vector-fields-in-the-cartesian-plane"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "classifying-topological-properties-of-planar-regions",
@@ -3808,7 +3786,6 @@ export const streamFunctions: TopicDef = {
   ),
   prerequisites: ["calculating-potential-functions"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "finding-stream-functions-for-incompressible-flows",
@@ -3955,7 +3932,6 @@ export const theDivergenceOfAVectorField: TopicDef = {
   ),
   prerequisites: ["vector-fields"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "computing-the-divergence-of-a-vector-field",
@@ -4095,7 +4071,6 @@ export const propertiesOfTheDivergenceOperator: TopicDef = {
   ),
   prerequisites: ["the-divergence-of-a-vector-field"],
   encompasses: [{ topic: "the-divergence-of-a-vector-field", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "solenoidal-fields-and-divergence-properties",
@@ -4234,7 +4209,6 @@ export const theCurlOfAVectorField: TopicDef = {
   ),
   prerequisites: ["the-cross-product-of-two-vectors", "vector-fields"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "computing-the-curl-of-a-vector-field",
@@ -4379,7 +4353,6 @@ export const propertiesOfTheCurlOperator: TopicDef = {
   ),
   prerequisites: ["the-curl-of-a-vector-field", "properties-of-the-divergence-operator"],
   encompasses: [{ topic: "the-curl-of-a-vector-field", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "identities-and-irrotational-fields",

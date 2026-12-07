@@ -2,7 +2,7 @@
 // together, with a reading unit on the theme, whose passages the unit's listening plays and whose sentences its speaking
 // reads aloud. The phonics topics are those of the phonics course and keep their ids.
 
-import { type CourseDef, type Text, t, type UnitDef } from "@ga/content";
+import { type CourseDef, type Text, t, type UnitDef, YOUNG_PACE } from "@ga/content";
 
 const phonics = t("Phonics", "自然拼读");
 const grammar = t("Grammar", "语法");
@@ -104,6 +104,7 @@ const units: readonly UnitDef[] = [
 /** courseGrade2 is the English course of grade 2. */
 export const courseGrade2: CourseDef = {
   id: "english-grade-2",
+  pace: YOUNG_PACE,
   title: t("English, Grade 2", "英语：二年级"),
   description: t(
     "Grade 2 English for native speakers, in six themes from *Long Ago and Today* to *Letters and Celebrations*. Each theme teaches phonics, from words with a silent e and vowel teams to whole short sentences; grammar, with past verbs that change, *is*, *are*, *was* and *were*, reflexive pronouns, comparing with *-er* and *-est*, plurals that change, collective nouns, adjectives and adverbs, contractions, *and*, *but* and *or*, moving the parts of a sentence, capitals for holidays and places, the commas of a letter, and formal and informal English; words, with clues in the sentence, the dictionary and glossary, compound words, the prefixes *un-* and *re-* and shades of meaning; reading stories, fables and poems for their beginning, middle and end, their lesson, how characters feel and see things differently, and the sounds of a poem; and reading texts of facts for what each paragraph is about, why the author wrote them, their features and diagrams, the steps of a procedure, the reasons for each point, and two texts on one topic. In writing, children fix their own sentences, and write an opinion with reasons, a how-to or a report, and a story with an ending, which a model judges. Each theme closes by listening to its passages read aloud and reading its sentences aloud.",

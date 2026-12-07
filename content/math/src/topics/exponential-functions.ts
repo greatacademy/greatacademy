@@ -212,7 +212,6 @@ export const writingRadicalsUsingFractionalExponents: TopicDef = {
   ),
   prerequisites: ["cube-roots-of-algebraic-perfect-cubes"],
   encompasses: [{ topic: "square-roots-and-cube-roots", weight: 0.4 }],
-  xp: 15,
   standards: ["CCSS.HSN.RN.A.1", "CCSS.HSN.RN.A.2"],
   intro: t(
     `So far an exponent has counted factors: $2^{3} = 2 \\cdot 2 \\cdot 2$, and $x^{m} \\cdot x^{n} = x^{m + n}$ because the factors of the two powers are simply put together. A fractional exponent such as $9^{\\frac{1}{2}}$ cannot count factors, since there is no "half a factor". Instead we **define** it so that the rules of exponents keep working.
@@ -458,7 +457,6 @@ export const productRuleWithAlgebraicExpressions: TopicDef = {
     { topic: "product-and-quotient-rules", weight: 0.5 },
     { topic: "zero-and-negative-exponents", weight: 0.3 },
   ],
-  xp: 12,
   standards: ["CCSS.HSN.RN.A.2", "CCSS.8.EE.A.1"],
   intro: t(
     `The product rule $x^{m} \\cdot x^{n} = x^{m + n}$ was first a matter of counting: $x^{2} \\cdot x^{3}$ is two factors of $x$ followed by three more, five in all. Negative and fractional exponents were then defined so that the rule keeps holding, so it can now be used with **any** exponents.
@@ -665,7 +663,6 @@ export const quotientRuleWithAlgebraicExpressions: TopicDef = {
     { topic: "zero-and-negative-exponents", weight: 0.4 },
     { topic: "combining-like-terms", weight: 0.2 },
   ],
-  xp: 12,
   standards: ["CCSS.8.EE.A.1"],
   intro: t(
     `Dividing powers of the same base cancels factors. In $\\frac{x^{5}}{x^{2}}$ two factors of $x$ on the bottom cancel two of the five on top, leaving $x^{3}$: the quotient rule $\\frac{x^{m}}{x^{n}} = x^{m - n}$, numerator's exponent minus denominator's.
@@ -896,7 +893,6 @@ export const powerRuleWithAlgebraicExpressions: TopicDef = {
     { topic: "power-rules", weight: 0.4 },
     { topic: "zero-and-negative-exponents", weight: 0.3 },
   ],
-  xp: 12,
   standards: ["CCSS.HSN.RN.A.2", "CCSS.8.EE.A.1"],
   intro: t(
     `Raising a power to a power repeats it. $(x^{4})^{3}$ is three copies of $x^{4}$ multiplied together, and the product rule adds their exponents:
@@ -1151,7 +1147,6 @@ export const powerOfProductRuleWithAlgebraicExpressions: TopicDef = {
     { topic: "zero-and-negative-exponents", weight: 0.3 },
     { topic: "writing-radicals-using-fractional-exponents", weight: 0.2 },
   ],
-  xp: 12,
   standards: ["CCSS.HSN.RN.A.2", "CCSS.8.EE.A.1"],
   intro: t(
     `A power of a product repeats the whole product. Since factors can be multiplied in any order, the copies can be regrouped:
@@ -1407,7 +1402,6 @@ export const powerOfQuotientRuleWithAlgebraicExpressions: TopicDef = {
     { topic: "quotient-rule-with-algebraic-expressions", weight: 0.2 },
     { topic: "zero-and-negative-exponents", weight: 0.2 },
   ],
-  xp: 12,
   standards: ["CCSS.8.EE.A.1"],
   intro: t(
     `A power of a fraction repeats the fraction, and fractions multiply top times top and bottom times bottom:
@@ -1625,7 +1619,6 @@ export const combiningRulesOfExponentsWithAlgebraicExpressions: TopicDef = {
     { topic: "quotient-rule-with-algebraic-expressions", weight: 0.5 },
     { topic: "product-rule-with-algebraic-expressions", weight: 0.5 },
   ],
-  xp: 15,
   standards: ["CCSS.8.EE.A.1", "CCSS.HSA.SSE.A.2"],
   intro: t(
     `Each rule of exponents so far did one job: a product adds exponents, a quotient subtracts them, a power multiplies them, and a power of a product or a quotient reaches every factor. Real expressions mix them, and the work is to apply them one at a time, in the order of operations: **powers first**, then products, then the quotient.
@@ -1949,7 +1942,6 @@ export const solvingExponentialEquations: TopicDef = {
     { topic: "equations-with-variables-on-both-sides", weight: 0.4 },
     { topic: "power-rule-with-algebraic-expressions", weight: 0.3 },
   ],
-  xp: 15,
   standards: ["CCSS.HSA.CED.A.1", "CCSS.HSA.REI.B.3"],
   intro: t(
     `So far the exponents were known and we simplified powers. Now the exponent is the unknown: for which $x$ is $2^{x} = 32$? Such an **exponential equation** answers questions like "after how many doublings do we reach $32$?"
@@ -2131,7 +2123,6 @@ export const solvingExponentialEquationsWithFractionalSolutions: TopicDef = {
     { topic: "solving-exponential-equations", weight: 0.6 },
     { topic: "writing-radicals-using-fractional-exponents", weight: 0.2 },
   ],
-  xp: 12,
   standards: ["CCSS.HSA.CED.A.1", "CCSS.HSN.RN.A.2"],
   intro: t(
     `We solved exponential equations by writing both sides over one base and setting the exponents equal. Nothing in that method needs the solution to be a whole number. Which power of $9$ is $27$? No whole number works, since $9^{1} = 9$ and $9^{2} = 81$, but fractional exponents fill the gap.
@@ -2437,7 +2428,6 @@ export const creatingExponentialGrowthExpressions: TopicDef = {
   ),
   prerequisites: ["percent-change", "powers-of-rational-numbers"],
   encompasses: [{ topic: "percent-change", weight: 0.3 }],
-  xp: 12,
   standards: ["CCSS.HSF.LE.A.2", "CCSS.HSA.SSE.A.1"],
   intro: t(
     `From percent change we know that increasing an amount by $5\\%$ gives $105\\%$ of it, that is, multiplies it by $1.05$. Many quantities do this again and again: a savings account earning interest, a growing town, a spreading video. Exponents let us write all those repeated multiplications at once.
@@ -2515,7 +2505,6 @@ export const creatingExponentialDecayExpressions: TopicDef = {
   ),
   prerequisites: ["creating-exponential-growth-expressions"],
   encompasses: [{ topic: "percent-change", weight: 0.3 }],
-  xp: 12,
   standards: ["CCSS.HSF.LE.A.2", "CCSS.HSA.SSE.A.1"],
   intro: t(
     `Growth by a fixed percent multiplies by a factor above $1$ every period. Many quantities shrink instead: a car loses value, a medicine leaves the body, a bouncing ball rises less each time. The same idea describes them, with a factor between $0$ and $1$.
@@ -2964,7 +2953,6 @@ export const exponentialFunctions: TopicDef = {
     { topic: "powers-of-rational-numbers", weight: 0.3 },
     { topic: "introduction-to-functions", weight: 0.2 },
   ],
-  xp: 12,
   standards: ["CCSS.HSF.IF.A.2", "CCSS.HSF.LE.A.2"],
   intro: t(
     `We have written expressions such as $200(1.05)^{t}$ for amounts that are multiplied by the same factor each period, and we know functions as rules that give one output for each input. Putting the two together gives a new family of functions, in which the input is the exponent.
@@ -3171,7 +3159,6 @@ export const modelingExponentialGrowthWithFunctions: TopicDef = {
     { topic: "creating-exponential-growth-expressions", weight: 0.5 },
     { topic: "exponential-functions", weight: 0.3 },
   ],
-  xp: 15,
   standards: ["CCSS.HSF.LE.A.2", "CCSS.HSF.LE.A.1.C"],
   intro: t(
     `We can write expressions such as $5000(1.04)^{t}$ and evaluate exponential functions $f(x) = a \\cdot b^{x}$. A **growth model** joins the two: a function of time that tells, for every $t$, how large a growing quantity is, so that we can ask for its value at any time we like.
@@ -3252,7 +3239,6 @@ export const interpretingExponentialGrowth: TopicDef = {
   ),
   prerequisites: ["modeling-exponential-growth-with-functions"],
   encompasses: [{ topic: "percent-change", weight: 0.2 }],
-  xp: 12,
   standards: ["CCSS.HSF.LE.B.5", "CCSS.HSF.IF.C.8.B"],
   intro: t(
     `We can write a growth model such as $V(t) = 1200(1.08)^{t}$ and evaluate it. Reading it is the other direction: every number in the formula says something about the quantity, and a statement about the quantity can be checked against the formula.
@@ -3347,7 +3333,6 @@ export const solvingExponentialGrowthProblems: TopicDef = {
     { topic: "solving-exponential-equations", weight: 0.3 },
     { topic: "square-roots-and-cube-roots", weight: 0.2 },
   ],
-  xp: 15,
   standards: ["CCSS.HSA.CED.A.1", "CCSS.HSF.LE.A.2"],
   intro: t(
     `We can write a growth model $a \\cdot b^{t}$, read its starting value and factor, and solve exponential equations such as $3^{x} = 81$. Putting these together answers the questions a model is built for: when will the quantity reach a value, where did it start, and how fast is it growing.
@@ -3432,7 +3417,6 @@ export const modelingExponentialDecayWithFunctions: TopicDef = {
     { topic: "creating-exponential-decay-expressions", weight: 0.5 },
     { topic: "exponential-functions", weight: 0.3 },
   ],
-  xp: 15,
   standards: ["CCSS.HSF.LE.A.2", "CCSS.HSF.LE.A.1.C"],
   intro: t(
     `We can write growth models $a(1 + r)^{t}$ and decay expressions such as $800(0.9)^{t}$. A **decay model** is the same kind of function for a quantity that shrinks by the same percent every period: the value of a car, a medicine in the blood, a radioactive substance.
@@ -3491,7 +3475,6 @@ export const interpretingExponentialDecay: TopicDef = {
   ),
   prerequisites: ["modeling-exponential-decay-with-functions", "interpreting-exponential-growth"],
   encompasses: [],
-  xp: 12,
   standards: ["CCSS.HSF.LE.B.5", "CCSS.HSF.IF.C.8.B"],
   intro: t(
     `We can read a growth model: the coefficient is the starting value, the base is the factor, and the base minus $1$ is the percent rate. A decay model is read the same way, with one change: the base is less than $1$, and the rate is how far it falls short of $1$.
@@ -3605,7 +3588,6 @@ export const solvingExponentialDecayProblems: TopicDef = {
     { topic: "modeling-exponential-decay-with-functions", weight: 0.4 },
     { topic: "solving-exponential-equations", weight: 0.3 },
   ],
-  xp: 15,
   standards: ["CCSS.HSA.CED.A.1", "CCSS.HSF.LE.A.2"],
   intro: t(
     `We can solve growth problems by filling in all but one letter of $a \\cdot b^{t} = v$, and we can read decay models and half-lives. Decay problems are solved the same way, with a base less than $1$: when will the substance fall to a value, how much was there at the start, and how fast is it decaying.
@@ -3727,7 +3709,6 @@ export const linearVsExponentialGrowthAndDecay: TopicDef = {
   ),
   prerequisites: ["modeling-exponential-decay-with-functions", "modeling-with-linear-functions"],
   encompasses: [{ topic: "exponential-functions", weight: 0.3 }],
-  xp: 12,
   standards: ["CCSS.HSF.LE.A.1", "CCSS.HSF.LE.A.3"],
   intro: t(
     `We know linear functions, which change by a constant slope, and exponential functions $a \\cdot b^{x}$, which change by a constant factor. Real quantities often come as a table or a sentence, and the first question is which kind of function describes them.
@@ -3937,7 +3918,6 @@ export const linearVsExponentialModels: TopicDef = {
     { topic: "modeling-exponential-growth-with-functions", weight: 0.3 },
     { topic: "modeling-with-linear-functions", weight: 0.3 },
   ],
-  xp: 15,
   standards: ["CCSS.HSF.LE.A.1", "CCSS.HSF.LE.A.2"],
   intro: t(
     `We can tell linear change from exponential change: a fixed amount each period is linear, a fixed percent or factor is exponential. Now we write the model for each and use it, because the two kinds of model can agree at the start and then predict very different things.
@@ -4305,7 +4285,6 @@ export const graphingExponentialGrowthFunctions: TopicDef = {
     { topic: "exponential-functions", weight: 0.3 },
     { topic: "range-of-a-function", weight: 0.2 },
   ],
-  xp: 15,
   standards: ["CCSS.HSF.IF.C.7.E", "CCSS.HSF.LE.A.2"],
   intro: t(
     `We can evaluate $f(x) = a \\cdot b^{x}$ and we know how to read a graph, its intercepts and its range. Plotting an exponential function shows its whole behavior at once: where it starts, how fast it climbs, and the value it approaches but never reaches.
@@ -4363,7 +4342,6 @@ export const graphingExponentialDecayFunctions: TopicDef = {
   ),
   prerequisites: ["graphing-exponential-growth-functions"],
   encompasses: [],
-  xp: 15,
   standards: ["CCSS.HSF.IF.C.7.E", "CCSS.HSF.LE.A.2"],
   intro: t(
     `We can graph a growth function $a \\cdot b^{x}$ with $b > 1$, read its equation from two points, and find its asymptote and range. A decay function has $0 < b < 1$, and its graph is the same picture seen in a mirror: it falls from left to right instead of rising.

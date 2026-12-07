@@ -225,7 +225,6 @@ export const judgingResearchQuestions: TopicDef = {
   ),
   prerequisites: ["words-of-research"],
   encompasses: [{ topic: "words-of-research", weight: 0.1 }],
-  xp: 12,
   strand: "writing",
   knowledgePoints: [
     point(

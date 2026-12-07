@@ -172,7 +172,6 @@ export const grammarTopics68: readonly TopicDef[] = [
     ),
     prerequisites: ["pronoun-antecedent-agreement"],
     encompasses: [{ topic: "pronoun-antecedent-agreement", weight: 0.2 }],
-    xp: 10,
     strand: "grammar",
     knowledgePoints: [
       point(
@@ -245,7 +244,6 @@ export const grammarTopics68: readonly TopicDef[] = [
       { topic: "commas-in-a-series", weight: 0.3 },
       { topic: "order-of-adjectives", weight: 0.2 },
     ],
-    xp: 10,
     strand: "writing",
     knowledgePoints: [
       point(
@@ -312,7 +310,6 @@ export const grammarTopics68: readonly TopicDef[] = [
     ),
     prerequisites: ["modal-verbs"],
     encompasses: [{ topic: "modal-verbs", weight: 0.2 }],
-    xp: 12,
     strand: "grammar",
     knowledgePoints: [
       point(
@@ -382,7 +379,6 @@ export const grammarTopics68: readonly TopicDef[] = [
     ),
     prerequisites: ["participial-phrases"],
     encompasses: [{ topic: "participial-phrases", weight: 0.2 }],
-    xp: 12,
     strand: "grammar",
     knowledgePoints: [
       point(
@@ -431,7 +427,6 @@ export const grammarTopics68: readonly TopicDef[] = [
       { topic: "subordinating-conjunctions", weight: 0.3 },
       { topic: "coordinating-conjunctions", weight: 0.2 },
     ],
-    xp: 10,
     strand: "grammar",
     knowledgePoints: [
       point(
@@ -499,7 +494,6 @@ export const grammarTopics68: readonly TopicDef[] = [
     ),
     prerequisites: ["appositives", "commas-after-introductions"],
     encompasses: [{ topic: "appositives", weight: 0.2 }],
-    xp: 10,
     strand: "writing",
     knowledgePoints: [
       point(

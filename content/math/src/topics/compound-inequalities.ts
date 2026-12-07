@@ -288,7 +288,6 @@ export const solvingCompoundInequalities: TopicDef = {
     { topic: "solving-multi-step-inequalities", weight: 0.5 },
     { topic: "inequalities-and-solutions", weight: 0.3 },
   ],
-  xp: 15,
   standards: ["CCSS.HSA.REI.B.3"],
   intro: t(
     `You can solve an inequality such as $3x - 2 \\le 10$: add $2$, divide by $3$, and $x \\le 4$. Many quantities are limited on **both** sides at once, though: a temperature between two marks, a score above a floor and below a ceiling. That is a **double inequality**, such as
@@ -485,7 +484,6 @@ export const intervalNotation: TopicDef = {
   ),
   prerequisites: ["solving-compound-inequalities"],
   encompasses: [],
-  xp: 12,
   standards: ["CCSS.HSA.REI.B.3"],
   intro: t(
     `Solving $-3 < 2x + 1 \\le 7$ gave $-2 < x \\le 3$: every number from $-2$ to $3$, without $-2$ and with $3$. That set is fixed by just three facts: where it starts, where it ends, and whether each end belongs to it. **Interval notation** writes exactly those three facts and nothing else.
@@ -723,7 +721,6 @@ export const unboundedIntervals: TopicDef = {
   ),
   prerequisites: ["interval-notation"],
   encompasses: [{ topic: "interval-notation", weight: 0.5 }],
-  xp: 12,
   standards: ["CCSS.HSA.REI.B.3"],
   intro: t(
     `Interval notation writes a set by its two ends: $-2 < x \\le 3$ is $(-2, 3]$. But the solution of a single inequality, such as $x \\ge 3$, has only one end. It contains $3$, $10$, $1000$ and every larger number, so on a number line its shading runs off to the right with an arrow:
@@ -1134,7 +1131,6 @@ export const unionsOfIntervals: TopicDef = {
   summary: t("Combine intervals with $\\cup$ and simplify the result.", "用 $\\cup$ 合并区间并化简结果。"),
   prerequisites: ["unbounded-intervals"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSA.REI.B.3"],
   intro: unionIntro,
   introFigures: [partsFigure([span(-4, true, 1, false), span(-1, false, 3, true)], union(span(-4, true, 3, true)), "\\cup")],
@@ -1301,7 +1297,6 @@ export const intersectionsOfIntervals: TopicDef = {
   summary: t("Find the numbers two intervals have in common, written with $\\cap$.", "求两个区间的公共部分，记作 $\\cap$。"),
   prerequisites: ["unions-of-intervals"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSA.REI.B.3"],
   intro: t(
     `The union $A \\cup B$ keeps the numbers in **at least one** of two sets. Often we need the opposite: the numbers that satisfy two conditions at once. A double inequality is exactly that. $-1 < x \\le 4$ asks for $x \\le 4$ **and** $x > -1$, the numbers in both $(-\\infty, 4]$ and $(-1, \\infty)$.
@@ -1663,7 +1658,6 @@ export const compoundOrInequalities: TopicDef = {
     { topic: "solving-multi-step-inequalities", weight: 0.5 },
     { topic: "unbounded-intervals", weight: 0.5 },
   ],
-  xp: 15,
   standards: ["CCSS.HSA.REI.B.3"],
   intro: t(
     `You can solve a single linear inequality, and you can take the union of two intervals. Put together, they answer conditions with the word **or**. A freezer alarm that sounds when the temperature is below $-20$ or above $-15$ degrees, or a ride that is closed to anyone shorter than $120$ cm or taller than $195$ cm, describes a set made of two pieces.
@@ -1795,7 +1789,6 @@ export const compoundAndInequalities: TopicDef = {
     { topic: "solving-multi-step-inequalities", weight: 0.5 },
     { topic: "unbounded-intervals", weight: 0.2 },
   ],
-  xp: 15,
   standards: ["CCSS.HSA.REI.B.3"],
   intro: t(
     `A double inequality such as $1 < 3x - 2 \\le 10$ is two conditions on the **same** expression, so we solved it in one go. Often the two conditions are on different expressions: a number $x$ with $3x + 1 > 4$ **and** $2x - 3 \\le 9$. They cannot be written as one double inequality, but the meaning is the same: both must hold.
@@ -2180,7 +2173,6 @@ export const introductionToModelingWithInequalities: TopicDef = {
   ),
   prerequisites: ["solving-multi-step-inequalities", "compound-inequalities"],
   encompasses: [],
-  xp: 12,
   standards: ["CCSS.HSA.CED.A.1", "CCSS.HSA.CED.A.3"],
   intro: t(
     `You have modeled situations with equations: a quantity in words becomes an expression, and "is" becomes $=$. Many real questions are not about one exact value but about a **limit**: a bag may weigh no more than $23$ kg, a rider must be at least $120$ cm tall, a camp takes children from $8$ to $12$ years old. Each describes a whole set of allowed values, and an inequality is the way to write it.
@@ -2483,7 +2475,6 @@ export const modelingWithOneStepInequalities: TopicDef = {
     { topic: "introduction-to-modeling-with-inequalities", weight: 0.5 },
     { topic: "solving-one-step-inequalities", weight: 0.6 },
   ],
-  xp: 14,
   standards: ["CCSS.HSA.CED.A.1", "CCSS.7.EE.B.4.B"],
   intro: t(
     `You can turn a limit in words into an inequality, such as $320 + w \\le 1000$ for a lift that already carries $320$ kg and may carry at most $1000$. Writing the model is half the job; the question usually asks **how much** is allowed, and that needs the inequality solved.
@@ -2668,7 +2659,6 @@ export const modelingWithTwoStepInequalities: TopicDef = {
     { topic: "modeling-with-one-step-inequalities", weight: 0.7 },
     { topic: "solving-multi-step-inequalities", weight: 0.5 },
   ],
-  xp: 16,
   standards: ["CCSS.HSA.CED.A.1", "CCSS.7.EE.B.4.B"],
   intro: t(
     `You can already turn a one-step limit into an inequality: tickets at $8$ dollars each with $50$ dollars to spend give $8n \\le 50$. Most prices are not that simple. A phone plan may cost a fixed $20$ dollars a month plus $3$ dollars per gigabyte, so the bill for $g$ gigabytes is $20 + 3g$, and a budget of $35$ dollars gives
@@ -3001,7 +2991,6 @@ export const modelingWithCompoundInequalities: TopicDef = {
     { topic: "solving-compound-inequalities", weight: 0.7 },
     { topic: "introduction-to-modeling-with-inequalities", weight: 0.3 },
   ],
-  xp: 16,
   standards: ["CCSS.HSA.CED.A.1", "CCSS.HSA.CED.A.3"],
   intro: t(
     `You can solve a double inequality such as $3 \\le 2x + 1 < 9$ by doing the same step to all three parts, and you can model a fixed amount plus a rate, such as a bill of $40 + 30h$ dollars for $h$ hours of work. This topic joins the two. Many limits come in pairs: a bill was at least $100$ and at most $220$ dollars, a liquid must be kept between two temperatures, a mean score should land between $80$ and $90$. The quantity is trapped in a range, so the model is a double inequality with the expression in the middle:
@@ -3344,7 +3333,6 @@ export const solvingEquationsWithSquareRoots: TopicDef = {
   ),
   prerequisites: ["simplifying-square-roots", "two-step-equations"],
   encompasses: [{ topic: "square-roots-and-cube-roots", weight: 0.5 }],
-  xp: 18,
   standards: ["CCSS.8.EE.A.2", "CCSS.HSA.REI.B.4.B"],
   intro: t(
     `You know that $\\sqrt{49} = 7$ because $7^{2} = 49$, and you can simplify a root such as $\\sqrt{50} = 5\\sqrt{2}$. You can also solve two-step equations by undoing operations in reverse order. Square roots let you undo one more operation: **squaring**. A square tile with an area of $50$ cm² has a side $s$ with $s^{2} = 50$, so $s = \\sqrt{50} = 5\\sqrt{2} \\approx 7.07$ cm.
@@ -3725,7 +3713,6 @@ export const solvingOddPowerEquations: TopicDef = {
     { topic: "square-roots-and-cube-roots", weight: 0.3 },
     { topic: "two-step-equations", weight: 0.3 },
   ],
-  xp: 14,
   standards: ["CCSS.8.EE.A.2"],
   intro: t(
     `You have solved $x^{2} = k$ by taking square roots, and you needed $\\pm$ because squaring hides the sign: $3^{2}$ and $(-3)^{2}$ are both $9$. Other powers are undone the same way, by the matching root. A cube-shaped box with a volume of $64$ cm³ has an edge $s$ with $s^{3} = 64$, so $s = \\sqrt[3]{64} = 4$ cm, because $4 \\cdot 4 \\cdot 4 = 64$.
@@ -3925,7 +3912,6 @@ export const solvingEvenPowerEquations: TopicDef = {
   ),
   prerequisites: ["solving-odd-power-equations"],
   encompasses: [],
-  xp: 15,
   standards: ["CCSS.8.EE.A.2"],
   intro: t(
     `You have seen two kinds of power equations. A square hides the sign, so $x^{2} = 9$ has two solutions, $\\pm 3$, and $x^{2} = -9$ has none. An odd power keeps the sign, so $x^{3} = k$ always has exactly one. Every exponent falls into one of these two kinds, and the kind decides the answer before you compute anything.

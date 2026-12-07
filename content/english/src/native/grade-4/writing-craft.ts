@@ -461,7 +461,6 @@ export const craftWritingTopics4: readonly TopicDef[] = [
     ),
     prerequisites: after("strong-verbs", "characters"),
     encompasses: [],
-    xp: 14,
     strand: "writing",
     knowledgePoints: [
       point(
@@ -502,7 +501,6 @@ export const craftWritingTopics4: readonly TopicDef[] = [
     ),
     prerequisites: ["prepositional-phrases", "combining-with-conjunctions"],
     encompasses: [{ topic: "prepositional-phrases", weight: 0.3 }],
-    xp: 14,
     strand: "writing",
     knowledgePoints: [
       point(
@@ -538,7 +536,6 @@ export const craftWritingTopics4: readonly TopicDef[] = [
     ),
     prerequisites: after("sensory-words", "adjectives-and-adverbs"),
     encompasses: [{ topic: "adjectives-and-adverbs", weight: 0.2 }],
-    xp: 14,
     strand: "writing",
     knowledgePoints: [
       point(
@@ -579,7 +576,6 @@ export const craftWritingTopics4: readonly TopicDef[] = [
     ),
     prerequisites: ["parts-of-a-play", "punctuating-dialogue"],
     encompasses: [{ topic: "parts-of-a-play", weight: 0.2 }],
-    xp: 14,
     strand: "writing",
     knowledgePoints: [
       point(

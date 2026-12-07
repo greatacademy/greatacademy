@@ -143,7 +143,6 @@ export const ringsOfPolynomials: TopicDef = {
   ),
   prerequisites: ["polynomial-quotient-rings"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -296,7 +295,6 @@ export const unitsInPolynomialRings: TopicDef = {
   ),
   prerequisites: ["rings-of-polynomials", "the-units-of-a-ring"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -534,7 +532,6 @@ export const theDivisionAlgorithmInRingsOfPolynomialsOverFiniteFields: TopicDef 
   ),
   prerequisites: ["units-in-polynomial-rings"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -695,7 +692,6 @@ export const theEuclidianAlgorithmInRingsOfPolynomials: TopicDef = {
   ),
   prerequisites: ["the-division-algorithm-in-rings-of-polynomials-over-finite-fields"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -836,7 +832,6 @@ export const theExtendedEuclidianAlgorithmInRingsOfPolynomials: TopicDef = {
   ),
   prerequisites: ["the-euclidian-algorithm-in-rings-of-polynomials"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1013,7 +1008,6 @@ export const irreduciblePolynomialsOverTheRealAndComplexNumbers: TopicDef = {
   ),
   prerequisites: ["rings-of-polynomials", "the-fundamental-theorem-of-algebra-with-quartic-equations"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1302,7 +1296,6 @@ export const irreduciblePolynomialsOverTheIntegersAndRationalNumbers: TopicDef =
   ),
   prerequisites: ["irreducible-polynomials-over-the-real-and-complex-numbers", "the-rational-roots-theorem"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1519,7 +1512,6 @@ export const irreduciblePolynomialsOverAFiniteField: TopicDef = {
     "the-division-algorithm-in-rings-of-polynomials-over-finite-fields",
   ],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1749,7 +1741,6 @@ export const reducibilityTestsForPolynomialsOverTheIntegersAndRationals: TopicDe
   ),
   prerequisites: ["irreducible-polynomials-over-a-finite-field"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1982,7 +1973,6 @@ export const theDivisionRingOfQuaternions: TopicDef = {
   ),
   prerequisites: ["introduction-to-fields"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2128,7 +2118,6 @@ export const invertingQuaternions: TopicDef = {
   ),
   prerequisites: ["the-division-ring-of-quaternions"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2303,7 +2292,6 @@ export const linearEquationsOverQuaternions: TopicDef = {
   ),
   prerequisites: ["inverting-quaternions"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2423,7 +2411,6 @@ export const vectorSpacesOverFiniteFields: TopicDef = {
   ),
   prerequisites: ["dimension-in-abstract-vector-spaces", "introduction-to-fields"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {

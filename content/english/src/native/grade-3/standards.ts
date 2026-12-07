@@ -25,7 +25,6 @@ const narrators = topic("reading", {
     "故事由利奥讲述：*My little brother is the most annoying person in the world. He follows me everywhere.*（我弟弟是世界上最烦人的人。他走到哪儿都跟着我。）这是**利奥**的看法。可你接着读，发现弟弟模仿利奥，是因为他想成为利奥那样的人，于是你想：*他不烦人，他是崇拜利奥。*这是**你**的看法。好的读者能把两者分清。",
   ],
   after: ["point-of-view"],
-  xp: 10,
   points: [
     choose(
       "what-the-narrator-thinks",
@@ -123,7 +122,6 @@ const authors = topic("reading", {
     "一篇关于动物园的文章结尾说：*Zoos are the best way to protect animals in danger.*（动物园是保护濒危动物的最好方式。）这是**作者的看法**。你也许同意，也许会想：*有些动物要留在野外才安全。*这是**你的看法**。把两者分清，能帮你读文章时不全盘相信。",
   ],
   after: ["authors-purpose"],
-  xp: 10,
   points: [
     choose(
       "what-the-author-thinks",
@@ -230,7 +228,6 @@ const series = topic("reading", {
     "在第一本书里，发明家诺拉造了一个帮她打扫房间的机器人，结果它把她的作业也扫掉了。在第二本里，她造了一只机器狗，它却去追邮递员。**角色**没变，道理也没变，*造之前要先想清楚*，但**情节**和**背景**变了。**系列**书读起来有趣，正是因为可以这样比较。",
   ],
   after: ["characters", "comparing-two-stories"],
-  xp: 10,
   points: [
     choose(
       "what-the-books-share",
@@ -345,7 +342,6 @@ const pictures = topic("reading", {
     "文字写着：*Tom walked into the old house.*（汤姆走进了那座老房子。）插图里是昏暗的房间，每个角落都有蜘蛛网，汤姆屏住了呼吸。文字讲了发生的事；插图让它**感觉**阴森。故事的插图不只是重复文字：它可以营造**气氛**，表现**角色**是什么样的人，或者展示**背景**。",
   ],
   after: ["pictures-or-words", "characters"],
-  xp: 10,
   points: [
     label(
       "mood-character-or-setting",
@@ -460,7 +456,6 @@ const spoken = topic("grammar", {
     "朋友之间会说：*Gonna go to the park. Wanna come?*（要去公园。想来吗？）说话时这样没问题，因为朋友听得到你的声音，也看得到你。写下来时，读者只有文字，所以我们写：*I am going to the park. Do you want to come?* **口语**简短随意；**书面语**用完整的句子和完整的词。",
   ],
   after: ["complete-sentences-and-fragments", "formal-and-informal-english"],
-  xp: 10,
   points: [
     choose(
       "writing-it-down",

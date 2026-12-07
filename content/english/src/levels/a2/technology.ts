@@ -659,7 +659,6 @@ const presentPerfectJustAlreadyYet: TopicDef = {
     { topic: "present-perfect-with-ever-and-never", weight: 0.4 },
     { topic: "a2-words-machines", weight: 0.1 },
   ],
-  xp: 20,
   strand: "grammar",
   knowledgePoints: [
     point(

@@ -926,7 +926,6 @@ const secondConditional: TopicDef = {
     { topic: "first-conditional", weight: 0.3 },
     { topic: "was-and-were", weight: 0.1 },
   ],
-  xp: 25,
   strand: "grammar",
   knowledgePoints: [
     point(

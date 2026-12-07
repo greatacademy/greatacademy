@@ -1090,7 +1090,6 @@ const questionTags: TopicDef = {
     { topic: "present-simple-questions", weight: 0.2 },
     { topic: "was-and-were", weight: 0.1 },
   ],
-  xp: 25,
   strand: "grammar",
   knowledgePoints: [
     point(
@@ -1389,7 +1388,6 @@ const indirectQuestions: TopicDef = {
     { topic: "wh-questions", weight: 0.2 },
     { topic: "reported-speech", weight: 0.1 },
   ],
-  xp: 25,
   strand: "grammar",
   knowledgePoints: [
     point(

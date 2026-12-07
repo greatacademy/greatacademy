@@ -92,7 +92,6 @@ export const integrationUsingBasicTrigonometricIdentities: TopicDef = {
   ),
   prerequisites: ["integrating-trigonometric-functions-using-substitution"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -487,7 +486,6 @@ export const integrationUsingThePythagoreanIdentities: TopicDef = {
     { topic: "integration-using-basic-trigonometric-identities", weight: 0.4 },
     { topic: "alternate-forms-of-the-pythagorean-identity", weight: 0.2 },
   ],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -752,7 +750,6 @@ export const integrationUsingTheDoubleAngleFormulas: TopicDef = {
   ),
   prerequisites: ["integration-using-the-pythagorean-identities", "the-power-reducing-formulas-for-sine-and-cosine"],
   encompasses: [{ topic: "the-power-reducing-formulas-for-sine-and-cosine", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -930,7 +927,6 @@ export const integratingProductsOfTrigonometricFunctions: TopicDef = {
   ),
   prerequisites: ["integration-using-the-double-angle-formulas"],
   encompasses: [{ topic: "the-sum-and-difference-formulas-for-sine", weight: 0.2 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1078,7 +1074,6 @@ export const integrationUsingBasicHyperbolicIdentities: TopicDef = {
   ),
   prerequisites: ["integrating-hyperbolic-functions-using-substitution"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1346,7 +1341,6 @@ export const integrationUsingTheHyperbolicPythagoreanIdentities: TopicDef = {
   ),
   prerequisites: ["integration-using-basic-hyperbolic-identities"],
   encompasses: [{ topic: "integration-using-basic-hyperbolic-identities", weight: 0.4 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1585,7 +1579,6 @@ export const integrationUsingTheHyperbolicDoubleAngleFormulas: TopicDef = {
   ),
   prerequisites: ["integration-using-the-hyperbolic-pythagorean-identities"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1781,7 +1774,6 @@ export const introductionToIntegrationByParts: TopicDef = {
   ),
   prerequisites: ["integrating-exponential-functions-using-linear-substitution"],
   encompasses: [{ topic: "integrating-exponential-functions-using-linear-substitution", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2022,7 +2014,6 @@ export const usingIntegrationByPartsToCalculateIntegralsWithLogarithms: TopicDef
   ),
   prerequisites: ["introduction-to-integration-by-parts", "integrating-logarithmic-functions-using-substitution"],
   encompasses: [{ topic: "introduction-to-integration-by-parts", weight: 0.4 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2289,7 +2280,6 @@ export const applyingTheIntegrationByPartsTwice: TopicDef = {
   ),
   prerequisites: ["introduction-to-integration-by-parts"],
   encompasses: [{ topic: "introduction-to-integration-by-parts", weight: 0.5 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2450,7 +2440,6 @@ export const theTabularMethodOfIntegrationByParts: TopicDef = {
   ),
   prerequisites: ["applying-the-integration-by-parts-twice"],
   encompasses: [{ topic: "applying-the-integration-by-parts-twice", weight: 0.5 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2581,7 +2570,6 @@ export const integrationByPartsInCyclicCases: TopicDef = {
   ),
   prerequisites: ["applying-the-integration-by-parts-twice", "integrating-trigonometric-functions-using-substitution"],
   encompasses: [{ topic: "applying-the-integration-by-parts-twice", weight: 0.4 }],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {

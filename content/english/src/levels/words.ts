@@ -546,7 +546,6 @@ export function vocabularyTopic(spec: VocabularySpec): VocabularyTopic {
     intro: withList(spec.intro ?? defaultIntro),
     prerequisites: spec.prerequisites,
     encompasses: spec.encompasses ?? [],
-    xp: Math.max(10, Math.round(words.length * 1.5)),
     strand: "vocabulary",
     knowledgePoints: [
       point(

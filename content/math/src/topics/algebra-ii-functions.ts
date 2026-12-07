@@ -243,7 +243,6 @@ export const localExtrema: TopicDef = {
   ),
   prerequisites: ["global-extrema", "increasing-and-decreasing"],
   encompasses: [{ topic: "increasing-and-decreasing", weight: 0.3 }],
-  xp: 14,
   standards: ["CCSS.HSF.IF.B.4"],
   intro: t(
     `You can find the global maximum and minimum of a function and the intervals where it increases or decreases. A local extremum is where the function turns: a hilltop or a valley floor that only has to beat the points nearby. It is what you look for when you ask where a quantity peaks for a while, even if it later goes higher.
@@ -643,7 +642,6 @@ export const oneToOneFunctions: TopicDef = {
   ),
   prerequisites: ["vertical-line-test", "absolute-value-graphs", "graphing-elementary-quadratic-functions"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSF.BF.B.4.D"],
   intro: t(
     `You can tell whether a graph is a function with the vertical line test, and you can graph parabolas and V shapes. A one-to-one function goes further: different inputs always give different outputs. Only such a function can be undone by an inverse, because each output points back to a single input.
@@ -869,7 +867,6 @@ export const graphsOfInverseFunctions: TopicDef = {
     { topic: "introduction-to-inverse-functions", weight: 0.4 },
     { topic: "slope-intercept-form", weight: 0.2 },
   ],
-  xp: 14,
   standards: ["CCSS.HSF.BF.B.4.C"],
   intro: t(
     `You know that an inverse function undoes a function, that only one-to-one functions have inverses, and how to read a line from its slope and intercept. Here you draw the inverse: every point of the graph of $f$ has its coordinates swapped, which reflects the graph in the line $y = x$.
@@ -1045,7 +1042,6 @@ export const domainAndRangeOfInverseFunctions: TopicDef = {
   ),
   prerequisites: ["graphs-of-inverse-functions", "range-advanced-cases"],
   encompasses: [{ topic: "range-of-a-function", weight: 0.3 }],
-  xp: 12,
   standards: ["CCSS.HSF.BF.B.4.C"],
   intro: t(
     `You can draw the graph of an inverse by swapping coordinates, and you can find the range of functions such as square roots. Swapping every point also swaps the sets they fill: the inputs of $f$ become the outputs of $f^{-1}$. This tells you where an inverse is defined before you write a formula for it.
@@ -1202,7 +1198,6 @@ export const invertibleFunctions: TopicDef = {
     { topic: "domain-and-range-of-inverse-functions", weight: 0.3 },
     { topic: "the-vertex-form-of-a-parabola", weight: 0.3 },
   ],
-  xp: 15,
   standards: ["CCSS.HSF.BF.B.4.D"],
   intro: t(
     `You can find the domain and range of an inverse, locate local extrema, and write a parabola in vertex form. Many useful functions, like parabolas, are not one-to-one, so they have no inverse as they stand. Cutting the domain at a turning point keeps one piece that only rises or only falls, and that piece has an inverse.

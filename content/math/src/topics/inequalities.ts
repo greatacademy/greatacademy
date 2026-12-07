@@ -36,7 +36,6 @@ export const inequalitiesAndSolutions: TopicDef = withIntro(
     summary: t("Read and write inequalities, and check whether a number is a solution.", "读写不等式，判断一个数是否是不等式的解。"),
     prerequisites: ["evaluating-expressions"],
     encompasses: [],
-    xp: 10,
     standards: ["CCSS.6.EE.B.5", "CCSS.6.EE.B.8"],
     knowledgePoints: [
       {
@@ -277,7 +276,6 @@ export const solvingOneStepInequalities: TopicDef = withIntro(
       { topic: "one-step-equations-multiplication", weight: 0.5 },
       { topic: "one-step-equations-addition", weight: 0.5 },
     ],
-    xp: 15,
     standards: ["CCSS.7.EE.B.4.B"],
     knowledgePoints: [
       {
@@ -466,7 +464,6 @@ export const solvingMultiStepInequalities: TopicDef = withIntro(
     summary: t("Solve linear inequalities with several steps and variables on both sides.", "解需要多步、两边都有变量的一元一次不等式。"),
     prerequisites: ["solving-one-step-inequalities", "equations-with-variables-on-both-sides"],
     encompasses: [{ topic: "solving-one-step-inequalities", weight: 1 }],
-    xp: 15,
     standards: ["CCSS.7.EE.B.4.B"],
     knowledgePoints: [
       {

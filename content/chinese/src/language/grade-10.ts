@@ -105,7 +105,6 @@ export const gradeTenLanguage: readonly GradeTopic[] = [
       ),
       prerequisites: ["revising-9"],
       encompasses: [],
-      xp: 14,
       strand: "reading",
       knowledgePoints: [
         point(

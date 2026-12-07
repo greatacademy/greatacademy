@@ -110,7 +110,6 @@ export const perimeter: TopicDef = withIntro(
     summary: t("Find the perimeter of polygons, and a missing side from the perimeter.", "求多边形的周长，以及由周长求未知边长。"),
     prerequisites: [],
     encompasses: [],
-    xp: 6,
     standards: ["CCSS.3.MD.D.8"],
     knowledgePoints: [
       lesson(
@@ -328,7 +327,6 @@ export const areaOfRectanglesAndSquares: TopicDef = withIntro(
     ),
     prerequisites: ["perimeter"],
     encompasses: [],
-    xp: 6,
     standards: ["CCSS.3.MD.C.7"],
     knowledgePoints: [
       lesson(
@@ -540,7 +538,6 @@ export const areaOfParallelograms: TopicDef = withIntro(
     summary: t("Find the area of a parallelogram from its base and height.", "由底和高求平行四边形的面积。"),
     prerequisites: ["area-of-rectangles-and-squares"],
     encompasses: [],
-    xp: 8,
     standards: ["CCSS.6.G.A.1"],
     knowledgePoints: [
       lesson(
@@ -769,7 +766,6 @@ export const areaOfTriangles: TopicDef = withIntro(
     summary: t("Find the area of a triangle from its base and height.", "由底和高求三角形的面积。"),
     prerequisites: ["area-of-parallelograms"],
     encompasses: [],
-    xp: 8,
     standards: ["CCSS.6.G.A.1"],
     knowledgePoints: [
       lesson(
@@ -969,7 +965,6 @@ export const areaOfTrapezoids: TopicDef = withIntro(
     summary: t("Find the area of a trapezoid from its two bases and its height.", "由上下底和高求梯形的面积。"),
     prerequisites: ["area-of-triangles"],
     encompasses: [],
-    xp: 8,
     standards: ["CCSS.6.G.A.1"],
     knowledgePoints: [
       lesson(
@@ -1227,7 +1222,6 @@ export const compositeShapes: TopicDef = withIntro(
     summary: t("Find the area and perimeter of shapes made of rectangles and triangles.", "求由长方形和三角形组成的图形的面积和周长。"),
     prerequisites: ["area-of-triangles"],
     encompasses: [{ topic: "area-of-rectangles-and-squares", weight: 0.6 }],
-    xp: 10,
     standards: ["CCSS.6.G.A.1", "CCSS.7.G.B.6"],
     knowledgePoints: [
       lesson(

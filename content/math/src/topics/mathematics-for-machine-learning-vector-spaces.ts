@@ -21,7 +21,6 @@ export const mathematicsForMachineLearningVectorSpaceTopics: TopicDef[] = [
     ),
     prerequisites: ["vectors-in-n-dimensional-euclidean-space"],
     encompasses: [],
-    xp: 10,
     intro: t(
       "A spam filter keeps a weight for each of $3$ words, $\\mathbf{w} = (2, -1, 3)$, and an email has the word counts $\\mathbf{x} = (1, 4, 2)$. The Hadamard product $\\mathbf{w} \\odot \\mathbf{x} = (2, -4, 6)$ shows how much each word contributes on its own.\n\nCheck: the entries multiply in matching positions, $2 \\times 1 = 2$, $(-1) \\times 4 = -4$ and $3 \\times 2 = 6$.\n\nIn this lesson we compute the entries of Hadamard products of vectors and matrices and add up those entries.",
       "垃圾邮件过滤器给 $3$ 个词各设一个权重 $\\mathbf{w} = (2, -1, 3)$，一封邮件中这些词的次数是 $\\mathbf{x} = (1, 4, 2)$。阿达马积 $\\mathbf{w} \\odot \\mathbf{x} = (2, -4, 6)$ 显示了每个词各自的贡献。\n\n检验：对应位置的元素相乘，$2 \\times 1 = 2$，$(-1) \\times 4 = -4$，$3 \\times 2 = 6$。\n\n本课我们计算向量与矩阵的阿达马积的元素，并把这些元素相加。",
@@ -237,7 +236,6 @@ export const mathematicsForMachineLearningVectorSpaceTopics: TopicDef[] = [
     ),
     prerequisites: ["norm-of-a-vector-in-n-dimensional-euclidean-space"],
     encompasses: [],
-    xp: 12,
     intro: t(
       "A delivery robot on a city grid goes from $(1, 2)$ to $(4, 6)$. Along the streets it covers $|4 - 1| + |6 - 2| = 7$ blocks, the Manhattan distance, while a drone flies straight across $\\sqrt{3^2 + 4^2} = 5$ blocks, the Euclidean distance.\n\nCheck: $9 + 16 = 25$ and $\\sqrt{25} = 5$, shorter than the $7$ blocks of the streets.\n\nIn this lesson we compute Manhattan, Euclidean, Chebyshev and higher-order Minkowski distances between points.",
       "一个送货机器人在城市网格上从 $(1, 2)$ 走到 $(4, 6)$。沿街道走要经过 $|4 - 1| + |6 - 2| = 7$ 个街区，这是曼哈顿距离；而无人机直线飞过 $\\sqrt{3^2 + 4^2} = 5$ 个街区，这是欧几里得距离。\n\n检验：$9 + 16 = 25$，$\\sqrt{25} = 5$，比沿街道的 $7$ 个街区短。\n\n本课我们计算点之间的曼哈顿距离、欧几里得距离、切比雪夫距离和更高阶的闵可夫斯基距离。",

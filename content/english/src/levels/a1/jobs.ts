@@ -474,7 +474,6 @@ const wasAndWere: TopicDef = {
     { topic: "the-verb-be", weight: 0.3 },
     { topic: "a1-words-jobs", weight: 0.2 },
   ],
-  xp: 15,
   strand: "grammar",
   knowledgePoints: [
     point(

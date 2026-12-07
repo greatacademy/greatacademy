@@ -598,7 +598,6 @@ export const revisingTopics: readonly GradeTopic[] = [
       ),
       prerequisites: ["language-3-similar-characters"],
       encompasses: [],
-      xp: 12,
       strand: "writing",
       knowledgePoints: [
         point(
@@ -643,7 +642,6 @@ export const revisingTopics: readonly GradeTopic[] = [
       ),
       prerequisites: ["revising-3"],
       encompasses: [],
-      xp: 12,
       strand: "writing",
       knowledgePoints: [
         point(
@@ -682,7 +680,6 @@ export const revisingTopics: readonly GradeTopic[] = [
       ),
       prerequisites: ["revising-4"],
       encompasses: [],
-      xp: 12,
       strand: "writing",
       knowledgePoints: [
         point(
@@ -721,7 +718,6 @@ export const revisingTopics: readonly GradeTopic[] = [
       ),
       prerequisites: ["revising-5"],
       encompasses: [],
-      xp: 12,
       strand: "writing",
       knowledgePoints: [
         point(
@@ -773,7 +769,6 @@ export const revisingTopics: readonly GradeTopic[] = [
       ),
       prerequisites: ["revising-6"],
       encompasses: [],
-      xp: 14,
       strand: "writing",
       knowledgePoints: [
         point(
@@ -812,7 +807,6 @@ export const revisingTopics: readonly GradeTopic[] = [
       ),
       prerequisites: ["revising-8"],
       encompasses: [],
-      xp: 14,
       strand: "writing",
       knowledgePoints: [
         point(

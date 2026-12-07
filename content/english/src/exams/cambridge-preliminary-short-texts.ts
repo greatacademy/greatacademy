@@ -311,7 +311,6 @@ export const petShortTexts: TopicDef = examTopic({
     { topic: "key-short-texts", weight: 0.3 },
     { topic: "making-inferences", weight: 0.2 },
   ],
-  xp: 8,
   points: [
     point(
       "pet-notices",

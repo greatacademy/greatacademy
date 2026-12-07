@@ -251,7 +251,6 @@ export const standardMatrixOfALinearTransformationInTermsOfTheStandardBasis: Top
   ),
   prerequisites: ["the-standard-matrix-of-a-linear-transformation"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "columns-from-standard-basis-images",
@@ -412,7 +411,6 @@ export const kernelOfALinearTransformation: TopicDef = {
   ),
   prerequisites: ["standard-matrix-of-a-linear-transformation-in-terms-of-the-standard-basis"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "determining-kernel-of-linear-transformation",
@@ -553,7 +551,6 @@ export const imageAndRankOfALinearTransformation: TopicDef = {
   ),
   prerequisites: ["kernel-of-a-linear-transformation"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "computing-rank-of-linear-transformation",
@@ -770,7 +767,6 @@ export const imageOfALinearTransformationInTheCartesianPlane: TopicDef = {
   ),
   prerequisites: ["image-and-rank-of-a-linear-transformation"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "geometric-image-in-plane",
@@ -928,7 +924,6 @@ export const invertibleMatrixTheoremInTermsOfLinearTransformations: TopicDef = {
   ),
   prerequisites: ["image-of-a-linear-transformation-in-the-cartesian-plane"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "invertibility-equivalences-for-transformations",
@@ -1123,7 +1118,6 @@ export const rankNullityTheoremInTermsOfLinearTransformations: TopicDef = {
   ),
   prerequisites: ["invertible-matrix-theorem-in-terms-of-linear-transformations"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "calculating-via-rank-nullity-theorem",
@@ -1268,7 +1262,6 @@ export const matrixOfALinearTransformationRelativeToABasis: TopicDef = {
   ),
   prerequisites: ["rank-nullity-theorem-in-terms-of-linear-transformations"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "matrix-relative-to-basis-computation",
@@ -1432,7 +1425,6 @@ export const connectionsBetweenMatrixRepresentationsOfALinearTransformation: Top
   ),
   prerequisites: ["matrix-of-a-linear-transformation-relative-to-a-basis"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "similarity-under-change-of-basis",
@@ -1579,7 +1571,6 @@ export const linearMapsBetweenTwoDifferentVectorSpaces: TopicDef = {
   ),
   prerequisites: ["connections-between-matrix-representations-of-a-linear-transformation"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "evaluating-maps-between-distinct-spaces",
@@ -1726,7 +1717,6 @@ export const matrixOfALinearMapRelativeToTwoBases: TopicDef = {
   ),
   prerequisites: ["linear-maps-between-two-different-vector-spaces"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "matrix-with-two-bases-computation",
@@ -1884,7 +1874,6 @@ export const eigenvaluesAndEigenvectorsOfA2x2Matrix: TopicDef = {
   ),
   prerequisites: ["matrix-of-a-linear-map-relative-to-two-bases"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "eigenpair-definition-2x2",
@@ -2032,7 +2021,6 @@ export const calculatingTheEigenvaluesOfA2x2Matrix: TopicDef = {
   ),
   prerequisites: ["eigenvalues-and-eigenvectors-of-a-2x2-matrix"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "solving-characteristic-polynomial-2x2",
@@ -2185,7 +2173,6 @@ export const calculatingTheEigenvectorsOfA2x2Matrix: TopicDef = {
   ),
   prerequisites: ["calculating-the-eigenvalues-of-a-2x2-matrix"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "solving-for-eigenvector-2x2",
@@ -2332,7 +2319,6 @@ export const characteristicEquationOfAMatrix: TopicDef = {
   ),
   prerequisites: ["calculating-the-eigenvectors-of-a-2x2-matrix"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "characteristic-equation-expansion",
@@ -2513,7 +2499,6 @@ export const cayleyHamiltonTheorem: TopicDef = {
   ),
   prerequisites: ["characteristic-equation-of-a-matrix"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "applying-cayley-hamilton-to-powers",
@@ -2673,7 +2658,6 @@ export const calculatingTheEigenvectorsOfA3x3MatrixWithDistinctEigenvalues: Topi
   ),
   prerequisites: ["cayley-hamilton-theorem"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "eigenvectors-3x3-distinct-eigenvalues",
@@ -2832,7 +2816,6 @@ export const calculatingTheEigenvectorsOfA3x3MatrixInTheGeneralCase: TopicDef = 
   ),
   prerequisites: ["calculating-the-eigenvectors-of-a-3x3-matrix-with-distinct-eigenvalues"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "geometric-multiplicity-3x3",
@@ -3020,7 +3003,6 @@ export const invertibleMatrixTheoremInTermsOfEigenvalues: TopicDef = {
   ),
   prerequisites: ["calculating-the-eigenvectors-of-a-3x3-matrix-in-the-general-case"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "zero-eigenvalue-invertibility-test",
@@ -3166,7 +3148,6 @@ export const diagonalizingA2x2Matrix: TopicDef = {
   ),
   prerequisites: ["invertible-matrix-theorem-in-terms-of-eigenvalues"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "factorization-a-equals-pdp-inv-2x2",
@@ -3391,7 +3372,6 @@ export const propertiesOfDiagonalization: TopicDef = {
   ),
   prerequisites: ["diagonalizing-a-2x2-matrix"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "computing-matrix-powers-diagonalization",
@@ -3543,7 +3523,6 @@ export const diagonalizingA3x3MatrixWithDistinctEigenvalues: TopicDef = {
   ),
   prerequisites: ["properties-of-diagonalization"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "diagonalizing-3x3-distinct-eigenvalues-kp",
@@ -3709,7 +3688,6 @@ export const diagonalizingA3x3MatrixInTheGeneralCase: TopicDef = {
   ),
   prerequisites: ["diagonalizing-a-3x3-matrix-with-distinct-eigenvalues"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "diagonalizability-criterion-3x3",
@@ -3920,7 +3898,6 @@ export const vectorsOverTheComplexNumbers: TopicDef = {
   ),
   prerequisites: ["diagonalizing-a-3x3-matrix-in-the-general-case"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "complex-vector-decomposition",
@@ -4098,7 +4075,6 @@ export const matricesOverTheComplexNumbers: TopicDef = {
   ),
   prerequisites: ["vectors-over-the-complex-numbers"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "conjugate-transpose-complex-matrix",
@@ -4261,7 +4237,6 @@ export const findingComplexEigenvaluesOfReal2x2Matrices: TopicDef = {
   ),
   prerequisites: ["matrices-over-the-complex-numbers"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "computing-complex-eigenvalues-2x2-kp",
@@ -4426,7 +4401,6 @@ export const findingComplexEigenvectorsOfReal2x2Matrices: TopicDef = {
   ),
   prerequisites: ["finding-complex-eigenvalues-of-real-2x2-matrices"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "solving-for-complex-eigenvector-2x2-kp",
@@ -4589,7 +4563,6 @@ export const rotationScalingMatrices: TopicDef = {
   ),
   prerequisites: ["finding-complex-eigenvectors-of-real-2x2-matrices"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "rotation-scaling-scale-factor",
@@ -4742,7 +4715,6 @@ export const reducingReal2x2MatricesToRotationScalingForm: TopicDef = {
   ),
   prerequisites: ["rotation-scaling-matrices"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "constructing-rotation-scaling-basis",
@@ -4909,7 +4881,6 @@ export const blockDiagonalizationOfNxNMatrices: TopicDef = {
   ),
   prerequisites: ["reducing-real-2x2-matrices-to-rotation-scaling-form"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "real-canonical-block-structure",
@@ -5085,7 +5056,6 @@ export const nilpotentAndIdempotentMatrices: TopicDef = {
   ),
   prerequisites: ["block-diagonalization-of-nxn-matrices"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "nilpotent-idempotent-eigenvalues",
@@ -5223,7 +5193,6 @@ export const generalizedEigenvectors: TopicDef = {
   ),
   prerequisites: ["nilpotent-and-idempotent-matrices"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "generalized-eigenvector-definition-kp",
@@ -5369,7 +5338,6 @@ export const ranksOfGeneralizedEigenvectors: TopicDef = {
   ),
   prerequisites: ["generalized-eigenvectors"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "determining-rank-of-generalized-vector",
@@ -5535,7 +5503,6 @@ export const findingGeneralizedEigenvectorsOfSpecificRanks: TopicDef = {
   ),
   prerequisites: ["ranks-of-generalized-eigenvectors"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "solving-for-rank-2-generalized-eigenvector-kp",
@@ -5716,7 +5683,6 @@ export const jordanBlocksAndJordanMatrices: TopicDef = {
   ),
   prerequisites: ["finding-generalized-eigenvectors-of-specific-ranks"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "jordan-block-structure-definition",
@@ -5921,7 +5887,6 @@ export const jordanCanonicalFormOfA2x2Matrix: TopicDef = {
   ),
   prerequisites: ["jordan-blocks-and-jordan-matrices"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "determining-jordan-form-2x2-kp",
@@ -6093,7 +6058,6 @@ export const jordanCanonicalDecompositionOfA2x2Matrix: TopicDef = {
   ),
   prerequisites: ["jordan-canonical-form-of-a-2x2-matrix"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "jordan-decomposition-2x2-computation",
@@ -6337,7 +6301,6 @@ export const jordanCanonicalFormOfA3x3Matrix: TopicDef = {
   ),
   prerequisites: ["jordan-canonical-decomposition-of-a-2x2-matrix"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "jordan-blocks-partition-3x3",
@@ -6551,7 +6514,6 @@ export const jordanCanonicalDecompositionOfA3x3Matrix: TopicDef = {
   ),
   prerequisites: ["jordan-canonical-form-of-a-3x3-matrix"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "jordan-chain-relations-3x3",
@@ -6717,7 +6679,6 @@ export const matrixFunctions: TopicDef = {
   ),
   prerequisites: ["jordan-canonical-decomposition-of-a-3x3-matrix"],
   encompasses: [],
-  xp: 14,
   knowledgePoints: [
     {
       id: "evaluating-functions-on-jordan-blocks-kp",

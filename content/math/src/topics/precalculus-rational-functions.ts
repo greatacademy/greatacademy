@@ -396,7 +396,6 @@ export const closurePropertiesOfPolynomials: TopicDef = {
     { topic: "multiplying-polynomials", weight: 0.4 },
     { topic: "adding-and-subtracting-polynomials", weight: 0.4 },
   ],
-  xp: 12,
   standards: ["CCSS.HSA.APR.A.1"],
   intro: t(
     `Take $p(x) = x^{2} + 1$ and $q(x) = x - 3$. Their sum $x^{2} + x - 2$ and their product $x^{3} - 3x^{2} + x - 3$ are polynomials again. Their quotient is not:
@@ -689,7 +688,6 @@ export const closurePropertiesOfRationalExpressions: TopicDef = {
   ),
   prerequisites: ["closure-properties-of-polynomials", "simplifying-complex-fractions"],
   encompasses: [{ topic: "dividing-rational-expressions", weight: 0.3 }],
-  xp: 14,
   standards: ["CCSS.HSA.APR.D.7"],
   intro: t(
     `Take $r(x) = \\frac{1}{x}$ and $s(x) = \\frac{2}{x + 1}$. Over the common denominator $x(x + 1)$ their sum is one fraction of polynomials again:
@@ -1101,7 +1099,6 @@ export const rationalEquationsWithThreeTerms: TopicDef = {
   ),
   prerequisites: ["closure-properties-of-rational-expressions", "rational-equations-containing-binomials"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSA.REI.A.2"],
   intro: t(
     `To solve $\\frac{1}{x} + \\frac{1}{2x} = 3$, multiply every term by the least common denominator $2x$ (and keep $x \\neq 0$):
@@ -1309,7 +1306,6 @@ export const advancedRationalEquations: TopicDef = {
     { topic: "rational-equations-with-three-terms", weight: 0.5 },
     { topic: "solving-quadratic-equations-by-factoring", weight: 0.4 },
   ],
-  xp: 15,
   standards: ["CCSS.HSA.REI.A.2"],
   intro: t(
     `Multiplying $x + \\frac{6}{x} = 5$ by $x$ (with $x \\neq 0$) turns the lone $x$ into $x^{2}$, so the equation becomes quadratic:
@@ -1494,7 +1490,6 @@ export const furtherAdvancedRationalEquations: TopicDef = {
     { topic: "the-quadratic-formula", weight: 0.3 },
     { topic: "rational-equations-containing-binomials", weight: 0.2 },
   ],
-  xp: 16,
   standards: ["CCSS.HSA.REI.A.2", "CCSS.HSA.REI.B.4.B"],
   intro: t(
     `Clearing $\\frac{1}{x} + \\frac{1}{x + 1} = 1$ (with $x \\neq 0$ and $x \\neq -1$) gives a quadratic that does not factor:
@@ -1727,7 +1722,6 @@ export const rootsOfRationalFunctions: TopicDef = {
   ),
   prerequisites: ["closure-properties-of-rational-expressions", "simplifying-rational-expressions-using-polynomial-factorization"],
   encompasses: [{ topic: "roots-of-a-function", weight: 0.3 }],
-  xp: 12,
   standards: ["CCSS.HSF.IF.C.7.D"],
   intro: t(
     `The function $f(x) = \\frac{x^{2} - 4}{x^{2} + 1}$ is $0$ where its numerator is: $x^{2} - 4 = (x - 2)(x + 2)$ is $0$ at $x = 2$ and $x = -2$, and the denominator $x^{2} + 1$ is never $0$. So the roots are $2$ and $-2$. Its $y$-intercept is $f(0) = \\frac{-4}{1} = -4$.
@@ -1936,7 +1930,6 @@ export const verticalAsymptotesOfRationalFunctions: TopicDef = {
     "factoring-cubic-polynomials-using-the-factor-theorem",
   ],
   encompasses: [{ topic: "unbounded-behavior-of-functions-near-a-point", weight: 0.5 }],
-  xp: 13,
   standards: ["CCSS.HSF.IF.C.7.D"],
   intro: t(
     `The function $f(x) = \\frac{3}{x^{2} - 4x} = \\frac{3}{x(x - 4)}$ has a denominator that is $0$ at $x = 0$ and $x = 4$, and a numerator that is never $0$. Near those values $f$ grows without bound, so the lines $x = 0$ and $x = 4$ are its vertical asymptotes.
@@ -2174,7 +2167,6 @@ export const locatingHolesInRationalFunctions: TopicDef = {
     { topic: "vertical-asymptotes-of-rational-functions", weight: 0.4 },
     { topic: "simplifying-rational-expressions-using-polynomial-factorization", weight: 0.3 },
   ],
-  xp: 13,
   standards: ["CCSS.HSF.IF.C.7.D"],
   intro: t(
     `The function $f(x) = \\frac{x^{2} - 1}{x - 1} = \\frac{(x - 1)(x + 1)}{x - 1}$ equals $x + 1$ for every $x \\neq 1$, and it is not defined at $x = 1$. Its graph is the line $y = x + 1$ with the point $(1, 2)$ missing: a hole.
@@ -2448,7 +2440,6 @@ export const horizontalAsymptotesOfRationalFunctions: TopicDef = {
   ),
   prerequisites: ["roots-of-rational-functions", "graph-transformations-of-reciprocal-functions"],
   encompasses: [],
-  xp: 13,
   standards: ["CCSS.HSF.IF.C.7.D"],
   intro: t(
     `For $f(x) = \\frac{3x + 1}{x - 2}$, both the numerator and the denominator have degree $1$. When $|x|$ is large, the constants hardly matter and $f(x) \\approx \\frac{3x}{x} = 3$. So the graph levels off at the line $y = 3$, its horizontal asymptote.
@@ -2702,7 +2693,6 @@ export const endBehaviorOfRationalFunctions: TopicDef = {
     { topic: "horizontal-asymptotes-of-rational-functions", weight: 0.5 },
     { topic: "dividing-polynomials-using-synthetic-division", weight: 0.2 },
   ],
-  xp: 14,
   standards: ["CCSS.HSF.IF.C.7.D"],
   intro: t(
     `Divide $f(x) = \\frac{x^{2} + 1}{x}$ term by term: $f(x) = x + \\frac{1}{x}$. As $x \\to \\pm\\infty$ the part $\\frac{1}{x}$ tends to $0$, so the graph gets closer and closer to the line $y = x$. It has no horizontal asymptote, but it follows a slant one.
@@ -2920,7 +2910,6 @@ export const infiniteLimitsOfRationalFunctions: TopicDef = {
   ),
   prerequisites: ["vertical-asymptotes-of-rational-functions"],
   encompasses: [{ topic: "unbounded-behavior-of-functions-near-a-point", weight: 0.3 }],
-  xp: 14,
   standards: ["CCSS.HSF.IF.C.7.D"],
   intro: t(
     `Take $f(x) = \\frac{1}{x - 2}$. Just right of $2$, $x - 2$ is a tiny positive number, so $f(x)$ is huge and positive: $\\lim_{x \\to 2^{+}} f(x) = \\infty$. Just left of $2$, $x - 2$ is a tiny negative number, so $\\lim_{x \\to 2^{-}} f(x) = -\\infty$. The two sides disagree, so the two-sided limit does not exist.
@@ -3095,7 +3084,6 @@ export const infiniteLimitsOfRationalFunctionsAdvancedCases: TopicDef = {
   ),
   prerequisites: ["infinite-limits-of-rational-functions", "locating-holes-in-rational-functions"],
   encompasses: [{ topic: "infinite-limits-of-rational-functions", weight: 0.6 }],
-  xp: 14,
   standards: ["CCSS.HSF.IF.C.7.D"],
   intro: t(
     `Factor $f(x) = \\frac{x - 2}{x^{2} - 5x + 6} = \\frac{x - 2}{(x - 2)(x - 3)}$. For $x \\neq 2$ it equals $\\frac{1}{x - 3}$. At $x = 2$ the factor cancels, so there is a hole and $\\lim_{x \\to 2} f(x) = \\frac{1}{2 - 3} = -1$. At $x = 3$ the factor stays, so the limit is infinite: $\\lim_{x \\to 3^{+}} f(x) = \\infty$.
@@ -3278,7 +3266,6 @@ export const theDomainAndRangeOfARationalFunction: TopicDef = {
     { topic: "locating-holes-in-rational-functions", weight: 0.3 },
     { topic: "horizontal-asymptotes-of-rational-functions", weight: 0.2 },
   ],
-  xp: 14,
   standards: ["CCSS.HSF.IF.C.7.D"],
   intro: t(
     `Take $f(x) = \\frac{2x - 1}{x + 3}$. The denominator is $0$ at $x = -3$, so the domain is every real number except $-3$. The horizontal asymptote is $y = \\frac{2}{1} = 2$, and $f$ never takes that value, so the range is every real number except $2$.
@@ -3483,7 +3470,6 @@ export const identifyingARationalFunctionFromAGraph: TopicDef = {
     { topic: "vertical-asymptotes-of-rational-functions", weight: 0.3 },
     { topic: "horizontal-asymptotes-of-rational-functions", weight: 0.3 },
   ],
-  xp: 14,
   standards: ["CCSS.HSF.IF.C.7.D", "CCSS.HSF.BF.A.1"],
   intro: t(
     `A graph has the vertical asymptote $x = 1$, the horizontal asymptote $y = 2$ and the $x$-intercept $(-3, 0)$. The root gives the factor $x + 3$ on top, the vertical asymptote gives $x - 1$ below, and the horizontal asymptote gives the leading coefficient $2$:
@@ -3710,7 +3696,6 @@ export const identifyingARationalFunctionFromAGraphContainingHoles: TopicDef = {
     { topic: "identifying-a-rational-function-from-a-graph", weight: 0.6 },
     { topic: "locating-holes-in-rational-functions", weight: 0.3 },
   ],
-  xp: 14,
   standards: ["CCSS.HSF.IF.C.7.D", "CCSS.HSF.BF.A.1"],
   intro: t(
     `The graph of $f(x) = \\frac{(x - 1)(x + 2)}{(x - 1)(x - 3)}$ is the graph of $\\frac{x + 2}{x - 3}$ with one point removed: at $x = 1$ there is an open circle. Its height is the value of the simplified function there.
@@ -3900,7 +3885,6 @@ export const identifyingTheGraphOfARationalFunction: TopicDef = {
     "infinite-limits-of-rational-functions",
   ],
   encompasses: [{ topic: "identifying-a-rational-function-from-a-graph", weight: 0.4 }],
-  xp: 15,
   standards: ["CCSS.HSF.IF.C.7.D"],
   intro: t(
     `Picture $f(x) = \\frac{x - 2}{x + 1}$ before looking at any graph: the vertical asymptote is $x = -1$, the horizontal asymptote is $y = 1$, and the $x$-intercept is $(2, 0)$. The sign changes only at $-1$ and $2$: it is positive left of $-1$, negative between, and positive right of $2$.

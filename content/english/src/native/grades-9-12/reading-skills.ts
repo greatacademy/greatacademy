@@ -333,7 +333,6 @@ export const readingSkillTopics912: readonly TopicDef[] = [
       { topic: "irony", weight: 0.2 },
       { topic: "plot-and-conflict", weight: 0.1 },
     ],
-    xp: 16,
     strand: "reading",
     knowledgePoints: [
       point(
@@ -385,7 +384,6 @@ export const readingSkillTopics912: readonly TopicDef[] = [
       { topic: "primary-and-secondary-sources", weight: 0.3 },
       { topic: "rhetorical-situation", weight: 0.2 },
     ],
-    xp: 16,
     strand: "reading",
     knowledgePoints: [
       point(
@@ -426,7 +424,6 @@ export const readingSkillTopics912: readonly TopicDef[] = [
     ),
     prerequisites: ["sound-devices"],
     encompasses: [{ topic: "sound-devices", weight: 0.3 }],
-    xp: 14,
     strand: "reading",
     knowledgePoints: [
       point(
@@ -491,7 +488,6 @@ export const readingSkillTopics912: readonly TopicDef[] = [
       { topic: "narrative-point-of-view", weight: 0.2 },
       { topic: "authors-purpose", weight: 0.1 },
     ],
-    xp: 16,
     strand: "reading",
     knowledgePoints: [
       point(

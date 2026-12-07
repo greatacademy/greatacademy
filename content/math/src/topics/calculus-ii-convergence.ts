@@ -390,7 +390,6 @@ export const theNthTermTestForDivergence: TopicDef = {
   ),
   prerequisites: ["convergent-and-divergent-infinite-series", "further-determining-limits-of-sequences-using-relative-magnitudes"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -625,7 +624,6 @@ export const theIntegralTest: TopicDef = {
   ),
   prerequisites: ["the-nth-term-test-for-divergence", "improper-integrals"],
   encompasses: [{ topic: "improper-integrals", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -703,7 +701,6 @@ export const theRemainderEstimateForTheIntegralTest: TopicDef = {
   ),
   prerequisites: ["the-integral-test"],
   encompasses: [{ topic: "the-integral-test", weight: 0.4 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -918,7 +915,6 @@ export const harmonicSeriesAndPSeries: TopicDef = {
   ),
   prerequisites: ["the-integral-test"],
   encompasses: [{ topic: "the-integral-test", weight: 0.2 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1118,7 +1114,6 @@ export const theComparisonTest: TopicDef = {
   ),
   prerequisites: ["harmonic-series-and-p-series", "convergence-of-geometric-series"],
   encompasses: [{ topic: "harmonic-series-and-p-series", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1342,7 +1337,6 @@ export const theLimitComparisonTest: TopicDef = {
   ),
   prerequisites: ["the-comparison-test"],
   encompasses: [{ topic: "the-comparison-test", weight: 0.2 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1530,7 +1524,6 @@ export const theAlternatingSeriesTest: TopicDef = {
   ),
   prerequisites: ["the-nth-term-test-for-divergence", "monotonic-sequences"],
   encompasses: [{ topic: "the-nth-term-test-for-divergence", weight: 0.2 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1932,7 +1925,6 @@ export const theRatioTest: TopicDef = {
   ),
   prerequisites: ["the-nth-term-test-for-divergence", "identifying-monotonic-sequences-using-ratios", "convergence-of-geometric-series"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2136,7 +2128,6 @@ export const theRootTest: TopicDef = {
   ),
   prerequisites: ["the-ratio-test"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2264,7 +2255,6 @@ export const absoluteAndConditionalConvergence: TopicDef = {
   ),
   prerequisites: ["the-alternating-series-test", "harmonic-series-and-p-series"],
   encompasses: [{ topic: "the-alternating-series-test", weight: 0.4 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2589,7 +2579,6 @@ export const theAlternatingSeriesErrorBound: TopicDef = {
   ),
   prerequisites: ["the-alternating-series-test"],
   encompasses: [{ topic: "the-alternating-series-test", weight: 0.4 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2726,7 +2715,6 @@ export const determiningConvergenceParametersForInfiniteSeries: TopicDef = {
   ),
   prerequisites: ["the-limit-comparison-test", "the-ratio-test"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2954,7 +2942,6 @@ export const selectingProceduresForAnalyzingInfiniteSeries: TopicDef = {
   ),
   prerequisites: ["the-root-test", "absolute-and-conditional-convergence", "the-limit-comparison-test", "telescoping-series"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {

@@ -112,7 +112,6 @@ export const incidenceMatrices: TopicDef = {
   ),
   prerequisites: ["the-degree-of-a-vertex", "introduction-to-matrices"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -355,7 +354,6 @@ export const adjacencyMatrices: TopicDef = {
   ),
   prerequisites: ["the-degree-of-a-vertex", "powers-of-matrices"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -516,7 +514,6 @@ export const adjacencyMatricesOfDirectedGraphs: TopicDef = {
   ),
   prerequisites: ["adjacency-matrices", "walks-paths-and-distances-in-directed-graphs"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -662,7 +659,6 @@ export const distanceMatrices: TopicDef = {
   ),
   prerequisites: ["adjacency-matrices", "walks-trails-paths-and-distances"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -891,7 +887,6 @@ export const directedAcyclicGraphs: TopicDef = {
   ),
   prerequisites: ["walks-paths-and-distances-in-directed-graphs", "cycles-in-graphs"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1089,7 +1084,6 @@ export const topologicalOrdering: TopicDef = {
   ),
   prerequisites: ["directed-acyclic-graphs"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1259,7 +1253,6 @@ export const kahnsAlgorithm: TopicDef = {
   ),
   prerequisites: ["topological-ordering"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1431,7 +1424,6 @@ export const breadthFirstSearch: TopicDef = {
   ),
   prerequisites: ["connected-graphs"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1614,7 +1606,6 @@ export const kruskalsAlgorithm: TopicDef = {
   ),
   prerequisites: ["trees-and-forests"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1797,7 +1788,6 @@ export const primsAlgorithm: TopicDef = {
   ),
   prerequisites: ["trees-and-forests"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1979,7 +1969,6 @@ export const applyingPrimsAlgorithmToADistanceMatrix: TopicDef = {
   ),
   prerequisites: ["prims-algorithm", "distance-matrices"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2151,7 +2140,6 @@ export const shortestPathsInUnweightedGraphs: TopicDef = {
   ),
   prerequisites: ["breadth-first-search"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2346,7 +2334,6 @@ export const dijkstrasAlgorithm: TopicDef = {
   ),
   prerequisites: ["shortest-paths-in-unweighted-graphs"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {

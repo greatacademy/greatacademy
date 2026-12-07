@@ -74,7 +74,6 @@ function aloudTopic(
     intro,
     prerequisites: [hearing],
     encompasses: [],
-    xp: 8,
     strand: "speaking",
     spoken: "en-US",
     knowledgePoints: [wordsAloud(words, contrasts, explanation)],
@@ -200,7 +199,6 @@ const sayingSentences: TopicDef = {
   ),
   prerequisites: ["reading-decodable-sentences"],
   encompasses: [],
-  xp: 8,
   strand: "speaking",
   spoken: "en-US",
   knowledgePoints: [

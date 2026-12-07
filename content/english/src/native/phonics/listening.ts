@@ -161,7 +161,6 @@ const hearingShortVowels: TopicDef = {
   ),
   prerequisites: ["first-and-last-letters"],
   encompasses: [],
-  xp: 8,
   strand: "listening",
   knowledgePoints: [
     pictures(
@@ -203,7 +202,6 @@ const hearingDigraphs: TopicDef = {
   ),
   prerequisites: ["reading-words-with-digraphs"],
   encompasses: [],
-  xp: 8,
   strand: "listening",
   knowledgePoints: [
     pictures(
@@ -248,7 +246,6 @@ const hearingBlends: TopicDef = {
   ),
   prerequisites: ["reading-words-with-blends"],
   encompasses: [],
-  xp: 8,
   strand: "listening",
   knowledgePoints: [
     pictures(
@@ -408,7 +405,6 @@ function phonicsPairTopic(spec: PhonicsPairSpec): TopicDef {
     intro: spec.intro,
     prerequisites: spec.prerequisites,
     encompasses: [],
-    xp: 10,
     strand: "listening",
     knowledgePoints: [
       pictures(spec.pictureWords, spec.pictureExample, spec.pictureWatchOut),

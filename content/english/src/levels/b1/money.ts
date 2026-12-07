@@ -827,7 +827,6 @@ const gerundsAndInfinitives: TopicDef = {
     { topic: "verbs-followed-by-to", weight: 0.3 },
     { topic: "like-and-love-with-ing", weight: 0.2 },
   ],
-  xp: 25,
   strand: "grammar",
   knowledgePoints: [
     point(

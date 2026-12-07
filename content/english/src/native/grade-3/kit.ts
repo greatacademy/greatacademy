@@ -141,7 +141,6 @@ export const topic = (
   ...(intro ? { intro } : {}),
   prerequisites: [...prerequisites],
   encompasses: [],
-  xp,
   knowledgePoints: [...knowledgePoints],
 });
 

@@ -820,7 +820,6 @@ export const identifyingAnglePostulates: TopicDef = {
     { topic: "parallel-lines-and-transversals", weight: 0.3 },
     { topic: "equations-with-variables-on-both-sides", weight: 0.2 },
   ],
-  xp: 14,
   standards: ["CCSS.HSG.CO.C.9"],
   intro: t(
     "You already know the names of the angle pairs a transversal makes, and that angles on a straight line add up to $180^\\circ$. Geometry now asks *why* such facts hold. A proof answers by building each fact from a few starting rules, accepted without proof, called **postulates**. This topic names three of them, so that later proofs can cite them.\n\nThe first one you have used all along. Suppose $\\angle POR$ measures $110^\\circ$ and a ray $OQ$ inside it makes $m\\angle POQ = 40^\\circ$. Without measuring, you can say $m\\angle QOR = 110^\\circ - 40^\\circ = 70^\\circ$: the two smaller angles fill the whole angle exactly. That is the **Angle Addition Postulate**.\n\n{{figure 0}}\n\nThe others say that a linear pair adds up to $180^\\circ$, and that parallel lines make corresponding angles congruent — and, the other way round, that congruent corresponding angles make lines parallel.",
@@ -1141,7 +1140,6 @@ export const identifyingAngleTheorems: TopicDef = {
   ),
   prerequisites: ["identifying-angle-postulates"],
   encompasses: [{ topic: "complementary-and-supplementary-angles", weight: 0.2 }],
-  xp: 14,
   standards: ["CCSS.HSG.CO.C.9"],
   intro: t(
     'The postulates are the starting rules. A **theorem** is a statement proved from them, and once proved it can be cited like a postulate. This topic collects the theorems about angles that later proofs use most.\n\nHere is the first one, proved with nothing but the Linear Pair Postulate. Two lines cross, and $m\\angle 2 = 65^\\circ$.\n\n{{figure 0}}\n\n$\\angle 1$ and $\\angle 2$ form a linear pair, so $m\\angle 1 = 180^\\circ - 65^\\circ = 115^\\circ$. $\\angle 4$ and $\\angle 2$ form a linear pair too, so $m\\angle 4 = 115^\\circ$ as well. Nothing in this depended on the $65^\\circ$: both $\\angle 1$ and $\\angle 4$ are "$180^\\circ$ minus $\\angle 2$", so they are always congruent. $\\angle 1$ and $\\angle 4$ are **vertical angles**, opposite each other at the crossing, and we have just proved the **Vertical Angles Theorem**. The same idea — two angles that complete the same angle are equal — gives the Congruent Supplements and Congruent Complements Theorems, and with parallel lines it gives theorems about alternate and consecutive angles.',
@@ -1598,7 +1596,6 @@ export const provingAlternateAngleTheorems: TopicDef = {
     { topic: "identifying-angle-theorems", weight: 0.3 },
     { topic: "identifying-angle-postulates", weight: 0.3 },
   ],
-  xp: 14,
   standards: ["CCSS.HSG.CO.C.9"],
   intro: t(
     "The Alternate Interior and Alternate Exterior Angles Theorems were stated in the last topic; here they are proved from the Corresponding Angles Postulate and the Vertical Angles Theorem. A proof is what lets us trust a theorem for *every* pair of parallel lines, not only the ones we happened to measure.\n\nThe idea shows in one example. Let $\\ell \\parallel m$ and $m\\angle 2 = 70^\\circ$.\n\n{{figure 0}}\n\n$\\angle 6$ corresponds to $\\angle 2$, so by the postulate $m\\angle 6 = 70^\\circ$. $\\angle 7$ is vertical to $\\angle 6$, so $m\\angle 7 = 70^\\circ$ too. The alternate exterior angles $\\angle 2$ and $\\angle 7$ came out equal, and the $70^\\circ$ played no part: the same two moves work for any measure. A **two-column proof** writes exactly these moves down, one row per fact, each with the postulate or theorem that allows it.",
@@ -1680,7 +1677,6 @@ export const provingAlternateAngleConverses: TopicDef = {
     { topic: "identifying-angle-theorems", weight: 0.3 },
     { topic: "equations-with-variables-on-both-sides", weight: 0.2 },
   ],
-  xp: 14,
   standards: ["CCSS.HSG.CO.C.9"],
   intro: t(
     "So far the parallel lines were given and angles were concluded. Often the question runs the other way: a carpenter or a surveyor measures angles and wants to know whether two lines *are* parallel. For that we need the **converses**, which start from angles and conclude $\\ell \\parallel m$.\n\nOur only tool that ends in $\\ell \\parallel m$ is the Converse of the Corresponding Angles Postulate, so every proof in this topic works its way to a pair of congruent corresponding angles. Suppose $m\\angle 4 = 58^\\circ$ and $m\\angle 5 = 58^\\circ$, a pair of alternate interior angles.\n\n{{figure 0}}\n\n$\\angle 8$ is vertical to $\\angle 5$, so $m\\angle 8 = 58^\\circ$. Now $\\angle 4$ and $\\angle 8$ are corresponding angles with equal measures, and the converse of the postulate says $\\ell \\parallel m$. Again the number $58$ did not matter: congruent alternate interior angles always make the lines parallel.",
@@ -1819,7 +1815,6 @@ export const provingConsecutiveAngleTheorems: TopicDef = {
     { topic: "identifying-angle-postulates", weight: 0.3 },
     { topic: "two-step-equations", weight: 0.2 },
   ],
-  xp: 14,
   standards: ["CCSS.HSG.CO.C.9"],
   intro: t(
     "Alternate angles of parallel lines are congruent. The angles on the *same* side of the transversal between the lines, the **consecutive interior angles**, behave differently: they add up to $180^\\circ$. This topic proves it, with one new move: turning a congruence into an equation of measures, so that it can be substituted.\n\nTake $\\ell \\parallel m$ with $m\\angle 4 = 115^\\circ$.\n\n{{figure 0}}\n\n$\\angle 8$ corresponds to $\\angle 4$, so $m\\angle 8 = 115^\\circ$. $\\angle 8$ and $\\angle 6$ form a linear pair, so $m\\angle 6 = 180^\\circ - 115^\\circ = 65^\\circ$. The consecutive interior angles $\\angle 4$ and $\\angle 6$ add up to $115^\\circ + 65^\\circ = 180^\\circ$, and with any other measure in place of $115^\\circ$ the sum is $180^\\circ$ again.",
@@ -1953,7 +1948,6 @@ export const provingConsecutiveAngleConverse: TopicDef = {
   ),
   prerequisites: ["proving-consecutive-angle-theorems", "proving-alternate-angle-converses"],
   encompasses: [{ topic: "identifying-angle-theorems", weight: 0.2 }],
-  xp: 14,
   standards: ["CCSS.HSG.CO.C.9"],
   intro: t(
     "Parallel lines make consecutive interior angles supplementary. This topic runs that theorem backwards: when consecutive interior angles are supplementary, the lines are parallel. The proof turns the sum into a pair of congruent corresponding angles, and the earlier converse finishes it.\n\nSay $m\\angle 4 = 100^\\circ$ and $m\\angle 6 = 80^\\circ$, nothing yet known about $\\ell$ and $m$.\n\n{{figure 0}}\n\n$\\angle 8$ forms a linear pair with $\\angle 6$, so $m\\angle 8 = 180^\\circ - 80^\\circ = 100^\\circ$. Now $\\angle 4$ and $\\angle 8$ are corresponding angles of $100^\\circ$ each, and congruent corresponding angles make $\\ell \\parallel m$. Had the sum been $181^\\circ$, $\\angle 8$ would measure $99^\\circ$ and the lines would not be parallel.",
@@ -2495,7 +2489,6 @@ export const provingPerpendicularLineTheorems: TopicDef = {
   ),
   prerequisites: ["proving-alternate-angle-converses"],
   encompasses: [{ topic: "identifying-angle-postulates", weight: 0.3 }],
-  xp: 18,
   standards: ["CCSS.HSG.CO.C.9"],
   intro: t(
     "The angle theorems so far work for any measure. A right angle is the special case: lines that meet at $90^\\circ$ are **perpendicular**. This topic proves three facts about them with the same tools: corresponding angles, linear pairs, and the definition of perpendicular lines.\n\nTake $\\ell \\parallel m$ and a transversal $t$ with $\\angle 3$ a right angle.\n\n{{figure 0}}\n\n$\\angle 7$ corresponds to $\\angle 3$, so $m\\angle 7 = 90^\\circ$ and $t$ meets $m$ at a right angle too. Its linear pair partner $\\angle 8$ measures $180^\\circ - 90^\\circ = 90^\\circ$, so all four angles at $m$ are right angles: one right angle is enough to make two lines perpendicular.",
@@ -2685,7 +2678,6 @@ export const translationsOfGeometricFigures: TopicDef = {
   ),
   prerequisites: ["the-coordinate-plane", "subtracting-integers"],
   encompasses: [{ topic: "subtracting-integers", weight: 0.2 }],
-  xp: 12,
   standards: ["CCSS.HSG.CO.A.2", "CCSS.HSG.CO.A.4"],
   intro: t(
     "On a coordinate grid, a point is a pair of numbers, and moving it right, left, up or down changes those numbers by adding or subtracting. A **translation** does this to every point of a figure at once, by the same amounts, so the figure slides without turning or changing size. This topic finds images, rules and preimages of translations.\n\nSlide triangle $ABC$ with $A(1, 2)$, $B(1, 5)$ and $C(3, 2)$ by $3$ units right and $1$ unit down.\n\n{{figure 0}}\n\nEach vertex gains $3$ in $x$ and loses $1$ in $y$: $A'(4, 1)$, $B'(4, 4)$, $C'(6, 1)$. Side $AB$ was $5 - 2 = 3$ units long, and $A'B'$ is $4 - 1 = 3$ units long too: the image is the same triangle, only in a new place.",
@@ -2924,7 +2916,6 @@ export const rotationsOfGeometricFigures: TopicDef = {
   ),
   prerequisites: ["the-coordinate-plane", "angles-and-angle-measures"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSG.CO.A.2", "CCSS.HSG.CO.A.4", "CCSS.HSG.CO.A.5"],
   intro: t(
     'Angles measure turning, and the coordinate plane locates points. A **rotation** puts the two together: it turns every point of a figure through the same angle about one fixed point, so the figure keeps its size and shape and only changes direction. This topic finds the images of quarter, half and three-quarter turns.\n\nTurn $Q(3, 2)$ a quarter turn counterclockwise about the origin $O$.\n\n{{figure 0}}\n\nTo reach $Q$ from $O$, go $3$ right and $2$ up. Turn that path a quarter turn and "$3$ right" becomes "$3$ up", while "$2$ up" becomes "$2$ left". So $Q\'$ is $2$ left and $3$ up: $Q\'(-2, 3)$. Both $Q$ and $Q\'$ lie $\\sqrt{3^2 + 2^2} = \\sqrt{13}$ from $O$.',
@@ -3136,7 +3127,6 @@ export const rotationRulesInTheCoordinatePlane: TopicDef = {
   ),
   prerequisites: ["rotations-of-geometric-figures", "introduction-to-functions"],
   encompasses: [{ topic: "rotations-of-geometric-figures", weight: 0.5 }],
-  xp: 14,
   standards: ["CCSS.HSG.CO.A.2", "CCSS.HSG.CO.A.5"],
   intro: t(
     "A function takes an input and gives one output. A rotation about the origin does the same with points: the input is a point, the output its image. Writing rotations as functions, $R_{90^\\circ}(x, y) = (-y, x)$, lets us chain them one after another and undo them, just as with other functions.\n\nTake $A(1, 3)$.\n\n{{figure 0}}\n\n$R_{90^\\circ}(1, 3) = (-3, 1)$. Feeding that output back in, $R_{90^\\circ}(-3, 1) = (-1, -3)$: two quarter turns make a half turn, and indeed $R_{180^\\circ}(1, 3) = (-1, -3)$. Turning back, $R_{-90^\\circ}(-3, 1) = (1, 3)$ undoes the first turn and returns $A$.",
@@ -3348,7 +3338,6 @@ export const reflectionsInTheCoordinatePlane: TopicDef = {
   ),
   prerequisites: ["the-coordinate-plane", "subtracting-integers"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSG.CO.A.2", "CCSS.HSG.CO.A.4", "CCSS.HSG.CO.A.5"],
   intro: t(
     "A mirror shows each point as far behind the glass as it is in front. A **reflection** in the coordinate plane does the same across a line: every point goes straight across the line to the same distance on the other side. Measured on the grid, that distance is a coordinate, so reflections become rules of signs and swaps.\n\nReflect $P(2, 3)$ across the $x$-axis.\n\n{{figure 0}}\n\n$P$ is $3$ units above the $x$-axis, so its image is $3$ units below it, straight down: $P'(2, -3)$. Going straight across keeps $x$; only $y$ changes, to its opposite. The $x$-axis sits halfway, at the midpoint $(2, 0)$ of $PP'$.",
@@ -3552,7 +3541,6 @@ export const reflectionsAcrossArbitraryLines: TopicDef = {
     { topic: "perpendicular-lines-in-the-coordinate-plane", weight: 0.3 },
     { topic: "slope-intercept-form", weight: 0.2 },
   ],
-  xp: 18,
   standards: ["CCSS.HSG.CO.A.2", "CCSS.HSG.CO.A.5", "CCSS.HSG.GPE.B.5"],
   intro: t(
     "Across the axes and the lines $y = \\pm x$, reflections are rules of signs and swaps. Across any other line they rest on one fact: the line of reflection is the **perpendicular bisector** of the segment from each point to its image. It passes through the midpoint and meets the segment at a right angle, and both can be checked with slopes.\n\nTake $P(4, 1)$ and $P'(0, 5)$, and the line $y = x + 1$.\n\n{{figure 0}}\n\nThe midpoint of $\\overline{PP'}$ is $\\left(\\frac{4 + 0}{2}, \\frac{1 + 5}{2}\\right) = (2, 3)$, and $3 = 2 + 1$, so it lies on the line. The slope of $\\overline{PP'}$ is $\\frac{5 - 1}{0 - 4} = -1$, and the line has slope $1$: their product is $-1$, so they are perpendicular. So $P'$ is the reflection of $P$ across $y = x + 1$.",
@@ -3729,7 +3717,6 @@ export const dilationsOfGeometricFigures: TopicDef = {
   ),
   prerequisites: ["proportions", "multiplying-fractions"],
   encompasses: [{ topic: "multiplying-fractions", weight: 0.2 }],
-  xp: 12,
   standards: ["CCSS.HSG.SRT.A.1"],
   intro: t(
     "A proportion says two ratios are equal, and multiplying by a fraction scales a number up or down. A **dilation** puts both to work on figures: it multiplies every distance from a center by the same **scale factor** $k$, so every length in the figure is multiplied by $k$ while every angle stays the same. The figure changes size but keeps its shape, which is the start of similarity.\n\nDilate triangle $ABC$ with $A(3, 3)$, $B(6, 3)$, $C(3, 6)$ from the origin $O$ by $k = \\frac{2}{3}$. Each coordinate is multiplied by $\\frac{2}{3}$: $A'(2, 2)$, $B'(4, 2)$, $C'(2, 4)$.\n\n{{figure 0}}\n\nThe side $AB = 6 - 3 = 3$ becomes $A'B' = 4 - 2 = 2$, and $\\frac{2}{3} \\cdot 3 = 2$. The distances from the center scale the same way: $OA = 3\\sqrt{2}$ and $OA' = 2\\sqrt{2} = \\frac{2}{3} \\cdot 3\\sqrt{2}$. The scale factor is less than $1$, so the image is a smaller copy.",

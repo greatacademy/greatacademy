@@ -635,7 +635,6 @@ const prepositionsOfTime: TopicDef = {
     { topic: "a1-words-days", weight: 0.3 },
     { topic: "a1-words-time", weight: 0.3 },
   ],
-  xp: 20,
   strand: "grammar",
   knowledgePoints: [
     point(
@@ -783,7 +782,6 @@ const capitalLettersForNames: TopicDef = {
     { topic: "writing-capitals-and-periods", weight: 0.3 },
     { topic: "a1-words-months", weight: 0.2 },
   ],
-  xp: 15,
   strand: "writing",
   knowledgePoints: [
     point(

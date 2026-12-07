@@ -138,7 +138,6 @@ export const sketchingTheDerivativeOfAFunctionFromTheFunctionsGraph: TopicDef = 
   summary: t("Read the slope and the sign of the derivative from the graph of a function.", "由函数图像读出导数的值和符号。"),
   prerequisites: ["using-the-first-derivative-test-to-classify-local-extrema"],
   encompasses: [{ topic: "determining-intervals-on-which-a-function-is-increasing-or-decreasing", weight: 0.3 }],
-  xp: 10,
   standards: [],
   intro: t(
     `The first derivative test reads the sign of $f'$ to tell where $f$ rises and falls. Turned around, the graph of $f$ tells us the sign of $f'$. The graph of $f(x) = x^{2} - 4x$ falls until its vertex $(2, -4)$ and rises after it, so $f' < 0$ for $x < 2$, $f'(2) = 0$ and $f' > 0$ for $x > 2$.
@@ -296,7 +295,6 @@ export const interpretingTheGraphOfAFunctionsDerivative: TopicDef = {
   ),
   prerequisites: ["sketching-the-derivative-of-a-function-from-the-functions-graph"],
   encompasses: [{ topic: "using-the-first-derivative-test-to-classify-local-extrema", weight: 0.4 }],
-  xp: 10,
   standards: [],
   intro: t(
     `Reading the graph of $f$ gave us the sign of $f'$. Now we go the other way. Suppose the graph of $f'$ is the line $y = x - 3$. It lies below the $x$-axis for $x < 3$ and above it for $x > 3$, so $f$ decreases on $(-\\infty, 3)$, increases on $(3, \\infty)$, and has a local minimum at $x = 3$.
@@ -471,7 +469,6 @@ export const interpretingTheGraphOfAFunctionsDerivativeConcavity: TopicDef = {
     { topic: "interpreting-the-graph-of-a-functions-derivative", weight: 0.3 },
     { topic: "intervals-of-concavity", weight: 0.3 },
   ],
-  xp: 10,
   standards: [],
   intro: t(
     `The graph of $f'$ told us where $f$ rises and falls. Its slope tells us more, because the slope of $f'$ is $f''$. If the graph of $f'$ is the line $y = 2x - 4$, it rises everywhere, so $f'' = 2 > 0$ and $f$ is concave up everywhere, with no point of inflection.
@@ -668,7 +665,6 @@ export const sketchingAFunctionFromTheGraphOfItsDerivative: TopicDef = {
   summary: t("Rebuild a function from the graph of its derivative and a starting value.", "由导数的图像和一个起始值重建函数。"),
   prerequisites: ["interpreting-the-graph-of-a-functions-derivative"],
   encompasses: [{ topic: "interpreting-the-graph-of-a-functions-derivative", weight: 0.3 }],
-  xp: 10,
   standards: [],
   intro: t(
     `The graph of $f'$ tells us where $f$ rises and falls. When $f'$ is constant it tells us exactly how much. If $f'(x) = 3$ for every $x$ in $(0, 2)$, then $f$ is a line of slope $3$ there, so it climbs $3 \\cdot 2 = 6$ across the interval. With $f(0) = 1$ this gives $f(2) = 1 + 6 = 7$.
@@ -822,7 +818,6 @@ export const sketchingAFunctionGivenSomeDerivativeProperties: TopicDef = {
     { topic: "interpreting-the-graph-of-a-functions-derivative-concavity-and-points-of-inflection", weight: 0.3 },
     { topic: "the-second-derivative-test", weight: 0.2 },
   ],
-  xp: 10,
   standards: [],
   intro: t(
     `The sign of $f'$ says whether a graph rises or falls, and the sign of $f''$ says which way it bends. On $(0, \\infty)$, $f(x) = \\sqrt{x}$ has $f'(x) > 0$ and $f''(x) < 0$: it rises, but less and less steeply, climbing from $(0, 0)$ through $(1, 1)$ and $(4, 2)$.
@@ -1187,7 +1182,6 @@ export const approximatingFunctionsUsingLocalLinearityAndLinearization: TopicDef
   ),
   prerequisites: ["calculating-the-equation-of-a-tangent-line-using-differentiation", "relating-concavity-to-the-second-derivative"],
   encompasses: [{ topic: "calculating-the-equation-of-a-tangent-line-using-differentiation", weight: 0.5 }],
-  xp: 10,
   standards: [],
   intro: t(
     `The tangent line to $f(x) = x^{2}$ at $x = 3$ has slope $f'(3) = 6$ and passes through $(3, 9)$, so it is $y = 9 + 6(x - 3)$. Near $x = 3$ the curve and the line are close: at $x = 3.1$ the line gives $9.6$ and the curve gives $3.1^{2} = 9.61$.
@@ -1366,7 +1360,6 @@ export const approximatingTheRootsOfANumberUsingLocalLinearity: TopicDef = {
   ),
   prerequisites: ["approximating-functions-using-local-linearity-and-linearization"],
   encompasses: [{ topic: "approximating-functions-using-local-linearity-and-linearization", weight: 0.5 }],
-  xp: 8,
   standards: [],
   intro: t(
     `To estimate $\\sqrt{9.2}$, linearize $f(x) = \\sqrt{x}$ at $9$, where the root is exact: $f(9) = 3$ and $f'(9) = \\frac{1}{6}$. Then $\\sqrt{9.2} \\approx 3 + \\frac{1}{6}(0.2) \\approx 3.0333$.
@@ -1564,7 +1557,6 @@ export const approximatingTrigonometricFunctionsUsingLocalLinearity: TopicDef = 
   ),
   prerequisites: ["approximating-functions-using-local-linearity-and-linearization"],
   encompasses: [{ topic: "approximating-functions-using-local-linearity-and-linearization", weight: 0.5 }],
-  xp: 8,
   standards: [],
   intro: t(
     `Linearize $f(x) = \\sin x$ at $0$: $f(0) = 0$ and $f'(0) = \\cos 0 = 1$, so $L(x) = x$. For a small angle in radians, $\\sin x \\approx x$, for instance $\\sin 0.1 \\approx 0.1$.

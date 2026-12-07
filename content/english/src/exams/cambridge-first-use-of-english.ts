@@ -302,7 +302,6 @@ export const multipleChoiceCloze: TopicDef = examTopic({
   strand: "vocabulary",
   prerequisites: ["phrasal-verbs"],
   encompasses: [{ topic: "phrasal-verbs", weight: 0.2 }],
-  xp: 8,
   points: [
     point(
       "collocations",
@@ -480,7 +479,6 @@ export const openCloze: TopicDef = examTopic({
     { topic: "relative-clauses", weight: 0.2 },
     { topic: "articles-in-general-and-specific", weight: 0.2 },
   ],
-  xp: 8,
   points: [
     point(
       "grammar-words",
@@ -683,7 +681,6 @@ export const wordFormation: TopicDef = examTopic({
     { topic: "suffixes-that-change-word-class", weight: 0.3 },
     { topic: "common-prefixes", weight: 0.2 },
   ],
-  xp: 8,
   points: [
     point(
       "word-classes",
@@ -1323,7 +1320,6 @@ export const keyWordTransformations: TopicDef = examTopic({
     { topic: "reported-speech", weight: 0.2 },
     { topic: "passive-with-modals-and-perfect-forms", weight: 0.2 },
   ],
-  xp: 10,
   points: [
     point(
       "passives-comparisons-patterns",

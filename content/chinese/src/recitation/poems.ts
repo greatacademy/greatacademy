@@ -391,7 +391,6 @@ export function poemTopic(
     intro,
     prerequisites: [...prerequisites],
     encompasses: [],
-    xp: n,
     strand: "recitation",
     knowledgePoints: [
       point(

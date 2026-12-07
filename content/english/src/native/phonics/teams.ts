@@ -167,7 +167,6 @@ export function teamReading(words: readonly TeamWord[], text: TeamTopicText): To
     intro: text.intro,
     prerequisites: text.prerequisites,
     encompasses: text.prerequisites.map((topic) => ({ topic, weight: 0.3 })),
-    xp: 10,
     knowledgePoints: [
       point(id1, title1, expl1, pictureChoice(t("Which word names the picture?", "哪个词是这张图片的名称？"), toWord)),
       point(id2, title2, expl2, pictureOptions(t("Which picture shows this word?", "哪张图片表示这个词？"), toPicture)),
@@ -217,7 +216,6 @@ export function teamSpelling(words: readonly TeamWord[], text: TeamTopicText): T
     intro: text.intro,
     prerequisites: text.prerequisites,
     encompasses: text.prerequisites.map((topic) => ({ topic, weight: 0.3 })),
-    xp: 10,
     knowledgePoints: [
       point(
         id1,

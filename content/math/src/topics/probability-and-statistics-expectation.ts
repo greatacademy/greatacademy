@@ -31,7 +31,6 @@ export const probabilityAndStatisticsExpectationTopics: TopicDef[] = [
     ),
     prerequisites: ["probability-density-functions-of-continuous-random-variables"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "raw-moments-of-continuous-random-variables",
@@ -212,7 +211,6 @@ export const probabilityAndStatisticsExpectationTopics: TopicDef[] = [
     ),
     prerequisites: ["moments-of-continuous-random-variables"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "expected-value-of-polynomial-pdf",
@@ -337,7 +335,6 @@ export const probabilityAndStatisticsExpectationTopics: TopicDef[] = [
     ),
     prerequisites: ["expected-values-of-continuous-random-variables"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "variance-calculation-via-moments",
@@ -471,7 +468,6 @@ export const probabilityAndStatisticsExpectationTopics: TopicDef[] = [
     ),
     prerequisites: ["expected-values-of-continuous-random-variables"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "lotus-for-polynomial-functions",
@@ -606,7 +602,6 @@ export const probabilityAndStatisticsExpectationTopics: TopicDef[] = [
     ),
     prerequisites: ["expected-values-of-continuous-random-variables", "variance-of-discrete-random-variables"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "evaluating-mgf-at-zero",
@@ -745,7 +740,6 @@ export const probabilityAndStatisticsExpectationTopics: TopicDef[] = [
     ),
     prerequisites: ["moment-generating-functions"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "first-moment-via-mgf-derivative",
@@ -875,7 +869,6 @@ export const probabilityAndStatisticsExpectationTopics: TopicDef[] = [
     ),
     prerequisites: ["calculating-moments-using-moment-generating-functions"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "variance-from-mgf-derivatives",
@@ -998,7 +991,6 @@ export const probabilityAndStatisticsExpectationTopics: TopicDef[] = [
     ),
     prerequisites: ["moment-generating-functions"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "mgf-of-binomial-distribution",
@@ -1160,7 +1152,6 @@ export const probabilityAndStatisticsExpectationTopics: TopicDef[] = [
     ),
     prerequisites: ["moment-generating-functions"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "mgf-of-exponential-distribution",
@@ -1321,7 +1312,6 @@ export const probabilityAndStatisticsExpectationTopics: TopicDef[] = [
       "constructing-moment-generating-functions-for-continuous-probability-distributions",
     ],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "mgf-of-linear-transformation",
@@ -1467,7 +1457,6 @@ export const probabilityAndStatisticsExpectationTopics: TopicDef[] = [
     ),
     prerequisites: ["properties-of-moment-generating-functions"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "recognizing-distribution-from-mgf",

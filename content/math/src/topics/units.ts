@@ -145,7 +145,6 @@ export const metricUnitsOfMass: TopicDef = {
   summary: t("Convert between kilograms, grams and milligrams.", "千克、克与毫克之间的换算。"),
   prerequisites: ["unit-rates"],
   encompasses: [{ topic: "decimal-arithmetic", weight: 0.1 }],
-  xp: 10,
   standards: ["CCSS.5.MD.A.1"],
   intro: t(
     `A unit rate counts how much goes with **one** unit: $\\$3$ per kilogram is the price of one kilogram. A measurement is a count of units too: a mass of $2$ kilograms is two of the unit called a kilogram. The same mass can be counted in a larger or a smaller unit; the mass stays the same, only the count changes.
@@ -249,7 +248,6 @@ export const metricUnitsOfLength: TopicDef = {
   summary: t("Convert between meters and kilometers, centimeters and millimeters.", "米与千米、厘米、毫米之间的换算。"),
   prerequisites: ["metric-units-of-mass"],
   encompasses: [],
-  xp: 10,
   intro: t(
     `Masses convert through the gram: *kilo-* is a thousand grams and *milli-* a thousandth of a gram. Lengths use the same prefixes on a different base unit, the **meter** (m), about the length of a long step. One more prefix is common for lengths: *centi-* means a hundredth.
 
@@ -374,7 +372,6 @@ export const twoStepUnitConversions: TopicDef = {
   summary: t("Convert between metric units by way of the base unit.", "经由基本单位进行公制单位换算。"),
   prerequisites: ["metric-units-of-length"],
   encompasses: [{ topic: "metric-units-of-length", weight: 0.5 }],
-  xp: 12,
   intro: t(
     `We can convert between meters and any prefixed unit in one step: $1\\text{ km} = 1000\\text{ m}$, $1\\text{ m} = 100\\text{ cm}$, $1\\text{ m} = 1000\\text{ mm}$. But how many centimeters are in a kilometer? No single fact in that list says.
 
@@ -571,7 +568,6 @@ export const unitsOfTime: TopicDef = {
   ),
   prerequisites: ["two-step-unit-conversions"],
   encompasses: [{ topic: "two-step-unit-conversions", weight: 0.2 }],
-  xp: 15,
   intro: t(
     `Metric conversions multiply or divide by $10$, $100$ or $1000$, so they only move the decimal point. Time is measured in units that grew up separately, and their factors are not powers of ten:
 
@@ -827,7 +823,6 @@ export const mixedUnits: TopicDef = {
   summary: t("Convert amounts such as 3 h 25 min to a single unit, and back.", "把 3 h 25 min 这样的量换算成单一单位，以及反过来。"),
   prerequisites: ["units-of-time"],
   encompasses: [],
-  xp: 12,
   intro: t(
     `We can convert hours to minutes and minutes to hours. Everyday amounts are often written in **two** units at once: a film lasts $1$ h $45$ min, a baby weighs $3$ kg $250$ g, a shelf is $1$ m $35$ cm long. Such an amount is a whole number of the large unit plus a leftover in the small unit.
 
@@ -1051,7 +1046,6 @@ export const convertingUnitsOfArea: TopicDef = {
     { topic: "metric-units-of-length", weight: 0.3 },
     { topic: "area-of-rectangles-and-squares", weight: 0.3 },
   ],
-  xp: 15,
   intro: t(
     `We convert lengths with a single factor: $1\\text{ cm} = 10\\text{ mm}$. An area is not a length, though. It counts **unit squares**: an area of $6\\text{ cm}^2$ means six squares $1$ cm on each side.
 
@@ -1536,7 +1530,6 @@ export const unitsInFormulas: TopicDef = {
   summary: t("Find the units of a quantity in a formula by multiplying and dividing units.", "通过单位的乘除确定公式中某个量的单位。"),
   prerequisites: ["unit-rates", "area-of-rectangles-and-squares", "evaluating-expressions"],
   encompasses: [],
-  xp: 10,
   standards: ["CCSS.HSN.Q.A.1"],
   intro: t(
     `A unit rate such as $60$ km/h already mixes two units: kilometers **per** hour, a distance divided by a time. And the area of a rectangle $3$ m by $2$ m is $6\\text{ m}^2$: meters times meters. When we evaluate a formula, the units take part in the arithmetic along with the numbers.
@@ -1696,7 +1689,6 @@ export const unitsOfRatesOfChange: TopicDef = {
   summary: t("Find a rate of change between two times and give it the right units.", "求两个时刻之间的变化率，并写出正确的单位。"),
   prerequisites: ["units-in-formulas"],
   encompasses: [{ topic: "unit-rates", weight: 0.3 }],
-  xp: 10,
   standards: ["CCSS.HSN.Q.A.1", "CCSS.HSF.IF.B.6"],
   intro: t(
     `Units work like factors: dividing kilometers by hours gives kilometers per hour. A **rate of change** is such a quotient. It tells how fast a quantity changes: how much it changes for each unit of time.
@@ -1905,7 +1897,6 @@ export const degreesOfAccuracy: TopicDef = {
   ),
   prerequisites: ["unit-rates"],
   encompasses: [{ topic: "decimal-arithmetic", weight: 0.1 }],
-  xp: 12,
   standards: ["CCSS.HSN.Q.A.3"],
   intro: t(
     `So far every quantity in a problem has been exact: a unit rate of $\\$2.40$ per kilogram, a length of $3.5$ m. Real measurements are never exact. A ruler marked in millimeters can only tell us a length to the nearest millimeter; a kitchen scale might weigh to the nearest $5$ grams.
@@ -2108,7 +2099,6 @@ export const directVariation: TopicDef = {
   ),
   prerequisites: ["proportions"],
   encompasses: [],
-  xp: 12,
   standards: ["CCSS.7.RP.A.2"],
   intro: t(
     `A proportion says that two ratios are equal, as in $\\frac{2}{8} = \\frac{5}{20}$. Some pairs of quantities keep the **same ratio** all the time. Pencils at $\\$4$ each: $2$ pencils cost $\\$8$, $5$ cost $\\$20$, $7$ cost $\\$28$, and every cost divided by its number of pencils is $4$:
@@ -2334,7 +2324,6 @@ export const modelingWithDirectVariation: TopicDef = {
     { topic: "unit-rates", weight: 0.5 },
     { topic: "proportions", weight: 0.3 },
   ],
-  xp: 12,
   standards: ["CCSS.7.RP.A.2.C"],
   intro: t(
     `A direct variation $y = kx$ has a constant ratio $k = \\frac{y}{x}$, and a unit rate such as $\\$4$ per kilogram is also a constant ratio. Put together: whenever one quantity is a fixed amount **per unit** of another, the two vary directly, and the unit rate is the constant of variation.
@@ -2496,7 +2485,6 @@ export const inverseVariation: TopicDef = {
   ),
   prerequisites: ["direct-variation"],
   encompasses: [{ topic: "one-step-equations-multiplication", weight: 0.2 }],
-  xp: 15,
   intro: t(
     `In a direct variation $y = kx$ the **ratio** $\\frac{y}{x}$ stays the same: when $x$ doubles, so does $y$. Many quantities do the opposite. Share $36$ cookies equally: $2$ friends get $18$ each, $3$ friends get $12$, $4$ friends get $9$, $6$ friends get $6$. More friends, fewer cookies each, and what stays the same is the **product**:
 
@@ -2770,7 +2758,6 @@ export const modelingWithInverseVariation: TopicDef = {
   summary: t("Write and use inverse-variation models of real situations.", "写出并使用实际情境中的反比例模型。"),
   prerequisites: ["inverse-variation", "modeling-with-direct-variation"],
   encompasses: [{ topic: "inverse-variation", weight: 0.5 }],
-  xp: 12,
   intro: t(
     `A direct-variation model such as $d = 80t$ describes quantities that grow together. An inverse variation $y = \\frac{k}{x}$ describes two quantities whose product is fixed, and that happens whenever a fixed total is split up. A trip of $240$ km takes $3$ hours at $80$ km/h, $4$ hours at $60$ km/h and $6$ hours at $40$ km/h: speed times time is always the distance,
 

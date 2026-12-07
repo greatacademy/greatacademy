@@ -598,7 +598,6 @@ export const historyTopics4: readonly TopicDef[] = [
     ),
     prerequisites: after("fiction-and-nonfiction"),
     encompasses: [],
-    xp: 14,
     strand: "reading",
     knowledgePoints: [
       point(
@@ -639,7 +638,6 @@ export const historyTopics4: readonly TopicDef[] = [
     ),
     prerequisites: after("setting-problem-and-solution"),
     encompasses: [],
-    xp: 14,
     strand: "reading",
     knowledgePoints: [
       point(
@@ -675,7 +673,6 @@ export const historyTopics4: readonly TopicDef[] = [
     ),
     prerequisites: ["point-of-view"],
     encompasses: [{ topic: "point-of-view", weight: 0.2 }],
-    xp: 14,
     strand: "reading",
     knowledgePoints: [
       point(
@@ -716,7 +713,6 @@ export const historyTopics4: readonly TopicDef[] = [
     ),
     prerequisites: after("point-of-view", "fiction-and-nonfiction"),
     encompasses: [],
-    xp: 14,
     strand: "reading",
     knowledgePoints: [
       point(

@@ -148,7 +148,6 @@ export const probabilityAndStatisticsRegressionTopics: TopicDef[] = [
     ),
     prerequisites: ["the-linear-correlation-coefficient"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "evaluating-spearmans-rank-correlation",
@@ -318,7 +317,6 @@ export const probabilityAndStatisticsRegressionTopics: TopicDef[] = [
     ),
     prerequisites: ["linear-regression", "confidence-intervals-for-one-mean-unknown-population-variance"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "evaluating-regression-slope-standard-error",
@@ -403,7 +401,6 @@ export const probabilityAndStatisticsRegressionTopics: TopicDef[] = [
     ),
     prerequisites: ["confidence-intervals-for-linear-regression-slope-parameters"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "evaluating-regression-intercept-variance",

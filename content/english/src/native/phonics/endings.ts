@@ -105,7 +105,6 @@ const readingEndings = topic("reading", {
     "*jump*、*jumps*、*jumped*、*jumping*：一个词，四种词尾。词尾告诉你**什么时候**：*-ed* 表示做完了，*-ing* 表示正在做。加词尾时基础词有时会变一点：*hop* 变成 *hopping*，*bake* 变成 *baking*，*cry* 变成 *cried*。记住这些变化，你就能读出原来的基础词。",
   ],
   after: ["reading-words-with-silent-e"],
-  xp: 10,
   points: [
     choose(
       "find-the-base-word",
@@ -274,7 +273,6 @@ const spellingEndings = topic("writing", {
     "*hop* 和 *hope* 只差一个字母。加上 *-ing* 后也要分清：*hopping* 双写 *p*，保持短 *o*；*hoping* 去掉 *e*，保持长 *o*。三条小规则就能拼出几乎所有带词尾的词。",
   ],
   after: ["reading-words-with-endings", "spelling-words-with-silent-e"],
-  xp: 10,
   points: [
     type(
       "double-the-last-letter",
@@ -374,7 +372,6 @@ const softCAndG = topic("reading", {
     "*cat* 和 *city* 都以 *c* 开头，但开头的音不一样。决定它的是 *c* 后面的字母：在 *a*、*o*、*u* 前是硬音 /k/，比如 *cat*；在 *e*、*i*、*y* 前是软音 /s/，比如 *city*。字母 *g* 也一样：*game*，但 *gem*。",
   ],
   after: ["reading-words-with-silent-e"],
-  xp: 10,
   points: [
     choose(
       "soft-c",

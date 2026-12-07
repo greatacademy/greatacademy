@@ -466,7 +466,6 @@ export const spellingTopics4: readonly TopicDef[] = [
     ),
     prerequisites: ["common-suffixes"],
     encompasses: [{ topic: "common-suffixes", weight: 0.2 }],
-    xp: 14,
     strand: "grammar",
     knowledgePoints: [
       point(
@@ -511,7 +510,6 @@ export const spellingTopics4: readonly TopicDef[] = [
     ),
     prerequisites: after("spelling-ck-tch-and-dge"),
     encompasses: [],
-    xp: 14,
     strand: "grammar",
     knowledgePoints: [
       point(
@@ -547,7 +545,6 @@ export const spellingTopics4: readonly TopicDef[] = [
     ),
     prerequisites: after("spelling-ck-tch-and-dge"),
     encompasses: [],
-    xp: 14,
     strand: "grammar",
     knowledgePoints: [
       point(

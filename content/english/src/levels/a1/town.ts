@@ -601,7 +601,6 @@ const whQuestions: TopicDef = {
     { topic: "present-simple-questions", weight: 0.4 },
     { topic: "questions-with-be", weight: 0.4 },
   ],
-  xp: 15,
   strand: "grammar",
   knowledgePoints: [
     point(
@@ -773,7 +772,6 @@ const canForRequests: TopicDef = {
     { topic: "can-for-ability", weight: 0.4 },
     { topic: "a1-words-directions", weight: 0.2 },
   ],
-  xp: 15,
   strand: "grammar",
   knowledgePoints: [
     point(

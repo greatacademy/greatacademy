@@ -609,7 +609,6 @@ export const wordStudyTopics4: readonly TopicDef[] = [
     ),
     prerequisites: ["context-clues"],
     encompasses: [{ topic: "context-clues", weight: 0.3 }],
-    xp: 14,
     strand: "vocabulary",
     knowledgePoints: [
       point(
@@ -648,7 +647,6 @@ export const wordStudyTopics4: readonly TopicDef[] = [
       { topic: "greek-roots-1", weight: 0.2 },
       { topic: "latin-roots-1", weight: 0.2 },
     ],
-    xp: 14,
     strand: "vocabulary",
     knowledgePoints: [
       point(
@@ -684,7 +682,6 @@ export const wordStudyTopics4: readonly TopicDef[] = [
     ),
     prerequisites: ["common-prefixes"],
     encompasses: [{ topic: "common-prefixes", weight: 0.2 }],
-    xp: 14,
     strand: "vocabulary",
     knowledgePoints: [
       point(
@@ -721,7 +718,6 @@ export const wordStudyTopics4: readonly TopicDef[] = [
     prerequisites: after("using-a-dictionary-and-glossary"),
     // The outline also names synonyms-and-antonyms; its stand-in, context-clues, is implied by the stand-in of this one.
     encompasses: [],
-    xp: 14,
     strand: "vocabulary",
     knowledgePoints: [
       point(
@@ -757,7 +753,6 @@ export const wordStudyTopics4: readonly TopicDef[] = [
     ),
     prerequisites: ["common-suffixes"],
     encompasses: [{ topic: "common-suffixes", weight: 0.2 }],
-    xp: 14,
     strand: "vocabulary",
     knowledgePoints: [
       point(

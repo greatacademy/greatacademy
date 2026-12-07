@@ -432,7 +432,7 @@ interface HskSpec {
 function examTopics(spec: HskSpec): readonly TopicDef[] {
   const { key, name, levels } = spec;
   const id = (s: string): string => `hsk-${key}-${s}`;
-  const base = { prerequisites: [spec.after], encompasses: [], xp: 12, practiceOnly: true };
+  const base = { prerequisites: [spec.after], encompasses: [], practiceOnly: true };
   // The instances of the character topic: a character with a look-alike that has a meaning to tell, and a word missing it.
   const tested = levels.flatMap((l) => l.characters.flat());
   const seen = tested.find((c) => lookalikeOf(c, allCharacters, new Map())) ?? tested[0]!;
@@ -603,7 +603,6 @@ function speechExam(spec: HskSpec): readonly TopicDef[] {
       ),
       prerequisites: [levelListeningId(last.level, last.unit)],
       encompasses: [],
-      xp: 12,
       practiceOnly: true,
       strand: "listening",
       knowledgePoints: [
@@ -632,7 +631,6 @@ function speechExam(spec: HskSpec): readonly TopicDef[] {
       ),
       prerequisites: [levelSpeakingId(last.level, last.unit)],
       encompasses: [],
-      xp: 12,
       practiceOnly: true,
       strand: "speaking",
       spoken: "zh-CN",

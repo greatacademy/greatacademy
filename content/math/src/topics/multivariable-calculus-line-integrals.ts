@@ -89,7 +89,6 @@ export const simpleClosedAndOrientedCurves: TopicDef = {
   ),
   prerequisites: ["the-arc-length-of-a-vector-valued-function"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "identifying-curve-topologies-and-orientations",
@@ -317,7 +316,6 @@ export const lineIntegralsOfScalarFunctions: TopicDef = {
   ),
   prerequisites: ["simple-closed-and-oriented-curves"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "evaluating-scalar-line-integrals-using-arc-length",
@@ -463,7 +461,6 @@ export const propertiesOfLineIntegralsOfScalarFunctions: TopicDef = {
   ),
   prerequisites: ["line-integrals-of-scalar-functions"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "invariance-under-orientation-reversal",
@@ -602,7 +599,6 @@ export const lineIntegralsOfScalarFunctionsOverPathsExpressedAsFunctionsOfX: Top
   ),
   prerequisites: ["line-integrals-of-scalar-functions"],
   encompasses: [{ topic: "line-integrals-of-scalar-functions", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "line-integrals-along-explicit-curves-y-equals-g-of-x",
@@ -759,7 +755,6 @@ export const lineIntegralsOfScalarFunctionsOverPathsExpressedAsFunctionsOfY: Top
       weight: 0.3,
     },
   ],
-  xp: 10,
   knowledgePoints: [
     {
       id: "line-integrals-along-explicit-curves-x-equals-h-of-y",
@@ -911,7 +906,6 @@ export const lineIntegralsOfScalarFunctionsOverLineSegments: TopicDef = {
   ),
   prerequisites: ["line-integrals-of-scalar-functions"],
   encompasses: [{ topic: "line-integrals-of-scalar-functions", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "integrating-linear-functions-over-line-segments",
@@ -1077,7 +1071,6 @@ export const lineIntegralsOfScalarFunctionsOverCircles: TopicDef = {
   ),
   prerequisites: ["line-integrals-of-scalar-functions-over-line-segments"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "integrating-constant-density-over-circular-wire",
@@ -1242,7 +1235,6 @@ export const lineIntegralsOfScalarFunctionsOverEllipses: TopicDef = {
   ),
   prerequisites: ["line-integrals-of-scalar-functions-over-circles"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "integrating-over-symmetric-quadrants-of-ellipses",
@@ -1372,7 +1364,6 @@ export const furtherPropertiesOfLineIntegralsOfScalarFunctions: TopicDef = {
   ),
   prerequisites: ["line-integrals-of-scalar-functions-over-circles"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "additivity-over-piecewise-smooth-paths",
@@ -1504,7 +1495,6 @@ export const lineIntegralsOfScalarFunctionsOverPolarCurves: TopicDef = {
   ),
   prerequisites: ["line-integrals-of-scalar-functions-over-circles"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "arc-length-element-in-polar-coordinates",
@@ -1656,7 +1646,6 @@ export const lineIntegralsWithRespectToXAndY: TopicDef = {
   ),
   prerequisites: ["line-integrals-of-scalar-functions-over-line-segments"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "differential-line-integrals-along-curves",
@@ -1805,7 +1794,6 @@ export const propertiesOfLineIntegralsWithRespectToXAndY: TopicDef = {
   ),
   prerequisites: ["line-integrals-with-respect-to-x-and-y"],
   encompasses: [{ topic: "line-integrals-with-respect-to-x-and-y", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "orientation-reversal-for-differential-integrals",
@@ -1945,7 +1933,6 @@ export const sumsOfLineIntegralsWithRespectToXAndYOverParametricCurves: TopicDef
   ),
   prerequisites: ["properties-of-line-integrals-with-respect-to-x-and-y"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "evaluating-p-dx-plus-q-dy-along-parametric-paths",
@@ -2096,7 +2083,6 @@ export const sumsOfLineIntegralsWithRespectToXAndY: TopicDef = {
       weight: 0.3,
     },
   ],
-  xp: 10,
   knowledgePoints: [
     {
       id: "integrating-differential-forms-along-line-segments",
@@ -2276,7 +2262,6 @@ export const lineIntegralsOfVectorValuedFunctionsOverParametricCurves: TopicDef 
       weight: 0.3,
     },
   ],
-  xp: 10,
   knowledgePoints: [
     {
       id: "vector-line-integral-as-dot-product-with-velocity",
@@ -2473,7 +2458,6 @@ export const lineIntegralsOfVectorValuedFunctionsOverGeneralCurves: TopicDef = {
       weight: 0.3,
     },
   ],
-  xp: 10,
   knowledgePoints: [
     {
       id: "evaluating-vector-line-integrals-over-parabolic-paths",
@@ -2634,7 +2618,6 @@ export const interpretingLineIntegralsOfVectorValuedFunctions: TopicDef = {
       weight: 0.3,
     },
   ],
-  xp: 10,
   knowledgePoints: [
     {
       id: "circulation-and-tangential-component-interpretation",
@@ -2919,7 +2902,6 @@ export const propertiesOfLineIntegralsOfVectorValuedFunctions: TopicDef = {
       weight: 0.3,
     },
   ],
-  xp: 10,
   knowledgePoints: [
     {
       id: "orientation-reversal-of-vector-line-integrals",
@@ -3049,7 +3031,6 @@ export const workDoneByAForceField: TopicDef = {
   ),
   prerequisites: ["properties-of-line-integrals-of-vector-valued-functions"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "calculating-work-done-along-paths",
@@ -3219,7 +3200,6 @@ export const theFundamentalTheoremOfLineIntegrals: TopicDef = {
   ),
   prerequisites: ["gradient-vector-fields", "line-integrals-of-vector-valued-functions-over-parametric-curves"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "evaluating-gradient-line-integrals-by-potential-endpoints",
@@ -3376,7 +3356,6 @@ export const pathIndependenceOfLineIntegrals: TopicDef = {
   ),
   prerequisites: ["the-fundamental-theorem-of-line-integrals"],
   encompasses: [{ topic: "the-fundamental-theorem-of-line-integrals", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "equivalence-of-path-independence-and-conservative-fields",
@@ -3540,7 +3519,6 @@ export const conservativeVectorFieldsAndClosedPaths: TopicDef = {
   ),
   prerequisites: ["path-independence-of-line-integrals"],
   encompasses: [{ topic: "path-independence-of-line-integrals", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "vanishing-of-circulation-in-conservative-fields",
@@ -3698,7 +3676,6 @@ export const calculatingPotentialFunctionsForLineIntegrals: TopicDef = {
     },
     { topic: "the-fundamental-theorem-of-line-integrals", weight: 0.3 },
   ],
-  xp: 10,
   knowledgePoints: [
     {
       id: "recovering-potential-function-from-gradient-components",
@@ -3876,7 +3853,6 @@ export const lineIntegralsOfConservativeVectorFieldsInThreeDimensions: TopicDef 
       weight: 0.3,
     },
   ],
-  xp: 10,
   knowledgePoints: [
     {
       id: "three-dimensional-gradient-theorem",
@@ -4042,7 +4018,6 @@ export const conservationOfMechanicalEnergy: TopicDef = {
   ),
   prerequisites: ["the-fundamental-theorem-of-line-integrals"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "kinetic-and-potential-energy-along-trajectories",
@@ -4177,7 +4152,6 @@ export const outwardPointingUnitNormalVectorsIn2D: TopicDef = {
   ),
   prerequisites: ["unit-tangent-vectors", "simple-closed-and-oriented-curves"],
   encompasses: [{ topic: "unit-tangent-vectors", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "outward-normals-on-a-circle",
@@ -4327,7 +4301,6 @@ export const circulation: TopicDef = {
   ),
   prerequisites: ["line-integrals-of-vector-valued-functions-over-general-curves"],
   encompasses: [{ topic: "line-integrals-of-vector-valued-functions-over-general-curves", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "circulation-around-a-rectangle",
@@ -4575,7 +4548,6 @@ export const fluxInTwoDimensionalVectorFields: TopicDef = {
   ),
   prerequisites: ["outward-pointing-unit-normal-vectors-in-2d", "line-integrals-of-scalar-functions-over-line-segments"],
   encompasses: [{ topic: "outward-pointing-unit-normal-vectors-in-2d", weight: 0.4 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "flux-of-a-constant-field-across-a-segment",
@@ -4750,7 +4722,6 @@ export const calculatingFluxInTwoDimensionalVectorFields: TopicDef = {
   ),
   prerequisites: ["flux-in-two-dimensional-vector-fields", "line-integrals-with-respect-to-x-and-y"],
   encompasses: [{ topic: "flux-in-two-dimensional-vector-fields", weight: 0.5 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "outward-flux-across-a-rectangle",
@@ -4915,7 +4886,6 @@ export const sourceFreeVectorFields: TopicDef = {
   ),
   prerequisites: ["the-divergence-of-a-vector-field", "calculating-flux-in-two-dimensional-vector-fields"],
   encompasses: [{ topic: "the-divergence-of-a-vector-field", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "recognizing-source-free-fields",
@@ -5111,7 +5081,6 @@ export const circulationAndFluxAcrossSimpleClosedPlaneCurves: TopicDef = {
     { topic: "circulation", weight: 0.3 },
     { topic: "calculating-flux-in-two-dimensional-vector-fields", weight: 0.3 },
   ],
-  xp: 10,
   knowledgePoints: [
     {
       id: "circulation-form-vs-flux-form",
@@ -5261,7 +5230,6 @@ export const greensTheoremInCirculationCurlForm: TopicDef = {
   ),
   prerequisites: ["circulation-and-flux-across-simple-closed-plane-curves", "double-integrals-over-rectangular-domains"],
   encompasses: [{ topic: "double-integrals-over-rectangular-domains", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "applying-greens-theorem-for-circulation",
@@ -5400,7 +5368,6 @@ export const greensTheoremInPolarCoordinates: TopicDef = {
     { topic: "greens-theorem-in-circulation-curl-form", weight: 0.5 },
     { topic: "double-integrals-in-plane-polar-coordinates", weight: 0.4 },
   ],
-  xp: 10,
   knowledgePoints: [
     {
       id: "greens-theorem-over-a-disk-in-polar-coordinates",
@@ -5561,7 +5528,6 @@ export const calculatingAreasUsingGreensTheorem: TopicDef = {
   ),
   prerequisites: ["greens-theorem-in-circulation-curl-form"],
   encompasses: [{ topic: "greens-theorem-in-circulation-curl-form", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "area-formulas-from-boundary-integrals",
@@ -5706,7 +5672,6 @@ export const greensTheoremInFluxDivergenceForm: TopicDef = {
   ),
   prerequisites: ["greens-theorem-in-circulation-curl-form", "the-divergence-of-a-vector-field"],
   encompasses: [{ topic: "the-divergence-of-a-vector-field", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "two-dimensional-divergence-theorem",
@@ -5851,7 +5816,6 @@ export const greensTheoremOnRegionsWithHoles: TopicDef = {
   ),
   prerequisites: ["greens-theorem-in-circulation-curl-form"],
   encompasses: [{ topic: "greens-theorem-in-circulation-curl-form", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "greens-theorem-on-multiply-connected-domains",

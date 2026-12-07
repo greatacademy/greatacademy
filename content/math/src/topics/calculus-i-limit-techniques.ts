@@ -127,7 +127,6 @@ export const calculatingLimitsOfRationalFunctionsByFactoring: TopicDef = {
     { topic: "the-product-and-quotient-rules-for-limits", weight: 0.3 },
     { topic: "simplifying-rational-expressions-by-factoring", weight: 0.3 },
   ],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {
@@ -341,7 +340,6 @@ export const limitsOfAbsoluteValueFunctions: TopicDef = {
     "absolute-value-graphs",
   ],
   encompasses: [{ topic: "finding-the-existence-of-a-limit-using-one-sided-limits", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -564,7 +562,6 @@ export const calculatingLimitsOfRadicalFunctionsUsingConjugateMultiplication: To
     { topic: "calculating-limits-of-rational-functions-by-factoring", weight: 0.3 },
     { topic: "rationalizing-two-term-denominators", weight: 0.3 },
   ],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {
@@ -948,7 +945,6 @@ export const calculatingLimitsUsingTrigonometricIdentities: TopicDef = {
     { topic: "limits-of-trigonometric-functions", weight: 0.3 },
     { topic: "alternate-forms-of-the-pythagorean-identity", weight: 0.2 },
   ],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {
@@ -1016,7 +1012,6 @@ export const limitsAtInfinityAndHorizontalAsymptotesOfRationalFunctions: TopicDe
     { topic: "limits-at-infinity-of-polynomials", weight: 0.3 },
     { topic: "horizontal-asymptotes-of-rational-functions", weight: 0.4 },
   ],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1261,7 +1256,6 @@ export const evaluatingLimitsAtInfinityByComparingRelativeMagnitudesOfFunctions:
     { topic: "limits-of-exponential-functions", weight: 0.2 },
     { topic: "limits-of-logarithmic-functions", weight: 0.2 },
   ],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1432,7 +1426,6 @@ export const evaluatingLimitsAtInfinityOfRadicalFunctions: TopicDef = {
     { topic: "limits-at-infinity-and-horizontal-asymptotes-of-rational-functions", weight: 0.3 },
     { topic: "calculating-limits-of-radical-functions-using-conjugate-multiplication", weight: 0.3 },
   ],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {
@@ -1608,7 +1601,6 @@ export const theSqueezeTheorem: TopicDef = {
   ),
   prerequisites: ["limits-of-trigonometric-functions", "the-sum-rule-for-limits"],
   encompasses: [{ topic: "the-sum-rule-for-limits", weight: 0.2 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1833,7 +1825,6 @@ export const specialLimitsInvolvingSine: TopicDef = {
   ),
   prerequisites: ["the-squeeze-theorem", "the-product-and-quotient-rules-for-limits"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1976,7 +1967,6 @@ export const evaluatingSpecialLimitsInvolvingSineUsingASubstitution: TopicDef = 
     { topic: "special-limits-involving-sine", weight: 0.4 },
     { topic: "calculating-limits-of-rational-functions-by-factoring", weight: 0.2 },
   ],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2165,7 +2155,6 @@ export const specialLimitsInvolvingCosine: TopicDef = {
   ),
   prerequisites: ["special-limits-involving-sine", "calculating-limits-using-trigonometric-identities"],
   encompasses: [{ topic: "calculating-limits-using-trigonometric-identities", weight: 0.2 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2350,7 +2339,6 @@ export const limitsInvolvingTheExponentialFunction: TopicDef = {
   ),
   prerequisites: ["limits-of-exponential-functions", "continuously-compounded-interest"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2515,7 +2503,6 @@ export const furtherLimitsInvolvingTheExponentialFunction: TopicDef = {
   ),
   prerequisites: ["limits-involving-the-exponential-function", "special-limits-involving-sine"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {

@@ -150,7 +150,6 @@ export const abstractMoves: TopicDef = {
   ),
   prerequisites: ["reading-a-research-paper"],
   encompasses: [{ topic: "reading-a-research-paper", weight: 0.2 }],
-  xp: 14,
   strand: "reading",
   knowledgePoints: [
     point(

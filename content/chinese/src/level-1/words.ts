@@ -474,7 +474,6 @@ function buildLevelOneWordTopic(spec: LevelOneWordSpec): TopicDef {
     ),
     prerequisites: [...spec.prerequisites],
     encompasses: [],
-    xp: batch.length,
     strand: "words",
     knowledgePoints: [
       point(

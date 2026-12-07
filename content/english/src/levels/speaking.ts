@@ -238,7 +238,6 @@ export function unitSpeaking(spec: UnitSpeakingSpec): readonly [TopicDef, TopicD
     intro: levelAuralIntro(spec.id),
     prerequisites: [spec.listening],
     encompasses: [],
-    xp: 12,
     strand: "speaking",
     spoken: LANGUAGE,
     knowledgePoints: [
@@ -278,7 +277,6 @@ export function unitSpeaking(spec: UnitSpeakingSpec): readonly [TopicDef, TopicD
     intro: levelAuralIntro(answeringId(spec.id)),
     prerequisites: [spec.id],
     encompasses: [],
-    xp: 8,
     strand: "speaking",
     spoken: LANGUAGE,
     verbatim: true,

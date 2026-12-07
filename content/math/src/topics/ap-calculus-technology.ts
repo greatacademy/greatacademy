@@ -36,7 +36,6 @@ export const evaluatingExpressionsUsingAGraphingCalculator: TopicDef = {
   ),
   prerequisites: ["extending-the-trigonometric-ratios-using-angles-in-radians"],
   encompasses: [{ topic: "evaluating-expressions", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -256,7 +255,6 @@ export const findingRootsOfFunctionsUsingAGraphingCalculator: TopicDef = {
   ),
   prerequisites: ["evaluating-expressions-using-a-graphing-calculator", "the-intermediate-value-theorem"],
   encompasses: [{ topic: "the-intermediate-value-theorem", weight: 0.4 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -421,7 +419,6 @@ export const findingIntersectionsOfFunctionsUsingAGraphingCalculator: TopicDef =
   ),
   prerequisites: ["finding-roots-of-functions-using-a-graphing-calculator"],
   encompasses: [{ topic: "finding-roots-of-functions-using-a-graphing-calculator", weight: 0.7 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -572,7 +569,6 @@ export const findingExtremaOfFunctionsUsingAGraphingCalculator: TopicDef = {
   ),
   prerequisites: ["finding-roots-of-functions-using-a-graphing-calculator", "using-the-first-derivative-test-to-classify-local-extrema"],
   encompasses: [{ topic: "using-the-first-derivative-test-to-classify-local-extrema", weight: 0.2 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -735,7 +731,6 @@ export const findingDerivativesUsingAGraphingCalculator: TopicDef = {
   ),
   prerequisites: ["evaluating-expressions-using-a-graphing-calculator", "estimating-derivatives-using-a-central-difference-quotient"],
   encompasses: [{ topic: "estimating-derivatives-using-a-central-difference-quotient", weight: 0.7 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -872,7 +867,6 @@ export const findingDefiniteIntegralsUsingAGraphingCalculator: TopicDef = {
   ),
   prerequisites: ["finding-derivatives-using-a-graphing-calculator", "the-fundamental-theorem-of-calculus"],
   encompasses: [{ topic: "the-fundamental-theorem-of-calculus", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1041,7 +1035,6 @@ export const findingImproperIntegralsUsingAGraphingCalculator: TopicDef = {
     { topic: "finding-definite-integrals-using-a-graphing-calculator", weight: 0.4 },
     { topic: "improper-integrals", weight: 0.3 },
   ],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1292,7 +1285,6 @@ export const exploringFunctionsUsingTechnology: TopicDef = {
     { topic: "finding-extrema-of-functions-using-a-graphing-calculator", weight: 0.4 },
     { topic: "points-of-inflection", weight: 0.4 },
   ],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1519,7 +1511,6 @@ export const plottingParametricAndPolarCurvesUsingTechnology: TopicDef = {
   ),
   prerequisites: ["exploring-functions-using-technology", "differentiating-curves-given-in-polar-form"],
   encompasses: [{ topic: "differentiating-curves-given-in-polar-form", weight: 0.5 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {

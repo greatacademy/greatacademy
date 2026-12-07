@@ -11,6 +11,7 @@ import { idiomLexicon } from "./idioms/index.ts";
 import { chineseItems } from "./items.ts";
 import { withOpenings } from "./opening.ts";
 import { withCovers, withTopicPictures } from "./pictures.ts";
+import { PRICES } from "./prices.ts";
 import { withNestedQuotes } from "./quotes.ts";
 import { ownCharacters, readingOf, withinReach } from "./reach.ts";
 import { chineseSequences } from "./sequences.ts";
@@ -24,6 +25,7 @@ const lexicon = [...characterLexicon(), ...wordLexicon(), ...idiomLexicon()];
 
 /** chinese is the definition of the Chinese subject. */
 export const chinese: SubjectDef = {
+  prices: PRICES,
   id: "chinese",
   title: t("Chinese", "语文"),
   mark: "文",

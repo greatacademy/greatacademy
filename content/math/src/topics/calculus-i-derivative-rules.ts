@@ -95,7 +95,6 @@ export const differentiatingExponentialFunctions: TopicDef = {
   summary: t("Differentiate $e^x$ and exponential functions with other bases.", "对 $e^x$ 以及其他底数的指数函数求导。"),
   prerequisites: ["the-sum-and-constant-multiple-rules-for-differentiation", "limits-involving-the-exponential-function"],
   encompasses: [{ topic: "the-sum-and-constant-multiple-rules-for-differentiation", weight: 0.4 }],
-  xp: 10,
   standards: [],
   intro: t(
     `The limit $\\lim_{h \\to 0} \\frac{e^{h} - 1}{h} = 1$ settles the slope of $e^{x}$. The difference quotient factors as\n\n$$\\frac{e^{x + h} - e^{x}}{h} = e^{x} \\cdot \\frac{e^{h} - 1}{h}.$$\n\nThe second factor tends to $1$, so the slope of $e^{x}$ at every point is $e^{x}$ itself.
@@ -250,7 +249,6 @@ export const differentiatingLogarithmicFunctions: TopicDef = {
     { topic: "change-of-base-formula", weight: 0.2 },
     { topic: "combining-laws-of-logarithms", weight: 0.2 },
   ],
-  xp: 12,
   standards: [],
   intro: t(
     `The graph of $\\ln x$ is the graph of $e^{x}$ reflected in the line $y = x$. At the point $(\\ln a, a)$ the curve $y = e^{x}$ has slope $e^{\\ln a} = a$, so at the reflected point $(a, \\ln a)$ the logarithm has slope $\\frac{1}{a}$.
@@ -422,7 +420,6 @@ export const differentiatingTrigonometricFunctions: TopicDef = {
   ),
   prerequisites: ["the-sum-and-constant-multiple-rules-for-differentiation", "special-limits-involving-cosine"],
   encompasses: [{ topic: "the-sum-and-constant-multiple-rules-for-differentiation", weight: 0.3 }],
-  xp: 10,
   standards: [],
   intro: t(
     `The special limits $\\lim_{h \\to 0} \\frac{\\sin h}{h} = 1$ and $\\lim_{h \\to 0} \\frac{\\cos h - 1}{h} = 0$ give the slope of $\\sin x$. By the angle addition formula,
@@ -554,7 +551,6 @@ export const differentiatingHyperbolicFunctions: TopicDef = {
     { topic: "differentiating-exponential-functions", weight: 0.2 },
     { topic: "the-hyperbolic-functions", weight: 0.2 },
   ],
-  xp: 10,
   standards: [],
   intro: t(
     `The rule for $b^{x}$ differentiates both halves of $\\sinh x = \\frac{e^{x} - e^{-x}}{2}$. Since $e^{-x} = \\left(\\frac{1}{e}\\right)^{x}$ and $\\ln \\frac{1}{e} = -1$, the derivative of $e^{-x}$ is $-e^{-x}$. So
@@ -697,7 +693,6 @@ export const differentiatingReciprocalHyperbolicFunctions: TopicDef = {
     { topic: "differentiating-hyperbolic-functions", weight: 0.4 },
     { topic: "the-reciprocal-hyperbolic-functions", weight: 0.2 },
   ],
-  xp: 10,
   standards: [],
   intro: t(
     `The graph of $\\cosh x$ has its lowest point at $x = 0$, where its slope $\\sinh 0$ is $0$. Its reciprocal $\\operatorname{sech} x = \\frac{1}{\\cosh x}$ is largest there, so its slope at $0$ should also be $0$, and indeed the rule gives $-\\operatorname{sech} 0\\tanh 0 = -1 \\cdot 0 = 0$.
@@ -821,7 +816,6 @@ export const secondAndHigherOrderDerivatives: TopicDef = {
     { topic: "the-sum-and-constant-multiple-rules-for-differentiation", weight: 0.4 },
     { topic: "differentiating-trigonometric-functions", weight: 0.2 },
   ],
-  xp: 12,
   standards: [],
   intro: t(
     `A derivative is itself a function, so it can be differentiated again. With the rules for sine and cosine, $\\frac{d}{dx} \\sin x = \\cos x$, and differentiating once more gives $\\frac{d}{dx} \\cos x = -\\sin x$. So the second derivative of $\\sin x$ is $-\\sin x$.
@@ -1002,7 +996,6 @@ export const theProductRuleForDifferentiation: TopicDef = {
     { topic: "differentiating-logarithmic-functions", weight: 0.2 },
     { topic: "differentiating-trigonometric-functions", weight: 0.2 },
   ],
-  xp: 12,
   standards: [],
   intro: t(
     `The power rule shows that the derivative of a product is not the product of the derivatives. Write $x^{5} = x^{2} \\cdot x^{3}$: the derivatives of the factors multiply to $2x \\cdot 3x^{2} = 6x^{3}$, but the power rule gives $5x^{4}$. Instead, each factor takes a turn being differentiated:
@@ -1121,7 +1114,6 @@ export const theQuotientRuleForDifferentiation: TopicDef = {
   summary: t("Differentiate quotients of functions with the quotient rule.", "用商法则对函数之商求导。"),
   prerequisites: ["the-product-rule-for-differentiation"],
   encompasses: [],
-  xp: 12,
   standards: [],
   intro: t(
     `The product rule yields a rule for quotients. If $q = \\frac{u}{v}$, then $u = qv$, and the product rule gives $u' = q'v + qv'$. Solving for $q'$,
@@ -1296,7 +1288,6 @@ export const differentiatingReciprocalTrigonometricFunctions: TopicDef = {
     { topic: "the-quotient-rule-for-differentiation", weight: 0.3 },
     { topic: "differentiating-trigonometric-functions", weight: 0.3 },
   ],
-  xp: 12,
   standards: [],
   intro: t(
     `The quotient rule differentiates $\\sec x = \\frac{1}{\\cos x}$. With $u = 1$ and $v = \\cos x$,
@@ -1416,7 +1407,6 @@ export const calculatingDerivativesFromDataAndTables: TopicDef = {
   ),
   prerequisites: ["the-quotient-rule-for-differentiation"],
   encompasses: [{ topic: "the-quotient-rule-for-differentiation", weight: 0.4 }],
-  xp: 12,
   standards: [],
   intro: t(
     `The product and quotient rules use only the values of the functions and their derivatives at one point. Suppose all we know is $f(2) = 3$ and $f'(2) = -1$. For $h(x) = xf(x)$, the product rule gives
@@ -1640,7 +1630,6 @@ export const calculatingDerivativesFromGraphs: TopicDef = {
     { topic: "calculating-derivatives-from-data-and-tables", weight: 0.4 },
     { topic: "slope-of-a-line", weight: 0.2 },
   ],
-  xp: 12,
   standards: [],
   intro: t(
     `A graph holds the same information as a table of values: the height at $a$ is $f(a)$ and the slope of the tangent there is $f'(a)$. If the graph runs straight from $(0, 1)$ to $(2, 5)$, the tangent at $x = 1$ is that segment, so $f(1) = 3$ and $f'(1) = \\frac{5 - 1}{2 - 0} = 2$.
@@ -1893,7 +1882,6 @@ export const recognizingDerivativesInLimits: TopicDef = {
     { topic: "defining-the-derivative-using-derivative-notation", weight: 0.4 },
     { topic: "differentiating-trigonometric-functions", weight: 0.1 },
   ],
-  xp: 12,
   standards: [],
   intro: t(
     `The rules turn some hard limits into easy ones. The limit $\\lim_{h \\to 0} \\frac{e^{h} - 1}{h}$ is $\\frac{e^{0 + h} - e^{0}}{h}$ as $h \\to 0$, the definition of the derivative of $e^{x}$ at $0$. Since $\\frac{d}{dx} e^{x} = e^{x}$, the limit is $e^{0} = 1$.

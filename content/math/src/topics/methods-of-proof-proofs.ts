@@ -49,7 +49,6 @@ export const directProof: TopicDef = {
   ),
   prerequisites: ["implication-elimination-and-denying-the-consequent", "universal-and-existential-quantifiers"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -233,7 +232,6 @@ export const provingParity: TopicDef = {
   ),
   prerequisites: ["direct-proof"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -415,7 +413,6 @@ export const provingDivisibility: TopicDef = {
   ),
   prerequisites: ["direct-proof", "connecting-factors-and-multiples"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -614,7 +611,6 @@ export const proofByCases: TopicDef = {
   ),
   prerequisites: ["proving-parity"],
   encompasses: [{ topic: "proving-parity", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -794,7 +790,6 @@ export const disprovingUniversalStatements: TopicDef = {
   ),
   prerequisites: ["negating-quantified-statements", "direct-proof"],
   encompasses: [{ topic: "negating-quantified-statements", weight: 0.2 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -952,7 +947,6 @@ export const disprovingImplications: TopicDef = {
   ),
   prerequisites: ["disproving-universal-statements", "conditional-statements-with-predicates"],
   encompasses: [{ topic: "disproving-universal-statements", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1145,7 +1139,6 @@ export const trivialAndVacuousProofs: TopicDef = {
   ),
   prerequisites: ["direct-proof"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1337,7 +1330,6 @@ export const provingBiconditionalStatements: TopicDef = {
   ),
   prerequisites: ["direct-proof"],
   encompasses: [{ topic: "biconditional-statements", weight: 0.2 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1571,7 +1563,6 @@ export const proofByContrapositive: TopicDef = {
   ),
   prerequisites: ["direct-proof"],
   encompasses: [{ topic: "converse-inverse-and-contrapositive", weight: 0.2 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1710,7 +1701,6 @@ export const provingParityByContrapositive: TopicDef = {
   ),
   prerequisites: ["proof-by-contrapositive", "proving-parity"],
   encompasses: [{ topic: "proving-parity", weight: 0.2 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1893,7 +1883,6 @@ export const provingDivisibilityByContrapositive: TopicDef = {
   ),
   prerequisites: ["proof-by-contrapositive", "proving-divisibility"],
   encompasses: [{ topic: "proving-divisibility", weight: 0.2 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2048,7 +2037,6 @@ export const proofByContradiction: TopicDef = {
   ),
   prerequisites: ["proof-by-contrapositive", "additional-rules-of-logical-inference"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2202,7 +2190,6 @@ export const provingIrrationalityByContradiction: TopicDef = {
   ),
   prerequisites: ["proof-by-contradiction", "sums-and-products-of-rational-and-irrational-numbers"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2349,7 +2336,6 @@ export const provingPropertiesOfIrrationalsByContradiction: TopicDef = {
   ),
   prerequisites: ["proving-irrationality-by-contradiction"],
   encompasses: [{ topic: "sums-and-products-of-rational-and-irrational-numbers", weight: 0.2 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2593,7 +2579,6 @@ export const provingDivisibilityByContradiction: TopicDef = {
   ),
   prerequisites: ["proof-by-contradiction", "proving-divisibility"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {

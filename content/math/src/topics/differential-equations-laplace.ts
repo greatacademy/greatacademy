@@ -51,7 +51,6 @@ export const differentialEquationsLaplaceTopics: TopicDef[] = [
     ),
     prerequisites: ["the-floor-and-ceiling-functions"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "evaluating-unit-step-functions",
@@ -179,7 +178,6 @@ export const differentialEquationsLaplaceTopics: TopicDef[] = [
     ),
     prerequisites: ["the-unit-step-function"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "jump-discontinuity-magnitude",
@@ -381,7 +379,6 @@ export const differentialEquationsLaplaceTopics: TopicDef[] = [
     ),
     prerequisites: ["piecewise-continuity-and-piecewise-smoothness"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "laplace-transform-integral-definition",
@@ -517,7 +514,6 @@ export const differentialEquationsLaplaceTopics: TopicDef[] = [
     ),
     prerequisites: ["introduction-to-laplace-transforms"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "evaluating-linear-combinations-of-transforms",
@@ -654,7 +650,6 @@ export const differentialEquationsLaplaceTopics: TopicDef[] = [
     ),
     prerequisites: ["linearity-of-laplace-transforms"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "transform-of-finite-pulse",
@@ -785,7 +780,6 @@ export const differentialEquationsLaplaceTopics: TopicDef[] = [
     ),
     prerequisites: ["laplace-transforms-of-piecewise-continuous-functions"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "multiplication-by-t-frequency-differentiation",
@@ -930,7 +924,6 @@ export const differentialEquationsLaplaceTopics: TopicDef[] = [
     ),
     prerequisites: ["the-smoothness-property-of-laplace-transforms"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "second-derivative-initial-value-formula",
@@ -1042,7 +1035,6 @@ export const differentialEquationsLaplaceTopics: TopicDef[] = [
     ),
     prerequisites: ["laplace-transforms-of-derivatives"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "transform-of-running-integral",
@@ -1173,7 +1165,6 @@ export const differentialEquationsLaplaceTopics: TopicDef[] = [
     ),
     prerequisites: ["laplace-transforms-of-integrals"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "exponential-shift-rule",
@@ -1307,7 +1298,6 @@ export const differentialEquationsLaplaceTopics: TopicDef[] = [
     ),
     prerequisites: ["the-first-shifting-theorem-of-laplace-transforms"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "time-delayed-unit-step-transform",
@@ -1444,7 +1434,6 @@ export const differentialEquationsLaplaceTopics: TopicDef[] = [
     ),
     prerequisites: ["the-second-shifting-theorem-of-laplace-transforms"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "partial-fractions-for-inverse-laplace",
@@ -1587,7 +1576,6 @@ export const differentialEquationsLaplaceTopics: TopicDef[] = [
     ),
     prerequisites: ["inverse-laplace-transforms"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "first-order-ivp-via-laplace",
@@ -1731,7 +1719,6 @@ export const differentialEquationsLaplaceTopics: TopicDef[] = [
     ),
     prerequisites: ["solving-first-order-odes-using-laplace-transforms"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "delayed-step-forcing-first-order",
@@ -1862,7 +1849,6 @@ export const differentialEquationsLaplaceTopics: TopicDef[] = [
     ),
     prerequisites: ["solving-first-order-odes-using-laplace-transforms"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "harmonic-oscillator-ivp-via-laplace",
@@ -1999,7 +1985,6 @@ export const differentialEquationsLaplaceTopics: TopicDef[] = [
     ),
     prerequisites: ["solving-second-order-odes-using-laplace-transforms"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "delayed-step-forcing-second-order",
@@ -2150,7 +2135,6 @@ export const differentialEquationsLaplaceTopics: TopicDef[] = [
     ),
     prerequisites: ["solving-second-order-odes-using-laplace-transforms", "introduction-to-systems-of-linear-odes"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "resolvent-matrix-system-laplace",
@@ -2298,7 +2282,6 @@ export const differentialEquationsLaplaceTopics: TopicDef[] = [
     ),
     prerequisites: ["solving-homogeneous-systems-of-odes-using-laplace-transforms"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "inhomogeneous-system-transfer-function",

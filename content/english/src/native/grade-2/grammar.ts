@@ -17,7 +17,6 @@ const pastEd = topic("grammar", {
     "吃早饭时，你对朋友说：*Yesterday I **walked** to the park.* 词尾那个小小的 **-ed** 告诉朋友，去公园是已经发生过的事。这节课，你会练习用 **-ed** 表示过去，并把词尾拼对。",
   ],
   after: ["joining-with-and"],
-  xp: 10,
   points: [
     choose(
       "now-or-already",
@@ -156,7 +155,6 @@ const pastIrregular = topic("grammar", {
     "没有人会说 *Yesterday I **goed** to the zoo*，我们都说 *Yesterday I **went** to the zoo!* 有一批常用的动作词表示过去时不加 *-ed*，而是直接变形。这节课我们来练熟它们。",
   ],
   after: ["past-tense-with-ed"],
-  xp: 10,
   points: [
     choose(
       "the-past-that-changes",
@@ -274,7 +272,6 @@ const beVerbs = topic("grammar", {
     "指着一只湿鞋说：*My shoe **is** wet.* 指着两只湿鞋说：*My shoes **are** wet!* 要是说昨天，它们就变成 **was** 和 **were**。这节课我们来把这四个词和数量、时间配对好。",
   ],
   after: ["past-tense-with-ed"],
-  xp: 10,
   points: [
     choose(
       "is-or-are",
@@ -380,7 +377,6 @@ const owning = topic("grammar", {
     "你在长椅上捡到一只红手套，问：*这是谁的手套？* 米娅喊道：*That is **Maya's** mitten!* 那个小小的撇号加 *s*（**'s**），用来说明东西属于谁。",
   ],
   after: ["one-and-more-than-one"],
-  xp: 10,
   points: [
     choose(
       "whose-is-it",
@@ -495,7 +491,6 @@ const comparing = topic("grammar", {
     "你把三支铅笔排在桌上：绿色的比蓝色的**更长**（longer），黄色的则是三支里**最长**（longest）的！在描述词后加 **-er** 或 **-est**，就能比较大小、快慢和高矮。",
   ],
   after: ["is-are-was-were"],
-  xp: 10,
   points: [
     choose(
       "er-or-est",
@@ -629,7 +624,6 @@ const irregularPlurals = topic("grammar", {
     "一只袜子是 *sock*，两只袜子加 *s* 变成 *socks*——很简单！可看看你的脚：一只脚是 *one foot*，两只脚是 *two **feet***，不能说 *two foots*。有一小批名称词变复数时会直接变形。",
   ],
   after: ["one-and-more-than-one"],
-  xp: 10,
   points: [
     choose(
       "the-plural-that-changes",
@@ -747,7 +741,6 @@ const contractions = topic("grammar", {
     "说话时，我们常把两个短词挤成一个：不说 *I am ready*，而是说 _**I'm** ready!_ 那个小小的撇号（**'**）正好放在被省掉的字母原来待的位置。",
   ],
   after: ["owning-with-apostrophe-s"],
-  xp: 10,
   points: [
     choose(
       "two-words-into-one",
@@ -871,7 +864,6 @@ const andButOr = topic("grammar", {
     "三个小小的连接词各有分工：*I drew a cat, **and** I colored it*（补充更多），*It was sunny, **but** it felt chilly*（转折意外），*Do you want red, **or** do you want blue?*（二选一）。这节课我们来选对连接词，并把逗号放对位置。",
   ],
   after: ["past-tense-with-ed"],
-  xp: 10,
   points: [
     choose(
       "the-joining-word",
@@ -992,7 +984,6 @@ const letters = topic("grammar", {
     "给外婆写明信片时，逗号标出了开头和结尾的停顿：*May 4, 2026*、*Dear Nana,*、*Love, Leo*。这节课我们来把书信里的逗号和大写都写对。",
   ],
   after: ["and-but-and-or"],
-  xp: 10,
   points: [
     choose(
       "greeting-and-closing",

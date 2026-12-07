@@ -66,7 +66,6 @@ export const naturalActionsOfSymmetricAndDihedralGroups: TopicDef = {
   ),
   prerequisites: ["group-homomorphisms"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -208,7 +207,6 @@ export const groupActions: TopicDef = {
   ),
   prerequisites: ["natural-actions-of-symmetric-and-dihedral-groups"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -514,7 +512,6 @@ export const orbits: TopicDef = {
   ),
   prerequisites: ["group-actions"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -664,7 +661,6 @@ export const stabilizers: TopicDef = {
   ),
   prerequisites: ["orbits"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -885,7 +881,6 @@ export const theOrbitStabilizerTheorem: TopicDef = {
   ),
   prerequisites: ["stabilizers", "lagranges-theorem", "the-symmetry-group-of-a-cube-rotations-and-reflections"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1126,7 +1121,6 @@ export const burnsidesLemma: TopicDef = {
   ),
   prerequisites: ["the-orbit-stabilizer-theorem"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1290,7 +1284,6 @@ export const theClassEquationOfAGroupAction: TopicDef = {
   ),
   prerequisites: ["the-orbit-stabilizer-theorem"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1438,7 +1431,6 @@ export const conjugationAndConjugacyClasses: TopicDef = {
   ),
   prerequisites: ["the-class-equation-of-a-group-action", "the-centralizer-of-a-subgroup"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1687,7 +1679,6 @@ export const conjugacyOfGroupSubsetsAndSubgroups: TopicDef = {
   ),
   prerequisites: ["conjugation-and-conjugacy-classes"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1957,7 +1948,6 @@ export const cycleTypesOfPermutations: TopicDef = {
   ),
   prerequisites: ["conjugation-and-conjugacy-classes", "partitions-of-natural-numbers"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2115,7 +2105,6 @@ export const cycleTypesOfPermutationsOfSomeGroups: TopicDef = {
   ),
   prerequisites: ["cycle-types-of-permutations"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2296,7 +2285,6 @@ export const permutationActionsOnSetsOfWords: TopicDef = {
   ),
   prerequisites: ["the-orbit-stabilizer-theorem"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2441,7 +2429,6 @@ export const coloringsOfNecklaces: TopicDef = {
   ),
   prerequisites: ["burnsides-lemma", "cycle-types-of-permutations-of-some-groups"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {

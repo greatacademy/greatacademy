@@ -63,7 +63,6 @@ export const probabilityAndStatisticsCombiningVariablesTopics: TopicDef[] = [
     ),
     prerequisites: ["joint-distributions-for-discrete-random-variables"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "evaluating-joint-discrete-cdf",
@@ -205,7 +204,6 @@ export const probabilityAndStatisticsCombiningVariablesTopics: TopicDef[] = [
     ),
     prerequisites: ["joint-distributions-for-discrete-random-variables"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "calculating-discrete-marginal-pmf",
@@ -333,7 +331,6 @@ export const probabilityAndStatisticsCombiningVariablesTopics: TopicDef[] = [
     ),
     prerequisites: ["marginal-distributions-for-discrete-random-variables"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "discrete-independence-product-rule",
@@ -476,7 +473,6 @@ export const probabilityAndStatisticsCombiningVariablesTopics: TopicDef[] = [
     ),
     prerequisites: ["marginal-distributions-for-discrete-random-variables"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "evaluating-discrete-conditional-pmf",
@@ -615,7 +611,6 @@ export const probabilityAndStatisticsCombiningVariablesTopics: TopicDef[] = [
     ),
     prerequisites: ["the-binomial-distribution", "joint-distributions-for-discrete-random-variables"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "trinomial-coefficient-evaluation",
@@ -753,7 +748,6 @@ export const probabilityAndStatisticsCombiningVariablesTopics: TopicDef[] = [
     ),
     prerequisites: ["the-trinomial-distribution"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "multinomial-marginal-binomial",
@@ -918,7 +912,6 @@ export const probabilityAndStatisticsCombiningVariablesTopics: TopicDef[] = [
     ),
     prerequisites: ["joint-distributions-for-continuous-random-variables"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "integrating-marginal-density-constant",
@@ -1106,7 +1099,6 @@ export const probabilityAndStatisticsCombiningVariablesTopics: TopicDef[] = [
     ),
     prerequisites: ["marginal-distributions-for-continuous-random-variables"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "continuous-independence-factorization",
@@ -1254,7 +1246,6 @@ export const probabilityAndStatisticsCombiningVariablesTopics: TopicDef[] = [
     ),
     prerequisites: ["marginal-distributions-for-continuous-random-variables"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "evaluating-conditional-density",
@@ -1389,7 +1380,6 @@ export const probabilityAndStatisticsCombiningVariablesTopics: TopicDef[] = [
     ),
     prerequisites: ["joint-distributions-for-continuous-random-variables"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "evaluating-joint-continuous-cdf",
@@ -1518,7 +1508,6 @@ export const probabilityAndStatisticsCombiningVariablesTopics: TopicDef[] = [
     ),
     prerequisites: ["the-joint-cdf-of-two-continuous-random-variables"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "joint-cdf-rectangular-probability",
@@ -1672,7 +1661,6 @@ export const probabilityAndStatisticsCombiningVariablesTopics: TopicDef[] = [
     ),
     prerequisites: ["the-normal-distribution", "marginal-distributions-for-continuous-random-variables"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "bivariate-normal-zero-correlation-independence",
@@ -1865,7 +1853,6 @@ export const probabilityAndStatisticsCombiningVariablesTopics: TopicDef[] = [
     ),
     prerequisites: ["the-binomial-distribution", "properties-of-expectation-for-discrete-random-variables"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "sum-of-independent-binomials-same-p",
@@ -1989,7 +1976,6 @@ export const probabilityAndStatisticsCombiningVariablesTopics: TopicDef[] = [
     ),
     prerequisites: ["the-poisson-distribution", "properties-of-expectation-for-discrete-random-variables"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "sum-of-independent-poisson-parameters",
@@ -2116,7 +2102,6 @@ export const probabilityAndStatisticsCombiningVariablesTopics: TopicDef[] = [
     ),
     prerequisites: ["the-normal-distribution"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "variance-of-two-normal-linear-combination",
@@ -2251,7 +2236,6 @@ export const probabilityAndStatisticsCombiningVariablesTopics: TopicDef[] = [
     ),
     prerequisites: ["combining-two-normally-distributed-random-variables"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "mean-of-multiple-normal-combination",
@@ -2385,7 +2369,6 @@ export const probabilityAndStatisticsCombiningVariablesTopics: TopicDef[] = [
     ),
     prerequisites: ["combining-multiple-normally-distributed-random-variables"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "sample-mean-variance-iid-normal",
@@ -2518,7 +2501,6 @@ export const probabilityAndStatisticsCombiningVariablesTopics: TopicDef[] = [
     ),
     prerequisites: ["independence-of-discrete-random-variables", "properties-of-expectation-for-discrete-random-variables"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "multiplicative-expectation-independent",
@@ -2640,7 +2622,6 @@ export const probabilityAndStatisticsCombiningVariablesTopics: TopicDef[] = [
     ),
     prerequisites: ["expected-values-of-sums-and-products-of-random-variables", "properties-of-variance-for-discrete-random-variables"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "sum-of-variances-independent",
@@ -2756,7 +2737,6 @@ export const probabilityAndStatisticsCombiningVariablesTopics: TopicDef[] = [
     ),
     prerequisites: ["expected-values-of-sums-and-products-of-random-variables"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "evaluating-discrete-joint-expectation",
@@ -2901,7 +2881,6 @@ export const probabilityAndStatisticsCombiningVariablesTopics: TopicDef[] = [
     ),
     prerequisites: ["conditional-distributions-for-discrete-random-variables"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "evaluating-discrete-conditional-expectation",
@@ -3034,7 +3013,6 @@ export const probabilityAndStatisticsCombiningVariablesTopics: TopicDef[] = [
     ),
     prerequisites: ["conditional-expectation-for-discrete-random-variables"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "evaluating-conditional-variance-discrete",
@@ -3167,7 +3145,6 @@ export const probabilityAndStatisticsCombiningVariablesTopics: TopicDef[] = [
     ),
     prerequisites: ["computing-expected-values-from-joint-distributions"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "lotus-for-two-variables-concept",
@@ -3318,7 +3295,6 @@ export const probabilityAndStatisticsCombiningVariablesTopics: TopicDef[] = [
     ),
     prerequisites: ["conditional-expectation-for-discrete-random-variables"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "evaluating-law-of-total-expectation",
@@ -3466,7 +3442,6 @@ export const probabilityAndStatisticsCombiningVariablesTopics: TopicDef[] = [
     ),
     prerequisites: ["computing-expected-values-from-joint-distributions"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "evaluating-covariance-formula",
@@ -3591,7 +3566,6 @@ export const probabilityAndStatisticsCombiningVariablesTopics: TopicDef[] = [
     ),
     prerequisites: ["the-covariance-of-two-random-variables"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "evaluating-variance-with-covariance",
@@ -3722,7 +3696,6 @@ export const probabilityAndStatisticsCombiningVariablesTopics: TopicDef[] = [
     ),
     prerequisites: ["the-covariance-of-two-random-variables"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "covariance-matrix-symmetry-and-entries",
@@ -3855,7 +3828,6 @@ export const probabilityAndStatisticsCombiningVariablesTopics: TopicDef[] = [
     ),
     prerequisites: ["the-covariance-of-two-random-variables"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "computing-correlation-coefficient",
@@ -3985,7 +3957,6 @@ export const probabilityAndStatisticsCombiningVariablesTopics: TopicDef[] = [
     ),
     prerequisites: ["the-covariance-matrix"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "sample-covariance-divisor",

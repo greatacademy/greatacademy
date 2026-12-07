@@ -497,7 +497,6 @@ export const mechanicsTopics: readonly TopicDef[] = [
       { topic: "capitals-and-end-punctuation", weight: 0.2 },
       { topic: "prepositional-phrases", weight: 0.2 },
     ],
-    xp: 10,
     knowledgePoints: [
       point(
         "introductory-words",
@@ -579,7 +578,6 @@ export const mechanicsTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["capitals-and-end-punctuation"],
     encompasses: [{ topic: "capitals-and-end-punctuation", weight: 0.3 }],
-    xp: 10,
     knowledgePoints: [
       point(
         "speaker-after",

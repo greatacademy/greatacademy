@@ -532,7 +532,6 @@ export const discussionReplies: TopicDef = examTopic({
   strand: "writing",
   prerequisites: ["counterclaims-and-rebuttals"],
   encompasses: [{ topic: "counterclaims-and-rebuttals", weight: 0.2 }],
-  xp: 12,
   points: [
     point(
       "toefl-stating-a-position",

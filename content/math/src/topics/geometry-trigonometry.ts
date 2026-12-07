@@ -676,7 +676,6 @@ export const diagonalsOfSquares: TopicDef = {
     { topic: "isosceles-right-triangles", weight: 0.3 },
     { topic: "area-of-rectangles-and-squares", weight: 0.2 },
   ],
-  xp: 14,
   standards: ["CCSS.HSG.CO.C.11", "CCSS.8.G.B.7"],
   intro: t(
     `An isosceles right triangle has two equal legs and two $45^\\circ$ angles, and its hypotenuse is a leg times $\\sqrt{2}$. A square hides two of them. Draw the diagonal $PR$ of a square $PQRS$ with side $5$:
@@ -1175,7 +1174,6 @@ export const propertiesOfParallelograms: TopicDef = {
   ),
   prerequisites: ["angles-of-polygons"],
   encompasses: [{ topic: "equations-with-variables-on-both-sides", weight: 0.2 }],
-  xp: 15,
   standards: ["CCSS.HSG.CO.C.11"],
   intro: t(
     `A quadrilateral's four angles add up to $360^\\circ$, and when a transversal crosses two parallel lines, the two interior angles on the same side of it add up to $180^\\circ$. A **parallelogram** is a quadrilateral whose opposite sides are parallel, so every side is a transversal of the other two, and the angles follow without measuring.
@@ -1760,7 +1758,6 @@ export const provingPropertiesOfParallelograms: TopicDef = {
   ),
   prerequisites: ["properties-of-parallelograms", "proving-congruence-statements", "proving-alternate-angle-theorems"],
   encompasses: [{ topic: "proving-congruence-statements", weight: 0.3 }],
-  xp: 16,
   standards: ["CCSS.HSG.CO.C.11"],
   intro: t(
     `We have used the properties of parallelograms (opposite sides equal, opposite angles equal, diagonals bisecting each other) without proving them. A proof turns them into theorems that hold for every parallelogram, and the tools are already known: parallel lines give equal alternate interior angles, and congruent triangles have equal corresponding parts.
@@ -2147,7 +2144,6 @@ export const provingCriteriaForParallelogramsAndRectangles: TopicDef = {
     { topic: "properties-of-parallelograms", weight: 0.3 },
     { topic: "equations-with-variables-on-both-sides", weight: 0.2 },
   ],
-  xp: 18,
   standards: ["CCSS.HSG.CO.C.11"],
   intro: t(
     `The last lesson went from a parallelogram to its properties. A builder needs the other direction: given only a few measurements of a quadrilateral, can we be sure it **is** a parallelogram, or a rectangle? A statement read backwards, its converse, is not automatically true, so each one needs its own proof.
@@ -2495,7 +2491,6 @@ export const anglesAndSidesInRightTriangles: TopicDef = {
     { topic: "complementary-and-supplementary-angles", weight: 0.3 },
     { topic: "two-step-equations", weight: 0.2 },
   ],
-  xp: 10,
   standards: ["CCSS.HSG.SRT.C.6"],
   intro: t(
     `The Pythagorean theorem links the three sides of a right triangle, and it calls the longest one, across from the right angle, the **hypotenuse**. Trigonometry will link the sides to the **angles** as well, and for that the two legs need names that say where they sit relative to an angle.
@@ -2857,7 +2852,6 @@ export const theTrigonometricRatios: TopicDef = {
     { topic: "angles-and-sides-in-right-triangles", weight: 0.4 },
     { topic: "ratios", weight: 0.1 },
   ],
-  xp: 14,
   standards: ["CCSS.HSG.SRT.C.6"],
   intro: t(
     `We can name the sides of a right triangle from an acute angle: opposite, adjacent and hypotenuse. Here is why that pays off. Two right triangles with the same acute angle $\\theta$ are similar (they agree in two angles), so their sides are in proportion, even when the triangles differ in size:
@@ -3024,7 +3018,6 @@ export const calculatingTrigonometricRatiosUsingThePythagoreanTheorem: TopicDef 
     { topic: "simplifying-square-roots", weight: 0.3 },
     { topic: "rationalizing-denominators", weight: 0.2 },
   ],
-  xp: 15,
   standards: ["CCSS.HSG.SRT.C.6", "CCSS.HSG.SRT.C.8"],
   intro: t(
     `Every trigonometric ratio uses two sides of a right triangle. Often only two sides are given, and the ratio we want needs the third. The Pythagorean theorem supplies it, since any two sides of a right triangle fix the third.
@@ -3462,7 +3455,6 @@ export const calculatingSideLengthsOfRightTrianglesUsingTrigonometry: TopicDef =
     { topic: "the-trigonometric-ratios", weight: 0.5 },
     { topic: "degrees-of-accuracy", weight: 0.1 },
   ],
-  xp: 15,
   standards: ["CCSS.HSG.SRT.C.8"],
   intro: t(
     `A trigonometric ratio depends only on the angle, so every angle has its sine, cosine and tangent, and a calculator in degree mode gives them: $\\sin 70^\\circ \\approx 0.9397$. With one side and one acute angle known, a ratio becomes an equation for another side.
@@ -3553,7 +3545,6 @@ export const calculatingAnglesInRightTrianglesUsingTrigonometry: TopicDef = {
   ),
   prerequisites: ["calculating-side-lengths-of-right-triangles-using-trigonometry"],
   encompasses: [{ topic: "the-trigonometric-ratios", weight: 0.4 }],
-  xp: 14,
   standards: ["CCSS.HSG.SRT.C.8"],
   intro: t(
     `So far an angle gave us a ratio and the ratio gave us a side. Now we go backwards: from two sides to the angle. Two sides give a ratio, and as the angle grows from $0^\\circ$ to $90^\\circ$ each ratio takes every value only once, so the ratio pins down the angle.
@@ -3826,7 +3817,6 @@ export const modelingWithTrigonometry: TopicDef = {
     { topic: "calculating-side-lengths-of-right-triangles-using-trigonometry", weight: 0.4 },
     { topic: "calculating-angles-in-right-triangles-using-trigonometry", weight: 0.3 },
   ],
-  xp: 16,
   standards: ["CCSS.HSG.SRT.C.8"],
   intro: t(
     `Heights we cannot climb and distances we cannot walk can still be measured: find a right triangle in the situation, measure one side and one angle, and let a ratio do the rest.
@@ -4280,7 +4270,6 @@ export const theReciprocalTrigonometricRatios: TopicDef = {
     { topic: "the-trigonometric-ratios", weight: 0.3 },
     { topic: "rationalizing-denominators", weight: 0.2 },
   ],
-  xp: 13,
   standards: ["CCSS.HSF.TF.A.2"],
   intro: t(
     `Three sides can be paired in six ways, top and bottom. The sine, cosine and tangent use three of them; the other three are their fractions turned upside down, and they have names too.
@@ -4553,7 +4542,6 @@ export const trigonometricRatiosInSimilarRightTriangles: TopicDef = {
   ),
   prerequisites: ["the-trigonometric-ratios", "the-aa-similarity-criterion"],
   encompasses: [{ topic: "the-trigonometric-ratios", weight: 0.3 }],
-  xp: 13,
   standards: ["CCSS.HSG.SRT.C.6"],
   intro: t(
     `Why may we speak of *the* sine of $35^\\circ$, as if there were only one? Because every right triangle with a $35^\\circ$ angle has the same shape, whatever its size.
@@ -4872,7 +4860,6 @@ export const trigonometricFunctionsOfComplementaryAngles: TopicDef = {
     { topic: "complementary-and-supplementary-angles", weight: 0.2 },
     { topic: "two-step-equations", weight: 0.2 },
   ],
-  xp: 12,
   standards: ["CCSS.HSG.SRT.C.7"],
   intro: t(
     `A right triangle has two acute angles, and they add up to $90^\\circ$: they are **complementary**. Each is seen from its own corner, so the same two legs swap roles between them.
@@ -5203,7 +5190,6 @@ export const specialTrigonometricRatios: TopicDef = {
     { topic: "the-trigonometric-ratios", weight: 0.3 },
     { topic: "the-reciprocal-trigonometric-ratios", weight: 0.2 },
   ],
-  xp: 15,
   standards: ["CCSS.HSG.SRT.C.6", "CCSS.HSF.TF.A.3"],
   intro: t(
     `A calculator gives $\\sin 60^\\circ \\approx 0.8660$, a decimal that never ends. For three angles we can do better and know the ratios exactly, because their right triangles can be built by hand.
@@ -5530,7 +5516,6 @@ export const calculatingAreasOfRightTrianglesUsingTrigonometry: TopicDef = {
     { topic: "calculating-side-lengths-of-right-triangles-using-trigonometry", weight: 0.5 },
     { topic: "area-of-triangles", weight: 0.3 },
   ],
-  xp: 14,
   standards: ["CCSS.HSG.SRT.C.8", "CCSS.HSG.SRT.D.9"],
   intro: t(
     `The area of a triangle is half its base times its height. In a right triangle the two legs are perpendicular, so one is the base and the other the height: the area is half the product of the legs. When only one leg is known, trigonometry finds the other.
@@ -5836,7 +5821,6 @@ export const solvingMultipleRightTrianglesUsingTrigonometry: TopicDef = {
   ),
   prerequisites: ["modeling-with-trigonometry"],
   encompasses: [{ topic: "calculating-side-lengths-of-right-triangles-using-trigonometry", weight: 0.4 }],
-  xp: 18,
   standards: ["CCSS.HSG.SRT.C.8"],
   intro: t(
     `One right triangle needs a side and an angle before trigonometry can solve it. When a figure holds two right triangles, often only one of them has enough; but if they share a side, solving that one hands the shared side to the other.

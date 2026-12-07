@@ -53,7 +53,6 @@ export const differentialOperators: TopicDef = {
   ),
   prerequisites: ["general-solutions-of-first-order-linear-odes"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "action-of-differential-operators",
@@ -172,7 +171,6 @@ export const linearDifferentialOperators: TopicDef = {
   ),
   prerequisites: ["differential-operators"],
   encompasses: [{ topic: "differential-operators", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "linearity-and-composition-of-operators",
@@ -328,7 +326,6 @@ export const introductionToSecondOrderLinearOdes: TopicDef = {
   ),
   prerequisites: ["linear-differential-operators"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "standard-form-of-second-order-linear-odes",
@@ -461,7 +458,6 @@ export const theSuperpositionPrinciple: TopicDef = {
   ),
   prerequisites: ["introduction-to-second-order-linear-odes"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "linear-superposition-of-homogeneous-solutions",
@@ -586,7 +582,6 @@ export const reductionOfOrder: TopicDef = {
   ),
   prerequisites: ["the-superposition-principle"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "finding-a-second-solution-via-reduction-of-order",
@@ -714,7 +709,6 @@ export const linearIndependenceOfSolutionsToHomogeneousOdes: TopicDef = {
   ),
   prerequisites: ["the-superposition-principle"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "the-wronskian-determinant",
@@ -835,7 +829,6 @@ export const generalSolutionsOfLinearOdes: TopicDef = {
   ),
   prerequisites: ["linear-independence-of-solutions-to-homogeneous-odes"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "structure-of-general-solutions-homogeneous-and-particular",
@@ -966,7 +959,6 @@ export const abelsIdentity: TopicDef = {
   ),
   prerequisites: ["linear-independence-of-solutions-to-homogeneous-odes"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "abels-formula-for-the-wronskian",
@@ -1096,7 +1088,6 @@ export const secondOrderHomogeneousOdesCharacteristicEquationsWithDistinctRealRo
   ),
   prerequisites: ["general-solutions-of-linear-odes"],
   encompasses: [{ topic: "general-solutions-of-linear-odes", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "distinct-real-characteristic-roots",
@@ -1227,7 +1218,6 @@ export const secondOrderHomogeneousOdesCharacteristicEquationsWithRepeatedRoots:
       weight: 0.3,
     },
   ],
-  xp: 10,
   knowledgePoints: [
     {
       id: "repeated-characteristic-roots",
@@ -1345,7 +1335,6 @@ export const secondOrderHomogeneousOdesCharacteristicEquationsWithComplexRoots: 
       weight: 0.3,
     },
   ],
-  xp: 10,
   knowledgePoints: [
     {
       id: "complex-conjugate-characteristic-roots",
@@ -1472,7 +1461,6 @@ export const secondOrderHomogeneousInitialValueProblems: TopicDef = {
       weight: 0.3,
     },
   ],
-  xp: 10,
   knowledgePoints: [
     {
       id: "solving-second-order-homogeneous-ivp",
@@ -1603,7 +1591,6 @@ export const secondOrderInhomogeneousOdesWithPolynomialForcing: TopicDef = {
   ),
   prerequisites: ["second-order-homogeneous-initial-value-problems"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "undetermined-coefficients-polynomial",
@@ -1742,7 +1729,6 @@ export const secondOrderInhomogeneousOdesWithExponentialForcing: TopicDef = {
   ),
   prerequisites: ["second-order-inhomogeneous-odes-with-polynomial-forcing"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "undetermined-coefficients-exponential",
@@ -1872,7 +1858,6 @@ export const secondOrderInhomogeneousOdesWithSinusoidalForcing: TopicDef = {
   ),
   prerequisites: ["second-order-inhomogeneous-odes-with-exponential-forcing"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "undetermined-coefficients-sinusoidal",
@@ -2032,7 +2017,6 @@ export const cauchyEulerEquationsCharacteristicEquationsWithDistinctRealRoots: T
       weight: 0.3,
     },
   ],
-  xp: 10,
   knowledgePoints: [
     {
       id: "cauchy-euler-distinct-real-roots",
@@ -2174,7 +2158,6 @@ export const cauchyEulerEquationsCharacteristicEquationsWithRepeatedRoots: Topic
       weight: 0.3,
     },
   ],
-  xp: 10,
   knowledgePoints: [
     {
       id: "cauchy-euler-repeated-roots",
@@ -2293,7 +2276,6 @@ export const cauchyEulerEquationsCharacteristicEquationsWithComplexRoots: TopicD
       weight: 0.3,
     },
   ],
-  xp: 10,
   knowledgePoints: [
     {
       id: "cauchy-euler-complex-roots",
@@ -2417,7 +2399,6 @@ export const cauchyEulerEquationsWithForcing: TopicDef = {
       weight: 0.3,
     },
   ],
-  xp: 10,
   knowledgePoints: [
     {
       id: "transformation-to-constant-coefficients",
@@ -2555,7 +2536,6 @@ export const variationOfParametersForFirstOrderLinearOdes: TopicDef = {
   ),
   prerequisites: ["general-solutions-of-first-order-linear-odes"],
   encompasses: [{ topic: "general-solutions-of-first-order-linear-odes", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "variation-of-parameters-first-order",
@@ -2686,7 +2666,6 @@ export const variationOfParametersForSecondOrderOdes: TopicDef = {
   ),
   prerequisites: ["variation-of-parameters-for-first-order-linear-odes", "linear-independence-of-solutions-to-homogeneous-odes"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "second-order-variation-of-parameters-system",
@@ -2849,7 +2828,6 @@ export const solvingSecondOrderOdesUsingVariationOfParameters: TopicDef = {
   ),
   prerequisites: ["variation-of-parameters-for-second-order-odes"],
   encompasses: [{ topic: "variation-of-parameters-for-second-order-odes", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "variation-of-parameters-secant-forcing",
@@ -2998,7 +2976,6 @@ export const variationOfParametersWithHigherOrderOdes: TopicDef = {
       weight: 0.3,
     },
   ],
-  xp: 10,
   knowledgePoints: [
     {
       id: "higher-order-variation-of-parameters",
@@ -3138,7 +3115,6 @@ export const simpleHarmonicOscillators: TopicDef = {
       weight: 0.3,
     },
   ],
-  xp: 10,
   knowledgePoints: [
     {
       id: "natural-frequency-of-harmonic-oscillator",
@@ -3272,7 +3248,6 @@ export const dampedOscillators: TopicDef = {
   ),
   prerequisites: ["simple-harmonic-oscillators"],
   encompasses: [{ topic: "simple-harmonic-oscillators", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "critical-damping-coefficient",
@@ -3415,7 +3390,6 @@ export const forcedOscillators: TopicDef = {
   ),
   prerequisites: ["damped-oscillators"],
   encompasses: [{ topic: "damped-oscillators", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "steady-state-forced-oscillation",
@@ -3553,7 +3527,6 @@ export const resonanceInVibratingSystems: TopicDef = {
   ),
   prerequisites: ["forced-oscillators"],
   encompasses: [{ topic: "forced-oscillators", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "pure-resonance-amplitude-growth",
@@ -3688,7 +3661,6 @@ export const modelingCapacitorChargeInRclCircuitsWithSecondOrderOdes: TopicDef =
   ),
   prerequisites: ["simple-harmonic-oscillators"],
   encompasses: [{ topic: "simple-harmonic-oscillators", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "rcl-natural-frequency",
@@ -3820,7 +3792,6 @@ export const modelingCurrentInRclCircuitsWithSecondOrderOdes: TopicDef = {
       weight: 0.3,
     },
   ],
-  xp: 10,
   knowledgePoints: [
     {
       id: "rcl-current-differential-equation",

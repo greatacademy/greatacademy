@@ -169,7 +169,6 @@ export const theAverageRateOfChangeOfAFunctionOverAVaryingInterval: TopicDef = {
   ),
   prerequisites: ["the-average-rate-of-change-of-a-function"],
   encompasses: [{ topic: "the-average-rate-of-change-of-a-function", weight: 0.5 }],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {
@@ -315,7 +314,6 @@ export const theInstantaneousRateOfChangeOfAFunctionAtAPoint: TopicDef = {
     { topic: "the-average-rate-of-change-of-a-function-over-a-varying-interval", weight: 0.6 },
     { topic: "calculating-limits-of-rational-functions-by-factoring", weight: 0.2 },
   ],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {
@@ -518,7 +516,6 @@ export const definingTheDerivativeUsingDerivativeNotation: TopicDef = {
   ),
   prerequisites: ["the-instantaneous-rate-of-change-of-a-function-at-a-point"],
   encompasses: [{ topic: "the-instantaneous-rate-of-change-of-a-function-at-a-point", weight: 0.6 }],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {
@@ -740,7 +737,6 @@ export const continuityAndDifferentiabilityOfFunctions: TopicDef = {
   ),
   prerequisites: ["defining-the-derivative-using-derivative-notation", "defining-continuity-at-a-point"],
   encompasses: [{ topic: "defining-continuity-at-a-point", weight: 0.3 }],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {
@@ -1078,7 +1074,6 @@ export const thePowerRuleForDifferentiation: TopicDef = {
   ),
   prerequisites: ["defining-the-derivative-using-derivative-notation", "writing-radicals-using-fractional-exponents"],
   encompasses: [{ topic: "writing-radicals-using-fractional-exponents", weight: 0.2 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1243,7 +1238,6 @@ export const theSumAndConstantMultipleRulesForDifferentiation: TopicDef = {
   ),
   prerequisites: ["the-power-rule-for-differentiation"],
   encompasses: [{ topic: "the-power-rule-for-differentiation", weight: 0.6 }],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {
@@ -1440,7 +1434,6 @@ export const calculatingTheSlopeOfATangentLineUsingDifferentiation: TopicDef = {
   ),
   prerequisites: ["the-sum-and-constant-multiple-rules-for-differentiation"],
   encompasses: [{ topic: "the-sum-and-constant-multiple-rules-for-differentiation", weight: 0.5 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1610,7 +1603,6 @@ export const calculatingTheEquationOfATangentLineUsingDifferentiation: TopicDef 
     { topic: "calculating-the-slope-of-a-tangent-line-using-differentiation", weight: 0.6 },
     { topic: "point-slope-form", weight: 0.2 },
   ],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {
@@ -1739,7 +1731,6 @@ export const calculatingTheEquationOfANormalLineUsingDifferentiation: TopicDef =
     { topic: "calculating-the-equation-of-a-tangent-line-using-differentiation", weight: 0.5 },
     { topic: "perpendicular-lines-in-the-coordinate-plane", weight: 0.2 },
   ],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {

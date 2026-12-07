@@ -20,7 +20,6 @@ export const mathematicsForMachineLearningSetTheoryTopics: TopicDef[] = [
     ),
     prerequisites: ["indicator-functions"],
     encompasses: [],
-    xp: 10,
     intro: t(
       "A classifier labels $5$ images, and $2$ of its labels are wrong. Writing $\\mathbb{I}[\\hat{y}_i \\ne y_i]$ for each image gives $0, 1, 0, 0, 1$, and the sum $2$ is the number of errors, the zero-one loss.\n\nCheck: the $3$ correct images contribute $0$ each, so the sum is $1 + 1 = 2$.\n\nIn this lesson we evaluate sums of indicators, combine indicators with products and complements, and find the expected value of a sum of indicators.",
       "一个分类器给 $5$ 张图片贴标签，其中 $2$ 个标签是错的。对每张图片写出 $\\mathbb{I}[\\hat{y}_i \\ne y_i]$，得到 $0, 1, 0, 0, 1$，和 $2$ 就是错误的个数，即 0-1 损失。\n\n检验：$3$ 张正确的图片各贡献 $0$，所以和是 $1 + 1 = 2$。\n\n本课我们计算示性函数的和，用乘积与补组合示性函数，并求示性函数之和的期望。",
@@ -237,7 +236,6 @@ export const mathematicsForMachineLearningSetTheoryTopics: TopicDef[] = [
     ),
     prerequisites: ["the-maximum-and-minimum-of-a-set"],
     encompasses: [],
-    xp: 10,
     intro: t(
       "Take $S = \\left\\{1 - \\frac{1}{n} : n \\in \\mathbb{N}^{+}\\right\\} = \\left\\{0, \\frac{1}{2}, \\frac{2}{3}, \\dots\\right\\}$. Every element is below $1$ and the elements come as close to $1$ as we like, so $\\sup S = 1$, though $1$ is not in $S$ and $S$ has no maximum. The smallest element is $0$, so $\\inf S = \\min S = 0$.\n\nCheck: a number below $1$, such as $0.99$, is passed by the element $1 - \\frac{1}{200} = 0.995$, so it is not an upper bound.\n\nIn this lesson we find the supremum and infimum of intervals, of sets given by a formula in $n$, of sets whose terms alternate around a limit, and of sums of sets.",
       "取 $S = \\left\\{1 - \\frac{1}{n} : n \\in \\mathbb{N}^{+}\\right\\} = \\left\\{0, \\frac{1}{2}, \\frac{2}{3}, \\dots\\right\\}$。每个元素都小于 $1$，且元素可以任意接近 $1$，所以 $\\sup S = 1$，尽管 $1$ 不在 $S$ 中，$S$ 也没有最大值。最小的元素是 $0$，所以 $\\inf S = \\min S = 0$。\n\n检验：小于 $1$ 的数，比如 $0.99$，会被元素 $1 - \\frac{1}{200} = 0.995$ 超过，所以它不是上界。\n\n本课我们求区间、由 $n$ 的式子给出的集合、各项围绕极限交错的集合以及集合之和的上确界与下确界。",
@@ -503,7 +501,6 @@ export const mathematicsForMachineLearningSetTheoryTopics: TopicDef[] = [
     ),
     prerequisites: ["supremum-and-infimum"],
     encompasses: [],
-    xp: 10,
     intro: t(
       "The function $f(x) = 8 - 2(x - 3)^{2}$ is largest when the square is $0$, at $x = 3$. So $\\max_x f(x) = 8$, the highest value, while $\\operatorname{argmax}_x f(x) = 3$, the input where it is reached.\n\nCheck: $f(3) = 8 - 0 = 8$, and $f(2) = f(4) = 8 - 2 = 6$ are smaller.\n\nIn this lesson we find the argmax or argmin of a quadratic, find the argmin over the integers, and see that rescaling a function does not move its argmax.",
       "函数 $f(x) = 8 - 2(x - 3)^{2}$ 在平方为 $0$ 时最大，即 $x = 3$ 处。所以 $\\max_x f(x) = 8$ 是最高的函数值，而 $\\operatorname{argmax}_x f(x) = 3$ 是取到它的输入。\n\n检验：$f(3) = 8 - 0 = 8$，而 $f(2) = f(4) = 8 - 2 = 6$ 都更小。\n\n本课我们求二次函数的 argmax 或 argmin，求整数上的 argmin，并看到缩放函数不会移动它的 argmax。",
@@ -658,7 +655,6 @@ export const mathematicsForMachineLearningSetTheoryTopics: TopicDef[] = [
     ),
     prerequisites: ["argmax-and-argmin-notation"],
     encompasses: [],
-    xp: 10,
     intro: t(
       "A model is trained with depths $2, 4, 6, 8$, and its validation losses are $31, 24, 27, 35$. The smallest loss is $24$, and it belongs to depth $4$, so the depth to choose is $\\operatorname{argmin} = 4$, not the loss $24$.\n\nCheck: every other loss, $31$, $27$ and $35$, is larger than $24$.\n\nIn this lesson we read the argmax and argmin of a function from a table of values and from a graph.",
       "用深度 $2, 4, 6, 8$ 训练一个模型，验证损失依次为 $31, 24, 27, 35$。最小的损失是 $24$，它属于深度 $4$，所以应选的深度是 $\\operatorname{argmin} = 4$，而不是损失 $24$。\n\n检验：其余的损失 $31$、$27$、$35$ 都大于 $24$。\n\n本课我们从数值表格和图象中读出函数的 argmax 与 argmin。",

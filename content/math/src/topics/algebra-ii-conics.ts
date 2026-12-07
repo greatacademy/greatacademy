@@ -264,7 +264,6 @@ export const upwardAndDownwardOpeningParabolas: TopicDef = {
     { topic: "the-vertex-form-of-a-parabola", weight: 0.3 },
     { topic: "vertical-reflections-of-quadratic-functions", weight: 0.3 },
   ],
-  xp: 12,
   standards: ["CCSS.HSG.GPE.A.2"],
   intro: t(
     `You know the vertex form $y = a(x - h)^{2} + k$ of a parabola. Parabolas are also **conic sections**, the curves a plane cuts from a cone, and in that setting a parabola is written with the square alone on one side. This form shows a number $p$ that will later locate the focus and the directrix, and it extends to parabolas that open sideways.
@@ -432,7 +431,6 @@ export const leftAndRightOpeningParabolas: TopicDef = {
   ),
   prerequisites: ["upward-and-downward-opening-parabolas"],
   encompasses: [],
-  xp: 12,
   standards: ["CCSS.HSG.GPE.A.2"],
   intro: t(
     `You have written parabolas that open up or down as $x^{2} = 4py$. Swapping the roles of $x$ and $y$ gives parabolas that open to the left or right. They are not graphs of functions of $x$, since one $x$ can give two values of $y$, yet they are the same curves turned on their side.
@@ -645,7 +643,6 @@ export const theVertexOfAParabola: TopicDef = {
   ),
   prerequisites: ["left-and-right-opening-parabolas"],
   encompasses: [{ topic: "the-vertex-form-of-a-parabola", weight: 0.3 }],
-  xp: 10,
   standards: ["CCSS.HSG.GPE.A.2"],
   intro: t(
     `You can now recognize parabolas that open in any of the four directions. Each one turns at its **vertex**, which lies on its axis of symmetry. The vertex is the starting point for sketching a parabola and for finding its focus.
@@ -835,7 +832,6 @@ export const calculatingTheVertexOfAParabolaByCompletingTheSquare: TopicDef = {
     { topic: "writing-the-equation-of-a-parabola-in-vertex-form", weight: 0.5 },
     { topic: "the-vertex-of-a-parabola", weight: 0.4 },
   ],
-  xp: 14,
   standards: ["CCSS.HSG.GPE.A.2", "CCSS.HSF.IF.C.8.A"],
   intro: t(
     `You can read the vertex from a conic form, and you have completed the square to write $y = ax^{2} + bx + c$ in vertex form. Parabolas are often given expanded, and completing the square brings them back to a form whose vertex can be read.
@@ -982,7 +978,6 @@ export const theFocusDirectrixPropertyOfAParabola: TopicDef = {
     { topic: "the-vertex-of-a-parabola", weight: 0.3 },
     { topic: "the-pythagorean-theorem", weight: 0.2 },
   ],
-  xp: 15,
   standards: ["CCSS.HSG.GPE.A.2"],
   intro: t(
     `You know the vertex of a parabola, and the Pythagorean theorem gives the distance between two points. A parabola can also be defined without any equation: it is every point as far from a fixed point, the **focus**, as from a fixed line, the **directrix**. This is why parabolic mirrors and dishes gather light and signals at one point.
@@ -1216,7 +1211,6 @@ export const calculatingTheFocusOfAParabola: TopicDef = {
   ),
   prerequisites: ["the-focus-directrix-property-of-a-parabola", "calculating-the-vertex-of-a-parabola-by-completing-the-square"],
   encompasses: [{ topic: "calculating-the-vertex-of-a-parabola-by-completing-the-square", weight: 0.3 }],
-  xp: 14,
   standards: ["CCSS.HSG.GPE.A.2"],
   intro: t(
     `You know that a parabola is the set of points as far from its focus as from its directrix, and that the vertex lies halfway between them. Finding the focus from an equation tells you where a parabolic dish or mirror concentrates what it collects.
@@ -1379,7 +1373,6 @@ export const calculatingTheDirectrixOfAParabola: TopicDef = {
   ),
   prerequisites: ["calculating-the-focus-of-a-parabola"],
   encompasses: [{ topic: "calculating-the-focus-of-a-parabola", weight: 0.3 }],
-  xp: 12,
   standards: ["CCSS.HSG.GPE.A.2"],
   intro: t(
     `You can find the focus of a parabola $p$ units from its vertex. The directrix is the other half of the definition: it lies $p$ units on the opposite side, and together with the focus it fixes the parabola completely.
@@ -1550,7 +1543,6 @@ export const calculatingInterceptsOfParabolas: TopicDef = {
   ),
   prerequisites: ["the-vertex-of-a-parabola", "roots-of-quadratic-functions"],
   encompasses: [{ topic: "roots-of-quadratic-functions", weight: 0.4 }],
-  xp: 14,
   standards: ["CCSS.HSA.REI.B.4.B"],
   intro: t(
     `You have found the roots of quadratic functions, where a graph crosses the $x$-axis. For a parabola opening left or right the roles change: setting $y = 0$ gives one $x$-intercept, and setting $x = 0$ gives a quadratic equation for the $y$-intercepts. Intercepts anchor a sketch of the parabola.
@@ -1820,7 +1812,6 @@ export const intersectionsOfParabolasWithLines: TopicDef = {
   ),
   prerequisites: ["calculating-intercepts-of-parabolas", "finding-intersections-of-lines-and-quadratic-functions"],
   encompasses: [{ topic: "finding-intersections-of-lines-and-quadratic-functions", weight: 0.4 }],
-  xp: 15,
   standards: ["CCSS.HSA.REI.C.7"],
   intro: t(
     `You have found where a line meets the graph of a quadratic function by substituting and solving. The same idea finds where a line meets a parabola opening left or right, and here it is easier to solve the line for $x$.

@@ -85,7 +85,6 @@ export const squareRootsOfAlgebraicPerfectSquares: TopicDef = {
   ),
   prerequisites: ["square-roots-and-cube-roots", "power-rules"],
   encompasses: [{ topic: "square-roots-and-cube-roots", weight: 0.3 }],
-  xp: 10,
   standards: ["CCSS.HSN.RN.A.2"],
   intro: t(
     `For numbers, $\\sqrt{81} = 9$ because $9^{2} = 81$: the square root of a number is the number that, squared, gives it back (the one that is not negative). The same question can be asked of an expression. What squared gives $x^{10}$?
@@ -290,7 +289,6 @@ export const squareRootsWithDomainRestrictions: TopicDef = {
   ),
   prerequisites: ["square-roots-of-algebraic-perfect-squares", "squaring-binomials"],
   encompasses: [{ topic: "square-roots-of-algebraic-perfect-squares", weight: 0.6 }],
-  xp: 14,
   standards: ["CCSS.HSN.RN.A.2"],
   intro: t(
     `So far the variables were positive, and $\\sqrt{x^{2}} = x$. Now let $x$ be any real number. Try $x = -3$:
@@ -528,7 +526,6 @@ export const cubeRootsOfAlgebraicPerfectCubes: TopicDef = {
   ),
   prerequisites: ["square-roots-of-algebraic-perfect-squares"],
   encompasses: [{ topic: "square-roots-and-cube-roots", weight: 0.3 }],
-  xp: 10,
   standards: ["CCSS.HSN.RN.A.2"],
   intro: t(
     `The cube root undoes cubing: $\\sqrt[3]{125} = 5$ because $5^{3} = 125$. Square roots of monomials were found by halving exponents, since squaring doubles them. Cubing **triples** exponents, $(x^{5})^{3} = x^{5 \\cdot 3} = x^{15}$, so the cube root divides them by $3$:
@@ -722,7 +719,6 @@ export const simplifyingSquareRootsWithVariables: TopicDef = {
     { topic: "square-roots-of-algebraic-perfect-squares", weight: 0.5 },
     { topic: "simplifying-square-roots", weight: 0.5 },
   ],
-  xp: 14,
   standards: ["CCSS.HSN.RN.A.2"],
   intro: t(
     `A number such as $12$ is not a perfect square, but it has one as a factor: $12 = 4 \\cdot 3$. The product rule $\\sqrt{ab} = \\sqrt{a} \\cdot \\sqrt{b}$ then lets that factor leave the root, $\\sqrt{12} = \\sqrt{4} \\cdot \\sqrt{3} = 2\\sqrt{3}$. The same works with variables, because even powers are perfect squares and an odd power is an even power times one more factor.
@@ -931,7 +927,6 @@ export const multiplyingRadicalExpressions: TopicDef = {
   ),
   prerequisites: ["simplifying-square-roots-with-variables", "cube-roots-of-algebraic-perfect-cubes"],
   encompasses: [{ topic: "simplifying-square-roots-with-variables", weight: 0.6 }],
-  xp: 16,
   standards: ["CCSS.HSN.RN.A.2"],
   intro: t(
     `The product rule $\\sqrt{ab} = \\sqrt{a} \\cdot \\sqrt{b}$ was used to split a root apart. Read from right to left, it joins two roots into one:
@@ -1162,7 +1157,6 @@ export const quotientRuleForSquareRoots: TopicDef = {
     { topic: "simplifying-square-roots-with-variables", weight: 0.6 },
     { topic: "square-roots-of-algebraic-perfect-squares", weight: 0.3 },
   ],
-  xp: 14,
   standards: ["CCSS.HSN.RN.A.2"],
   intro: t(
     `The product rule joined and split roots of products. Roots of quotients behave the same way: for $a \\ge 0$ and $b > 0$,
@@ -1429,7 +1423,6 @@ export const evaluatingRadicalExpressions: TopicDef = {
     { topic: "evaluating-expressions", weight: 0.4 },
     { topic: "square-roots-and-cube-roots", weight: 0.4 },
   ],
-  xp: 10,
   standards: ["CCSS.HSN.RN.A.2"],
   intro: t(
     `To evaluate an expression we substitute the values and follow the order of operations. Expressions such as $\\sqrt{x^{2} + y^{2}}$, the distance from the origin to the point $(x, y)$, or $\\sqrt{b^{2} - 4ac}$, which appears in the quadratic formula, also contain roots. A root sign groups like a pair of parentheses: everything under it is worked out first, and only then is the root taken. For $\\sqrt{2x + 1}$ at $x = 4$:
@@ -1739,7 +1732,6 @@ export const addingAndSubtractingRadicalExpressions: TopicDef = {
     { topic: "simplifying-square-roots-with-variables", weight: 0.5 },
     { topic: "adding-and-subtracting-radicals", weight: 0.6 },
   ],
-  xp: 14,
   standards: ["CCSS.HSN.RN.A.2"],
   intro: t(
     `We already add numerical radicals such as $2\\sqrt{3} + 5\\sqrt{3} = 7\\sqrt{3}$, just as $2a + 5a = 7a$: the common root is a factor, and the distributive law collects its coefficients. The same works when the roots contain variables. Here $\\sqrt{2x}$ is the common factor:
@@ -1954,7 +1946,6 @@ export const rationalizingAlgebraicDenominators: TopicDef = {
   ),
   prerequisites: ["quotient-rule-for-square-roots", "rationalizing-denominators"],
   encompasses: [{ topic: "rationalizing-denominators", weight: 0.6 }],
-  xp: 14,
   standards: ["CCSS.HSN.RN.A.2"],
   intro: t(
     `A simplified radical expression has no root in its denominator. With numbers we removed one by multiplying the top and the bottom by the root, as in $\\frac{1}{\\sqrt{2}} = \\frac{\\sqrt{2}}{2}$; this multiplies by $1$, so the value does not change, and $\\sqrt{2} \\cdot \\sqrt{2} = 2$ has no root. The same works when the root contains variables, because $\\sqrt{u} \\cdot \\sqrt{u} = u$ for every $u > 0$:
@@ -2156,7 +2147,6 @@ export const rationalizingTwoTermDenominators: TopicDef = {
   ),
   prerequisites: ["rationalizing-denominators", "difference-of-squares-formula"],
   encompasses: [{ topic: "difference-of-squares-formula", weight: 0.4 }],
-  xp: 16,
   standards: ["CCSS.HSN.RN.A.2"],
   intro: t(
     `A single root in a denominator is removed by multiplying by the same root. That fails for two terms: $(4 - \\sqrt{7})(4 - \\sqrt{7}) = 23 - 8\\sqrt{7}$ still has a root. The difference of squares, $(a + b)(a - b) = a^{2} - b^{2}$, gives a better factor. Changing the sign between the two terms and multiplying squares each term, so the roots go away:
@@ -2335,7 +2325,6 @@ export const furtherRationalizingDenominators: TopicDef = {
   ),
   prerequisites: ["rationalizing-algebraic-denominators", "rationalizing-two-term-denominators"],
   encompasses: [{ topic: "rationalizing-two-term-denominators", weight: 0.6 }],
-  xp: 16,
   standards: ["CCSS.HSN.RN.A.2"],
   intro: t(
     `Conjugates removed roots from denominators like $4 - \\sqrt{7}$, because $(a - b)(a + b) = a^{2} - b^{2}$ squares each term. Nothing in that argument needs the terms to be numbers, so it also works when the roots contain variables. For $x > 0$:
@@ -2566,7 +2555,6 @@ export const solvingRadicalEquations: TopicDef = {
     { topic: "two-step-equations", weight: 0.3 },
     { topic: "squaring-binomials", weight: 0.2 },
   ],
-  xp: 20,
   standards: ["CCSS.HSA.REI.A.2"],
   intro: t(
     `We solve an equation by undoing what was done to $x$. A square root is undone by squaring, since $(\\sqrt{u})^{2} = u$: from $\\sqrt{x + 2} = 3$, squaring gives $x + 2 = 9$, so $x = 7$. But squaring is not reversible. Both $3$ and $-3$ square to $9$, so the squared equation $u = v^{2}$ also holds when $\\sqrt{u} = -v$. Solving $\\sqrt{x + 2} = x$ shows what this does:

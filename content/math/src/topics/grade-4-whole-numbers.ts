@@ -222,7 +222,6 @@ export const evaluatingExpressionsInvolvingAdditionAndMultiplication: TopicDef =
   ),
   prerequisites: ["products-and-factors", "adding-two-digit-whole-numbers"],
   encompasses: [],
-  xp: 10,
   standards: ccss("4.OA.A.3"),
   knowledgePoints: [
     point(
@@ -340,7 +339,6 @@ export const evaluatingExpressionsContainingMultiplicationAndDivision: TopicDef 
   ),
   prerequisites: ["evaluating-expressions-involving-addition-and-multiplication", "relationship-between-multiplication-and-division"],
   encompasses: [],
-  xp: 10,
   standards: ccss("4.OA.A.3"),
   knowledgePoints: [
     point(
@@ -457,7 +455,6 @@ export const solvingMultistepWordProblemsUsingNumberOperations: TopicDef = {
   ),
   prerequisites: ["evaluating-expressions-containing-multiplication-and-division", "subtracting-three-digit-numbers"],
   encompasses: [],
-  xp: 10,
   standards: ccss("4.OA.A.3"),
   knowledgePoints: [
     point(
@@ -571,7 +568,6 @@ export const furtherSolvingMultistepWordProblemsUsingTheFourOperations: TopicDef
   ),
   prerequisites: ["solving-multistep-word-problems-using-number-operations", "interpreting-remainders-in-context"],
   encompasses: [],
-  xp: 10,
   standards: ccss("4.OA.A.3"),
   knowledgePoints: [
     point(
@@ -708,7 +704,6 @@ export const interpretingMultiplicationEquationsAsAComparison: TopicDef = {
   ),
   prerequisites: ["products-and-factors"],
   encompasses: [],
-  xp: 10,
   standards: ccss("4.OA.A.1"),
   knowledgePoints: [
     point(
@@ -806,7 +801,6 @@ export const representingComparisonStatementsAsEquations: TopicDef = {
   ),
   prerequisites: ["interpreting-multiplication-equations-as-a-comparison"],
   encompasses: [],
-  xp: 10,
   standards: ccss("4.OA.A.1", "4.OA.A.2"),
   knowledgePoints: [
     point(
@@ -913,7 +907,6 @@ export const wordProblemsInvolvingAdditiveAndMultiplicativeComparison: TopicDef 
   ),
   prerequisites: ["representing-comparison-statements-as-equations", "relationship-between-multiplication-and-division"],
   encompasses: [],
-  xp: 10,
   standards: ccss("4.OA.A.2"),
   knowledgePoints: [
     point(
@@ -1077,7 +1070,6 @@ export const generatingPatterns: TopicDef = {
   ),
   prerequisites: ["adding-two-digit-whole-numbers", "products-and-factors"],
   encompasses: [],
-  xp: 10,
   standards: ccss("4.OA.C.5"),
   knowledgePoints: [
     point(
@@ -1200,7 +1192,6 @@ export const identifyingPatterns: TopicDef = {
   ),
   prerequisites: ["generating-patterns"],
   encompasses: [],
-  xp: 10,
   standards: ccss("4.OA.C.5"),
   knowledgePoints: [
     point(
@@ -1443,7 +1434,6 @@ export const placeValueWithNumbersUpToFourDigits: TopicDef = {
   ),
   prerequisites: ["understanding-three-digit-numbers"],
   encompasses: [],
-  xp: 10,
   standards: ccss("4.NBT.A.1", "4.NBT.A.2"),
   knowledgePoints: placeValueKPs(3, 4),
 };
@@ -1462,7 +1452,6 @@ export const placeValueWithNumbersUpToSevenDigits: TopicDef = {
   ),
   prerequisites: ["place-value-with-numbers-up-to-four-digits"],
   encompasses: [],
-  xp: 10,
   standards: ccss("4.NBT.A.1", "4.NBT.A.2"),
   knowledgePoints: placeValueKPs(5, 7),
 };
@@ -1589,7 +1578,6 @@ export const writingWholeNumbersInWords: TopicDef = {
   ),
   prerequisites: ["place-value-with-numbers-up-to-seven-digits"],
   encompasses: [],
-  xp: 10,
   standards: ccss("4.NBT.A.2"),
   knowledgePoints: [
     wordFormKP("writing-four-digit-numbers-in-words", 4, 4, true),
@@ -1611,7 +1599,6 @@ export const readingWholeNumbersWrittenInWords: TopicDef = {
   ),
   prerequisites: ["writing-whole-numbers-in-words"],
   encompasses: [],
-  xp: 10,
   standards: ccss("4.NBT.A.2"),
   knowledgePoints: [
     wordFormKP("reading-four-digit-numbers-written-in-words", 4, 4, false),
@@ -1640,7 +1627,6 @@ export const convertingFromStandardFormToExpandedForm: TopicDef = {
   ),
   prerequisites: ["place-value-with-numbers-up-to-seven-digits"],
   encompasses: [],
-  xp: 10,
   standards: ccss("4.NBT.A.2"),
   knowledgePoints: [
     point(
@@ -1743,7 +1729,6 @@ export const convertingFromExpandedFormToStandardForm: TopicDef = {
   ),
   prerequisites: ["converting-from-standard-form-to-expanded-form"],
   encompasses: [],
-  xp: 10,
   standards: ccss("4.NBT.A.2"),
   knowledgePoints: [
     point(
@@ -1844,7 +1829,6 @@ export const equivalentPlaceValueRepresentations: TopicDef = {
   ),
   prerequisites: ["converting-from-expanded-form-to-standard-form"],
   encompasses: [],
-  xp: 10,
   standards: ccss("4.NBT.A.1"),
   knowledgePoints: [
     point(
@@ -1970,7 +1954,6 @@ export const moreOnEquivalentPlaceValueRepresentations: TopicDef = {
   ),
   prerequisites: ["equivalent-place-value-representations"],
   encompasses: [],
-  xp: 10,
   standards: ccss("4.NBT.A.1"),
   knowledgePoints: [
     point(
@@ -2108,7 +2091,6 @@ export const equivalentPlaceValueRepresentationsAndBorrowing: TopicDef = {
   ),
   prerequisites: ["more-on-equivalent-place-value-representations"],
   encompasses: [],
-  xp: 10,
   standards: ccss("4.NBT.B.4"),
   knowledgePoints: [
     point(
@@ -2259,7 +2241,6 @@ export const comparingPlaceValues: TopicDef = {
   ),
   prerequisites: ["place-value-with-numbers-up-to-seven-digits"],
   encompasses: [],
-  xp: 10,
   standards: ccss("4.NBT.A.1"),
   knowledgePoints: [
     point(
@@ -2410,7 +2391,6 @@ export const comparingWholeNumbers: TopicDef = {
   ),
   prerequisites: ["place-value-with-numbers-up-to-seven-digits"],
   encompasses: [],
-  xp: 10,
   standards: ccss("4.NBT.A.2"),
   knowledgePoints: [
     point(
@@ -2523,7 +2503,6 @@ export const comparingWholeNumbersUsingPlaceValue: TopicDef = {
   ),
   prerequisites: ["comparing-whole-numbers"],
   encompasses: [],
-  xp: 10,
   standards: ccss("4.NBT.A.2"),
   knowledgePoints: [
     point(
@@ -2794,7 +2773,6 @@ export const roundingDownWholeNumbers: TopicDef = {
   ),
   prerequisites: ["comparing-whole-numbers"],
   encompasses: [],
-  xp: 10,
   standards: ccss("4.NBT.A.3"),
   knowledgePoints: [
     roundingKP(
@@ -2836,7 +2814,6 @@ export const roundingUpWholeNumbers: TopicDef = {
   ),
   prerequisites: ["rounding-down-whole-numbers"],
   encompasses: [],
-  xp: 10,
   standards: ccss("4.NBT.A.3"),
   knowledgePoints: [
     roundingKP(
@@ -2878,7 +2855,6 @@ export const roundingUpTheDigit9: TopicDef = {
   ),
   prerequisites: ["rounding-up-whole-numbers"],
   encompasses: [],
-  xp: 10,
   standards: ccss("4.NBT.A.3"),
   knowledgePoints: [
     roundingKP(
@@ -3039,7 +3015,6 @@ function additionTopic(
     intro: t(intro[0], intro[1]),
     prerequisites,
     encompasses: [],
-    xp: 10,
     standards: ccss("4.NBT.B.4"),
     knowledgePoints: [
       point(
@@ -3369,7 +3344,6 @@ export const estimatingMultiDigitAddition: TopicDef = {
   ),
   prerequisites: ["adding-numbers-up-to-five-digits", "rounding-up-whole-numbers"],
   encompasses: [],
-  xp: 10,
   standards: ccss("4.NBT.A.3"),
   knowledgePoints: [estimatingKP("estimating-sums-to-hundreds", 2, false), estimatingKP("estimating-sums-to-thousands", 3, false)],
 };
@@ -3411,7 +3385,6 @@ function subtractionTopic(
     intro: t(intro[0], intro[1]),
     prerequisites,
     encompasses: [],
-    xp: 10,
     standards: ccss("4.NBT.B.4"),
     knowledgePoints: [
       point(
@@ -3626,7 +3599,6 @@ export const estimatingMultiDigitSubtraction: TopicDef = {
   ),
   prerequisites: ["subtracting-numbers-up-to-five-digits", "estimating-multi-digit-addition"],
   encompasses: [],
-  xp: 10,
   standards: ccss("4.NBT.A.3"),
   knowledgePoints: [
     estimatingKP("estimating-differences-to-hundreds", 2, true),

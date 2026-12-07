@@ -397,7 +397,6 @@ const aAndAn: TopicDef = {
   ),
   prerequisites: ["pre-a1-words-how-many"],
   encompasses: [{ topic: "pre-a1-words-how-many", weight: 0.3 }],
-  xp: 15,
   strand: "grammar",
   knowledgePoints: [
     point(
@@ -500,7 +499,6 @@ const pluralNouns: TopicDef = {
   ),
   prerequisites: ["pre-a1-words-numbers", "a-and-an"],
   encompasses: [{ topic: "pre-a1-words-numbers", weight: 0.3 }],
-  xp: 15,
   strand: "grammar",
   knowledgePoints: [
     point(
@@ -635,7 +633,6 @@ const capitalsAndPeriods: TopicDef = {
   ),
   prerequisites: ["the-verb-be"],
   encompasses: [{ topic: "the-verb-be", weight: 0.2 }],
-  xp: 15,
   strand: "writing",
   knowledgePoints: [
     point(

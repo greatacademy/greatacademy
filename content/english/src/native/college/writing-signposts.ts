@@ -194,7 +194,6 @@ export const signposting: TopicDef = {
   ),
   prerequisites: ["cohesion-old-before-new"],
   encompasses: [{ topic: "cohesion-old-before-new", weight: 0.2 }],
-  xp: 12,
   strand: "writing",
   knowledgePoints: [
     point(

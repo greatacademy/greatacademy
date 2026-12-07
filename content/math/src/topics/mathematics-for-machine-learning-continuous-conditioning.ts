@@ -19,7 +19,6 @@ export const mathematicsForMachineLearningContinuousConditioningTopics: TopicDef
     ),
     prerequisites: ["conditional-expectation-for-discrete-random-variables", "joint-distributions-for-continuous-random-variables"],
     encompasses: [],
-    xp: 12,
     intro: t(
       "A sensor reports a reading $Y$, and the true signal $X$ is spread evenly between $0$ and the reading. When the sensor shows $Y = 6$, the best guess for $X$ in the squared-error sense is the conditional mean $E[X \\mid Y = 6] = 3$, the middle of $[0, 6]$.\n\nCheck: given $Y = 6$ the conditional density is $\\frac{1}{6}$ on $[0, 6]$, and $\\int_0^6 \\frac{x}{6}\\,dx = \\frac{36}{12} = 3$.\n\nIn this lesson we compute conditional expectations from joint densities and average them over $Y$ with the law of total expectation.",
       "传感器给出读数 $Y$，真实信号 $X$ 均匀分布在 $0$ 和读数之间。当传感器显示 $Y = 6$ 时，在平方误差意义下对 $X$ 的最佳猜测是条件均值 $E[X \\mid Y = 6] = 3$，即 $[0, 6]$ 的中点。\n\n检验：给定 $Y = 6$ 时条件密度在 $[0, 6]$ 上为 $\\frac{1}{6}$，且 $\\int_0^6 \\frac{x}{6}\\,dx = \\frac{36}{12} = 3$。\n\n本课我们由联合密度计算条件期望，并用全期望公式对 $Y$ 求平均。",
@@ -238,7 +237,6 @@ export const mathematicsForMachineLearningContinuousConditioningTopics: TopicDef
     ),
     prerequisites: ["conditional-expectation-for-continuous-random-variables"],
     encompasses: [],
-    xp: 12,
     intro: t(
       "A sensor shows $Y = 6$, and the true signal $X$ is spread evenly over $[0, 6]$. The best guess is $3$, but $X$ still varies around it: the conditional variance $\\operatorname{Var}(X \\mid Y = 6) = \\frac{6^2}{12} = 3$ measures how far off that guess typically is.\n\nCheck: $E[X^2 \\mid Y = 6] = \\frac{6^2}{3} = 12$, and $12 - 3^2 = 3$.\n\nIn this lesson we compute conditional variances and combine them with the law of total variance.",
       "传感器显示 $Y = 6$，真实信号 $X$ 均匀分布在 $[0, 6]$ 上。最佳猜测是 $3$，但 $X$ 仍围绕它波动：条件方差 $\\operatorname{Var}(X \\mid Y = 6) = \\frac{6^2}{12} = 3$ 衡量了这个猜测通常偏差多大。\n\n检验：$E[X^2 \\mid Y = 6] = \\frac{6^2}{3} = 12$，且 $12 - 3^2 = 3$。\n\n本课我们计算条件方差，并用全方差公式把它们合成起来。",

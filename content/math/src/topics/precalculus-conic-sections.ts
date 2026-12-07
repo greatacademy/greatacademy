@@ -198,7 +198,6 @@ export const introductionToEllipses: TopicDef = {
   ),
   prerequisites: ["equations-of-circles"],
   encompasses: [],
-  xp: 12,
   standards: ["CCSS.HSG.GPE.A.3"],
   intro: t(
     `Pin the two ends of a string of length $10$ at two points $F_{1}$ and $F_{2}$ that are $6$ apart, pull the string tight with a pencil and trace all the way round. Every point $P$ the pencil reaches has $PF_{1} + PF_{2} = 10$, and the curve it draws is an ellipse. Where the pencil crosses the line through the pins beyond $F_{2}$, the two pieces of string are $8$ and $2$, so that point is $\\frac{8 + 2}{2} = 5$ from the midpoint of the pins: the semi-major axis is $a = 5$.
@@ -365,7 +364,6 @@ export const equationsOfEllipsesCenteredAtTheOrigin: TopicDef = {
   ),
   prerequisites: ["introduction-to-ellipses"],
   encompasses: [{ topic: "introduction-to-ellipses", weight: 0.3 }],
-  xp: 12,
   standards: ["CCSS.HSG.GPE.A.3"],
   intro: t(
     `An ellipse centered at the origin with vertices $(\\pm 5, 0)$ and co-vertices $(0, \\pm 3)$ is the unit circle $x^{2} + y^{2} = 1$ stretched by $5$ across and by $3$ up and down. Replacing $x$ with $\\frac{x}{5}$ and $y$ with $\\frac{y}{3}$ gives its equation, $\\frac{x^{2}}{25} + \\frac{y^{2}}{9} = 1$.
@@ -565,7 +563,6 @@ export const equationsOfEllipsesCenteredAtAGeneralPoint: TopicDef = {
   ),
   prerequisites: ["equations-of-ellipses-centered-at-the-origin"],
   encompasses: [{ topic: "equations-of-ellipses-centered-at-the-origin", weight: 0.6 }],
-  xp: 12,
   standards: ["CCSS.HSG.GPE.A.3"],
   intro: t(
     `Slide the ellipse $\\frac{x^{2}}{25} + \\frac{y^{2}}{9} = 1$ right by $2$ and down by $1$. A point $(x, y)$ is on the moved ellipse when $(x - 2, y + 1)$ is on the old one, so the equation becomes $\\frac{(x - 2)^{2}}{25} + \\frac{(y + 1)^{2}}{9} = 1$, with center $(2, -1)$.
@@ -720,7 +717,6 @@ export const findingTheCenterAndAxesOfEllipsesByCompletingTheSquare: TopicDef = 
   ),
   prerequisites: ["equations-of-ellipses-centered-at-a-general-point", "determining-circle-properties-by-completing-the-square"],
   encompasses: [{ topic: "equations-of-ellipses-centered-at-a-general-point", weight: 0.6 }],
-  xp: 14,
   standards: ["CCSS.HSG.GPE.A.3"],
   intro: t(
     `Take $x^{2} + 4y^{2} - 2x + 16y + 1 = 0$. Group the $x$ terms and the $y$ terms and take the $4$ out of the $y$ group: $(x^{2} - 2x) + 4(y^{2} + 4y) = -1$. Completing the squares adds $1$ and $4 \\cdot 4 = 16$ to the left, so add them to the right too: $(x - 1)^{2} + 4(y + 2)^{2} = 16$. Dividing by $16$ gives $\\frac{(x - 1)^{2}}{16} + \\frac{(y + 2)^{2}}{4} = 1$: the center is $(1, -2)$, $a = 4$ and $b = 2$.
@@ -910,7 +906,6 @@ export const findingInterceptsOfEllipses: TopicDef = {
   ),
   prerequisites: ["equations-of-ellipses-centered-at-a-general-point"],
   encompasses: [],
-  xp: 12,
   standards: ["CCSS.HSG.GPE.A.3"],
   intro: t(
     `Every point on the $x$-axis has $y = 0$, and every point on the $y$-axis has $x = 0$. For $\\frac{x^{2}}{25} + \\frac{y^{2}}{9} = 1$, putting $y = 0$ leaves $x^{2} = 25$, so $x = \\pm 5$ and the $x$-intercepts are $(\\pm 5, 0)$; putting $x = 0$ leaves $y^{2} = 9$, so the $y$-intercepts are $(0, \\pm 3)$.
@@ -1123,7 +1118,6 @@ export const findingIntersectionsOfEllipsesAndLines: TopicDef = {
   ),
   prerequisites: ["finding-intercepts-of-ellipses"],
   encompasses: [{ topic: "finding-intercepts-of-ellipses", weight: 0.5 }],
-  xp: 14,
   standards: ["CCSS.HSG.GPE.A.3"],
   intro: t(
     `Where does the line $x = 3$ meet $\\frac{x^{2}}{25} + \\frac{y^{2}}{9} = 1$? A common point satisfies both equations, so put $x = 3$ into the ellipse: $\\frac{9}{25} + \\frac{y^{2}}{9} = 1$, so $\\frac{y^{2}}{9} = \\frac{16}{25}$, $y^{2} = \\frac{144}{25}$ and $y = \\pm\\frac{12}{5}$. The line meets the ellipse at $\\left(3, \\frac{12}{5}\\right)$ and $\\left(3, -\\frac{12}{5}\\right)$.
@@ -1292,7 +1286,6 @@ export const fociOfEllipses: TopicDef = {
   ),
   prerequisites: ["equations-of-ellipses-centered-at-the-origin"],
   encompasses: [{ topic: "equations-of-ellipses-centered-at-the-origin", weight: 0.6 }],
-  xp: 12,
   standards: ["CCSS.HSG.GPE.A.3"],
   intro: t(
     `For $\\frac{x^{2}}{25} + \\frac{y^{2}}{9} = 1$, the co-vertex $(0, 3)$ is equally far from both foci, and the two distances add to $2a = 10$, so each is $5$. That distance is the hypotenuse of a right triangle with legs $3$ (up to the co-vertex) and $c$ (out to a focus), so $c^{2} = 5^{2} - 3^{2} = 16$, $c = 4$, and the foci are $(\\pm 4, 0)$.
@@ -1453,7 +1446,6 @@ export const verticesAndEccentricityOfEllipses: TopicDef = {
   ),
   prerequisites: ["foci-of-ellipses"],
   encompasses: [{ topic: "foci-of-ellipses", weight: 0.6 }],
-  xp: 12,
   standards: ["CCSS.HSG.GPE.A.3"],
   intro: t(
     `Two ellipses can both have $a = 5$ and still look very different. For $\\frac{x^{2}}{25} + \\frac{y^{2}}{16} = 1$, $c = \\sqrt{25 - 16} = 3$, and the foci sit $\\frac{3}{5}$ of the way out to the vertices; for $\\frac{x^{2}}{25} + \\frac{y^{2}}{24} = 1$, $c = 1$, only $\\frac{1}{5}$ of the way. That fraction, $e = \\frac{c}{a}$, is the eccentricity, and the second ellipse, with the smaller $e$, is the rounder one: its $b = \\sqrt{24} \\approx 4.9$ is almost $a$.
@@ -1618,7 +1610,6 @@ export const directricesOfEllipses: TopicDef = {
   ),
   prerequisites: ["vertices-and-eccentricity-of-ellipses"],
   encompasses: [{ topic: "vertices-and-eccentricity-of-ellipses", weight: 0.6 }],
-  xp: 12,
   standards: ["CCSS.HSG.GPE.A.3"],
   intro: t(
     `For $\\frac{x^{2}}{25} + \\frac{y^{2}}{16} = 1$, $c = 3$ and $e = \\frac{3}{5}$. The lines $x = \\pm\\frac{a^{2}}{c} = \\pm\\frac{25}{3}$ are its directrices, and every point of the ellipse is $e$ times as far from the focus $(3, 0)$ as from the line $x = \\frac{25}{3}$. Take the vertex $(5, 0)$: it is $2$ from the focus and $\\frac{25}{3} - 5 = \\frac{10}{3}$ from the line.
@@ -1760,7 +1751,6 @@ export const theAreaOfAnEllipse: TopicDef = {
   ),
   prerequisites: ["equations-of-ellipses-centered-at-the-origin"],
   encompasses: [{ topic: "equations-of-ellipses-centered-at-the-origin", weight: 0.3 }],
-  xp: 10,
   standards: ["CCSS.HSG.GPE.A.3"],
   intro: t(
     `The unit circle has area $\\pi$. Stretching it by $5$ across multiplies every area by $5$, and stretching by $3$ up and down multiplies it by $3$ more, which turns the circle into $\\frac{x^{2}}{25} + \\frac{y^{2}}{9} = 1$. So that ellipse has area $\\pi \\cdot 5 \\cdot 3 = 15\\pi$.
@@ -1889,7 +1879,6 @@ export const equationsOfHyperbolasCenteredAtTheOrigin: TopicDef = {
   ),
   prerequisites: ["equations-of-ellipses-centered-at-the-origin"],
   encompasses: [],
-  xp: 12,
   standards: ["CCSS.HSG.GPE.A.3"],
   intro: t(
     `Take the foci $F_{1} = (-5, 0)$ and $F_{2} = (5, 0)$ and look for the points $P$ with $|PF_{1} - PF_{2}| = 6$. The point $(3, 0)$ is $8$ from $F_{1}$ and $2$ from $F_{2}$, and $8 - 2 = 6$, so it is one of them; so is $\\left(5, \\frac{16}{3}\\right)$, which is $\\frac{34}{3}$ from $F_{1}$ and $\\frac{16}{3}$ from $F_{2}$. All such points form the hyperbola $\\frac{x^{2}}{9} - \\frac{y^{2}}{16} = 1$, with $a = 3$ and $b^{2} = 5^{2} - 3^{2} = 16$.
@@ -2015,7 +2004,6 @@ export const equationsOfHyperbolasCenteredAtAGeneralPoint: TopicDef = {
   ),
   prerequisites: ["equations-of-hyperbolas-centered-at-the-origin"],
   encompasses: [{ topic: "equations-of-hyperbolas-centered-at-the-origin", weight: 0.6 }],
-  xp: 12,
   standards: ["CCSS.HSG.GPE.A.3"],
   intro: t(
     `Move the hyperbola $\\frac{x^{2}}{9} - \\frac{y^{2}}{16} = 1$ so that its center is $(2, -1)$: replace $x$ by $x - 2$ and $y$ by $y + 1$, which gives $\\frac{(x - 2)^{2}}{9} - \\frac{(y + 1)^{2}}{16} = 1$. Everything moves with the center: the vertices $(\\pm 3, 0)$ become $(-1, -1)$ and $(5, -1)$, and the foci $(\\pm 5, 0)$ become $(-3, -1)$ and $(7, -1)$.
@@ -2173,7 +2161,6 @@ export const asymptotesOfHyperbolasCenteredAtTheOrigin: TopicDef = {
   ),
   prerequisites: ["equations-of-hyperbolas-centered-at-the-origin"],
   encompasses: [{ topic: "equations-of-hyperbolas-centered-at-the-origin", weight: 0.6 }],
-  xp: 12,
   standards: ["CCSS.HSG.GPE.A.3"],
   intro: t(
     `Solve $\\frac{x^{2}}{16} - \\frac{y^{2}}{9} = 1$ for $y$ at $x = 20$: $y^{2} = 9\\left(\\frac{400}{16} - 1\\right) = 216$, so $y \\approx 14.70$, while the line $y = \\frac{3}{4}x$ is at $15$. At $x = 40$, $y^{2} = 9(100 - 1) = 891$, so $y \\approx 29.85$, against $30$ on the line. The gap shrinks from about $0.30$ to about $0.15$: far out, the curve hugs the lines $y = \\pm \\frac{3}{4}x$, its asymptotes.
@@ -2378,7 +2365,6 @@ export const asymptotesOfHyperbolasCenteredAtAGeneralPoint: TopicDef = {
   ),
   prerequisites: ["asymptotes-of-hyperbolas-centered-at-the-origin", "equations-of-hyperbolas-centered-at-a-general-point"],
   encompasses: [{ topic: "asymptotes-of-hyperbolas-centered-at-the-origin", weight: 0.5 }],
-  xp: 12,
   standards: ["CCSS.HSG.GPE.A.3"],
   intro: t(
     `The hyperbola $\\frac{(x - 2)^{2}}{9} - \\frac{(y + 1)^{2}}{4} = 1$ is $\\frac{x^{2}}{9} - \\frac{y^{2}}{4} = 1$ moved to the center $(2, -1)$, and its asymptotes move with it. They keep the slopes $\\pm \\frac{2}{3}$ and now pass through $(2, -1)$: $y + 1 = \\pm \\frac{2}{3}(x - 2)$.
@@ -2577,7 +2563,6 @@ export const findingInterceptsAndIntersectionsOfHyperbolas: TopicDef = {
   ),
   prerequisites: ["equations-of-hyperbolas-centered-at-a-general-point"],
   encompasses: [],
-  xp: 12,
   standards: ["CCSS.HSG.GPE.A.3"],
   intro: t(
     `For $\\frac{x^{2}}{64} - \\frac{y^{2}}{16} = 1$, setting $y = 0$ gives $x^{2} = 64$, so the curve crosses the $x$-axis at $(\\pm 8, 0)$, while setting $x = 0$ gives $y^{2} = -16$, which has no solution. Setting $y = 3$ gives $\\frac{x^{2}}{64} = 1 + \\frac{9}{16} = \\frac{25}{16}$, so $x^{2} = 100$, and the line $y = 3$ meets the curve at $(\\pm 10, 3)$.
@@ -2755,7 +2740,6 @@ export const transverseAxesOfHyperbolas: TopicDef = {
   ),
   prerequisites: ["equations-of-hyperbolas-centered-at-the-origin"],
   encompasses: [{ topic: "equations-of-hyperbolas-centered-at-the-origin", weight: 0.3 }],
-  xp: 10,
   standards: ["CCSS.HSG.GPE.A.3"],
   intro: t(
     `In $\\frac{y^{2}}{25} - \\frac{x^{2}}{144} = 1$ the positive term is the $y$ term, so the hyperbola opens up and down, with $a^{2} = 25$ and $a = 5$. Its vertices are $(0, -5)$ and $(0, 5)$, and the segment joining them, the transverse axis, is vertical and has length $2a = 10$, even though $144$ is the larger denominator.
@@ -2893,7 +2877,6 @@ export const conjugateAxesOfHyperbolas: TopicDef = {
   ),
   prerequisites: ["transverse-axes-of-hyperbolas"],
   encompasses: [],
-  xp: 10,
   standards: ["CCSS.HSG.GPE.A.3"],
   intro: t(
     `For $\\frac{x^{2}}{16} - \\frac{y^{2}}{9} = 1$, the negative term has $b^{2} = 9$, so $b = 3$, and the conjugate axis runs from $(0, -3)$ to $(0, 3)$, across the transverse axis, with length $6$. No point of the curve lies on it, but together with the transverse axis it frames the central rectangle, $8$ wide and $6$ tall, with area $48$.
@@ -3007,7 +2990,6 @@ export const fociOfHyperbolas: TopicDef = {
   ),
   prerequisites: ["transverse-axes-of-hyperbolas"],
   encompasses: [{ topic: "transverse-axes-of-hyperbolas", weight: 0.3 }],
-  xp: 12,
   standards: ["CCSS.HSG.GPE.A.3"],
   intro: t(
     `For $\\frac{x^{2}}{9} - \\frac{y^{2}}{16} = 1$, the foci are at $(\\pm c, 0)$ with $c^{2} = a^{2} + b^{2} = 9 + 16 = 25$, so $c = 5$: the corner $(3, 4)$ of the central rectangle is $\\sqrt{3^{2} + 4^{2}} = 5$ from the center, and the foci are that far out along the transverse axis, beyond the vertices $(\\pm 3, 0)$.
@@ -3162,7 +3144,6 @@ export const eccentricityAndVerticesOfHyperbolas: TopicDef = {
   ),
   prerequisites: ["foci-of-hyperbolas"],
   encompasses: [{ topic: "foci-of-hyperbolas", weight: 0.6 }],
-  xp: 12,
   standards: ["CCSS.HSG.GPE.A.3"],
   intro: t(
     `For $\\frac{x^{2}}{16} - \\frac{y^{2}}{9} = 1$, $c = \\sqrt{16 + 9} = 5$ and the eccentricity is $e = \\frac{c}{a} = \\frac{5}{4}$. For $\\frac{x^{2}}{16} - \\frac{y^{2}}{84} = 1$, $c = \\sqrt{100} = 10$ and $e = \\frac{10}{4} = \\frac{5}{2}$: the larger $b$ makes the asymptotes steeper, the branches open wider, and the eccentricity grows.
@@ -3294,7 +3275,6 @@ export const directricesOfHyperbolas: TopicDef = {
   ),
   prerequisites: ["eccentricity-and-vertices-of-hyperbolas"],
   encompasses: [{ topic: "eccentricity-and-vertices-of-hyperbolas", weight: 0.6 }],
-  xp: 12,
   standards: ["CCSS.HSG.GPE.A.3"],
   intro: t(
     `For $\\frac{x^{2}}{16} - \\frac{y^{2}}{9} = 1$, $c = 5$ and the directrices are $x = \\pm \\frac{a^{2}}{c} = \\pm \\frac{16}{5}$, between the center and the vertices. The vertex $(4, 0)$ is $1$ from the focus $(5, 0)$ and $4 - \\frac{16}{5} = \\frac{4}{5}$ from the directrix $x = \\frac{16}{5}$, and the ratio of the two distances is $1 \\div \\frac{4}{5} = \\frac{5}{4}$.

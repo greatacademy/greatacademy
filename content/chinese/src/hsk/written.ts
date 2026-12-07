@@ -84,7 +84,6 @@ export function writtenCharactersTopic(level: number): TopicDef {
     ),
     prerequisites: [last.topic.id],
     encompasses: [],
-    xp: 12,
     strand: "characters",
     practiceOnly: true,
     knowledgePoints: [

@@ -1199,7 +1199,6 @@ const pastPerfect: TopicDef = {
     { topic: "past-simple-irregular", weight: 0.1 },
     { topic: "present-perfect-or-past-simple", weight: 0.2 },
   ],
-  xp: 25,
   strand: "grammar",
   knowledgePoints: [
     point(

@@ -130,7 +130,6 @@ export const integratingRatesOfChange: TopicDef = {
   ),
   prerequisites: ["the-fundamental-theorem-of-calculus", "rates-of-change-in-applied-contexts"],
   encompasses: [{ topic: "the-fundamental-theorem-of-calculus", weight: 0.4 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -258,7 +257,6 @@ export const integratingDensityFunctions: TopicDef = {
   ),
   prerequisites: ["integrating-rates-of-change"],
   encompasses: [{ topic: "integrating-rates-of-change", weight: 0.4 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -414,7 +412,6 @@ export const theAverageValueOfAFunction: TopicDef = {
   ),
   prerequisites: ["applying-the-fundamental-theorem-of-calculus-to-exponential-and-trigonometric-functions"],
   encompasses: [{ topic: "applying-the-fundamental-theorem-of-calculus-to-exponential-and-trigonometric-functions", weight: 0.4 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -709,7 +706,6 @@ export const theAreaBetweenCurvesExpressedAsFunctionsOfX: TopicDef = {
   ),
   prerequisites: ["the-area-bounded-by-a-curve-and-the-x-axis"],
   encompasses: [{ topic: "the-area-bounded-by-a-curve-and-the-x-axis", weight: 0.5 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -802,7 +798,6 @@ export const theAreaBetweenCurvesExpressedAsFunctionsOfY: TopicDef = {
     { topic: "the-area-between-curves-expressed-as-functions-of-x", weight: 0.5 },
     { topic: "the-area-bounded-by-a-curve-and-the-y-axis", weight: 0.3 },
   ],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -909,7 +904,6 @@ export const findingAreasBetweenCurvesThatIntersectAtMoreThanTwoPoints: TopicDef
     { topic: "the-area-between-curves-expressed-as-functions-of-x", weight: 0.5 },
     { topic: "finding-the-area-between-a-curve-and-the-x-axis-when-they-intersect", weight: 0.3 },
   ],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1152,7 +1146,6 @@ export const theArcLengthOfAPlanarCurve: TopicDef = {
   ),
   prerequisites: ["integration-using-substitution"],
   encompasses: [{ topic: "integration-using-substitution", weight: 0.3 }],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {
@@ -1579,7 +1572,6 @@ export const volumesOfSolidsWithSquareCrossSections: TopicDef = {
   ),
   prerequisites: ["the-area-between-curves-expressed-as-functions-of-x"],
   encompasses: [{ topic: "the-area-between-curves-expressed-as-functions-of-x", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1619,7 +1611,6 @@ export const volumesOfSolidsWithRectangularCrossSections: TopicDef = {
   ),
   prerequisites: ["volumes-of-solids-with-square-cross-sections"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1695,7 +1686,6 @@ export const volumesOfSolidsWithTriangularCrossSections: TopicDef = {
   ),
   prerequisites: ["volumes-of-solids-with-square-cross-sections"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1794,7 +1784,6 @@ export const volumesOfSolidsWithCircularCrossSections: TopicDef = {
   ),
   prerequisites: ["volumes-of-solids-with-square-cross-sections"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {

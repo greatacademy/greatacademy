@@ -213,7 +213,6 @@ const rootTopic = (
     summary,
     intro,
     after: [after],
-    xp: 15,
     points: [
       point(
         "meaning-of-the-root",

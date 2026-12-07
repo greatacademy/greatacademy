@@ -58,7 +58,6 @@ export const introductionToVectors: TopicDef = {
   ),
   prerequisites: ["the-pythagorean-theorem"],
   encompasses: [],
-  xp: 16,
   standards: ["CCSS.HSN.VM.A.1"],
   intro: t(
     `A wind of $30\\text{ km/h}$ blowing north has a size and a direction; a temperature of $30^\\circ\\text{C}$ has only a size. Quantities like the wind are vectors, drawn as arrows: $\\vec{PQ}$ starts at its initial point $P$ and ends at its terminal point $Q$.
@@ -457,7 +456,6 @@ export const theTriangleLawForTheAdditionOfTwoVectors: TopicDef = {
   ),
   prerequisites: ["introduction-to-vectors"],
   encompasses: [],
-  xp: 16,
   standards: ["CCSS.HSN.VM.B.4"],
   intro: t(
     `To add $\\vec{AB}$ and $\\vec{BC}$, follow the first arrow from $A$ to $B$ and then the second from $B$ to $C$; the trip from $A$ to $C$ is the sum, $\\vec{AB} + \\vec{BC} = \\vec{AC}$. If $\\vec{AB}$ is $3$ units east and $\\vec{BC}$ is $4$ units north, the sum is $5$ units long, not $7$.
@@ -811,7 +809,6 @@ export const theMagnitudeOfAVector: TopicDef = {
   ),
   prerequisites: ["introduction-to-vectors"],
   encompasses: [],
-  xp: 16,
   standards: ["CCSS.HSN.VM.A.1"],
   intro: t(
     `The magnitude of a vector is its length, written $\\|\\mathbf{v}\\|$. If $\\|\\mathbf{v}\\| = 4$, then $3\\mathbf{v}$ is the same arrow three times as long, so $\\|3\\mathbf{v}\\| = 12$; and $-3\\mathbf{v}$ points the other way but is just as long, so $\\|-3\\mathbf{v}\\| = 12$ too.
@@ -1144,7 +1141,6 @@ export const problemSolvingUsingVectorDiagrams: TopicDef = {
   ),
   prerequisites: ["the-triangle-law-for-the-addition-of-two-vectors"],
   encompasses: [{ topic: "the-triangle-law-for-the-addition-of-two-vectors", weight: 0.5 }],
-  xp: 16,
   standards: ["CCSS.HSN.VM.B.4"],
   intro: t(
     `Walk around triangle $PQR$: $\\vec{PQ} + \\vec{QR} + \\vec{RP}$ ends back at $P$, so the sum is $\\mathbf{0}$. Such a loop lets one side be written through the others, $\\vec{RP} = -(\\vec{PQ} + \\vec{QR})$. If $\\vec{PQ} = \\langle 2, 0 \\rangle$ and $\\vec{QR} = \\langle 1, 3 \\rangle$, then $\\vec{RP} = \\langle -3, -3 \\rangle$.
@@ -1481,7 +1477,6 @@ export const parallelVectors: TopicDef = {
   ),
   prerequisites: ["introduction-to-vectors"],
   encompasses: [],
-  xp: 16,
   standards: ["CCSS.HSN.VM.B.5"],
   intro: t(
     `Two vectors are parallel when one is a multiple of the other. For $\\mathbf{u} = \\langle 2, -1 \\rangle$ and $\\mathbf{v} = \\langle -6, 3 \\rangle$, $\\mathbf{v} = -3\\mathbf{u}$: the vectors are parallel, the minus sign makes them point in opposite directions, and $\\mathbf{v}$ is $3$ times as long.
@@ -1670,7 +1665,6 @@ export const unitVectors: TopicDef = {
   ),
   prerequisites: ["the-magnitude-of-a-vector"],
   encompasses: [{ topic: "the-magnitude-of-a-vector", weight: 0.5 }],
-  xp: 16,
   standards: ["CCSS.HSN.VM.A.1", "CCSS.HSN.VM.B.5"],
   intro: t(
     `A unit vector has length $1$, so it records a direction and nothing else. The vector $\\mathbf{v} = \\langle 3, 4 \\rangle$ has length $5$; dividing it by $5$ gives $\\langle 3/5, 4/5 \\rangle$, the unit vector in the same direction, and multiplying that by $10$ gives $\\langle 6, 8 \\rangle$, the vector of length $10$ in that direction.
@@ -1928,7 +1922,6 @@ export const linearCombinationsOfVectorsAndTheirProperties: TopicDef = {
   ),
   prerequisites: ["the-triangle-law-for-the-addition-of-two-vectors", "parallel-vectors"],
   encompasses: [],
-  xp: 16,
   standards: ["CCSS.HSN.VM.B.4", "CCSS.HSN.VM.B.5"],
   intro: t(
     `Vectors combine like algebraic terms: scalars distribute over brackets and multiples of the same vector collect. For example, $2(\\mathbf{u} + \\mathbf{v}) - (\\mathbf{u} - 3\\mathbf{v}) = 2\\mathbf{u} + 2\\mathbf{v} - \\mathbf{u} + 3\\mathbf{v} = \\mathbf{u} + 5\\mathbf{v}$.
@@ -2096,7 +2089,6 @@ export const describingThePositionVectorOfAPointUsingKnownVectors: TopicDef = {
   ),
   prerequisites: ["linear-combinations-of-vectors-and-their-properties"],
   encompasses: [{ topic: "linear-combinations-of-vectors-and-their-properties", weight: 0.5 }],
-  xp: 16,
   standards: ["CCSS.HSN.VM.B.4", "CCSS.HSN.VM.B.5"],
   intro: t(
     `The position vector of a point is the arrow from the origin $O$ to it. To reach a point on segment $AB$, go to $A$ and then part of the way along $\\vec{AB} = \\mathbf{b} - \\mathbf{a}$. For the midpoint $M$ with $\\mathbf{a} = \\langle 2, 0 \\rangle$ and $\\mathbf{b} = \\langle 4, 6 \\rangle$: $\\vec{OM} = \\mathbf{a} + \\tfrac{1}{2}(\\mathbf{b} - \\mathbf{a}) = \\langle 3, 3 \\rangle$.
@@ -2286,7 +2278,6 @@ export const twoDimensionalVectorsExpressedInComponentForm: TopicDef = {
   ),
   prerequisites: ["describing-the-position-vector-of-a-point-using-known-vectors"],
   encompasses: [],
-  xp: 16,
   standards: ["CCSS.HSN.VM.A.1", "CCSS.HSN.VM.A.2"],
   intro: t(
     `A vector records how far to move across and up. From $A(1, 2)$ to $B(4, -3)$ the move is $\\vec{AB} = \\langle 4 - 1, -3 - 2 \\rangle = \\langle 3, -5 \\rangle$, which is also written $3\\mathbf{i} - 5\\mathbf{j}$.
@@ -2440,7 +2431,6 @@ export const additionAndScalarMultiplicationOfCartesianVectorsIn2d: TopicDef = {
   ),
   prerequisites: ["two-dimensional-vectors-expressed-in-component-form"],
   encompasses: [],
-  xp: 16,
   standards: ["CCSS.HSN.VM.B.4", "CCSS.HSN.VM.B.5"],
   intro: t(
     `In component form, vector arithmetic is done one component at a time. For $\\mathbf{u} = \\langle 3, -1 \\rangle$ and $\\mathbf{v} = \\langle -2, 4 \\rangle$: $\\mathbf{u} + \\mathbf{v} = \\langle 1, 3 \\rangle$, and $2\\mathbf{u} - \\mathbf{v} = \\langle 6 - (-2), -2 - 4 \\rangle = \\langle 8, -6 \\rangle$.
@@ -2582,7 +2572,6 @@ export const calculatingTheMagnitudeOfCartesianVectorsIn2d: TopicDef = {
   ),
   prerequisites: ["addition-and-scalar-multiplication-of-cartesian-vectors-in-2d"],
   encompasses: [],
-  xp: 16,
   standards: ["CCSS.HSN.VM.A.1", "CCSS.HSN.VM.A.2"],
   intro: t(
     `The components of a vector are the legs of a right triangle, and the vector is its hypotenuse. For $\\langle -6, 8 \\rangle$ the magnitude is $\\sqrt{(-6)^2 + 8^2} = \\sqrt{36 + 64} = \\sqrt{100} = 10$.
@@ -2772,7 +2761,6 @@ export const calculatingTheDirectionOfCartesianVectorsIn2d: TopicDef = {
   ),
   prerequisites: ["calculating-the-magnitude-of-cartesian-vectors-in-2d"],
   encompasses: [],
-  xp: 16,
   standards: ["CCSS.HSN.VM.A.1"],
   intro: t(
     `The direction angle of a vector is measured counterclockwise from the positive $x$-axis. The vector $\\langle -3, 3 \\rangle$ points up and to the left, into Quadrant II. Its reference angle has tangent $3 \\div 3 = 1$, so it is $45^\\circ$, and the direction angle is $180^\\circ - 45^\\circ = 135^\\circ$.
@@ -2994,7 +2982,6 @@ export const calculatingTheComponentsOfCartesianVectorsIn2d: TopicDef = {
   ),
   prerequisites: ["calculating-the-direction-of-cartesian-vectors-in-2d"],
   encompasses: [],
-  xp: 16,
   standards: ["CCSS.HSN.VM.A.1", "CCSS.HSN.VM.A.2"],
   intro: t(
     `A magnitude and a direction angle fix a vector, and cosine and sine turn them into components. For magnitude $6$ at $150^\\circ$: $x = 6\\cos 150^\\circ = -3\\sqrt{3}$ and $y = 6\\sin 150^\\circ = 3$, so the vector is $\\langle -3\\sqrt{3}, 3 \\rangle$.
@@ -3244,7 +3231,6 @@ export const velocityAndAccelerationForPlaneMotion: TopicDef = {
   ),
   prerequisites: ["calculating-the-components-of-cartesian-vectors-in-2d"],
   encompasses: [],
-  xp: 16,
   standards: ["CCSS.HSN.VM.A.3"],
   intro: t(
     `Velocity is a vector: it says how fast and in which direction. A boat moving at $\\langle 6, 8 \\rangle\\text{ m/s}$ through the water has speed $\\sqrt{36 + 64} = 10\\text{ m/s}$. If the water itself moves at $\\langle 2, -3 \\rangle\\text{ m/s}$, the boat's velocity over the shore is $\\langle 6 + 2, 8 + (-3) \\rangle = \\langle 8, 5 \\rangle\\text{ m/s}$.
@@ -3420,7 +3406,6 @@ export const calculatingDisplacementForPlaneMotion: TopicDef = {
   ),
   prerequisites: ["velocity-and-acceleration-for-plane-motion"],
   encompasses: [{ topic: "velocity-and-acceleration-for-plane-motion", weight: 0.5 }],
-  xp: 16,
   standards: ["CCSS.HSN.VM.A.3"],
   intro: t(
     `At constant velocity, displacement is velocity times time. A drone flying at $\\langle 4, -3 \\rangle\\text{ m/s}$ for $5\\text{ s}$ is displaced by $5\\langle 4, -3 \\rangle = \\langle 20, -15 \\rangle\\text{ m}$, which puts it $\\sqrt{400 + 225} = 25\\text{ m}$ from where it started.

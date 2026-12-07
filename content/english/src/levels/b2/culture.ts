@@ -1794,7 +1794,6 @@ const cleftSentences: TopicDef = {
   ),
   prerequisites: ["relative-clauses"],
   encompasses: [{ topic: "relative-clauses", weight: 0.3 }],
-  xp: 30,
   strand: "grammar",
   knowledgePoints: [
     point(

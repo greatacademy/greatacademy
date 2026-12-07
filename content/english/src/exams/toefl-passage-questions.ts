@@ -499,7 +499,6 @@ export const passageQuestions: TopicDef = examTopic({
     { topic: "context-clues", weight: 0.3 },
     { topic: "authors-purpose", weight: 0.3 },
   ],
-  xp: 10,
   points: [
     point(
       "toefl-word-in-context",

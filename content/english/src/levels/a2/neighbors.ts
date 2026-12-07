@@ -705,7 +705,6 @@ const possessivePronouns: TopicDef = {
     { topic: "my-your-his-her", weight: 0.3 },
     { topic: "a2-words-pronouns", weight: 0.2 },
   ],
-  xp: 15,
   strand: "grammar",
   knowledgePoints: [
     point(
@@ -899,7 +898,6 @@ const writingComparisons: TopicDef = {
     { topic: "comparatives-and-superlatives", weight: 0.4 },
     { topic: "writing-capitals-and-periods", weight: 0.1 },
   ],
-  xp: 20,
   strand: "writing",
   knowledgePoints: [
     point(

@@ -251,7 +251,6 @@ export const matchingHeadings: TopicDef = examTopic({
     { topic: "main-idea", weight: 0.3 },
     { topic: "supporting-details", weight: 0.2 },
   ],
-  xp: 12,
   points: [
     point(
       "matching-headings",

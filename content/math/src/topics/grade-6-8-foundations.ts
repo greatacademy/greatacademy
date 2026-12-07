@@ -14,7 +14,6 @@ export const unitPricesAndSpeed: TopicDef = withIntro(
     summary: t("Calculate and compare unit rates including price per unit and speed.", "计算并比较单位费率，包括单价与速度。"),
     prerequisites: ["unit-rates"],
     encompasses: [],
-    xp: 8,
     standards: ["CCSS.6.RP.A.2", "CCSS.7.RP.A.1"],
     knowledgePoints: [
       lesson(
@@ -122,7 +121,6 @@ export const percentApplicationsInterestAndDiscounts: TopicDef = withIntro(
     ),
     prerequisites: ["percent-of-a-number"],
     encompasses: [],
-    xp: 8,
     standards: ["CCSS.7.RP.A.3"],
     knowledgePoints: [
       lesson(
@@ -279,7 +277,6 @@ export const scaleDrawingsAndScaleFactor: TopicDef = {
   ),
   prerequisites: ["proportions"],
   encompasses: [],
-  xp: 8,
   standards: ["CCSS.7.G.A.1"],
   knowledgePoints: [
     {
@@ -426,7 +423,6 @@ export const classifyingRationalAndIrrationalNumbers: TopicDef = withIntro(
     ),
     prerequisites: ["square-roots-and-cube-roots"],
     encompasses: [],
-    xp: 8,
     standards: ["CCSS.8.NS.A.1"],
     knowledgePoints: [
       lesson(
@@ -642,7 +638,6 @@ export const approximatingSquareRoots: TopicDef = withIntro(
     ),
     prerequisites: ["square-roots-and-cube-roots"],
     encompasses: [],
-    xp: 8,
     standards: ["CCSS.8.NS.A.2"],
     knowledgePoints: [
       lesson(
@@ -837,7 +832,6 @@ export const twoWayFrequencyTables: TopicDef = {
   ),
   prerequisites: ["dot-plots"],
   encompasses: [],
-  xp: 8,
   standards: ["CCSS.8.SP.A.4"],
   knowledgePoints: [
     {
@@ -1063,7 +1057,6 @@ export const histograms: TopicDef = withIntro(
     ),
     prerequisites: ["dot-plots"],
     encompasses: [],
-    xp: 8,
     standards: ["CCSS.6.SP.B.4"],
     knowledgePoints: [
       lesson(

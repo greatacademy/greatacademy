@@ -456,7 +456,6 @@ const canForAbility: TopicDef = {
   ),
   prerequisites: ["pre-a1-words-can-and-like"],
   encompasses: [{ topic: "pre-a1-words-can-and-like", weight: 0.4 }],
-  xp: 15,
   strand: "grammar",
   knowledgePoints: [
     point(
@@ -592,7 +591,6 @@ const questionsWithBe: TopicDef = {
   ),
   prerequisites: ["the-verb-be", "pre-a1-words-animals"],
   encompasses: [{ topic: "the-verb-be", weight: 0.4 }],
-  xp: 15,
   strand: "grammar",
   knowledgePoints: [
     point(

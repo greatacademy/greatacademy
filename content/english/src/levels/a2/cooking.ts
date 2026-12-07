@@ -627,7 +627,6 @@ const quantifiers: TopicDef = {
     { topic: "some-and-any", weight: 0.2 },
     { topic: "a2-words-quantities", weight: 0.2 },
   ],
-  xp: 15,
   strand: "grammar",
   knowledgePoints: [
     point(
@@ -774,7 +773,6 @@ const writingStepsInOrder: TopicDef = {
   ),
   prerequisites: ["imperatives", "joining-with-and-but-or"],
   encompasses: [{ topic: "imperatives", weight: 0.3 }],
-  xp: 20,
   strand: "writing",
   knowledgePoints: [
     point(

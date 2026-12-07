@@ -275,7 +275,6 @@ export const inscribedAngles: TopicDef = {
   ),
   prerequisites: ["central-angles-and-arcs", "isosceles-triangles"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSG.C.A.2"],
   intro: t(
     `A central angle has its vertex at the center $O$, and it measures its arc exactly: an arc of $80^\\circ$ has a central angle of $80^\\circ$. Now put the vertex on the circle instead. An angle whose vertex $C$ is on the circle and whose sides are chords is an **inscribed angle**. How big is it, compared with the arc it opens onto?
@@ -647,7 +646,6 @@ export const problemSolvingWithInscribedAngles: TopicDef = {
     { topic: "inscribed-angles", weight: 0.6 },
     { topic: "isosceles-triangles", weight: 0.2 },
   ],
-  xp: 15,
   standards: ["CCSS.HSG.C.A.2"],
   intro: t(
     `An inscribed angle is half the arc it intercepts. That one rule is enough for figures with many angles, because every inscribed angle can be traced to its own arc.
@@ -1070,7 +1068,6 @@ export const thalesTheorem: TopicDef = {
   ),
   prerequisites: ["inscribed-angles", "the-pythagorean-theorem"],
   encompasses: [{ topic: "the-pythagorean-theorem", weight: 0.2 }],
-  xp: 13,
   standards: ["CCSS.HSG.C.A.2"],
   intro: t(
     `An inscribed angle is half its arc. The most important arc is the one a **diameter** cuts off: a semicircle of $180^\\circ$. Any angle $\\angle ACB$ whose sides run to the two ends of a diameter $AB$ is therefore $\\frac{180^\\circ}{2} = 90^\\circ$, wherever $C$ is on the circle. This is **Thales' theorem**, and it means every triangle drawn on a diameter is a right triangle.
@@ -1371,7 +1368,6 @@ export const anglesInInscribedRightTriangles: TopicDef = {
     { topic: "thales-theorem", weight: 0.5 },
     { topic: "two-step-equations", weight: 0.2 },
   ],
-  xp: 13,
   standards: ["CCSS.HSG.C.A.2"],
   intro: t(
     `A triangle drawn on a diameter carries two kinds of facts at once. As a triangle with a right angle at $C$, its acute angles add to $90^\\circ$. As an inscribed triangle, each angle is half the arc opposite it. One known angle settles everything else.
@@ -1665,7 +1661,6 @@ export const furtherAnglesInInscribedRightTriangles: TopicDef = {
     { topic: "isosceles-triangles", weight: 0.3 },
     { topic: "the-exterior-angle-theorem", weight: 0.2 },
   ],
-  xp: 15,
   standards: ["CCSS.HSG.C.A.2"],
   intro: t(
     `Drawing one more segment, the radius $OC$ from the center to the right-angle vertex, splits a triangle on a diameter into two smaller triangles. Both are **isosceles**, because all three of $OA$, $OB$ and $OC$ are radii. Isosceles triangles have equal base angles, and that gives every angle in the figure.
@@ -2044,7 +2039,6 @@ export const inscribedQuadrilaterals: TopicDef = {
   ),
   prerequisites: ["problem-solving-with-inscribed-angles", "angles-of-polygons"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSG.C.A.3"],
   intro: t(
     `When all four vertices of a quadrilateral lie on a circle, each of its angles is an inscribed angle. The angle at a vertex looks across the quadrilateral at the arc between its two neighbors, the arc that does not contain the vertex, and is half of it.
@@ -2357,7 +2351,6 @@ export const tangentLinesToCircles: TopicDef = {
   ),
   prerequisites: ["circles", "the-pythagorean-theorem"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSG.C.A.2"],
   intro: t(
     `A line can cut a circle at two points, miss it, or just touch it at one point. A line that touches at exactly one point is a **tangent**, and the point is the **point of tangency**.
@@ -2685,7 +2678,6 @@ export const tangentTangentLinesToCircles: TopicDef = {
   ),
   prerequisites: ["tangent-lines-to-circles", "central-angles-and-arcs", "angles-of-polygons"],
   encompasses: [{ topic: "tangent-lines-to-circles", weight: 0.5 }],
-  xp: 15,
   standards: ["CCSS.HSG.C.A.2"],
   intro: t(
     `From a point $P$ outside a circle, exactly two tangents can be drawn, touching the circle at $A$ and $B$. Draw the radii $OA$ and $OB$ and the segment $OP$:
@@ -3216,7 +3208,6 @@ export const secantSecantAnglesToCircles: TopicDef = {
   ),
   prerequisites: ["problem-solving-with-inscribed-angles", "the-exterior-angle-theorem"],
   encompasses: [{ topic: "two-step-equations", weight: 0.2 }],
-  xp: 15,
   standards: ["CCSS.HSG.C.A.2"],
   intro: t(
     `An inscribed angle has its vertex **on** the circle and is half its arc. When two chords cross at a point $E$ **inside** the circle, the angle there is not inscribed, but one extra chord turns it into inscribed angles.
@@ -3606,7 +3597,6 @@ export const secantTangentAnglesToCircles: TopicDef = {
   ),
   prerequisites: ["secant-secant-angles-to-circles", "tangent-tangent-lines-to-circles"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSG.C.A.2"],
   intro: t(
     `Picture two secants from an outside point $P$, and swing one of them until its two points on the circle slide together into one point $T$. The secant has become a **tangent**, and the near arc it cut off now runs from $T$ to the first point $A$ of the other line. The rule for two secants survives the change: the angle at $P$ is still half the far arc minus the near arc.
@@ -3940,7 +3930,6 @@ export const theTangentChordTheorem: TopicDef = {
   ),
   prerequisites: ["tangent-lines-to-circles", "problem-solving-with-inscribed-angles"],
   encompasses: [{ topic: "inscribed-angles", weight: 0.3 }],
-  xp: 14,
   standards: ["CCSS.HSG.C.A.2"],
   intro: t(
     `Slide the vertex of an inscribed angle along the circle until it reaches one end $A$ of its chord. One side becomes the chord $AB$, and the other turns into the **tangent** at $A$. The angle between them is a **tangent-chord angle**, and it is still half its arc.
@@ -4395,7 +4384,6 @@ export const circleSimilarity: TopicDef = {
   ),
   prerequisites: ["dilations-of-geometric-figures", "areas-of-circles"],
   encompasses: [{ topic: "dilations-of-geometric-figures", weight: 0.3 }],
-  xp: 12,
   standards: ["CCSS.HSG.C.A.1"],
   intro: t(
     `Two triangles are similar only when their angles match, but two circles are **always** similar: every circle has the same shape, and only its size, the radius, can differ. Dilate a circle of radius $4$ by a scale factor of $3$ and you get a circle of radius $12$:
@@ -4837,7 +4825,6 @@ export const provingCircleSimilarity: TopicDef = {
     { topic: "dilations-of-geometric-figures", weight: 0.3 },
     { topic: "translations-of-geometric-figures", weight: 0.2 },
   ],
-  xp: 14,
   standards: ["CCSS.HSG.C.A.1"],
   intro: t(
     `"All circles are similar" means more than "they look alike": for any two circles there is a similarity transformation that carries one onto the other. We can build it in two moves, one for the center and one for the radius.

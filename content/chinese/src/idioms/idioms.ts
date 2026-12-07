@@ -182,7 +182,6 @@ export function idiomTopic(spec: IdiomSpec): TopicDef {
     ),
     prerequisites: [...spec.prerequisites],
     encompasses: [],
-    xp: idioms.length,
     strand: "words",
     knowledgePoints: [
       point(

@@ -79,7 +79,6 @@ export const bayesTheorem: TopicDef = {
   ),
   prerequisites: ["the-law-of-total-probability"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -259,7 +258,6 @@ export const extendingTheLawOfTotalProbability: TopicDef = {
   ),
   prerequisites: ["the-law-of-total-probability"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -386,7 +384,6 @@ export const extendingBayesTheorem: TopicDef = {
   ),
   prerequisites: ["bayes-theorem", "extending-the-law-of-total-probability"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -576,7 +573,6 @@ export const permutationsWithRepetition: TopicDef = {
   ),
   prerequisites: ["permutations"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -766,7 +762,6 @@ export const kPermutationsOfNWithRepetition: TopicDef = {
   ),
   prerequisites: ["the-rules-of-sum-and-product"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -913,7 +908,6 @@ export const combinationsWithRepetition: TopicDef = {
   ),
   prerequisites: ["combinations"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1056,7 +1050,6 @@ export const theInclusionExclusionPrinciple: TopicDef = {
   ),
   prerequisites: ["cardinality-of-finite-sets", "the-rules-of-sum-and-product"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1298,7 +1291,6 @@ export const countingIntegerSolutionsOfAConstrainedEquation: TopicDef = {
   ),
   prerequisites: ["combinations-with-repetition"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1457,7 +1449,6 @@ export const partitionsOfNaturalNumbers: TopicDef = {
   ),
   prerequisites: ["the-rules-of-sum-and-product"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1627,7 +1618,6 @@ export const thePigeonholePrinciple: TopicDef = {
   ),
   prerequisites: ["the-rules-of-sum-and-product"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {

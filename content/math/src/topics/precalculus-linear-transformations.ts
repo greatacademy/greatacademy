@@ -168,7 +168,6 @@ export const introductionToTheInverseOfAMatrix: TopicDef = {
   ),
   prerequisites: ["the-determinant-of-a-2x2-matrix"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSN.VM.C.10"],
   intro: t(
     "You can find the determinant of a $2 \\times 2$ matrix. For numbers, multiplying by $\\frac{1}{5}$ undoes multiplying by $5$, because $5 \\cdot \\frac{1}{5} = 1$. The inverse of a square matrix $A$ does the same job for matrices. It is the matrix $A^{-1}$ with $AA^{-1} = A^{-1}A = I$, and it lets you undo $A$, for instance to solve a matrix equation. It exists exactly when $\\det(A) \\ne 0$.\n\nTake\n\n$$A = \\begin{pmatrix} 7 & 2 \\\\ 3 & 1 \\end{pmatrix}, \\quad B = \\begin{pmatrix} 1 & -2 \\\\ -3 & 7 \\end{pmatrix}$$\n\nThe top row of $AB$ is $7 \\cdot 1 + 2 \\cdot (-3) = 1$ and $7 \\cdot (-2) + 2 \\cdot 7 = 0$. The bottom row is $3 \\cdot 1 + 1 \\cdot (-3) = 0$ and $3 \\cdot (-2) + 1 \\cdot 7 = 1$. So $AB = I$ and $B = A^{-1}$. This agrees with the test, since $\\det(A) = 7 \\cdot 1 - 2 \\cdot 3 = 1$ is not zero. The matrix with rows $(2, 4)$ and $(1, 2)$ has determinant $2 \\cdot 2 - 4 \\cdot 1 = 0$, so it has no inverse.",
@@ -377,7 +376,6 @@ export const inversesOf2x2Matrices: TopicDef = {
   ),
   prerequisites: ["introduction-to-the-inverse-of-a-matrix"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSN.VM.C.10"],
   intro: t(
     "You know what an inverse is and that it exists when the determinant is not zero. For a $2 \\times 2$ matrix it can be found in three moves: swap the diagonal entries, change the signs of the other two, and divide by the determinant. The middle result is called the adjugate. This gives inverses quickly, which you will need to solve systems and to undo transformations.\n\nTake\n\n$$A = \\begin{pmatrix} 6 & 4 \\\\ 1 & 1 \\end{pmatrix}$$\n\nIts determinant is $6 \\cdot 1 - 4 \\cdot 1 = 2$. Swapping $6$ and $1$ and changing the signs of $4$ and $1$ gives the adjugate. Dividing it by $2$ gives\n\n$$A^{-1} = \\frac{1}{2}\\begin{pmatrix} 1 & -4 \\\\ -1 & 6 \\end{pmatrix} = \\begin{pmatrix} \\frac{1}{2} & -2 \\\\ -\\frac{1}{2} & 3 \\end{pmatrix}$$\n\nAs a check, row $1$ of $A$ times column $1$ of $A^{-1}$ is $6 \\cdot \\frac{1}{2} + 4 \\cdot (-\\frac{1}{2}) = 3 - 2 = 1$, the top left entry of $I$.",
@@ -612,7 +610,6 @@ export const calculatingTheInverseOfA3x3MatrixUsingTheCofactorMethod: TopicDef =
   ),
   prerequisites: ["the-determinant-of-a-3x3-matrix", "inverses-of-2x2-matrices"],
   encompasses: [],
-  xp: 16,
   standards: ["CCSS.HSN.VM.C.10"],
   intro: t(
     "You can find cofactors and $3 \\times 3$ determinants, and you can invert a $2 \\times 2$ matrix. For a $3 \\times 3$ matrix there is no swapping trick. Instead, replace every entry by its cofactor, transpose the result to get the adjugate, and divide by the determinant. The $2 \\times 2$ rule is the same method in a small case.\n\nTake\n\n$$A = \\begin{pmatrix} 2 & 0 & 0 \\\\ 0 & 1 & 1 \\\\ 0 & 1 & 2 \\end{pmatrix}$$\n\nExpanding along row $1$ gives $\\det(A) = 2(1 \\cdot 2 - 1 \\cdot 1) = 2$. The cofactors are $C_{11} = 1$, $C_{22} = 4$, $C_{23} = C_{32} = -2$ and $C_{33} = 2$, and the other four are $0$. The cofactor matrix is symmetric, so transposing leaves it as it is. Dividing by $2$ gives\n\n$$A^{-1} = \\frac{1}{2}\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 4 & -2 \\\\ 0 & -2 & 2 \\end{pmatrix} = \\begin{pmatrix} \\frac{1}{2} & 0 & 0 \\\\ 0 & 2 & -1 \\\\ 0 & -1 & 1 \\end{pmatrix}$$\n\nAs a check, row $3$ of $A$ times column $2$ of $A^{-1}$ is $0 \\cdot 0 + 1 \\cdot 2 + 2 \\cdot (-1) = 0$, as it is in $I$.",
@@ -900,7 +897,6 @@ export const solving2x2SystemsOfEquationsUsingInverseMatrices: TopicDef = {
   ),
   prerequisites: ["inverses-of-2x2-matrices", "representing-2x2-systems-of-equations-using-a-matrix-product"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSA.REI.C.8", "CCSS.HSA.REI.C.9"],
   intro: t(
     "You can write a system of two equations as $A\\mathbf{x} = \\mathbf{b}$, and you can invert a $2 \\times 2$ matrix. Putting the two together solves the system in one move: multiply both sides on the left by $A^{-1}$ to get $\\mathbf{x} = A^{-1}\\mathbf{b}$. This works for every system whose coefficient matrix is invertible.\n\nThe system $3x + 2y = 7$, $4x + 3y = 10$ is\n\n$$\\begin{pmatrix} 3 & 2 \\\\ 4 & 3 \\end{pmatrix}\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\begin{pmatrix} 7 \\\\ 10 \\end{pmatrix}$$\n\nThe determinant is $3 \\cdot 3 - 2 \\cdot 4 = 1$, so the inverse is the adjugate itself. Then\n\n$$\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\begin{pmatrix} 3 & -2 \\\\ -4 & 3 \\end{pmatrix}\\begin{pmatrix} 7 \\\\ 10 \\end{pmatrix} = \\begin{pmatrix} 1 \\\\ 2 \\end{pmatrix}$$\n\nSubstituting back, $3 \\cdot 1 + 2 \\cdot 2 = 7$ and $4 \\cdot 1 + 3 \\cdot 2 = 10$.",
@@ -1120,7 +1116,6 @@ export const solvingSystemsOfEquationsUsingInverseMatrices: TopicDef = {
   ),
   prerequisites: ["solving-2x2-systems-of-equations-using-inverse-matrices"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSA.REI.C.8", "CCSS.HSA.REI.C.9"],
   intro: t(
     "You can solve a $2 \\times 2$ system with $\\mathbf{x} = A^{-1}\\mathbf{b}$. The same formula works for a square system of any size, as long as $A^{-1}$ exists. So the determinant tells you in advance whether there is exactly one solution, and once the inverse is known, solving takes one product.\n\nThe system $x + 2y = 3$, $2x + 4y = 5$ has determinant $1 \\cdot 4 - 2 \\cdot 2 = 0$. Its left sides are proportional, so it has no unique solution. Now suppose a $3 \\times 3$ system $A\\mathbf{x} = \\mathbf{b}$ has\n\n$$A^{-1} = \\begin{pmatrix} 2 & 0 & 1 \\\\ 0 & 1 & 0 \\\\ 1 & 0 & 1 \\end{pmatrix}, \\quad \\mathbf{b} = \\begin{pmatrix} 1 \\\\ 2 \\\\ 3 \\end{pmatrix}$$\n\nThen $x = 2 \\cdot 1 + 0 \\cdot 2 + 1 \\cdot 3 = 5$, $y = 2$ and $z = 1 \\cdot 1 + 1 \\cdot 3 = 4$.",
@@ -1370,7 +1365,6 @@ export const introductionToLinearTransformations: TopicDef = {
   ),
   prerequisites: ["multiplying-a-matrix-by-a-column-vector"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSN.VM.C.11"],
   intro: t(
     "You can multiply a matrix by a column vector. Doing so turns each vector of the plane into another one, and such a rule is called a transformation. The transformations that come from matrices are the linear ones: they respect sums and multiples, so they send straight lines to straight lines and keep the origin in place. Rotations, reflections and stretches are all of this kind.\n\nTake $T(x, y) = (2x + y, x - 3y)$. Then $T(1, 2) = (4, -5)$ and $T(2, 4) = (8, -10)$, which is $2T(1, 2)$, as linearity requires. By contrast, $S(x, y) = (x + 1, y)$ sends the origin to $(1, 0)$, so it is not linear.",
@@ -1597,7 +1591,6 @@ export const theStandardMatrixOfALinearTransformation: TopicDef = {
   ),
   prerequisites: ["introduction-to-linear-transformations"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSN.VM.C.11"],
   intro: t(
     "You know that a linear transformation respects sums and multiples. Every vector is $(x, y) = x\\mathbf{e}_1 + y\\mathbf{e}_2$, so $T(x, y) = xT(\\mathbf{e}_1) + yT(\\mathbf{e}_2)$. That means two images decide the whole transformation, and placing them side by side as columns gives a matrix that does the same job. This matrix is the standard matrix of $T$, and it lets you compute any image by one multiplication.\n\nSuppose $T(\\mathbf{e}_1) = (7, -2)$ and $T(\\mathbf{e}_2) = (0, 8)$. Then\n\n$$A = \\begin{pmatrix} 7 & 0 \\\\ -2 & 8 \\end{pmatrix}$$\n\nFor the vector $(3, 1)$, linearity gives $3(7, -2) + 1(0, 8) = (21, 2)$. The matrix gives the same: $7 \\cdot 3 + 0 \\cdot 1 = 21$ and $-2 \\cdot 3 + 8 \\cdot 1 = 2$.",
@@ -1787,7 +1780,6 @@ export const linearTransformationsOfPointsAndLinesInThePlane: TopicDef = {
   ),
   prerequisites: ["the-standard-matrix-of-a-linear-transformation"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSN.VM.C.11", "CCSS.HSN.VM.C.12"],
   intro: t(
     "You can find the standard matrix of a linear transformation. Applying it to a point means multiplying the matrix by the point's column of coordinates. A line through the origin is made of all multiples of one direction vector, and linearity sends those to all multiples of the transformed direction. So the image of such a line is found from one vector.\n\nTake\n\n$$A = \\begin{pmatrix} 1 & -1 \\\\ 2 & 1 \\end{pmatrix}$$\n\nThe point $(3, 1)$ goes to $(1 \\cdot 3 - 1 \\cdot 1, 2 \\cdot 3 + 1 \\cdot 1) = (2, 7)$. The line $y = -3x$ has direction $(1, -3)$, which goes to $(1 + 3, 2 - 3) = (4, -1)$. So the image is the line $y = -\\frac{1}{4}x$.",
@@ -1964,7 +1956,6 @@ export const linearTransformationsOfObjectsInThePlane: TopicDef = {
   ),
   prerequisites: ["linear-transformations-of-points-and-lines-in-the-plane"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSN.VM.C.12"],
   intro: t(
     "You can transform points and lines with a matrix. A linear transformation sends line segments to line segments, so a polygon goes to the polygon whose vertices are the images of its vertices. Only the corners need to be transformed. Averages are kept too, so the centroid of the image is the image of the centroid.\n\nUnder\n\n$$M = \\begin{pmatrix} 2 & 1 \\\\ 0 & 1 \\end{pmatrix}$$\n\nthe unit square with corners $(0, 0)$, $(1, 0)$, $(1, 1)$ and $(0, 1)$ goes to the parallelogram with corners $(0, 0)$, $(2, 0)$, $(3, 1)$ and $(1, 1)$. The triangle with vertices $(0, 0)$, $(3, 0)$ and $(0, 3)$ has centroid $(1, 1)$. Its image has vertices $(0, 0)$, $(6, 0)$ and $(3, 3)$, with centroid $(3, 1)$, and indeed $M$ sends $(1, 1)$ to $(3, 1)$.",
@@ -2108,7 +2099,6 @@ export const dilationsAndReflectionsAsLinearTransformations: TopicDef = {
   ),
   prerequisites: ["the-standard-matrix-of-a-linear-transformation"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSN.VM.C.12"],
   intro: t(
     "You can build the standard matrix of a linear transformation from the images of $\\mathbf{e}_1$ and $\\mathbf{e}_2$. Dilations and reflections are the first transformations to describe this way. A dilation by $k$ about the origin multiplies both coordinates by $k$. A reflection flips the plane across a line through the origin. Their matrices let you move whole figures with one multiplication.\n\nA dilation by $3$ sends $(2, -1)$ to $(3 \\cdot 2, 3 \\cdot (-1)) = (6, -3)$. The reflection across the $y$-axis sends $\\mathbf{e}_1 = (1, 0)$ to $(-1, 0)$ and leaves $\\mathbf{e}_2 = (0, 1)$ where it is. Those images are the columns of its matrix:\n\n$$\\begin{pmatrix} -1 & 0 \\\\ 0 & 1 \\end{pmatrix}$$\n\nIt sends $(4, 5)$ to $(-1 \\cdot 4 + 0 \\cdot 5, \\; 0 \\cdot 4 + 1 \\cdot 5) = (-4, 5)$.",
@@ -2338,7 +2328,6 @@ export const shearAndStretchAsLinearTransformations: TopicDef = {
   ),
   prerequisites: ["dilations-and-reflections-as-linear-transformations"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSN.VM.C.12"],
   intro: t(
     "You can write the matrices of dilations and reflections. A shear slides each point parallel to an axis by an amount proportional to its distance from that axis, the way a deck of cards slants when you push its top. A stretch scales the two axes by different factors. Both are linear, so each has a $2 \\times 2$ matrix read off from the images of $\\mathbf{e}_1$ and $\\mathbf{e}_2$.\n\nThe horizontal shear with factor $2$ has matrix\n\n$$\\begin{pmatrix} 1 & 2 \\\\ 0 & 1 \\end{pmatrix}$$\n\nIt sends $(1, 3)$ to $(1 + 2 \\cdot 3, 3) = (7, 3)$. Points on the $x$-axis have $y = 0$, so they stay fixed. A stretch by $3$ along the $x$-axis and $2$ along the $y$-axis sends $(2, -1)$ to $(3 \\cdot 2, 2 \\cdot (-1)) = (6, -2)$.",
@@ -2513,7 +2502,6 @@ export const rightAngleRotationsAsLinearTransformations: TopicDef = {
   ),
   prerequisites: ["the-standard-matrix-of-a-linear-transformation"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSN.VM.C.12"],
   intro: t(
     "You can build a standard matrix from the images of $\\mathbf{e}_1$ and $\\mathbf{e}_2$. A rotation about the origin is linear, and for quarter turns those images are easy to see, because each unit vector lands on another axis. This gives the matrices of the rotations by $90^\\circ$, $180^\\circ$ and $270^\\circ$, and simple rules for rotating a point.\n\nA counterclockwise quarter turn sends $\\mathbf{e}_1 = (1, 0)$ up to $(0, 1)$ and sends $\\mathbf{e}_2 = (0, 1)$ to $(-1, 0)$. Those images are the columns:\n\n$$R = \\begin{pmatrix} 0 & -1 \\\\ 1 & 0 \\end{pmatrix}$$\n\nIt sends $(3, 1)$ to $(0 \\cdot 3 + (-1) \\cdot 1, \\; 1 \\cdot 3 + 0 \\cdot 1) = (-1, 3)$. In words, $(x, y)$ goes to $(-y, x)$.",
@@ -2852,7 +2840,6 @@ export const rotationsAsLinearTransformations: TopicDef = {
   ),
   prerequisites: ["right-angle-rotations-as-linear-transformations"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSN.VM.C.12"],
   intro: t(
     "You can write the matrices of quarter turns from the images of $\\mathbf{e}_1$ and $\\mathbf{e}_2$. The same idea works for any angle $\\theta$. Turning $\\mathbf{e}_1 = (1, 0)$ by $\\theta$ lands on the unit circle at $(\\cos\\theta, \\sin\\theta)$. Turning $\\mathbf{e}_2 = (0, 1)$ lands a further quarter turn on, at $(-\\sin\\theta, \\cos\\theta)$. Those are the columns of the rotation matrix:\n\n$$R_\\theta = \\begin{pmatrix} \\cos\\theta & -\\sin\\theta \\\\ \\sin\\theta & \\cos\\theta \\end{pmatrix}$$\n\nFor $\\theta = 30^\\circ$ the entries are $\\cos 30^\\circ = \\frac{\\sqrt{3}}{2}$ and $\\sin 30^\\circ = \\frac{1}{2}$. The point $(2, 0)$ goes to $(2 \\cdot \\frac{\\sqrt{3}}{2}, \\; 2 \\cdot \\frac{1}{2}) = (\\sqrt{3}, 1)$. It is still $2$ from the origin, because $3 + 1 = 4 = 2^2$.",
@@ -3371,7 +3358,6 @@ export const combiningLinearTransformationsUsing2x2Matrices: TopicDef = {
   ),
   prerequisites: ["rotations-as-linear-transformations", "multiplying-square-matrices"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSN.VM.C.8", "CCSS.HSN.VM.C.12"],
   intro: t(
     "You can write the matrices of rotations and reflections, and you can multiply square matrices. Doing one transformation and then another is again a linear transformation. Its matrix is the product of the two matrices, with the one applied first on the right, next to the vector. With it, a chain of moves becomes a single multiplication.\n\nLet $F$ reflect across the $x$-axis and $R$ rotate by $90^\\circ$. Reflecting first and then rotating has matrix\n\n$$RF = \\begin{pmatrix} 0 & -1 \\\\ 1 & 0 \\end{pmatrix}\\begin{pmatrix} 1 & 0 \\\\ 0 & -1 \\end{pmatrix} = \\begin{pmatrix} 0 & 1 \\\\ 1 & 0 \\end{pmatrix}$$\n\nFollow $(2, 1)$ step by step. $F$ sends it to $(2, -1)$, and $R$ sends that to $(1, 2)$. The product $RF$ also sends $(2, 1)$ straight to $(1, 2)$. In the other order the product is $FR$, with rows $(0, -1)$ and $(-1, 0)$, a different transformation.",
@@ -3765,7 +3751,6 @@ export const invertingLinearTransformations: TopicDef = {
   ),
   prerequisites: ["inverses-of-2x2-matrices", "combining-linear-transformations-using-2x2-matrices"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSN.VM.C.10", "CCSS.HSN.VM.C.12"],
   intro: t(
     "You can find the inverse of a $2 \\times 2$ matrix and combine transformations by multiplying their matrices. The inverse transformation $T^{-1}$ undoes $T$: doing $T$ and then $T^{-1}$ leaves every point where it was. Its matrix is $A^{-1}$, because $A^{-1}A = I$. It lets you find the point that a transformation sent to a given image.\n\nTake the horizontal shear\n\n$$A = \\begin{pmatrix} 1 & 3 \\\\ 0 & 1 \\end{pmatrix}$$\n\nIt slides each point sideways by $3$ times its height. It is undone by sliding back, the shear by $-3$, and indeed $\\det(A) = 1$ and $A^{-1}$ has rows $(1, -3)$ and $(0, 1)$. $A$ sends $(7, 2)$ to $(7 + 3 \\cdot 2, 2) = (13, 2)$, and $A^{-1}$ sends $(13, 2)$ back to $(13 - 3 \\cdot 2, 2) = (7, 2)$.",
@@ -4171,7 +4156,6 @@ export const areaScaleFactorsOfLinearTransformations: TopicDef = {
   ),
   prerequisites: ["the-geometric-interpretation-of-the-2x2-determinant", "combining-linear-transformations-using-2x2-matrices"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSN.VM.C.12"],
   intro: t(
     "You know that $|\\det(A)|$ is the area of the parallelogram spanned by the columns of $A$, and you can combine transformations. That parallelogram is the image of the unit square. Every region can be filled with tiny squares, so a linear transformation multiplies every area by the same number, $|\\det(A)|$. The sign of $\\det(A)$ says whether the figure is flipped over.\n\nTake\n\n$$A = \\begin{pmatrix} 3 & 1 \\\\ 1 & 2 \\end{pmatrix}$$\n\nIts determinant is $3 \\cdot 2 - 1 \\cdot 1 = 5$, so a triangle of area $4$ goes to a triangle of area $5 \\cdot 4 = 20$. The reflection across $y = x$, with rows $(0, 1)$ and $(1, 0)$, has determinant $0 \\cdot 0 - 1 \\cdot 1 = -1$. It keeps every area, because $|-1| = 1$, and it turns counterclockwise loops into clockwise ones.",
@@ -4356,7 +4340,6 @@ export const singularLinearTransformationsInThePlane: TopicDef = {
   ),
   prerequisites: ["area-scale-factors-of-linear-transformations"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSN.VM.C.12"],
   intro: t(
     "You know that a linear transformation multiplies areas by $|\\det(A)|$. When $\\det(A) = 0$, every area becomes $0$: the plane is squashed onto a line through the origin, or onto the origin itself. Such a transformation is called singular. Different points land on the same image, so it cannot be undone.\n\nTake\n\n$$A = \\begin{pmatrix} 1 & 2 \\\\ 2 & 4 \\end{pmatrix}$$\n\nIts determinant is $1 \\cdot 4 - 2 \\cdot 2 = 0$. It sends $(x, y)$ to $(x + 2y, \\; 2x + 4y) = (x + 2y)(1, 2)$, so every image lies on the line $y = 2x$. The point $(2, -1)$ goes to $(2 - 2, \\; 4 - 4) = (0, 0)$, and so does $(0, 0)$. Two different points share an image, so $A$ has no inverse.",

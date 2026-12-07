@@ -91,7 +91,6 @@ export const meanOfADataSet: TopicDef = withIntro(
     summary: t("Compute the mean of a data set, and find a missing value from the mean.", "计算一组数据的平均数，并由平均数求缺失的数据。"),
     prerequisites: ["decimal-arithmetic"],
     encompasses: [],
-    xp: 10,
     standards: ["CCSS.6.SP.B.5.C"],
     knowledgePoints: [
       lesson(
@@ -224,7 +223,6 @@ export const medianAndMode: TopicDef = withIntro(
     summary: t("Find the middle value and the most frequent value of a data set.", "求一组数据的中间值和出现次数最多的值。"),
     prerequisites: ["decimal-arithmetic"],
     encompasses: [],
-    xp: 10,
     standards: ["CCSS.6.SP.B.5.C"],
     knowledgePoints: [
       lesson(
@@ -365,7 +363,6 @@ export const rangeAndInterquartileRange: TopicDef = withIntro(
     summary: t("Measure the spread of a data set with its range and its interquartile range.", "用极差和四分位距衡量数据的离散程度。"),
     prerequisites: ["median-and-mode"],
     encompasses: [{ topic: "median-and-mode", weight: 0.4 }],
-    xp: 10,
     standards: ["CCSS.6.SP.B.5.C"],
     knowledgePoints: [
       lesson(
@@ -505,7 +502,6 @@ export const meanAbsoluteDeviation: TopicDef = withIntro(
     summary: t("Measure spread as the average distance of the values from the mean.", "用各数据到平均数的平均距离来衡量离散程度。"),
     prerequisites: ["mean-of-a-data-set", "absolute-value"],
     encompasses: [{ topic: "mean-of-a-data-set", weight: 0.5 }],
-    xp: 12,
     standards: ["CCSS.6.SP.B.5.C"],
     knowledgePoints: [
       lesson(
@@ -786,7 +782,6 @@ export const comparingDataSets: TopicDef = withIntro(
     summary: t("Compare two data sets by their centers and by their spreads.", "通过集中趋势和离散程度比较两组数据。"),
     prerequisites: ["mean-absolute-deviation", "range-and-interquartile-range"],
     encompasses: [{ topic: "mean-of-a-data-set", weight: 0.6 }],
-    xp: 12,
     standards: ["CCSS.7.SP.B.3", "CCSS.7.SP.B.4"],
     knowledgePoints: [
       lesson(
@@ -986,7 +981,6 @@ export const outliers: TopicDef = withIntro(
       { topic: "range-and-interquartile-range", weight: 0.5 },
       { topic: "mean-of-a-data-set", weight: 0.3 },
     ],
-    xp: 12,
     standards: ["CCSS.HSS.ID.A.3"],
     knowledgePoints: [
       lesson(
@@ -1188,7 +1182,6 @@ export const dotPlots: TopicDef = withIntro(
     summary: t("Read a data set from a dot plot, and find its median.", "从点图中读出数据，并求中位数。"),
     prerequisites: ["median-and-mode"],
     encompasses: [],
-    xp: 10,
     standards: ["CCSS.6.SP.B.4"],
     knowledgePoints: [
       lesson(
@@ -1373,7 +1366,6 @@ export const boxPlots: TopicDef = withIntro(
     ),
     prerequisites: ["range-and-interquartile-range"],
     encompasses: [],
-    xp: 10,
     standards: ["CCSS.6.SP.B.4", "CCSS.6.SP.B.5.C"],
     knowledgePoints: [
       lesson(

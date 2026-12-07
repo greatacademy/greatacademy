@@ -760,7 +760,6 @@ const adverbsOfManner: TopicDef = {
     { topic: "adjectives-before-nouns", weight: 0.2 },
     { topic: "a2-words-adverbs", weight: 0.2 },
   ],
-  xp: 20,
   strand: "grammar",
   knowledgePoints: [
     point(
@@ -897,7 +896,6 @@ const couldForPastAbility: TopicDef = {
   ),
   prerequisites: ["can-for-ability", "past-simple-irregular"],
   encompasses: [{ topic: "can-for-ability", weight: 0.3 }],
-  xp: 15,
   strand: "grammar",
   knowledgePoints: [
     point(

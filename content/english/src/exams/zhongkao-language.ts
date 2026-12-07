@@ -269,7 +269,6 @@ export const zhongkaoCloze: TopicDef = examTopic({
   strand: "vocabulary",
   prerequisites: ["expanding-with-because-but-so"],
   encompasses: [],
-  xp: 8,
   points: [
     point(
       "zhongkao-cloze-sentence",
@@ -516,7 +515,6 @@ export const zhongkaoWordForms: TopicDef = examTopic({
     { topic: "present-perfect-with-just-already-and-yet", weight: 0.2 },
     { topic: "comparatives-and-superlatives", weight: 0.2 },
   ],
-  xp: 8,
   points: [
     point(
       "zhongkao-verb-forms",

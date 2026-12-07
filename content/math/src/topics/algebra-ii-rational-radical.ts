@@ -166,7 +166,6 @@ export const simplifyingRationalExpressionsUsingPolynomialFactorization: TopicDe
     { topic: "simplifying-rational-expressions-by-factoring", weight: 0.7 },
     { topic: "factoring-trinomials-with-leading-coefficients", weight: 0.4 },
   ],
-  xp: 16,
   standards: ["CCSS.HSA.APR.D.6", "CCSS.HSA.SSE.A.2"],
   intro: t(
     `A fraction such as $\\frac{6}{9}$ is simplified by writing the top and the bottom as products, $\\frac{3 \\cdot 2}{3 \\cdot 3}$, and dividing both by the common factor $3$. A rational expression is simplified the same way, once its numerator and denominator are factored:
@@ -483,7 +482,6 @@ export const splittingRationalExpressionsIntoTerms: TopicDef = {
     { topic: "equivalent-expressions-with-fractions", weight: 0.4 },
     { topic: "product-and-quotient-rules", weight: 0.3 },
   ],
-  xp: 13,
   standards: ["CCSS.HSA.APR.D.6", "CCSS.HSA.SSE.A.2"],
   intro: t(
     `Dividing a sum divides every part of it: $\\frac{10 + 4}{2} = \\frac{10}{2} + \\frac{4}{2} = 5 + 2$. A polynomial over a monomial splits the same way, one fraction per term:
@@ -740,7 +738,6 @@ export const addingAndSubtractingRationalExpressions: TopicDef = {
     { topic: "adding-and-subtracting-fractions", weight: 0.3 },
     { topic: "the-least-common-multiple-of-two-polynomials", weight: 0.4 },
   ],
-  xp: 16,
   standards: ["CCSS.HSA.APR.D.7"],
   intro: t(
     `Fractions are added only once they show the same denominator: $\\frac{1}{6} + \\frac{1}{4} = \\frac{2}{12} + \\frac{3}{12} = \\frac{5}{12}$. Rational expressions work the same way; the common denominator is built from the factors of the denominators:
@@ -1071,7 +1068,6 @@ export const addingRationalExpressionsWithUnlikeDenominators: TopicDef = {
     { topic: "multiplying-binomials", weight: 0.3 },
     { topic: "distributive-law-for-polynomials", weight: 0.2 },
   ],
-  xp: 16,
   standards: ["CCSS.HSA.APR.D.7"],
   intro: t(
     `When two denominators share no factor, the least common denominator is their product, just as $\\frac{1}{2} + \\frac{1}{3} = \\frac{3 + 2}{6}$. Each numerator is multiplied by the other denominator:
@@ -1448,7 +1444,6 @@ export const multiplyingRationalExpressions: TopicDef = {
     { topic: "simplifying-rational-expressions", weight: 0.4 },
     { topic: "multiplying-fractions", weight: 0.3 },
   ],
-  xp: 15,
   standards: ["CCSS.HSA.APR.D.7"],
   intro: t(
     `Rational expressions multiply like numerical fractions, numerator times numerator over denominator times denominator, and a factor on top of one fraction cancels the same factor below the other: $\\frac{2}{3} \\cdot \\frac{9}{4} = \\frac{2 \\cdot 9}{3 \\cdot 4} = \\frac{3}{2}$. With variables:
@@ -1701,7 +1696,6 @@ export const dividingRationalExpressions: TopicDef = {
     { topic: "multiplying-rational-expressions", weight: 0.7 },
     { topic: "dividing-fractions", weight: 0.3 },
   ],
-  xp: 15,
   standards: ["CCSS.HSA.APR.D.7"],
   intro: t(
     `Dividing by a fraction is multiplying by its reciprocal: $\\frac{3}{4} \\div \\frac{1}{2} = \\frac{3}{4} \\cdot 2 = \\frac{3}{2}$, since $\\frac{1}{2}$ fits into $\\frac{3}{4}$ one and a half times. Rational expressions divide the same way:
@@ -2002,7 +1996,6 @@ export const simplifyingComplexFractions: TopicDef = {
     { topic: "dividing-rational-expressions", weight: 0.5 },
     { topic: "adding-rational-expressions-with-unlike-denominators", weight: 0.3 },
   ],
-  xp: 16,
   standards: ["CCSS.HSA.APR.D.7"],
   intro: t(
     `A **complex fraction** has fractions inside its numerator or denominator, such as $\\dfrac{\\;\\frac{1}{2}\\;}{\\frac{3}{4}}$. Its main fraction bar is a division, so $\\dfrac{\\;\\frac{1}{2}\\;}{\\frac{3}{4}} = \\frac{1}{2} \\cdot \\frac{4}{3} = \\frac{2}{3}$. With variables:

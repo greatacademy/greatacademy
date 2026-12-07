@@ -195,7 +195,6 @@ export const gaokaoTopics: readonly TopicDef[] = [
     intro: recitationIntro,
     prerequisites: [lastPoem],
     encompasses: [],
-    xp: 12,
     strand: "recitation",
     practiceOnly: true,
     knowledgePoints: [
@@ -226,7 +225,6 @@ export const gaokaoTopics: readonly TopicDef[] = [
     ),
     prerequisites: [lastDrill],
     encompasses: [],
-    xp: 12,
     strand: "classical",
     practiceOnly: true,
     knowledgePoints: [

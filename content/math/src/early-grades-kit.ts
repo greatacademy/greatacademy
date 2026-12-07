@@ -39,7 +39,6 @@ export function earlyTopic(
     summary: t(summary[0], summary[1]),
     prerequisites: [...prerequisites],
     encompasses: [],
-    xp: 8,
     standards: standards.map((code) => `CCSS.${code}`),
     knowledgePoints: [...knowledgePoints],
   };

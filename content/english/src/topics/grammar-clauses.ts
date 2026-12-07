@@ -1475,7 +1475,6 @@ export const clauseTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["adjectives-that-compare"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       point(
         "adjectives",
@@ -1549,7 +1548,6 @@ export const clauseTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["adjectives-and-adverbs"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       point(
         "finding-phrases",
@@ -1599,7 +1597,6 @@ export const clauseTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["complete-sentences-and-fragments"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       point(
         "choosing-the-conjunction",
@@ -1649,7 +1646,6 @@ export const clauseTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["coordinating-conjunctions"],
     encompasses: [{ topic: "coordinating-conjunctions", weight: 0.3 }],
-    xp: 8,
     knowledgePoints: [
       point(
         "recognizing",
@@ -1699,7 +1695,6 @@ export const clauseTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["coordinating-conjunctions"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       point(
         "finding-subordinators",
@@ -1770,7 +1765,6 @@ export const clauseTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["subordinating-conjunctions", "pronoun-antecedent-agreement"],
     encompasses: [{ topic: "subordinating-conjunctions", weight: 0.2 }],
-    xp: 12,
     knowledgePoints: [
       point(
         "finding-relative-clauses",
@@ -1820,7 +1814,6 @@ export const clauseTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["relative-clauses"],
     encompasses: [],
-    xp: 8,
     knowledgePoints: [
       point(
         "finding-appositives",
@@ -1876,7 +1869,6 @@ export const clauseTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["relative-clauses", "simple-verb-tenses"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       point(
         "finding-participles",
@@ -1926,7 +1918,6 @@ export const clauseTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["participial-phrases"],
     encompasses: [{ topic: "participial-phrases", weight: 0.3 }],
-    xp: 10,
     knowledgePoints: [
       point(
         "spotting-problems",
@@ -1976,7 +1967,6 @@ export const clauseTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["subject-verb-agreement"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       point(
         "telling-voice",
@@ -2041,7 +2031,6 @@ export const clauseTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["coordinating-conjunctions"],
     encompasses: [{ topic: "coordinating-conjunctions", weight: 0.2 }],
-    xp: 10,
     knowledgePoints: [
       point(
         "recognizing-parallel",

@@ -663,7 +663,6 @@ export const taleTopics4: readonly TopicDef[] = [
     ),
     prerequisites: after("multiple-meaning-words", "homophones"),
     encompasses: [{ topic: "multiple-meaning-words", weight: 0.2 }],
-    xp: 14,
     strand: "reading",
     knowledgePoints: [
       point(
@@ -699,7 +698,6 @@ export const taleTopics4: readonly TopicDef[] = [
     ),
     prerequisites: after("comparing-two-stories"),
     encompasses: [],
-    xp: 14,
     strand: "reading",
     knowledgePoints: [
       point(
@@ -735,7 +733,6 @@ export const taleTopics4: readonly TopicDef[] = [
     ),
     prerequisites: ["characters"],
     encompasses: [{ topic: "making-inferences", weight: 0.2 }],
-    xp: 14,
     strand: "reading",
     knowledgePoints: [
       point(
@@ -771,7 +768,6 @@ export const taleTopics4: readonly TopicDef[] = [
     ),
     prerequisites: after("retelling-key-events"),
     encompasses: [{ topic: "sequence-in-texts", weight: 0.2 }],
-    xp: 14,
     strand: "reading",
     knowledgePoints: [
       point(
@@ -807,7 +803,6 @@ export const taleTopics4: readonly TopicDef[] = [
     ),
     prerequisites: after("sensory-words", "what-a-poem-is-about"),
     encompasses: [{ topic: "sensory-words", weight: 0.2 }],
-    xp: 14,
     strand: "reading",
     knowledgePoints: [
       point(
@@ -843,7 +838,6 @@ export const taleTopics4: readonly TopicDef[] = [
     ),
     prerequisites: ["idioms"],
     encompasses: [{ topic: "idioms", weight: 0.2 }],
-    xp: 14,
     strand: "reading",
     knowledgePoints: [
       point(

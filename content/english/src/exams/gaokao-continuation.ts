@@ -580,7 +580,6 @@ export const continuationSkills: TopicDef = examTopic({
   strand: "writing",
   prerequisites: ["b1-words-emotions", "ordering-sentences-in-a-paragraph"],
   encompasses: [],
-  xp: 10,
   points: [
     point(
       "gaokao-following-the-opening",

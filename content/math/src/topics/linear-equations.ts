@@ -87,7 +87,6 @@ export const linearEquationsWithUnknownCoefficients: TopicDef = {
   ),
   prerequisites: ["equations-with-parentheses"],
   encompasses: [{ topic: "two-step-equations", weight: 0.6 }],
-  xp: 15,
   standards: ["CCSS.HSA.REI.B.3"],
   intro: t(
     `You can already solve $3x + 5 = 11$: subtract $5$ from both sides to get $3x = 6$, then divide by $3$ to get $x = 2$. Each step does the same thing to both sides, so the two sides stay equal.
@@ -408,7 +407,6 @@ export const unknownCoefficientsByFactoring: TopicDef = {
     { topic: "equations-with-variables-on-both-sides", weight: 0.4 },
     { topic: "distributive-property", weight: 0.3 },
   ],
-  xp: 15,
   standards: ["CCSS.HSA.REI.B.3"],
   intro: t(
     `So far $x$ appeared in a single term, such as $ax$, and dividing by its coefficient finished the job. Now $x$ appears in two terms whose coefficients are letters, as in $ax + bx = c$. With numbers, $3x + 5x = 16$ is easy: combine the terms into $8x = 16$, so $x = 2$. With letters, we cannot add $a$ and $b$ into one number, because we do not know them.
@@ -666,7 +664,6 @@ export const linearInequalitiesWithParameters: TopicDef = {
     { topic: "solving-multi-step-inequalities", weight: 0.5 },
     { topic: "linear-equations-with-unknown-coefficients", weight: 0.4 },
   ],
-  xp: 15,
   standards: ["CCSS.HSA.REI.B.3"],
   intro: t(
     `Two things you already know meet in this topic. Equations with a letter coefficient are solved by treating the letter as a number. Inequalities are solved like equations, except that multiplying or dividing both sides by a **negative** number reverses the symbol: from $2 < 5$, multiplying by $-1$ gives $-2 > -5$.
@@ -910,7 +907,6 @@ export const manyVariableEquations: TopicDef = {
   ),
   prerequisites: ["linear-equations-with-unknown-coefficients"],
   encompasses: [{ topic: "linear-equations-with-unknown-coefficients", weight: 0.6 }],
-  xp: 15,
   standards: ["CCSS.HSA.CED.A.4"],
   intro: t(
     `In equations such as $ax + 5 = 12$ we solved for $x$ and treated the other letter as a fixed number. Nothing forces the letter we solve for to be called $x$, or the others to be called coefficients. An equation like $4x + 3y = 18$ links two quantities, and **solving it for $y$** means rewriting it so that $y$ stands alone on one side:
@@ -1371,7 +1367,6 @@ export const rearrangingFormulas: TopicDef = {
     { topic: "many-variable-equations", weight: 0.6 },
     { topic: "unknown-coefficients-by-factoring", weight: 0.3 },
   ],
-  xp: 18,
   standards: ["CCSS.HSA.CED.A.4"],
   intro: t(
     `A formula is an equation that relates several quantities, such as $d = rt$: distance is rate times time. As written it answers one question, "how far?". But often we know the distance and the rate and want the time. Instead of substituting numbers and solving every time, we can solve the formula once for $t$, exactly as in the last topic, treating $d$ and $r$ as numbers:
@@ -1819,7 +1814,6 @@ export const interpretingLinearExpressions: TopicDef = {
   ),
   prerequisites: ["evaluating-expressions", "unit-rates"],
   encompasses: [],
-  xp: 12,
   standards: ["CCSS.HSA.SSE.A.1"],
   intro: t(
     `You know how to evaluate an expression by substituting a number, and what a unit rate is: an amount per one unit, such as dollars per month. Put the two together and an expression becomes a description of a situation.
@@ -2024,7 +2018,6 @@ export const modelingWithLinearEquations: TopicDef = {
     { topic: "two-step-equations", weight: 0.6 },
     { topic: "equations-with-variables-on-both-sides", weight: 0.3 },
   ],
-  xp: 18,
   standards: ["CCSS.HSA.CED.A.1"],
   intro: t(
     `In the last topic, expressions described situations: an electrician who charges $\\$50$ per visit plus $\\$35$ per hour bills $50 + 35h$ dollars for $h$ hours. Given the hours, we could work out the bill. Real questions often go the other way: the bill was $\\$260$; how long did the job take?
@@ -2380,7 +2373,6 @@ export const consecutiveIntegerProblems: TopicDef = {
     { topic: "two-step-equations", weight: 0.5 },
     { topic: "combining-like-terms", weight: 0.3 },
   ],
-  xp: 15,
   standards: ["CCSS.HSA.CED.A.1"],
   intro: t(
     `In modeling with linear equations, a total split into two parts was written with **one** variable: the second part was an expression in the first. The same idea solves puzzles about integers that come one after another.
@@ -2657,7 +2649,6 @@ export const speedDistanceTime: TopicDef = {
   ),
   prerequisites: ["modeling-with-linear-equations", "adding-and-subtracting-fractions"],
   encompasses: [{ topic: "unit-rates", weight: 0.3 }],
-  xp: 15,
   standards: ["CCSS.HSA.CED.A.1", "CCSS.HSN.Q.A.1"],
   intro: t(
     `A speed is a unit rate: $60$ km/h means $60$ kilometers for every hour. In modeling with linear equations, a rate times a number of units gave a total; for motion, that total is the distance. So a car at $60$ km/h covers $60t$ km in $t$ hours, and
@@ -2890,7 +2881,6 @@ export const furtherSpeedDistanceTime: TopicDef = {
   ),
   prerequisites: ["speed-distance-time"],
   encompasses: [{ topic: "speed-distance-time", weight: 0.6 }],
-  xp: 18,
   standards: ["CCSS.HSA.CED.A.1"],
   intro: t(
     `With one mover, $d = rt$ links distance, rate and time. Many questions involve **two** movers: two cars driving toward each other, a car chasing a truck, or one boat going downstream and back. Each mover still obeys $d = rt$, so we write a distance for each and look for what links them.
@@ -3146,7 +3136,6 @@ export const workProblems: TopicDef = {
   ),
   prerequisites: ["modeling-with-linear-equations", "adding-and-subtracting-fractions"],
   encompasses: [{ topic: "adding-and-subtracting-fractions", weight: 0.5 }],
-  xp: 18,
   standards: ["CCSS.HSA.CED.A.1"],
   intro: t(
     `Speed is distance per hour, and $d = rt$. Work has a rate too: the part of a job done per hour. If Ana paints a fence in $5$ hours, she paints $\\frac{1}{5}$ of it each hour, and in $t$ hours she paints $\\frac{t}{5}$ of it. The whole job is $1$.
@@ -3434,7 +3423,6 @@ export const mixtureProblems: TopicDef = {
     { topic: "percent-of-a-number", weight: 0.4 },
     { topic: "modeling-with-linear-equations", weight: 0.4 },
   ],
-  xp: 18,
   standards: ["CCSS.HSA.CED.A.1"],
   intro: t(
     `You can take a percent of a number: $50\\%$ of $30$ is $0.50 \\cdot 30 = 15$. A solution's concentration is such a percent. In $30$ liters of $50\\%$ acid solution, $50\\%$ of the liquid is acid, so it holds $15$ liters of pure acid.

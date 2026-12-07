@@ -1664,7 +1664,6 @@ const inversion: TopicDef = {
   ),
   prerequisites: ["present-perfect-or-past-simple"],
   encompasses: [{ topic: "present-simple-questions", weight: 0.2 }],
-  xp: 30,
   strand: "grammar",
   knowledgePoints: [
     point(

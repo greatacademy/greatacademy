@@ -501,7 +501,6 @@ export const cetBankedCloze: TopicDef = examTopic({
   strand: "vocabulary",
   prerequisites: ["suffixes-that-change-word-class", "choosing-transitions"],
   encompasses: [],
-  xp: 10,
   points: [
     point(
       "cet-4-banked-cloze-kinds",

@@ -109,7 +109,6 @@ export const grammarTopicsCollege: readonly TopicDef[] = [
     ),
     prerequisites: ["modal-verbs", "noun-clauses"],
     encompasses: [{ topic: "modal-verbs", weight: 0.2 }],
-    xp: 16,
     strand: "grammar",
     knowledgePoints: [
       point(
@@ -154,7 +153,6 @@ export const grammarTopicsCollege: readonly TopicDef[] = [
     ),
     prerequisites: ["integrating-quotations"],
     encompasses: [{ topic: "integrating-quotations", weight: 0.2 }],
-    xp: 16,
     strand: "grammar",
     knowledgePoints: [
       point(
@@ -197,7 +195,6 @@ export const grammarTopicsCollege: readonly TopicDef[] = [
     ),
     prerequisites: ["integrating-quotations"],
     encompasses: [{ topic: "integrating-quotations", weight: 0.3 }],
-    xp: 16,
     strand: "writing",
     knowledgePoints: [
       point(
@@ -249,7 +246,6 @@ export const grammarTopicsCollege: readonly TopicDef[] = [
     ),
     prerequisites: ["a-basic-citation"],
     encompasses: [{ topic: "a-basic-citation", weight: 0.2 }],
-    xp: 14,
     strand: "writing",
     knowledgePoints: [
       point(
@@ -346,7 +342,6 @@ export const grammarTopicsCollege: readonly TopicDef[] = [
       { topic: "word-order-for-emphasis", weight: 0.2 },
       { topic: "choosing-transitions", weight: 0.1 },
     ],
-    xp: 16,
     strand: "grammar",
     knowledgePoints: [
       point(
@@ -393,7 +388,6 @@ export const grammarTopicsCollege: readonly TopicDef[] = [
       { topic: "cutting-wordiness", weight: 0.3 },
       { topic: "active-and-passive-voice", weight: 0.2 },
     ],
-    xp: 16,
     strand: "grammar",
     knowledgePoints: [
       point(
@@ -439,7 +433,6 @@ export const grammarTopicsCollege: readonly TopicDef[] = [
     ),
     prerequisites: ["capitalizing-names-and-titles"],
     encompasses: [],
-    xp: 16,
     strand: "writing",
     knowledgePoints: [
       point(
@@ -486,7 +479,6 @@ export const grammarTopicsCollege: readonly TopicDef[] = [
       { topic: "connotation-and-precise-words", weight: 0.2 },
       { topic: "verb-moods", weight: 0.1 },
     ],
-    xp: 16,
     strand: "grammar",
     knowledgePoints: [
       point(
@@ -531,7 +523,6 @@ export const grammarTopicsCollege: readonly TopicDef[] = [
     ),
     prerequisites: ["parallel-structure"],
     encompasses: [{ topic: "parallel-structure", weight: 0.3 }],
-    xp: 16,
     strand: "grammar",
     knowledgePoints: [
       point(

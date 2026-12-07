@@ -222,7 +222,6 @@ export const scatterPlots: TopicDef = {
   ),
   prerequisites: ["the-coordinate-plane"],
   encompasses: [{ topic: "the-coordinate-plane", weight: 0.4 }],
-  xp: 10,
   standards: ["CCSS.8.SP.A.1"],
   intro: t(
     `A point $(x, y)$ of the coordinate plane is a pair of numbers: go right $x$, then up $y$. Data often come in exactly such pairs. For each student of a class we may know two things, the hours the student studied and the score the student got, and the interesting question is how the two go together.
@@ -497,7 +496,6 @@ export const trendLines: TopicDef = {
     { topic: "slope-intercept-form", weight: 0.4 },
     { topic: "slope-of-a-line", weight: 0.2 },
   ],
-  xp: 15,
   standards: ["CCSS.8.SP.A.2", "CCSS.8.SP.A.3"],
   intro: t(
     `A scatter plot shows paired data as points, and often the points rise or fall roughly along a line. A line $y = mx + b$, on the other hand, is something we can describe exactly, by its slope and its intercept. Drawing a line through the middle of the points, a **trend line**, joins the two: it replaces a cloud of points by one equation that summarizes them.
@@ -967,7 +965,6 @@ export const predictionsWithTrendLines: TopicDef = {
     { topic: "evaluating-expressions", weight: 0.3 },
     { topic: "two-step-equations", weight: 0.2 },
   ],
-  xp: 15,
   standards: ["CCSS.8.SP.A.3", "CCSS.HSS.ID.B.6"],
   intro: t(
     `A trend line $y = mx + b$ summarizes a scatter plot by an equation. An equation can do something a cloud of points cannot: it gives a value of $y$ for **any** $x$, including values of $x$ that no item in the data has. That is what makes trend lines useful: they turn past data into predictions.
@@ -1182,7 +1179,6 @@ export const interpretingTrendLineCoefficients: TopicDef = {
   ),
   prerequisites: ["trend-lines", "interpreting-linear-expressions"],
   encompasses: [{ topic: "interpreting-linear-expressions", weight: 0.4 }],
-  xp: 12,
   standards: ["CCSS.8.SP.A.3", "CCSS.HSS.ID.C.7"],
   intro: t(
     `In $y = mx + b$ the slope $m$ is the change in $y$ for each step of $1$ in $x$, and $b$ is the value of $y$ at $x = 0$. When the line is a trend line of real data, $x$ and $y$ are real quantities with units, so these two numbers say something about the situation itself, and reading them is often the reason the line was drawn.
@@ -1488,7 +1484,6 @@ export const linearCorrelation: TopicDef = {
   ),
   prerequisites: ["scatter-plots"],
   encompasses: [],
-  xp: 15,
   standards: ["CCSS.8.SP.A.1", "CCSS.HSS.ID.C.8"],
   intro: t(
     `A scatter plot shows one point for each item of paired data. Looking at all the points together, the eye sees more than single items: a **pattern**. Often the points drift upward or downward, roughly along a line, and how clearly they do so tells how closely the two variables are tied together.
@@ -1867,7 +1862,6 @@ export const correlationAndCausation: TopicDef = {
   ),
   prerequisites: ["linear-correlation"],
   encompasses: [],
-  xp: 10,
   standards: ["CCSS.HSS.ID.C.9"],
   intro: t(
     `A correlation coefficient close to $1$ or $-1$ says that two variables move together very reliably. It is tempting to read that as "one makes the other happen", but a correlation only describes the data; it does not say **why** the variables move together.
@@ -2198,7 +2192,6 @@ export const selectingARegressionModel: TopicDef = {
   ),
   prerequisites: ["trend-lines", "geometric-sequences", "linear-vs-exponential-growth-and-decay", "graphs-of-general-quadratic-functions"],
   encompasses: [{ topic: "linear-vs-exponential-growth-and-decay", weight: 0.4 }],
-  xp: 15,
   standards: ["CCSS.HSS.ID.B.6.A", "CCSS.HSF.LE.A.1"],
   intro: t(
     `A trend line models data that change at a steady rate. But not all data do: some grow by the same **factor** in each step, like a geometric sequence, and some rise and then fall along a parabola. Before fitting a model to data, we must choose its type, and a straight line through curved data predicts badly.

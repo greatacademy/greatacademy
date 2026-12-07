@@ -2,11 +2,12 @@
 // choosing a picture or a word, or by typing a letter, a number or a short word. One unit hears the sounds in words; the
 // other meets books, print and words.
 
-import { type CourseDef, t } from "@ga/content";
+import { type CourseDef, t, YOUNG_PACE } from "@ga/content";
 
 /** courseKindergarten is the English course of kindergarten. */
 export const courseKindergarten: CourseDef = {
   id: "english-kindergarten",
+  pace: YOUNG_PACE,
   title: t("English, Kindergarten", "英语：幼儿园"),
   description: t(
     "Kindergarten English for native speakers, with an adult nearby, before reading alone. Every question and option is read aloud. The child hears the sounds in words, from recordings and pictures: rhymes, syllables to clap, a first sound and the rest put together, the first and last sounds of a word, and a new word made by changing its first sound; and meets books and words: letters, words and sentences and the way a line is read, the cover, title, author and illustrator, stories, poems and books of facts, the question words, words for where a thing is, and words sorted into groups; and draws, then tells what they like, facts about a thing, and something that happened, in words typed, dictated or told to an adult. Each unit closes by listening to short stories or texts of facts read aloud and answering questions on them.",

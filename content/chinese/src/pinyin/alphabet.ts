@@ -118,7 +118,6 @@ export const pinyinAlphabet: TopicDef = {
   ),
   prerequisites: ["pinyin-spelling"],
   encompasses: [],
-  xp: 10,
   strand: "pinyin",
   knowledgePoints: [
     point(

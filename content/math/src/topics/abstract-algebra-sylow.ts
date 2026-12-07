@@ -52,7 +52,6 @@ export const pGroups: TopicDef = {
   ),
   prerequisites: ["conjugation-and-conjugacy-classes"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -197,7 +196,6 @@ export const theFirstSylowTheorem: TopicDef = {
   ),
   prerequisites: ["p-groups"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -399,7 +397,6 @@ export const theSecondSylowTheorem: TopicDef = {
   ),
   prerequisites: ["the-first-sylow-theorem", "conjugacy-of-group-subsets-and-subgroups"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -569,7 +566,6 @@ export const theThirdSylowTheorem: TopicDef = {
   ),
   prerequisites: ["the-second-sylow-theorem"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {

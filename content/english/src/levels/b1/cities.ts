@@ -1072,7 +1072,6 @@ const soAndSuch: TopicDef = {
   ),
   prerequisites: ["too-and-enough"],
   encompasses: [{ topic: "too-and-enough", weight: 0.2 }],
-  xp: 25,
   strand: "grammar",
   knowledgePoints: [
     point(
@@ -1356,7 +1355,6 @@ const mayMightCould: TopicDef = {
     { topic: "should-and-must", weight: 0.2 },
     { topic: "b1-words-little-words-4", weight: 0.1 },
   ],
-  xp: 25,
   strand: "grammar",
   knowledgePoints: [
     point(

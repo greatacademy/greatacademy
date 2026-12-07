@@ -95,7 +95,6 @@ export const vectorsInNDimensionalEuclideanSpace: TopicDef = {
   ),
   prerequisites: ["addition-and-scalar-multiplication-of-cartesian-vectors-in-3d"],
   encompasses: [],
-  xp: 14,
   standards: [],
   knowledgePoints: [
     {
@@ -247,7 +246,6 @@ export const linearCombinationsOfVectorsInNDimensionalEuclideanSpace: TopicDef =
   ),
   prerequisites: ["vectors-in-n-dimensional-euclidean-space"],
   encompasses: [],
-  xp: 14,
   standards: [],
   knowledgePoints: [
     {
@@ -460,7 +458,6 @@ export const linearSpanOfVectorsInNDimensionalEuclideanSpace: TopicDef = {
   ),
   prerequisites: ["linear-combinations-of-vectors-in-n-dimensional-euclidean-space"],
   encompasses: [],
-  xp: 14,
   standards: [],
   knowledgePoints: [
     {
@@ -760,7 +757,6 @@ export const linearDependenceAndIndependence: TopicDef = {
   ),
   prerequisites: ["linear-span-of-vectors-in-n-dimensional-euclidean-space"],
   encompasses: [],
-  xp: 14,
   standards: [],
   knowledgePoints: [
     {
@@ -993,7 +989,6 @@ export const subspacesOfNDimensionalSpace: TopicDef = {
   ),
   prerequisites: ["linear-span-of-vectors-in-n-dimensional-euclidean-space"],
   encompasses: [],
-  xp: 14,
   standards: [],
   knowledgePoints: [
     {
@@ -1150,7 +1145,6 @@ export const subspacesOfNDimensionalSpaceGeometricInterpretation: TopicDef = {
   ),
   prerequisites: ["subspaces-of-n-dimensional-space"],
   encompasses: [],
-  xp: 14,
   standards: [],
   knowledgePoints: [
     {
@@ -1382,7 +1376,6 @@ export const theColumnSpaceOfAMatrix: TopicDef = {
   ),
   prerequisites: ["subspaces-of-n-dimensional-space"],
   encompasses: [],
-  xp: 14,
   standards: [],
   knowledgePoints: [
     {
@@ -1576,7 +1569,6 @@ export const theNullSpaceOfAMatrix: TopicDef = {
   ),
   prerequisites: ["subspaces-of-n-dimensional-space"],
   encompasses: [],
-  xp: 14,
   standards: [],
   knowledgePoints: [
     {
@@ -1751,7 +1743,6 @@ export const findingABasisOfASpan: TopicDef = {
   ),
   prerequisites: ["linear-dependence-and-independence"],
   encompasses: [],
-  xp: 14,
   standards: [],
   knowledgePoints: [
     {
@@ -1931,7 +1922,6 @@ export const findingABasisOfTheColumnSpaceOfAMatrix: TopicDef = {
   ),
   prerequisites: ["finding-a-basis-of-a-span", "the-column-space-of-a-matrix"],
   encompasses: [],
-  xp: 14,
   standards: [],
   knowledgePoints: [
     {
@@ -2101,7 +2091,6 @@ export const findingABasisOfTheNullSpaceOfAMatrix: TopicDef = {
   ),
   prerequisites: ["the-null-space-of-a-matrix"],
   encompasses: [],
-  xp: 14,
   standards: [],
   knowledgePoints: [
     {
@@ -2273,7 +2262,6 @@ export const expressingTheCoordinatesOfAVectorInAGivenBasis: TopicDef = {
   ),
   prerequisites: ["finding-a-basis-of-a-span"],
   encompasses: [],
-  xp: 14,
   standards: [],
   knowledgePoints: [
     {
@@ -2442,7 +2430,6 @@ export const writingVectorsInDifferentBases: TopicDef = {
   ),
   prerequisites: ["expressing-the-coordinates-of-a-vector-in-a-given-basis"],
   encompasses: [],
-  xp: 14,
   standards: [],
   knowledgePoints: [
     {
@@ -2612,7 +2599,6 @@ export const theChangeOfCoordinatesMatrix: TopicDef = {
   ),
   prerequisites: ["writing-vectors-in-different-bases"],
   encompasses: [],
-  xp: 14,
   standards: [],
   knowledgePoints: [
     {
@@ -2783,7 +2769,6 @@ export const changingABasisUsingTheChangeOfCoordinatesMatrix: TopicDef = {
   ),
   prerequisites: ["the-change-of-coordinates-matrix"],
   encompasses: [],
-  xp: 14,
   standards: [],
   knowledgePoints: [
     {
@@ -2954,7 +2939,6 @@ export const theDimensionOfASpan: TopicDef = {
   ),
   prerequisites: ["finding-a-basis-of-a-span"],
   encompasses: [],
-  xp: 14,
   standards: [],
   knowledgePoints: [
     {
@@ -3184,7 +3168,6 @@ export const theRankOfAMatrix: TopicDef = {
   ),
   prerequisites: ["finding-a-basis-of-the-column-space-of-a-matrix"],
   encompasses: [],
-  xp: 14,
   standards: [],
   knowledgePoints: [
     {
@@ -3336,7 +3319,6 @@ export const theDimensionOfTheNullSpaceOfAMatrix: TopicDef = {
   ),
   prerequisites: ["finding-a-basis-of-the-null-space-of-a-matrix"],
   encompasses: [],
-  xp: 14,
   standards: [],
   knowledgePoints: [
     {
@@ -3487,7 +3469,6 @@ export const theInvertibleMatrixTheoremInTermsOfDimensionRankAndNullity: TopicDe
   ),
   prerequisites: ["the-rank-of-a-matrix", "the-dimension-of-the-null-space-of-a-matrix"],
   encompasses: [],
-  xp: 14,
   standards: [],
   knowledgePoints: [
     {
@@ -3614,7 +3595,6 @@ export const theRankNullityTheorem: TopicDef = {
   ),
   prerequisites: ["the-rank-of-a-matrix", "the-dimension-of-the-null-space-of-a-matrix"],
   encompasses: [],
-  xp: 14,
   standards: [],
   knowledgePoints: [
     {
@@ -3750,7 +3730,6 @@ export const introductionToAbstractVectorSpaces: TopicDef = {
   ),
   prerequisites: ["the-rank-nullity-theorem"],
   encompasses: [],
-  xp: 14,
   standards: [],
   knowledgePoints: [
     {
@@ -3999,7 +3978,6 @@ export const definingAbstractVectorSpaces: TopicDef = {
   ),
   prerequisites: ["introduction-to-abstract-vector-spaces"],
   encompasses: [],
-  xp: 14,
   standards: [],
   knowledgePoints: [
     {
@@ -4240,7 +4218,6 @@ export const linearIndependenceInAbstractVectorSpaces: TopicDef = {
   ),
   prerequisites: ["defining-abstract-vector-spaces"],
   encompasses: [],
-  xp: 14,
   standards: [],
   knowledgePoints: [
     {
@@ -4521,7 +4498,6 @@ export const subspacesOfAbstractVectorSpaces: TopicDef = {
   ),
   prerequisites: ["defining-abstract-vector-spaces"],
   encompasses: [],
-  xp: 14,
   standards: [],
   knowledgePoints: [
     {
@@ -4680,7 +4656,6 @@ export const basesInAbstractVectorSpaces: TopicDef = {
   ),
   prerequisites: ["linear-independence-in-abstract-vector-spaces"],
   encompasses: [],
-  xp: 14,
   standards: [],
   knowledgePoints: [
     {
@@ -4886,7 +4861,6 @@ export const theCoordinatesOfAVectorRelativeToABasisInAbstractVectorSpaces: Topi
   ),
   prerequisites: ["bases-in-abstract-vector-spaces"],
   encompasses: [],
-  xp: 14,
   standards: [],
   knowledgePoints: [
     {
@@ -5025,7 +4999,6 @@ export const dimensionInAbstractVectorSpaces: TopicDef = {
   ),
   prerequisites: ["the-coordinates-of-a-vector-relative-to-a-basis-in-abstract-vector-spaces"],
   encompasses: [],
-  xp: 14,
   standards: [],
   knowledgePoints: [
     {

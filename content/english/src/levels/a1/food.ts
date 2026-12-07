@@ -656,7 +656,6 @@ const countableAndUncountable: TopicDef = {
     { topic: "plural-nouns-with-s", weight: 0.4 },
     { topic: "a1-words-food", weight: 0.2 },
   ],
-  xp: 20,
   strand: "grammar",
   knowledgePoints: [
     point(
@@ -816,7 +815,6 @@ const someAndAny: TopicDef = {
     { topic: "countable-and-uncountable-nouns", weight: 0.3 },
     { topic: "a1-words-meals", weight: 0.3 },
   ],
-  xp: 20,
   strand: "grammar",
   knowledgePoints: [
     point(
@@ -1001,7 +999,6 @@ const joiningWithAndButOr: TopicDef = {
   ),
   prerequisites: ["writing-words-in-order"],
   encompasses: [{ topic: "writing-words-in-order", weight: 0.3 }],
-  xp: 20,
   strand: "writing",
   knowledgePoints: [
     point(

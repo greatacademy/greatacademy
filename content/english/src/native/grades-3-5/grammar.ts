@@ -190,7 +190,6 @@ export const grammarTopics35: readonly TopicDef[] = [
     ),
     prerequisites: ["nouns-and-pronouns"],
     encompasses: [{ topic: "nouns-and-pronouns", weight: 0.1 }],
-    xp: 10,
     strand: "grammar",
     knowledgePoints: [
       point(
@@ -246,7 +245,6 @@ export const grammarTopics35: readonly TopicDef[] = [
     ),
     prerequisites: ["adjectives-and-adverbs"],
     encompasses: [{ topic: "adjectives-and-adverbs", weight: 0.2 }],
-    xp: 10,
     strand: "grammar",
     knowledgePoints: [
       point(
@@ -303,7 +301,6 @@ export const grammarTopics35: readonly TopicDef[] = [
       { topic: "simple-verb-tenses", weight: 0.2 },
       { topic: "subject-verb-agreement", weight: 0.2 },
     ],
-    xp: 12,
     strand: "grammar",
     knowledgePoints: [
       point(
@@ -371,7 +368,6 @@ export const grammarTopics35: readonly TopicDef[] = [
     ),
     prerequisites: ["simple-verb-tenses"],
     encompasses: [],
-    xp: 10,
     strand: "grammar",
     knowledgePoints: [
       point(
@@ -433,7 +429,6 @@ export const grammarTopics35: readonly TopicDef[] = [
       { topic: "simple-verb-tenses", weight: 0.2 },
       { topic: "progressive-verb-tenses", weight: 0.1 },
     ],
-    xp: 12,
     strand: "grammar",
     knowledgePoints: [
       point(
@@ -504,7 +499,6 @@ export const grammarTopics35: readonly TopicDef[] = [
       { topic: "coordinating-conjunctions", weight: 0.2 },
       { topic: "subject-verb-agreement", weight: 0.3 },
     ],
-    xp: 10,
     strand: "grammar",
     knowledgePoints: [
       point(
@@ -569,7 +563,6 @@ export const grammarTopics35: readonly TopicDef[] = [
     ),
     prerequisites: ["capitals-and-end-punctuation"],
     encompasses: [{ topic: "capitals-and-end-punctuation", weight: 0.3 }],
-    xp: 10,
     strand: "writing",
     knowledgePoints: [
       point(

@@ -19,7 +19,6 @@ export const mathematicsForMachineLearningMatrixCalculusTopics: TopicDef[] = [
     ),
     prerequisites: ["the-multivariable-chain-rule-in-vector-form"],
     encompasses: [],
-    xp: 12,
     intro: t(
       "A loss depends on two weights and a bias: $L = w_1^2 + 2w_1 b + 3w_2^2$. Training updates the weights with the bias held fixed, using $\\nabla_{\\mathbf{w}} L = (2w_1 + 2b,\\ 6w_2)$, which at $\\mathbf{w} = (1, 2)$ and $b = 3$ is $(8, 12)$.\n\nCheck: the term $2w_1 b$ adds $2b = 6$ to the first entry, so $2 + 6 = 8$, and $6 \\times 2 = 12$.\n\nIn this lesson we take gradients with respect to some of the variables while holding the others fixed, including the gradient of a squared loss with respect to the bias.",
       "某个损失依赖两个权重和一个偏置：$L = w_1^2 + 2w_1 b + 3w_2^2$。训练时固定偏置来更新权重，用的是 $\\nabla_{\\mathbf{w}} L = (2w_1 + 2b,\\ 6w_2)$，在 $\\mathbf{w} = (1, 2)$、$b = 3$ 处它等于 $(8, 12)$。\n\n检验：项 $2w_1 b$ 给第一个分量加上 $2b = 6$，所以 $2 + 6 = 8$，而 $6 \\times 2 = 12$。\n\n本课我们固定一部分变量，对另一部分变量求梯度，包括平方损失关于偏置的梯度。",
@@ -179,7 +178,6 @@ export const mathematicsForMachineLearningMatrixCalculusTopics: TopicDef[] = [
     ),
     prerequisites: ["the-derivative-of-a-multivariable-function"],
     encompasses: [],
-    xp: 12,
     intro: t(
       "The tip of a robot arm sits at $\\mathbf{f}(x, y) = (x^2,\\ xy)$ for joint settings $(x, y)$. At $(1, 2)$ the Jacobian is $\\begin{pmatrix} 2 & 0 \\\\ 2 & 1 \\end{pmatrix}$, so nudging both settings by $0.1$ moves the tip by about $J\\mathbf{v} = (0.2,\\ 0.3)$.\n\nCheck: the exact new position $\\mathbf{f}(1.1, 2.1) = (1.21,\\ 2.31)$ differs from $(1, 2)$ by $(0.21,\\ 0.31)$, close to the estimate.\n\nIn this lesson we apply the total derivative to direction vectors, use it to approximate nearby values, and count the partial derivatives it holds.",
       "机械臂末端的位置是 $\\mathbf{f}(x, y) = (x^2,\\ xy)$，其中 $(x, y)$ 是关节的设定。在 $(1, 2)$ 处雅可比矩阵为 $\\begin{pmatrix} 2 & 0 \\\\ 2 & 1 \\end{pmatrix}$，所以两个设定各增加 $0.1$ 时，末端大约移动 $J\\mathbf{v} = (0.2,\\ 0.3)$。\n\n检验：精确的新位置 $\\mathbf{f}(1.1, 2.1) = (1.21,\\ 2.31)$ 与 $(1, 2)$ 相差 $(0.21,\\ 0.31)$，与估计值接近。\n\n本课我们把全导数作用于方向向量，用它近似邻近的函数值，并数一数它包含多少个偏导数。",
@@ -359,7 +357,6 @@ export const mathematicsForMachineLearningMatrixCalculusTopics: TopicDef[] = [
     ),
     prerequisites: ["total-and-tensor-derivatives"],
     encompasses: [],
-    xp: 12,
     intro: t(
       "A model maps inputs $(x, y)$ to features $(u, v) = (x + y,\\ xy)$ and then scores them with $g = u^2 + 3v$. At $(1, 2)$ the features are $(3, 2)$, $J_g = [6,\\ 3]$ there, and the $x$-column of $J_{\\mathbf{f}}$ is $(1, 2)$, so $\\frac{\\partial g}{\\partial x} = 6 + 6 = 12$.\n\nCheck: substituting first, $g = (x + y)^2 + 3xy$, whose $x$-derivative $2(x + y) + 3y$ is $6 + 6 = 12$ at $(1, 2)$.\n\nIn this lesson we multiply Jacobians to differentiate composite maps, apply the chain rule to explicit formulas, and find the shape of a composite Jacobian.",
       "某个模型把输入 $(x, y)$ 映射为特征 $(u, v) = (x + y,\\ xy)$，再用 $g = u^2 + 3v$ 打分。在 $(1, 2)$ 处特征为 $(3, 2)$，那里 $J_g = [6,\\ 3]$，而 $J_{\\mathbf{f}}$ 对应 $x$ 的列为 $(1, 2)$，所以 $\\frac{\\partial g}{\\partial x} = 6 + 6 = 12$。\n\n检验：先代入得 $g = (x + y)^2 + 3xy$，它对 $x$ 的导数 $2(x + y) + 3y$ 在 $(1, 2)$ 处等于 $6 + 6 = 12$。\n\n本课我们用雅可比矩阵相乘求复合映射的导数，对具体公式应用链式法则，并求复合雅可比矩阵的形状。",
@@ -523,7 +520,6 @@ export const mathematicsForMachineLearningMatrixCalculusTopics: TopicDef[] = [
     ),
     prerequisites: ["the-chain-rule-for-total-derivatives"],
     encompasses: [],
-    xp: 12,
     intro: t(
       "Training losses and penalties are often quadratic forms in the weights. For $f(\\mathbf{x}) = \\mathbf{x}^T A \\mathbf{x}$ with the symmetric $A = \\begin{pmatrix} 2 & 1 \\\\ 1 & 3 \\end{pmatrix}$, the gradient is $2A\\mathbf{x}$, which at $\\mathbf{x} = (1, 1)$ is $(6, 8)$.\n\nCheck: expanding, $f = 2x_1^2 + 2x_1x_2 + 3x_2^2$, whose partial derivatives at $(1, 1)$ are $4 + 2 = 6$ and $2 + 6 = 8$.\n\nIn this lesson we find the gradients of linear terms and quadratic forms, with symmetric and non-symmetric matrices, and of a regularized objective.",
       "训练中的损失与惩罚项常常是权重的二次型。对 $f(\\mathbf{x}) = \\mathbf{x}^T A \\mathbf{x}$，其中 $A = \\begin{pmatrix} 2 & 1 \\\\ 1 & 3 \\end{pmatrix}$ 对称，梯度为 $2A\\mathbf{x}$，在 $\\mathbf{x} = (1, 1)$ 处等于 $(6, 8)$。\n\n检验：展开得 $f = 2x_1^2 + 2x_1x_2 + 3x_2^2$，它在 $(1, 1)$ 处的偏导数为 $4 + 2 = 6$ 与 $2 + 6 = 8$。\n\n本课我们求一次项与二次型（矩阵对称或不对称）的梯度，以及带正则项的目标函数的梯度。",
@@ -691,7 +687,6 @@ export const mathematicsForMachineLearningMatrixCalculusTopics: TopicDef[] = [
     ),
     prerequisites: ["vector-gradients"],
     encompasses: [],
-    xp: 12,
     intro: t(
       "Fitting $A\\mathbf{x} \\approx \\mathbf{b}$ by least squares means walking downhill on $f(\\mathbf{x}) = \\|A\\mathbf{x} - \\mathbf{b}\\|^2$. With $A = I$, $\\mathbf{b} = (3, 1)$ and $\\mathbf{x} = (1, 1)$, the residual is $(-2, 0)$ and the gradient $2A^T(A\\mathbf{x} - \\mathbf{b})$ is $(-4, 0)$, so a step against it moves $x_1$ up toward $3$.\n\nCheck: $f = (x_1 - 3)^2 + (x_2 - 1)^2$ has $\\frac{\\partial f}{\\partial x_1} = 2(1 - 3) = -4$ at $\\mathbf{x} = (1, 1)$.\n\nIn this lesson we evaluate gradients of least-squares objectives and squared distances, and solve the normal equations for a best-fit line.",
       "用最小二乘法拟合 $A\\mathbf{x} \\approx \\mathbf{b}$，就是沿 $f(\\mathbf{x}) = \\|A\\mathbf{x} - \\mathbf{b}\\|^2$ 往下走。取 $A = I$，$\\mathbf{b} = (3, 1)$，$\\mathbf{x} = (1, 1)$，残差为 $(-2, 0)$，梯度 $2A^T(A\\mathbf{x} - \\mathbf{b})$ 为 $(-4, 0)$，所以逆着梯度走一步会让 $x_1$ 朝 $3$ 增大。\n\n检验：$f = (x_1 - 3)^2 + (x_2 - 1)^2$ 在 $\\mathbf{x} = (1, 1)$ 处有 $\\frac{\\partial f}{\\partial x_1} = 2(1 - 3) = -4$。\n\n本课我们计算最小二乘目标函数与平方距离的梯度，并解正规方程求最佳拟合直线。",
@@ -876,7 +871,6 @@ export const mathematicsForMachineLearningMatrixCalculusTopics: TopicDef[] = [
     ),
     prerequisites: ["further-vector-gradients"],
     encompasses: [],
-    xp: 12,
     intro: t(
       "In a linear layer the score is $\\mathbf{a}^T W \\mathbf{b}$, and training needs its gradient with respect to the whole weight matrix $W$. That gradient is the outer product $\\mathbf{a}\\mathbf{b}^T$: with $\\mathbf{a} = (2, -1)$ and $\\mathbf{b} = (3, 4)$ it is $\\begin{pmatrix} 6 & 8 \\\\ -3 & -4 \\end{pmatrix}$.\n\nCheck: $W_{12}$ appears in the score only in the term $a_1 W_{12} b_2$, so its partial derivative is $a_1 b_2 = 2 \\times 4 = 8$.\n\nIn this lesson we compute matrix gradients of bilinear forms, of traces and of the Frobenius norm.",
       "线性层的得分是 $\\mathbf{a}^T W \\mathbf{b}$，训练时需要它关于整个权重矩阵 $W$ 的梯度。这个梯度是外积 $\\mathbf{a}\\mathbf{b}^T$：取 $\\mathbf{a} = (2, -1)$，$\\mathbf{b} = (3, 4)$，它等于 $\\begin{pmatrix} 6 & 8 \\\\ -3 & -4 \\end{pmatrix}$。\n\n检验：$W_{12}$ 只出现在得分的 $a_1 W_{12} b_2$ 一项中，所以它的偏导数是 $a_1 b_2 = 2 \\times 4 = 8$。\n\n本课我们计算双线性形式、迹与弗罗贝尼乌斯范数的矩阵梯度。",

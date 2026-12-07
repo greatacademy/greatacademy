@@ -2178,7 +2178,6 @@ const reportingVerbs: TopicDef = {
     { topic: "reported-speech", weight: 0.3 },
     { topic: "gerunds-and-infinitives", weight: 0.3 },
   ],
-  xp: 30,
   strand: "grammar",
   knowledgePoints: [
     point(

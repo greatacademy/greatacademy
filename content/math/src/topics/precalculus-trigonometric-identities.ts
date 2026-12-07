@@ -637,7 +637,6 @@ export const graphingTheInverseSineFunction: TopicDef = {
   ),
   prerequisites: ["graphing-sine-and-cosine", "calculating-the-inverse-of-a-function"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSF.TF.B.6"],
   intro: t(
     `Sine is not one-to-one: $\\sin\\frac{\\pi}{6}$ and $\\sin\\frac{5\\pi}{6}$ are both $\\frac{1}{2}$. To undo it, keep only the stretch from $-\\frac{\\pi}{2}$ to $\\frac{\\pi}{2}$, where sine rises from $-1$ to $1$ and takes each value once. The inverse of that piece is $y = \\arcsin x$: it takes a number from $-1$ to $1$ and returns the angle in $\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$ with that sine. So $\\arcsin\\frac{1}{2} = \\frac{\\pi}{6}$, and the point $\\left(\\frac{1}{2}, \\frac{\\pi}{6}\\right)$ is on its graph.
@@ -927,7 +926,6 @@ export const graphingTheInverseCosineFunction: TopicDef = {
   ),
   prerequisites: ["graphing-the-inverse-sine-function"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSF.TF.B.6"],
   intro: t(
     `Cosine is kept on $[0, \\pi]$, where it falls from $1$ to $-1$ and takes each value once. Its inverse $y = \\arccos x$ takes a number from $-1$ to $1$ and returns the angle in $[0, \\pi]$ with that cosine. So $\\arccos 0 = \\frac{\\pi}{2}$ and $\\arccos(-1) = \\pi$.
@@ -1195,7 +1193,6 @@ export const graphingTheInverseTangentFunction: TopicDef = {
   ),
   prerequisites: ["graphing-the-inverse-sine-function", "graphing-tangent-and-cotangent"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSF.TF.B.6"],
   intro: t(
     `Tangent is kept on $\\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$, the branch between two vertical asymptotes, where it rises through every real number once. Its inverse $y = \\arctan x$ accepts any real number and returns the angle in that open interval with that tangent. So $\\arctan 1 = \\frac{\\pi}{4}$, and $\\arctan 1000$ is just below $\\frac{\\pi}{2}$.
@@ -1578,7 +1575,6 @@ export const evaluatingExpressionsContainingInverseTrigonometricFunctions: Topic
   ),
   prerequisites: ["graphing-the-inverse-sine-function"],
   encompasses: [],
-  xp: 15,
   standards: ["CCSS.HSF.TF.B.6"],
   intro: t(
     `At a special value, an inverse trigonometric function names a special angle, the one in its principal range. To evaluate $\\arctan\\left(-\\frac{\\sqrt{3}}{3}\\right) + \\arccos 0$, find each angle in turn. The angle in $\\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$ with tangent $-\\frac{\\sqrt{3}}{3}$ is $-\\frac{\\pi}{6}$, and the angle in $[0, \\pi]$ with cosine $0$ is $\\frac{\\pi}{2}$. So
@@ -1740,7 +1736,6 @@ export const furtherEvaluatingExpressionsContainingInverseTrigonometricFunctions
   ),
   prerequisites: ["evaluating-expressions-containing-inverse-trigonometric-functions"],
   encompasses: [{ topic: "evaluating-expressions-containing-inverse-trigonometric-functions", weight: 0.5 }],
-  xp: 16,
   standards: ["CCSS.HSF.TF.B.6"],
   intro: t(
     `A trigonometric function of an inverse one need not be a special value, but a right triangle finds it. In $\\tan\\left(\\arcsin\\frac{5}{13}\\right)$, the angle $\\theta = \\arcsin\\frac{5}{13}$ is acute with opposite side $5$ and hypotenuse $13$, so the adjacent side is $\\sqrt{13^{2} - 5^{2}} = 12$ and $\\tan\\theta = \\frac{5}{12}$.
@@ -1958,7 +1953,6 @@ export const simplifyingExpressionsUsingBasicTrigonometricIdentities: TopicDef =
   ),
   prerequisites: ["further-extensions-of-the-special-trigonometric-ratios"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSF.TF.C.8"],
   intro: t(
     `Every trigonometric function can be written with sine and cosine alone:
@@ -2302,7 +2296,6 @@ export const simplifyingExpressionsUsingThePythagoreanIdentity: TopicDef = {
   ),
   prerequisites: ["simplifying-expressions-using-basic-trigonometric-identities", "extending-the-pythagorean-identity-to-all-quadrants"],
   encompasses: [],
-  xp: 15,
   standards: ["CCSS.HSF.TF.C.8"],
   intro: t(
     `The point at angle $\\theta$ on the unit circle is $(\\cos\\theta, \\sin\\theta)$, at distance $1$ from the origin. By the Pythagorean theorem, then,
@@ -2621,7 +2614,6 @@ export const alternateFormsOfThePythagoreanIdentity: TopicDef = {
   ),
   prerequisites: ["simplifying-expressions-using-the-pythagorean-identity"],
   encompasses: [{ topic: "simplifying-expressions-using-the-pythagorean-identity", weight: 0.4 }],
-  xp: 15,
   standards: ["CCSS.HSF.TF.C.8"],
   intro: t(
     `Higher powers of sine and cosine are squares of squares, so the Pythagorean identity still applies once they are factored. The sum below is a perfect square:
@@ -2885,7 +2877,6 @@ export const simplifyingExpressionsUsingTheSecantTangentIdentity: TopicDef = {
   ),
   prerequisites: ["simplifying-expressions-using-the-pythagorean-identity"],
   encompasses: [],
-  xp: 15,
   standards: ["CCSS.HSF.TF.C.8"],
   intro: t(
     `Dividing $\\sin^{2}\\theta + \\cos^{2}\\theta = 1$ by $\\cos^{2}\\theta$ gives a second identity:
@@ -3126,7 +3117,6 @@ export const alternateFormsOfTheSecantTangentIdentity: TopicDef = {
   ),
   prerequisites: ["simplifying-expressions-using-the-secant-tangent-identity"],
   encompasses: [{ topic: "simplifying-expressions-using-the-secant-tangent-identity", weight: 0.4 }],
-  xp: 15,
   standards: ["CCSS.HSF.TF.C.8"],
   intro: t(
     `The identity $\\sec^{2}\\theta - \\tan^{2}\\theta = 1$ is a difference of squares, so it factors:
@@ -3388,7 +3378,6 @@ export const simplifyingTrigonometricExpressionsUsingTheCotangentCosecantIdentit
   ),
   prerequisites: ["simplifying-expressions-using-the-secant-tangent-identity"],
   encompasses: [],
-  xp: 15,
   standards: ["CCSS.HSF.TF.C.8"],
   intro: t(
     `Dividing $\\sin^{2}\\theta + \\cos^{2}\\theta = 1$ by $\\sin^{2}\\theta$, instead of by $\\cos^{2}\\theta$, gives the third Pythagorean identity:
@@ -3728,7 +3717,6 @@ export const simplifyingTrigonometricExpressionsUsingCofunctionIdentities: Topic
   ),
   prerequisites: ["simplifying-expressions-using-basic-trigonometric-identities"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSF.TF.C.8"],
   intro: t(
     `In a right triangle the two acute angles add up to $90^{\\circ}$, and the side opposite one of them is adjacent to the other. So the sine of one angle is the cosine of the other:
@@ -4068,7 +4056,6 @@ export const theSumAndDifferenceFormulasForSine: TopicDef = {
   ),
   prerequisites: ["simplifying-expressions-using-the-pythagorean-identity"],
   encompasses: [{ topic: "simplifying-expressions-using-the-pythagorean-identity", weight: 0.3 }],
-  xp: 15,
   standards: ["CCSS.HSF.TF.C.9"],
   intro: t(
     `The sine of a sum is not the sum of the sines: $\\sin 90^{\\circ} = 1$, but $\\sin 30^{\\circ} + \\sin 60^{\\circ} = \\frac{1}{2} + \\frac{\\sqrt{3}}{2} \\approx 1.366$. The correct rule mixes sines and cosines:
@@ -4266,7 +4253,6 @@ export const theSumAndDifferenceFormulasForCosine: TopicDef = {
   ),
   prerequisites: ["the-sum-and-difference-formulas-for-sine"],
   encompasses: [],
-  xp: 15,
   standards: ["CCSS.HSF.TF.C.9"],
   intro: t(
     `The cosine of a sum is not the sum of the cosines: $\\cos 90^{\\circ} = 0$, but $\\cos 60^{\\circ} + \\cos 30^{\\circ} = \\frac{1}{2} + \\frac{\\sqrt{3}}{2} \\approx 1.366$. The correct rule multiplies cosine with cosine and sine with sine, and flips the sign:
@@ -4466,7 +4452,6 @@ export const theSumAndDifferenceFormulasForTangent: TopicDef = {
   ),
   prerequisites: ["the-sum-and-difference-formulas-for-cosine"],
   encompasses: [],
-  xp: 15,
   standards: ["CCSS.HSF.TF.C.9"],
   intro: t(
     `Dividing the sine of a sum by the cosine of the sum, and then dividing every term by $\\cos\\alpha\\cos\\beta$, gives a formula in tangents alone:
@@ -4653,7 +4638,6 @@ export const calculatingTrigonometricRatiosUsingTheSumFormulaForSine: TopicDef =
   ),
   prerequisites: ["the-sum-and-difference-formulas-for-sine", "evaluating-trigonometric-expressions"],
   encompasses: [{ topic: "the-sum-and-difference-formulas-for-sine", weight: 0.4 }],
-  xp: 15,
   standards: ["CCSS.HSF.TF.C.9"],
   intro: t(
     `The table of special angles stops at $30^{\\circ}$, $45^{\\circ}$ and $60^{\\circ}$, but $75^{\\circ} = 45^{\\circ} + 30^{\\circ}$, so the sum formula reaches it:
@@ -4799,7 +4783,6 @@ export const calculatingTrigonometricRatiosUsingTheSumFormulaForCosine: TopicDef
   ),
   prerequisites: ["the-sum-and-difference-formulas-for-cosine", "calculating-trigonometric-ratios-using-the-sum-formula-for-sine"],
   encompasses: [{ topic: "the-sum-and-difference-formulas-for-cosine", weight: 0.4 }],
-  xp: 15,
   standards: ["CCSS.HSF.TF.C.9"],
   intro: t(
     `The cosine formulas reach the same angles: $15^{\\circ} = 45^{\\circ} - 30^{\\circ}$, and the cosine difference formula has a plus in the middle:
@@ -4947,7 +4930,6 @@ export const calculatingTrigonometricRatiosUsingTheSumFormulaForTangent: TopicDe
   ),
   prerequisites: ["the-sum-and-difference-formulas-for-tangent", "calculating-trigonometric-ratios-using-the-sum-formula-for-sine"],
   encompasses: [{ topic: "the-sum-and-difference-formulas-for-tangent", weight: 0.4 }],
-  xp: 15,
   standards: ["CCSS.HSF.TF.C.9"],
   intro: t(
     `The tangent sum formula needs only the tangents $\\tan 45^{\\circ} = 1$ and $\\tan 30^{\\circ} = \\frac{\\sqrt{3}}{3}$, and multiplying top and bottom by the conjugate clears the radical below:
@@ -5081,7 +5063,6 @@ export const writingSumsOfTrigonometricFunctionsInAmplitudePhaseForm: TopicDef =
   ),
   prerequisites: ["the-sum-and-difference-formulas-for-sine"],
   encompasses: [],
-  xp: 16,
   standards: ["CCSS.HSF.TF.C.9"],
   intro: t(
     `Expanding $R\\sin(x + \\phi) = R\\cos\\phi\\sin x + R\\sin\\phi\\cos x$ shows that a sum $A\\sin x + B\\cos x$ is a single sine wave when $A = R\\cos\\phi$ and $B = R\\sin\\phi$. Then $A^{2} + B^{2} = R^{2}(\\cos^{2}\\phi + \\sin^{2}\\phi) = R^{2}$, so
@@ -5405,7 +5386,6 @@ export const theDoubleAngleFormulaForSine: TopicDef = {
   ),
   prerequisites: ["the-sum-and-difference-formulas-for-sine"],
   encompasses: [],
-  xp: 16,
   standards: ["CCSS.HSF.TF.C.9"],
   intro: t(
     `Putting $\\beta = \\alpha = \\theta$ in the sum formula for sine gives the sine of a double angle:
@@ -5779,7 +5759,6 @@ export const verifyingTrigonometricIdentitiesUsingTheDoubleAngleFormulaForSine: 
   ),
   prerequisites: ["the-double-angle-formula-for-sine"],
   encompasses: [{ topic: "the-double-angle-formula-for-sine", weight: 0.5 }],
-  xp: 18,
   standards: ["CCSS.HSF.TF.C.9"],
   intro: t(
     `To verify an identity, rewrite one side step by step until it is the other. When a double angle appears with single angles, replace $\\sin(2\\theta)$ by $2\\sin\\theta\\cos\\theta$ so that every term uses the same angle:
@@ -6238,7 +6217,6 @@ export const usingTheDoubleAngleFormulaForSineWithThePythagoreanTheorem: TopicDe
     { topic: "the-double-angle-formula-for-sine", weight: 0.5 },
     { topic: "simplifying-expressions-using-the-pythagorean-identity", weight: 0.4 },
   ],
-  xp: 20,
   standards: ["CCSS.HSF.TF.C.9"],
   intro: t(
     `The formula $\\sin(2\\theta) = 2\\sin\\theta\\cos\\theta$ needs both ratios, but often only one is given. The Pythagorean identity supplies the size of the other, and the quadrant supplies its sign. If $\\cos\\theta = \\frac{12}{13}$ in quadrant IV, then $\\sin^{2}\\theta = 1 - \\frac{144}{169} = \\frac{25}{169}$ and the sine is negative, so
@@ -6416,7 +6394,6 @@ export const theDoubleAngleFormulaForCosine: TopicDef = {
   ),
   prerequisites: ["the-sum-and-difference-formulas-for-cosine", "alternate-forms-of-the-pythagorean-identity"],
   encompasses: [],
-  xp: 18,
   standards: ["CCSS.HSF.TF.C.9"],
   intro: t(
     `Putting both angles equal to $\\theta$ in the sum formula for cosine gives
@@ -6716,7 +6693,6 @@ export const verifyingTrigonometricIdentitiesUsingTheDoubleAngleFormulasForCosin
   ),
   prerequisites: ["the-double-angle-formula-for-cosine"],
   encompasses: [{ topic: "the-double-angle-formula-for-cosine", weight: 0.6 }],
-  xp: 18,
   standards: ["CCSS.HSF.TF.C.9"],
   intro: t(
     `With three forms of $\\cos(2\\theta)$ to choose from, an identity is verified fastest by the form that cancels something. Next to a $1$, choose the form whose constant cancels it:
@@ -7179,7 +7155,6 @@ export const findingExactValuesOfTrigonometricExpressionsUsingTheDoubleAngleForm
   ),
   prerequisites: ["the-double-angle-formula-for-cosine", "calculating-trigonometric-ratios-using-the-sum-formula-for-cosine"],
   encompasses: [{ topic: "the-double-angle-formula-for-cosine", weight: 0.5 }],
-  xp: 20,
   standards: ["CCSS.HSF.TF.C.9"],
   intro: t(
     `Read in reverse, a form of $\\cos(2\\theta)$ turns an expression at an awkward angle into a cosine at a special angle. For instance, $2\\cos^{2}(22.5^{\\circ}) - 1$ is $\\cos(2 \\cdot 22.5^{\\circ}) = \\cos 45^{\\circ} = \\frac{\\sqrt{2}}{2}$.
@@ -7553,7 +7528,6 @@ export const simplifyingExpressionsUsingTheDoubleAngleFormulaForTangent: TopicDe
     "the-double-angle-formula-for-cosine",
   ],
   encompasses: [],
-  xp: 18,
   standards: ["CCSS.HSF.TF.C.9"],
   intro: t(
     `Setting both angles equal in the tangent sum formula gives the tangent of a double angle:
@@ -7750,7 +7724,6 @@ export const verifyingTrigonometricIdentitiesUsingTheDoubleAngleFormulaForTangen
   ),
   prerequisites: ["simplifying-expressions-using-the-double-angle-formula-for-tangent"],
   encompasses: [{ topic: "simplifying-expressions-using-the-double-angle-formula-for-tangent", weight: 0.6 }],
-  xp: 20,
   standards: ["CCSS.HSF.TF.C.9"],
   intro: t(
     `Identities with $\\tan(2\\theta)$ are verified by writing everything in one language: all in sines and cosines, or all in tangents. For example, $\\frac{2}{\\cot\\theta - \\tan\\theta}$ becomes $\\frac{2\\sin\\theta\\cos\\theta}{\\cos^{2}\\theta - \\sin^{2}\\theta} = \\frac{\\sin 2\\theta}{\\cos 2\\theta} = \\tan(2\\theta)$.

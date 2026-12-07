@@ -1789,7 +1789,6 @@ const wishAndIfOnly: TopicDef = {
     { topic: "second-conditional", weight: 0.3 },
     { topic: "third-conditional", weight: 0.3 },
   ],
-  xp: 30,
   strand: "grammar",
   knowledgePoints: [
     point(

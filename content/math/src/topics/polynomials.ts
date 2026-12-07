@@ -286,7 +286,6 @@ export const introductionToPolynomials: TopicDef = {
   ),
   prerequisites: ["evaluating-expressions"],
   encompasses: [{ topic: "evaluating-expressions", weight: 0.3 }],
-  xp: 12,
   standards: ["CCSS.HSA.SSE.A.1.A"],
   intro: t(
     `You can evaluate an expression such as $3x + 2$ by putting a number in place of $x$. Many of the expressions algebra works with are built the same way, from numbers and one variable, using only multiplication and addition: the area $x^{2} + 3x$ of a rectangle $x$ wide and $x + 3$ long, the height $20t - 5t^{2}$ of a ball thrown upward, or $2x^{3} - 3x^{2} + x - 6$. Such an expression is a **polynomial**. Because every polynomial is made of the same few pieces, we can name the pieces once and work with all polynomials in the same way.
@@ -539,7 +538,6 @@ export const degreeOfAPolynomial: TopicDef = {
   ),
   prerequisites: ["introduction-to-polynomials"],
   encompasses: [],
-  xp: 10,
   standards: ["CCSS.HSA.SSE.A.1.A"],
   intro: t(
     `A polynomial is a sum of terms, each a number times powers of variables. The terms do not all matter equally: when $x$ is large, the term with the most factors of $x$ outweighs all the others. At $x = 10$,
@@ -751,7 +749,6 @@ export const simplifyingPolynomials: TopicDef = {
     { topic: "combining-like-terms", weight: 0.7 },
     { topic: "degree-of-a-polynomial", weight: 0.3 },
   ],
-  xp: 12,
   standards: ["CCSS.HSA.SSE.A.1.A"],
   intro: t(
     `Combining like terms turns $3x + 5x$ into $8x$: both are counts of $x$, so by the distributive law $3x + 5x = (3 + 5)x$. A polynomial can hold several kinds of like terms at once, some $x^{2}$, some $x$ and some numbers, and each kind combines on its own:
@@ -991,7 +988,6 @@ export const distributiveLawForPolynomials: TopicDef = {
     { topic: "simplifying-expressions", weight: 0.5 },
     { topic: "product-and-quotient-rules", weight: 0.4 },
   ],
-  xp: 14,
   standards: ["CCSS.HSA.APR.A.1"],
   intro: t(
     `The distributive property says $a(b + c) = ab + ac$: to multiply a sum, multiply each of its parts. A polynomial is a sum of terms, so the same law multiplies it by a number or by a monomial. Picture $3x(2x + 5)$ as a rectangle $3x$ tall and $2x + 5$ wide. It splits into a $3x$ by $2x$ piece and a $3x$ by $5$ piece:
@@ -1259,7 +1255,6 @@ export const addingAndSubtractingPolynomials: TopicDef = {
   summary: t("Add and subtract polynomials in one or several variables.", "一元或多元多项式的加法与减法。"),
   prerequisites: ["distributive-law-for-polynomials"],
   encompasses: [{ topic: "simplifying-polynomials", weight: 0.6 }],
-  xp: 12,
   standards: ["CCSS.HSA.APR.A.1"],
   intro: t(
     `Adding and subtracting polynomials needs nothing new: remove the parentheses, then combine like terms. The care is all in the signs. A plus sign in front of parentheses leaves the terms as they are. A minus sign is a factor of $-1$, so by the distributive law it changes the sign of every term inside:
@@ -1463,7 +1458,6 @@ export const monomialsBinomialsAndTrinomials: TopicDef = {
   summary: t("Name polynomials by their number of terms and by their degree.", "按项数和次数给多项式命名。"),
   prerequisites: ["adding-and-subtracting-polynomials"],
   encompasses: [{ topic: "adding-and-subtracting-polynomials", weight: 0.2 }],
-  xp: 10,
   standards: ["CCSS.HSA.SSE.A.1.A"],
   intro: t(
     `Names save words. Instead of "a polynomial with two terms" we say a **binomial**, and instead of "a polynomial of degree $2$" we say a **quadratic**. Both names come from things we can already count: the number of terms and the degree. For example, $x^{2} - 9$ has two terms and degree $2$, so it is a quadratic binomial, while $5x^{3}$ has one term and degree $3$, so it is a cubic monomial.
@@ -1711,7 +1705,6 @@ export const multiplyingBinomials: TopicDef = {
   summary: t("Multiply two binomials by multiplying every term by every term.", "用逐项相乘的方法计算两个二项式的积。"),
   prerequisites: ["distributive-law-for-polynomials"],
   encompasses: [{ topic: "distributive-law-for-polynomials", weight: 0.6 }],
-  xp: 12,
   standards: ["CCSS.HSA.APR.A.1"],
   intro: t(
     `Multiplying a polynomial by a monomial uses the distributive law once; multiplying two binomials uses it twice. In $(x + 3)(x + 5)$, first treat $x + 5$ as a single number and distribute it over $x + 3$, then distribute again:
@@ -1918,7 +1911,6 @@ export const multiplyingPolynomials: TopicDef = {
     { topic: "multiplying-binomials", weight: 0.7 },
     { topic: "product-and-quotient-rules", weight: 0.3 },
   ],
-  xp: 14,
   standards: ["CCSS.HSA.APR.A.1"],
   intro: t(
     `To multiply two binomials we multiplied every term of one by every term of the other. Nothing in that reasoning needs the factors to have two terms: by the distributive law, $(a + b)(c + d + e) = a(c + d + e) + b(c + d + e)$, which makes $2 \\times 3 = 6$ products. A grid keeps them in order, one row for each term of the binomial:
@@ -2101,7 +2093,6 @@ export const squaringBinomials: TopicDef = {
     { topic: "multiplying-binomials", weight: 0.6 },
     { topic: "power-rules", weight: 0.2 },
   ],
-  xp: 12,
   standards: ["CCSS.HSA.APR.A.1", "CCSS.HSA.SSE.A.2"],
   intro: t(
     `$(a + b)^{2}$ is $(a + b)(a + b)$, a product of two binomials, so we can already expand it. The pattern is worth knowing by heart, though, and a picture shows it. A square of side $a + b$ splits into a square $a$ by $a$, a square $b$ by $b$, and two rectangles $a$ by $b$:
@@ -2356,7 +2347,6 @@ export const expandingBinomialsUsingPascalsTriangle: TopicDef = {
   ),
   prerequisites: ["squaring-binomials", "multiplying-polynomials"],
   encompasses: [{ topic: "power-rules", weight: 0.2 }],
-  xp: 16,
   standards: ["CCSS.HSA.APR.C.5"],
   intro: t(
     `Squaring a binomial takes one multiplication: $(a + b)^{2} = a^{2} + 2ab + b^{2}$. Higher powers can be expanded the same way, one factor at a time, but $(x + 2)^{5}$ would take four rounds of multiplying and collecting. There is a shortcut, and the powers of $11 = 10 + 1$ already show it:
@@ -2604,7 +2594,6 @@ export const differenceOfSquaresFormula: TopicDef = {
   ),
   prerequisites: ["squaring-binomials"],
   encompasses: [{ topic: "multiplying-binomials", weight: 0.3 }],
-  xp: 10,
   standards: ["CCSS.HSA.APR.A.1", "CCSS.HSA.SSE.A.2"],
   intro: t(
     `Multiplying binomials term by term, $(x + 5)(x - 5) = x^{2} - 5x + 5x - 25 = x^{2} - 25$. The two middle products cancel, because one binomial adds $5$ and the other subtracts it. That happens whenever a sum is multiplied by the difference of the same two terms, so such a product can be written down at once:
@@ -2855,7 +2844,6 @@ export const greatestCommonFactorOfMonomials: TopicDef = {
   summary: t("Find the greatest common factor of two or three monomials.", "求两个或三个单项式的最大公因式。"),
   prerequisites: ["product-and-quotient-rules"],
   encompasses: [{ topic: "greatest-common-factor", weight: 0.5 }],
-  xp: 10,
   standards: ["CCSS.HSA.SSE.A.2"],
   intro: t(
     `Factoring a polynomial starts by taking out a factor common to every term, and the most useful one to take out is the greatest. For whole numbers we already know how to find it: the greatest common factor of $10$ and $15$ is $5$. Monomials work the same way, with the variables counted too. By the product rule, $x^{6} = x^{4} \\cdot x^{2}$, so $10x^{6}$ and $15x^{4}$ both contain $5$ and four factors of $x$:

@@ -142,7 +142,6 @@ export const binaryIntegers: TopicDef = {
   ),
   prerequisites: ["powers-of-integers", "division-with-remainders"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -227,7 +226,6 @@ export const addingAndSubtractingBinaryIntegers: TopicDef = {
   ),
   prerequisites: ["binary-integers"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -362,7 +360,6 @@ export const multiplyingAndDividingBinaryIntegers: TopicDef = {
   ),
   prerequisites: ["adding-and-subtracting-binary-integers"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -517,7 +514,6 @@ export const binaryFractions: TopicDef = {
   ),
   prerequisites: ["binary-integers", "fractions-and-decimals"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -683,7 +679,6 @@ export const hexadecimalIntegers: TopicDef = {
   ),
   prerequisites: ["binary-integers"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -779,7 +774,6 @@ export const convertingBetweenBinaryAndHexadecimalIntegers: TopicDef = {
   ),
   prerequisites: ["hexadecimal-integers"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -920,7 +914,6 @@ export const integersInArbitraryBases: TopicDef = {
   ),
   prerequisites: ["hexadecimal-integers"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1045,7 +1038,6 @@ export const fractionsInArbitraryBases: TopicDef = {
   ),
   prerequisites: ["integers-in-arbitrary-bases", "binary-fractions"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1239,7 +1231,6 @@ export const fermatsLittleTheorem: TopicDef = {
   ),
   prerequisites: ["multiplicative-inverses-modulo-n"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1386,7 +1377,6 @@ export const eulersTotientFunction: TopicDef = {
   ),
   prerequisites: ["greatest-common-factor"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1554,7 +1544,6 @@ export const eulersTheorem: TopicDef = {
   ),
   prerequisites: ["fermats-little-theorem", "eulers-totient-function"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1789,7 +1778,6 @@ export const introductionToCryptography: TopicDef = {
   ),
   prerequisites: ["modular-congruence"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1916,7 +1904,6 @@ export const theLinearCipher: TopicDef = {
   ),
   prerequisites: ["introduction-to-cryptography", "multiplicative-inverses-modulo-n"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2080,7 +2067,6 @@ export const theDiffieHellmanProtocol: TopicDef = {
   ),
   prerequisites: ["introduction-to-cryptography", "fermats-little-theorem"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2250,7 +2236,6 @@ export const theRsaCryptosystem: TopicDef = {
   ),
   prerequisites: ["eulers-theorem", "the-linear-cipher"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {

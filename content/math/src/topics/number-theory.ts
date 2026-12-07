@@ -76,7 +76,6 @@ export const divisibilityRules: TopicDef = {
   ),
   prerequisites: [],
   encompasses: [],
-  xp: 10,
   standards: ["CCSS.4.OA.B.4"],
   knowledgePoints: [
     point(
@@ -185,7 +184,6 @@ export const primeAndCompositeNumbers: TopicDef = {
   ),
   prerequisites: ["divisibility-rules"],
   encompasses: [{ topic: "divisibility-rules", weight: 0.4 }],
-  xp: 8,
   standards: ["CCSS.4.OA.B.4"],
   knowledgePoints: [
     point(
@@ -309,7 +307,6 @@ export const primeFactorization: TopicDef = {
     { topic: "prime-and-composite-numbers", weight: 0.5 },
     { topic: "divisibility-rules", weight: 0.4 },
   ],
-  xp: 12,
   standards: ["CCSS.6.NS.B.4"],
   knowledgePoints: [
     point(
@@ -431,7 +428,6 @@ export const greatestCommonFactor: TopicDef = {
   ),
   prerequisites: ["prime-factorization"],
   encompasses: [{ topic: "prime-factorization", weight: 0.3 }],
-  xp: 10,
   standards: ["CCSS.6.NS.B.4"],
   knowledgePoints: [
     point(
@@ -549,7 +545,6 @@ export const leastCommonMultiple: TopicDef = {
   ),
   prerequisites: ["prime-factorization"],
   encompasses: [{ topic: "prime-factorization", weight: 0.3 }],
-  xp: 10,
   standards: ["CCSS.6.NS.B.4"],
   knowledgePoints: [
     point(

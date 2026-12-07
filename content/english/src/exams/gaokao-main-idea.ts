@@ -550,7 +550,6 @@ export const mainIdeaAndInference: TopicDef = examTopic({
     { topic: "identifying-topic-sentences", weight: 0.3 },
     { topic: "making-inferences", weight: 0.2 },
   ],
-  xp: 12,
   points: [
     point(
       "gaokao-main-idea-questions",

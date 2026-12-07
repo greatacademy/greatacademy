@@ -98,7 +98,6 @@ export const buildASentence: TopicDef = examTopic({
   strand: "writing",
   prerequisites: ["indirect-questions", "subject-and-object-questions"],
   encompasses: [{ topic: "indirect-questions", weight: 0.2 }],
-  xp: 10,
   points: [
     point(
       "statements",

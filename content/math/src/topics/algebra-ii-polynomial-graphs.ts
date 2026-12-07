@@ -397,7 +397,6 @@ export const graphingElementaryCubicFunctions: TopicDef = {
   ),
   prerequisites: ["combining-graph-transformations-two-operations"],
   encompasses: [],
-  xp: 12,
   standards: ["CCSS.HSF.IF.C.7.C", "CCSS.HSF.BF.B.3"],
   intro: t(
     `You can move and stretch graphs such as $y = x^{2}$ by changing their equations. Cubic functions are the next family: the volume of a cube with side $x$ is $x^{3}$, and the same moves apply to its graph. Reading the center and the direction lets you sketch any $y = a(x - h)^{3} + k$ quickly.
@@ -609,7 +608,6 @@ export const graphingCubicCurvesContainingThreeDistinctRealRoots: TopicDef = {
   ),
   prerequisites: ["graphing-elementary-cubic-functions", "determining-the-roots-of-polynomials", "end-behavior"],
   encompasses: [{ topic: "determining-the-roots-of-polynomials", weight: 0.4 }],
-  xp: 14,
   standards: ["CCSS.HSA.APR.B.3", "CCSS.HSF.IF.C.7.C"],
   intro: t(
     `You can find the roots of a factored polynomial, read end behavior from the leading term, and graph $y = a(x - h)^{3} + k$. A factored cubic $a(x - p)(x - q)(x - r)$ shows its three $x$-intercepts at once, and with its $y$-intercept and its ends you can sketch it and read where it is positive.
@@ -779,7 +777,6 @@ export const graphingCubicCurvesContainingADoubleRoot: TopicDef = {
     { topic: "graphing-cubic-curves-containing-three-distinct-real-roots", weight: 0.6 },
     { topic: "multiplicities-of-the-roots-of-polynomials", weight: 0.3 },
   ],
-  xp: 14,
   standards: ["CCSS.HSA.APR.B.3", "CCSS.HSF.IF.C.7.C"],
   intro: t(
     `You can sketch a cubic with three different roots and you know what the multiplicity of a root is. When two of the roots are equal, the graph no longer crosses there: a squared factor is never negative, so the graph only touches the $x$-axis and turns back. This changes both the sketch and the signs.
@@ -1001,7 +998,6 @@ export const graphingCubicCurvesContainingOneDistinctRealRoot: TopicDef = {
   ),
   prerequisites: ["graphing-cubic-curves-containing-three-distinct-real-roots", "the-discriminant-of-a-quadratic-equation"],
   encompasses: [{ topic: "the-discriminant-of-a-quadratic-equation", weight: 0.3 }],
-  xp: 15,
   standards: ["CCSS.HSA.APR.B.3", "CCSS.HSF.IF.C.7.C"],
   intro: t(
     `You can sketch cubics with three roots or a double root, and the discriminant tells you whether a quadratic has real roots. Some cubics have only one real root: the other factor is a quadratic that is never zero, or the cubic is a single cube. Their graphs cross the $x$-axis just once.
@@ -1286,7 +1282,6 @@ export const graphingGeneralPolynomials: TopicDef = {
     { topic: "multiplicities-of-the-roots-of-polynomials", weight: 0.3 },
     { topic: "end-behavior", weight: 0.3 },
   ],
-  xp: 16,
   standards: ["CCSS.HSA.APR.B.3", "CCSS.HSF.IF.C.7.C"],
   intro: t(
     `You can sketch cubics from their roots, tell touching from crossing, and read end behavior. Polynomials of higher degree follow the same rules: each root's multiplicity decides the shape there, and the degree and the sign of the leading coefficient decide the ends. With these you can sketch any factored polynomial and find one from its graph.

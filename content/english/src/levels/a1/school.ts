@@ -532,7 +532,6 @@ const presentSimpleNegatives: TopicDef = {
   ),
   prerequisites: ["third-person-s"],
   encompasses: [{ topic: "third-person-s", weight: 0.4 }],
-  xp: 25,
   strand: "grammar",
   knowledgePoints: [
     point(
@@ -640,7 +639,6 @@ const presentSimpleQuestions: TopicDef = {
   ),
   prerequisites: ["third-person-s"],
   encompasses: [{ topic: "third-person-s", weight: 0.4 }],
-  xp: 25,
   strand: "grammar",
   knowledgePoints: [
     point(
@@ -831,7 +829,6 @@ const writingQuestions: TopicDef = {
     { topic: "present-simple-questions", weight: 0.4 },
     { topic: "questions-with-be", weight: 0.3 },
   ],
-  xp: 20,
   strand: "writing",
   knowledgePoints: [
     point(

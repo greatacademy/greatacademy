@@ -298,7 +298,6 @@ export const convertingBetweenExponentialAndLogarithmicForm: TopicDef = {
   ),
   prerequisites: ["exponential-functions", "writing-radicals-using-fractional-exponents"],
   encompasses: [{ topic: "zero-and-negative-exponents", weight: 0.2 }],
-  xp: 14,
   standards: ["CCSS.HSF.BF.B.5", "CCSS.HSF.LE.A.4"],
   intro: t(
     `An exponential function takes an exponent and gives a power: $5^{3} = 125$. Often the question runs the other way. We know the base $5$ and the result $125$, and want the exponent that connects them. A **logarithm** is the name for that exponent: $\\log_{5} 125$ is the power of $5$ that gives $125$, so
@@ -611,7 +610,6 @@ export const evaluatingLogarithms: TopicDef = {
     { topic: "converting-between-exponential-and-logarithmic-form", weight: 0.5 },
     { topic: "solving-exponential-equations-with-fractional-solutions", weight: 0.2 },
   ],
-  xp: 14,
   standards: ["CCSS.HSF.BF.B.5"],
   intro: t(
     `A logarithm is an exponent, so evaluating one means finding an exponent. For $\\log_{2} 16$ we need the power of $2$ that gives $16$. Keep doubling from $2$: $2, 4, 8, 16$. That took four factors of $2$, so $16 = 2^{4}$ and
@@ -852,7 +850,6 @@ export const commonLogarithm: TopicDef = {
   ),
   prerequisites: ["evaluating-logarithms", "scientific-notation"],
   encompasses: [{ topic: "evaluating-logarithms", weight: 0.3 }],
-  xp: 12,
   standards: ["CCSS.HSF.LE.A.4"],
   intro: t(
     `Our number system is built on powers of ten, and scientific notation writes every number as a power of ten times a factor. So base $10$ is the most useful base of all, and its logarithm gets its own short name: the **common logarithm**, written $\\log x$ with no base, means $\\log_{10} x$.
@@ -1081,7 +1078,6 @@ export const naturalLogarithm: TopicDef = {
   ),
   prerequisites: ["evaluating-logarithms"],
   encompasses: [{ topic: "evaluating-logarithms", weight: 0.3 }],
-  xp: 13,
   standards: ["CCSS.HSF.LE.A.4"],
   intro: t(
     `Besides $10$, one other base appears everywhere in mathematics and science: the number $e \\approx 2.71828$. It comes from growth. If $1$ dollar earns $100\\%$ interest a year, paid in $n$ equal parts, it grows to $\\left(1 + \\frac{1}{n}\\right)^{n}$ dollars, and as $n$ grows this approaches $e$: $n = 1$ gives $2$, $n = 12$ gives about $2.613$, and $n = 1000$ gives about $2.717$.
@@ -1390,7 +1386,6 @@ export const simplifyingLogarithmicExpressions: TopicDef = {
     { topic: "natural-logarithm", weight: 0.3 },
     { topic: "evaluating-logarithms", weight: 0.3 },
   ],
-  xp: 13,
   standards: ["CCSS.HSF.BF.B.5"],
   intro: t(
     `A logarithm and a power of the same base undo each other, in whichever order they come. Take base $7$. The exponent that turns $7$ into $7^{3}$ is $3$, so $\\log_{7} 7^{3} = 3$. And $\\log_{7} 2$ is the exponent that turns $7$ into $2$, so raising $7$ to it gives $2$: $7^{\\log_{7} 2} = 2$.
@@ -1651,7 +1646,6 @@ export const productRuleForLogarithms: TopicDef = {
   ),
   prerequisites: ["simplifying-logarithmic-expressions"],
   encompasses: [{ topic: "evaluating-logarithms", weight: 0.3 }],
-  xp: 13,
   standards: ["CCSS.HSF.LE.A.4"],
   intro: t(
     `A logarithm is an exponent, so every rule for exponents gives a rule for logarithms. The first is about products. Multiplying powers of the same base adds the exponents: $4 \\cdot 8 = 2^{2} \\cdot 2^{3} = 2^{5}$. In logarithms this reads
@@ -1887,7 +1881,6 @@ export const quotientRuleForLogarithms: TopicDef = {
   ),
   prerequisites: ["product-rule-for-logarithms"],
   encompasses: [{ topic: "evaluating-logarithms", weight: 0.3 }],
-  xp: 12,
   standards: ["CCSS.HSF.LE.A.4"],
   intro: t(
     `The product rule came from adding exponents when powers multiply. Division works the same way with subtraction: dividing powers of the same base subtracts the exponents, $\\frac{64}{4} = \\frac{2^{6}}{2^{2}} = 2^{4}$. In logarithms this reads
@@ -2131,7 +2124,6 @@ export const powerRuleForLogarithms: TopicDef = {
     { topic: "evaluating-logarithms", weight: 0.3 },
     { topic: "writing-radicals-using-fractional-exponents", weight: 0.2 },
   ],
-  xp: 13,
   standards: ["CCSS.HSF.LE.A.4"],
   intro: t(
     `Raising a power to a power multiplies the exponents: $(2^{3})^{4} = 2^{12}$, because four factors of $2^{3}$ hold twelve factors of $2$. In logarithms this reads
@@ -2418,7 +2410,6 @@ export const combiningLawsOfLogarithms: TopicDef = {
     { topic: "power-rule-for-logarithms", weight: 0.5 },
     { topic: "product-rule-for-logarithms", weight: 0.4 },
   ],
-  xp: 16,
   standards: ["CCSS.HSF.LE.A.4"],
   intro: t(
     `We now have three laws, one for each way of building a number:
@@ -2789,7 +2780,6 @@ export const changeOfBaseFormula: TopicDef = {
   ),
   prerequisites: ["combining-laws-of-logarithms"],
   encompasses: [],
-  xp: 15,
   standards: ["CCSS.HSF.LE.A.4"],
   intro: t(
     `A calculator has keys for only two logarithms, $\\log$ and $\\ln$. To find a logarithm to any other base, we rewrite it in a base we can use. Take $\\log_{8} 32$, and call it $c$, so that $8^{c} = 32$. Both numbers are powers of $2$, so take $\\log_{2}$ of both sides and use the power rule:
@@ -3073,7 +3063,6 @@ export const solvingExponentialEquationsUsingLogarithms: TopicDef = {
     { topic: "change-of-base-formula", weight: 0.3 },
     { topic: "two-step-equations", weight: 0.2 },
   ],
-  xp: 15,
   standards: ["CCSS.HSF.LE.A.4", "CCSS.HSA.REI.B.3"],
   intro: t(
     `Some exponential equations can be solved by writing both sides as powers of the same base: $2^{x} = 8$ gives $x = 3$. But $2^{x} = 10$ cannot, because $10$ is not a power of $2$: $2^{3} = 8$ is too small and $2^{4} = 16$ too big. The solution is still a definite number between $3$ and $4$, and it has a name: the exponent that turns $2$ into $10$ is $\\log_{2} 10$. So
@@ -3327,7 +3316,6 @@ export const solvingEquationsContainingTheExponentialFunction: TopicDef = {
     { topic: "solving-exponential-equations-using-logarithms", weight: 0.5 },
     { topic: "natural-logarithm", weight: 0.3 },
   ],
-  xp: 14,
   standards: ["CCSS.HSF.LE.A.4"],
   intro: t(
     `The function $e^{x}$ is called the **exponential function**. Equations containing it are solved the same way as other exponential equations, with the natural logarithm as the tool, since $\\ln e^{x} = x$.
@@ -3574,7 +3562,6 @@ export const solvingExponentialEquationsWithDifferentBasesUsingLogarithms: Topic
     { topic: "solving-exponential-equations-using-logarithms", weight: 0.5 },
     { topic: "linear-equations-with-unknown-coefficients", weight: 0.3 },
   ],
-  xp: 16,
   standards: ["CCSS.HSF.LE.A.4"],
   intro: t(
     `In $3^{x} = 2^{x + 1}$ the unknown is in both exponents, and the bases cannot be rewritten as powers of one another. Taking $\\ln$ of both sides brings both exponents down with the power rule, and the equation becomes linear in $x$:
@@ -3885,7 +3872,6 @@ export const solvingExponentialEquationsUsingTheZeroProductProperty: TopicDef = 
     { topic: "solving-exponential-equations", weight: 0.4 },
     { topic: "solving-quadratic-equations-by-factoring", weight: 0.4 },
   ],
-  xp: 15,
   standards: ["CCSS.HSA.SSE.A.2", "CCSS.HSA.REI.B.4"],
   intro: t(
     `If a product is $0$, at least one of its factors is $0$. This **zero-product property** splits a hard equation into easy ones. In $(x - 1)(2^{x} - 4) = 0$, either $x - 1 = 0$, so $x = 1$, or $2^{x} = 4 = 2^{2}$, so $x = 2$.

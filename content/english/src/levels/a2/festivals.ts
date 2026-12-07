@@ -628,7 +628,6 @@ const verbsFollowedByTo: TopicDef = {
     { topic: "present-simple", weight: 0.2 },
     { topic: "a2-words-events", weight: 0.1 },
   ],
-  xp: 20,
   strand: "grammar",
   knowledgePoints: [
     point(

@@ -44,8 +44,6 @@ export interface BatchSpec {
   readonly prerequisites: readonly string[];
   readonly encompasses: TopicDef["encompasses"];
   readonly words: readonly BatchWord[];
-  /** xp is what the topic earns, 12 unless given; a grade course gives about 1.5 a word, at least 10. */
-  readonly xp?: number;
 }
 
 const stripEnd = (s: string) => s.replace(/[.。]+$/u, "");
@@ -192,7 +190,6 @@ function buildBatchTopic(spec: BatchSpec, pool?: ReadonlyMap<string, BatchWord>)
     intro,
     prerequisites: [...spec.prerequisites],
     encompasses: [...spec.encompasses],
-    xp: spec.xp ?? 12,
     strand: "vocabulary",
     knowledgePoints: [
       point(

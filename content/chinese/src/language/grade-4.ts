@@ -142,7 +142,6 @@ export const gradeFourLanguage: readonly GradeTopic[] = [
       ),
       prerequisites: ["dictionary-words"],
       encompasses: [],
-      xp: 12,
       strand: "characters",
       knowledgePoints: [
         point(

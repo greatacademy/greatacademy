@@ -44,7 +44,6 @@ export const velocityAndAccelerationAsFunctionsOfDisplacement: TopicDef = {
   ),
   prerequisites: ["calculating-velocity-for-straight-line-motion-using-differentiation"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "relating-acceleration-to-velocity-and-displacement",
@@ -184,7 +183,6 @@ export const determiningPropertiesOfObjectsDescribedAsFunctionsOfDisplacement: T
       weight: 0.3,
     },
   ],
-  xp: 10,
   knowledgePoints: [
     {
       id: "integrating-equations-of-motion-with-displacement-dependence",
@@ -357,7 +355,6 @@ export const theComponentsOfAcceleration: TopicDef = {
   ),
   prerequisites: ["principal-normal-vectors", "differentiation-rules-for-vector-valued-functions"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "resolving-acceleration-into-tangential-and-normal-components",
@@ -511,7 +508,6 @@ export const theWorkEnergyPrinciple: TopicDef = {
   ),
   prerequisites: ["interpreting-line-integrals-of-vector-valued-functions"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "computing-work-and-kinetic-energy-changes",
@@ -647,7 +643,6 @@ export const circularMotionAboutTheOrigin: TopicDef = {
   ),
   prerequisites: ["the-components-of-acceleration"],
   encompasses: [{ topic: "the-components-of-acceleration", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "centripetal-acceleration-and-speed-in-circular-motion",
@@ -772,7 +767,6 @@ export const theAverageValueOfAMultivariableFunction: TopicDef = {
   ),
   prerequisites: ["double-integrals-over-rectangular-domains"],
   encompasses: [{ topic: "double-integrals-over-rectangular-domains", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "calculating-average-values-over-planar-domains",
@@ -926,7 +920,6 @@ export const densityMassAndChargeOfPlaneLaminas: TopicDef = {
   ),
   prerequisites: ["double-integrals-over-rectangular-domains"],
   encompasses: [{ topic: "double-integrals-over-rectangular-domains", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "calculating-total-mass-and-charge-from-area-density",
@@ -1066,7 +1059,6 @@ export const momentsAndCenterOfMass: TopicDef = {
   ),
   prerequisites: ["density-mass-and-charge-of-plane-laminas"],
   encompasses: [{ topic: "density-mass-and-charge-of-plane-laminas", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "defining-moments-and-center-of-mass-coordinates",
@@ -1218,7 +1210,6 @@ export const momentsAndCentersOfMassOfThinRods: TopicDef = {
   ),
   prerequisites: ["moments-and-center-of-mass"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "one-dimensional-center-of-mass-integrals",
@@ -1345,7 +1336,6 @@ export const momentsAndCentersOfMassOfPlaneLaminas: TopicDef = {
   ),
   prerequisites: ["moments-and-center-of-mass"],
   encompasses: [{ topic: "moments-and-center-of-mass", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "two-dimensional-center-of-mass-calculations",
@@ -1519,7 +1509,6 @@ export const momentsOfInertiaOfLaminasAboutTheCoordinateAxes: TopicDef = {
   ),
   prerequisites: ["moments-and-centers-of-mass-of-plane-laminas"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "evaluating-moments-of-inertia-about-axes",
@@ -1657,7 +1646,6 @@ export const momentsOfInertiaOfLaminasAboutOtherAxes: TopicDef = {
       weight: 0.3,
     },
   ],
-  xp: 10,
   knowledgePoints: [
     {
       id: "evaluating-moments-of-inertia-about-shifted-axes",
@@ -1808,7 +1796,6 @@ export const calculatingTheRadiusOfGyrationOfAPlaneLamina: TopicDef = {
       weight: 0.3,
     },
   ],
-  xp: 10,
   knowledgePoints: [
     {
       id: "determining-the-squared-radius-of-gyration",
@@ -1952,7 +1939,6 @@ export const theParallelAxisTheorem: TopicDef = {
       weight: 0.3,
     },
   ],
-  xp: 10,
   knowledgePoints: [
     {
       id: "applying-the-parallel-axis-theorem",
@@ -2076,7 +2062,6 @@ export const probabilityDensityFunctionsOfContinuousRandomVariables: TopicDef = 
   ),
   prerequisites: ["double-integrals-over-rectangular-domains"],
   encompasses: [{ topic: "double-integrals-over-rectangular-domains", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "normalizing-multivariable-probability-density-functions",
@@ -2231,7 +2216,6 @@ export const calculatingProbabilitiesWithContinuousRandomVariables: TopicDef = {
       weight: 0.3,
     },
   ],
-  xp: 10,
   knowledgePoints: [
     {
       id: "evaluating-joint-probabilities-via-double-integrals",
@@ -2387,7 +2371,6 @@ export const continuousRandomVariablesOverInfiniteDomains: TopicDef = {
       weight: 0.3,
     },
   ],
-  xp: 10,
   knowledgePoints: [
     {
       id: "integrating-joint-densities-over-unbounded-regions",
@@ -2526,7 +2509,6 @@ export const jointDistributionsForDiscreteRandomVariables: TopicDef = {
   ),
   prerequisites: ["double-summations"],
   encompasses: [{ topic: "double-summations", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "marginal-probabilities-and-joint-pmf-sums",
@@ -2667,7 +2649,6 @@ export const jointDistributionsForContinuousRandomVariables: TopicDef = {
       weight: 0.3,
     },
   ],
-  xp: 10,
   knowledgePoints: [
     {
       id: "marginal-densities-and-independence-of-continuous-variables",

@@ -63,7 +63,6 @@ export const modularCongruence: TopicDef = {
   ),
   prerequisites: ["the-division-algorithm"],
   encompasses: [{ topic: "integer-divisibility", weight: 0.2 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -198,7 +197,6 @@ export const theAdditionPropertyOfModularArithmetic: TopicDef = {
   ),
   prerequisites: ["modular-congruence"],
   encompasses: [{ topic: "modular-congruence", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -335,7 +333,6 @@ export const modularResidues: TopicDef = {
   ),
   prerequisites: ["modular-congruence"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -475,7 +472,6 @@ export const theMultiplicationPropertiesOfModularArithmetic: TopicDef = {
   ),
   prerequisites: ["the-addition-property-of-modular-arithmetic", "modular-residues"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -603,7 +599,6 @@ export const theDivisionPropertiesOfModularArithmetic: TopicDef = {
   ),
   prerequisites: ["the-multiplication-properties-of-modular-arithmetic", "the-euclidean-algorithm"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -754,7 +749,6 @@ export const provingPropertiesOfModularCongruence: TopicDef = {
   ),
   prerequisites: ["the-multiplication-properties-of-modular-arithmetic"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1114,7 +1108,6 @@ export const provingDivisibilityUsingCongruence: TopicDef = {
   ),
   prerequisites: ["the-multiplication-properties-of-modular-arithmetic"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1264,7 +1257,6 @@ export const provingCongruenceByContrapositive: TopicDef = {
   ),
   prerequisites: ["proving-properties-of-modular-congruence", "proof-by-contrapositive"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1405,7 +1397,6 @@ export const additiveInversesModuloN: TopicDef = {
   ),
   prerequisites: ["modular-residues", "the-addition-property-of-modular-arithmetic"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1529,7 +1520,6 @@ export const multiplicativeInversesModuloN: TopicDef = {
   ),
   prerequisites: ["additive-inverses-modulo-n", "the-multiplication-properties-of-modular-arithmetic", "the-extended-euclidean-algorithm"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1672,7 +1662,6 @@ export const solvingLinearCongruences: TopicDef = {
   ),
   prerequisites: ["multiplicative-inverses-modulo-n"],
   encompasses: [{ topic: "multiplicative-inverses-modulo-n", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1817,7 +1806,6 @@ export const solvingAdvancedLinearCongruences: TopicDef = {
   ),
   prerequisites: ["solving-linear-congruences", "the-division-properties-of-modular-arithmetic"],
   encompasses: [{ topic: "solving-linear-congruences", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1973,7 +1961,6 @@ export const theChineseRemainderTheorem: TopicDef = {
   ),
   prerequisites: ["solving-linear-congruences"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2130,7 +2117,6 @@ export const provingPropertiesOfLinearCongruences: TopicDef = {
   ),
   prerequisites: ["solving-advanced-linear-congruences", "proving-properties-of-modular-congruence"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {

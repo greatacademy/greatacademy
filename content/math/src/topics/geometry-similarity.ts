@@ -312,7 +312,6 @@ export const similarityAndSimilarPolygons: TopicDef = {
   ),
   prerequisites: ["dilations-of-geometric-figures"],
   encompasses: [{ topic: "dilations-of-geometric-figures", weight: 0.3 }],
-  xp: 12,
   standards: ["CCSS.HSG.SRT.A.2"],
   intro: t(
     "A dilation multiplies every length by its scale factor and leaves every angle as it was. A rigid motion then moves the result without changing it at all. Two figures that one of these sequences carries onto each other have the same shape, though not always the same size: they are **similar**. Similarity is what lets a map, a scale model or an enlarged photo tell the truth about the real thing.\n\nDilate $\\triangle ABC$, with $AB = 3$, $BC = 4$ and $CA = 5$, by the factor $2$ and turn it. The image $\\triangle PQR$ has sides $6$, $8$ and $10$.\n\n{{figure 0}}\n\nEach side of $\\triangle PQR$ is twice the side it came from: $\\frac{6}{3} = \\frac{8}{4} = \\frac{10}{5} = 2$, and each angle is the angle it came from. We write $\\triangle ABC \\sim \\triangle PQR$, listing the vertices in the order they correspond: $A$ went to $P$, $B$ to $Q$ and $C$ to $R$. In this lesson we read such statements, decide whether two rectangles are similar, and find the factor that takes one polygon to the other.",
@@ -657,7 +656,6 @@ export const sideLengthsAndAngleMeasuresOfSimilarPolygons: TopicDef = {
     { topic: "similarity-and-similar-polygons", weight: 0.5 },
     { topic: "proportions", weight: 0.4 },
   ],
-  xp: 14,
   standards: ["CCSS.HSG.SRT.A.2", "CCSS.HSG.SRT.B.5"],
   intro: t(
     "A similarity statement tells us which parts correspond, and the scale factor tells us how much bigger one figure is. Together they let us find a side or an angle we were never given, which is how a whole building is drawn from a small plan.\n\nSay $\\triangle ABC \\sim \\triangle DEF$, where $AB = 2$, $BC = 3$, $CA = 4$, and the only side of $\\triangle DEF$ we know is $DE = 6$. The factor from $\\triangle ABC$ to $\\triangle DEF$ is $DE \\div AB = 6 \\div 2 = 3$, so every side of $\\triangle DEF$ is $3$ times its partner: $EF = 3 \\cdot 3 = 9$ and $FD = 3 \\cdot 4 = 12$.\n\n{{figure 0}}\n\nThe angles do not change at all: $\\angle D \\cong \\angle A$, $\\angle E \\cong \\angle B$ and $\\angle F \\cong \\angle C$. In this lesson we find missing sides with proportions, missing angles from corresponding angles and the angle sum, and sides written as expressions in $x$.",
@@ -946,7 +944,6 @@ export const areasOfSimilarPolygons: TopicDef = {
   ),
   prerequisites: ["side-lengths-and-angle-measures-of-similar-polygons", "area-of-triangles"],
   encompasses: [{ topic: "similarity-and-similar-polygons", weight: 0.3 }],
-  xp: 12,
   standards: ["CCSS.HSG.SRT.A.2", "CCSS.7.G.A.1"],
   intro: t(
     "We know that every side of a similar copy is $k$ times its partner. A natural guess is that everything else grows by $k$ too, but area does not, and seeing why is the whole lesson.\n\nTake a rectangle $2$ wide and $1$ tall, and enlarge it by $k = 3$: it becomes $6$ wide and $3$ tall. Its perimeter goes from $2 + 1 + 2 + 1 = 6$ to $6 + 3 + 6 + 3 = 18$, three times as much. Its area goes from $2$ unit squares to $18$, nine times as much.\n\n{{figure 0}}\n\nThe area grew by $9 = 3^{2}$ because the copy is $3$ times as wide **and** $3$ times as tall, and each direction multiplies the count of squares by $3$. So lengths (sides, perimeters) scale by $k$, and areas scale by $k^{2}$. In this lesson we use this to compare and find areas.",
@@ -1210,7 +1207,6 @@ export const workingWithAreasOfSimilarPolygons: TopicDef = {
     { topic: "areas-of-similar-polygons", weight: 0.6 },
     { topic: "square-roots-and-cube-roots", weight: 0.2 },
   ],
-  xp: 14,
   standards: ["CCSS.HSG.SRT.A.2", "CCSS.7.G.A.1"],
   intro: t(
     "Areas of similar polygons are in the ratio $k^{2}$. Read backwards, that rule lets us start from two areas, which are often all a plan or a map tells us, and recover the scale factor, and from it every length.\n\nSay two similar rectangles have areas $12$ and $27$. Their ratio, larger over smaller, is $\\frac{27}{12} = \\frac{9}{4}$, and this is $k^{2}$. Undoing the square takes a square root: $k = \\sqrt{\\frac{9}{4}} = \\frac{3}{2}$. Indeed, a $6$ by $2$ rectangle and a $9$ by $3$ rectangle have exactly these areas, and their sides are in the ratio $\\frac{3}{2}$.\n\n{{figure 0}}\n\nIn this lesson we find scale factors from areas, then use them to find sides, and go from perimeters to areas.",
@@ -1489,7 +1485,6 @@ export const similarityTransformations: TopicDef = {
     { topic: "dilations-of-geometric-figures", weight: 0.3 },
     { topic: "translations-of-geometric-figures", weight: 0.3 },
   ],
-  xp: 14,
   standards: ["CCSS.HSG.SRT.A.2", "CCSS.8.G.A.4"],
   intro: t(
     "Translations, reflections and rotations move a figure without changing its size: they make congruent copies. A dilation changes the size and keeps the shape. Doing one or more of these in a row is a **similarity transformation**, and two figures are similar exactly when some similarity transformation maps one onto the other.\n\nTake triangle $ABC$ with $A(1, 1)$, $B(3, 1)$ and $C(1, 2)$. A dilation by $3$ about the origin multiplies every coordinate by $3$: $(3, 3)$, $(9, 3)$, $(3, 6)$. A reflection across the $x$-axis then changes the sign of each $y$: $A'(3, -3)$, $B'(9, -3)$, $C'(3, -6)$.\n\n{{figure 0}}\n\nSide $AB$ was $2$ long; after the dilation it is $6$, and the reflection keeps it $6$. Every side grew by $3$ and no angle changed, so $\\triangle A'B'C' \\sim \\triangle ABC$. In this lesson we dilate points, follow a dilation with a rigid motion, and work out which transformations carry one figure onto another.",
@@ -1875,7 +1870,6 @@ export const theAASimilarityCriterion: TopicDef = {
     { topic: "parallel-lines-and-transversals", weight: 0.2 },
     { topic: "angles-of-a-triangle", weight: 0.2 },
   ],
-  xp: 14,
   standards: ["CCSS.HSG.SRT.A.3"],
   intro: t(
     "By the definition, proving two triangles similar means checking three angles and three side ratios. For triangles far less is enough: two pairs of congruent angles already force similarity.\n\nTake $\\triangle ABC$ with $m\\angle A = 30^\\circ$ and $m\\angle B = 100^\\circ$, and a larger $\\triangle DEF$ with $m\\angle D = 30^\\circ$ and $m\\angle E = 100^\\circ$. The third angles are both $180^\\circ - 30^\\circ - 100^\\circ = 50^\\circ$, so all three angles match.\n\n{{figure 0}}\n\nNow dilate $\\triangle ABC$ by the factor $\\frac{DE}{AB}$. Its copy has side $DE$ between angles of $30^\\circ$ and $100^\\circ$, just like $\\triangle DEF$, so by ASA the copy is congruent to $\\triangle DEF$. A dilation followed by a rigid motion carries $\\triangle ABC$ onto $\\triangle DEF$: they are similar. This is the **AA criterion**. In this lesson we use it to decide similarity, to write the statement in the right order, and on a line drawn parallel to a side.",
@@ -2223,7 +2217,6 @@ export const theSSSSimilarityCriterion: TopicDef = {
     { topic: "side-lengths-and-angle-measures-of-similar-polygons", weight: 0.4 },
     { topic: "proportions", weight: 0.3 },
   ],
-  xp: 12,
   standards: ["CCSS.HSG.SRT.B.5"],
   intro: t(
     "AA decides similarity from angles. Often we know the sides instead, and then a second shortcut applies: if all three sides of one triangle are the same multiple of the sides of another, the triangles are similar. Nothing about the angles needs checking.\n\nTake sides $5, 7, 8$ and $10, 14, 16$. Pair them by size and divide: $10 \\div 5 = 2$, $14 \\div 7 = 2$, $16 \\div 8 = 2$. Every side doubled.\n\n{{figure 0}}\n\nWhy that is enough: dilate the first triangle by $2$. The copy has sides $10, 14, 16$, the same as the second triangle, so by SSS congruence the copy is congruent to it. A dilation and a rigid motion carry one triangle onto the other, so they are similar, and their angles match even though we never measured one. This is the **SSS similarity criterion**. In this lesson we check three ratios, match sides to find the scale factor, and find an unknown side.",
@@ -2495,7 +2488,6 @@ export const theSASSimilarityCriterion: TopicDef = {
   ),
   prerequisites: ["the-aa-similarity-criterion", "the-sss-similarity-criterion"],
   encompasses: [{ topic: "proportions", weight: 0.3 }],
-  xp: 13,
   standards: ["CCSS.HSG.SRT.B.5"],
   intro: t(
     "AA uses two angles and SSS uses three sides. The third shortcut mixes them: two sides in proportion and the angle they enclose.\n\nTake $\\triangle ABC$ with $AB = 3$, $AC = 5$ and $m\\angle A = 40^\\circ$, and $\\triangle DEF$ with $DE = 6$, $DF = 10$ and $m\\angle D = 40^\\circ$. The sides around the angle are in the same ratio, $6 \\div 3 = 2$ and $10 \\div 5 = 2$, and the angles between them are equal.\n\n{{figure 0}}\n\nDilate $\\triangle ABC$ by $2$: the copy has sides $6$ and $10$ around a $40^\\circ$ angle, the same as $\\triangle DEF$, so by SAS congruence the copy is congruent to $\\triangle DEF$. Hence $\\triangle ABC \\sim \\triangle DEF$. This is the **SAS similarity criterion**. The angle must be the one **between** the two sides; an angle elsewhere does not pin the triangle down. In this lesson we check SAS, apply it to triangles that share an angle, and find an unknown that makes it hold.",
@@ -2861,7 +2853,6 @@ export const combiningSimilarityCriteriaForTriangles: TopicDef = {
     { topic: "the-sss-similarity-criterion", weight: 0.2 },
     { topic: "proportions", weight: 0.3 },
   ],
-  xp: 15,
   standards: ["CCSS.HSG.SRT.B.5"],
   intro: t(
     "We now have three ways to prove triangles similar: AA, SSS and SAS. In a real problem nobody says which one to use; we look at what is known and pick the criterion whose parts are all there. Often the parts come from the figure itself: vertical angles, parallel lines, a shared angle or right angles.\n\nSay $\\triangle PQR$ has $PQ = 4$, $PR = 6$ and $m\\angle P = 30^\\circ$, and $\\triangle XYZ$ has $XY = 6$, $XZ = 9$ and $m\\angle X = 30^\\circ$. Only one pair of angles is known, so AA is out; the third sides are unknown, so SSS is out. But $6 \\div 4 = 1.5$ and $9 \\div 6 = 1.5$, and the $30^\\circ$ angles sit between those sides, so SAS proves $\\triangle PQR \\sim \\triangle XYZ$.\n\nIn this lesson we choose criteria, and use them on two classic figures: segments that cross between parallel lines, and shadows cast at the same moment.",
@@ -3932,7 +3923,6 @@ export const provingSimilarityStatements: TopicDef = {
     { topic: "combining-similarity-criteria-for-triangles", weight: 0.4 },
     { topic: "the-aa-similarity-criterion", weight: 0.3 },
   ],
-  xp: 15,
   standards: ["CCSS.HSG.SRT.B.5"],
   intro: t(
     "So far we have found similar triangles and used them to compute lengths. A proof writes the same reasoning down so that every claim is backed: each line is a statement, and next to it the reason that makes it true, a given fact, a definition or a theorem. Proofs about similarity follow one plan: collect the parts a criterion needs, apply the criterion, then read conclusions off the similarity.\n\nSay $\\overline{PS}$ and $\\overline{QR}$ cross at $T$, with $\\overline{PQ} \\parallel \\overline{RS}$, and we want $\\triangle TPQ \\sim \\triangle TSR$.\n\n1. $\\overline{PQ} \\parallel \\overline{RS}$: given.\n2. $\\angle PTQ \\cong \\angle STR$: vertical angles are congruent.\n3. $\\angle TPQ \\cong \\angle TSR$: alternate interior angles along $\\overline{PS}$.\n4. $\\triangle TPQ \\sim \\triangle TSR$: AA, from steps 2 and 3.\n\nOnce the triangles are similar, their corresponding angles are congruent and their corresponding sides proportional; these new facts can prove lines parallel or products of lengths equal. In this lesson we fill in the missing statements and reasons of such proofs.",
@@ -3991,7 +3981,6 @@ export const theMidpointTheorem: TopicDef = {
   ),
   prerequisites: ["the-sas-similarity-criterion", "equations-with-parentheses"],
   encompasses: [{ topic: "parallel-lines-and-transversals", weight: 0.2 }],
-  xp: 12,
   standards: ["CCSS.HSG.CO.C.10"],
   intro: t(
     "Mark the midpoints of two sides of a triangle and join them. The segment you get always runs parallel to the third side, and it is always exactly half as long. The reason is similarity: the segment cuts off a small triangle at the top whose two sides are half of the big triangle's sides around the same angle, so by SAS the small triangle is a half-size copy, with its third side half as long and turned the same way.\n\nIn $\\triangle PQR$ with $QR = 16$, let $M$ and $N$ be the midpoints of $\\overline{PQ}$ and $\\overline{PR}$. Then $MN = 16 \\div 2 = 8$ and $\\overline{MN} \\parallel \\overline{QR}$, whatever the other sides are. Going the other way, if a midsegment is $5$ long, the side parallel to it is $10$.\n\nIn this lesson we use the theorem to find lengths, to solve equations, to find the perimeter of the triangle the three midsegments make, and to find angles.",
@@ -4628,7 +4617,6 @@ export const provingTheMidpointTheorem: TopicDef = {
     { topic: "the-midpoint-theorem", weight: 0.3 },
     { topic: "slope-of-a-line", weight: 0.2 },
   ],
-  xp: 14,
   standards: ["CCSS.HSG.CO.C.10", "CCSS.HSG.GPE.B.4"],
   intro: t(
     "We have used the midpoint theorem: the segment joining the midpoints of two sides of a triangle is parallel to the third side and half as long. Now we see why it is true. The segment cuts off a small triangle at the top, and SAS shows that this triangle is a half-size copy of the whole.\n\nTake $\\triangle PQR$ with $PQ = 10$, $PR = 14$ and $QR = 12$, and let $M$ and $N$ be the midpoints of $\\overline{PQ}$ and $\\overline{PR}$. Then $PM = 5$ and $PN = 7$, so $5 \\div 10$ and $7 \\div 14$ are both $\\frac{1}{2}$, and the angle at $P$ lies between these sides in both triangles. By SAS, $\\triangle PMN \\sim \\triangle PQR$ with scale factor $\\frac{1}{2}$: so $MN = \\frac{1}{2} \\cdot 12 = 6$, and $\\angle PMN \\cong \\angle PQR$, which makes $\\overline{MN} \\parallel \\overline{QR}$.\n\nIn this lesson we write that argument as a two-column proof, prove the converse the same way, and check the theorem with coordinates.",
@@ -4784,7 +4772,6 @@ export const theTriangleProportionalityTheorem: TopicDef = {
   ),
   prerequisites: ["the-midpoint-theorem"],
   encompasses: [{ topic: "proportions", weight: 0.4 }],
-  xp: 14,
   standards: ["CCSS.HSG.SRT.B.4"],
   intro: t(
     "The midpoint theorem is about a segment through the midpoints. Move the segment up or down, keeping it parallel to the third side, and it still cuts off a triangle similar to the whole one, by AA. The two sides are then cut in the same ratio: if the cut is one third of the way down one side, it is one third of the way down the other.\n\nIn $\\triangle PQR$, let a line parallel to $\\overline{QR}$ meet $\\overline{PQ}$ at $M$ and $\\overline{PR}$ at $N$, with $PM = 3$, $MQ = 6$ and $PN = 4$. On $\\overline{PQ}$ the lower part is twice the upper part, $6 = 2 \\cdot 3$, so the same holds on $\\overline{PR}$: $NR = 2 \\cdot 4 = 8$.\n\nThis is the **triangle proportionality theorem**. In this lesson we use it with parts, with whole sides and with algebra, and use its converse to decide whether two segments are parallel.",

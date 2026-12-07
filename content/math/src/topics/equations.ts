@@ -33,7 +33,6 @@ export const oneStepEquationsAddition: TopicDef = withIntro(
     summary: t("Solve $x + a = b$ by doing the same to both sides.", "通过在两边做相同的运算解 $x + a = b$。"),
     prerequisites: ["evaluating-expressions"],
     encompasses: [{ topic: "subtracting-integers", weight: 0.3 }],
-    xp: 10,
     standards: ["CCSS.6.EE.B.7", "CCSS.7.EE.B.4.A"],
     knowledgePoints: [
       {
@@ -202,7 +201,6 @@ export const oneStepEquationsMultiplication: TopicDef = withIntro(
     summary: t("Solve $ax = b$ and $\\frac{x}{a} = b$.", "解 $ax = b$ 与 $\\frac{x}{a} = b$。"),
     prerequisites: ["one-step-equations-addition"],
     encompasses: [{ topic: "dividing-integers", weight: 0.5 }],
-    xp: 10,
     standards: ["CCSS.6.EE.B.7", "CCSS.7.EE.B.4.A"],
     knowledgePoints: [
       {
@@ -430,7 +428,6 @@ export const twoStepEquations: TopicDef = withIntro(
       { topic: "one-step-equations-multiplication", weight: 1 },
       { topic: "one-step-equations-addition", weight: 1 },
     ],
-    xp: 12,
     standards: ["CCSS.7.EE.B.4.A"],
     knowledgePoints: [
       {
@@ -618,7 +615,6 @@ export const equationsWithVariablesOnBothSides: TopicDef = withIntro(
       { topic: "two-step-equations", weight: 1 },
       { topic: "combining-like-terms", weight: 0.5 },
     ],
-    xp: 15,
     standards: ["CCSS.8.EE.C.7"],
     knowledgePoints: [
       {
@@ -832,7 +828,6 @@ export const equationsWithParentheses: TopicDef = withIntro(
     summary: t("Expand parentheses, then solve linear equations.", "先去括号，再解一元一次方程。"),
     prerequisites: ["equations-with-variables-on-both-sides", "simplifying-expressions"],
     encompasses: [{ topic: "simplifying-expressions", weight: 0.8 }],
-    xp: 15,
     standards: ["CCSS.8.EE.C.7.B"],
     knowledgePoints: [
       {

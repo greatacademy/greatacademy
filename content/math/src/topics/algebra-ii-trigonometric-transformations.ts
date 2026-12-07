@@ -763,7 +763,6 @@ const verticalTranslationsOfTrigonometricFunctions: TopicDef = {
     { topic: "graphing-sine-and-cosine", weight: 0.3 },
     { topic: "vertical-translations-of-functions", weight: 0.3 },
   ],
-  xp: 12,
   standards: ["CCSS.HSF.BF.B.3", "CCSS.HSF.IF.C.7e"],
   intro: t(
     `From vertical translations of functions you know that $y = f(x) + k$ is the graph of $y = f(x)$ moved up $k$ units, or down when $k < 0$. The waves $y = \\sin x$ and $y = \\cos x$ are functions like any other, so the same rule moves them up and down. This matters because most waves in the world do not swing around zero: a day's temperature swings around a typical value, and a rider on a Ferris wheel swings around the height of its center.
@@ -941,7 +940,6 @@ const verticalStretchesOfTrigonometricFunctions: TopicDef = {
   ),
   prerequisites: ["vertical-translations-of-trigonometric-functions", "vertical-stretches-of-functions"],
   encompasses: [{ topic: "vertical-stretches-of-functions", weight: 0.3 }],
-  xp: 13,
   standards: ["CCSS.HSF.BF.B.3", "CCSS.HSF.IF.C.7e"],
   intro: t(
     `From vertical stretches of functions you know that $y = a f(x)$ multiplies every output by $a$. Applied to $y = \\sin x$, this changes how far the wave swings from its midline, which is what separates a loud sound from a soft one, or a large Ferris wheel from a small one.
@@ -1104,7 +1102,6 @@ const horizontalTranslationsOfTrigonometricFunctions: TopicDef = {
   ),
   prerequisites: ["vertical-translations-of-trigonometric-functions", "horizontal-translations-of-functions"],
   encompasses: [{ topic: "horizontal-translations-of-functions", weight: 0.3 }],
-  xp: 14,
   standards: ["CCSS.HSF.BF.B.3", "CCSS.HSF.IF.C.7e"],
   intro: t(
     `From horizontal translations of functions you know that $y = f(x - h)$ is the graph of $y = f(x)$ moved right $h$ units. For a wave this changes when things happen: a tide that is high at three in the morning instead of at midnight is the same wave started later.
@@ -1253,7 +1250,6 @@ const horizontalStretchesOfTrigonometricFunctions: TopicDef = {
   ),
   prerequisites: ["vertical-stretches-of-trigonometric-functions", "horizontal-stretches-of-functions"],
   encompasses: [{ topic: "horizontal-stretches-of-functions", weight: 0.3 }],
-  xp: 14,
   standards: ["CCSS.HSF.BF.B.3", "CCSS.HSF.IF.C.7e"],
   intro: t(
     `From horizontal stretches of functions you know that $y = f(bx)$ squeezes the graph of $y = f(x)$ toward the $y$-axis by the factor $b$. For a wave this changes how often it repeats: a higher note vibrates more times per second, and a model of a day must repeat every $24$ hours, not every $2\\pi$.
@@ -1421,7 +1417,6 @@ const combiningGraphTransformationsOfSineAndCosine: TopicDef = {
     { topic: "vertical-stretches-of-trigonometric-functions", weight: 0.3 },
     { topic: "combining-graph-transformations-three-or-more-operations", weight: 0.3 },
   ],
-  xp: 18,
   standards: ["CCSS.HSF.BF.B.3", "CCSS.HSF.IF.C.7e", "CCSS.HSF.TF.B.5"],
   intro: t(
     `You can now shift and stretch a wave one way at a time, and from combining graph transformations you know how several of them act together. One formula, $y = a\\sin(b(x - c)) + d$, carries all four at once, so a single equation can describe any smooth wave: its height, how often it repeats, when it starts and where its center is.
@@ -1650,7 +1645,6 @@ const graphTransformationsOfTangentAndCotangent: TopicDef = {
     { topic: "horizontal-stretches-of-trigonometric-functions", weight: 0.3 },
     { topic: "graphing-tangent-and-cotangent", weight: 0.4 },
   ],
-  xp: 15,
   standards: ["CCSS.HSF.BF.B.3", "CCSS.HSF.IF.C.7e"],
   intro: t(
     `The shifts and stretches you used on sine and cosine work on any function, including $y = \\tan x$ and $y = \\cot x$. Two things are new. These functions repeat every $\\pi$, not $2\\pi$, and their graphs have vertical asymptotes, which move with the graph.
@@ -1746,7 +1740,6 @@ const combiningGraphTransformationsOfTangentAndCotangent: TopicDef = {
   ),
   prerequisites: ["graph-transformations-of-tangent-and-cotangent", "combining-graph-transformations-of-sine-and-cosine"],
   encompasses: [{ topic: "graph-transformations-of-tangent-and-cotangent", weight: 0.6 }],
-  xp: 16,
   standards: ["CCSS.HSF.BF.B.3", "CCSS.HSF.IF.C.7e"],
   intro: t(
     `For sine and cosine you combined all four transformations in $y = a\\sin(b(x - c)) + d$. Tangent and cotangent take the same form, $y = a\\tan(b(x - c)) + d$, with one change: the basic period is $\\pi$, so the period becomes $\\frac{\\pi}{b}$. Knowing the period and one asymptote places every branch.
@@ -1854,7 +1847,6 @@ const combiningGraphTransformationsOfSecantAndCosecant: TopicDef = {
   ),
   prerequisites: ["combining-graph-transformations-of-sine-and-cosine", "describing-properties-of-the-cosecant-function"],
   encompasses: [{ topic: "graphing-secant-and-cosecant", weight: 0.4 }],
-  xp: 16,
   standards: ["CCSS.HSF.BF.B.3", "CCSS.HSF.IF.C.7e"],
   intro: t(
     `Secant is the reciprocal of cosine and cosecant the reciprocal of sine, so their transformed graphs follow the transformed cosine and sine waves. Where the wave touches its top, the secant branch turns there and opens upward. Where the wave touches its bottom, the branch opens downward, and where the wave would be on its midline the reciprocal has an asymptote.
@@ -1982,7 +1974,6 @@ const graphingReflectionsOfTrigonometricFunctions: TopicDef = {
     "combining-reflections-with-other-graph-transformations",
   ],
   encompasses: [{ topic: "combining-reflections-with-other-graph-transformations", weight: 0.4 }],
-  xp: 15,
   standards: ["CCSS.HSF.BF.B.3", "CCSS.HSF.TF.A.4"],
   intro: t(
     `From reflections of functions you know that $y = -f(x)$ flips a graph over the $x$-axis and $y = f(-x)$ flips it over the $y$-axis. For the trigonometric functions the second flip is not new: each of them is either even or odd, so a reflection in the $y$-axis either changes nothing or acts like a reflection in the $x$-axis.
@@ -2121,7 +2112,6 @@ const graphingReflectionsThreeOrMore: TopicDef = {
   ),
   prerequisites: ["graphing-reflections-of-trigonometric-functions", "combining-graph-transformations-of-tangent-and-cotangent"],
   encompasses: [{ topic: "graphing-reflections-of-trigonometric-functions", weight: 0.6 }],
-  xp: 18,
   standards: ["CCSS.HSF.BF.B.3", "CCSS.HSF.IF.C.7e"],
   intro: t(
     `A negative coefficient in $y = a\\sin(b(x - c)) + d$ adds a reflection to the stretches and shifts. The reflection is in the midline $y = d$, so it changes where the highest and lowest points are, but not how high or low they are. This is how a model can start at its minimum, like a rider who boards a Ferris wheel at the bottom.
@@ -2269,7 +2259,6 @@ const propertiesOfTransformedSineAndCosineFunctions: TopicDef = {
     { topic: "combining-graph-transformations-of-sine-and-cosine", weight: 0.4 },
     { topic: "the-domain-and-range-of-transformed-functions", weight: 0.3 },
   ],
-  xp: 16,
   standards: ["CCSS.HSF.IF.B.4", "CCSS.HSF.IF.C.7e", "CCSS.HSF.TF.B.5"],
   intro: t(
     `Graphs are not always at hand, so it helps to read the properties of a transformed wave straight from its equation, in the form $y = a\\sin(bx + \\varphi) + d$ that often appears. The range comes from $|a|$ and $d$, the period from $b$, and the horizontal shift from $\\varphi$ and $b$ together.
@@ -2466,7 +2455,6 @@ const findingZerosAndExtremaOfTransformedSineAndCosineFunctions: TopicDef = {
     { topic: "properties-of-transformed-sine-and-cosine-functions", weight: 0.4 },
     { topic: "graphing-reflections-of-trigonometric-functions-three-or-more-transformations", weight: 0.3 },
   ],
-  xp: 18,
   standards: ["CCSS.HSF.IF.B.4", "CCSS.HSF.TF.B.7"],
   intro: t(
     `You know the maximum and minimum values of a transformed wave and where the plain sine and cosine reach them. To find where a transformed wave reaches them, or where it crosses the $x$-axis, name the input $\\theta$, find the angles $\\theta$ that work, and solve for $x$. This answers questions such as when a tide is highest or when the water reaches a given level.
@@ -2558,7 +2546,6 @@ const propertiesOfTransformedTangentAndCotangentFunctions: TopicDef = {
   ),
   prerequisites: ["properties-of-transformed-sine-and-cosine-functions"],
   encompasses: [{ topic: "combining-graph-transformations-of-tangent-and-cotangent", weight: 0.4 }],
-  xp: 16,
   standards: ["CCSS.HSF.IF.B.4", "CCSS.HSF.IF.C.7e"],
   intro: t(
     `The method you used for transformed sine and cosine, naming the input $\\theta$ and solving for $x$, also finds the period, asymptotes and zeros of $y = a\\tan(bx + \\varphi) + d$. The basic facts change: the period is $\\frac{\\pi}{b}$, tangent has asymptotes where $\\theta = \\frac{\\pi}{2} + k\\pi$, and it takes each value once per period.
@@ -2668,7 +2655,6 @@ const propertiesOfTransformedSecantAndCosecantFunctions: TopicDef = {
   ),
   prerequisites: ["properties-of-transformed-sine-and-cosine-functions"],
   encompasses: [{ topic: "combining-graph-transformations-of-secant-and-cosecant", weight: 0.4 }],
-  xp: 16,
   standards: ["CCSS.HSF.IF.B.4", "CCSS.HSF.IF.C.7e"],
   intro: t(
     `A transformed secant $y = a\\sec(bx + \\varphi) + d$ follows the wave $y = a\\cos(bx + \\varphi) + d$, and its properties come from that wave: the range lies outside the wave's band, the asymptotes are at the wave's midline crossings, and the turning points are at the wave's tops and bottoms.
@@ -2864,7 +2850,6 @@ const interpretingTrigonometricModels: TopicDef = {
     { topic: "finding-zeros-and-extrema-of-transformed-sine-and-cosine-functions", weight: 0.4 },
     { topic: "properties-of-transformed-sine-and-cosine-functions", weight: 0.3 },
   ],
-  xp: 15,
   standards: ["CCSS.HSF.TF.B.5", "CCSS.HSF.IF.B.4"],
   intro: t(
     `A trigonometric model is a transformed wave whose input is time. Everything you can read from the equation now has a meaning in the situation: the midline is the typical level, the amplitude is how far the quantity swings, the period is how long one cycle takes, and the times of the peaks come from solving for $t$.
@@ -3205,7 +3190,6 @@ const modelingWithTrigonometricFunctions: TopicDef = {
     { topic: "interpreting-trigonometric-models", weight: 0.3 },
     { topic: "combining-graph-transformations-of-sine-and-cosine", weight: 0.2 },
   ],
-  xp: 18,
   standards: ["CCSS.HSF.TF.B.5"],
   intro: t(
     `Interpreting a model reads the situation from the equation. Modeling goes the other way: from the greatest and least values, the length of a cycle and one starting fact, build $y = a\\cos(b(t - c)) + d$. Each piece of information fixes one parameter.

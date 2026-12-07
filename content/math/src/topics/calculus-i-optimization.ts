@@ -39,7 +39,6 @@ export const solvingOptimizationProblemsUsingDerivatives: TopicDef = {
   ),
   prerequisites: ["the-candidates-test"],
   encompasses: [{ topic: "the-candidates-test", weight: 0.3 }],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {
@@ -357,7 +356,6 @@ export const optimizationProblemsInvolvingSectorsOfCircles: TopicDef = {
   ),
   prerequisites: ["solving-optimization-problems-using-derivatives", "calculating-areas-of-sectors-using-radians"],
   encompasses: [{ topic: "solving-optimization-problems-using-derivatives", weight: 0.4 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -514,7 +512,6 @@ export const optimizationProblemsInvolvingBoxesAndTrays: TopicDef = {
   ),
   prerequisites: ["solving-optimization-problems-using-derivatives"],
   encompasses: [{ topic: "solving-optimization-problems-using-derivatives", weight: 0.4 }],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {
@@ -789,7 +786,6 @@ export const optimizationProblemsInvolvingCylinders: TopicDef = {
   ),
   prerequisites: ["solving-optimization-problems-using-derivatives", "surface-areas-of-cylinders"],
   encompasses: [{ topic: "solving-optimization-problems-using-derivatives", weight: 0.4 }],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {
@@ -915,7 +911,6 @@ export const optimizingDistances: TopicDef = {
   ),
   prerequisites: ["solving-optimization-problems-using-derivatives", "the-distance-formula"],
   encompasses: [{ topic: "solving-optimization-problems-using-derivatives", weight: 0.4 }],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {
@@ -1097,7 +1092,6 @@ export const optimizingDistancesToCurves: TopicDef = {
   ),
   prerequisites: ["optimizing-distances"],
   encompasses: [{ topic: "optimizing-distances", weight: 0.5 }],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {
@@ -1285,7 +1279,6 @@ export const optimizationProblemsWithInscribedShapes: TopicDef = {
   ),
   prerequisites: ["solving-optimization-problems-using-derivatives"],
   encompasses: [{ topic: "solving-optimization-problems-using-derivatives", weight: 0.4 }],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {
@@ -1492,7 +1485,6 @@ export const optimizationProblemsInEconomics: TopicDef = {
   ),
   prerequisites: ["solving-optimization-problems-using-derivatives"],
   encompasses: [{ topic: "solving-optimization-problems-using-derivatives", weight: 0.4 }],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {
@@ -1701,7 +1693,6 @@ export const newtonsMethod: TopicDef = {
   ),
   prerequisites: ["approximating-functions-using-local-linearity-and-linearization"],
   encompasses: [{ topic: "approximating-functions-using-local-linearity-and-linearization", weight: 0.2 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1847,7 +1838,6 @@ export const newtonsMethodForOptimizingSingleVariableFunctions: TopicDef = {
     { topic: "newtons-method", weight: 0.5 },
     { topic: "using-differentiation-to-calculate-critical-points", weight: 0.2 },
   ],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2002,7 +1992,6 @@ export const calculatingVelocityForStraightLineMotionUsingDifferentiation: Topic
   ),
   prerequisites: ["rates-of-change-in-applied-contexts"],
   encompasses: [{ topic: "rates-of-change-in-applied-contexts", weight: 0.4 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2254,7 +2243,6 @@ export const calculatingAccelerationForStraightLineMotionUsingDifferentiation: T
   ),
   prerequisites: ["calculating-velocity-for-straight-line-motion-using-differentiation"],
   encompasses: [{ topic: "calculating-velocity-for-straight-line-motion-using-differentiation", weight: 0.4 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2404,7 +2392,6 @@ export const determiningCharacteristicsOfMovingObjectsUsingDifferentiation: Topi
   ),
   prerequisites: ["calculating-acceleration-for-straight-line-motion-using-differentiation"],
   encompasses: [{ topic: "calculating-acceleration-for-straight-line-motion-using-differentiation", weight: 0.4 }],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {
@@ -2570,7 +2557,6 @@ export const newtonsSecondLaw: TopicDef = {
   ),
   prerequisites: ["calculating-acceleration-for-straight-line-motion-using-differentiation"],
   encompasses: [{ topic: "calculating-acceleration-for-straight-line-motion-using-differentiation", weight: 0.4 }],
-  xp: 8,
   standards: [],
   knowledgePoints: [
     {

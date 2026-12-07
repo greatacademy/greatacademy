@@ -1691,7 +1691,6 @@ const linkingWordsOfContrast: TopicDef = {
   ),
   prerequisites: ["subordinating-conjunctions", "b2-words-linking-1"],
   encompasses: [{ topic: "subordinating-conjunctions", weight: 0.3 }],
-  xp: 30,
   strand: "grammar",
   knowledgePoints: [
     point(

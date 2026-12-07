@@ -425,7 +425,6 @@ export const playTopics4: readonly TopicDef[] = [
     ),
     prerequisites: after("parts-of-stories-and-poems"),
     encompasses: [],
-    xp: 14,
     strand: "reading",
     knowledgePoints: [
       point(
@@ -466,7 +465,6 @@ export const playTopics4: readonly TopicDef[] = [
     ),
     prerequisites: ["parts-of-a-play"],
     encompasses: [{ topic: "parts-of-a-play", weight: 0.3 }],
-    xp: 14,
     strand: "reading",
     knowledgePoints: [
       point(
@@ -507,7 +505,6 @@ export const playTopics4: readonly TopicDef[] = [
     ),
     prerequisites: after("parts-of-a-play", "retelling-key-events"),
     encompasses: [{ topic: "parts-of-a-play", weight: 0.2 }],
-    xp: 14,
     strand: "reading",
     knowledgePoints: [
       point(
@@ -543,7 +540,6 @@ export const playTopics4: readonly TopicDef[] = [
     ),
     prerequisites: after("character-change"),
     encompasses: [{ topic: "characters", weight: 0.2 }],
-    xp: 14,
     strand: "reading",
     knowledgePoints: [
       point(

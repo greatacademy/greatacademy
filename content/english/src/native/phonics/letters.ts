@@ -299,7 +299,6 @@ const capitals = phonicsTopic({
     "路口的红牌子上写着 **STOP**。故事书里，同一个词写成 **stop**。大大的 **S** 和小小的 **s** 是同一个字母。\n\n每个字母都有大号和小号两种样子。像 **Sam** 这样的名字开头用大写，路牌上常常全用大写。我们先给单个大写和小写配对，再来认全大写的词。",
   ),
   prerequisites: [],
-  xp: 8,
   knowledgePoints: [
     point(
       "matching-capital-and-small-letters",
@@ -432,7 +431,6 @@ const alphabeticalOrder = phonicsTopic({
   ),
   prerequisites: ["capital-and-small-letters"],
   encompasses: [{ topic: "capital-and-small-letters", weight: 0.2 }],
-  xp: 8,
   knowledgePoints: [
     point(
       "the-next-letter",
@@ -514,7 +512,6 @@ const firstAndLast = phonicsTopic({
   ),
   prerequisites: ["capital-and-small-letters"],
   encompasses: [{ topic: "capital-and-small-letters", weight: 0.2 }],
-  xp: 8,
   knowledgePoints: [
     point(
       "the-first-letter",

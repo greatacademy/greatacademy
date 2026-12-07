@@ -258,7 +258,6 @@ export const caeGappedText: TopicDef = examTopic({
   strand: "reading",
   prerequisites: ["fce-gapped-text"],
   encompasses: [{ topic: "fce-gapped-text", weight: 0.3 }],
-  xp: 12,
   points: [
     point(
       "cae-filling-one-gap",

@@ -817,7 +817,6 @@ const presentPerfectEverNever: TopicDef = {
     { topic: "past-simple-irregular", weight: 0.3 },
     { topic: "have-and-has", weight: 0.2 },
   ],
-  xp: 20,
   strand: "grammar",
   knowledgePoints: [
     point(

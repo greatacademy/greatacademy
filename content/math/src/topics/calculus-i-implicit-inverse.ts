@@ -133,7 +133,6 @@ export const implicitDifferentiation: TopicDef = {
     { topic: "the-chain-rule-for-differentiation", weight: 0.3 },
     { topic: "the-product-rule-for-differentiation", weight: 0.2 },
   ],
-  xp: 12,
   standards: [],
   intro: t(
     `The chain rule differentiates a power of an inner function: $\\frac{d}{dx}\\left(g(x)\\right)^{2} = 2g(x)g'(x)$. When $y$ is a function of $x$, the same rule gives $\\frac{d}{dx} y^{2} = 2y\\frac{dy}{dx}$, even if $y$ is never written out. For the circle $x^{2} + y^{2} = 25$, differentiating both sides gives
@@ -399,7 +398,6 @@ export const calculatingSlopesOfCirclesEllipsesAndParabolas: TopicDef = {
   ),
   prerequisites: ["implicit-differentiation", "equations-of-ellipses-centered-at-the-origin"],
   encompasses: [{ topic: "implicit-differentiation", weight: 0.5 }],
-  xp: 12,
   standards: [],
   intro: t(
     `An ellipse centered at the origin can be written without fractions: $\\frac{x^{2}}{25} + \\frac{y^{2}}{9} = 1$ becomes $9x^{2} + 25y^{2} = 225$. Implicit differentiation then gives its slope at every point:
@@ -585,7 +583,6 @@ export const calculatingDyDxUsingDxDy: TopicDef = {
   ),
   prerequisites: ["implicit-differentiation"],
   encompasses: [{ topic: "implicit-differentiation", weight: 0.3 }],
-  xp: 10,
   standards: [],
   intro: t(
     `Implicit differentiation works when $x$ is written in terms of $y$. For $x = y^{3} + 2y$, differentiating both sides with respect to $x$ gives
@@ -731,7 +728,6 @@ export const differentiatingInverseFunctions: TopicDef = {
     { topic: "calculating-dy-dx-using-dx-dy", weight: 0.4 },
     { topic: "calculating-the-inverse-of-a-function", weight: 0.2 },
   ],
-  xp: 12,
   standards: [],
   intro: t(
     `When $x$ is a function of $y$, $\\frac{dy}{dx}$ is the reciprocal of $\\frac{dx}{dy}$. An inverse function is exactly this situation. The inverse of $f(x) = x^{3} + 1$ is $y = (x - 1)^{\\frac{1}{3}}$, and $y = f^{-1}(x)$ means $x = y^{3} + 1$, so
@@ -953,7 +949,6 @@ export const differentiatingAnInverseFunctionAtAPoint: TopicDef = {
   ),
   prerequisites: ["differentiating-inverse-functions"],
   encompasses: [{ topic: "differentiating-inverse-functions", weight: 0.6 }],
-  xp: 12,
   standards: [],
   intro: t(
     `The rule $\\left(f^{-1}\\right)'(b) = \\frac{1}{f'(a)}$, where $f(a) = b$, needs only one point of $f$ and the slope there, not a formula for the inverse. The function $f(x) = x^{3} + x$ is increasing, but solving $y = x^{3} + x$ for $x$ is hard. Still, $f(2) = 10$ and $f'(2) = 3(2)^{2} + 1 = 13$, so
@@ -1125,7 +1120,6 @@ export const differentiatingInverseTrigonometricFunctions: TopicDef = {
   ),
   prerequisites: ["differentiating-inverse-functions", "evaluating-expressions-containing-inverse-trigonometric-functions"],
   encompasses: [],
-  xp: 12,
   standards: [],
   intro: t(
     `The inverse rule applies to $\\arcsin x$, the inverse of $\\sin x$ on $\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$. If $y = \\arcsin x$, then $\\sin y = x$, and differentiating gives $\\cos y\\,\\frac{dy}{dx} = 1$. At $x = \\frac{1}{2}$, $y = \\frac{\\pi}{6}$ and $\\cos y = \\frac{\\sqrt{3}}{2}$, so
@@ -1321,7 +1315,6 @@ export const differentiatingInverseReciprocalTrigonometricFunctions: TopicDef = 
   summary: t("Differentiate arccot, arcsec and arccsc, and evaluate their derivatives.", "对 arccot、arcsec、arccsc 求导并计算导数值。"),
   prerequisites: ["differentiating-inverse-trigonometric-functions"],
   encompasses: [{ topic: "differentiating-inverse-trigonometric-functions", weight: 0.2 }],
-  xp: 10,
   standards: [],
   intro: t(
     `The derivative of $\\arctan x$ is $\\frac{1}{1 + x^{2}}$. Since $\\operatorname{arccot} x = \\frac{\\pi}{2} - \\arctan x$, the constant $\\frac{\\pi}{2}$ drops out and
@@ -1478,7 +1471,6 @@ export const differentiatingInverseHyperbolicFunctions: TopicDef = {
   ),
   prerequisites: ["differentiating-inverse-trigonometric-functions", "the-inverse-hyperbolic-functions"],
   encompasses: [],
-  xp: 10,
   standards: [],
   intro: t(
     `The derivative of $\\arcsin x$ came from differentiating $\\sin y = x$. The same steps work for $y = \\operatorname{arsinh} x$: from $\\sinh y = x$, $\\cosh y\\,\\frac{dy}{dx} = 1$, and $\\cosh y = \\sqrt{1 + \\sinh^{2} y} = \\sqrt{1 + x^{2}}$, so
@@ -1644,7 +1636,6 @@ export const differentiatingInverseReciprocalHyperbolicFunctions: TopicDef = {
   summary: t("Differentiate arsech, arcsch and arcoth, and evaluate their derivatives.", "对 arsech、arcsch、arcoth 求导并计算导数值。"),
   prerequisites: ["differentiating-inverse-hyperbolic-functions"],
   encompasses: [{ topic: "differentiating-inverse-hyperbolic-functions", weight: 0.2 }],
-  xp: 10,
   standards: [],
   intro: t(
     `For $|x| > 1$, $\\operatorname{arcoth} x = \\operatorname{artanh}\\frac{1}{x}$. The chain rule, with the derivative $\\frac{1}{1 - u^{2}}$ of $\\operatorname{artanh} u$ and $u = \\frac{1}{x}$, gives
@@ -1873,7 +1864,6 @@ export const logarithmicDifferentiation: TopicDef = {
     { topic: "implicit-differentiation", weight: 0.3 },
     { topic: "the-chain-rule-with-logarithmic-functions", weight: 0.3 },
   ],
-  xp: 12,
   standards: [],
   intro: t(
     `Implicit differentiation handles an equation in $x$ and $y$, and the chain rule gives $\\frac{d}{dx}\\ln y = \\frac{1}{y}\\frac{dy}{dx}$. Together they differentiate $y = x^{x}$, which is neither a power of $x$ nor an exponential with a fixed base. Take logarithms, $\\ln y = x\\ln x$, and differentiate both sides:
@@ -2021,7 +2011,6 @@ export const furtherLogarithmicDifferentiation: TopicDef = {
   summary: t("Differentiate products and quotients of powers by taking logarithms first.", "先取对数，再对幂的乘积与商求导。"),
   prerequisites: ["logarithmic-differentiation"],
   encompasses: [{ topic: "logarithmic-differentiation", weight: 0.5 }],
-  xp: 12,
   standards: [],
   intro: t(
     `Logarithmic differentiation also helps when there is no variable exponent. Logarithms turn products into sums, so for $y = x^{2}(x + 1)^{3}$,

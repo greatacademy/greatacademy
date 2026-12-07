@@ -156,7 +156,6 @@ const blending: TopicDef = {
   ),
   prerequisites: ["reading-words-with-blends"],
   encompasses: [],
-  xp: 10,
   strand: "listening",
   knowledgePoints: [
     point(
@@ -308,7 +307,6 @@ const longOrShort: TopicDef = {
   ),
   prerequisites: ["hearing-words-with-silent-e"],
   encompasses: [],
-  xp: 10,
   strand: "listening",
   knowledgePoints: [
     point(

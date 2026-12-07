@@ -146,7 +146,6 @@ function bookTopic(book: BookData, after: string): TopicDef {
     ),
     prerequisites: [after],
     encompasses: [],
-    xp: 15,
     practiceOnly: true,
     strand: "reading",
     knowledgePoints: [

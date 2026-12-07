@@ -90,7 +90,6 @@ export const caeMultipleChoiceCloze: TopicDef = examTopic({
   strand: "vocabulary",
   prerequisites: ["fce-multiple-choice-cloze"],
   encompasses: [{ topic: "fce-multiple-choice-cloze", weight: 0.3 }],
-  xp: 8,
   points: [
     point(
       "cae-fixed-phrases",
@@ -304,7 +303,6 @@ export const caeOpenCloze: TopicDef = examTopic({
     { topic: "fce-open-cloze", weight: 0.3 },
     { topic: "inversion-after-negative-adverbs", weight: 0.2 },
   ],
-  xp: 8,
   points: [
     point(
       "cae-structure-words",
@@ -527,7 +525,6 @@ export const caeWordFormation: TopicDef = examTopic({
   strand: "vocabulary",
   prerequisites: ["fce-word-formation"],
   encompasses: [{ topic: "fce-word-formation", weight: 0.3 }],
-  xp: 8,
   points: [
     point(
       "cae-word-classes",
@@ -963,7 +960,6 @@ export const caeKeyWordTransformations: TopicDef = examTopic({
     { topic: "fce-key-word-transformations", weight: 0.3 },
     { topic: "inversion-after-negative-adverbs", weight: 0.2 },
   ],
-  xp: 10,
   points: [
     point(
       "cae-grammar-transformations",

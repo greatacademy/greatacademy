@@ -72,7 +72,6 @@ export const keyVocabularyCloze: TopicDef = examTopic({
   strand: "vocabulary",
   prerequisites: ["a2-words-common-words"],
   encompasses: [{ topic: "a2-words-common-words", weight: 0.2 }],
-  xp: 6,
   points: [
     point(
       "key-word-partners",
@@ -292,7 +291,6 @@ export const keyOpenCloze: TopicDef = examTopic({
     { topic: "coordinating-conjunctions", weight: 0.2 },
     { topic: "possessive-pronouns", weight: 0.2 },
   ],
-  xp: 6,
   points: [
     point(
       "key-grammar-words",

@@ -123,7 +123,6 @@ function readingAloudTopic(grade: number): TopicDef {
     ),
     prerequisites: [after],
     encompasses: [],
-    xp: 10,
     strand: "speaking",
     spoken: LANGUAGE,
     knowledgePoints: [

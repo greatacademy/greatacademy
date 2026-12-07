@@ -517,7 +517,6 @@ export const identifyingThreeDimensionalShapes: TopicDef = {
   ),
   prerequisites: ["polygons"],
   encompasses: [],
-  xp: 10,
   standards: ["CCSS.HSG.GMD.B.4"],
   intro: t(
     `A polygon is flat: it has a length and a width, but no thickness. Most objects around us also have a height, and their shapes are **solids**, shapes in three dimensions. Many solids are built from a polygon in one of two ways.
@@ -854,7 +853,6 @@ export const facesVerticesAndEdgesOfPolyhedrons: TopicDef = {
   ),
   prerequisites: ["identifying-three-dimensional-shapes"],
   encompasses: [],
-  xp: 12,
   intro: t(
     `A polyhedron is built from three kinds of parts. A **face** is one of its flat polygons, an **edge** is a segment where two faces meet, and a **vertex** is a corner where edges meet. Counting them one by one is slow and easy to get wrong, since the back of the solid is hidden. It is faster to count in groups, following how the solid is built.
 
@@ -1117,7 +1115,6 @@ export const netsOfPolyhedrons: TopicDef = {
   ),
   prerequisites: ["faces-vertices-and-edges-of-polyhedrons"],
   encompasses: [{ topic: "identifying-three-dimensional-shapes", weight: 0.2 }],
-  xp: 12,
   standards: ["CCSS.6.G.A.4"],
   intro: t(
     `Cut a cardboard box along some of its edges and press it flat: the faces stay joined edge to edge, and the box becomes one flat pattern. Such a pattern is a **net** of the solid. Folding it back along the same edges rebuilds the solid, so a net has exactly the faces of the solid, each once.
@@ -1501,7 +1498,6 @@ export const findingSurfaceAreasUsingNets: TopicDef = {
     { topic: "areas-of-triangles", weight: 0.3 },
     { topic: "area-of-a-rectangle-by-multiplying", weight: 0.4 },
   ],
-  xp: 14,
   standards: ["CCSS.6.G.A.4"],
   intro: t(
     `How much wrapping paper covers a box exactly, with no overlap? The paper must cover every face once, so the answer is the total area of the faces: the **surface area** of the solid. It is measured in square units, like any area.
@@ -1889,7 +1885,6 @@ export const eulersFormulaForPolyhedra: TopicDef = {
   ),
   prerequisites: ["faces-vertices-and-edges-of-polyhedrons"],
   encompasses: [],
-  xp: 12,
   intro: t(
     `Counting the faces $F$, vertices $V$ and edges $E$ of prisms and pyramids, a pattern shows up. A triangular prism has $V = 6$, $E = 9$ and $F = 5$, and $6 - 9 + 5 = 2$. A square pyramid has $V = 5$, $E = 8$ and $F = 5$, and $5 - 8 + 5 = 2$ again.
 
@@ -2138,7 +2133,6 @@ export const theFivePlatonicSolids: TopicDef = {
   ),
   prerequisites: ["eulers-formula-for-polyhedra"],
   encompasses: [],
-  xp: 14,
   intro: t(
     `In the plane there is a regular polygon with any number of sides: an equilateral triangle, a square, a regular pentagon, and so on without end. In space, the corresponding solids are the **regular polyhedra**, also called **Platonic solids** after the Greek philosopher Plato: every face is the same regular polygon, and the same number of faces meets at every vertex. One might expect endlessly many of them too, but there are only five.
 
@@ -2521,7 +2515,6 @@ export const volumesOfCubes: TopicDef = {
   ),
   prerequisites: ["identifying-three-dimensional-shapes", "square-roots-and-cube-roots"],
   encompasses: [{ topic: "powers-of-integers", weight: 0.2 }],
-  xp: 10,
   standards: ["CCSS.6.G.A.2"],
   intro: t(
     `The area of a flat shape counts the unit squares that cover it: a $3 \\times 3$ square holds $9$ of them. A solid also has a size, the room it takes up, and it is measured the same way, by counting **unit cubes**: cubes whose edges are $1$ unit long. That count is the **volume** of the solid, in cubic units such as cubic centimeters, $\\text{cm}^3$.
@@ -2795,7 +2788,6 @@ export const surfaceAreasOfCubes: TopicDef = {
   ),
   prerequisites: ["finding-surface-areas-using-nets", "volumes-of-cubes"],
   encompasses: [{ topic: "square-roots-and-cube-roots", weight: 0.3 }],
-  xp: 10,
   intro: t(
     `How much paper does it take to cover a cube-shaped gift box with edges of $10$ cm, with no overlap? Unfold the box: its net is $6$ squares, one for each face, and each of them is $10 \\times 10 = 100\\text{ cm}^2$:
 
@@ -3026,7 +3018,6 @@ export const faceDiagonalsOfCubes: TopicDef = {
   ),
   prerequisites: ["volumes-of-cubes", "rationalizing-denominators", "the-pythagorean-theorem"],
   encompasses: [{ topic: "the-pythagorean-theorem", weight: 0.3 }],
-  xp: 12,
   intro: t(
     `A cube-shaped box has edges of $3$ cm. How long a straight stick can lie flat on its bottom? The longest line on a square face runs from one corner to the opposite corner: a **face diagonal**.
 
@@ -3217,7 +3208,6 @@ export const diagonalsOfCubes: TopicDef = {
     { topic: "face-diagonals-of-cubes", weight: 0.3 },
     { topic: "the-pythagorean-theorem", weight: 0.2 },
   ],
-  xp: 12,
   intro: t(
     `A cube-shaped box has edges of $6$ cm. Lying flat on the bottom, a pencil can be as long as a face diagonal, $6\\sqrt{2} \\approx 8.49$ cm. But tilted up from one bottom corner to the opposite top corner, it can be longer still: that line through the inside of the box is the cube's **diagonal**, also called a space diagonal.
 
@@ -3519,7 +3509,6 @@ export const volumesOfRectangularSolids: TopicDef = {
   ),
   prerequisites: ["volumes-of-cubes"],
   encompasses: [],
-  xp: 10,
   standards: ["CCSS.5.MD.C.5"],
   intro: t(
     `A cube's volume counts the unit cubes in it layer by layer, and a box that is not a cube is counted the same way. Fill a box $5$ cm long, $3$ cm deep and $2$ cm high with centimeter cubes. The bottom layer is a $5 \\times 3$ rectangle of cubes, $15$ of them, and $2$ layers fill the box:
@@ -3739,7 +3728,6 @@ export const surfaceAreasOfRectangularSolids: TopicDef = {
   ),
   prerequisites: ["surface-areas-of-cubes", "volumes-of-rectangular-solids"],
   encompasses: [{ topic: "finding-surface-areas-using-nets", weight: 0.4 }],
-  xp: 12,
   intro: t(
     `A cube's six faces are all the same square, but a box's are not. Take a box $6$ cm long, $2$ cm wide and $4$ cm high. Its top and bottom are $6 \\times 2$ rectangles, its front and back $6 \\times 4$, and its two ends $2 \\times 4$:
 
@@ -3958,7 +3946,6 @@ export const diagonalsOfRectangularSolids: TopicDef = {
   ),
   prerequisites: ["diagonals-of-cubes", "volumes-of-rectangular-solids"],
   encompasses: [{ topic: "the-pythagorean-theorem", weight: 0.5 }],
-  xp: 14,
   intro: t(
     `Will an umbrella $70$ cm long fit inside a suitcase $60$ cm long, $20$ cm wide and $30$ cm high? It is longer than every edge, but it does not have to lie along an edge. The longest straight line inside the case runs from a bottom corner to the opposite top corner, and two right triangles give its length, just as for a cube.
 
@@ -4170,7 +4157,6 @@ export const theDistanceFormulaInThreeDimensions: TopicDef = {
     { topic: "the-distance-formula", weight: 0.5 },
     { topic: "solving-equations-with-square-roots", weight: 0.2 },
   ],
-  xp: 14,
   intro: t(
     `In the plane, a point needs two coordinates. In space it needs three: put the origin in a corner of a room, measure $x$ along one wall, $y$ along the other, and $z$ straight up. A lamp $4$ m along the first wall, $3$ m along the second and $12$ m up is the point $(4, 3, 12)$.
 
@@ -4457,7 +4443,6 @@ export const volumesOfPyramids: TopicDef = {
   ),
   prerequisites: ["volumes-of-rectangular-solids", "area-of-triangles"],
   encompasses: [{ topic: "area-of-rectangles-and-squares", weight: 0.2 }],
-  xp: 12,
   standards: ["CCSS.HSG.GMD.A.3"],
   intro: t(
     `Take a box with a $3 \\times 3$ cm square base and a height of $4$ cm, and a pyramid on the same base with the same height, its apex right above the center of the base. Fill the pyramid with sand and pour it into the box: it takes exactly three pyramids to fill the box.
@@ -4682,7 +4667,6 @@ export const surfaceAreasOfPyramids: TopicDef = {
     { topic: "finding-surface-areas-using-nets", weight: 0.5 },
     { topic: "area-of-triangles", weight: 0.3 },
   ],
-  xp: 14,
   intro: t(
     `A tent shaped like a square pyramid has a floor $6$ m on each side, and each of its four walls is a triangle that rises $5$ m from the middle of its bottom edge to the top. How much canvas is in the tent, floor included?
 
@@ -4987,7 +4971,6 @@ export const surfaceAreasAndVolumesOfSimilarSolids: TopicDef = {
   ),
   prerequisites: ["surface-areas-of-rectangular-solids", "proportions"],
   encompasses: [{ topic: "square-roots-and-cube-roots", weight: 0.3 }],
-  xp: 14,
   intro: t(
     `Build a cube with $4$ cm edges out of cubes with $2$ cm edges. Every edge of the big cube is twice as long, so it takes $2$ small cubes along each edge: $2 \\cdot 2 \\cdot 2 = 8$ small cubes in all.
 
@@ -5266,7 +5249,6 @@ export const volumesOfCylinders: TopicDef = {
   ),
   prerequisites: ["volumes-of-rectangular-solids", "areas-of-circles"],
   encompasses: [{ topic: "areas-of-circles", weight: 0.5 }],
-  xp: 12,
   standards: ["CCSS.8.G.C.9"],
   intro: t(
     `A stack of coins is a cylinder. Picture a can with radius $4$ cm and height $10$ cm as a stack of round layers, each $1$ cm thick.
@@ -5556,7 +5538,6 @@ export const surfaceAreasOfCylinders: TopicDef = {
     { topic: "the-circumference-of-a-circle", weight: 0.4 },
     { topic: "areas-of-circles", weight: 0.3 },
   ],
-  xp: 12,
   intro: t(
     `How much tin does it take to make a can with radius $5$ cm and height $12$ cm, lids included? Peel off the label and lay it flat: it is a rectangle. Its height is the can's height, $12$ cm, and its width wrapped once around the can, so it is the circumference $2\\pi \\cdot 5 = 10\\pi$ cm, about $31.4$ cm.
 
@@ -5816,7 +5797,6 @@ export const volumesOfRightCones: TopicDef = {
   ),
   prerequisites: ["volumes-of-cylinders", "volumes-of-pyramids"],
   encompasses: [{ topic: "volumes-of-cylinders", weight: 0.3 }],
-  xp: 12,
   standards: ["CCSS.8.G.C.9"],
   intro: t(
     `Take a cylindrical glass with radius $6$ cm and height $5$ cm, and a cone with the same base and the same height. Fill the cone with water and pour it into the glass: after three cones, the glass is full.
@@ -6096,7 +6076,6 @@ export const slantHeightsOfRightCones: TopicDef = {
     { topic: "the-pythagorean-theorem", weight: 0.6 },
     { topic: "simplifying-square-roots", weight: 0.3 },
   ],
-  xp: 12,
   intro: t(
     `A party hat is a cone with radius $9$ cm and height $12$ cm. How long is the hat measured along its side, from the tip down to the rim?
 
@@ -6336,7 +6315,6 @@ export const surfaceAreasOfRightCones: TopicDef = {
   summary: t("Find the lateral area πrl and the surface area πr² + πrl of a right cone.", "求圆锥的侧面积 πrl 和表面积 πr² + πrl。"),
   prerequisites: ["slant-heights-of-right-cones", "surface-areas-of-cylinders"],
   encompasses: [{ topic: "slant-heights-of-right-cones", weight: 0.4 }],
-  xp: 14,
   intro: t(
     `A paper cup shaped like a cone has radius $4$ cm and slant height $12$ cm. Cut it straight up its side and flatten it: the paper becomes a sector, a slice of a circle whose radius is the slant height, $12$ cm.
 
@@ -6580,7 +6558,6 @@ export const volumesOfSpheres: TopicDef = {
   ),
   prerequisites: ["volumes-of-cylinders"],
   encompasses: [{ topic: "square-roots-and-cube-roots", weight: 0.3 }],
-  xp: 12,
   standards: ["CCSS.8.G.C.9"],
   intro: t(
     `A ball with radius $5$ cm just fits in a cylindrical can: the can has radius $5$ cm and height $10$ cm, the ball's diameter. How much of the can does the ball fill?
@@ -6775,7 +6752,6 @@ export const surfaceAreasOfSpheres: TopicDef = {
   ),
   prerequisites: ["volumes-of-spheres"],
   encompasses: [{ topic: "square-roots-and-cube-roots", weight: 0.3 }],
-  xp: 12,
   intro: t(
     `Cut an orange with radius $4$ cm in half and trace its round cut face four times on paper: four circles of radius $4$ cm. Peel the orange and lay the pieces of peel on the circles: they fill all four, just about exactly.
 
@@ -7021,7 +6997,6 @@ export const conicalFrustums: TopicDef = {
   ),
   prerequisites: ["surface-areas-of-right-cones"],
   encompasses: [{ topic: "volumes-of-right-cones", weight: 0.4 }],
-  xp: 16,
   intro: t(
     `A bucket is a cone with its tip cut off. Take one with a rim of radius $10$ cm, a bottom of radius $5$ cm, and a height of $12$ cm. Extend its sloping side until it meets in a point: since the radius halves over $12$ cm, it shrinks to nothing $12$ cm further on.
 
@@ -7278,7 +7253,6 @@ export const volumesOfRevolution: TopicDef = {
   ),
   prerequisites: ["volumes-of-right-cones", "volumes-of-spheres", "the-coordinate-plane"],
   encompasses: [{ topic: "volumes-of-right-cones", weight: 0.3 }],
-  xp: 14,
   standards: ["CCSS.HSG.GMD.B.4"],
   intro: t(
     `Spin a paper right triangle on a stick taped along one leg, fast, and you see a solid cone. Take legs of $4$ cm and $3$ cm, with the stick along the $4$ cm leg. That leg stays where it is and becomes the height. The $3$ cm leg, at a right angle to the stick, sweeps a circle of radius $3$ cm: the base. The slanted side sweeps the curved surface between the base and the tip.

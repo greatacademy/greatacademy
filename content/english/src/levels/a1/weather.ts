@@ -637,7 +637,6 @@ const itForWeather: TopicDef = {
     { topic: "present-continuous", weight: 0.2 },
     { topic: "a1-words-weather", weight: 0.3 },
   ],
-  xp: 15,
   strand: "grammar",
   knowledgePoints: [
     point(

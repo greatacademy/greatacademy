@@ -289,7 +289,6 @@ export const graphingReciprocalFunctions: TopicDef = {
   ),
   prerequisites: ["inverse-variation", "unbounded-behavior-of-functions-near-a-point"],
   encompasses: [{ topic: "inverse-variation", weight: 0.4 }],
-  xp: 14,
   standards: ["CCSS.HSF.IF.C.7.D"],
   intro: t(
     `Sharing a fixed amount makes each share smaller as the number of sharers grows: $8$ cookies shared by $x$ children give each child $y = \\frac{8}{x}$ cookies. Taken for every real $x \\ne 0$, this is a **reciprocal function**, and its graph is made of the points with $xy = 8$, such as $(1, 8)$, $(2, 4)$, $(4, 2)$ and $(-2, -4)$.
@@ -685,7 +684,6 @@ export const graphTransformationsOfReciprocalFunctions: TopicDef = {
   ),
   prerequisites: ["graphing-reciprocal-functions", "combining-graph-transformations-two-operations"],
   encompasses: [{ topic: "combining-graph-transformations-two-operations", weight: 0.3 }],
-  xp: 14,
   standards: ["CCSS.HSF.BF.B.3", "CCSS.HSF.IF.C.7.D"],
   intro: t(
     `Moving a graph moves everything on it, the asymptotes included. Shifting $y = \\frac{1}{x}$ right $1$ unit and up $2$ units gives $y = \\frac{1}{x - 1} + 2$. The point $(1, 1)$ moves to $(2, 3)$, and the asymptotes $x = 0$ and $y = 0$ move to $x = 1$ and $y = 2$.
@@ -978,7 +976,6 @@ export const combiningGraphTransformationsOfReciprocalFunctions: TopicDef = {
     { topic: "graph-transformations-of-reciprocal-functions", weight: 0.6 },
     { topic: "combining-reflections-with-other-graph-transformations", weight: 0.4 },
   ],
-  xp: 16,
   standards: ["CCSS.HSF.BF.B.3", "CCSS.HSF.IF.C.7.D"],
   intro: t(
     `Stretches and reflections combine with shifts. $y = -\\frac{2}{x + 1} + 3$ is $y = \\frac{1}{x}$ shifted left $1$ unit, with its outputs multiplied by $-2$ (a stretch by $2$ and a reflection in the $x$-axis), then shifted up $3$ units. Follow the point $(1, 1)$ through the three steps: $(1, 1) \\to (0, 1) \\to (0, -2) \\to (0, 1)$.
@@ -1271,7 +1268,6 @@ export const domainAndRangeOfTransformedReciprocalFunctions: TopicDef = {
     "splitting-rational-expressions-into-terms",
   ],
   encompasses: [],
-  xp: 16,
   standards: ["CCSS.HSF.IF.A.1", "CCSS.HSF.IF.C.7.D"],
   intro: t(
     `A reciprocal function misses one input and one output. For $f(x) = \\frac{2}{x - 4} + 1$, the input $4$ makes the denominator $0$, and the output $1$ would need $\\frac{2}{x - 4} = 0$, which never happens. So the domain is all real numbers except $4$, and the range is all real numbers except $1$. These are the two asymptotes.
@@ -1581,7 +1577,6 @@ export const inversesOfReciprocalFunctions: TopicDef = {
   ),
   prerequisites: ["domain-and-range-of-transformed-reciprocal-functions", "calculating-the-inverse-of-a-function"],
   encompasses: [{ topic: "calculating-the-inverse-of-a-function", weight: 0.4 }],
-  xp: 16,
   standards: ["CCSS.HSF.BF.B.4.A"],
   intro: t(
     `Undoing a reciprocal function gives another reciprocal function. $f(x) = \\frac{3}{x} + 1$ divides $3$ by the input and adds $1$. To undo it, subtract $1$ and divide $3$ by the result, so $f^{-1}(x) = \\frac{3}{x - 1}$.
@@ -1938,7 +1933,6 @@ export const findingIntersectionsOfLinesAndReciprocalFunctions: TopicDef = {
     { topic: "finding-intersections-of-lines-and-quadratic-functions", weight: 0.3 },
     { topic: "solving-systems-of-nonlinear-equations", weight: 0.3 },
   ],
-  xp: 16,
   standards: ["CCSS.HSA.REI.C.7", "CCSS.HSA.REI.D.11"],
   intro: t(
     `Where a line crosses the graph of a reciprocal function, both equations hold at once. For $y = 2x - 2$ and $y = \\frac{4}{x}$, set the expressions equal and multiply by $x$:

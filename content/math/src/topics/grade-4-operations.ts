@@ -163,7 +163,6 @@ export const productsAndFactors: TopicDef = {
   ),
   prerequisites: ["division-facts-to-100"],
   encompasses: [],
-  xp: 8,
   standards: ["CCSS.3.OA.A.4", "CCSS.4.OA.B.4"],
   knowledgePoints: [
     point(
@@ -255,7 +254,6 @@ export const factorsOfANumber: TopicDef = {
   ),
   prerequisites: ["products-and-factors"],
   encompasses: [{ topic: "products-and-factors", weight: 0.5 }],
-  xp: 12,
   standards: ["CCSS.4.OA.B.4"],
   knowledgePoints: [
     point(
@@ -415,7 +413,6 @@ export const multiplesOfANumber: TopicDef = {
   ),
   prerequisites: ["products-and-factors"],
   encompasses: [],
-  xp: 10,
   standards: ["CCSS.4.OA.B.4"],
   knowledgePoints: [
     point(
@@ -570,7 +567,6 @@ export const leastCommonMultipleByListing: TopicDef = {
   ),
   prerequisites: ["multiples-of-a-number"],
   encompasses: [{ topic: "multiples-of-a-number", weight: 0.6 }],
-  xp: 10,
   standards: ["CCSS.4.OA.B.4"],
   knowledgePoints: [
     point(
@@ -669,7 +665,6 @@ export const connectingFactorsAndMultiples: TopicDef = {
     { topic: "factors-of-a-number", weight: 0.4 },
     { topic: "multiples-of-a-number", weight: 0.4 },
   ],
-  xp: 10,
   standards: ["CCSS.4.OA.B.4"],
   knowledgePoints: [
     point(
@@ -796,7 +791,6 @@ export const greatestCommonFactorByListing: TopicDef = {
   ),
   prerequisites: ["factors-of-a-number"],
   encompasses: [{ topic: "factors-of-a-number", weight: 0.6 }],
-  xp: 10,
   standards: ["CCSS.4.OA.B.4"],
   knowledgePoints: [
     point(
@@ -959,7 +953,6 @@ export const multiplyingBy10100And1000: TopicDef = {
   ),
   prerequisites: ["multiplying-by-multiples-of-10"],
   encompasses: [],
-  xp: 10,
   standards: ["CCSS.4.NBT.A.1", "CCSS.5.NBT.A.2"],
   knowledgePoints: [
     point(
@@ -1096,7 +1089,6 @@ export const rewritingNumbersEndingInZeros: TopicDef = {
   ),
   prerequisites: ["multiplying-by-10-100-and-1000"],
   encompasses: [{ topic: "multiplying-by-10-100-and-1000", weight: 0.5 }],
-  xp: 10,
   standards: ["CCSS.4.NBT.A.1"],
   knowledgePoints: [
     point(
@@ -1246,7 +1238,6 @@ export const multiplyingNumbersEndingInZeros: TopicDef = {
     { topic: "rewriting-numbers-ending-in-zeros", weight: 0.5 },
     { topic: "multiplying-by-10-100-and-1000", weight: 0.5 },
   ],
-  xp: 12,
   standards: ["CCSS.4.NBT.B.5"],
   knowledgePoints: [
     point(
@@ -1397,7 +1388,6 @@ export const multiplyingUsingRepeatedAddition: TopicDef = {
   ),
   prerequisites: ["products-and-factors"],
   encompasses: [],
-  xp: 10,
   standards: ["CCSS.3.OA.A.1", "CCSS.4.NBT.B.5"],
   knowledgePoints: [
     point(
@@ -1557,7 +1547,6 @@ export const multiplyingUsingRepeatedSubtraction: TopicDef = {
   ),
   prerequisites: ["multiplying-using-repeated-addition", "multiplying-numbers-ending-in-zeros"],
   encompasses: [],
-  xp: 10,
   standards: ["CCSS.4.NBT.B.5"],
   knowledgePoints: [
     point(
@@ -1671,7 +1660,6 @@ export const estimatingMultiDigitMultiplication: TopicDef = {
   ),
   prerequisites: ["multiplying-numbers-ending-in-zeros"],
   encompasses: [{ topic: "multiplying-numbers-ending-in-zeros", weight: 0.6 }],
-  xp: 10,
   standards: ["CCSS.4.NBT.B.5", "CCSS.4.OA.A.3"],
   knowledgePoints: [
     point(
@@ -1852,7 +1840,6 @@ export const twoDigitByOneDigitMultiplicationUsingAreaModels: TopicDef = {
   ),
   prerequisites: ["multiplying-numbers-ending-in-zeros"],
   encompasses: [{ topic: "multiplying-numbers-ending-in-zeros", weight: 0.4 }],
-  xp: 12,
   standards: ["CCSS.4.NBT.B.5"],
   knowledgePoints: [
     point(
@@ -1947,7 +1934,6 @@ export const multiDigitByOneDigitMultiplicationUsingAreaModels: TopicDef = {
   ),
   prerequisites: ["two-digit-by-one-digit-multiplication-using-area-models"],
   encompasses: [{ topic: "two-digit-by-one-digit-multiplication-using-area-models", weight: 0.8 }],
-  xp: 12,
   standards: ["CCSS.4.NBT.B.5"],
   knowledgePoints: [
     point(
@@ -2046,7 +2032,6 @@ export const twoDigitByOneDigitMultiplicationUsingPlaceValue: TopicDef = {
   ),
   prerequisites: ["two-digit-by-one-digit-multiplication-using-area-models"],
   encompasses: [],
-  xp: 12,
   standards: ["CCSS.4.NBT.B.5"],
   knowledgePoints: [
     point(
@@ -2197,7 +2182,6 @@ export const multiDigitByOneDigitMultiplicationUsingPlaceValue: TopicDef = {
   ),
   prerequisites: ["two-digit-by-one-digit-multiplication-using-place-value"],
   encompasses: [{ topic: "two-digit-by-one-digit-multiplication-using-place-value", weight: 0.8 }],
-  xp: 12,
   standards: ["CCSS.4.NBT.B.5"],
   knowledgePoints: [
     point(
@@ -2282,7 +2266,6 @@ export const twoDigitByTwoDigitMultiplicationUsingAreaModels: TopicDef = {
     { topic: "two-digit-by-one-digit-multiplication-using-area-models", weight: 0.6 },
     { topic: "multiplying-numbers-ending-in-zeros", weight: 0.4 },
   ],
-  xp: 14,
   standards: ["CCSS.4.NBT.B.5"],
   knowledgePoints: [
     point(
@@ -2393,7 +2376,6 @@ export const twoDigitByTwoDigitMultiplicationUsingPlaceValue: TopicDef = {
   ),
   prerequisites: ["two-digit-by-two-digit-multiplication-using-area-models", "two-digit-by-one-digit-multiplication-using-place-value"],
   encompasses: [{ topic: "two-digit-by-one-digit-multiplication-using-place-value", weight: 0.7 }],
-  xp: 15,
   standards: ["CCSS.4.NBT.B.5"],
   knowledgePoints: [
     point(
@@ -2530,7 +2512,6 @@ export const relationshipBetweenMultiplicationAndDivision: TopicDef = {
   ),
   prerequisites: ["products-and-factors"],
   encompasses: [],
-  xp: 10,
   standards: ["CCSS.3.OA.B.6", "CCSS.3.OA.C.7"],
   knowledgePoints: [
     point(
@@ -2650,7 +2631,6 @@ export const understandingRemaindersUsingModels: TopicDef = {
   ),
   prerequisites: ["relationship-between-multiplication-and-division"],
   encompasses: [{ topic: "relationship-between-multiplication-and-division", weight: 0.3 }],
-  xp: 8,
   standards: ["CCSS.4.NBT.B.6"],
   knowledgePoints: [
     point(
@@ -2750,7 +2730,6 @@ export const findingRemainders: TopicDef = {
   ),
   prerequisites: ["understanding-remainders-using-models"],
   encompasses: [{ topic: "understanding-remainders-using-models", weight: 0.6 }],
-  xp: 10,
   standards: ["CCSS.4.NBT.B.6"],
   knowledgePoints: [
     point(
@@ -2841,7 +2820,6 @@ export const dividendsDivisorsQuotientsAndRemainders: TopicDef = {
   ),
   prerequisites: ["finding-remainders"],
   encompasses: [],
-  xp: 10,
   standards: ["CCSS.4.NBT.B.6"],
   knowledgePoints: [
     point(
@@ -3001,7 +2979,6 @@ export const divisionWithRemainders: TopicDef = {
     { topic: "dividends-divisors-quotients-and-remainders", weight: 0.2 },
     { topic: "finding-remainders", weight: 0.8 },
   ],
-  xp: 10,
   standards: ["CCSS.4.NBT.B.6"],
   knowledgePoints: [
     point(
@@ -3145,7 +3122,6 @@ export const interpretingRemaindersInContext: TopicDef = {
   ),
   prerequisites: ["division-with-remainders"],
   encompasses: [{ topic: "division-with-remainders", weight: 0.7 }],
-  xp: 12,
   standards: ["CCSS.4.OA.A.3"],
   knowledgePoints: [
     point(
@@ -3266,7 +3242,6 @@ export const dividingBy10100And1000: TopicDef = {
   ),
   prerequisites: ["multiplying-by-10-100-and-1000", "relationship-between-multiplication-and-division"],
   encompasses: [],
-  xp: 10,
   standards: ["CCSS.4.NBT.B.6", "CCSS.5.NBT.A.2"],
   knowledgePoints: [
     point(
@@ -3508,7 +3483,6 @@ export const dividingByOneDigitNumbersUsingMultiplication: TopicDef = {
     { topic: "relationship-between-multiplication-and-division", weight: 0.5 },
     { topic: "two-digit-by-one-digit-multiplication-using-place-value", weight: 0.3 },
   ],
-  xp: 12,
   standards: ["CCSS.4.NBT.B.6"],
   knowledgePoints: [
     point(
@@ -3614,7 +3588,6 @@ export const dividingUsingPlaceValueStrategies: TopicDef = {
   ),
   prerequisites: ["dividing-by-one-digit-numbers-using-multiplication", "dividing-by-10-100-and-1000"],
   encompasses: [{ topic: "dividing-by-one-digit-numbers-using-multiplication", weight: 0.6 }],
-  xp: 12,
   standards: ["CCSS.4.NBT.B.6"],
   knowledgePoints: [
     point(
@@ -3734,7 +3707,6 @@ export const estimatingMultiDigitDivision: TopicDef = {
   ),
   prerequisites: ["dividing-by-10-100-and-1000"],
   encompasses: [],
-  xp: 10,
   standards: ["CCSS.4.NBT.B.6"],
   knowledgePoints: [
     point(
@@ -3861,7 +3833,6 @@ export const twoDigitByOneDigitDivisionUsingAreaModels: TopicDef = {
   ),
   prerequisites: ["dividing-by-one-digit-numbers-using-multiplication"],
   encompasses: [{ topic: "dividing-by-one-digit-numbers-using-multiplication", weight: 0.6 }],
-  xp: 12,
   standards: ["CCSS.4.NBT.B.6"],
   knowledgePoints: [
     point(
@@ -3906,7 +3877,6 @@ export const multiDigitByOneDigitDivisionUsingAreaModels: TopicDef = {
   ),
   prerequisites: ["two-digit-by-one-digit-division-using-area-models", "dividing-by-10-100-and-1000"],
   encompasses: [{ topic: "two-digit-by-one-digit-division-using-area-models", weight: 0.8 }],
-  xp: 12,
   standards: ["CCSS.4.NBT.B.6"],
   knowledgePoints: [
     point(
@@ -3951,7 +3921,6 @@ export const moreMultiDigitByOneDigitDivisionUsingAreaModels: TopicDef = {
   ),
   prerequisites: ["multi-digit-by-one-digit-division-using-area-models"],
   encompasses: [{ topic: "multi-digit-by-one-digit-division-using-area-models", weight: 0.8 }],
-  xp: 14,
   standards: ["CCSS.4.NBT.B.6"],
   knowledgePoints: [
     point(
@@ -3996,7 +3965,6 @@ export const twoDigitByOneDigitDivisionUsingPartialQuotients: TopicDef = {
   ),
   prerequisites: ["two-digit-by-one-digit-division-using-area-models"],
   encompasses: [],
-  xp: 12,
   standards: ["CCSS.4.NBT.B.6"],
   knowledgePoints: [
     point(
@@ -4097,7 +4065,6 @@ export const twoDigitByOneDigitDivisionWithRemaindersUsingPartialQuotients: Topi
     { topic: "two-digit-by-one-digit-division-using-partial-quotients", weight: 0.8 },
     { topic: "division-with-remainders", weight: 0.5 },
   ],
-  xp: 12,
   standards: ["CCSS.4.NBT.B.6"],
   knowledgePoints: [
     point(
@@ -4182,7 +4149,6 @@ export const multiDigitByOneDigitDivisionUsingPartialQuotients: TopicDef = {
     { topic: "two-digit-by-one-digit-division-with-remainders-using-partial-quotients", weight: 0.8 },
     { topic: "dividing-using-place-value-strategies", weight: 0.5, nonAncestor: true },
   ],
-  xp: 15,
   standards: ["CCSS.4.NBT.B.6"],
   knowledgePoints: [
     point(

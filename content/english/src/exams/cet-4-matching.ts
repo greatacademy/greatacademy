@@ -359,7 +359,6 @@ export const cet4Matching: TopicDef = examTopic({
     { topic: "main-idea", weight: 0.2 },
     { topic: "supporting-details", weight: 0.2 },
   ],
-  xp: 12,
   points: [
     point(
       "cet-4-matching-details",

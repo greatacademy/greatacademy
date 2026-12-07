@@ -425,7 +425,6 @@ export const petMatching: TopicDef = examTopic({
   strand: "reading",
   prerequisites: ["key-matching"],
   encompasses: [{ topic: "key-matching", weight: 0.3 }],
-  xp: 10,
   points: [
     point(
       "pet-matching-places",

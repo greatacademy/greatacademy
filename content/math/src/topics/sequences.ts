@@ -118,7 +118,6 @@ export const introductionToSequences: TopicDef = {
   ),
   prerequisites: ["evaluating-expressions"],
   encompasses: [{ topic: "evaluating-expressions", weight: 0.3 }],
-  xp: 10,
   standards: ["CCSS.HSF.IF.A.3"],
   intro: t(
     `We can evaluate an expression such as $3n + 1$ for any value of $n$. Many quantities come as a list in order: the seats in the rows of a hall, front to back, or a savings balance week by week. In such a list the position of each number matters as much as its value.
@@ -376,7 +375,6 @@ export const recursiveSequences: TopicDef = {
   summary: t("Compute terms of a sequence defined by a recursive formula, forward and backward.", "由递推公式向前、向后计算数列的项。"),
   prerequisites: ["introduction-to-sequences", "one-step-equations-multiplication"],
   encompasses: [{ topic: "one-step-equations-multiplication", weight: 0.2 }],
-  xp: 12,
   standards: ["CCSS.HSF.IF.A.3"],
   intro: t(
     `An explicit formula computes each term of a sequence from its index. Many sequences are more naturally described by how each term comes from the one before it: a stack that grows by $5$ cm with every box, or a number that is tripled and then reduced by $4$ at each stage.
@@ -614,7 +612,6 @@ export const fibonacciSequences: TopicDef = {
   summary: t("Compute terms of sequences in which each term depends on the two before it.", "计算每一项由前两项决定的数列。"),
   prerequisites: ["recursive-sequences"],
   encompasses: [{ topic: "recursive-sequences", weight: 0.5 }],
-  xp: 12,
   standards: ["CCSS.HSF.IF.A.3"],
   intro: t(
     `The recursive rules so far computed each term from the one just before it. Some sequences look back further: in the **Fibonacci sequence** each term is the sum of the two terms before it,
@@ -804,7 +801,6 @@ export const arithmeticSequences: TopicDef = {
   ),
   prerequisites: ["introduction-to-sequences"],
   encompasses: [{ topic: "subtracting-integers", weight: 0.3 }],
-  xp: 12,
   standards: ["CCSS.HSF.IF.A.3", "CCSS.HSF.LE.A.2"],
   intro: t(
     `We can read the terms of a sequence and compute them from a formula. The simplest way for a sequence to grow is by the same amount every time: a row of seats with $4$ more in each row, or a savings box that gets $4$ dollars every week:
@@ -973,7 +969,6 @@ export const recursiveFormulasForArithmeticSequences: TopicDef = {
   ),
   prerequisites: ["arithmetic-sequences", "recursive-sequences"],
   encompasses: [{ topic: "arithmetic-sequences", weight: 0.4 }],
-  xp: 10,
   standards: ["CCSS.HSF.BF.A.2"],
   intro: t(
     `An arithmetic sequence adds its common difference $d$ to get from each term to the next, and a recursive formula gives a first term and a rule for the next term. Put together, every arithmetic sequence has a recursive formula of the same shape:
@@ -1142,7 +1137,6 @@ export const nthTermOfAnArithmeticSequence: TopicDef = {
   summary: t("Use and write the explicit formula $a_n = a_1 + (n - 1)d$.", "使用并写出通项公式 $a_n = a_1 + (n - 1)d$。"),
   prerequisites: ["arithmetic-sequences", "simplifying-expressions"],
   encompasses: [{ topic: "arithmetic-sequences", weight: 0.5 }],
-  xp: 14,
   standards: ["CCSS.HSF.BF.A.2", "CCSS.HSF.LE.A.2"],
   intro: t(
     `An arithmetic sequence adds its common difference $d$ at every step, so any term can be reached from the first by counting steps. For $4, 9, 14, \\ldots$, where $d = 5$:
@@ -1324,7 +1318,6 @@ export const explicitAndRecursiveArithmeticFormulas: TopicDef = {
   ),
   prerequisites: ["recursive-formulas-for-arithmetic-sequences", "nth-term-of-an-arithmetic-sequence"],
   encompasses: [{ topic: "nth-term-of-an-arithmetic-sequence", weight: 0.5 }],
-  xp: 12,
   standards: ["CCSS.HSF.BF.A.2"],
   intro: t(
     `An arithmetic sequence can be described in two ways: recursively, by $a_1$ and the rule $a_n = a_{n-1} + d$, or explicitly, by $a_n = a_1 + (n - 1)d$, which simplifies to $a_n = dn + c$. The recursive formula shows the step from one term to the next; the explicit one reaches any term at once.
@@ -1481,7 +1474,6 @@ export const arithmeticSequencesFromTwoTerms: TopicDef = {
   ),
   prerequisites: ["nth-term-of-an-arithmetic-sequence"],
   encompasses: [{ topic: "nth-term-of-an-arithmetic-sequence", weight: 0.7 }],
-  xp: 15,
   standards: ["CCSS.HSF.BF.A.2", "CCSS.HSF.LE.A.2"],
   intro: t(
     `The formula $a_n = a_1 + (n - 1)d$ needs the first term and the common difference. Often neither is given, only two terms somewhere along the sequence, such as $a_4 = 5$ and $a_9 = 30$. Two terms are enough, because the same counting of steps works between any two terms, not only from $a_1$.
@@ -1669,7 +1661,6 @@ export const indexOfATermInAnArithmeticSequence: TopicDef = {
     { topic: "nth-term-of-an-arithmetic-sequence", weight: 0.5 },
     { topic: "two-step-equations", weight: 0.5 },
   ],
-  xp: 12,
   standards: ["CCSS.HSF.LE.A.2"],
   intro: t(
     `The explicit formula of an arithmetic sequence turns a position $n$ into a term $a_n$. The reverse question is just as common: which position holds a given value? In $4, 10, 16, \\ldots$, is $178$ a term, and if so, which one?
@@ -1846,7 +1837,6 @@ export const solvingForVariablesInArithmeticSequences: TopicDef = {
     { topic: "equations-with-parentheses", weight: 0.6 },
     { topic: "arithmetic-sequences", weight: 0.3 },
   ],
-  xp: 14,
   standards: ["CCSS.HSF.LE.A.2", "CCSS.HSA.REI.B.3"],
   intro: t(
     `An arithmetic sequence is one where every step adds the same common difference, so consecutive terms always have equal differences. That fact can be used the other way round. If the terms contain an unknown, the equal differences give an equation for it.
@@ -2031,7 +2021,6 @@ export const modelingWithArithmeticSequences: TopicDef = {
   summary: t("Solve problems about quantities that change by the same amount at each step.", "解决每一步都变化相同数量的实际问题。"),
   prerequisites: ["index-of-a-term-in-an-arithmetic-sequence", "arithmetic-sequences-from-two-terms"],
   encompasses: [{ topic: "arithmetic-sequences-from-two-terms", weight: 0.4 }],
-  xp: 15,
   standards: ["CCSS.HSF.BF.A.2", "CCSS.HSF.LE.A.2"],
   intro: t(
     `We can now find any term of an arithmetic sequence, find which term has a given value, and rebuild a sequence from two of its terms. Many everyday quantities behave exactly like such a sequence: they change by the same amount at each step, such as each row, each week, each chair or each day.
@@ -2193,7 +2182,6 @@ export const geometricSequences: TopicDef = {
   summary: t("Recognize geometric sequences, find the common ratio and continue the sequence.", "识别等比数列，求公比并写出后续的项。"),
   prerequisites: ["arithmetic-sequences", "operations-with-rational-numbers"],
   encompasses: [],
-  xp: 12,
   standards: ["CCSS.HSF.IF.A.3", "CCSS.HSF.LE.A.2"],
   intro: t(
     `An arithmetic sequence grows by adding the same number at every step. Many quantities grow differently: they are multiplied by the same number at every step. A population of cells that triples every hour goes
@@ -2406,7 +2394,6 @@ export const nthTermOfAGeometricSequence: TopicDef = {
     { topic: "geometric-sequences", weight: 0.5 },
     { topic: "powers-of-rational-numbers", weight: 0.3 },
   ],
-  xp: 14,
   standards: ["CCSS.HSF.BF.A.2", "CCSS.HSF.LE.A.2"],
   intro: t(
     `A geometric sequence moves from term to term by multiplying by the common ratio $r$. To reach a far term, such as the $10$th term of $4, 8, 16, \\ldots$, we could multiply by $2$ nine times. But repeated multiplication by the same number is exactly what a power writes in one go:
@@ -2583,7 +2570,6 @@ export const recursiveFormulasForGeometricSequences: TopicDef = {
   ),
   prerequisites: ["nth-term-of-a-geometric-sequence", "recursive-formulas-for-arithmetic-sequences"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSF.BF.A.2"],
   intro: t(
     `An arithmetic sequence has two descriptions: an explicit formula $a_n = a_1 + (n - 1)d$, and a recursive one, $a_1$ together with the rule $a_n = a_{n-1} + d$. A geometric sequence has the same two, and we already know its explicit formula $a_n = a_1 r^{n-1}$. Its recursive formula says just how the sequence is built: start from the first term and multiply by the common ratio each time.
@@ -2927,7 +2913,6 @@ export const geometricSequencesFromTwoTerms: TopicDef = {
     { topic: "nth-term-of-a-geometric-sequence", weight: 0.5 },
     { topic: "square-roots-and-cube-roots", weight: 0.4 },
   ],
-  xp: 15,
   standards: ["CCSS.HSF.LE.A.2"],
   intro: t(
     `The formula $a_n = a_1 r^{n-1}$ needs the first term and the common ratio. When only two terms are known, say $a_3 = 12$ and $a_6 = 96$, the steps between them still tell the story. From $a_3$ to $a_6$ the sequence is multiplied by $r$ three times, so
@@ -3083,7 +3068,6 @@ export const indexOfATermInAGeometricSequence: TopicDef = {
   summary: t("Find which term of a geometric sequence has a given value.", "求等比数列中取给定值的是第几项。"),
   prerequisites: ["nth-term-of-a-geometric-sequence"],
   encompasses: [{ topic: "nth-term-of-a-geometric-sequence", weight: 0.5 }],
-  xp: 12,
   standards: ["CCSS.HSF.LE.A.2"],
   intro: t(
     `The explicit formula $a_n = a_1 r^{n-1}$ turns a position into a term. The reverse question asks which position holds a given value: in $2, 10, 50, \\ldots$, which term is $1250$?

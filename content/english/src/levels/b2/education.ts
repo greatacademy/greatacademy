@@ -1681,7 +1681,6 @@ const mixedConditionals: TopicDef = {
   ),
   prerequisites: ["third-conditional"],
   encompasses: [{ topic: "third-conditional", weight: 0.4 }],
-  xp: 30,
   strand: "grammar",
   knowledgePoints: [
     point(

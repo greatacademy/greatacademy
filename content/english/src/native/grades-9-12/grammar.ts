@@ -113,7 +113,6 @@ export const grammarTopics912: readonly TopicDef[] = [
     ),
     prerequisites: ["run-ons-and-comma-splices", "appositives"],
     encompasses: [{ topic: "run-ons-and-comma-splices", weight: 0.3 }],
-    xp: 16,
     strand: "writing",
     knowledgePoints: [
       point(
@@ -170,7 +169,6 @@ export const grammarTopics912: readonly TopicDef[] = [
       { topic: "participial-phrases", weight: 0.2 },
       { topic: "parallel-structure", weight: 0.2 },
     ],
-    xp: 16,
     strand: "grammar",
     knowledgePoints: [
       point(
@@ -211,7 +209,6 @@ export const grammarTopics912: readonly TopicDef[] = [
     ),
     prerequisites: ["verb-moods"],
     encompasses: [{ topic: "verb-moods", weight: 0.3 }],
-    xp: 16,
     strand: "grammar",
     knowledgePoints: [
       point(
@@ -252,7 +249,6 @@ export const grammarTopics912: readonly TopicDef[] = [
     ),
     prerequisites: ["participial-phrases"],
     encompasses: [{ topic: "participial-phrases", weight: 0.3 }],
-    xp: 16,
     strand: "grammar",
     knowledgePoints: [
       point(
@@ -297,7 +293,6 @@ export const grammarTopics912: readonly TopicDef[] = [
     ),
     prerequisites: ["relative-clauses"],
     encompasses: [{ topic: "relative-clauses", weight: 0.2 }],
-    xp: 16,
     strand: "grammar",
     knowledgePoints: [
       point(
@@ -341,7 +336,6 @@ export const grammarTopics912: readonly TopicDef[] = [
       { topic: "citing-textual-evidence", weight: 0.3 },
       { topic: "punctuating-dialogue", weight: 0.2 },
     ],
-    xp: 16,
     strand: "writing",
     knowledgePoints: [
       point(
@@ -398,7 +392,6 @@ export const grammarTopics912: readonly TopicDef[] = [
     ),
     prerequisites: ["simple-compound-and-complex-sentences"],
     encompasses: [{ topic: "simple-compound-and-complex-sentences", weight: 0.1 }],
-    xp: 16,
     strand: "grammar",
     knowledgePoints: [
       point(
@@ -450,7 +443,6 @@ export const grammarTopics912: readonly TopicDef[] = [
       { topic: "periodic-and-cumulative-sentences", weight: 0.3 },
       { topic: "varying-sentence-openings", weight: 0.3 },
     ],
-    xp: 18,
     strand: "writing",
     knowledgePoints: [
       point(

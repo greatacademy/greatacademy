@@ -1682,7 +1682,6 @@ const futureForms: TopicDef = {
     { topic: "will-for-the-future", weight: 0.3 },
     { topic: "present-perfect-or-past-simple", weight: 0.2 },
   ],
-  xp: 30,
   strand: "grammar",
   knowledgePoints: [
     point(

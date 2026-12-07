@@ -509,7 +509,6 @@ export const argumentTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["fact-and-opinion"],
     encompasses: [{ topic: "fact-and-opinion", weight: 0.3 }],
-    xp: 10,
     knowledgePoints: [
       point(
         "finding-the-claim",
@@ -557,7 +556,6 @@ export const argumentTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["claims"],
     encompasses: [{ topic: "claims", weight: 0.3 }],
-    xp: 12,
     knowledgePoints: [
       point(
         "relevant-evidence",
@@ -605,7 +603,6 @@ export const argumentTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["evidence"],
     encompasses: [{ topic: "evidence", weight: 0.3 }],
-    xp: 12,
     knowledgePoints: [
       point(
         "connecting-evidence-to-claim",
@@ -653,7 +650,6 @@ export const argumentTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["reasoning"],
     encompasses: [{ topic: "reasoning", weight: 0.2 }],
-    xp: 12,
     knowledgePoints: [
       point(
         "finding-the-counterclaim",

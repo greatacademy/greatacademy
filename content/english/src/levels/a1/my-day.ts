@@ -569,7 +569,6 @@ const thirdPersonS: TopicDef = {
   ),
   prerequisites: ["present-simple", "he-she-and-it"],
   encompasses: [{ topic: "present-simple", weight: 0.5 }],
-  xp: 20,
   strand: "grammar",
   knowledgePoints: [
     point(
@@ -767,7 +766,6 @@ const adverbsOfFrequency: TopicDef = {
   ),
   prerequisites: ["present-simple", "a1-words-how-often"],
   encompasses: [{ topic: "a1-words-how-often", weight: 0.4 }],
-  xp: 15,
   strand: "grammar",
   knowledgePoints: [
     point(
@@ -886,7 +884,6 @@ const routinesWriting: TopicDef = {
     { topic: "third-person-s", weight: 0.4 },
     { topic: "writing-capitals-and-periods", weight: 0.2 },
   ],
-  xp: 20,
   strand: "writing",
   knowledgePoints: [
     point(

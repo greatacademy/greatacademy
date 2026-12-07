@@ -292,7 +292,6 @@ export const theLawOfSines: TopicDef = {
   ),
   prerequisites: ["calculating-angles-in-right-triangles-using-trigonometry", "angles-of-a-triangle"],
   encompasses: [{ topic: "angles-of-a-triangle", weight: 0.1 }],
-  xp: 18,
   standards: ["CCSS.HSG.SRT.D.10", "CCSS.HSG.SRT.D.11"],
   intro: t(
     `You can solve right triangles with sine, cosine and tangent, and you know the angles of a triangle add up to $180^\\circ$. Most triangles in surveying and navigation have no right angle. The law of sines links each side to the sine of the angle opposite it, so two angles and a side, or two sides and an angle opposite one of them, fix the rest of the triangle.
@@ -674,7 +673,6 @@ export const theLawOfCosines: TopicDef = {
   ),
   prerequisites: ["the-law-of-sines"],
   encompasses: [],
-  xp: 16,
   standards: ["CCSS.HSG.SRT.D.10", "CCSS.HSG.SRT.D.11"],
   intro: t(
     `You can use the law of sines when a side and its opposite angle are both known, and you know the Pythagorean theorem. When two sides and the angle between them are known, or all three sides, no side comes with its opposite angle. The law of cosines handles these cases: it is the Pythagorean theorem with a correction for an angle that is not right.
@@ -873,7 +871,6 @@ export const theAreaOfAGeneralTriangle: TopicDef = {
   ),
   prerequisites: ["calculating-areas-of-right-triangles-using-trigonometry", "the-law-of-cosines"],
   encompasses: [{ topic: "calculating-areas-of-right-triangles-using-trigonometry", weight: 0.5 }],
-  xp: 15,
   standards: ["CCSS.HSG.SRT.D.9"],
   intro: t(
     `You can find the area of a right triangle with trigonometry, and you know the area of a triangle is half the base times the height. In any triangle the height from a vertex is a side times the sine of an angle. That gives the area from two sides and the angle between them, without measuring the height.
@@ -1126,7 +1123,6 @@ export const modelingUsingTheLawOfSines: TopicDef = {
   ),
   prerequisites: ["the-law-of-sines", "modeling-with-trigonometry"],
   encompasses: [{ topic: "the-law-of-sines", weight: 0.6 }],
-  xp: 16,
   standards: ["CCSS.HSG.SRT.D.11"],
   intro: t(
     `You can use the law of sines and solve problems with angles of elevation. Surveyors, lifeguards and rangers locate a point they cannot reach by sighting it from two places a known distance apart. The two angles and the distance between the places form a triangle, and the law of sines gives the distances to the point.
@@ -1347,7 +1343,6 @@ export const modelingUsingTheLawOfCosines: TopicDef = {
   ),
   prerequisites: ["the-law-of-cosines", "modeling-with-trigonometry"],
   encompasses: [{ topic: "the-law-of-cosines", weight: 0.6 }],
-  xp: 16,
   standards: ["CCSS.HSG.SRT.D.11"],
   intro: t(
     `You can use the law of cosines and set up problems from real situations. A distance you cannot measure directly, across a lake or between two ships, is often the third side of a triangle whose other two sides and the angle between them are known. Then the law of cosines gives that distance.

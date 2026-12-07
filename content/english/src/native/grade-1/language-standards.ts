@@ -46,7 +46,6 @@ const matchingVerbs = topic("grammar", {
     "利奥写了：*The dog run.* 米娅读了说：*一只狗要用 **runs**！* 名称词是一个时，动作词通常要加 **s**：*The dog runs.* 是多个时就不加：*The dogs run.*",
   ],
   after: ["one-and-more-than-one", "action-words"],
-  xp: 10,
   points: [
     typed(
       "one-or-more",
@@ -138,7 +137,6 @@ const thisAndThat = topic("grammar", {
     "佐伊举起一个贝壳说：*Look at **this** shell!* 然后她指着远处的海滩：*And look at **those** birds!* *this* 用于她身边的一个东西；*those* 用于远处的很多东西。",
   ],
   after: ["one-and-more-than-one"],
-  xp: 10,
   points: [
     label(
       "near-or-far-one-or-more",
@@ -185,7 +183,6 @@ const joining = topic("grammar", {
     "萨姆说：*I wanted to play outside. It was raining.* 两个短句，意思是连着的！萨姆可以把它们连起来：*I wanted to play outside, **but** it was raining.* 小小的连接词能说明两个意思怎样联系。",
   ],
   after: ["joining-with-and"],
-  xp: 10,
   points: [
     choose(
       "the-joining-word",
@@ -240,7 +237,6 @@ const whereAndWhen = topic("grammar", {
     "阿玛拉找不到她的猫。魏爷爷说：*Look **under** the bed!* 果然在那里。后来他又说：*Let's read **after** dinner.* **under** 告诉她在哪里，**after** 告诉她什么时候。这样的小词能让句子说得更清楚。",
   ],
   after: ["word-order-in-a-sentence"],
-  xp: 10,
   points: [
     choose(
       "the-word-for-the-place-or-time",
@@ -321,7 +317,6 @@ const commands = topic("grammar", {
     "去动物园时，利奥听到四句话。*The lion is asleep.* 是在讲述。*Is it hungry?* 是在提问。*Stand back from the fence.* 是**祈使句**：叫他做某事。*Wow, it is huge!* 是**感叹句**：表达强烈的感情。",
   ],
   after: ["telling-and-asking-sentences"],
-  xp: 10,
   points: [
     label(
       "the-kind-of-sentence",
@@ -367,7 +362,6 @@ const commas = topic("grammar", {
     "米娅写了一张便条：*Party on May 4, 2026. Bring cake, cups and hats.* 两个小逗号帮朋友们读懂了它。一个在日和年之间，另一个在要带的东西之间。",
   ],
   after: ["starting-a-sentence-with-a-capital"],
-  xp: 10,
   points: [
     choose(
       "where-the-commas-go",
@@ -420,7 +414,6 @@ const sentenceClues = topic("vocabulary", {
     "佐伊读到：*The puppy was so **tiny** that it fit in my hand.* 她不认识 *tiny*。可是能放进手心的小狗一定很小！句子的其余部分告诉了她 **tiny** 的意思。",
   ],
   after: ["describing-words"],
-  xp: 10,
   points: [
     choose(
       "what-the-word-means",
@@ -480,7 +473,6 @@ const endings = topic("vocabulary", {
     "利奥看到 *jumped* 停住了。然后他用手指盖住 **-ed**：*jump*！这个词他认识。词尾只是说明事情已经发生了。先找出**基础词**，长词就容易了。",
   ],
   after: ["past-tense-with-ed"],
-  xp: 10,
   points: [
     typed(
       "the-base-word",
@@ -569,7 +561,6 @@ const sorting = topic("vocabulary", {
     "阿玛拉和魏爷爷玩猜谜游戏。*It is a bird that cannot fly and swims in cold seas.* 爷爷说：*企鹅！* 阿玛拉先说出了它的**类别**，鸟，再说出它的**特点**。这就是给词下定义的方法。",
   ],
   after: ["naming-words"],
-  xp: 10,
   points: [
     choose(
       "the-group",
@@ -656,7 +647,6 @@ const shades = topic("vocabulary", {
     "米娅透过盒子的缝**偷看**（**peeks**）她的生日礼物。利奥**盯着**（**stares**）蛋糕看了整整一分钟。两个人都在看，但方式不同！选准确的词，句子才能表现出真正发生了什么。",
   ],
   after: ["describing-words", "action-words"],
-  xp: 10,
   points: [
     choose(
       "the-exact-word",

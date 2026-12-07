@@ -449,7 +449,6 @@ export const describingProcessesAndMaps: TopicDef = examTopic({
     { topic: "ielts-describing-data", weight: 0.3 },
     { topic: "passive-with-modals-and-perfect-forms", weight: 0.3 },
   ],
-  xp: 14,
   points: [
     point(
       "ielts-describing-a-process",

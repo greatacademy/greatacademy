@@ -1047,7 +1047,6 @@ export const usageTopics4: readonly TopicDef[] = [
     ),
     prerequisites: ["he-she-it-and-they"],
     encompasses: [{ topic: "he-she-it-and-they", weight: 0.2 }],
-    xp: 14,
     strand: "grammar",
     knowledgePoints: [
       point(
@@ -1083,7 +1082,6 @@ export const usageTopics4: readonly TopicDef[] = [
     ),
     prerequisites: after("contractions"),
     encompasses: [],
-    xp: 14,
     strand: "grammar",
     knowledgePoints: [
       point(
@@ -1119,7 +1117,6 @@ export const usageTopics4: readonly TopicDef[] = [
     ),
     prerequisites: ["prepositional-phrases"],
     encompasses: [{ topic: "prepositional-phrases", weight: 0.2 }],
-    xp: 14,
     strand: "grammar",
     knowledgePoints: [
       point(
@@ -1155,7 +1152,6 @@ export const usageTopics4: readonly TopicDef[] = [
     ),
     prerequisites: after("four-kinds-of-sentences"),
     encompasses: [],
-    xp: 14,
     strand: "grammar",
     knowledgePoints: [
       point(
@@ -1196,7 +1192,6 @@ export const usageTopics4: readonly TopicDef[] = [
     ),
     prerequisites: ["making-contractions"],
     encompasses: [],
-    xp: 14,
     strand: "grammar",
     knowledgePoints: [
       point(
@@ -1232,7 +1227,6 @@ export const usageTopics4: readonly TopicDef[] = [
     ),
     prerequisites: ["punctuating-dialogue"],
     encompasses: [{ topic: "punctuating-dialogue", weight: 0.2 }],
-    xp: 14,
     strand: "grammar",
     knowledgePoints: [
       point(
@@ -1273,7 +1267,6 @@ export const usageTopics4: readonly TopicDef[] = [
     ),
     prerequisites: ["capitalizing-names-and-titles"],
     encompasses: [{ topic: "capitalizing-names-and-titles", weight: 0.2 }],
-    xp: 14,
     strand: "grammar",
     knowledgePoints: [
       point(

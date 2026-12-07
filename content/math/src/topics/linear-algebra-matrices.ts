@@ -117,7 +117,6 @@ export const cramersRuleFor2x2SystemsOfLinearEquations: TopicDef = {
   ),
   prerequisites: ["the-determinant-of-a-2x2-matrix"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -292,7 +291,6 @@ export const cramersRuleFor3x3Systems: TopicDef = {
   ),
   prerequisites: ["the-determinant-of-a-3x3-matrix", "cramers-rule-for-2x2-systems-of-linear-equations"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -490,7 +488,6 @@ export const theDeterminantOfAnNxnMatrix: TopicDef = {
   ),
   prerequisites: ["the-determinant-of-a-3x3-matrix"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -667,7 +664,6 @@ export const findingDeterminantsUsingLaplaceExpansions: TopicDef = {
   ),
   prerequisites: ["the-determinant-of-an-nxn-matrix"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -842,7 +838,6 @@ export const basicPropertiesOfDeterminants: TopicDef = {
   ),
   prerequisites: ["the-determinant-of-an-nxn-matrix"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -989,7 +984,6 @@ export const furtherPropertiesOfDeterminants: TopicDef = {
   ),
   prerequisites: ["basic-properties-of-determinants"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1179,7 +1173,6 @@ export const rowAndColumnOperationsOnDeterminants: TopicDef = {
   ),
   prerequisites: ["basic-properties-of-determinants"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1346,7 +1339,6 @@ export const conditionsWhenADeterminantEqualsZero: TopicDef = {
   ),
   prerequisites: ["row-and-column-operations-on-determinants"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1543,7 +1535,6 @@ export const findingDeterminantsUsingRowAndColumnOperations: TopicDef = {
   ),
   prerequisites: ["row-and-column-operations-on-determinants"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1746,7 +1737,6 @@ export const partitionedAndBlockMatrices: TopicDef = {
   ),
   prerequisites: ["basic-properties-of-determinants"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1950,7 +1940,6 @@ export const systemsOfEquationsAsAugmentedMatrices: TopicDef = {
   ),
   prerequisites: ["representing-3x3-systems-of-equations-using-a-matrix-product"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2149,7 +2138,6 @@ export const rowEchelonForm: TopicDef = {
   ),
   prerequisites: ["systems-of-equations-as-augmented-matrices"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2346,7 +2334,6 @@ export const solvingSystemsOfEquationsUsingBackSubstitution: TopicDef = {
   ),
   prerequisites: ["row-echelon-form"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2519,7 +2506,6 @@ export const elementaryRowOperations: TopicDef = {
   ),
   prerequisites: ["row-echelon-form"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2755,7 +2741,6 @@ export const creatingRowsOrColumnsContainingZerosUsingGaussianElimination: Topic
   ),
   prerequisites: ["elementary-row-operations"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2901,7 +2886,6 @@ export const solving2x2SystemsOfEquationsUsingGaussianElimination: TopicDef = {
   ),
   prerequisites: ["elementary-row-operations"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -3065,7 +3049,6 @@ export const solving2x2SingularSystemsOfEquationsUsingGaussianElimination: Topic
   ),
   prerequisites: ["solving-2x2-systems-of-equations-using-gaussian-elimination"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -3256,7 +3239,6 @@ export const solving3x3SystemsOfEquationsUsingGaussianElimination: TopicDef = {
   ),
   prerequisites: ["solving-2x2-systems-of-equations-using-gaussian-elimination"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -3462,7 +3444,6 @@ export const identifyingThePivotColumnsOfAMatrix: TopicDef = {
   ),
   prerequisites: ["row-echelon-form"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -3661,7 +3642,6 @@ export const solving3x3SingularSystemsOfEquationsUsingGaussianElimination: Topic
   ),
   prerequisites: ["solving-3x3-systems-of-equations-using-gaussian-elimination", "identifying-the-pivot-columns-of-a-matrix"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -3874,7 +3854,6 @@ export const reducedRowEchelonForm: TopicDef = {
   ),
   prerequisites: ["row-echelon-form"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -4058,7 +4037,6 @@ export const gaussianEliminationForNxmSystemsOfEquations: TopicDef = {
   ),
   prerequisites: ["reduced-row-echelon-form"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -4191,7 +4169,6 @@ export const elementary2x2Matrices: TopicDef = {
   ),
   prerequisites: ["multiplying-square-matrices"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -4406,7 +4383,6 @@ export const rowOperationsOn2x2MatricesAsProductsOfElementaryMatrices: TopicDef 
   ),
   prerequisites: ["elementary-2x2-matrices"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -4600,7 +4576,6 @@ export const elementary3x3Matrices: TopicDef = {
   ),
   prerequisites: ["elementary-2x2-matrices"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -4804,7 +4779,6 @@ export const rowOperationsOn3x3MatricesAsProductsOfElementaryMatrices: TopicDef 
   ),
   prerequisites: ["elementary-3x3-matrices"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -4990,7 +4964,6 @@ export const theInvertibleMatrixTheoremInTermsOf2x2SystemsOfEquations: TopicDef 
   ),
   prerequisites: ["the-determinant-of-a-2x2-matrix"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -5191,7 +5164,6 @@ export const findingTheInverseOfA2x2MatrixUsingRowOperations: TopicDef = {
   ),
   prerequisites: ["row-operations-on-2x2-matrices-as-products-of-elementary-matrices"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -5405,7 +5377,6 @@ export const findingTheInverseOfA3x3MatrixUsingRowOperations: TopicDef = {
     "row-operations-on-3x3-matrices-as-products-of-elementary-matrices",
   ],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -5604,7 +5575,6 @@ export const findingTheInverseOfAnNxnSquareMatrixUsingRowOperations: TopicDef = 
   ),
   prerequisites: ["finding-the-inverse-of-a-3x3-matrix-using-row-operations"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -5788,7 +5758,6 @@ export const matricesWithEasyToFindInverses: TopicDef = {
   ),
   prerequisites: ["finding-the-inverse-of-an-nxn-square-matrix-using-row-operations"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -5953,7 +5922,6 @@ export const triangularMatrices: TopicDef = {
   ),
   prerequisites: ["gaussian-elimination-for-nxm-systems-of-equations"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -6109,7 +6077,6 @@ export const luFactorizationOf2x2Matrices: TopicDef = {
   ),
   prerequisites: ["triangular-matrices"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -6303,7 +6270,6 @@ export const luFactorizationOf3x3Matrices: TopicDef = {
   ),
   prerequisites: ["lu-factorization-of-2x2-matrices"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -6511,7 +6477,6 @@ export const luFactorizationOfNxnMatrices: TopicDef = {
   ),
   prerequisites: ["lu-factorization-of-3x3-matrices"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -6679,7 +6644,6 @@ export const solvingSystemsOfEquationsUsingLuFactorization: TopicDef = {
   ),
   prerequisites: ["lu-factorization-of-3x3-matrices"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {

@@ -370,7 +370,6 @@ export function comprehensionTopics(spec: ComprehensionSpec, data: Comprehension
       ),
       prerequisites: [spec.listeningAfter],
       encompasses: [],
-      xp: 12,
       practiceOnly: true,
       strand: "listening",
       knowledgePoints: [
@@ -419,7 +418,6 @@ export function comprehensionTopics(spec: ComprehensionSpec, data: Comprehension
       ),
       prerequisites: [spec.readingAfter],
       encompasses: [],
-      xp: 12,
       practiceOnly: true,
       strand: "reading",
       knowledgePoints: [

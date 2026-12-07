@@ -467,7 +467,6 @@ export const describingData: TopicDef = drawn(
       { topic: "b2-words-trends", weight: 0.2 },
       { topic: "comparatives-and-superlatives", weight: 0.2 },
     ],
-    xp: 10,
     points: [
       point(
         "describing-trends",

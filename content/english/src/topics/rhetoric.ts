@@ -784,7 +784,6 @@ export const rhetoricTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["authors-purpose", "claims"],
     encompasses: [{ topic: "authors-purpose", weight: 0.3 }],
-    xp: 12,
     knowledgePoints: [
       point(
         "finding-the-audience",
@@ -844,7 +843,6 @@ export const rhetoricTopics: readonly TopicDef[] = [
       { topic: "reasoning", weight: 0.2 },
       { topic: "rhetorical-situation", weight: 0.2 },
     ],
-    xp: 16,
     knowledgePoints: [
       point(
         "naming-the-appeal",
@@ -871,7 +869,6 @@ export const rhetoricTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["rhetorical-appeals", "parallel-structure"],
     encompasses: [{ topic: "parallel-structure", weight: 0.2 }],
-    xp: 16,
     knowledgePoints: [
       point(
         "naming-the-device",
@@ -898,7 +895,6 @@ export const rhetoricTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["rhetorical-appeals"],
     encompasses: [{ topic: "reasoning", weight: 0.2 }],
-    xp: 18,
     knowledgePoints: [
       point(
         "naming-the-fallacy",
@@ -925,7 +921,6 @@ export const rhetoricTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["evidence"],
     encompasses: [{ topic: "evidence", weight: 0.2 }],
-    xp: 16,
     knowledgePoints: [
       point(
         "the-credible-source",
@@ -963,7 +958,6 @@ export const rhetoricTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["narrative-point-of-view", "characters"],
     encompasses: [{ topic: "characters", weight: 0.2 }],
-    xp: 14,
     knowledgePoints: [
       point(
         "telling-or-showing",
@@ -1020,7 +1014,6 @@ export const rhetoricTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["words-from-myths"],
     encompasses: [],
-    xp: 14,
     knowledgePoints: [
       point(
         "what-the-allusion-adds",
@@ -1058,7 +1051,6 @@ export const rhetoricTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["personification-and-hyperbole"],
     encompasses: [],
-    xp: 14,
     knowledgePoints: [
       point(
         "contradictions-that-mean",

@@ -1,5 +1,5 @@
 import type { CourseDef } from "@ga/content";
-import { t } from "@ga/content";
+import { t, YOUNG_PACE } from "@ga/content";
 
 import { onShelves } from "./course-shelves.ts";
 import { earlyGradesMoreUnits } from "./topics/early-grades-more.ts";
@@ -17510,6 +17510,7 @@ export const actMathPrep: CourseDef = {
 /** firstGradeMath is the Common Core-aligned 1st Grade Math course. */
 export const firstGradeMath: CourseDef = {
   id: "1st-grade-math",
+  pace: YOUNG_PACE,
   title: t("1st Grade Math", "一年级数学"),
   description: t(
     "Counting to 120, tens and ones, adding and subtracting within 20, word problems, adding tens, length, time, first graphs and shapes.",
@@ -17597,6 +17598,7 @@ export const firstGradeMath: CourseDef = {
 /** secondGradeMath is the Common Core-aligned 2nd Grade Math course. */
 export const secondGradeMath: CourseDef = {
   id: "2nd-grade-math",
+  pace: YOUNG_PACE,
   title: t("2nd Grade Math", "二年级数学"),
   description: t(
     "Place value to 1000, adding and subtracting within 100 and 1000, word problems, measuring length, time, money, graphs and shapes.",

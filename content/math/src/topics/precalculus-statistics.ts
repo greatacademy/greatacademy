@@ -212,7 +212,6 @@ const sampling: TopicDef = {
   ),
   prerequisites: ["proportions"],
   encompasses: [],
-  xp: 12,
   standards: ["CCSS.HSS.IC.A.1", "CCSS.HSS.IC.B.3"],
   intro: t(
     "A school has $900$ students, and the principal wants to know how many walk to school. Asking all $900$ takes too long, so she asks $60$ students chosen at random. If $18$ of them walk, then about $\\frac{18}{60} = 0.3$ of the school does, which is about $0.3 \\times 900 = 270$ students.\n\nCheck: $270$ out of $900$ is $\\frac{270}{900} = 0.3$, the same proportion as $18$ out of $60$.\n\nIn this lesson we tell the population from the sample, name the way a sample was chosen, and use a random sample to estimate a count in the whole population.",
@@ -426,7 +425,6 @@ const varianceAndStandardDeviation: TopicDef = {
   ),
   prerequisites: ["mean-absolute-deviation"],
   encompasses: [{ topic: "mean-of-a-data-set", weight: 0.2 }],
-  xp: 16,
   standards: ["CCSS.HSS.ID.A.2"],
   intro: t(
     "The data sets $4, 5, 6$ and $1, 5, 9$ both have mean $5$, but the second is far more spread out. Squaring the deviations from the mean and averaging them measures this: for $4, 5, 6$ the result is $\\frac{1 + 0 + 1}{3} = \\frac{2}{3}$, and for $1, 5, 9$ it is $\\frac{16 + 0 + 16}{3} = \\frac{32}{3}$.\n\nCheck: every deviation in the second set, $-4, 0, 4$, is four times the matching one in the first, $-1, 0, 1$, so the squares are $16$ times as large, and $16 \\cdot \\frac{2}{3} = \\frac{32}{3}$.\n\nIn this lesson we compute this measure, the variance, and its square root, the standard deviation, for a population and for a sample.",
@@ -579,7 +577,6 @@ const estimatingGroupedData: TopicDef = {
   ),
   prerequisites: ["variance-and-standard-deviation"],
   encompasses: [{ topic: "variance-and-standard-deviation", weight: 0.4 }],
-  xp: 16,
   standards: ["CCSS.HSS.ID.A.2"],
   intro: t(
     "Ten students counted their pets: two have $1$, five have $2$ and three have $3$. Instead of listing ten numbers, a frequency table records each value once with how often it occurs, and the total is $1 \\cdot 2 + 2 \\cdot 5 + 3 \\cdot 3 = 21$ pets, a mean of $\\frac{21}{10} = 2.1$.\n\nCheck: listing the values, $1 + 1 + 2 + 2 + 2 + 2 + 2 + 3 + 3 + 3 = 21$.\n\nIn this lesson we find the mean of a frequency table, and estimate the mean and variance of data grouped into classes, where the exact values are lost.",
@@ -777,7 +774,6 @@ const covariance: TopicDef = {
   ),
   prerequisites: ["variance-and-standard-deviation", "scatter-plots"],
   encompasses: [{ topic: "scatter-plots", weight: 0.1 }],
-  xp: 16,
   standards: ["CCSS.HSS.ID.B.6"],
   intro: t(
     "The pairs $(1, 1), (2, 3), (3, 5)$ rise together: when $x$ is above its mean $2$, $y$ is above its mean $3$ too. Multiplying the deviations of each pair, $(-1)(-2) = 2$, $0 \\cdot 0 = 0$ and $1 \\cdot 2 = 2$, and averaging gives $\\frac{4}{3}$, a positive number that records this.\n\nCheck: $\\frac{\\sum xy}{n} - \\bar{x}\\,\\bar{y} = \\frac{1 + 6 + 15}{3} - 2 \\cdot 3 = \\frac{22}{3} - 6 = \\frac{4}{3}$.\n\nIn this lesson we compute this number, the covariance, from data and from summary statistics, and read its sign from a scatter plot.",
@@ -954,7 +950,6 @@ const sumsOfSquares: TopicDef = {
   ),
   prerequisites: ["covariance"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSS.ID.B.6"],
   intro: t(
     "The variance divides the squared deviations by $n$ at the end. Keeping the total before that division gives the **sum of squares**: for $1, 4, 7$ the mean is $4$, the squared deviations are $9, 0, 9$, and their sum is $S_{xx} = 18$, so the variance is $\\frac{18}{3} = 6$.\n\nCheck: $\\sum x^2 - \\frac{(\\sum x)^2}{n} = 66 - \\frac{144}{3} = 18$.\n\nIn this lesson we compute $S_{xx}$, $S_{yy}$ and the sum of products $S_{xy}$ from data and from summary statistics; they are the building blocks of correlation and regression.",
@@ -1132,7 +1127,6 @@ const theZScore: TopicDef = {
   ),
   prerequisites: ["variance-and-standard-deviation"],
   encompasses: [],
-  xp: 12,
   standards: ["CCSS.HSS.ID.A.4"],
   intro: t(
     "On a test with mean $60$ and standard deviation $10$, a score of $75$ is $15$ points above the mean, which is $\\frac{15}{10} = 1.5$ standard deviations. That number, $1.5$, is the score's **z-score**.\n\nCheck: going back, $60 + 1.5 \\cdot 10 = 75$.\n\nIn this lesson we compute z-scores, find a value from its z-score, and use z-scores to compare values from different distributions.",
@@ -1296,7 +1290,6 @@ const residualsAndResidualPlots: TopicDef = {
   ),
   prerequisites: ["predictions-with-trend-lines"],
   encompasses: [{ topic: "predictions-with-trend-lines", weight: 0.3 }],
-  xp: 14,
   standards: ["CCSS.HSS.ID.B.6.B"],
   intro: t(
     "A line of fit $\\hat{y} = 2x + 1$ predicts $\\hat{y} = 7$ at $x = 3$, but the data point there is $(3, 8)$. The line missed by $8 - 7 = 1$: this difference is the point's **residual**.\n\nCheck: adding the residual to the prediction gives back the data value, $7 + 1 = 8$.\n\nIn this lesson we compute residuals, recover a data value from its residual, and read a residual plot to judge whether a line is a good model.",
@@ -1504,7 +1497,6 @@ const theLinearCorrelationCoefficient: TopicDef = {
   ),
   prerequisites: ["sums-of-squares", "linear-correlation"],
   encompasses: [],
-  xp: 16,
   standards: ["CCSS.HSS.ID.C.8"],
   intro: t(
     "The covariance depends on units: measure $x$ in centimeters instead of meters and it grows a hundred times. Dividing by the spreads of both variables removes the units. For data with $S_{xx} = 4$, $S_{yy} = 25$ and $S_{xy} = 9$, the correlation coefficient is $r = \\frac{9}{\\sqrt{4 \\cdot 25}} = \\frac{9}{10} = 0.9$, a strong positive linear relationship.\n\nCheck: $r$ lies between $-1$ and $1$, and it has the sign of $S_{xy} = 9$.\n\nIn this lesson we compute $r$ from sums of squares and from the covariance, and see how it changes when the data are rescaled.",
@@ -1659,7 +1651,6 @@ const linearRegression: TopicDef = {
   ),
   prerequisites: ["sums-of-squares", "predictions-with-trend-lines"],
   encompasses: [{ topic: "predictions-with-trend-lines", weight: 0.3 }],
-  xp: 16,
   standards: ["CCSS.HSS.ID.B.6.A", "CCSS.HSS.ID.C.7"],
   intro: t(
     "Among all lines through a scatter plot, one makes the squared residuals as small as possible: the least-squares regression line. For data with $\\bar{x} = 4$, $\\bar{y} = 10$, $S_{xx} = 20$ and $S_{xy} = 30$, its slope is $b = \\frac{30}{20} = 1.5$ and its intercept is $a = 10 - 1.5 \\cdot 4 = 4$, so $\\hat{y} = 4 + 1.5x$.\n\nCheck: the line passes through the point of means, since $4 + 1.5 \\cdot 4 = 10$.\n\nIn this lesson we find the slope and the intercept of this line from summary statistics, and use it to predict.",
@@ -1821,7 +1812,6 @@ const quadraticRegression: TopicDef = {
   ),
   prerequisites: ["linear-regression", "selecting-a-regression-model", "the-vertex-of-a-parabola"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSS.ID.B.6.A"],
   intro: t(
     "The height of a thrown ball rises and then falls, so no line fits it well. A quadratic regression might give $\\hat{y} = -5x^2 + 20x + 2$ for the height in meters after $x$ seconds; at $x = 1$ it predicts $-5 + 20 + 2 = 17$ meters.\n\nCheck: written as $x(-5x + 20) + 2$, at $x = 1$ this is $1 \\cdot 15 + 2 = 17$.\n\nIn this lesson we predict with quadratic models, compute their residuals, and find the maximum or minimum they predict.",
@@ -2037,7 +2027,6 @@ const semiLogScatterPlots: TopicDef = {
     { topic: "common-logarithm", weight: 0.2 },
     { topic: "linear-vs-exponential-models", weight: 0.2 },
   ],
-  xp: 14,
   standards: ["CCSS.HSF.LE.A.4"],
   intro: t(
     "The values $y = 10, 100, 1000, 10000$ at $x = 0, 1, 2, 3$ shoot upward on an ordinary plot. Their logarithms, $\\log y = 1, 2, 3, 4$, go up by $1$ at each step, so plotting $\\log y$ against $x$ puts the points on a straight line.\n\nCheck: each $y$ is $10$ times the one before, and $\\log 10 = 1$ is the constant step.\n\nIn this lesson we transform data points to a semi-log plot, read an exponential model from a straight semi-log line, and recognize which data straighten.",
@@ -2252,7 +2241,6 @@ const exponentialRegression: TopicDef = {
   ),
   prerequisites: ["semi-log-scatter-plots", "linear-regression"],
   encompasses: [{ topic: "semi-log-scatter-plots", weight: 0.3 }],
-  xp: 14,
   standards: ["CCSS.HSS.ID.B.6.A", "CCSS.HSF.LE.B.5"],
   intro: t(
     "A town of $2000$ people that grows by about $10\\%$ a year is modeled by $\\hat{y} = 2000 \\cdot 1.1^x$ after $x$ years. After $2$ years the model predicts $2000 \\cdot 1.21 = 2420$ people.\n\nCheck: growing by $10\\%$ twice, $2000 \\to 2200 \\to 2420$.\n\nIn this lesson we predict with exponential models, read their percent rate of change, and turn a straight-line fit of $\\ln y$ into an exponential model.",

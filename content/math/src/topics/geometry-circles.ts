@@ -275,7 +275,6 @@ export const circles: TopicDef = {
   ),
   prerequisites: [],
   encompasses: [],
-  xp: 10,
   standards: ["CCSS.HSG.CO.A.1"],
   intro: t(
     `A goat is tied to a post $P$ with a rope $3$ m long. With the rope pulled tight, it can walk all the way around the post, and every spot where it stands is exactly $3$ m from $P$. Those spots make a **circle**: all the points of a plane at one fixed distance from one fixed point.
@@ -646,7 +645,6 @@ export const arcsSegmentsAndSectorsOfCircles: TopicDef = {
   ),
   prerequisites: ["circles", "angles-and-angle-measures"],
   encompasses: [],
-  xp: 10,
   standards: ["CCSS.HSG.CO.A.1"],
   intro: t(
     `The rim of a clock face is a circle, and the hand turning once around it sweeps the full $360^\\circ$. The twelve numbers split the turn into $12$ equal steps of $\\frac{360^\\circ}{12} = 30^\\circ$.
@@ -1043,7 +1041,6 @@ export const theCircumferenceOfACircle: TopicDef = {
     { topic: "circles", weight: 0.2 },
     { topic: "decimal-arithmetic", weight: 0.2 },
   ],
-  xp: 12,
   standards: ["CCSS.7.G.B.4"],
   intro: t(
     `Paint a dot on the rim of a wheel with a diameter of $1$ m, and roll the wheel along the ground for one full turn. The dot touches the ground, goes once around, and touches down again a little more than $3$ m farther on: about $3.14$ m. That distance, once around the rim, is the wheel's **circumference**.
@@ -1423,7 +1420,6 @@ export const areasOfCircles: TopicDef = {
   ),
   prerequisites: ["the-circumference-of-a-circle", "area-of-rectangles-and-squares", "square-roots-and-cube-roots"],
   encompasses: [{ topic: "square-roots-and-cube-roots", weight: 0.2 }],
-  xp: 14,
   standards: ["CCSS.7.G.B.4"],
   intro: t(
     `We can find the area of a rectangle, and the circumference of a circle, $2\\pi r$. A circle has no straight sides, but it can be turned into something close to a rectangle.
@@ -1836,7 +1832,6 @@ export const centralAnglesAndArcs: TopicDef = {
     { topic: "two-step-equations", weight: 0.2 },
     { topic: "combining-like-terms", weight: 0.2 },
   ],
-  xp: 12,
   standards: ["CCSS.HSG.C.A.2"],
   intro: t(
     `An arc is measured in degrees, like an angle, and the angle that measures it sits at the center. Cut a round pizza into $8$ equal slices by cuts through the center. The cuts turn once around the center, $360^\\circ$, in $8$ equal steps, so each slice has an angle of $\\frac{360^\\circ}{8} = 45^\\circ$ at the center, and its piece of crust is an arc of $45^\\circ$.
@@ -2207,7 +2202,6 @@ export const calculatingArcLengthsOfCircularSectors: TopicDef = {
     { topic: "the-circumference-of-a-circle", weight: 0.5 },
     { topic: "multiplying-fractions", weight: 0.2 },
   ],
-  xp: 14,
   standards: ["CCSS.HSG.C.B.5"],
   intro: t(
     `An arc's measure in degrees says how far it turns around the center; its **length** says how far you walk along it. The two are linked by the circumference.
@@ -2471,7 +2465,6 @@ export const calculatingAreasOfCircularSectors: TopicDef = {
     { topic: "areas-of-circles", weight: 0.5 },
     { topic: "multiplying-fractions", weight: 0.2 },
   ],
-  xp: 14,
   standards: ["CCSS.HSG.C.B.5"],
   intro: t(
     `An arc is a fraction of the circumference; in the same way, a **sector** is a fraction of the disk, and its area is the same fraction of $\\pi r^2$.
@@ -2692,7 +2685,6 @@ export const furtherCalculatingAreasOfSectors: TopicDef = {
     { topic: "calculating-areas-of-circular-sectors", weight: 0.6 },
     { topic: "calculating-arc-lengths-of-circular-sectors", weight: 0.3 },
   ],
-  xp: 16,
   standards: ["CCSS.HSG.C.B.5"],
   intro: t(
     `A sector of $\\theta^\\circ$ is the fraction $\\frac{\\theta}{360}$ of its circle, and that one fraction governs both its arc and its area. Knowing the fraction, we can also run the formulas backward.
@@ -2979,7 +2971,6 @@ export const problemSolvingWithCircles: TopicDef = {
     { topic: "areas-of-circles", weight: 0.5 },
     { topic: "composite-shapes", weight: 0.4 },
   ],
-  xp: 16,
   standards: ["CCSS.7.G.B.4", "CCSS.7.G.B.6"],
   intro: t(
     `Composite shapes are found by splitting them into pieces we know, adding the pieces that are there and subtracting the ones cut away. With circles in the mix, the pieces are whole circles, semicircles and quarter circles.
@@ -3365,7 +3356,6 @@ export const circlesInscribedInSquares: TopicDef = {
   ),
   prerequisites: ["areas-of-circles"],
   encompasses: [{ topic: "area-of-rectangles-and-squares", weight: 0.2 }],
-  xp: 12,
   standards: ["CCSS.7.G.B.4"],
   intro: t(
     `We know how to find the area and circumference of a circle from its radius, and the area and perimeter of a square from its side. When a circle sits snugly inside a square, one length links the two.
@@ -3731,7 +3721,6 @@ export const squaresInscribedInCircles: TopicDef = {
   ),
   prerequisites: ["circles-inscribed-in-squares", "simplifying-square-roots", "area-of-triangles"],
   encompasses: [{ topic: "areas-of-circles", weight: 0.3 }],
-  xp: 14,
   standards: ["CCSS.HSG.C.A.3"],
   intro: t(
     `A circle inside a square has the side as its diameter. Turn the picture inside out, a square inside a circle with its four corners on the circle, and now the square's **diagonal** is the diameter.

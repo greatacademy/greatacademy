@@ -583,7 +583,6 @@ const shouldAndMust: TopicDef = {
     { topic: "can-for-ability", weight: 0.2 },
     { topic: "a2-words-staying-well", weight: 0.1 },
   ],
-  xp: 15,
   strand: "grammar",
   knowledgePoints: [
     point(
@@ -801,7 +800,6 @@ const haveTo: TopicDef = {
     { topic: "should-and-must", weight: 0.2 },
     { topic: "third-person-s", weight: 0.3 },
   ],
-  xp: 20,
   strand: "grammar",
   knowledgePoints: [
     point(
@@ -922,7 +920,6 @@ const writingAdvice: TopicDef = {
     { topic: "should-and-must", weight: 0.5 },
     { topic: "joining-with-and-but-or", weight: 0.2 },
   ],
-  xp: 20,
   strand: "writing",
   knowledgePoints: [
     point(

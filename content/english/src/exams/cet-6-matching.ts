@@ -319,7 +319,6 @@ export const cet6Matching: TopicDef = examTopic({
   strand: "reading",
   prerequisites: ["cet-4-paragraph-matching"],
   encompasses: [{ topic: "cet-4-paragraph-matching", weight: 0.3 }],
-  xp: 12,
   points: [
     point(
       "cet-6-matching-details",

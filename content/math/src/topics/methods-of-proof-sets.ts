@@ -76,7 +76,6 @@ export const theMaximumAndMinimumOfASet: TopicDef = {
   ),
   prerequisites: ["describing-sets-using-set-builder-notation"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -351,7 +350,6 @@ export const powerSets: TopicDef = {
   ),
   prerequisites: ["subsets", "cardinality-of-finite-sets"],
   encompasses: [{ topic: "subsets", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -641,7 +639,6 @@ export const partitionsOfSets: TopicDef = {
   ),
   prerequisites: ["power-sets", "the-intersection-of-sets"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -813,7 +810,6 @@ export const indicatorFunctions: TopicDef = {
   ),
   prerequisites: ["set-complements"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1258,7 +1254,6 @@ export const provingSubsetRelations: TopicDef = {
   ),
   prerequisites: ["conditional-statements-with-predicates"],
   encompasses: [{ topic: "subsets", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1325,7 +1320,6 @@ export const disjointSets: TopicDef = {
   ),
   prerequisites: ["the-intersection-of-sets", "indexed-sets"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1571,7 +1565,6 @@ export const elementaryPropertiesOfSetOperations: TopicDef = {
   ),
   prerequisites: ["disjoint-sets"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1711,7 +1704,6 @@ export const provingElementaryPropertiesOfSetOperations: TopicDef = {
   ),
   prerequisites: ["elementary-properties-of-set-operations", "proving-subset-relations"],
   encompasses: [{ topic: "proving-subset-relations", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1859,7 +1851,6 @@ export const deMorgansLawsForSets: TopicDef = {
   ),
   prerequisites: ["elementary-properties-of-set-operations", "de-morgans-laws-for-logic"],
   encompasses: [{ topic: "set-complements", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2006,7 +1997,6 @@ export const provingDeMorgansLawsForSets: TopicDef = {
   ),
   prerequisites: ["de-morgans-laws-for-sets", "proving-elementary-properties-of-set-operations"],
   encompasses: [{ topic: "de-morgans-laws-for-sets", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2132,7 +2122,6 @@ export const distributivePropertiesOfSetOperations: TopicDef = {
   ),
   prerequisites: ["elementary-properties-of-set-operations", "the-distributive-laws"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2268,7 +2257,6 @@ export const provingDistributivePropertiesOfUnionAndIntersection: TopicDef = {
   ),
   prerequisites: ["distributive-properties-of-set-operations", "proving-elementary-properties-of-set-operations"],
   encompasses: [{ topic: "distributive-properties-of-set-operations", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2428,7 +2416,6 @@ export const provingDistributivePropertiesOfTheCartesianProduct: TopicDef = {
   ),
   prerequisites: ["proving-distributive-properties-of-union-and-intersection", "the-cartesian-product"],
   encompasses: [{ topic: "the-cartesian-product", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {

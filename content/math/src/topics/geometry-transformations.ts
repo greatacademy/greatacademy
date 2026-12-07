@@ -1076,7 +1076,6 @@ export const furtherProvingPerpendicularLineTheorems: TopicDef = {
   ),
   prerequisites: ["proving-perpendicular-line-theorems"],
   encompasses: [{ topic: "complementary-and-supplementary-angles", weight: 0.2 }],
-  xp: 16,
   standards: ["CCSS.HSG.CO.C.9"],
   intro: t(
     `The definition of perpendicular lines promises only **one** right angle where they cross. Yet everyone draws all four corners of a crossing as right angles, and a ray drawn inside a right angle always leaves two angles that add up to $90^\\circ$. This topic proves both facts from the postulates, and then uses them to find unknown angles.
@@ -1274,7 +1273,6 @@ export const dilationsOfFiguresInTheCoordinatePlane: TopicDef = {
     { topic: "dilations-of-geometric-figures", weight: 0.3 },
     { topic: "translations-of-geometric-figures", weight: 0.2 },
   ],
-  xp: 14,
   standards: ["CCSS.HSG.SRT.A.1", "CCSS.HSG.CO.A.2"],
   intro: t(
     `A dilation with center $O$ and scale factor $k$ moves every point along the ray from $O$ through it, to $k$ times its distance from $O$. On a coordinate grid with $O$ at the origin, that is easy to compute: reaching a point means going across by $x$ and up by $y$, and going $k$ times as far means going across by $kx$ and up by $ky$.
@@ -1506,7 +1504,6 @@ export const stretchesOfGeometricFigures: TopicDef = {
   ),
   prerequisites: ["dilations-of-figures-in-the-coordinate-plane"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSG.CO.A.2"],
   intro: t(
     `A dilation about the origin multiplies **both** coordinates by the same factor, so it changes the size of a figure but keeps its shape. What happens if only **one** coordinate is multiplied? The figure is pulled out (or squeezed) in one direction only. That is a **stretch**, and it is how a photo is made taller without being made wider.
@@ -1778,7 +1775,6 @@ export const combiningStretchesOfGeometricFigures: TopicDef = {
   ),
   prerequisites: ["stretches-of-geometric-figures"],
   encompasses: [{ topic: "stretches-of-geometric-figures", weight: 0.5 }],
-  xp: 14,
   standards: ["CCSS.HSG.CO.A.2"],
   intro: t(
     `A single stretch multiplies one coordinate: $(x, y) \\to (kx, y)$ or $(x, y) \\to (x, ky)$. Doing a horizontal stretch and then a vertical one multiplies each coordinate by its own factor, and two stretches in the same direction multiply one coordinate twice. Combining them gives one rule, which tells at a glance what happens to points and to areas.
@@ -2211,7 +2207,6 @@ export const combiningGeometricTransformations: TopicDef = {
     { topic: "reflections-in-the-coordinate-plane", weight: 0.3 },
     { topic: "translations-of-geometric-figures", weight: 0.3 },
   ],
-  xp: 16,
   standards: ["CCSS.HSG.CO.A.2", "CCSS.HSG.CO.A.5"],
   intro: t(
     `Each transformation so far has a rule: a translation adds to the coordinates, a reflection or rotation about the origin swaps them or changes their signs, and a dilation multiplies them. Doing one transformation after another is how figures are moved into place, for example to show that two figures are congruent. The second rule acts on the **image** of the first, so the work goes one step at a time.
@@ -2927,7 +2922,6 @@ export const reflectiveSymmetry: TopicDef = {
   ),
   prerequisites: ["reflections-in-the-coordinate-plane", "angles-of-polygons"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSG.CO.A.3"],
   intro: t(
     `A reflection flips the plane across a line. Most figures land somewhere else, but some land exactly on themselves: folding them along the line makes the two halves match. Such a line is a **line of symmetry**, and knowing it halves the work, since every fact about one side holds for the mirror side too.
@@ -3254,7 +3248,6 @@ export const rotationalSymmetry: TopicDef = {
   ),
   prerequisites: ["reflective-symmetry", "rotations-of-geometric-figures"],
   encompasses: [{ topic: "rotations-of-geometric-figures", weight: 0.3 }],
-  xp: 14,
   standards: ["CCSS.HSG.CO.A.3"],
   intro: t(
     `Reflections are not the only moves that can map a figure onto itself: turning it about its center sometimes works too. A wheel or a star looks the same after part of a turn. This is **rotational symmetry**, and it is measured by how many times the figure fits onto itself in one full turn.

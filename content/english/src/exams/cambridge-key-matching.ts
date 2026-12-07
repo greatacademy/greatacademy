@@ -174,7 +174,6 @@ export const keyMatching: TopicDef = examTopic({
   strand: "reading",
   prerequisites: ["supporting-details"],
   encompasses: [{ topic: "supporting-details", weight: 0.3 }],
-  xp: 8,
   points: [
     point(
       "key-matching-facts",

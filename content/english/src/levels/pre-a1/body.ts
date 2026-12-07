@@ -217,7 +217,6 @@ const adjectivesBeforeNouns: TopicDef = {
     { topic: "pre-a1-words-colors", weight: 0.2 },
     { topic: "have-and-has", weight: 0.2 },
   ],
-  xp: 15,
   strand: "grammar",
   knowledgePoints: [
     point(
@@ -385,7 +384,6 @@ const writingAboutYourself: TopicDef = {
     { topic: "writing-words-in-order", weight: 0.3 },
     { topic: "have-and-has", weight: 0.2 },
   ],
-  xp: 20,
   strand: "writing",
   knowledgePoints: [
     point(

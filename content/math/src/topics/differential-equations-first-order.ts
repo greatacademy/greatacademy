@@ -57,7 +57,6 @@ export const introductionToFirstOrderLinearOdes: TopicDef = {
   ),
   prerequisites: ["solving-first-order-odes-using-separation-of-variables"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "identifying-and-standardizing-first-order-linear-odes",
@@ -212,7 +211,6 @@ export const generalSolutionsOfFirstOrderLinearOdes: TopicDef = {
   ),
   prerequisites: ["introduction-to-first-order-linear-odes"],
   encompasses: [{ topic: "introduction-to-first-order-linear-odes", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "steady-state-and-transient-solutions-of-first-order-odes",
@@ -357,7 +355,6 @@ export const solvingFirstOrderLinearOdesWithExponentialForcing: TopicDef = {
   ),
   prerequisites: ["general-solutions-of-first-order-linear-odes"],
   encompasses: [{ topic: "general-solutions-of-first-order-linear-odes", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "method-of-undetermined-coefficients-for-exponential-forcing",
@@ -493,7 +490,6 @@ export const solvingFirstOrderLinearOdesWithSinusoidalForcing: TopicDef = {
   ),
   prerequisites: ["general-solutions-of-first-order-linear-odes"],
   encompasses: [{ topic: "general-solutions-of-first-order-linear-odes", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "steady-state-amplitude-for-sinusoidal-forcing",
@@ -643,7 +639,6 @@ export const solvingFirstOrderLinearOdesUsingIntegratingFactors: TopicDef = {
   ),
   prerequisites: ["general-solutions-of-first-order-linear-odes"],
   encompasses: [{ topic: "general-solutions-of-first-order-linear-odes", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "determining-the-integrating-factor",
@@ -787,7 +782,6 @@ export const solvingFirstOrderOdesBySubstitution: TopicDef = {
       weight: 0.3,
     },
   ],
-  xp: 10,
   knowledgePoints: [
     {
       id: "linear-substitutions-in-first-order-odes",
@@ -932,7 +926,6 @@ export const furtherSolvingFirstOrderOdesBySubstitution: TopicDef = {
   ),
   prerequisites: ["solving-first-order-odes-by-substitution"],
   encompasses: [{ topic: "solving-first-order-odes-by-substitution", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "logarithmic-and-power-substitutions",
@@ -1052,7 +1045,6 @@ export const reducingOdesToFirstOrderLinearBySubstitution: TopicDef = {
       weight: 0.3,
     },
   ],
-  xp: 10,
   knowledgePoints: [
     {
       id: "transforming-to-linear-form-via-functional-substitutions",
@@ -1182,7 +1174,6 @@ export const homogeneousFunctions: TopicDef = {
   ),
   prerequisites: ["introduction-to-first-order-linear-odes"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "determining-the-degree-of-homogeneity",
@@ -1317,7 +1308,6 @@ export const homogeneousFirstOrderOdes: TopicDef = {
   ),
   prerequisites: ["homogeneous-functions"],
   encompasses: [{ topic: "homogeneous-functions", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "solving-homogeneous-odes-via-v-substitution",
@@ -1439,7 +1429,6 @@ export const exactDifferentialEquations: TopicDef = {
   ),
   prerequisites: ["gradient-vector-fields"],
   encompasses: [{ topic: "gradient-vector-fields", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "exactness-condition-and-mixed-partials",
@@ -1569,7 +1558,6 @@ export const solvingExactOdesUsingIntegratingFactors: TopicDef = {
   ),
   prerequisites: ["exact-differential-equations"],
   encompasses: [{ topic: "exact-differential-equations", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "integrating-factors-as-functions-of-a-single-variable",
@@ -1697,7 +1685,6 @@ export const bernoulliDifferentialEquations: TopicDef = {
       weight: 0.3,
     },
   ],
-  xp: 10,
   knowledgePoints: [
     {
       id: "linearizing-bernoulli-equations",
@@ -1830,7 +1817,6 @@ export const riccatiDifferentialEquations: TopicDef = {
   ),
   prerequisites: ["bernoulli-differential-equations"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "transforming-riccati-equations-with-a-known-solution",
@@ -1961,7 +1947,6 @@ export const clairautDifferentialEquations: TopicDef = {
   ),
   prerequisites: ["exact-differential-equations"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "general-linear-solutions-of-clairauts-equation",
@@ -2087,7 +2072,6 @@ export const dalembertDifferentialEquations: TopicDef = {
   ),
   prerequisites: ["clairaut-differential-equations"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     {
       id: "reduction-of-dalembert-equations-to-linear-form",
@@ -2228,7 +2212,6 @@ export const phaseLinesOfFirstOrderOdes: TopicDef = {
   ),
   prerequisites: ["equilibrium-solutions-of-first-order-odes"],
   encompasses: [{ topic: "equilibrium-solutions-of-first-order-odes", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "constructing-and-interpreting-phase-lines",
@@ -2352,7 +2335,6 @@ export const classifyingEquilibriumSolutionsOfFirstOrderOdes: TopicDef = {
   ),
   prerequisites: ["phase-lines-of-first-order-odes"],
   encompasses: [{ topic: "phase-lines-of-first-order-odes", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     {
       id: "derivative-test-for-equilibrium-stability",

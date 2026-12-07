@@ -593,7 +593,6 @@ const beGoingTo: TopicDef = {
     { topic: "present-continuous", weight: 0.3 },
     { topic: "a2-words-holidays", weight: 0.1 },
   ],
-  xp: 20,
   strand: "grammar",
   knowledgePoints: [
     point(
@@ -902,7 +901,6 @@ const willForTheFuture: TopicDef = {
     { topic: "be-going-to", weight: 0.3 },
     { topic: "a2-words-future", weight: 0.2 },
   ],
-  xp: 20,
   strand: "grammar",
   knowledgePoints: [
     point(

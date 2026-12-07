@@ -134,7 +134,6 @@ export const theLeastCommonMultipleOfTwoMonomials: TopicDef = {
   ),
   prerequisites: ["greatest-common-factor-of-monomials", "least-common-multiple"],
   encompasses: [{ topic: "least-common-multiple", weight: 0.5 }],
-  xp: 10,
   intro: t(
     `You can find the least common multiple of two numbers and the greatest common factor of two monomials. The least common multiple of monomials joins the two ideas, and it is the common denominator you need to add fractions whose denominators are monomials.
 
@@ -292,7 +291,6 @@ export const theLeastCommonMultipleOfTwoPolynomials: TopicDef = {
     { topic: "the-least-common-multiple-of-two-monomials", weight: 0.5 },
     { topic: "factoring-trinomials", weight: 0.4 },
   ],
-  xp: 14,
   standards: ["CCSS.HSA.SSE.A.2"],
   intro: t(
     `You can find the least common multiple of monomials, and you can factor trinomials and differences of squares. Polynomials have least common multiples too, built from their factors, and they become the common denominators of rational expressions.
@@ -489,7 +487,6 @@ export const describingRelationshipsUsingPolynomialIdentities: TopicDef = {
     { topic: "squaring-binomials", weight: 0.5 },
     { topic: "difference-of-squares-formula", weight: 0.3 },
   ],
-  xp: 14,
   standards: ["CCSS.HSA.APR.C.4"],
   intro: t(
     `You know the special products $(a + b)^{2} = a^{2} + 2ab + b^{2}$ and $(a + b)(a - b) = a^{2} - b^{2}$. They are **identities**: true for every value of the variables. Here you prove new identities by simplifying, and use them to describe facts about numbers.
@@ -737,7 +734,6 @@ export const furtherFactoringOfPolynomialsUsingGcfs: TopicDef = {
     { topic: "factoring-polynomials-using-gcfs", weight: 0.6 },
     { topic: "factoring-differences-of-squares", weight: 0.2 },
   ],
-  xp: 14,
   standards: ["CCSS.HSA.SSE.A.2"],
   intro: t(
     `You can take out a greatest common factor and factor a difference of squares. The common factor can also be a whole binomial, even one raised to a power, and what is left may factor again.
@@ -933,7 +929,6 @@ export const factoringHigherOrderPolynomialsAsADifferenceOfSquares: TopicDef = {
   ),
   prerequisites: ["factoring-differences-of-squares"],
   encompasses: [{ topic: "factoring-differences-of-squares", weight: 0.7 }],
-  xp: 14,
   standards: ["CCSS.HSA.SSE.A.2"],
   intro: t(
     `You can factor $x^{2} - 9$ as a difference of squares. The same formula works whenever both terms are squares, including higher even powers and whole binomials, and the factors it gives may factor again.
@@ -1184,7 +1179,6 @@ export const factoringCubicExpressionsByGrouping: TopicDef = {
     { topic: "further-factoring-of-polynomials-using-gcfs", weight: 0.4 },
     { topic: "factoring-polynomials-using-gcfs", weight: 0.5 },
   ],
-  xp: 15,
   standards: ["CCSS.HSA.SSE.A.2"],
   intro: t(
     `You can take a common binomial out of an expression such as $x^{2}(x + 5) + 2(x + 5)$. Factoring by grouping produces that form from a cubic with four terms, which has no common factor of all its terms.
@@ -1396,7 +1390,6 @@ export const factoringSumsAndDifferencesOfCubes: TopicDef = {
     { topic: "cube-roots-of-algebraic-perfect-cubes", weight: 0.2 },
     { topic: "factoring-polynomials-using-gcfs", weight: 0.2 },
   ],
-  xp: 15,
   standards: ["CCSS.HSA.SSE.A.2"],
   intro: t(
     `You can multiply polynomials and take the cube root of a perfect cube such as $27x^{3}$. Unlike a sum of squares, a sum of two cubes always factors, and so does a difference; each formula can be checked by multiplying out.
@@ -1623,7 +1616,6 @@ export const factoringBiquadraticExpressions: TopicDef = {
   ),
   prerequisites: ["factoring-trinomials-with-leading-coefficients", "factoring-higher-order-polynomials-as-a-difference-of-squares"],
   encompasses: [{ topic: "factoring-trinomials", weight: 0.5 }],
-  xp: 15,
   standards: ["CCSS.HSA.SSE.A.2"],
   intro: t(
     `You can factor trinomials such as $u^{2} - 10u + 9 = (u - 1)(u - 9)$, and differences of squares of higher powers. With $u = x^{2}$, the same work factors a quartic that has only even powers.

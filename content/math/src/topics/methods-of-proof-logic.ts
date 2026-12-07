@@ -423,7 +423,6 @@ export const theAndAndOrConnectives: TopicDef = {
   ),
   prerequisites: ["statements-and-predicates"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -534,7 +533,6 @@ export const truthTables: TopicDef = {
   ),
   prerequisites: ["the-and-and-or-connectives"],
   encompasses: [{ topic: "the-and-and-or-connectives", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -714,7 +712,6 @@ export const theNotConnective: TopicDef = {
   ),
   prerequisites: ["the-and-and-or-connectives"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -852,7 +849,6 @@ export const logicalEquivalence: TopicDef = {
   ),
   prerequisites: ["truth-tables", "the-not-connective"],
   encompasses: [{ topic: "truth-tables", weight: 0.4 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1057,7 +1053,6 @@ export const logicalAssociativeAndCommutativeLaws: TopicDef = {
   ),
   prerequisites: ["logical-equivalence"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1095,7 +1090,6 @@ export const theDistributiveLaws: TopicDef = {
   ),
   prerequisites: ["logical-associative-and-commutative-laws"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1147,7 +1141,6 @@ export const theAbsorptionLaws: TopicDef = {
   ),
   prerequisites: ["the-distributive-laws"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1182,7 +1175,6 @@ export const deMorgansLawsForLogic: TopicDef = {
   ),
   prerequisites: ["the-absorption-laws"],
   encompasses: [{ topic: "the-not-connective", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1310,7 +1302,6 @@ export const conditionalStatements: TopicDef = {
   ),
   prerequisites: ["the-not-connective"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1415,7 +1406,6 @@ export const logicalEquivalenceWithConditionalStatements: TopicDef = {
   ),
   prerequisites: ["conditional-statements", "de-morgans-laws-for-logic"],
   encompasses: [{ topic: "conditional-statements", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1514,7 +1504,6 @@ export const biconditionalStatements: TopicDef = {
   ),
   prerequisites: ["conditional-statements"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1708,7 +1697,6 @@ export const tautologiesAndContradictions: TopicDef = {
   ),
   prerequisites: ["logical-equivalence-with-conditional-statements", "biconditional-statements"],
   encompasses: [{ topic: "logical-equivalence", weight: 0.2 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1828,7 +1816,6 @@ export const converseInverseAndContrapositive: TopicDef = {
   ),
   prerequisites: ["conditional-statements"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {

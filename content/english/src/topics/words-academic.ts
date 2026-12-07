@@ -118,7 +118,6 @@ export const academicWordTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["academic-words-1"],
     encompasses: [{ topic: "academic-words-1", weight: 0.2 }],
-    xp: 12,
     knowledgePoints: [
       point(
         "academic-2-meanings",
@@ -153,7 +152,6 @@ export const academicWordTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["academic-words-2"],
     encompasses: [{ topic: "academic-words-2", weight: 0.2 }],
-    xp: 12,
     knowledgePoints: [
       point(
         "academic-3-meanings",

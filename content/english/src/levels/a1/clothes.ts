@@ -497,7 +497,6 @@ const presentContinuous: TopicDef = {
     { topic: "the-verb-be", weight: 0.3 },
     { topic: "a1-words-clothes", weight: 0.2 },
   ],
-  xp: 25,
   strand: "grammar",
   knowledgePoints: [
     point(
@@ -686,7 +685,6 @@ const howMuchAndHowMany: TopicDef = {
     { topic: "countable-and-uncountable-nouns", weight: 0.3 },
     { topic: "a1-words-shopping", weight: 0.2 },
   ],
-  xp: 20,
   strand: "grammar",
   knowledgePoints: [
     point(
@@ -824,7 +822,6 @@ const whatPeopleAreWearing: TopicDef = {
     { topic: "present-continuous", weight: 0.3 },
     { topic: "writing-capitals-and-periods", weight: 0.2 },
   ],
-  xp: 20,
   strand: "writing",
   knowledgePoints: [
     point(

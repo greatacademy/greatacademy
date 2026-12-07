@@ -638,7 +638,6 @@ const likeAndLove: TopicDef = {
     { topic: "present-simple", weight: 0.2 },
     { topic: "a1-words-sports-and-music", weight: 0.3 },
   ],
-  xp: 20,
   strand: "grammar",
   knowledgePoints: [
     point(
@@ -792,7 +791,6 @@ const writingAboutLikes: TopicDef = {
     { topic: "like-and-love-with-ing", weight: 0.4 },
     { topic: "joining-with-and-but-or", weight: 0.2 },
   ],
-  xp: 20,
   strand: "writing",
   knowledgePoints: [
     point(

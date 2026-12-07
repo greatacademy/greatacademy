@@ -36,7 +36,6 @@ export const evaluatingExpressions: TopicDef = withIntro(
       { topic: "order-of-operations-with-integers", weight: 0.6 },
       { topic: "evaluating-algebraic-expressions", weight: 0.8, nonAncestor: true },
     ],
-    xp: 12,
     standards: ["CCSS.6.EE.A.2.C"],
     knowledgePoints: [
       {
@@ -229,7 +228,6 @@ export const combiningLikeTerms: TopicDef = withIntro(
     summary: t("Simplify sums of terms by combining like terms.", "通过合并同类项化简多项式。"),
     prerequisites: ["evaluating-expressions"],
     encompasses: [{ topic: "subtracting-integers", weight: 0.5 }],
-    xp: 12,
     standards: ["CCSS.7.EE.A.1"],
     knowledgePoints: [
       {
@@ -411,7 +409,6 @@ export const distributiveProperty: TopicDef = withIntro(
     summary: t("Expand expressions such as $a(bx + c)$.", "展开形如 $a(bx + c)$ 的式子。"),
     prerequisites: ["evaluating-expressions"],
     encompasses: [{ topic: "multiplying-integers", weight: 0.5 }],
-    xp: 12,
     standards: ["CCSS.7.EE.A.1"],
     knowledgePoints: [
       {
@@ -630,7 +627,6 @@ export const simplifyingExpressions: TopicDef = withIntro(
       { topic: "distributive-property", weight: 0.8 },
       { topic: "simplifying-linear-expressions", weight: 0.8, nonAncestor: true },
     ],
-    xp: 12,
     standards: ["CCSS.7.EE.A.1"],
     knowledgePoints: [
       {

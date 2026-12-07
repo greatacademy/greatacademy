@@ -165,7 +165,6 @@ export const mealyMachines: TopicDef = {
   ),
   prerequisites: ["introduction-to-logic-circuits"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -316,7 +315,6 @@ export const mooreMachines: TopicDef = {
   ),
   prerequisites: ["mealy-machines"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -464,7 +462,6 @@ export const deterministicFiniteAutomata: TopicDef = {
   ),
   prerequisites: ["mealy-machines"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -616,7 +613,6 @@ export const processingStringsUsingDeterministicFiniteAutomata: TopicDef = {
   ),
   prerequisites: ["deterministic-finite-automata", "binary-integers"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -831,7 +827,6 @@ export const nondeterministicFiniteAutomata: TopicDef = {
   ),
   prerequisites: ["deterministic-finite-automata", "power-sets"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1037,7 +1032,6 @@ export const theLanguageOfAutomata: TopicDef = {
   ),
   prerequisites: ["processing-strings-using-deterministic-finite-automata", "nondeterministic-finite-automata"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1219,7 +1213,6 @@ export const regularExpressions: TopicDef = {
   ),
   prerequisites: ["the-language-of-automata"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1563,7 +1556,6 @@ export const introductionToTuringMachines: TopicDef = {
   ),
   prerequisites: ["deterministic-finite-automata"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1740,7 +1732,6 @@ export const processingStringsUsingTuringMachines: TopicDef = {
   ),
   prerequisites: ["introduction-to-turing-machines", "binary-integers"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1895,7 +1886,6 @@ export const nondeterministicTuringMachines: TopicDef = {
   ),
   prerequisites: ["processing-strings-using-turing-machines", "nondeterministic-finite-automata"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2218,7 +2208,6 @@ export const bigONotation: TopicDef = {
   ),
   prerequisites: ["evaluating-limits-at-infinity-by-comparing-relative-magnitudes-of-functions"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2387,7 +2376,6 @@ export const bigOmegaNotation: TopicDef = {
   ),
   prerequisites: ["big-o-notation"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2666,7 +2654,6 @@ export const bigThetaNotation: TopicDef = {
   ),
   prerequisites: ["big-omega-notation"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {

@@ -63,7 +63,6 @@ const twoSyllables = topic("reading", {
     "长词常常是两个你已经会读的短词。*napkin* 看起来难，但从中间断开：*nap*、*kin*。像读短元音词一样读每一部分，再合起来：**napkin**。每一部分叫一个**音节**，各有一个元音。",
   ],
   after: ["reading-words-with-blends"],
-  xp: 10,
   points: [
     choose(
       "break-the-word",
@@ -204,7 +203,6 @@ const suffixes = topic("reading", {
     "*help*、*helpful*、*helpless*：同一个基础词，末尾加一个小部分，意思就变了。*-ful* 表示“充满”，*-less* 表示“没有”。加在前面的部分也一样：*un-* 表示“不”，*re-* 表示“再一次”。先找出基础词，再加上这个部分的意思。",
   ],
   after: ["reading-words-with-endings", "reading-two-syllable-words"],
-  xp: 10,
   points: [
     choose(
       "what-the-word-means",

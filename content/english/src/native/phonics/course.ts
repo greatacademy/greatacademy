@@ -3,11 +3,12 @@
 // e and vowel teams, sight words, and short sentences made of them. Each unit of words also has the child hear them, from
 // recordings, and has the child read them aloud, heard by a speech service.
 
-import { type CourseDef, t } from "@ga/content";
+import { type CourseDef, t, YOUNG_PACE } from "@ga/content";
 
 /** coursePhonics is the phonics course of kindergarten to grade 2. */
 export const coursePhonics: CourseDef = {
   id: "english-phonics",
+  pace: YOUNG_PACE,
   title: t("Phonics, Kindergarten to Grade 2", "自然拼读：幼儿园到二年级"),
   description: t(
     "The first steps of reading for young children, with an adult nearby: capital and small letters, ABC order and the first and last letters of words; then reading and spelling, matched to pictures, three-letter words with short vowels, words with the digraphs *sh*, *ch*, *th* and *ck*, words with consonant blends such as *frog* and *nest*, words with a silent e such as *cake* and *kite*, and words with vowel teams such as *feet*, *rain* and *boat*; words with r-controlled vowels such as *car*, *corn*, *bird* and *nurse*, and words with the vowel teams of *moon*, *book*, *house*, *cow*, *coin*, *boy*, *saw* and *pie*; the soft *c* of *city* and soft *g* of *gem*; words with endings such as *hopping*, *baked* and *cried*, read and spelled; two-syllable words such as *basket*, and words with *un-*, *re-*, *-ful*, *-less*, *-ly* and *-er*; common sight words such as *said* and *was*, in short sentences; and last, short sentences made only of what was taught. Each unit of words also has the child listen: to a word, to find its picture, and to the vowel, digraph or blend in it, or a silent e or vowel team from the short vowel it changes; to blend sounds heard one by one into a word and count the sounds of a word; to tell a long vowel from a short one; and read its words aloud, heard by a speech service where one is set up, as the short sentences are at the end. Every picture is drawn for this course.",

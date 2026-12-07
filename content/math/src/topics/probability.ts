@@ -838,7 +838,6 @@ export const sets: TopicDef = {
     { topic: "factors-of-a-number", weight: 0.1 },
     { topic: "multiples-of-a-number", weight: 0.1 },
   ],
-  xp: 12,
   standards: ["CCSS.HSS.CP.A.1"],
   intro: t(
     `You have listed the factors of a number before: the factors of $18$ are $1, 2, 3, 6, 9$ and $18$. Probability needs a precise way to talk about such collections, because an event, such as "the die shows an even number", is a collection of outcomes. A collection treated as one object is a **set**.
@@ -1113,7 +1112,6 @@ export const experimentalProbability: TopicDef = {
   ),
   prerequisites: ["equivalent-fractions"],
   encompasses: [{ topic: "equivalent-fractions", weight: 0.1 }],
-  xp: 10,
   standards: ["CCSS.7.SP.C.6"],
   intro: t(
     `A fraction says what part of a whole something is. Probability uses fractions to say how likely an outcome is. For a coin we can reason that heads is one of two equal sides, but some objects give no such reason. How often does a paper cup land on its side rather than on its top or bottom? Nothing about its shape says. The way to find out is to **experiment**: toss it many times and count.
@@ -1281,7 +1279,6 @@ export const usingExperimentalProbabilityToMakePredictions: TopicDef = {
     { topic: "proportions", weight: 0.3 },
     { topic: "percent-of-a-number", weight: 0.3 },
   ],
-  xp: 10,
   standards: ["CCSS.7.SP.C.6"],
   intro: t(
     `An experimental probability tells what fraction of the trials went one way. If the conditions stay the same, we expect future trials to go that way in about the same fraction, and that turns the probability into a **prediction**.
@@ -1529,7 +1526,6 @@ export const sampleSpacesAndEventsInProbability: TopicDef = {
   ),
   prerequisites: ["sets"],
   encompasses: [{ topic: "sets", weight: 0.3 }],
-  xp: 12,
   standards: ["CCSS.7.SP.C.8.B", "CCSS.HSS.CP.A.1"],
   intro: t(
     `A set collects objects into one whole, and a subset picks some of them out. Probability uses exactly these two ideas. Before asking how likely something is, we must know **everything that could happen**, and then **which of those outcomes** make the thing we care about happen.
@@ -1904,7 +1900,6 @@ export const theLikelihoodOfAnEvent: TopicDef = {
   ),
   prerequisites: ["sample-spaces-and-events-in-probability", "percents"],
   encompasses: [],
-  xp: 8,
   standards: ["CCSS.7.SP.C.5"],
   intro: t(
     `An event is a subset of the sample space. When the outcomes are equally likely, the share of the sample space that the event takes up measures how likely it is, and that share is a number from $0$ to $1$.
@@ -2152,7 +2147,6 @@ export const singleEventsInProbability: TopicDef = {
   ),
   prerequisites: ["the-likelihood-of-an-event"],
   encompasses: [{ topic: "sample-spaces-and-events-in-probability", weight: 0.3 }],
-  xp: 12,
   standards: ["CCSS.7.SP.C.7.A"],
   intro: t(
     `On the probability scale we only said whether an event takes up more or less than half of the outcomes. Now we find its exact place: when every outcome is equally likely, the probability is the **share of the outcomes** in the event.
@@ -2429,7 +2423,6 @@ export const usingProbabilityToMakePredictions: TopicDef = {
     { topic: "single-events-in-probability", weight: 0.5 },
     { topic: "using-experimental-probability-to-make-predictions", weight: 0.4 },
   ],
-  xp: 10,
   standards: ["CCSS.7.SP.C.6", "CCSS.7.SP.C.7.A"],
   intro: t(
     `From an experiment, we predicted future counts by taking the same share of the new trials. A probability worked out from equally likely outcomes, a **theoretical probability**, predicts in exactly the same way, and needs no experiment first.
@@ -2684,7 +2677,6 @@ export const theComplementOfAnEvent: TopicDef = {
   summary: t("Find the complement of an event and use P(A') = 1 − P(A).", "求事件的对立事件，并使用 P(A') = 1 − P(A)。"),
   prerequisites: ["single-events-in-probability"],
   encompasses: [{ topic: "single-events-in-probability", weight: 0.4 }],
-  xp: 10,
   standards: ["CCSS.HSS.CP.A.1"],
   intro: t(
     `Every outcome of an experiment either makes an event happen or does not. The outcomes where it does not happen form an event of their own, the **complement**, and knowing one of the two tells you the other.
@@ -2915,7 +2907,6 @@ export const vennDiagramsInProbability: TopicDef = {
     { topic: "the-complement-of-an-event", weight: 0.2 },
     { topic: "single-events-in-probability", weight: 0.3 },
   ],
-  xp: 12,
   standards: ["CCSS.HSS.CP.A.1"],
   intro: t(
     `An event splits the sample space in two: the event and its complement. With **two** events, each outcome answers two questions, "in $A$?" and "in $B$?", so the sample space splits into four parts. A **Venn diagram** draws those four parts at once.
@@ -3201,7 +3192,6 @@ export const geometricProbability: TopicDef = {
     { topic: "areas-of-circles", weight: 0.3 },
     { topic: "area-of-rectangles-and-squares", weight: 0.3 },
   ],
-  xp: 12,
   standards: ["CCSS.HSG.MG.A.3"],
   intro: t(
     `So far the outcomes could be counted: faces of a die, marbles, cards. But a point chosen anywhere on a line or in a region has infinitely many possible positions, and counting them is hopeless. The idea of a **share** still works: replace "number of outcomes" by **length** or **area**.
@@ -3563,7 +3553,6 @@ export const theUnionOfSets: TopicDef = {
   ),
   prerequisites: ["venn-diagrams-in-probability"],
   encompasses: [{ topic: "sets", weight: 0.3 }],
-  xp: 10,
   standards: ["CCSS.HSS.CP.A.1"],
   intro: t(
     `A Venn diagram sorts the elements of two sets into regions. Often we want to put regions back together: everything that is in one set **or** the other. Events built with "or" ask exactly this, such as "the card is red or a king".
@@ -3778,7 +3767,6 @@ export const theIntersectionOfSets: TopicDef = {
   summary: t("Find the intersection of two or three sets, and recognize disjoint sets.", "求两个或三个集合的交集，并识别不相交的集合。"),
   prerequisites: ["the-union-of-sets"],
   encompasses: [{ topic: "sets", weight: 0.2 }],
-  xp: 10,
   standards: ["CCSS.HSS.CP.A.1"],
   intro: t(
     `The union gathers what is in one set **or** the other. Its partner gathers what is in one set **and** the other: the elements the two sets share. Events built with "and" ask for this, such as "the student plays chess and plays the piano".
@@ -4026,7 +4014,6 @@ export const compoundEventsInProbabilityFromExperimentalData: TopicDef = {
     { topic: "the-intersection-of-sets", weight: 0.2 },
     { topic: "the-union-of-sets", weight: 0.2 },
   ],
-  xp: 12,
   standards: ["CCSS.HSS.CP.A.4", "CCSS.HSS.CP.B.7"],
   intro: t(
     `A survey often records two things about each person at once. A teacher asked $50$ students whether they wear glasses and which hand they write with:
@@ -4215,7 +4202,6 @@ export const computingProbabilitiesForCompoundEventsUsingVennDiagrams: TopicDef 
     { topic: "the-union-of-sets", weight: 0.2 },
     { topic: "venn-diagrams-in-probability", weight: 0.5 },
   ],
-  xp: 12,
   standards: ["CCSS.HSS.CP.A.1"],
   intro: t(
     `A Venn diagram of counts turns every event about $A$ and $B$ into a set of regions. To find a probability, shade the regions of the event, add their counts, and divide by the total of all four regions.
@@ -4398,7 +4384,6 @@ export const computingProbabilitiesOfEventsContainingComplementsUsingVennDiagram
     { topic: "computing-probabilities-for-compound-events-using-venn-diagrams", weight: 0.5 },
     { topic: "the-complement-of-an-event", weight: 0.3 },
   ],
-  xp: 14,
   standards: ["CCSS.HSS.CP.A.1"],
   intro: t(
     `A prime on an event means "not": $A'$ is the event that $A$ does not happen. In a Venn diagram it is every region outside circle $A$, and that includes the region outside both circles, where people have neither property.
@@ -4656,7 +4641,6 @@ export const computingProbabilitiesForThreeEventsUsingVennDiagrams: TopicDef = {
   ),
   prerequisites: ["computing-probabilities-of-events-containing-complements-using-venn-diagrams"],
   encompasses: [{ topic: "computing-probabilities-of-events-containing-complements-using-venn-diagrams", weight: 0.4 }],
-  xp: 14,
   standards: ["CCSS.HSS.CP.A.1"],
   intro: t(
     `With three events the Venn diagram has three circles, and they cut $U$ into **eight** regions: one for each way of being in or out of $A$, $B$ and $C$ ($2 \\times 2 \\times 2 = 8$). Every person sits in exactly one region, so the method is the same as with two events: shade the regions of the event, add, and divide by the total.
@@ -4821,7 +4805,6 @@ export const theAdditionLawOfProbability: TopicDef = {
     { topic: "computing-probabilities-for-compound-events-using-venn-diagrams", weight: 0.3 },
     { topic: "decimal-arithmetic", weight: 0.1 },
   ],
-  xp: 12,
   standards: ["CCSS.HSS.CP.B.7"],
   intro: t(
     `Often we know probabilities rather than counts. A Venn diagram still works: write a probability in each region, and the four regions add to $1$.
@@ -5049,7 +5032,6 @@ export const applyingTheAdditionLawWithEventComplements: TopicDef = {
     { topic: "the-addition-law-of-probability", weight: 0.6 },
     { topic: "the-complement-of-an-event", weight: 0.3 },
   ],
-  xp: 12,
   standards: ["CCSS.HSS.CP.B.7"],
   intro: t(
     `The addition law gives the inside of the circles, $P(A \\cup B)$. The region outside both circles is everything else, so its probability is $1 - P(A \\cup B)$. Complements and the addition law work together.
@@ -5270,7 +5252,6 @@ export const mutuallyExclusiveEvents: TopicDef = {
     { topic: "the-addition-law-of-probability", weight: 0.4 },
     { topic: "the-intersection-of-sets", weight: 0.2 },
   ],
-  xp: 12,
   standards: ["CCSS.HSS.CP.B.7"],
   intro: t(
     `Some events can never happen together. A card is drawn from ten cards numbered $1$ to $10$. Let $A$ be "a multiple of $4$", $\\{4, 8\\}$, and $B$ "odd", $\\{1, 3, 5, 7, 9\\}$. No number is both, so the circles of $A$ and $B$ do not overlap:

@@ -32,7 +32,6 @@ export const probabilityAndStatisticsContinuousDistributionTopics: TopicDef[] = 
     ),
     prerequisites: ["the-normal-distribution", "the-binomial-distribution"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "continuity-correction-intervals",
@@ -198,7 +197,6 @@ export const probabilityAndStatisticsContinuousDistributionTopics: TopicDef[] = 
     ),
     prerequisites: ["normal-approximations-of-binomial-distributions", "the-poisson-distribution"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "poisson-normal-approx-standard-deviation",
@@ -333,7 +331,6 @@ export const probabilityAndStatisticsContinuousDistributionTopics: TopicDef[] = 
     ),
     prerequisites: ["cumulative-distribution-functions-for-continuous-random-variables"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "continuous-uniform-pdf-value",
@@ -448,7 +445,6 @@ export const probabilityAndStatisticsContinuousDistributionTopics: TopicDef[] = 
     ),
     prerequisites: ["the-continuous-uniform-distribution", "variance-of-continuous-random-variables"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "continuous-uniform-expectation",
@@ -555,7 +551,6 @@ export const probabilityAndStatisticsContinuousDistributionTopics: TopicDef[] = 
     ),
     prerequisites: ["mean-and-variance-of-the-continuous-uniform-distribution"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "uniform-conditional-probability",
@@ -700,7 +695,6 @@ export const probabilityAndStatisticsContinuousDistributionTopics: TopicDef[] = 
     ),
     prerequisites: ["cumulative-distribution-functions-for-continuous-random-variables"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "exponential-cdf-evaluation",
@@ -853,7 +847,6 @@ export const probabilityAndStatisticsContinuousDistributionTopics: TopicDef[] = 
     ),
     prerequisites: ["the-exponential-distribution"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "exponential-rate-from-mean",
@@ -979,7 +972,6 @@ export const probabilityAndStatisticsContinuousDistributionTopics: TopicDef[] = 
     ),
     prerequisites: ["modeling-with-the-exponential-distribution", "variance-of-continuous-random-variables"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "exponential-mean-and-sd-equality",
@@ -1092,7 +1084,6 @@ export const probabilityAndStatisticsContinuousDistributionTopics: TopicDef[] = 
     ),
     prerequisites: ["improper-integrals-involving-exponential-functions"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "gamma-function-integer-values",
@@ -1227,7 +1218,6 @@ export const probabilityAndStatisticsContinuousDistributionTopics: TopicDef[] = 
     ),
     prerequisites: ["the-gamma-function", "the-exponential-distribution"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "gamma-distribution-mean-variance",
@@ -1368,7 +1358,6 @@ export const probabilityAndStatisticsContinuousDistributionTopics: TopicDef[] = 
     ),
     prerequisites: ["the-gamma-distribution", "the-standard-normal-distribution"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "chi-square-sum-of-normals",
@@ -1497,7 +1486,6 @@ export const probabilityAndStatisticsContinuousDistributionTopics: TopicDef[] = 
     ),
     prerequisites: ["the-chi-square-distribution"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "t-distribution-ratio-definition",
@@ -1624,7 +1612,6 @@ export const probabilityAndStatisticsContinuousDistributionTopics: TopicDef[] = 
     ),
     prerequisites: ["the-chi-square-distribution"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "f-distribution-ratio-definition",

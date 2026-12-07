@@ -322,7 +322,6 @@ export function punctuationTopic(spec: PunctuationSpec): TopicDef {
     intro: spec.intro,
     prerequisites: [...spec.prerequisites],
     encompasses: [],
-    xp: spec.sentences.length,
     strand: "grammar",
     knowledgePoints: [
       point(

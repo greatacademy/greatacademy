@@ -184,7 +184,6 @@ export const readingSkillTopics68: readonly TopicDef[] = [
       { topic: "authors-purpose", weight: 0.2 },
       { topic: "fact-and-opinion", weight: 0.2 },
     ],
-    xp: 10,
     strand: "reading",
     knowledgePoints: [
       point(
@@ -249,7 +248,6 @@ export const readingSkillTopics68: readonly TopicDef[] = [
       { topic: "compare-and-contrast-in-texts", weight: 0.3 },
       { topic: "citing-textual-evidence", weight: 0.2 },
     ],
-    xp: 12,
     strand: "reading",
     knowledgePoints: [
       point(

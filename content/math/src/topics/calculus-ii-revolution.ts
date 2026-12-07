@@ -275,7 +275,6 @@ export const volumesOfRevolutionUsingTheDiscMethodRotationAboutTheCoordinateAxes
     "volumes-of-cylinders",
   ],
   encompasses: [{ topic: "volumes-of-solids-with-circular-cross-sections", weight: 0.4 }],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {
@@ -460,7 +459,6 @@ export const volumesOfRevolutionUsingTheDiscMethodRotationAboutOtherAxes: TopicD
   ),
   prerequisites: ["volumes-of-revolution-using-the-disc-method-rotation-about-the-coordinate-axes"],
   encompasses: [{ topic: "volumes-of-revolution-using-the-disc-method-rotation-about-the-coordinate-axes", weight: 0.5 }],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {
@@ -739,7 +737,6 @@ export const volumesOfRevolutionUsingTheWasherMethodRotationAboutTheCoordinateAx
   ),
   prerequisites: ["volumes-of-revolution-using-the-disc-method-rotation-about-the-coordinate-axes"],
   encompasses: [{ topic: "volumes-of-revolution-using-the-disc-method-rotation-about-the-coordinate-axes", weight: 0.5 }],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {
@@ -862,7 +859,6 @@ export const volumesOfRevolutionUsingTheWasherMethodRotationAboutOtherAxes: Topi
     { topic: "volumes-of-revolution-using-the-washer-method-rotation-about-the-coordinate-axes", weight: 0.5 },
     { topic: "volumes-of-revolution-using-the-disc-method-rotation-about-other-axes", weight: 0.3 },
   ],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {
@@ -1044,7 +1040,6 @@ export const theShellMethodRotatingARegionAboutTheXAxis: TopicDef = {
   ),
   prerequisites: ["volumes-of-revolution-using-the-washer-method-rotation-about-the-coordinate-axes"],
   encompasses: [],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {
@@ -1297,7 +1292,6 @@ export const theShellMethodRotatingARegionBetweenTwoCurvesAboutTheXAxis: TopicDe
   ),
   prerequisites: ["the-shell-method-rotating-a-region-about-the-x-axis"],
   encompasses: [{ topic: "the-shell-method-rotating-a-region-about-the-x-axis", weight: 0.6 }],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {
@@ -1375,7 +1369,6 @@ export const theShellMethodRotationAboutTheYAxis: TopicDef = {
   ),
   prerequisites: ["the-shell-method-rotating-a-region-about-the-x-axis"],
   encompasses: [],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {
@@ -1676,7 +1669,6 @@ export const surfaceAreasOfRevolutionRotationAboutTheXAxis: TopicDef = {
     "surface-areas-of-right-cones",
   ],
   encompasses: [{ topic: "the-arc-length-of-a-planar-curve", weight: 0.4 }],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {
@@ -1767,7 +1759,6 @@ export const surfaceAreasOfRevolutionRotationAboutTheYAxis: TopicDef = {
   ),
   prerequisites: ["surface-areas-of-revolution-rotation-about-the-x-axis"],
   encompasses: [],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {

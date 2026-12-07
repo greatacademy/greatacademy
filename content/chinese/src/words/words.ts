@@ -168,7 +168,6 @@ export function wordTopic(spec: WordSpec): TopicDef {
     ),
     prerequisites: [...spec.prerequisites],
     encompasses: [],
-    xp: words.length,
     strand: "words",
     knowledgePoints: [
       point(

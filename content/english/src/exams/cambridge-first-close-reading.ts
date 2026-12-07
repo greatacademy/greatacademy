@@ -566,7 +566,6 @@ export const closeReading: TopicDef = examTopic({
   strand: "reading",
   prerequisites: ["making-inferences"],
   encompasses: [{ topic: "making-inferences", weight: 0.2 }],
-  xp: 10,
   points: [
     point(
       "fce-what-words-refer-to",

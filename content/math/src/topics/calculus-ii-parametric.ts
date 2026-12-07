@@ -255,7 +255,6 @@ export const differentiatingParametricCurves: TopicDef = {
   ),
   prerequisites: ["graphing-curves-defined-parametrically", "the-chain-rule-for-differentiation"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -429,7 +428,6 @@ export const calculatingTangentAndNormalLinesWithParametricEquations: TopicDef =
   ),
   prerequisites: ["differentiating-parametric-curves", "calculating-the-equation-of-a-normal-line-using-differentiation"],
   encompasses: [{ topic: "differentiating-parametric-curves", weight: 0.5 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -614,7 +612,6 @@ export const secondDerivativesOfParametricEquations: TopicDef = {
   ),
   prerequisites: ["differentiating-parametric-curves", "second-and-higher-order-derivatives"],
   encompasses: [{ topic: "differentiating-parametric-curves", weight: 0.5 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -815,7 +812,6 @@ export const theArcLengthOfAParametricCurve: TopicDef = {
   ),
   prerequisites: ["differentiating-parametric-curves", "the-arc-length-of-a-planar-curve"],
   encompasses: [{ topic: "the-arc-length-of-a-planar-curve", weight: 0.4 }],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {
@@ -1005,7 +1001,6 @@ export const calculatingAreasBoundedByParametricFunctions: TopicDef = {
   ),
   prerequisites: ["differentiating-parametric-curves", "integration-using-substitution"],
   encompasses: [{ topic: "integration-using-substitution", weight: 0.3 }],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {
@@ -1158,7 +1153,6 @@ export const surfaceAreasOfRevolutionForParametricCurves: TopicDef = {
   ),
   prerequisites: ["the-arc-length-of-a-parametric-curve", "surface-areas-of-revolution-rotation-about-the-x-axis"],
   encompasses: [{ topic: "surface-areas-of-revolution-rotation-about-the-x-axis", weight: 0.4 }],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {

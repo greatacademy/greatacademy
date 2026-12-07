@@ -176,7 +176,6 @@ export const theHyperbolicFunctions: TopicDef = {
   ),
   prerequisites: ["natural-logarithm"],
   encompasses: [{ topic: "natural-logarithm", weight: 0.2 }],
-  xp: 14,
   standards: [],
   knowledgePoints: [
     {
@@ -424,7 +423,6 @@ export const theReciprocalHyperbolicFunctions: TopicDef = {
   ),
   prerequisites: ["the-hyperbolic-functions"],
   encompasses: [{ topic: "the-hyperbolic-functions", weight: 0.4 }],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {
@@ -608,7 +606,6 @@ export const solvingEquationsContainingHyperbolicFunctions: TopicDef = {
     { topic: "the-hyperbolic-functions", weight: 0.4 },
     { topic: "solving-equations-containing-the-exponential-function", weight: 0.3 },
   ],
-  xp: 16,
   standards: [],
   knowledgePoints: [
     {
@@ -828,7 +825,6 @@ export const graphsOfTheHyperbolicFunctions: TopicDef = {
   ),
   prerequisites: ["the-hyperbolic-functions"],
   encompasses: [],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {
@@ -969,7 +965,6 @@ export const graphsOfTheReciprocalHyperbolicFunctions: TopicDef = {
   ),
   prerequisites: ["graphs-of-the-hyperbolic-functions", "the-reciprocal-hyperbolic-functions"],
   encompasses: [],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {
@@ -1195,7 +1190,6 @@ export const theInverseHyperbolicFunctions: TopicDef = {
   ),
   prerequisites: ["solving-equations-containing-hyperbolic-functions"],
   encompasses: [{ topic: "solving-equations-containing-hyperbolic-functions", weight: 0.3 }],
-  xp: 14,
   standards: [],
   knowledgePoints: [
     {

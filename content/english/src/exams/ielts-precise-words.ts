@@ -485,7 +485,6 @@ export const preciseWordChoice: TopicDef = examTopic({
   strand: "writing",
   prerequisites: ["choosing-precise-diction", "hedging-and-qualification"],
   encompasses: [{ topic: "choosing-precise-diction", weight: 0.4 }],
-  xp: 14,
   points: [
     point(
       "ielts-collocation",

@@ -48,7 +48,6 @@ const soundAndRhythm = topic("reading", {
     "阿玛拉大声读一首诗，脚不由得打起拍子：*Five funny frogs flip in the fog.* 每个词都以同一个 **f** 音开头，像鼓点一样跳动。诗人用这样的声音，再加上**押韵**和**重复的诗行**，让诗读起来有趣、容易记住。",
   ],
   after: ["rhyming-words"],
-  xp: 10,
   points: [
     label(
       "what-makes-the-beat",
@@ -102,7 +101,6 @@ const differently = topic("reading", {
     "利奥和米娅看着同一个大浪。利奥喊：*Let's jump in!* 米娅却往后退：*It's too big for me.* 浪是同一个，他们的**看法却不同**。大声读他们的话时，利奥的声音响亮又开心，米娅的声音轻轻的、有点担心。",
   ],
   after: ["how-characters-feel", "who-is-telling-the-story"],
-  xp: 10,
   points: [
     choose(
       "each-ones-view",
@@ -162,7 +160,6 @@ const focus = topic("reading", {
     "佐伊读了一页讲青蛙的短文。第一段讲**青蛙住在哪里**，第二段讲**青蛙吃什么**。整篇都讲青蛙，但每段都有自己的**重点**，也就是话题的一部分。知道每段的重点，能帮你很快找到要找的事实。",
   ],
   after: ["the-main-topic-of-a-text"],
-  xp: 10,
   points: [
     choose(
       "the-second-paragraph",
@@ -221,7 +218,6 @@ const purpose = topic("reading", {
     "本找到一页短文，标题是 *How Do Birds Fly?* 每一句都在讲翅膀、羽毛和空气。本说：*作者写这篇是为了**解释**鸟怎样飞。* 作者写作都有**目的**：回答一个问题，解释某样东西怎样运作或某件事怎样做，或者描述某样东西是什么样子。",
   ],
   after: ["the-main-topic-of-a-text"],
-  xp: 10,
   points: [
     choose(
       "the-authors-purpose",
@@ -280,7 +276,6 @@ const diagram = topic("reading", {
     "米娅那本讲自行车的书里有一幅图，几条线指着车的各个部分：*seat*、*pedals*、*chain*、*brakes*。每条线都有一个**标注**，说出这个部分的名称和作用。这样的图叫**图解**，它能用文字单独做不到的方式，展示一样东西是怎样工作的。",
   ],
   after: ["pictures-or-words", "text-features"],
-  xp: 10,
   points: [
     choose(
       "what-the-labels-tell",
@@ -339,7 +334,6 @@ const supportingReasons = topic("reading", {
     "阿玛拉读到：*Bikes are good for you, because riding makes your legs strong. Bikes are good for the town too, because they do not make smoke.* 作者提出了**两个观点**，每个观点都有**自己的理由**。腿变结实这个理由属于 *good for you*，不属于 *good for the town*。",
   ],
   after: ["reasons-an-author-gives"],
-  xp: 10,
   points: [
     choose(
       "which-reason-goes-with-it",

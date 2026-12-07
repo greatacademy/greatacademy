@@ -89,7 +89,6 @@ export const powersOfRationalNumbers: TopicDef = withIntro(
       { topic: "powers-of-integers", weight: 0.4 },
       { topic: "multiplying-fractions", weight: 0.2 },
     ],
-    xp: 10,
     standards: ["CCSS.6.EE.A.1", "CCSS.7.NS.A.2"],
     knowledgePoints: [
       {
@@ -398,7 +397,6 @@ export const zeroAndNegativeExponents: TopicDef = withIntro(
     ),
     prerequisites: ["powers-of-rational-numbers", "dividing-fractions"],
     encompasses: [{ topic: "powers-of-rational-numbers", weight: 0.3 }],
-    xp: 10,
     standards: ["CCSS.8.EE.A.1"],
     knowledgePoints: [
       lesson(
@@ -629,7 +627,6 @@ export const productAndQuotientRules: TopicDef = withIntro(
     ),
     prerequisites: ["zero-and-negative-exponents", "evaluating-expressions"],
     encompasses: [],
-    xp: 10,
     standards: ["CCSS.8.EE.A.1"],
     knowledgePoints: [
       lesson(
@@ -804,7 +801,6 @@ export const powerRules: TopicDef = withIntro(
     summary: t("Raise powers and products to a power, and combine the rules of exponents.", "求幂的乘方与积的乘方，并综合运用指数法则。"),
     prerequisites: ["product-and-quotient-rules"],
     encompasses: [{ topic: "product-and-quotient-rules", weight: 0.3 }],
-    xp: 12,
     standards: ["CCSS.8.EE.A.1"],
     knowledgePoints: [
       lesson(
@@ -1077,7 +1073,6 @@ export const scientificNotation: TopicDef = withIntro(
     ),
     prerequisites: ["zero-and-negative-exponents"],
     encompasses: [{ topic: "zero-and-negative-exponents", weight: 0.2 }],
-    xp: 10,
     standards: ["CCSS.8.EE.A.3"],
     knowledgePoints: [
       lesson(

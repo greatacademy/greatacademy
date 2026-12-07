@@ -10,6 +10,7 @@ import { englishItems } from "./items.ts";
 import { withJudging } from "./judging.ts";
 import { englishPacks, packLexicon } from "./packs.ts";
 import { withListPictures } from "./pictures.ts";
+import { PRICES } from "./prices.ts";
 import { englishLexicon } from "./reading/lexicon.ts";
 import { englishSequences } from "./sequences.ts";
 import { coreShardReading, coreShardTopics } from "./shards/core.ts";
@@ -18,6 +19,7 @@ import { withBritishForms } from "./spelling.ts";
 
 /** english is the definition of the English subject. */
 export const english: SubjectDef = {
+  prices: PRICES,
   id: "english",
   title: t("English", "英语"),
   mark: "Aa",

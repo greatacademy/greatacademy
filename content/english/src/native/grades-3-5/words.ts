@@ -3088,7 +3088,6 @@ const multipleMeanings: TopicDef = {
   ),
   prerequisites: ["context-clues"],
   encompasses: [{ topic: "context-clues", weight: 0.3 }],
-  xp: 10,
   strand: "vocabulary",
   knowledgePoints: [
     point(

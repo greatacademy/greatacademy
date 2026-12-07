@@ -196,7 +196,6 @@ export const introductionToQuadraticEquations: TopicDef = {
   ),
   prerequisites: ["distributive-law-for-polynomials", "equations-with-variables-on-both-sides"],
   encompasses: [{ topic: "evaluating-expressions", weight: 0.2 }],
-  xp: 10,
   standards: ["CCSS.HSA.REI.B.4"],
   intro: t(
     `So far every equation we solved was **linear**: after expanding, $x$ appeared only to the first power, and moving terms and dividing isolated it. Now try this puzzle: a number squared is $6$ more than the number. Written as an equation,
@@ -543,7 +542,6 @@ export const solvingPerfectSquareQuadraticEquations: TopicDef = {
   ),
   prerequisites: ["introduction-to-quadratic-equations", "solving-equations-with-square-roots"],
   encompasses: [{ topic: "solving-equations-with-square-roots", weight: 0.8 }],
-  xp: 16,
   standards: ["CCSS.HSA.REI.B.4.B"],
   intro: t(
     `We already solve $x^{2} = 16$ by taking square roots: $x$ is a number whose square is $16$, so $x = 4$ or $x = -4$. That idea does not care what is being squared. In
@@ -937,7 +935,6 @@ export const zeroProductRule: TopicDef = {
   ),
   prerequisites: ["introduction-to-quadratic-equations"],
   encompasses: [],
-  xp: 10,
   standards: ["CCSS.HSA.REI.B.4.B"],
   intro: t(
     `We met $x^{2} - x - 6 = 0$, whose solutions $3$ and $-2$ we found by trying values. There is a way to see them at once. Multiplying out shows that $(x - 3)(x + 2) = x^{2} - x - 6$, so the equation is
@@ -1183,7 +1180,6 @@ export const solvingQuadraticEquationsUsingADifferenceOfSquares: TopicDef = {
     { topic: "zero-product-rule", weight: 0.5 },
     { topic: "factoring-differences-of-squares", weight: 0.4 },
   ],
-  xp: 10,
   standards: ["CCSS.HSA.REI.B.4.B"],
   intro: t(
     `The zero product rule solves an equation once one side is a product and the other side is $0$. We also know how to factor a **difference of squares**: $A^{2} - B^{2} = (A + B)(A - B)$. Put the two together on
@@ -1363,7 +1359,6 @@ export const solvingQuadraticEquationsWithNoConstantTerm: TopicDef = {
     { topic: "zero-product-rule", weight: 0.5 },
     { topic: "factoring-polynomials-using-gcfs", weight: 0.4 },
   ],
-  xp: 10,
   standards: ["CCSS.HSA.REI.B.4.B"],
   intro: t(
     `The zero product rule needs a product equal to $0$, and taking out a greatest common factor is one way to make a product. A quadratic equation with no constant term is the easiest case of all, because every term contains $x$. Take
@@ -1623,7 +1618,6 @@ export const solvingQuadraticEquationsByFactoring: TopicDef = {
     { topic: "factoring-trinomials", weight: 0.6 },
     { topic: "factoring-trinomials-using-common-factors", weight: 0.3 },
   ],
-  xp: 14,
   standards: ["CCSS.HSA.REI.B.4.B", "CCSS.HSA.SSE.B.3.A"],
   intro: t(
     `We can factor a trinomial $x^{2} + bx + c$ by finding two numbers whose product is $c$ and whose sum is $b$, and we can solve a product equal to $0$ with the zero product rule. Put together, they solve a great many quadratic equations. Take
@@ -1850,7 +1844,6 @@ export const solvingQuadraticEquationsWithLeadingCoefficientsByFactoring: TopicD
     { topic: "factoring-trinomials-with-leading-coefficients", weight: 0.6 },
     { topic: "further-factoring-trinomials-with-leading-coefficients", weight: 0.3 },
   ],
-  xp: 15,
   standards: ["CCSS.HSA.REI.B.4.B"],
   intro: t(
     `We can solve $x^{2} + bx + c = 0$ by factoring, and we can factor a trinomial $ax^{2} + bx + c$ whose leading coefficient is not $1$, for example with the $ac$ method. Putting the two together solves equations such as
@@ -2105,7 +2098,6 @@ export const completingTheSquare: TopicDef = {
   ),
   prerequisites: ["factoring-perfect-square-trinomials"],
   encompasses: [{ topic: "factoring-perfect-square-trinomials", weight: 0.4 }],
-  xp: 15,
   standards: ["CCSS.HSA.SSE.B.3.B"],
   intro: t(
     `We know the perfect square trinomials: $x^{2} + 8x + 16 = (x + 4)^{2}$, because $(x + 4)^{2} = x^{2} + 2 \\cdot 4x + 4^{2}$. Most trinomials are not perfect squares, but every one of them is a perfect square plus a constant. Writing it that way is called **completing the square**, and it is how we will solve every quadratic equation and find the lowest or highest point of every parabola.
@@ -2306,7 +2298,6 @@ export const completingTheSquareWithLeadingCoefficients: TopicDef = {
   summary: t("Write $ax^{2} + bx + c$ as $a(x + p)^{2} + q$.", "把 $ax^{2} + bx + c$ 写成 $a(x + p)^{2} + q$ 的形式。"),
   prerequisites: ["completing-the-square"],
   encompasses: [{ topic: "completing-the-square", weight: 0.7 }],
-  xp: 14,
   standards: ["CCSS.HSA.SSE.B.3.B"],
   intro: t(
     `We can complete the square of $x^{2} + bx + c$, writing it as $(x + p)^{2} + q$. A trinomial such as $3x^{2} + 12x + 7$ starts with $3x^{2}$, and no square $(x + p)^{2}$ does. The way around it is to take the $3$ out of the terms with $x$, complete the square inside the parentheses, and keep track of what the $3$ does to the number we take away:
@@ -2518,7 +2509,6 @@ export const solvingQuadraticEquationsByCompletingTheSquare: TopicDef = {
     { topic: "completing-the-square", weight: 0.6 },
     { topic: "solving-perfect-square-quadratic-equations", weight: 0.5 },
   ],
-  xp: 15,
   standards: ["CCSS.HSA.REI.B.4.A", "CCSS.HSA.REI.B.4.B"],
   intro: t(
     `We can solve a perfect square equation such as $(x + 4)^{2} = 13$ by taking square roots, $x + 4 = \\pm\\sqrt{13}$, and we can complete the square of $x^{2} + bx$. Together they solve **every** quadratic equation, including the many that do not factor.
@@ -2710,7 +2700,6 @@ export const solvingQuadraticEquationsWithLeadingCoefficientsByCompletingTheSqua
   ),
   prerequisites: ["solving-quadratic-equations-by-completing-the-square", "completing-the-square-with-leading-coefficients"],
   encompasses: [{ topic: "solving-quadratic-equations-by-completing-the-square", weight: 0.7 }],
-  xp: 15,
   standards: ["CCSS.HSA.REI.B.4.A", "CCSS.HSA.REI.B.4.B"],
   intro: t(
     `We can solve $x^{2} + bx + c = 0$ by completing the square. An equation such as $4x^{2} + 8x - 8 = 0$ starts with $4x^{2}$ instead. In an **equation**, unlike an expression, there is a short way around it: dividing both sides by the same nonzero number does not change which values of $x$ make it true. So divide by $4$ first:
@@ -2910,7 +2899,6 @@ export const theQuadraticFormula: TopicDef = {
     { topic: "simplifying-square-roots", weight: 0.3 },
     { topic: "order-of-operations-with-integers", weight: 0.3 },
   ],
-  xp: 15,
   standards: ["CCSS.HSA.REI.B.4.A", "CCSS.HSA.REI.B.4.B"],
   intro: t(
     `We can solve any equation $ax^{2} + bx + c = 0$ by dividing by $a$ and completing the square. The steps are the same every time, so we can carry them out once with the letters $a$, $b$ and $c$ and keep the result:
@@ -3175,7 +3163,6 @@ export const theDiscriminantOfAQuadraticEquation: TopicDef = {
   ),
   prerequisites: ["the-quadratic-formula"],
   encompasses: [{ topic: "order-of-operations-with-integers", weight: 0.3 }],
-  xp: 10,
   standards: ["CCSS.HSA.REI.B.4.B"],
   intro: t(
     `In the quadratic formula $x = \\frac{-b \\pm \\sqrt{b^{2} - 4ac}}{2a}$, everything hangs on the number under the root. Compare three equations that differ only in their constant:
@@ -3385,7 +3372,6 @@ export const quadraticEquationsWithOneRealSolution: TopicDef = {
     { topic: "the-discriminant-of-a-quadratic-equation", weight: 0.6 },
     { topic: "two-step-equations", weight: 0.3 },
   ],
-  xp: 12,
   standards: ["CCSS.HSA.REI.B.4.B"],
   intro: t(
     `The discriminant $b^{2} - 4ac$ tells how many real solutions a quadratic equation has, and it is $0$ exactly when there is one. Now suppose one coefficient is not fixed. In $x^{2} + 8x + k = 0$, the constant $k$ changes the count:
@@ -3582,7 +3568,6 @@ export const modelingWithQuadraticEquations: TopicDef = {
   ),
   prerequisites: ["solving-quadratic-equations-by-factoring"],
   encompasses: [{ topic: "solving-quadratic-equations-by-factoring", weight: 0.5 }],
-  xp: 15,
   standards: ["CCSS.HSA.CED.A.1"],
   intro: t(
     `We can solve an equation such as $x^{2} + 2x - 24 = 0$ by factoring. Equations like it come out of many everyday questions. A garden is $2$ m longer than it is wide, and its area is $24$ m². How wide is it? Call the width $w$; the length is $w + 2$, and the area is width times length:
@@ -3851,7 +3836,6 @@ export const equatingPolynomialCoefficients: TopicDef = {
     { topic: "multiplying-binomials", weight: 0.3 },
     { topic: "two-step-equations", weight: 0.3 },
   ],
-  xp: 12,
   standards: ["CCSS.HSA.APR.A.1"],
   intro: t(
     `We can multiply binomials and solve two-step equations. Put the two together: for which number $a$ is $(x + a)(x + 3) = x^{2} + 5x + 6$ true for **every** value of $x$? Expanding the left side gives
@@ -4104,7 +4088,6 @@ export const vietasFormulas: TopicDef = {
   ),
   prerequisites: ["equating-polynomial-coefficients", "solving-quadratic-equations-by-factoring"],
   encompasses: [{ topic: "multiplying-binomials", weight: 0.2 }],
-  xp: 12,
   standards: ["CCSS.HSA.APR.B.2"],
   intro: t(
     `Factoring $x^{2} - 7x + 12 = 0$ as $(x - 3)(x - 4) = 0$ gives the solutions $3$ and $4$. Look at them next to the coefficients: their sum $3 + 4 = 7$ is the coefficient of $x$ with its sign changed, and their product $3 \\cdot 4 = 12$ is the constant. This is no accident. Expanding $(x - r)(x - s)$ and equating coefficients gives

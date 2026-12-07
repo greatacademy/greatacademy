@@ -264,7 +264,6 @@ export const theRealNumberSystem: TopicDef = {
   ),
   prerequisites: ["fractions-and-decimals", "square-roots-and-cube-roots"],
   encompasses: [{ topic: "square-roots-and-cube-roots", weight: 0.2 }],
-  xp: 12,
   standards: ["CCSS.8.NS.A.1", "CCSS.HSN.RN.B.3"],
   intro: t(
     `Is $\\sqrt{\\frac{9}{16}}$ an integer? A fraction? Something else? Simplify it first: $\\frac{3}{4} \\cdot \\frac{3}{4} = \\frac{9}{16}$, so $\\sqrt{\\frac{9}{16}} = \\frac{3}{4}$. That is a quotient of integers but not an integer itself, so the smallest set it belongs to is the **rational numbers**.
@@ -548,7 +547,6 @@ export const writingRepeatingDecimalsAsFractions: TopicDef = {
     { topic: "fractions-and-decimals", weight: 0.3 },
     { topic: "one-step-equations-multiplication", weight: 0.2 },
   ],
-  xp: 12,
   standards: ["CCSS.8.NS.A.1"],
   intro: t(
     `Every fraction becomes a decimal that ends or repeats, and the reverse is true too. Take $x = 0.\\overline{5} = 0.555\\ldots$. Multiplying by $10$ shifts the digits one place, $10x = 5.555\\ldots$, but the tail after the point is still all fives. Subtracting removes it:
@@ -1023,7 +1021,6 @@ export const sumsAndProductsOfRationalAndIrrationalNumbers: TopicDef = {
     { topic: "the-real-number-system", weight: 0.3 },
     { topic: "adding-and-subtracting-radicals", weight: 0.2 },
   ],
-  xp: 12,
   standards: ["CCSS.HSN.RN.B.3"],
   intro: t(
     `Is $3 + \\sqrt{2}$ rational? Suppose it were some rational number $r$. Then $\\sqrt{2} = r - 3$ would be a difference of rational numbers, and so rational, which it is not. So $3 + \\sqrt{2}$ is irrational, and the same argument works for any rational number plus any irrational number.
@@ -1240,7 +1237,6 @@ export const imaginaryNumbers: TopicDef = {
   ),
   prerequisites: ["the-real-number-system", "simplifying-square-roots"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSN.CN.A.1"],
   intro: t(
     `What is $\\sqrt{-25}$? It would be a number whose square is $-25$. No real number works: $5^{2} = 25$ and $(-5)^{2} = 25$, and the square of every real number is at least $0$.
@@ -1520,7 +1516,6 @@ export const quadraticEquationsWithPurelyImaginarySolutions: TopicDef = {
     { topic: "solving-equations-with-square-roots", weight: 0.5 },
     { topic: "imaginary-numbers", weight: 0.3 },
   ],
-  xp: 12,
   standards: ["CCSS.HSN.CN.C.7"],
   intro: t(
     `The equation $x^{2} + 9 = 0$ asks for a number whose square is $-9$. On the real number line there is none, which is why the parabola $y = x^{2} + 9$ never meets the $x$-axis. With imaginary numbers there are two:
@@ -1719,7 +1714,6 @@ export const complexNumbers: TopicDef = {
   ),
   prerequisites: ["imaginary-numbers"],
   encompasses: [],
-  xp: 12,
   standards: ["CCSS.HSN.CN.A.1"],
   intro: t(
     `Adding a real number to an imaginary number gives a new kind of number: $5 + (-2i) = 5 - 2i$ cannot be simplified to a real number or to an imaginary number. Numbers like this are **complex numbers**, written $a + bi$ with $a$ and $b$ real.
@@ -1994,7 +1988,6 @@ export const addingAndSubtractingComplexNumbers: TopicDef = {
   ),
   prerequisites: ["complex-numbers"],
   encompasses: [{ topic: "complex-numbers", weight: 0.3 }],
-  xp: 10,
   standards: ["CCSS.HSN.CN.A.2"],
   intro: t(
     `A complex number has two parts that never mix: a real part and an imaginary part. So adding complex numbers works like adding $2 + 5x$ and $4 - 3x$: collect the like terms.
@@ -2194,7 +2187,6 @@ export const multiplyingComplexNumbers: TopicDef = {
     { topic: "multiplying-binomials", weight: 0.4 },
     { topic: "adding-and-subtracting-complex-numbers", weight: 0.3 },
   ],
-  xp: 14,
   standards: ["CCSS.HSN.CN.A.2"],
   intro: t(
     `Complex numbers multiply like binomials: every term times every term. The only new step is that $i \\cdot i = i^{2} = -1$, which turns that product into a real number:
@@ -2442,7 +2434,6 @@ export const solvingQuadraticEquationsWithComplexRoots: TopicDef = {
     { topic: "quadratic-equations-with-purely-imaginary-solutions", weight: 0.4 },
     { topic: "complex-numbers", weight: 0.2 },
   ],
-  xp: 18,
   standards: ["CCSS.HSN.CN.C.7", "CCSS.HSA.REI.B.4.B"],
   intro: t(
     `The equation $x^{2} + 2x + 5 = 0$ has discriminant $2^{2} - 4 \\cdot 5 = -16$, so it has no real solutions: its parabola stays above the $x$-axis. With complex numbers the quadratic formula still works:
@@ -2786,7 +2777,6 @@ export const cyclicPropertyOfTheImaginaryUnit: TopicDef = {
   ),
   prerequisites: ["imaginary-numbers", "power-rules"],
   encompasses: [],
-  xp: 12,
   standards: ["CCSS.HSN.CN.A.2"],
   intro: t(
     `Multiply by $i$ again and again and watch what happens:

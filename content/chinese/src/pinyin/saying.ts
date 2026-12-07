@@ -213,7 +213,6 @@ export function sayingTopic(changes: readonly SaidWord[], prerequisites: readonl
     ),
     prerequisites,
     encompasses: [],
-    xp: 8,
     strand: "pinyin",
     spoken: LANGUAGE,
     intro: t(

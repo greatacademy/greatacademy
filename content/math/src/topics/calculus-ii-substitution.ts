@@ -175,7 +175,6 @@ export const integratingAlgebraicFunctionsUsingSubstitution: TopicDef = {
   ),
   prerequisites: ["the-constant-multiple-rule-for-indefinite-integrals"],
   encompasses: [{ topic: "the-constant-multiple-rule-for-indefinite-integrals", weight: 0.4 }],
-  xp: 10,
   standards: [],
   intro: t(
     `The constant multiple rule lets a constant pass through the integral sign, so $\\int 6x^{2} \\, dx = 6\\int x^{2} \\, dx$, which is $2x^{3} + C$. The power rule handles a power of $x$, but not a power of an expression such as $(2x + 1)^{3}$, unless we expand it first.
@@ -286,7 +285,6 @@ export const integratingLinearRationalFunctionsUsingSubstitution: TopicDef = {
     { topic: "integrating-algebraic-functions-using-substitution", weight: 0.3 },
     { topic: "integrating-the-reciprocal-function", weight: 0.4 },
   ],
-  xp: 10,
   standards: [],
   intro: t(
     `The reciprocal function integrates to a logarithm: $\\int \\frac{3}{x} \\, dx = 3\\ln|x| + C$. The power rule cannot give this, because $\\frac{1}{x}$ is $x^{-1}$, and raising the exponent by one would divide by zero.
@@ -568,7 +566,6 @@ export const integrationUsingSubstitution: TopicDef = {
   ),
   prerequisites: ["integrating-algebraic-functions-using-substitution"],
   encompasses: [{ topic: "integrating-algebraic-functions-using-substitution", weight: 0.3 }],
-  xp: 10,
   standards: [],
   intro: t(
     `With $u = x^{2} + 1$ and $du = 2x \\, dx$, the integral $\\int 2x(x^{2} + 1)^{3} \\, dx$ becomes $\\int u^{3} \\, du$, which is $\\frac{1}{4}(x^{2} + 1)^{4} + C$. The substitution worked because the factor $2x$ is exactly the derivative of the inner expression.
@@ -691,7 +688,6 @@ export const calculatingDefiniteIntegralsUsingSubstitution: TopicDef = {
     { topic: "integration-using-substitution", weight: 0.4 },
     { topic: "the-fundamental-theorem-of-calculus", weight: 0.3 },
   ],
-  xp: 10,
   standards: [],
   intro: t(
     `Substitution gives the antiderivative $\\frac{1}{4}(x^{2} + 1)^{4}$ of $2x(x^{2} + 1)^{3}$, and the fundamental theorem then evaluates $\\int_{0}^{1} 2x(x^{2} + 1)^{3} \\, dx$ as its value at $1$ minus its value at $0$: $\\frac{16}{4} - \\frac{1}{4}$, which is $\\frac{15}{4}$.
@@ -830,7 +826,6 @@ export const furtherIntegrationOfAlgebraicFunctionsUsingSubstitution: TopicDef =
   summary: t("Substitute u = x + b and rewrite the leftover x as u − b.", "代换 u = x + b，并把剩下的 x 写成 u − b。"),
   prerequisites: ["integration-using-substitution"],
   encompasses: [{ topic: "integration-using-substitution", weight: 0.5 }],
-  xp: 10,
   standards: [],
   intro: t(
     `With $u = x^{2} + 1$, the integral $\\int 2x\\sqrt{x^{2} + 1} \\, dx$ becomes $\\int \\sqrt{u} \\, du$, which is $\\frac{2}{3}(x^{2} + 1)^{\\frac{3}{2}} + C$. Every $x$ disappeared, because $2x \\, dx$ is exactly $du$.
@@ -967,7 +962,6 @@ export const integratingExponentialFunctionsUsingLinearSubstitution: TopicDef = 
     { topic: "integrating-exponential-functions", weight: 0.5 },
     { topic: "applying-the-fundamental-theorem-of-calculus-to-exponential-and-trigonometric-functions", weight: 0.3 },
   ],
-  xp: 10,
   standards: [],
   intro: t(
     `The fundamental theorem gives $\\int_{0}^{1} e^{x} \\, dx = e^{1} - e^{0}$, which is $e - 1$, because $e^{x}$ is its own antiderivative.
@@ -1120,7 +1114,6 @@ export const integratingExponentialFunctionsUsingSubstitution: TopicDef = {
     { topic: "integrating-exponential-functions-using-linear-substitution", weight: 0.4 },
     { topic: "integration-using-substitution", weight: 0.3 },
   ],
-  xp: 10,
   standards: [],
   intro: t(
     `With $u = 3x$, the integral $\\int e^{3x} \\, dx$ is $\\frac{1}{3}e^{3x} + C$: a linear exponent only divides the answer by its coefficient.
@@ -1293,7 +1286,6 @@ export const integratingTrigonometricFunctionsUsingSubstitution: TopicDef = {
     { topic: "integration-using-substitution", weight: 0.3 },
     { topic: "integrating-trigonometric-functions", weight: 0.4 },
   ],
-  xp: 10,
   standards: [],
   intro: t(
     `The basic trigonometric integrals are $\\int \\cos x \\, dx = \\sin x + C$ and $\\int \\sin x \\, dx = -\\cos x + C$; the minus sign appears because the derivative of $\\cos x$ is $-\\sin x$.
@@ -1448,7 +1440,6 @@ export const integratingLogarithmicFunctionsUsingSubstitution: TopicDef = {
     { topic: "integration-using-substitution", weight: 0.3 },
     { topic: "integrating-the-reciprocal-function", weight: 0.3 },
   ],
-  xp: 10,
   standards: [],
   intro: t(
     `Since the derivative of $\\ln x$ is $\\frac{1}{x}$, the integral $\\int \\frac{1}{x} \\, dx$ is $\\ln|x| + C$, with the absolute value covering $x < 0$.
@@ -1613,7 +1604,6 @@ export const integrationBySubstitutionWithInverseTrigonometricFunctions: TopicDe
     { topic: "integration-using-inverse-trigonometric-functions", weight: 0.5 },
     { topic: "integration-using-substitution", weight: 0.3 },
   ],
-  xp: 10,
   standards: [],
   intro: t(
     `The standard arctangent integral is $\\int \\frac{dx}{a^{2} + x^{2}} = \\frac{1}{a}\\arctan\\frac{x}{a} + C$. For example, $\\int \\frac{dx}{4 + x^{2}}$ is $\\frac{1}{2}\\arctan\\frac{x}{2} + C$.
@@ -1814,7 +1804,6 @@ export const integratingHyperbolicFunctionsUsingSubstitution: TopicDef = {
     { topic: "integrating-hyperbolic-functions", weight: 0.4 },
     { topic: "integration-using-substitution", weight: 0.3 },
   ],
-  xp: 10,
   standards: [],
   intro: t(
     `The derivative of $\\cosh x$ is $\\sinh x$ and the derivative of $\\sinh x$ is $\\cosh x$, so $\\int \\sinh x \\, dx = \\cosh x + C$ and $\\int \\cosh x \\, dx = \\sinh x + C$, with no minus signs.
@@ -1968,7 +1957,6 @@ export const integrationBySubstitutionWithInverseHyperbolicFunctions: TopicDef =
     { topic: "integration-using-inverse-hyperbolic-functions", weight: 0.5 },
     { topic: "integration-using-substitution", weight: 0.3 },
   ],
-  xp: 10,
   standards: [],
   intro: t(
     `The standard inverse hyperbolic sine integral is $\\int \\frac{dx}{\\sqrt{x^{2} + a^{2}}} = \\operatorname{arsinh}\\frac{x}{a} + C$. For example, $\\int \\frac{dx}{\\sqrt{x^{2} + 9}}$ is $\\operatorname{arsinh}\\frac{x}{3} + C$.
@@ -2193,7 +2181,6 @@ export const integrationBySubstitutionWithInverseReciprocalHyperbolicFunctions: 
     "integration-using-inverse-reciprocal-hyperbolic-functions",
   ],
   encompasses: [{ topic: "integration-using-inverse-reciprocal-hyperbolic-functions", weight: 0.5 }],
-  xp: 10,
   standards: [],
   intro: t(
     `For $0 < x < a$, the standard inverse hyperbolic secant integral is $\\int \\frac{dx}{x\\sqrt{a^{2} - x^{2}}} = -\\frac{1}{a}\\operatorname{arsech}\\frac{x}{a} + C$, and for $x > 0$, $\\int \\frac{dx}{x\\sqrt{a^{2} + x^{2}}} = -\\frac{1}{a}\\operatorname{arcsch}\\frac{x}{a} + C$.
@@ -2339,7 +2326,6 @@ export const integratingFunctionsUsingPolynomialDivision: TopicDef = {
     { topic: "integrating-linear-rational-functions-using-substitution", weight: 0.4 },
     { topic: "dividing-polynomials-using-long-division", weight: 0.2 },
   ],
-  xp: 10,
   standards: [],
   intro: t(
     `Long division writes $\\frac{x^{2} + 3x + 5}{x + 1}$ as the quotient $x + 2$ plus the remainder term $\\frac{3}{x + 1}$, because $x^{2} + 3x + 5$ is $(x + 2)(x + 1) + 3$.
@@ -2530,7 +2516,6 @@ export const integratingFunctionsByCompletingTheSquare: TopicDef = {
     { topic: "integration-by-substitution-with-inverse-trigonometric-functions", weight: 0.4 },
     { topic: "completing-the-square", weight: 0.2 },
   ],
-  xp: 10,
   standards: [],
   intro: t(
     `Completing the square writes $x^{2} + 4x + 13$ as $(x + 2)^{2} + 9$: half of the coefficient $4$ is $2$, and $13 - 2^{2}$ is $9$.
@@ -2635,7 +2620,6 @@ export const integrationUsingHyperbolicFunctionsAndCompletingTheSquare: TopicDef
     { topic: "integrating-functions-by-completing-the-square", weight: 0.4 },
     { topic: "integration-by-substitution-with-inverse-hyperbolic-functions", weight: 0.3 },
   ],
-  xp: 10,
   standards: [],
   intro: t(
     `Under a root, $x^{2} - 6x + 13$ completes to $(x - 3)^{2} + 4$, and $x^{2} + 4x$ completes to $(x + 2)^{2} - 4$. The first is a square plus a constant, the second a square minus one.
@@ -2746,7 +2730,6 @@ export const integrationUsingInverseReciprocalHyperbolicFunctionsAndCompletingTh
     { topic: "integration-using-hyperbolic-functions-and-completing-the-square", weight: 0.3 },
     { topic: "integration-by-substitution-with-inverse-reciprocal-hyperbolic-functions", weight: 0.4 },
   ],
-  xp: 10,
   standards: [],
   intro: t(
     `With $u = x + 1$, the factor $x + 1$ outside the root and the square $(x + 1)^{2}$ inside it both become expressions in $u$, and $du = dx$. So $\\int \\frac{dx}{(x + 1)\\sqrt{4 - (x + 1)^{2}}}$ becomes $\\int \\frac{du}{u\\sqrt{4 - u^{2}}}$, a standard arsech integral.

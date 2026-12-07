@@ -194,7 +194,6 @@ export const solvingLogarithmicEquations: TopicDef = {
     { topic: "converting-between-exponential-and-logarithmic-form", weight: 0.5 },
     { topic: "two-step-equations", weight: 0.3 },
   ],
-  xp: 13,
   standards: ["CCSS.HSF.LE.A.4", "CCSS.HSF.BF.B.5"],
   intro: t(
     `A logarithm is an exponent: $\\log_{b} u = c$ says exactly the same as $b^{c} = u$. So far the unknown was the exponent $c$, as in $\\log_{2} 32 = ?$. In a **logarithmic equation** the unknown sits inside the logarithm, in the argument $u$, and the same two-way translation solves it.
@@ -422,7 +421,6 @@ export const solvingLogarithmicEquationsContainingTheNaturalLogarithm: TopicDef 
   ),
   prerequisites: ["solving-logarithmic-equations", "natural-logarithm"],
   encompasses: [{ topic: "solving-logarithmic-equations", weight: 0.6 }],
-  xp: 13,
   standards: ["CCSS.HSF.LE.A.4"],
   intro: t(
     `The natural logarithm is the logarithm with base $e \\approx 2.718$: $\\ln u$ means $\\log_{e} u$. So an equation in $\\ln$ is solved exactly like any other logarithmic equation, by writing it in exponential form with base $e$:
@@ -621,7 +619,6 @@ export const solvingLogarithmicEquationsUsingTheLawsOfLogarithms: TopicDef = {
     { topic: "product-rule-for-logarithms", weight: 0.3 },
     { topic: "solving-quadratic-equations-by-factoring", weight: 0.3 },
   ],
-  xp: 16,
   standards: ["CCSS.HSF.LE.A.4", "CCSS.HSA.REI.A.2"],
   intro: t(
     `We can solve an equation in which **one** logarithm equals a number. When an equation has two logarithms of the same base, the laws of logarithms combine them into one:
@@ -839,7 +836,6 @@ export const solvingLogarithmicEquationsByCombiningTheLawsOfLogarithms: TopicDef
     { topic: "solving-logarithmic-equations-using-the-laws-of-logarithms", weight: 0.6 },
     { topic: "combining-laws-of-logarithms", weight: 0.4 },
   ],
-  xp: 16,
   standards: ["CCSS.HSF.LE.A.4", "CCSS.HSA.REI.A.2"],
   intro: t(
     `Each law of logarithms merges two logarithms or moves a coefficient. An equation with three logarithms, or with a coefficient in front of one, needs several laws in a row, and the order matters: the product and quotient rules combine $\\log_{b} M$ and $\\log_{b} N$ only when both stand without a coefficient. So the plan is always the same:
@@ -1050,7 +1046,6 @@ export const solvingLogarithmicEquationsWithLogarithmsOnBothSides: TopicDef = {
     { topic: "solving-logarithmic-equations-using-the-laws-of-logarithms", weight: 0.3 },
     { topic: "equations-with-variables-on-both-sides", weight: 0.3 },
   ],
-  xp: 15,
   standards: ["CCSS.HSF.LE.A.4", "CCSS.HSA.REI.A.2"],
   intro: t(
     `So far one side of each equation was a number, and we wrote the equation in exponential form. When **both** sides are logarithms with the same base, there is a shorter way. The graph of $y = \\log_{b} x$ always rises (or always falls), so it never takes the same value twice:
@@ -1297,7 +1292,6 @@ export const solvingLogarithmicEquationsUsingTheZeroProductProperty: TopicDef = 
     { topic: "solving-logarithmic-equations", weight: 0.5 },
     { topic: "solving-quadratic-equations-by-factoring", weight: 0.3 },
   ],
-  xp: 15,
   standards: ["CCSS.HSF.LE.A.4", "CCSS.HSA.SSE.A.2"],
   intro: t(
     `The zero-product property says that a product is $0$ exactly when one of its factors is $0$:
@@ -1566,7 +1560,6 @@ export const verticalTranslationsOfExponentialGrowthFunctions: TopicDef = {
   ),
   prerequisites: ["graphing-exponential-growth-functions", "vertical-translations-of-functions"],
   encompasses: [{ topic: "vertical-translations-of-functions", weight: 0.5 }],
-  xp: 14,
   standards: ["CCSS.HSF.BF.B.3", "CCSS.HSF.IF.C.7.E"],
   intro: t(
     `The graph of a growth function $y = a \\cdot b^{x}$ with $a > 0$ and $b > 1$ rises from left to right, crosses the $y$-axis at $(0, a)$, and on the left comes closer and closer to the $x$-axis, its horizontal asymptote $y = 0$. We also know that adding a number $k$ to a function, $f(x) + k$, moves every point of its graph $k$ units vertically.
@@ -1787,7 +1780,6 @@ export const verticalTranslationsOfExponentialDecayFunctions: TopicDef = {
   ),
   prerequisites: ["vertical-translations-of-exponential-growth-functions", "graphing-exponential-decay-functions"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSF.BF.B.3", "CCSS.HSF.IF.C.7.E"],
   intro: t(
     `A decay function $y = a \\left(\\frac{1}{b}\\right)^{x}$ with $a > 0$ and $b > 1$ falls from left to right and comes closer and closer to the $x$-axis on the **right**. Its base is between $0$ and $1$, so a negative exponent gives a large value: $\\left(\\frac{1}{2}\\right)^{-2} = 2^{2} = 4$.
@@ -2111,7 +2103,6 @@ export const interpretingGraphsOfExponentialFunctions: TopicDef = {
     { topic: "interpreting-exponential-decay", weight: 0.4 },
     { topic: "interpreting-exponential-growth", weight: 0.4 },
   ],
-  xp: 15,
   standards: ["CCSS.HSF.IF.B.4", "CCSS.HSF.LE.B.5"],
   intro: t(
     `An exponential model $y = a \\cdot b^{t}$ describes a quantity that is multiplied by the same factor $b$ in every time unit. We know how to read such a formula: $a$ is the starting value, and $b = 1 + r$ for growth by $r$, or $b = 1 - r$ for decay by $r$, per time unit. A graph carries the same information, and we can read it back.
@@ -2335,7 +2326,6 @@ export const verticalReflectionsOfExponentialFunctions: TopicDef = {
   ),
   prerequisites: ["vertical-translations-of-exponential-decay-functions", "vertical-reflections-of-functions"],
   encompasses: [{ topic: "vertical-reflections-of-functions", weight: 0.5 }],
-  xp: 14,
   standards: ["CCSS.HSF.BF.B.3", "CCSS.HSF.IF.C.7.E"],
   intro: t(
     `Reflecting a graph across the $x$-axis turns every point $(x, y)$ into $(x, -y)$, so the reflected function is $g(x) = -f(x)$. Apply this to an exponential function. For $f(x) = 2^{x}$ and $g(x) = -2^{x}$:
@@ -2629,7 +2619,6 @@ export const combiningGraphTransformationsOfExponentialFunctions: TopicDef = {
     { topic: "vertical-reflections-of-exponential-functions", weight: 0.3 },
     { topic: "combining-reflections-with-other-graph-transformations", weight: 0.3 },
   ],
-  xp: 16,
   standards: ["CCSS.HSF.BF.B.3"],
   intro: t(
     `For any function $f$, the graph of $g(x) = a \\cdot f(x - h) + k$ comes from the graph of $f$ in three moves: a shift of $h$ to the right, a vertical stretch by $|a|$ (with a reflection across the $x$-axis when $a < 0$), and a shift of $k$ up. We have used each move on exponential functions; now we combine them.
@@ -2955,7 +2944,6 @@ export const propertiesOfTransformedExponentialFunctions: TopicDef = {
     { topic: "combining-graph-transformations-of-exponential-functions", weight: 0.5 },
     { topic: "the-domain-and-range-of-transformed-functions", weight: 0.4 },
   ],
-  xp: 15,
   standards: ["CCSS.HSF.IF.C.7.E", "CCSS.HSF.BF.B.3"],
   intro: t(
     `We know how the graph of $g(x) = a \\cdot b^{x - h} + k$ comes from the graph of $b^{x}$: a shift of $h$ to the right, a vertical stretch by $|a|$ with a reflection when $a < 0$, and a shift of $k$ up. We also know that a vertical shift moves the range of a function, and a horizontal shift moves its domain. Together they let us read the properties of $g$ straight from its formula, without drawing it first.
@@ -3296,7 +3284,6 @@ export const graphingLogarithmicFunctions: TopicDef = {
     { topic: "evaluating-logarithms", weight: 0.4 },
     { topic: "graphs-of-inverse-functions", weight: 0.3 },
   ],
-  xp: 14,
   standards: ["CCSS.HSF.IF.C.7.E", "CCSS.HSF.BF.B.5"],
   intro: t(
     `We can evaluate logarithms: $\\log_{b} x$ is the exponent that turns $b$ into $x$, so $\\log_{3} 9 = 2$ because $3^{2} = 9$. To graph $y = \\log_{3} x$, we make a table. The easiest $x$-values are powers of $3$, since their logarithms are whole numbers:
@@ -3601,7 +3588,6 @@ export const combiningGraphTransformationsOfLogarithmicFunctions: TopicDef = {
     { topic: "graphing-logarithmic-functions", weight: 0.3 },
     { topic: "combining-reflections-with-other-graph-transformations", weight: 0.5 },
   ],
-  xp: 15,
   standards: ["CCSS.HSF.BF.B.3", "CCSS.HSF.IF.C.7.E"],
   intro: t(
     `The graph of $y = \\log_{b} x$ passes through $(1, 0)$ and $(b, 1)$ and has the $y$-axis as its vertical asymptote. We also know how $g(x) = a \\cdot f(x - h) + k$ moves the graph of any $f$: $h$ to the right, a vertical stretch by $|a|$ with a reflection when $a < 0$, and $k$ up. Put together, they tell us the graph of $g(x) = a\\log_{b}(x - h) + k$ without a table.
@@ -3960,7 +3946,6 @@ export const propertiesOfTransformedLogarithmicFunctions: TopicDef = {
     { topic: "combining-graph-transformations-of-logarithmic-functions", weight: 0.5 },
     { topic: "solving-multi-step-inequalities", weight: 0.2 },
   ],
-  xp: 15,
   standards: ["CCSS.HSF.IF.C.7.E", "CCSS.HSF.IF.B.5"],
   intro: t(
     `We can move the graph of $\\log_{b} x$ to the graph of $a\\log_{b}(x - h) + k$, and we can solve logarithmic equations by rewriting them in exponential form. Together they give the properties of a transformed logarithm straight from its formula.
@@ -4252,7 +4237,6 @@ export const inversesOfExponentialAndLogarithmicFunctions: TopicDef = {
     { topic: "converting-between-exponential-and-logarithmic-form", weight: 0.4 },
     { topic: "solving-exponential-equations", weight: 0.2 },
   ],
-  xp: 15,
   standards: ["CCSS.HSF.BF.B.4", "CCSS.HSF.BF.B.5"],
   intro: t(
     `To find the inverse of a function, we write $y = f(x)$, swap $x$ and $y$, and solve for $y$. We also know that $\\log_{b} x$ is the inverse of $b^{x}$: $b^{y} = x$ and $y = \\log_{b} x$ say the same thing. That conversion is exactly the tool for solving when $y$ sits in an exponent or inside a logarithm.
@@ -4494,7 +4478,6 @@ export const modelingWithCompoundInterest: TopicDef = {
     { topic: "modeling-exponential-growth-with-functions", weight: 0.5 },
     { topic: "solving-exponential-equations-using-logarithms", weight: 0.3 },
   ],
-  xp: 16,
   standards: ["CCSS.HSF.LE.A.2", "CCSS.HSA.CED.A.1"],
   intro: t(
     `We know that growth by a fixed percent is exponential: growing by $5\\%$ means multiplying by $1.05$, so after $t$ steps the amount is multiplied by $1.05^{t}$. A bank account that earns **compound interest** grows this way, because each year's interest is added to the balance and earns interest itself.
@@ -4739,7 +4722,6 @@ export const continuouslyCompoundedInterest: TopicDef = {
   ),
   prerequisites: ["modeling-with-compound-interest", "solving-equations-containing-the-exponential-function"],
   encompasses: [{ topic: "solving-equations-containing-the-exponential-function", weight: 0.5 }],
-  xp: 15,
   standards: ["CCSS.HSF.LE.A.2", "CCSS.HSF.LE.A.4"],
   intro: t(
     `We know the compound interest formula $A = P\\left(1 + \\frac{r}{n}\\right)^{nt}$, and that compounding more often gives a slightly larger balance. What happens if we compound more and more often? Put $\\$1000$ in for one year at $6\\%$:
@@ -4945,7 +4927,6 @@ export const convertingBetweenExponents: TopicDef = {
   ),
   prerequisites: ["continuously-compounded-interest"],
   encompasses: [],
-  xp: 15,
   standards: ["CCSS.HSA.SSE.B.3.C", "CCSS.HSF.IF.C.8.B"],
   intro: t(
     `We know two ways to write exponential growth: with a growth factor, $A = P(1 + r)^{t}$, and with base $e$, $A = Pe^{kt}$ for continuous growth. We also know the power rule $\\left(a^{m}\\right)^{n} = a^{mn}$ and that $e^{x}$ and $\\ln x$ undo each other. Together they let us move a model from one form to the other.

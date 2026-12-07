@@ -438,7 +438,6 @@ export const verticalTranslationsOfFunctions: TopicDef = {
   ),
   prerequisites: ["absolute-value-graphs", "the-vertex-form-of-a-parabola"],
   encompasses: [{ topic: "graphs-of-functions", weight: 0.3 }],
-  xp: 12,
   standards: ["CCSS.HSF.BF.B.3"],
   intro: t(
     `We have seen that the graph of $y = |x| + 2$ is the V of $y = |x|$ moved up, with its vertex at $(0, 2)$, and that $y = (x - 3)^{2} + 1$ is a parabola with vertex $(3, 1)$. Those were special cases of one idea that works for **every** function.
@@ -606,7 +605,6 @@ export const horizontalTranslationsOfFunctions: TopicDef = {
   ),
   prerequisites: ["vertical-translations-of-functions"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSF.BF.B.3"],
   intro: t(
     `We know that adding $k$ **outside** a function, $f(x) + k$, moves its graph up or down. What happens when we change the input **inside** the function instead?
@@ -781,7 +779,6 @@ export const verticalStretchesOfFunctions: TopicDef = {
   ),
   prerequisites: ["vertical-translations-of-functions", "stretches-of-absolute-value-graphs"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSF.BF.B.3"],
   intro: t(
     `We have seen that $y = 2|x|$ is a narrower V than $y = |x|$: every output is doubled. The same works for any function: multiplying the **whole** function by a number multiplies every height.
@@ -971,7 +968,6 @@ export const horizontalStretchesOfFunctions: TopicDef = {
   ),
   prerequisites: ["horizontal-translations-of-functions", "vertical-stretches-of-functions"],
   encompasses: [],
-  xp: 16,
   standards: ["CCSS.HSF.BF.B.3"],
   intro: t(
     `We know that a vertical stretch $a f(x)$ multiplies the heights, and that a change inside, $f(x - h)$, acts on $x$ the opposite way from how it looks. A factor inside, $f(bx)$, behaves the same way: it acts on the $x$-coordinates, and backward.
@@ -1226,7 +1222,6 @@ export const combiningGraphTransformationsTwoOperations: TopicDef = {
     { topic: "horizontal-translations-of-functions", weight: 0.4 },
     { topic: "vertical-translations-of-functions", weight: 0.4 },
   ],
-  xp: 16,
   standards: ["CCSS.HSF.BF.B.3"],
   intro: t(
     `We can already shift a graph and stretch it, one change at a time. Now we make two changes in a row and watch which coordinate each one acts on.
@@ -1534,7 +1529,6 @@ export const combiningGraphTransformationsThreeOrMoreOperations: TopicDef = {
   ),
   prerequisites: ["combining-graph-transformations-two-operations"],
   encompasses: [{ topic: "combining-graph-transformations-two-operations", weight: 0.7 }],
-  xp: 18,
   standards: ["CCSS.HSF.BF.B.3"],
   intro: t(
     `With two operations we saw that inside changes act on $x$ and outside changes act on $y$, and that a stretch acts on a shift made before it. With all four at once, $y = a f(b(x - h)) + k$, the same rules give a fixed order: horizontally, stretch by $\\frac{1}{b}$ and then shift by $h$; vertically, stretch by $a$ and then shift by $k$.
@@ -1868,7 +1862,6 @@ export const constructingFunctionsUsingTransformations: TopicDef = {
   ),
   prerequisites: ["combining-graph-transformations-three-or-more-operations", "function-composition"],
   encompasses: [{ topic: "combining-graph-transformations-three-or-more-operations", weight: 0.5 }],
-  xp: 18,
   standards: ["CCSS.HSF.BF.B.3", "CCSS.HSF.BF.A.1"],
   intro: t(
     `So far we have read transformations off a formula. Now we go the other way: given a function and a list of transformations, we write the new formula, one operation at a time.
@@ -2094,7 +2087,6 @@ export const verticalReflectionsOfFunctions: TopicDef = {
   ),
   prerequisites: ["vertical-translations-of-functions", "vertical-reflections-of-absolute-value-graphs"],
   encompasses: [],
-  xp: 12,
   standards: ["CCSS.HSF.BF.B.3"],
   intro: t(
     `We have reflected the V of $y = |x|$ in the $x$-axis to get $y = -|x|$, and we know that adding $k$ outside the function moves every height. Putting a minus sign outside does the same kind of thing for any function: it replaces every height by its opposite.
@@ -2250,7 +2242,6 @@ export const horizontalReflectionsOfFunctions: TopicDef = {
   ),
   prerequisites: ["horizontal-translations-of-functions", "vertical-reflections-of-functions"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSF.BF.B.3"],
   intro: t(
     `We have reflected graphs in the $x$-axis by changing the sign of the output. Changing the sign of the **input** instead reflects in the $y$-axis, and like every change inside $f$, it acts on $x$.
@@ -2458,7 +2449,6 @@ export const combiningReflectionsWithOtherGraphTransformations: TopicDef = {
     { topic: "vertical-reflections-of-functions", weight: 0.5 },
     { topic: "combining-graph-transformations-three-or-more-operations", weight: 0.3 },
   ],
-  xp: 18,
   standards: ["CCSS.HSF.BF.B.3"],
   intro: t(
     `A reflection is one more operation that can be combined with shifts and stretches, and the rule we know still holds: each operation acts on the formula written so far, so a reflection also reflects a shift made before it.
@@ -2763,7 +2753,6 @@ export const findingPointsOnTransformedCurves: TopicDef = {
     { topic: "combining-graph-transformations-three-or-more-operations", weight: 0.3 },
     { topic: "two-step-equations", weight: 0.2 },
   ],
-  xp: 16,
   standards: ["CCSS.HSF.BF.B.3"],
   intro: t(
     `We can follow a point through $y = a f(b(x - h)) + k$. Often the formula comes with the input written out, as in $y = 2f(3x - 3) + 1$, and then it is quicker to work with the equation itself than to factor it first.
@@ -3038,7 +3027,6 @@ export const theDomainAndRangeOfTransformedFunctions: TopicDef = {
     { topic: "finding-points-on-transformed-curves", weight: 0.4 },
     { topic: "range-of-a-function", weight: 0.3 },
   ],
-  xp: 16,
   standards: ["CCSS.HSF.BF.B.3", "CCSS.HSF.IF.A.1"],
   intro: t(
     `The domain of a function is its set of inputs and the range its set of outputs. We know that changes inside $f$ act on the inputs and changes outside act on the outputs, so the inside decides the new domain and the outside decides the new range.
@@ -3167,7 +3155,6 @@ export const absoluteValueGraphTransformations: TopicDef = {
   ),
   prerequisites: ["the-domain-and-range-of-transformed-functions"],
   encompasses: [{ topic: "absolute-value-expressions", weight: 0.2 }],
-  xp: 16,
   standards: ["CCSS.HSF.BF.B.3"],
   intro: t(
     `We have met $|x|$ as a function and as a distance from $0$. Putting bars into a formula gives two new transformations, depending on where they go: around the output, $|f(x)|$, or around the input, $f(|x|)$.

@@ -349,7 +349,6 @@ function buildLevelOneCharacterTopic(spec: LevelOneCharacterSpec): TopicDef {
     ),
     prerequisites: [...spec.prerequisites],
     encompasses: [],
-    xp: batch.length,
     strand: "characters",
     knowledgePoints: [
       point(

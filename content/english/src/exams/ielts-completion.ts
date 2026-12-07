@@ -439,7 +439,6 @@ export const sentenceAndSummaryCompletion: TopicDef = examTopic({
   strand: "reading",
   prerequisites: ["supporting-details"],
   encompasses: [{ topic: "supporting-details", weight: 0.3 }],
-  xp: 10,
   points: [
     point(
       "ielts-sentence-completion",

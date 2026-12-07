@@ -239,7 +239,6 @@ export const deMoivresTheorem: TopicDef = {
   ),
   prerequisites: ["products-of-complex-numbers-expressed-in-polar-form", "the-cis-notation"],
   encompasses: [{ topic: "products-of-complex-numbers-expressed-in-polar-form", weight: 0.4 }],
-  xp: 16,
   standards: ["CCSS.HSN.CN.B.5"],
   intro: t(
     `Multiplying complex numbers in polar form multiplies the moduli and adds the arguments. For example, $1 + i$ has modulus $\\sqrt{2}$ and argument $45^{\\circ}$. Multiplying it by itself twice more gives a modulus of
@@ -452,7 +451,6 @@ export const findingPowersOfComplexNumbersUsingDeMoivresTheorem: TopicDef = {
     { topic: "de-moivres-theorem", weight: 0.5 },
     { topic: "the-polar-form-of-a-complex-number", weight: 0.3 },
   ],
-  xp: 18,
   standards: ["CCSS.HSN.CN.B.5"],
   intro: t(
     `De Moivre's theorem raises a number in polar form to a power: the modulus is raised to the power and the argument is multiplied by it. For example,
@@ -659,7 +657,6 @@ export const thePowerReducingFormulasForSineAndCosine: TopicDef = {
   ),
   prerequisites: ["de-moivres-theorem", "the-double-angle-formula-for-cosine"],
   encompasses: [{ topic: "the-double-angle-formula-for-cosine", weight: 0.4 }],
-  xp: 16,
   standards: ["CCSS.HSF.TF.C.9"],
   intro: t(
     `The double-angle formula for cosine can be written $\\cos 2\\theta = 2\\cos^{2}\\theta - 1$. Solving it for the square gives a formula with no square on the right:
@@ -974,7 +971,6 @@ export const eulersFormula: TopicDef = {
   ),
   prerequisites: ["de-moivres-theorem"],
   encompasses: [{ topic: "the-cis-notation", weight: 0.3 }],
-  xp: 16,
   intro: t(
     `Numbers in polar form multiply by adding their arguments, and De Moivre's theorem raises them to powers by multiplying the argument. For example,
 
@@ -1345,7 +1341,6 @@ export const theRootsOfUnity: TopicDef = {
   ),
   prerequisites: ["finding-powers-of-complex-numbers-using-de-moivres-theorem", "eulers-formula"],
   encompasses: [{ topic: "eulers-formula", weight: 0.3 }],
-  xp: 16,
   intro: t(
     `By De Moivre's theorem a number of modulus $1$ raised to the $n$th power keeps modulus $1$ and has its argument multiplied by $n$. For example, $i = e^{i\\frac{\\pi}{2}}$ gives
 
@@ -1570,7 +1565,6 @@ export const propertiesOfRootsOfUnity: TopicDef = {
   ),
   prerequisites: ["the-roots-of-unity"],
   encompasses: [],
-  xp: 16,
   intro: t(
     `The $n$th roots of unity are equally spaced around the unit circle, starting at $1$. For $n = 4$ they are $1$, $i$, $-1$ and $-i$, and each one is a power of the first root after $1$:
 
@@ -1989,7 +1983,6 @@ export const squareRootsOfComplexNumbers: TopicDef = {
     { topic: "solving-equations-by-equating-real-and-imaginary-parts", weight: 0.4 },
     { topic: "de-moivres-theorem", weight: 0.3 },
   ],
-  xp: 18,
   intro: t(
     `The square roots of unity are the solutions of $z^{2} = 1$: the number $1$ and its opposite $-1$. Every nonzero complex number has two square roots in the same way, one the opposite of the other. For example, $-1$ has the square roots $i$ and $-i$:
 
@@ -2247,7 +2240,6 @@ export const higherRootsOfComplexNumbers: TopicDef = {
   ),
   prerequisites: ["square-roots-of-complex-numbers"],
   encompasses: [],
-  xp: 18,
   standards: ["CCSS.HSN.CN.B.5"],
   intro: t(
     `The two square roots of $r\\,\\text{cis}\\,\\theta$ are $\\sqrt{r}\\,\\text{cis}\\frac{\\theta}{2}$ and the point $180^{\\circ}$ further on. Cube roots work the same way with three points $120^{\\circ}$ apart. For example, the cube roots of $8 = 8\\,\\text{cis}\\,0^{\\circ}$ are
@@ -2533,7 +2525,6 @@ export const theFundamentalTheoremOfAlgebraForQuadraticEquations: TopicDef = {
   ),
   prerequisites: ["extending-polynomial-identities-to-the-complex-numbers", "solving-quadratic-equations-with-complex-roots"],
   encompasses: [{ topic: "solving-quadratic-equations-with-complex-roots", weight: 0.4 }],
-  xp: 14,
   standards: ["CCSS.HSN.CN.C.9"],
   intro: t(
     `A quadratic with no real roots still has complex roots. For example, $x^{2} + 9 = 0$ gives $x^{2} = -9$, so $x = 3i$ or $x = -3i$, and the identity $a^{2} - b^{2} = (a - b)(a + b)$ extends to complex numbers:
@@ -2784,7 +2775,6 @@ export const theFundamentalTheoremOfAlgebraWithCubicEquations: TopicDef = {
   ),
   prerequisites: ["the-fundamental-theorem-of-algebra-for-quadratic-equations", "the-factor-theorem"],
   encompasses: [{ topic: "the-fundamental-theorem-of-algebra-for-quadratic-equations", weight: 0.4 }],
-  xp: 16,
   standards: ["CCSS.HSN.CN.C.9"],
   intro: t(
     `A quadratic has exactly two complex roots, and by the factor theorem each root $r$ of a polynomial gives a factor $x - r$. Together these settle a cubic once one factor is known. For example,
@@ -2979,7 +2969,6 @@ export const solvingCubicEquationsWithComplexRoots: TopicDef = {
     { topic: "factoring-sums-and-differences-of-cubes", weight: 0.3 },
     { topic: "solving-quadratic-equations-with-complex-roots", weight: 0.4 },
   ],
-  xp: 18,
   standards: ["CCSS.HSN.CN.C.9"],
   intro: t(
     `A real cubic has three complex roots counted with multiplicity, and once one linear factor is split off, the other two roots come from a quadratic. For example, the sum of cubes factors as
@@ -3179,7 +3168,6 @@ export const theFundamentalTheoremOfAlgebraWithQuarticEquations: TopicDef = {
   ),
   prerequisites: ["the-fundamental-theorem-of-algebra-with-cubic-equations"],
   encompasses: [{ topic: "the-fundamental-theorem-of-algebra-with-cubic-equations", weight: 0.4 }],
-  xp: 16,
   standards: ["CCSS.HSN.CN.C.9"],
   intro: t(
     `A real cubic has three complex roots, with its nonreal roots in conjugate pairs. The same reasoning reaches one degree higher. For example,
@@ -3434,7 +3422,6 @@ export const solvingQuarticEquationsWithComplexRoots: TopicDef = {
     "solving-biquadratic-equations",
   ],
   encompasses: [{ topic: "solving-biquadratic-equations", weight: 0.4 }],
-  xp: 18,
   standards: ["CCSS.HSN.CN.C.9"],
   intro: t(
     `A quartic has four complex roots counted with multiplicity, and a biquadratic equation can be solved as a quadratic in $x^{2}$. Over the real numbers a negative value of $x^{2}$ was thrown away; over the complex numbers it gives two more roots. For example,

@@ -227,7 +227,6 @@ const readingSentences = phonicsTopic({
     { topic: "reading-words-with-vowel-teams", weight: 0.2 },
     { topic: "reading-sight-words", weight: 0.2 },
   ],
-  xp: 10,
   knowledgePoints: [
     point(
       "choosing-the-picture-for-a-sentence",
@@ -266,7 +265,6 @@ const writingSentences = phonicsTopic({
     { topic: "reading-decodable-sentences", weight: 0.3 },
     { topic: "spelling-words-with-vowel-teams", weight: 0.2 },
   ],
-  xp: 10,
   knowledgePoints: [
     point(
       "the-missing-word-of-a-sentence",

@@ -310,7 +310,6 @@ export const calculatingVelocityUsingIntegration: TopicDef = {
   ),
   prerequisites: ["calculating-acceleration-for-straight-line-motion-using-differentiation", "integrating-rates-of-change"],
   encompasses: [{ topic: "integrating-rates-of-change", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -482,7 +481,6 @@ export const determiningCharacteristicsOfMovingObjectsUsingIntegration: TopicDef
   ),
   prerequisites: ["calculating-velocity-using-integration"],
   encompasses: [{ topic: "calculating-velocity-using-integration", weight: 0.5 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -634,7 +632,6 @@ export const calculatingThePositionFunctionOfAParticleUsingIntegration: TopicDef
   ),
   prerequisites: ["calculating-velocity-using-integration"],
   encompasses: [{ topic: "calculating-velocity-using-integration", weight: 0.5 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -877,7 +874,6 @@ export const calculatingTheDisplacementOfAParticleUsingIntegration: TopicDef = {
     "applying-the-fundamental-theorem-of-calculus-to-exponential-and-trigonometric-functions",
   ],
   encompasses: [{ topic: "calculating-the-position-function-of-a-particle-using-integration", weight: 0.3 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1055,7 +1051,6 @@ export const calculatingTheTotalDistanceTraveledByAParticle: TopicDef = {
     "finding-the-area-between-a-curve-and-the-x-axis-when-they-intersect",
   ],
   encompasses: [{ topic: "calculating-the-displacement-of-a-particle-using-integration", weight: 0.5 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1241,7 +1236,6 @@ export const averagePositionVelocityAndAcceleration: TopicDef = {
   ),
   prerequisites: ["the-average-value-of-a-function", "calculating-the-displacement-of-a-particle-using-integration"],
   encompasses: [{ topic: "the-average-value-of-a-function", weight: 0.4 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {

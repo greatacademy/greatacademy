@@ -843,7 +843,6 @@ export const verbTopics4: readonly TopicDef[] = [
     ),
     prerequisites: after("action-and-linking-verbs", "simple-verb-tenses"),
     encompasses: [{ topic: "simple-verb-tenses", weight: 0.2 }],
-    xp: 14,
     strand: "grammar",
     knowledgePoints: [
       point(
@@ -879,7 +878,6 @@ export const verbTopics4: readonly TopicDef[] = [
     ),
     prerequisites: ["subject-verb-agreement"],
     encompasses: [{ topic: "subject-verb-agreement", weight: 0.3 }],
-    xp: 14,
     strand: "grammar",
     knowledgePoints: [
       point(
@@ -918,7 +916,6 @@ export const verbTopics4: readonly TopicDef[] = [
       { topic: "subjects-and-predicates", weight: 0.3 },
       { topic: "subject-verb-agreement", weight: 0.2 },
     ],
-    xp: 14,
     strand: "grammar",
     knowledgePoints: [
       point(
@@ -962,7 +959,6 @@ export const verbTopics4: readonly TopicDef[] = [
       { topic: "comparatives-and-superlatives", weight: 0.3 },
       { topic: "adjectives-and-adverbs", weight: 0.2 },
     ],
-    xp: 14,
     strand: "grammar",
     knowledgePoints: [
       point(
@@ -1011,7 +1007,6 @@ export const verbTopics4: readonly TopicDef[] = [
     ),
     prerequisites: ["simple-verb-tenses"],
     encompasses: [{ topic: "simple-verb-tenses", weight: 0.2 }],
-    xp: 14,
     strand: "grammar",
     knowledgePoints: [
       point(

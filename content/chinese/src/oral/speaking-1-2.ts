@@ -729,7 +729,6 @@ export function topicOf(spec: Spec, known: readonly TopicDef[]): GradeTopic {
       intro: spec.intro,
       prerequisites: prerequisitesOf(readableAfter(spec.texts, spec.grade), spec.after, known),
       encompasses: [],
-      xp: 12,
       strand: "speaking",
       knowledgePoints: spec.points.map(([suffix, title, explanation, generate]) =>
         point(`${spec.id}-${suffix}`, title, explanation, generate),

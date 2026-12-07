@@ -46,7 +46,6 @@ export const probabilityAndStatisticsParametricInferenceTopics: TopicDef[] = [
     ),
     prerequisites: ["properties-of-expectation-for-discrete-random-variables"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "sample-mean-calculation",
@@ -194,7 +193,6 @@ export const probabilityAndStatisticsParametricInferenceTopics: TopicDef[] = [
     ),
     prerequisites: ["the-sample-mean"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "sampling-distribution-unbiased-expectation",
@@ -335,7 +333,6 @@ export const probabilityAndStatisticsParametricInferenceTopics: TopicDef[] = [
     ),
     prerequisites: ["the-sample-mean", "properties-of-variance-for-discrete-random-variables"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "sample-variance-calculation-small-n",
@@ -477,7 +474,6 @@ export const probabilityAndStatisticsParametricInferenceTopics: TopicDef[] = [
     ),
     prerequisites: ["the-sample-variance"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "pooled-variance-evaluation",
@@ -656,7 +652,6 @@ export const probabilityAndStatisticsParametricInferenceTopics: TopicDef[] = [
     ),
     prerequisites: ["the-sample-variance"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "standard-error-of-the-mean",
@@ -776,7 +771,6 @@ export const probabilityAndStatisticsParametricInferenceTopics: TopicDef[] = [
     ),
     prerequisites: ["variance-of-sample-means", "the-normal-distribution"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "exact-normality-of-sample-mean",
@@ -930,7 +924,6 @@ export const probabilityAndStatisticsParametricInferenceTopics: TopicDef[] = [
     ),
     prerequisites: ["sampling-distributions", "the-binomial-distribution"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "sample-proportion-unbiasedness",
@@ -1072,7 +1065,6 @@ export const probabilityAndStatisticsParametricInferenceTopics: TopicDef[] = [
     ),
     prerequisites: ["sampling-distributions", "moments-of-discrete-random-variables"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "method-of-moments-poisson-or-exp",
@@ -1202,7 +1194,6 @@ export const probabilityAndStatisticsParametricInferenceTopics: TopicDef[] = [
     ),
     prerequisites: ["the-method-of-moments"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "method-of-moments-uniform-zero-theta",
@@ -1342,7 +1333,6 @@ export const probabilityAndStatisticsParametricInferenceTopics: TopicDef[] = [
     ),
     prerequisites: ["sample-means-from-normal-populations"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "clt-convergence-distribution",
@@ -1498,7 +1488,6 @@ export const probabilityAndStatisticsParametricInferenceTopics: TopicDef[] = [
     ),
     prerequisites: ["the-central-limit-theorem"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "clt-standardized-z-score",
@@ -1649,7 +1638,6 @@ export const probabilityAndStatisticsParametricInferenceTopics: TopicDef[] = [
     ),
     prerequisites: ["applications-of-the-central-limit-theorem"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "evaluating-fpc-factor-squared",
@@ -1789,7 +1777,6 @@ export const probabilityAndStatisticsParametricInferenceTopics: TopicDef[] = [
     ),
     prerequisites: ["sampling-proportions-from-finite-populations"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "evaluating-sample-proportion-point-estimate",
@@ -1928,7 +1915,6 @@ export const probabilityAndStatisticsParametricInferenceTopics: TopicDef[] = [
     ),
     prerequisites: ["point-estimates-of-population-proportions", "finite-population-corrections-for-sample-means"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "fpc-guideline-five-percent-rule",
@@ -2121,7 +2107,6 @@ export const probabilityAndStatisticsParametricInferenceTopics: TopicDef[] = [
     ),
     prerequisites: ["the-sample-mean"],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       {
         id: "evaluating-product-constant-powers",
@@ -2299,7 +2284,6 @@ export const probabilityAndStatisticsParametricInferenceTopics: TopicDef[] = [
     ),
     prerequisites: ["product-notation"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "bernoulli-likelihood-formulation",
@@ -2448,7 +2432,6 @@ export const probabilityAndStatisticsParametricInferenceTopics: TopicDef[] = [
     ),
     prerequisites: ["likelihood-functions-for-discrete-probability-distributions", "logarithmic-differentiation"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "bernoulli-log-likelihood-expression",
@@ -2590,7 +2573,6 @@ export const probabilityAndStatisticsParametricInferenceTopics: TopicDef[] = [
     ),
     prerequisites: ["product-notation", "probability-density-functions-of-continuous-random-variables"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "exponential-likelihood-formulation",
@@ -2769,7 +2751,6 @@ export const probabilityAndStatisticsParametricInferenceTopics: TopicDef[] = [
     ),
     prerequisites: ["likelihood-functions-for-continuous-probability-distributions", "logarithmic-differentiation"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "exponential-log-likelihood-expression",
@@ -2918,7 +2899,6 @@ export const probabilityAndStatisticsParametricInferenceTopics: TopicDef[] = [
       "log-likelihood-functions-for-continuous-probability-distributions",
     ],
     encompasses: [],
-    xp: 15,
     knowledgePoints: [
       {
         id: "mle-of-exponential-distribution",

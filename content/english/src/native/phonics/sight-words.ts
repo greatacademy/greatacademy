@@ -547,7 +547,6 @@ const readingSightWords = phonicsTopic({
   ),
   prerequisites: ["reading-short-vowel-words"],
   encompasses: [],
-  xp: 10,
   knowledgePoints: [
     point(
       "choosing-the-spelling-of-a-sight-word",
@@ -604,7 +603,6 @@ const spellingSightWords = phonicsTopic({
     { topic: "reading-sight-words", weight: 0.3 },
     { topic: "spelling-short-vowel-words", weight: 0.3 },
   ],
-  xp: 10,
   knowledgePoints: [
     point(
       "the-tricky-part-of-a-sight-word",

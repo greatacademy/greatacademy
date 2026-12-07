@@ -247,7 +247,6 @@ export const differentiatingCurvesGivenInPolarForm: TopicDef = {
   ),
   prerequisites: ["differentiating-parametric-curves", "converting-from-polar-coordinates-to-cartesian-coordinates"],
   encompasses: [{ topic: "differentiating-parametric-curves", weight: 0.4 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -465,7 +464,6 @@ export const furtherDifferentiationOfCurvesGivenInPolarForm: TopicDef = {
   ),
   prerequisites: ["differentiating-curves-given-in-polar-form", "the-chain-rule-with-exponential-functions"],
   encompasses: [{ topic: "differentiating-curves-given-in-polar-form", weight: 0.5 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -756,7 +754,6 @@ export const horizontalAndVerticalTangentsToPolarCurves: TopicDef = {
   ),
   prerequisites: ["differentiating-curves-given-in-polar-form", "calculating-tangent-and-normal-lines-with-parametric-equations"],
   encompasses: [{ topic: "differentiating-curves-given-in-polar-form", weight: 0.5 }],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {
@@ -1187,7 +1184,6 @@ export const horizontalAndVerticalTangentsToPolarCurvesInNonDifferentiableCases:
   ),
   prerequisites: ["horizontal-and-vertical-tangents-to-polar-curves"],
   encompasses: [{ topic: "horizontal-and-vertical-tangents-to-polar-curves", weight: 0.5 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1327,7 +1323,6 @@ export const tangentAndNormalLinesToPolarCurves: TopicDef = {
   ),
   prerequisites: ["differentiating-curves-given-in-polar-form", "calculating-tangent-and-normal-lines-with-parametric-equations"],
   encompasses: [{ topic: "calculating-tangent-and-normal-lines-with-parametric-equations", weight: 0.4 }],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1546,7 +1541,6 @@ export const findingTheAreaOfAPolarRegion: TopicDef = {
   ),
   prerequisites: ["introduction-to-polar-coordinates", "the-fundamental-theorem-of-calculus", "integrating-trigonometric-functions"],
   encompasses: [{ topic: "integrating-trigonometric-functions", weight: 0.3 }],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {
@@ -1812,7 +1806,6 @@ export const findingTheLimitsOfIntegrationForAGivenPolarRegion: TopicDef = {
   ),
   prerequisites: ["finding-the-area-of-a-polar-region", "finding-intersections-of-polar-curves"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1969,7 +1962,6 @@ export const theTotalAreaBoundedByASinglePolarCurve: TopicDef = {
   ),
   prerequisites: ["finding-the-limits-of-integration-for-a-given-polar-region"],
   encompasses: [{ topic: "finding-the-limits-of-integration-for-a-given-polar-region", weight: 0.5 }],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {
@@ -2141,7 +2133,6 @@ export const theAreaBoundedByTwoPolarCurves: TopicDef = {
   ),
   prerequisites: ["the-total-area-bounded-by-a-single-polar-curve"],
   encompasses: [{ topic: "the-total-area-bounded-by-a-single-polar-curve", weight: 0.4 }],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {
@@ -2382,7 +2373,6 @@ export const theArcLengthOfAPolarCurve: TopicDef = {
   ),
   prerequisites: ["differentiating-curves-given-in-polar-form", "the-arc-length-of-a-parametric-curve"],
   encompasses: [{ topic: "the-arc-length-of-a-parametric-curve", weight: 0.4 }],
-  xp: 12,
   standards: [],
   knowledgePoints: [
     {

@@ -1,6 +1,7 @@
 import { CheckerRegistry } from "./checkers.ts";
 import { figureIssue, placementIssue } from "./figure.ts";
 import { bodyWords, lexiconIndex } from "./passages.ts";
+import { authorPriced, pricingCourses, standardXp } from "./pricing.ts";
 import type { Text } from "./text.ts";
 import { isText, locales, sayIssue } from "./text.ts";
 import {
@@ -95,11 +96,15 @@ export interface CompiledCourse {
   readonly foundations: readonly string[];
 }
 
+/** PricedTopic is a topic with its XP. */
+export type PricedTopic = TopicDef & { readonly xp: number };
+
 /** CompiledSubject is a subject whose content passed the compiler's checks. */
 export interface CompiledSubject {
   readonly def: SubjectDef;
   readonly graph: Graph;
-  readonly topics: ReadonlyMap<string, TopicDef>;
+  /** topics are the subject's topics, each with its XP: the author's for a judged topic, else its standard minutes. */
+  readonly topics: ReadonlyMap<string, PricedTopic>;
   readonly courses: ReadonlyMap<string, CompiledCourse>;
   readonly checkers: CheckerRegistry;
   readonly warnings: readonly Issue[];
@@ -182,7 +187,8 @@ export function compileSubject(def: SubjectDef): CompiledSubject {
       if (topic.strand !== undefined) error(path, `strand ${topic.strand} is given but the subject declares no strands`);
     } else if (topic.strand === undefined) error(path, "a topic needs a strand");
     else if (!strands.has(topic.strand)) error(path, `strand ${topic.strand} does not exist`);
-    if (!(Number.isFinite(topic.xp) && topic.xp > 0)) error(path, `xp must be positive, got ${topic.xp}`);
+    if (authorPriced(topic) && topic.xp === undefined) error(path, "a judged topic needs its xp");
+    if (topic.xp !== undefined && !(Number.isFinite(topic.xp) && topic.xp > 0)) error(path, `xp must be positive, got ${topic.xp}`);
     if (topic.knowledgePoints.length === 0) error(path, "a topic needs at least one knowledge point");
     if (topic.intro !== undefined) {
       text(`${path} › intro`, topic.intro);
@@ -437,6 +443,8 @@ export function compileSubject(def: SubjectDef): CompiledSubject {
     if (courses.has(course.id)) error(path, "duplicate course id");
     text(`${path} › title`, course.title);
     text(`${path} › description`, course.description);
+    if (course.pace !== undefined && !(Number.isFinite(course.pace) && course.pace >= 1))
+      error(path, `pace must be at least 1, got ${course.pace}`);
     const list: string[] = [];
     const position = new Map<string, number>();
     course.units.forEach((unit, u) => {
@@ -581,13 +589,36 @@ export function compileSubject(def: SubjectDef): CompiledSubject {
     }
   }
 
+  // Prices: the one its author gives, which only a judged topic has in content (handPriced), else the subject's prices,
+  // or else the standard minutes, read in the locale and at the pace of the first course that has it.
+  const pricedBy = pricingCourses(def);
+  const priced = new Map<string, PricedTopic>();
+  for (const topic of topics.values()) {
+    if (topic.xp !== undefined) {
+      priced.set(topic.id, { ...topic, xp: topic.xp });
+      continue;
+    }
+    if (authorPriced(topic)) continue;
+    const kept = def.prices?.[topic.id];
+    if (kept !== undefined) {
+      priced.set(topic.id, { ...topic, xp: kept });
+      continue;
+    }
+    const course = pricedBy.get(topic.id);
+    try {
+      priced.set(topic.id, { ...topic, xp: standardXp(topic, { locale: course?.explanationLocale ?? "en", pace: course?.pace ?? 1 }) });
+    } catch (e) {
+      error(`topic ${topic.id}`, `pricing failed: ${(e as Error).message}`);
+    }
+  }
+
   if (issues.some((i) => i.severity === "error")) throw new CompileError(issues);
 
   const dependents = new Map<string, string[]>(order.order.map((id) => [id, []]));
   const encompassedBy = new Map<string, WeightedEdge[]>(order.order.map((id) => [id, []]));
   const graphTopics = new Map<string, GraphTopic>();
   for (const id of order.order) {
-    const topic = topics.get(id)!;
+    const topic = priced.get(id)!;
     for (const p of topic.prerequisites) dependents.get(p)!.push(id);
     for (const e of topic.encompasses) encompassedBy.get(e.topic)!.push({ topic: id, weight: e.weight });
     graphTopics.set(id, {
@@ -609,7 +640,7 @@ export function compileSubject(def: SubjectDef): CompiledSubject {
   return {
     def,
     graph: { subject: def.id, topics: graphTopics, order: order.order, dependents, encompassedBy, ancestors, passages: graphPassages },
-    topics,
+    topics: priced,
     courses,
     checkers: checkers!,
     warnings: issues.filter((i) => i.severity === "warning"),

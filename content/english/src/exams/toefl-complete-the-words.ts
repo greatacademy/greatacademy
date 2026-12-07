@@ -200,7 +200,6 @@ export const completeTheWords: TopicDef = examTopic({
   strand: "reading",
   prerequisites: ["b2-words-linking-1", "b2-words-research-2"],
   encompasses: [],
-  xp: 10,
   points: [
     point(
       "short-words",

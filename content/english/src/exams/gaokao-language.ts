@@ -571,7 +571,6 @@ export const sevenFromFive: TopicDef = examTopic({
     { topic: "ordering-sentences-in-a-paragraph", weight: 0.2 },
     { topic: "choosing-transitions", weight: 0.2 },
   ],
-  xp: 8,
   points: [
     point(
       "opening-and-closing-gaps",
@@ -887,7 +886,6 @@ export const cloze: TopicDef = examTopic({
   strand: "vocabulary",
   prerequisites: ["phrasal-verbs"],
   encompasses: [{ topic: "phrasal-verbs", weight: 0.1 }],
-  xp: 8,
   points: [
     point(
       "words-the-sentence-decides",
@@ -1104,7 +1102,6 @@ export const grammarFilling: TopicDef = examTopic({
     { topic: "active-and-passive-voice", weight: 0.1 },
     { topic: "past-perfect", weight: 0.1 },
   ],
-  xp: 8,
   points: [
     point(
       "given-words",

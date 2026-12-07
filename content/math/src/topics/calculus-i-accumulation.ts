@@ -200,7 +200,6 @@ export const theAreaBoundedByACurveAndTheXAxis: TopicDef = {
   ),
   prerequisites: ["the-fundamental-theorem-of-calculus"],
   encompasses: [{ topic: "the-fundamental-theorem-of-calculus", weight: 0.5 }],
-  xp: 10,
   standards: [],
   intro: t(
     `The fundamental theorem evaluates $\\int_{0}^{2} 3x^{2} \\, dx = \\Big[x^{3}\\Big]_{0}^{2} = 8$. Since $3x^{2} \\ge 0$, this number is the area of the region between the curve $y = 3x^{2}$ and the $x$-axis from $x = 0$ to $x = 2$.
@@ -329,7 +328,6 @@ export const evaluatingDefiniteIntegralsUsingSymmetry: TopicDef = {
   summary: t("Integrate odd and even functions over intervals symmetric about zero.", "在关于零对称的区间上积分奇函数和偶函数。"),
   prerequisites: ["the-area-bounded-by-a-curve-and-the-x-axis", "properties-of-definite-integrals-involving-the-limits-of-integration"],
   encompasses: [],
-  xp: 10,
   standards: [],
   intro: t(
     `The area under $y = x^{2}$ from $0$ to $2$ is $\\int_{0}^{2} x^{2} \\, dx = \\frac{8}{3}$. The graph of $x^{2}$ is its own mirror image across the $y$-axis, so the area from $-2$ to $0$ is also $\\frac{8}{3}$, and the integral from $-2$ to $2$ is twice as much, $\\frac{16}{3}$.
@@ -487,7 +485,6 @@ export const findingTheAreaBetweenACurveAndTheXAxisWhenTheyIntersect: TopicDef =
   summary: t("Split the interval at the x-intercepts and add the areas of the pieces.", "在 x 截距处拆分区间，再把各部分的面积相加。"),
   prerequisites: ["the-area-bounded-by-a-curve-and-the-x-axis", "integrating-trigonometric-functions"],
   encompasses: [{ topic: "the-area-bounded-by-a-curve-and-the-x-axis", weight: 0.5 }],
-  xp: 10,
   standards: [],
   intro: t(
     `We know that area below the $x$-axis makes an integral negative. For $y = x$ on $[-1, 2]$:
@@ -650,7 +647,6 @@ export const theAreaBoundedByACurveAndTheYAxis: TopicDef = {
   summary: t("Find areas between a curve and the y-axis by integrating with respect to y.", "通过对 y 积分求曲线与 y 轴之间的面积。"),
   prerequisites: ["the-area-bounded-by-a-curve-and-the-x-axis", "integrating-exponential-functions"],
   encompasses: [],
-  xp: 10,
   standards: [],
   intro: t(
     `We find areas against the $x$-axis with vertical strips. Against the $y$-axis, use horizontal strips instead. For the line $x = 2y$ between $y = 0$ and $y = 3$, each strip at height $y$ has length $2y$, so the area between the line and the $y$-axis is $\\int_{0}^{3} 2y \\, dy = \\Big[y^{2}\\Big]_{0}^{3} = 9$.
@@ -792,7 +788,6 @@ export const calculatingTheDefiniteIntegralOfAFunctionGivenItsGraph: TopicDef = 
   summary: t("Evaluate definite integrals of piecewise linear graphs as signed areas.", "把分段线性图像的定积分作为有向面积计算。"),
   prerequisites: ["finding-the-area-between-a-curve-and-the-x-axis-when-they-intersect"],
   encompasses: [],
-  xp: 10,
   standards: [],
   intro: t(
     `We split $y = x$ on $[-1, 2]$ at its intercept: the triangle above the axis has area $2$ and the one below has area $\\frac{1}{2}$. The integral counts the lower one as negative, so it is $2 - \\frac{1}{2}$, which is $\\frac{3}{2}$. No antiderivative was needed, only the areas of triangles.
@@ -925,7 +920,6 @@ export const calculatingTheDefiniteIntegralOfAFunctionsDerivativeGivenItsGraph: 
   summary: t("Integrate a derivative as the net change of the function.", "把导数的积分看作函数的净变化。"),
   prerequisites: ["calculating-the-definite-integral-of-a-function-given-its-graph"],
   encompasses: [{ topic: "the-fundamental-theorem-of-calculus", weight: 0.3 }],
-  xp: 8,
   standards: [],
   intro: t(
     `We read $\\int f$ off a graph as a signed area. To integrate a derivative, the fundamental theorem is quicker: $f$ is an antiderivative of $f'$, so $\\int_{0}^{2} f'(x) \\, dx = f(2) - f(0)$. For $f(x) = x^{2}$ this is $4 - 0$, which is $4$.
@@ -1057,7 +1051,6 @@ export const definiteIntegralsOfPiecewiseFunctions: TopicDef = {
     "properties-of-definite-integrals-involving-the-limits-of-integration",
   ],
   encompasses: [{ topic: "properties-of-definite-integrals-involving-the-limits-of-integration", weight: 0.3 }],
-  xp: 10,
   standards: [],
   intro: t(
     `We split an integral at a point $c$ inside the interval: $\\int_{a}^{b} = \\int_{a}^{c} + \\int_{c}^{b}$. A piecewise function is split where its rule changes. For $f(x) = 1$ when $x < 1$ and $f(x) = 2x$ when $x \\ge 1$:
@@ -1203,7 +1196,6 @@ export const theIntegralAsAnAccumulationFunction: TopicDef = {
   ),
   prerequisites: ["calculating-the-definite-integral-of-a-function-given-its-graph"],
   encompasses: [{ topic: "calculating-the-definite-integral-of-a-function-given-its-graph", weight: 0.4 }],
-  xp: 10,
   standards: [],
   intro: t(
     `We evaluate definite integrals with fixed limits. Letting the upper limit vary gives a function: $g(x) = \\int_{0}^{x} 2 \\, dt$ is the area of a rectangle of height $2$ from $0$ to $x$, so $g(x) = 2x$, and for example $g(3) = 6$.
@@ -1348,7 +1340,6 @@ export const theSecondFundamentalTheoremOfCalculus: TopicDef = {
   ),
   prerequisites: ["the-integral-as-an-accumulation-function"],
   encompasses: [],
-  xp: 10,
   standards: [],
   intro: t(
     `We found formulas such as $\\int_{1}^{x} 2t \\, dt = x^{2} - 1$. Differentiating this formula gives $2x$, which is the integrand with $t$ replaced by $x$. That is no accident: the rate at which the area grows is the height of the graph at its moving edge.
@@ -1542,7 +1533,6 @@ function extremumTopic(max: boolean): TopicDef {
       { topic: "the-candidates-test", weight: 0.3 },
       { topic: "the-integral-as-an-accumulation-function", weight: 0.3 },
     ],
-    xp: 12,
     standards: [],
     intro: max
       ? t(
@@ -1697,7 +1687,6 @@ export const furtherOptimizingFunctionsUsingGraphsOfDerivatives: TopicDef = {
     { topic: "maximizing-a-function-using-the-graph-of-its-derivative", weight: 0.4 },
     { topic: "minimizing-a-function-using-the-graph-of-its-derivative", weight: 0.4 },
   ],
-  xp: 12,
   standards: [],
   intro: t(
     `We found absolute extrema on $[-6, 6]$ from the graph of $f'$. The same graph shows local extrema. If $f'(x) = x - 2$, then $f'$ is negative before $x = 2$ and positive after it, so $f$ falls and then rises, with a local minimum at $x = 2$.

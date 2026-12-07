@@ -359,7 +359,6 @@ export const theComplexPlane: TopicDef = {
   ),
   prerequisites: ["two-dimensional-vectors-expressed-in-component-form"],
   encompasses: [],
-  xp: 16,
   standards: ["CCSS.HSN.CN.B.4"],
   intro: t(
     `A vector in component form $\\langle a, b \\rangle$ is fixed by two numbers, and so is a complex number $a + bi$: its real part $a$ and its imaginary part $b$. So a complex number can be drawn just like a vector, as the point $(a, b)$, with the real part along the horizontal axis and the imaginary part up the vertical axis. For example, $2 + 3i$ is the point $(2, 3)$.
@@ -567,7 +566,6 @@ export const theMagnitudeOfAComplexNumber: TopicDef = {
   ),
   prerequisites: ["the-complex-plane"],
   encompasses: [{ topic: "the-complex-plane", weight: 0.3 }],
-  xp: 16,
   standards: ["CCSS.HSN.CN.B.4", "CCSS.HSN.CN.B.6"],
   intro: t(
     `A complex number $a + bi$ is the point $(a, b)$ of the complex plane, so it has a distance from the origin. The segment from the origin to $(a, b)$ is the hypotenuse of a right triangle with legs $|a|$ and $|b|$, so the Pythagorean theorem gives that distance. For $3 + 4i$ the legs are $3$ and $4$:
@@ -713,7 +711,6 @@ export const theArgumentOfAComplexNumber: TopicDef = {
   ),
   prerequisites: ["the-magnitude-of-a-complex-number"],
   encompasses: [],
-  xp: 16,
   standards: ["CCSS.HSN.CN.B.4"],
   intro: t(
     `The modulus $|z|$ says how far the point of $z$ is from the origin, but not in which direction. The direction is an angle, measured counterclockwise from the positive real axis to the segment from $0$ to $z$. For $z = 2 + 2i$ the point $(2, 2)$ lies on the line $y = x$, halfway between the two positive axes, so the angle is $\\frac{\\pi}{4}$, that is $45^\\circ$.
@@ -956,7 +953,6 @@ export const arithmeticInTheComplexPlane: TopicDef = {
   ),
   prerequisites: ["the-argument-of-a-complex-number"],
   encompasses: [],
-  xp: 16,
   standards: ["CCSS.HSN.CN.B.5"],
   intro: t(
     `A complex number has a length, its modulus, and a direction, its argument, so it can be drawn as an arrow from the origin to its point, just like a vector. Complex numbers are added by adding real parts and imaginary parts, which is exactly how vectors are added component by component. For example:
@@ -1121,7 +1117,6 @@ export const geometryInTheComplexPlane: TopicDef = {
   ),
   prerequisites: ["arithmetic-in-the-complex-plane"],
   encompasses: [],
-  xp: 16,
   standards: ["CCSS.HSN.CN.B.5", "CCSS.HSG.GPE.A.1"],
   intro: t(
     `The difference $z - w$ is the displacement from $w$ to $z$, so its modulus $|z - w|$ is the distance between the two points. An equation about such distances describes a set of points, a locus. For example, the points $z$ with $|z - 1| = 2$ are those at distance $2$ from the point $1$, which form a circle. One of them is $z = 3$.
@@ -1275,7 +1270,6 @@ export const theComplexConjugate: TopicDef = {
   ),
   prerequisites: ["the-complex-plane"],
   encompasses: [],
-  xp: 16,
   standards: ["CCSS.HSN.CN.A.3"],
   intro: t(
     `In the complex plane the number $a + bi$ is the point $(a, b)$: the real part is the horizontal coordinate and the imaginary part the vertical one. Reflecting a point across the real axis keeps its horizontal coordinate and flips the sign of its vertical one. For example, $3 + 2i$ is the point $(3, 2)$, and its mirror image across the real axis is $(3, -2)$, the number $3 - 2i$.
@@ -1410,7 +1404,6 @@ export const specialPropertiesOfTheComplexConjugate: TopicDef = {
   ),
   prerequisites: ["the-complex-conjugate"],
   encompasses: [{ topic: "the-complex-conjugate", weight: 0.3 }],
-  xp: 16,
   standards: ["CCSS.HSN.CN.A.3"],
   intro: t(
     `The conjugate of $z = a + bi$ is $\\bar{z} = a - bi$, the mirror image of $z$ across the real axis. Conjugates fit well with arithmetic. For example, take $z = 2 + 3i$ and $w = 1 - i$. Their sum is $3 + 2i$, whose conjugate is $3 - 2i$; the sum of their conjugates is $(2 - 3i) + (1 + i) = 3 - 2i$ as well.
@@ -1592,7 +1585,6 @@ export const theComplexConjugateAndTheRootsOfAQuadraticEquation: TopicDef = {
   ),
   prerequisites: ["special-properties-of-the-complex-conjugate"],
   encompasses: [{ topic: "special-properties-of-the-complex-conjugate", weight: 0.3 }],
-  xp: 16,
   standards: ["CCSS.HSN.CN.C.7", "CCSS.HSN.CN.C.8"],
   intro: t(
     `A real number is its own conjugate, and the conjugate of a sum or product is the sum or product of the conjugates. So if $z$ solves an equation with real coefficients, taking the conjugate of the whole equation shows that $\\bar{z}$ solves it too. For example, the quadratic formula applied to $x^2 - 2x + 5 = 0$ gives
@@ -1723,7 +1715,6 @@ export const dividingComplexNumbers: TopicDef = {
   ),
   prerequisites: ["the-complex-conjugate"],
   encompasses: [{ topic: "the-complex-conjugate", weight: 0.3 }],
-  xp: 16,
   standards: ["CCSS.HSN.CN.A.3"],
   intro: t(
     `A complex number times its conjugate is a real number: $(a + bi)(a - bi) = a^2 + b^2$. For example, $(1 + 2i)(1 - 2i) = 1 + 4 = 5$. That is just what we need to divide. A fraction with $1 + 2i$ in the denominator can be multiplied above and below by $1 - 2i$, and then the denominator is the real number $5$.
@@ -1850,7 +1841,6 @@ export const solvingEquationsByEquatingRealAndImaginaryParts: TopicDef = {
   ),
   prerequisites: ["dividing-complex-numbers"],
   encompasses: [],
-  xp: 16,
   standards: ["CCSS.HSN.CN.A.1", "CCSS.HSN.CN.A.2"],
   intro: t(
     `Every complex number can be brought to the form $a + bi$ with real $a$ and $b$, even a quotient: dividing $5 + i$ by $1 + i$ gives $3 - 2i$. In that form the real part and the imaginary part can be read off. Two complex numbers are the same point of the plane only when both coordinates agree. So if $x + yi = 3 - 2i$ with $x$ and $y$ real, then $x = 3$ and $y = -2$.
@@ -1987,7 +1977,6 @@ export const extendingPolynomialIdentitiesToTheComplexNumbers: TopicDef = {
   ),
   prerequisites: ["the-complex-conjugate-and-the-roots-of-a-quadratic-equation"],
   encompasses: [],
-  xp: 16,
   standards: ["CCSS.HSA.SSE.A.2", "CCSS.HSN.CN.C.8"],
   intro: t(
     `A real quadratic with negative discriminant has a conjugate pair of roots $p \\pm qi$. For example, $x^2 + 4 = 0$ gives $x^2 = -4$, so $x = 2i$ or $x = -2i$. Each root $r$ of a polynomial gives a factor $x - r$, so we expect $x^2 + 4 = (x - 2i)(x + 2i)$.
@@ -2170,7 +2159,6 @@ export const thePolarFormOfAComplexNumber: TopicDef = {
   ),
   prerequisites: ["the-argument-of-a-complex-number"],
   encompasses: [{ topic: "the-argument-of-a-complex-number", weight: 0.3 }],
-  xp: 16,
   standards: ["CCSS.HSN.CN.B.4"],
   intro: t(
     `A nonzero complex number is fixed by its modulus, its distance from the origin, and its argument, the angle from the positive real axis. For example, $z = 1 + i$ has modulus $\\sqrt{1^2 + 1^2} = \\sqrt{2}$ and argument $\\frac{\\pi}{4}$. A point at distance $r$ in direction $\\theta$ has coordinates $(r\\cos\\theta, r\\sin\\theta)$, so we can write $1 + i$ using only $\\sqrt{2}$ and $\\frac{\\pi}{4}$.
@@ -2321,7 +2309,6 @@ export const productsOfComplexNumbersExpressedInPolarForm: TopicDef = {
   ),
   prerequisites: ["the-polar-form-of-a-complex-number"],
   encompasses: [],
-  xp: 16,
   standards: ["CCSS.HSN.CN.B.5"],
   intro: t(
     `In polar form a complex number is written with its modulus $r$ and argument $\\theta$ as $r(\\cos\\theta + i\\sin\\theta)$. For example, $1 + i$ has modulus $\\sqrt{2}$ and argument $45^\\circ$. Its square is
@@ -2469,7 +2456,6 @@ export const quotientsOfComplexNumbersExpressedInPolarForm: TopicDef = {
   ),
   prerequisites: ["products-of-complex-numbers-expressed-in-polar-form"],
   encompasses: [],
-  xp: 16,
   standards: ["CCSS.HSN.CN.B.5"],
   intro: t(
     `To multiply in polar form we multiply the moduli and add the arguments. Division undoes multiplication, so the quotient $\\frac{z_1}{z_2}$ is the number that gives $z_1$ when multiplied by $z_2$. For example, let $z_1$ be $6(\\cos 90^\\circ + i\\sin 90^\\circ)$ and $z_2$ be $2(\\cos 30^\\circ + i\\sin 30^\\circ)$. Multiplying $z_2$ by $3(\\cos 60^\\circ + i\\sin 60^\\circ)$ gives modulus $2 \\cdot 3 = 6$ and argument $30^\\circ + 60^\\circ = 90^\\circ$, which is $z_1$. So the quotient has modulus $3$ and argument $60^\\circ$.
@@ -2636,7 +2622,6 @@ export const theCisNotation: TopicDef = {
   ),
   prerequisites: ["the-polar-form-of-a-complex-number"],
   encompasses: [],
-  xp: 16,
   standards: ["CCSS.HSN.CN.B.4", "CCSS.HSN.CN.B.5"],
   intro: t(
     `In polar form a complex number is $r(\\cos\\theta + i\\sin\\theta)$, and the bracket $\\cos\\theta + i\\sin\\theta$ is written again and again. For example, $-3$ has modulus $3$ and argument $\\pi$, so it is $3(\\cos\\pi + i\\sin\\pi)$. Mathematicians shorten the bracket to $\\text{cis}\\,\\theta$, from the letters c, i and s of "cosine plus i sine", and write $-3 = 3\\,\\text{cis}\\,\\pi$.

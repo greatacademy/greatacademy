@@ -156,7 +156,6 @@ export function pairTopic(spec: PairSpec): TopicDef {
     intro: levelAuralIntro(spec.id),
     prerequisites: spec.prerequisites,
     encompasses: [],
-    xp: 10,
     strand: "listening",
     knowledgePoints: [
       point(
@@ -353,7 +352,6 @@ export function unitListening(spec: UnitListeningSpec): TopicDef {
     intro: levelAuralIntro(spec.id),
     prerequisites: latestOf(spec.words),
     encompasses: [],
-    xp: 12,
     strand: "listening",
     knowledgePoints: [
       point(

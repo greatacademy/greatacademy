@@ -139,7 +139,6 @@ export const calculatingTheInverseOfAFunction: TopicDef = {
   ),
   prerequisites: ["domain-and-range-of-inverse-functions", "solving-odd-power-equations", "rational-equations-with-one-fractional-term"],
   encompasses: [{ topic: "solving-odd-power-equations", weight: 0.3 }],
-  xp: 18,
   standards: ["CCSS.HSF.BF.B.4.A"],
   intro: t(
     `The function $f(x) = (x + 2)^{3}$ adds $2$, then cubes. Its inverse must undo both steps in the opposite order: take the cube root, then subtract $2$. Writing $y = f(x)$, swapping $x$ and $y$ and solving for $y$ does this automatically:
@@ -525,7 +524,6 @@ export const inversesOfQuadraticFunctions: TopicDef = {
     { topic: "solving-equations-with-square-roots", weight: 0.3 },
     { topic: "writing-the-equation-of-a-parabola-in-vertex-form", weight: 0.2 },
   ],
-  xp: 16,
   standards: ["CCSS.HSF.BF.B.4.D"],
   intro: t(
     `The function $x^{2}$ has no inverse on all the numbers: $3^{2} = (-3)^{2} = 9$, so an inverse would not know whether to send $9$ back to $3$ or to $-3$. Restrict the domain to one side of the vertex and the problem disappears. With $f(x) = x^{2}$ for $x \\le 0$, swap and solve:
@@ -813,7 +811,6 @@ export const plottingXAsAFunctionOfY: TopicDef = {
   ),
   prerequisites: ["graphs-of-inverse-functions", "the-vertex-form-of-a-parabola"],
   encompasses: [],
-  xp: 12,
   standards: ["CCSS.HSF.BF.B.4.C"],
   intro: t(
     `In $x = y^{2}$ it is $y$ that is chosen and $x$ that is computed. Choosing $y = -2, -1, 0, 1, 2$ gives $x = 4, 1, 0, 1, 4$, so the graph passes through
@@ -1138,7 +1135,6 @@ export const periodicFunctions: TopicDef = {
   ),
   prerequisites: ["graphs-of-functions"],
   encompasses: [{ topic: "graphs-of-functions", weight: 0.3 }],
-  xp: 12,
   standards: ["CCSS.HSF.IF.B.4"],
   intro: t(
     `Suppose a function repeats its values every $4$ units: $f(0) = 2$, $f(1) = -1$, $f(2) = 5$, $f(3) = 0$, and then $f(4) = 2$, $f(5) = -1$, and so on in both directions. To find $f(18)$ there is no need to list sixteen more values. Since $18 = 4 \\cdot 4 + 2$, moving back $4$ periods lands on $2$:
@@ -1390,7 +1386,6 @@ export const evenAndOddFunctions: TopicDef = {
   ),
   prerequisites: ["graphs-of-functions", "simplifying-polynomials"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSF.BF.B.3"],
   intro: t(
     `Compare $g(x) = x^{2}$ and $h(x) = x^{3}$ at $2$ and $-2$:
@@ -1784,7 +1779,6 @@ export const productsOfEvenAndOddFunctions: TopicDef = {
   ),
   prerequisites: ["even-and-odd-functions", "arithmetic-of-functions"],
   encompasses: [{ topic: "even-and-odd-functions", weight: 0.5 }],
-  xp: 12,
   standards: ["CCSS.HSF.BF.B.3"],
   intro: t(
     `Multiply the even function $x^{2}$ by the odd function $x^{3}$: the product is $x^{5}$, which is odd. Multiply two odd functions, $x \\cdot x^{3} = x^{4}$, and the product is even. The reason shows in $h(-x)$. For $h(x) = x^{2} \\cdot x^{3}$,
@@ -2112,7 +2106,6 @@ export const unboundedBehaviorOfFunctionsNearAPoint: TopicDef = {
   ),
   prerequisites: ["simplifying-rational-expressions-by-factoring", "end-behavior"],
   encompasses: [{ topic: "simplifying-rational-expressions-by-factoring", weight: 0.2 }],
-  xp: 15,
   standards: ["CCSS.HSF.IF.C.7.D"],
   intro: t(
     `Watch $f(x) = \\frac{1}{x - 3}$ as $x$ comes close to $3$ from the right:
@@ -2466,7 +2459,6 @@ export const theAverageRateOfChangeOfAFunction: TopicDef = {
     { topic: "units-of-rates-of-change", weight: 0.2 },
     { topic: "slope-of-a-line", weight: 0.3 },
   ],
-  xp: 14,
   standards: ["CCSS.HSF.IF.B.6"],
   intro: t(
     `A car has driven $d(1) = 50$ kilometers after $1$ hour and $d(3) = 170$ kilometers after $3$ hours. It may have sped up and slowed down in between, but over those two hours it covered $170 - 50 = 120$ kilometers, so its average speed was

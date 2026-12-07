@@ -221,7 +221,6 @@ export function recognitionTopic(spec: RecognitionSpec): TopicDef {
     ),
     prerequisites: [...spec.prerequisites],
     encompasses: [],
-    xp: entries.length,
     strand: "characters",
     knowledgePoints: [
       point(

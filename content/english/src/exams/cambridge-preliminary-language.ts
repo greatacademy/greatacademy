@@ -75,7 +75,6 @@ export const petVocabularyCloze: TopicDef = examTopic({
     { topic: "key-vocabulary-cloze", weight: 0.3 },
     { topic: "b1-words-common-words", weight: 0.2 },
   ],
-  xp: 7,
   points: [
     point(
       "pet-fixed-phrases",
@@ -305,7 +304,6 @@ export const petOpenCloze: TopicDef = examTopic({
     { topic: "key-open-cloze", weight: 0.3 },
     { topic: "relative-clauses", weight: 0.2 },
   ],
-  xp: 7,
   points: [
     point(
       "pet-grammar-words",

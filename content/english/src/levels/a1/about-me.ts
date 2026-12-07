@@ -582,7 +582,6 @@ const presentSimple: TopicDef = {
   ),
   prerequisites: ["the-verb-be", "a1-words-about-me"],
   encompasses: [{ topic: "a1-words-about-me", weight: 0.3 }],
-  xp: 15,
   strand: "grammar",
   knowledgePoints: [
     point(

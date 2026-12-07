@@ -338,7 +338,6 @@ export const modelingWithTwoVariableLinearEquations: TopicDef = {
     { topic: "slope-intercept-form", weight: 0.3 },
     { topic: "interpreting-linear-expressions", weight: 0.4 },
   ],
-  xp: 15,
   standards: ["CCSS.HSA.CED.A.2", "CCSS.8.F.B.4"],
   intro: t(
     `The line $y = mx + b$ starts at height $b$ on the $y$-axis and rises $m$ for every step of $1$ to the right. Many real quantities grow or shrink in exactly this way, so their whole story fits in one equation in two variables.
@@ -708,7 +707,6 @@ export const modelingTotalsWithTwoVariableEquations: TopicDef = {
   ),
   prerequisites: ["modeling-with-two-variable-linear-equations", "standard-form"],
   encompasses: [{ topic: "two-step-equations", weight: 0.3 }],
-  xp: 15,
   standards: ["CCSS.HSA.CED.A.2"],
   intro: t(
     `So far one quantity grew from a start at a steady rate. Another common situation has a **fixed total** made of two kinds of things, where both counts are unknown. Then the model is not "$y$ in terms of $x$" but a balance: what the two kinds contribute must add up to the total.
@@ -1009,7 +1007,6 @@ export const analyzingGraphsOfLinearModels: TopicDef = {
     { topic: "modeling-with-two-variable-linear-equations", weight: 0.4 },
     { topic: "slope-of-a-line", weight: 0.3 },
   ],
-  xp: 15,
   standards: ["CCSS.8.F.B.4", "CCSS.HSF.IF.B.4", "CCSS.HSS.ID.C.7"],
   intro: t(
     `We have written linear models $y = mx + b$ from a description, and we know that on the graph $b$ is where the line meets the vertical axis and $m$ is the slope. Often a situation comes as a **graph** instead, and we read the model off the picture: the start from the intercept, the rate from the slope, and any single value from a point.
@@ -1412,7 +1409,6 @@ export const furtherModelingWithTwoVariableEquations: TopicDef = {
     { topic: "equations-with-variables-on-both-sides", weight: 0.3 },
     { topic: "slope-of-a-line", weight: 0.2 },
   ],
-  xp: 18,
   standards: ["CCSS.HSA.CED.A.2", "CCSS.HSF.LE.A.2"],
   intro: t(
     `We can write a linear model when we are told the start and the rate, and read one off a graph. Two more situations come up all the time. Sometimes we only have **two measurements**, and must find the start and the rate from them, just as two points determine a line. And sometimes there are **two models** of the same thing, and the question is which one is better.
@@ -1716,7 +1712,6 @@ export const distanceTimeGraphs: TopicDef = {
   ),
   prerequisites: ["analyzing-graphs-of-linear-models", "speed-distance-time"],
   encompasses: [{ topic: "speed-distance-time", weight: 0.4 }],
-  xp: 15,
   standards: ["CCSS.8.F.B.5", "CCSS.HSF.IF.B.4"],
   intro: t(
     `We know that speed is distance divided by time, and that the slope of a line is a rate of change. A **distance-time graph** puts the two together: it shows a journey as distance from the start against time, so the shape of the graph tells the story of the trip and the slopes are the speeds.
@@ -2115,7 +2110,6 @@ export const speedTimeGraphs: TopicDef = {
   ),
   prerequisites: ["distance-time-graphs"],
   encompasses: [],
-  xp: 12,
   standards: ["CCSS.8.F.B.5", "CCSS.HSF.IF.B.6"],
   intro: t(
     `A distance-time graph shows where something is, and its slope is the speed. A **speed-time graph** goes one step further: it plots the speed itself against time. It looks similar but says something different, so each shape must be read again: a flat part now means a steady speed, and the slope is how fast the speed changes, the **acceleration**.
@@ -2365,7 +2359,6 @@ export const distanceFromSpeedTimeGraphs: TopicDef = {
     { topic: "area-of-trapezoids", weight: 0.5 },
     { topic: "area-of-triangles", weight: 0.3 },
   ],
-  xp: 15,
   standards: ["CCSS.HSN.Q.A.1", "CCSS.7.G.B.6"],
   intro: t(
     `A speed-time graph shows how fast something goes, but not directly how far. The distance is hidden in the **area under the graph**. At a steady speed, distance is speed times time, and that product is exactly the area of a rectangle whose height is the speed and whose width is the time. When the speed changes steadily, the same holds, and the region becomes a triangle or a trapezoid, shapes whose areas we already know.
@@ -2902,7 +2895,6 @@ export const graphingStrictLinearInequalities: TopicDef = {
   ),
   prerequisites: ["slope-intercept-form", "inequalities-and-solutions"],
   encompasses: [{ topic: "inequalities-and-solutions", weight: 0.3 }],
-  xp: 12,
   standards: ["CCSS.HSA.REI.D.12"],
   intro: t(
     `An inequality in one variable, such as $x > 3$, has a whole ray of solutions on the number line, and we draw an open circle at $3$ because $3$ itself is left out. An equation in two variables, such as $y = x + 1$, has a whole line of solutions in the plane. An **inequality in two variables** combines the two ideas: its solutions fill a whole region of the plane, bounded by a line.
@@ -3071,7 +3063,6 @@ export const graphingNonStrictLinearInequalities: TopicDef = {
   ),
   prerequisites: ["graphing-strict-linear-inequalities"],
   encompasses: [{ topic: "graphing-strict-linear-inequalities", weight: 0.7 }],
-  xp: 12,
   standards: ["CCSS.HSA.REI.D.12"],
   intro: t(
     `A strict inequality such as $y < -2x + 5$ is graphed as a half-plane with a dashed boundary, because the points on the line make the two sides equal and are left out. With $\\le$ or $\\ge$ equality is allowed, just as $x \\le 3$ on a number line gets a filled circle at $3$. So the points of the line are solutions too, and the boundary is drawn **solid**.
@@ -3243,7 +3234,6 @@ export const furtherGraphingLinearInequalities: TopicDef = {
     { topic: "graphing-non-strict-linear-inequalities", weight: 0.5 },
     { topic: "solving-multi-step-inequalities", weight: 0.3 },
   ],
-  xp: 15,
   standards: ["CCSS.HSA.REI.D.12"],
   intro: t(
     `When an inequality is written as $y > mx + b$, the sign tells at once which side to shade. Inequalities often come in other forms, though, such as $2x - 3y < 6$, and there the sign alone can mislead: here "less than" turns out to mean shading **above**. There are two reliable ways to decide. Solve for $y$, remembering that dividing by a negative number reverses the sign. Or try a **test point** that is not on the boundary.
@@ -3533,7 +3523,6 @@ export const systemsOfLinearInequalities: TopicDef = {
   ),
   prerequisites: ["further-graphing-linear-inequalities", "systems-of-linear-equations"],
   encompasses: [{ topic: "graphing-non-strict-linear-inequalities", weight: 0.5 }],
-  xp: 15,
   standards: ["CCSS.HSA.REI.D.12"],
   intro: t(
     `A system of linear equations asks for the points on **both** lines, and a graph shows them where the lines cross. A **system of linear inequalities** asks for the points that satisfy every inequality at once. Each inequality is a half-plane, so the solutions are the points in all of them: the **overlap** of the half-planes.
@@ -3990,7 +3979,6 @@ export const modelingWithTwoVariableInequalities: TopicDef = {
     { topic: "modeling-totals-with-two-variable-equations", weight: 0.4 },
     { topic: "modeling-with-two-step-inequalities", weight: 0.3 },
   ],
-  xp: 15,
   standards: ["CCSS.HSA.CED.A.3"],
   intro: t(
     `A total made of two kinds of items is written $ax + by$, and when the total is fixed it gives the equation $ax + by = T$. Real limits are seldom that exact: a budget says "at most", a goal says "at least". Then the total is compared with the limit instead of set equal to it, and the model is an **inequality in two variables**.
@@ -4306,7 +4294,6 @@ export const modelingWithSystemsOfInequalities: TopicDef = {
     { topic: "systems-of-linear-inequalities", weight: 0.4 },
     { topic: "modeling-with-two-variable-inequalities", weight: 0.5 },
   ],
-  xp: 18,
   standards: ["CCSS.HSA.CED.A.3", "CCSS.HSA.REI.D.12"],
   intro: t(
     `One limit on a total gives one inequality $ax + by \\le L$, and a system of inequalities is solved by the points in every half-plane at once. Real plans usually face several limits together, such as space and money, or a number of sales and an amount raised, and a plan is possible only if it meets all of them. So the model is a **system of inequalities**, and the possible plans are the overlap of its half-planes.

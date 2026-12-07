@@ -58,7 +58,6 @@ export const introductionToRings: TopicDef = {
   ),
   prerequisites: ["abelian-groups"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -417,7 +416,6 @@ export const commutativeRings: TopicDef = {
   ),
   prerequisites: ["introduction-to-rings"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -676,7 +674,6 @@ export const ringsWithUnity: TopicDef = {
   ),
   prerequisites: ["commutative-rings"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -909,7 +906,6 @@ export const integralDomains: TopicDef = {
   ),
   prerequisites: ["rings-with-unity"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1150,7 +1146,6 @@ export const introductionToFields: TopicDef = {
   ),
   prerequisites: ["integral-domains", "multiplicative-inverses-modulo-n"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1374,7 +1369,6 @@ export const theCharacteristicOfARing: TopicDef = {
   ),
   prerequisites: ["integral-domains"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1552,7 +1546,6 @@ export const theUnitsOfARing: TopicDef = {
   ),
   prerequisites: ["introduction-to-fields"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1725,7 +1718,6 @@ export const findingTheInverseOfAMatrixOverARing: TopicDef = {
   ),
   prerequisites: ["the-units-of-a-ring"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1883,7 +1875,6 @@ export const theFieldOfQuotientsOfAnIntegralDomain: TopicDef = {
   ),
   prerequisites: ["introduction-to-fields"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2148,7 +2139,6 @@ export const subrings: TopicDef = {
   ),
   prerequisites: ["introduction-to-rings"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2426,7 +2416,6 @@ export const ideals: TopicDef = {
   ),
   prerequisites: ["subrings"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2727,7 +2716,6 @@ export const generatingElementsOfPrincipalIdealRings: TopicDef = {
   ),
   prerequisites: ["ideals"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2885,7 +2873,6 @@ export const quotientRings: TopicDef = {
   ),
   prerequisites: ["generating-elements-of-principal-ideal-rings", "quotient-groups"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -3054,7 +3041,6 @@ export const polynomialQuotientRings: TopicDef = {
   ),
   prerequisites: ["quotient-rings", "dividing-polynomials-using-long-division"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -3235,7 +3221,6 @@ export const ringHomomorphisms: TopicDef = {
   ),
   prerequisites: ["ideals", "group-homomorphisms"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -3507,7 +3492,6 @@ export const ringHomomorphismsBetweenResidueRings: TopicDef = {
   ),
   prerequisites: ["ring-homomorphisms"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -3673,7 +3657,6 @@ export const theImageAndKernelOfARingHomomorphism: TopicDef = {
   ),
   prerequisites: ["ring-homomorphisms-between-residue-rings", "the-first-isomorphism-theorem"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -3847,7 +3830,6 @@ export const primeIdealsAndMaximalIdeals: TopicDef = {
   ),
   prerequisites: ["quotient-rings", "introduction-to-fields"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {

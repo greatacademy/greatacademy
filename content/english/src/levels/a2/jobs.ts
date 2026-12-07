@@ -565,7 +565,6 @@ const subjectAndObjectQuestions: TopicDef = {
     { topic: "past-simple-questions-and-negatives", weight: 0.3 },
     { topic: "wh-questions", weight: 0.2 },
   ],
-  xp: 20,
   strand: "grammar",
   knowledgePoints: [
     point(

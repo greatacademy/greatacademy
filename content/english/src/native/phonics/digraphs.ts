@@ -178,7 +178,6 @@ const readingWords = phonicsTopic({
   ),
   prerequisites: ["reading-short-vowel-words"],
   encompasses: [{ topic: "reading-short-vowel-words", weight: 0.3 }],
-  xp: 10,
   knowledgePoints: [
     point(
       "choosing-the-word-with-a-digraph",
@@ -249,7 +248,6 @@ const spellingWords = phonicsTopic({
     { topic: "reading-words-with-digraphs", weight: 0.3 },
     { topic: "spelling-short-vowel-words", weight: 0.3 },
   ],
-  xp: 10,
   knowledgePoints: [
     point(
       "the-missing-digraph",

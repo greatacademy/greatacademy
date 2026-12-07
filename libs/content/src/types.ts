@@ -256,8 +256,11 @@ export interface TopicDef {
   readonly prerequisites: readonly string[];
   /** encompasses are the simpler topics this topic practices implicitly. */
   readonly encompasses: readonly EncompassingDef[];
-  /** xp is the expected minutes of the lesson for a serious learner. */
-  readonly xp: number;
+  /**
+   * xp is the minutes of the lesson for a serious learner at its level, given only for a topic judged by a model, such
+   * as an essay or a talk; the compiler prices every other topic by its standard minutes (pricing.ts).
+   */
+  readonly xp?: number;
   readonly knowledgePoints: readonly KnowledgePointDef[];
   /**
    * intro introduces the topic before its first knowledge point, as a tutorial would: what the idea is for, how it
@@ -353,6 +356,11 @@ export interface CourseDef {
   readonly buildsOn?: readonly string[];
   /** retired marks a course no longer offered to new learners: its learners keep it, and others cannot choose it. */
   readonly retired?: boolean;
+  /**
+   * pace is how many minutes the course's learners take for a standard minute: more than 1 for young children, who
+   * read, think and answer slower. A topic is priced at the pace of the first course of the subject that has it.
+   */
+  readonly pace?: number;
 }
 
 /** PassageQuestionDef is one comprehension question of a passage. */
@@ -575,6 +583,11 @@ export interface SubjectDef {
   readonly hue: number;
   readonly topics: readonly TopicDef[];
   readonly courses: readonly CourseDef[];
+  /**
+   * prices are the standard XP of the topics their authors do not price, by id, written by `pnpm nx run audit:prices`
+   * so that compiling need not sample every topic's problems; a topic missing from them is priced while compiling.
+   */
+  readonly prices?: Readonly<Record<string, number>>;
   readonly checkers: readonly Checker[];
   /** reading are the subject's reading units. */
   readonly reading?: readonly ReadingUnitDef[];

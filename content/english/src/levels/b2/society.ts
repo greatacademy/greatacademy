@@ -1547,7 +1547,6 @@ const thirdConditional: TopicDef = {
     { topic: "second-conditional", weight: 0.3 },
     { topic: "past-perfect", weight: 0.4 },
   ],
-  xp: 30,
   strand: "grammar",
   knowledgePoints: [
     point(

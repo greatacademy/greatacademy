@@ -125,7 +125,6 @@ export const oneToOneTransformationsOfDiscreteRandomVariables: TopicDef = {
   ),
   prerequisites: ["probability-mass-functions-of-discrete-random-variables"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -320,7 +319,6 @@ export const manyToOneTransformationsOfDiscreteRandomVariables: TopicDef = {
   ),
   prerequisites: ["one-to-one-transformations-of-discrete-random-variables"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -493,7 +491,6 @@ export const propertiesOfExpectationForDiscreteRandomVariables: TopicDef = {
   ),
   prerequisites: ["expected-values-of-discrete-random-variables", "one-to-one-transformations-of-discrete-random-variables"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -648,7 +645,6 @@ export const varianceOfDiscreteRandomVariables: TopicDef = {
   ),
   prerequisites: ["properties-of-expectation-for-discrete-random-variables", "variance-and-standard-deviation"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -786,7 +782,6 @@ export const momentsOfDiscreteRandomVariables: TopicDef = {
   ),
   prerequisites: ["variance-of-discrete-random-variables"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -935,7 +930,6 @@ export const propertiesOfVarianceForDiscreteRandomVariables: TopicDef = {
   ),
   prerequisites: ["variance-of-discrete-random-variables"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1082,7 +1076,6 @@ export const theDiscreteUniformDistribution: TopicDef = {
   ),
   prerequisites: ["probability-mass-functions-of-discrete-random-variables"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1233,7 +1226,6 @@ export const meanAndVarianceOfTheDiscreteUniformDistribution: TopicDef = {
   ),
   prerequisites: ["the-discrete-uniform-distribution", "variance-of-discrete-random-variables"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1375,7 +1367,6 @@ export const modelingWithDiscreteUniformDistributions: TopicDef = {
   ),
   prerequisites: ["mean-and-variance-of-the-discrete-uniform-distribution", "properties-of-variance-for-discrete-random-variables"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1560,7 +1551,6 @@ export const theBernoulliDistribution: TopicDef = {
   ),
   prerequisites: ["probability-mass-functions-of-discrete-random-variables"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1697,7 +1687,6 @@ export const meanAndVarianceOfTheBernoulliDistribution: TopicDef = {
   ),
   prerequisites: ["the-bernoulli-distribution", "variance-of-discrete-random-variables"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1834,7 +1823,6 @@ export const meanAndVarianceOfTheBinomialDistribution: TopicDef = {
   ),
   prerequisites: ["the-binomial-distribution", "mean-and-variance-of-the-bernoulli-distribution"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2035,7 +2023,6 @@ export const thePoissonDistribution: TopicDef = {
   ),
   prerequisites: ["probability-mass-functions-of-discrete-random-variables", "exponential-functions", "factorials"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2291,7 +2278,6 @@ export const modelingWithThePoissonDistribution: TopicDef = {
   ),
   prerequisites: ["the-poisson-distribution"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2422,7 +2408,6 @@ export const meanAndVarianceOfThePoissonDistribution: TopicDef = {
   ),
   prerequisites: ["the-poisson-distribution", "variance-of-discrete-random-variables"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2623,7 +2608,6 @@ export const thePoissonApproximationOfTheBinomialDistribution: TopicDef = {
   ),
   prerequisites: ["the-poisson-distribution", "the-binomial-distribution"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2746,7 +2730,6 @@ export const meanAndVarianceOfTheGeometricDistribution: TopicDef = {
   ),
   prerequisites: ["the-geometric-distribution", "variance-of-discrete-random-variables"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2882,7 +2865,6 @@ export const theNegativeBinomialDistribution: TopicDef = {
   ),
   prerequisites: ["mean-and-variance-of-the-geometric-distribution"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -3083,7 +3065,6 @@ export const modelingWithTheNegativeBinomialDistribution: TopicDef = {
   ),
   prerequisites: ["the-negative-binomial-distribution"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -3306,7 +3287,6 @@ export const theHypergeometricDistribution: TopicDef = {
   ),
   prerequisites: ["combinations", "probability-mass-functions-of-discrete-random-variables"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -3450,7 +3430,6 @@ export const thePmfOfTheHypergeometricDistribution: TopicDef = {
   ),
   prerequisites: ["the-hypergeometric-distribution", "variance-of-discrete-random-variables"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {

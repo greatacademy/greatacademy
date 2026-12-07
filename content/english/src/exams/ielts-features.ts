@@ -457,7 +457,6 @@ export const matchingFeaturesAndChoice: TopicDef = examTopic({
     { topic: "supporting-details", weight: 0.2 },
     { topic: "making-inferences", weight: 0.2 },
   ],
-  xp: 12,
   points: [
     point(
       "ielts-matching-features",

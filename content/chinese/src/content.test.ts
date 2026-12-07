@@ -1,4 +1,4 @@
-import { CompileError, createRng, formatIssue, sampleGenerators } from "@ga/content";
+import { CompileError, createRng, formatIssue, handPriced, sampleGenerators, stalePrices } from "@ga/content";
 import { describe, expect, it } from "vitest";
 
 import { isRecorded } from "./audio.ts";
@@ -11,6 +11,12 @@ import { hskShardTopics } from "./shards/hsk.ts";
 import { levelsShardTopics } from "./shards/levels.ts";
 
 describe("chinese content", () => {
+  it("prices by hand only the judged topics, and keeps the prices of the others current", () => {
+    expect(handPriced(chinese)).toEqual([]);
+    // After a change to a topic's texts or problems, `pnpm nx run audit:prices` writes its new price.
+    expect(stalePrices(chinese)).toEqual([]);
+  }, 60_000);
+
   it("compiles without warnings", () => {
     try {
       expect(compileChinese().warnings.map(formatIssue)).toEqual([]);

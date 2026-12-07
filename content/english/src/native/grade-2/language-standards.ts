@@ -30,7 +30,6 @@ const capitals = topic("grammar", {
     "米娅写明信片：*we saw the grand canyon on new year's day.* 老师圈出了四个词。句子开头要大写，**节日**（*New Year's Day*）和**地名**（*Grand Canyon*）的每个词也都要大写。米娅改成了：*We saw the Grand Canyon on New Year's Day.*",
   ],
   after: ["capitals-for-names"],
-  xp: 10,
   points: [
     choose(
       "the-names-that-get-capitals",
@@ -87,7 +86,6 @@ const rearranging = topic("grammar", {
     "本写了 *We went to the park on Saturday.* 为了有些变化，他把时间放到句首：*On Saturday, we went to the park.* 词的位置变了，但仍然说清了**谁**做了**什么**、**什么时候**。这样调换成分，能让文章读起来不那么单调。",
   ],
   after: ["word-order-in-a-sentence", "and-but-and-or"],
-  xp: 10,
   points: [
     choose(
       "same-meaning-new-order",
@@ -143,7 +141,6 @@ const fixing = topic("writing", {
     "利奥给佐伊读他的故事：*Yesterday we goed to the zoo and saw two mouses.* 佐伊说：*慢慢再读一遍。* 利奥听出来了：是 *went*，不是 *goed*；是 *mice*，不是 *mouses*。会写作的人都会把句子再读一遍，**改正**听起来不对的词。",
   ],
   after: ["irregular-past-verbs", "irregular-plurals", "is-are-was-were", "reflexive-pronouns"],
-  xp: 10,
   points: [
     typed(
       "fix-the-word-in-bold",

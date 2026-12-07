@@ -27,7 +27,6 @@ const parts = topic("reading", {
     "想想一个好听的睡前故事：先认识主角，接着出了点麻烦，最后麻烦解决了！每个故事都有**开头**、**中间**和**结尾**。这节课我们来分辨故事的三个部分，并找出问题是怎么解决的。",
   ],
   after: ["what-happens-first-next-and-last"],
-  xp: 10,
   points: [
     label(
       "which-part-is-it",
@@ -158,7 +157,6 @@ const mainTopic = topic("reading", {
     "假如朋友问你：*你这本书讲什么？* 你不会把每一页都背出来，而是用几个词说出大意，比如“鲨鱼”或“雨是怎么下的”。这个大意就是**主题**。",
   ],
   after: ["finding-facts-in-a-text"],
-  xp: 10,
   points: [
     choose(
       "what-is-it-mostly-about",
@@ -270,7 +268,6 @@ const feelings = topic("reading", {
     "朋友咧嘴笑、踮着脚蹦来蹦去，不用开口你也知道他很兴奋！作家也是通过表情、动作和说话来表现人物感受的。这节课我们来读懂这些线索。",
   ],
   after: ["who-and-where-in-a-story"],
-  xp: 10,
   points: [
     choose(
       "feelings-from-actions",
@@ -385,7 +382,6 @@ const prefixes = topic("vocabulary", {
     "在 *pack* 前面扣上一个小词头，意思立刻就变了：**un**pack 是把东西拿出来，**re**pack 是重新打包！这些加在词前面的小部件叫做**前缀**。",
   ],
   after: ["reading-words-with-silent-e"],
-  xp: 10,
   points: [
     choose(
       "what-the-new-word-means",
@@ -519,7 +515,6 @@ const shades = topic("vocabulary", {
     "摸一摸洗澡水，是 *warm*（温热的）；摸一摸炉子上的汤锅，是 *boiling*（滚烫的）！意思相近的词就像梯子，从轻到重一级一级往上爬。这节课我们来选准程度最合适的那一级。",
   ],
   after: ["describing-words"],
-  xp: 10,
   points: [
     choose(
       "the-strongest-word",
@@ -640,7 +635,6 @@ const storyOrder = topic("writing", {
     "想象你给朋友讲周末的事，却先讲晚上睡觉、最后才讲早上起床——朋友肯定听懵了！**One day**、**Then**、**After that**、**In the end** 这些时间词能让故事稳稳往前走。",
   ],
   after: ["writing-steps-with-first-and-next", "past-tense-with-ed"],
-  xp: 10,
   points: [
     choose(
       "the-time-word",
@@ -769,7 +763,6 @@ const belong = topic("writing", {
     "假如你在写一篇关于企鹅的小报告，却突然加了一句：*My bike is blue!* 就算你的自行车真的是蓝色的，它也不属于企鹅报告。这节课我们来筛掉跑题的句子，并选出好的结尾句。",
   ],
   after: ["the-main-topic-of-a-text", "a-sentence-tells-a-whole-idea"],
-  xp: 10,
   points: [
     choose(
       "the-fact-that-does-not-belong",
@@ -890,7 +883,6 @@ const thanks = topic("writing", {
     "阿姨冬天寄给你一条暖和的围巾。写一张**感谢便条**，能让她知道你很喜欢也很感激！一张好的感谢便条有三个部分：称呼、说明原因的正文，以及带署名的结束语。",
   ],
   after: ["commas-in-letters"],
-  xp: 10,
   points: [
     label(
       "parts-of-a-note",

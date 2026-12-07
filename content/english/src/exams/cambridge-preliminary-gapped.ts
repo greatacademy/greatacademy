@@ -295,7 +295,6 @@ export const petGappedText: TopicDef = examTopic({
     { topic: "ordering-sentences-in-a-paragraph", weight: 0.3 },
     { topic: "choosing-transitions", weight: 0.2 },
   ],
-  xp: 10,
   points: [
     point(
       "pet-filling-one-gap",

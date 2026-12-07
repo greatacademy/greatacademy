@@ -91,7 +91,6 @@ export const equivalentExpressionsWithFractions: TopicDef = {
     { topic: "adding-and-subtracting-fractions", weight: 0.3 },
     { topic: "distributive-law-for-polynomials", weight: 0.2 },
   ],
-  xp: 14,
   standards: ["CCSS.HSA.SSE.A.2"],
   intro: t(
     `We know how to compute with fractions of numbers and how the distributive law multiplies out a sum. Algebra mixes the two: an expression such as $\\frac{x + 1}{2}$ is a fraction whose numerator contains a variable. Equations and formulas are full of them, and they become easier to work with once we can rewrite them in other, equivalent forms.
@@ -422,7 +421,6 @@ export const simplifyingRationalExpressions: TopicDef = {
   ),
   prerequisites: ["equivalent-expressions-with-fractions", "greatest-common-factor-of-monomials", "zero-product-rule"],
   encompasses: [{ topic: "equivalent-fractions", weight: 0.3 }],
-  xp: 16,
   standards: ["CCSS.HSA.APR.D.6"],
   intro: t(
     `A fraction of numbers is simplified by cancelling a factor that its numerator and denominator share: $\\frac{6}{8} = \\frac{2 \\cdot 3}{2 \\cdot 4} = \\frac{3}{4}$. Dividing top and bottom by the same nonzero number does not change the value. A **rational expression** is a fraction whose numerator and denominator are polynomials, and it is simplified the same way, with the greatest common factor of monomials playing the part of the common factor:
@@ -842,7 +840,6 @@ export const simplifyingRationalExpressionsByFactoring: TopicDef = {
     { topic: "factoring-trinomials", weight: 0.3 },
     { topic: "factoring-polynomials-using-gcfs", weight: 0.3 },
   ],
-  xp: 18,
   standards: ["CCSS.HSA.APR.D.6", "CCSS.HSA.SSE.A.2"],
   intro: t(
     `We can simplify a rational expression by cancelling a factor that its numerator and denominator share, such as a monomial or a binomial written as a factor. But often the shared factor is hidden inside a sum. In
@@ -1343,7 +1340,6 @@ export const rationalEquationsWithOneFractionalTerm: TopicDef = {
     { topic: "equations-with-parentheses", weight: 0.4 },
     { topic: "two-step-equations", weight: 0.3 },
   ],
-  xp: 15,
   standards: ["CCSS.HSA.REI.A.2"],
   intro: t(
     `We can solve linear equations, parentheses included, and we know that a rational expression is not defined where its denominator is zero. A **rational equation** has the variable in a denominator, as in
@@ -1590,7 +1586,6 @@ export const rationalEquationsUsingCrossMultiplication: TopicDef = {
   ),
   prerequisites: ["rational-equations-with-one-fractional-term", "proportions"],
   encompasses: [{ topic: "proportions", weight: 0.5 }],
-  xp: 15,
   standards: ["CCSS.HSA.REI.A.2"],
   intro: t(
     `We can solve an equation with one fraction by multiplying both sides by its denominator, and we know from proportions that $\\frac{a}{b} = \\frac{c}{d}$ exactly when $ad = bc$. Now both sides of the equation are fractions, and the variable is in a denominator:
@@ -1833,7 +1828,6 @@ export const rationalEquationsContainingBinomials: TopicDef = {
     { topic: "equations-with-variables-on-both-sides", weight: 0.3 },
     { topic: "solving-equations-with-square-roots", weight: 0.2 },
   ],
-  xp: 18,
   standards: ["CCSS.HSA.REI.A.2"],
   intro: t(
     `Cross-multiplying turns $\\frac{a}{b} = \\frac{c}{d}$ into $ad = bc$, and we can multiply two binomials. When the numerators are binomials too, cross-multiplying gives a product of binomials on each side:
@@ -2098,7 +2092,6 @@ export const rationalEquationsUsingTheFlipMethod: TopicDef = {
   ),
   prerequisites: ["rational-equations-using-cross-multiplication"],
   encompasses: [{ topic: "rational-equations-with-one-fractional-term", weight: 0.4 }],
-  xp: 14,
   standards: ["CCSS.HSA.REI.A.2"],
   intro: t(
     `We can solve $\\frac{a}{b} = \\frac{c}{d}$ by cross-multiplying. When the variable is only in a denominator, there is a quicker way. If two numbers are equal and not zero, their reciprocals are equal too: from $u = v$ we get $\\frac{1}{u} = \\frac{1}{v}$. The reciprocal of a fraction is the fraction turned upside down, so **flipping** both sides of the equation is allowed, and it brings the variable up into a numerator:

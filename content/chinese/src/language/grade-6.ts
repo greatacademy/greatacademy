@@ -161,7 +161,6 @@ export const gradeSixLanguage: readonly GradeTopic[] = [
       ),
       prerequisites: ["language-5-character-formation"],
       encompasses: [],
-      xp: 12,
       strand: "words",
       knowledgePoints: [
         point(

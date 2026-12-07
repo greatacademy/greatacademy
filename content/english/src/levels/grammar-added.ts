@@ -65,7 +65,6 @@ const compared = topic("grammar", {
     "说汉语的人写道：*Yesterday I go to the park and see three bird.* 每个词都是英语，语法却是汉语的：汉语用“昨天”表示过去，动词不变，说“三只鸟”也不加复数词尾。英语则要改变词本身：*Yesterday I **went** to the park and **saw** three **birds**.* 知道两种语言在哪里不同，就知道该在哪里检查自己的句子。",
   ],
   after: ["past-simple-irregular", "plural-nouns-with-s", "subordinating-conjunctions"],
-  xp: 20,
   points: [
     label(
       "where-chinese-shows-through",
@@ -152,7 +151,6 @@ const futureInThePast = topic("grammar", {
     "2010 年，李娜还是一名年轻选手。没人知道她第二年**会**赢得法网冠军。从现在看，2011 年已是过去；从 2010 年看，它还是将来。英语从过去某一时刻向前看，用 **would**、**was going to**、**was about to** 和 **was to**：*She said she **would** call.*（她说她会打电话。）*We **were going to** leave, but it rained.*（我们本打算走，可是下雨了。）",
   ],
   after: ["reported-speech", "be-going-to"],
-  xp: 20,
   points: [
     choose(
       "looking-forward-from-the-past",
@@ -223,7 +221,6 @@ const longSentences = topic("grammar", {
     "*Built in 1889 for a world's fair, the Eiffel Tower, which many Parisians at first called ugly, became the best-known symbol of France.*（埃菲尔铁塔建于 1889 年，原为世界博览会而建，许多巴黎人起初说它丑，后来却成了法国最著名的象征。）这样的长句在文章和考试中很常见。去掉附加成分，核心很短：*the Eiffel Tower became the best-known symbol of France.* 其余部分都挂在它上面：一个**分词短语**（*Built in 1889 …*），一个**定语从句**（*which many Parisians …*）。先找核心，再找各个部分。",
   ],
   after: ["appositives", "participial-phrases"],
-  xp: 20,
   points: [
     choose(
       "finding-the-core",

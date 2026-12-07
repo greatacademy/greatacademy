@@ -1569,7 +1569,6 @@ const passiveForms: TopicDef = {
     { topic: "active-and-passive-voice", weight: 0.4 },
     { topic: "present-perfect-or-past-simple", weight: 0.2 },
   ],
-  xp: 30,
   strand: "grammar",
   knowledgePoints: [
     point(
@@ -1764,7 +1763,6 @@ const causative: TopicDef = {
   ),
   prerequisites: ["active-and-passive-voice"],
   encompasses: [{ topic: "active-and-passive-voice", weight: 0.2 }],
-  xp: 25,
   strand: "grammar",
   knowledgePoints: [
     point(

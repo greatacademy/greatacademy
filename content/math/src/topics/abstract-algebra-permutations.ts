@@ -149,7 +149,6 @@ export const cycles: TopicDef = {
   ),
   prerequisites: ["permutations", "function-groups"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -326,7 +325,6 @@ export const convertingBetweenPermutationsAndCycles: TopicDef = {
   ),
   prerequisites: ["cycles"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -475,7 +473,6 @@ export const theInverseOfACycle: TopicDef = {
   ),
   prerequisites: ["cycles"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -612,7 +609,6 @@ export const theInverseOfAPermutation: TopicDef = {
   ),
   prerequisites: ["converting-between-permutations-and-cycles", "the-inverse-of-a-cycle"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -762,7 +758,6 @@ export const theOrderOfACycle: TopicDef = {
   ),
   prerequisites: ["cycles", "orders-of-group-elements"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -958,7 +953,6 @@ export const theOrderOfAPermutation: TopicDef = {
   ),
   prerequisites: ["the-order-of-a-cycle", "converting-between-permutations-and-cycles"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1077,7 +1071,6 @@ export const transpositions: TopicDef = {
   ),
   prerequisites: ["converting-between-permutations-and-cycles"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1215,7 +1208,6 @@ export const theSymmetricGroupOnNSymbols: TopicDef = {
   ),
   prerequisites: ["transpositions", "the-inverse-of-a-permutation", "the-order-of-a-permutation"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1386,7 +1378,6 @@ export const theAlternatingGroupOnNSymbols: TopicDef = {
   ),
   prerequisites: ["the-symmetric-group-on-n-symbols", "properties-of-subgroups"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1614,7 +1605,6 @@ export const theSymmetryGroupOfAFigure: TopicDef = {
   ),
   prerequisites: ["the-symmetric-group-on-n-symbols"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1873,7 +1863,6 @@ export const dihedralGroup: TopicDef = {
   ),
   prerequisites: ["the-symmetry-group-of-a-figure", "presentations-of-groups"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2122,7 +2111,6 @@ export const theSymmetryGroupOfATetrahedron: TopicDef = {
   ),
   prerequisites: ["dihedral-group", "the-alternating-group-on-n-symbols"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2351,7 +2339,6 @@ export const theSymmetryGroupOfACubeRotationsAndReflections: TopicDef = {
   ),
   prerequisites: ["the-symmetry-group-of-a-tetrahedron"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2427,7 +2414,6 @@ export const theSymmetryGroupOfACubeCombiningRotationsAndReflections: TopicDef =
   ),
   prerequisites: ["the-symmetry-group-of-a-cube-rotations-and-reflections"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {

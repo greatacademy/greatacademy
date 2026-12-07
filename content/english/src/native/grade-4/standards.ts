@@ -23,7 +23,6 @@ const relatives = topic("grammar", {
     "两个短句 *I met a girl. She can juggle.*（我遇见一个女孩。她会抛球杂耍。）可以合成一句：*I met a girl **who** can juggle.* *who* 指回 *girl*，把两个意思连在一起。*who*、*whose*、*whom*、*which*、*that* 这样的词是**关系代词**；*where*、*when*、*why* 是**关系副词**，它们指回一个地点、一个时间或一个原因：*the town **where** I was born*（我出生的小镇）。",
   ],
   after: ["subordinating-conjunctions", "pronoun-antecedent-agreement"],
-  xp: 14,
   points: [
     choose(
       "choosing-the-relative-pronoun",

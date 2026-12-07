@@ -233,7 +233,6 @@ export const pinyinHearing: TopicDef = {
   ),
   prerequisites: ["pinyin-spelling"],
   encompasses: [],
-  xp: 8,
   strand: "pinyin",
   knowledgePoints: [
     point(

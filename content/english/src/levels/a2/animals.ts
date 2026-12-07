@@ -625,7 +625,6 @@ const pastContinuous: TopicDef = {
     { topic: "present-continuous", weight: 0.3 },
     { topic: "past-simple-irregular", weight: 0.2 },
   ],
-  xp: 20,
   strand: "grammar",
   knowledgePoints: [
     point(

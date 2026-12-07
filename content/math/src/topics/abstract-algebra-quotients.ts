@@ -83,7 +83,6 @@ export const externalDirectProducts: TopicDef = {
   ),
   prerequisites: ["general-groups", "cyclic-subgroups"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -242,7 +241,6 @@ export const cyclicDirectProductGroups: TopicDef = {
   ),
   prerequisites: ["external-direct-products", "properties-of-cyclic-groups"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -393,7 +391,6 @@ export const torsionGroups: TopicDef = {
   ),
   prerequisites: ["external-direct-products", "cyclic-subgroups-in-the-complex-plane"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -696,7 +693,6 @@ export const finitelyGeneratedAbelianGroups: TopicDef = {
   ),
   prerequisites: ["cyclic-direct-product-groups", "torsion-groups", "abelian-groups", "partitions-of-natural-numbers"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -845,7 +841,6 @@ export const freeAbelianGroups: TopicDef = {
   ),
   prerequisites: ["finitely-generated-abelian-groups"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -987,7 +982,6 @@ export const internalDirectProducts: TopicDef = {
   ),
   prerequisites: ["cyclic-direct-product-groups", "generating-sets"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1154,7 +1148,6 @@ export const cosetsOfTheAdditiveGroupsOfIntegersModuloN: TopicDef = {
   ),
   prerequisites: ["cyclic-subgroups"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1309,7 +1302,6 @@ export const cosetsOfTheMultiplicativeGroupsOfIntegersModuloN: TopicDef = {
   ),
   prerequisites: ["cosets-of-the-additive-groups-of-integers-modulo-n"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1461,7 +1453,6 @@ export const cosetsOfInfiniteScalarGroups: TopicDef = {
   ),
   prerequisites: ["cosets-of-the-additive-groups-of-integers-modulo-n"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1704,7 +1695,6 @@ export const leftAndRightCosetsInMatrixGroups: TopicDef = {
   ),
   prerequisites: ["cosets-of-infinite-scalar-groups", "subgroups-of-matrix-groups"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1857,7 +1847,6 @@ export const leftAndRightCosetsInPermutationGroups: TopicDef = {
   ),
   prerequisites: ["cosets-of-the-additive-groups-of-integers-modulo-n", "the-symmetric-group-on-n-symbols"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -1993,7 +1982,6 @@ export const normalSubgroups: TopicDef = {
   ),
   prerequisites: ["left-and-right-cosets-in-permutation-groups", "left-and-right-cosets-in-matrix-groups", "dihedral-group"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2314,7 +2302,6 @@ export const maximalNormalSubgroups: TopicDef = {
   ),
   prerequisites: ["normal-subgroups"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2468,7 +2455,6 @@ export const theNormalizerOfASubgroup: TopicDef = {
   ),
   prerequisites: ["normal-subgroups"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2644,7 +2630,6 @@ export const theCenterOfAGroup: TopicDef = {
   ),
   prerequisites: ["normal-subgroups"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -2899,7 +2884,6 @@ export const theCentralizerOfASubgroup: TopicDef = {
   ),
   prerequisites: ["the-center-of-a-group", "the-normalizer-of-a-subgroup"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -3118,7 +3102,6 @@ export const quotientGroups: TopicDef = {
   ),
   prerequisites: ["normal-subgroups", "cyclic-direct-product-groups"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -3272,7 +3255,6 @@ export const lagrangesTheorem: TopicDef = {
   ),
   prerequisites: ["left-and-right-cosets-in-permutation-groups", "cosets-of-the-multiplicative-groups-of-integers-modulo-n"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {
@@ -3439,7 +3421,6 @@ export const simpleGroups: TopicDef = {
   ),
   prerequisites: ["maximal-normal-subgroups", "lagranges-theorem", "the-alternating-group-on-n-symbols"],
   encompasses: [],
-  xp: 10,
   standards: [],
   knowledgePoints: [
     {

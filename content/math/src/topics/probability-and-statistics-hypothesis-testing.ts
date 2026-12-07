@@ -53,7 +53,6 @@ export const probabilityAndStatisticsHypothesisTestingTopics: TopicDef[] = [
     ),
     prerequisites: ["the-central-limit-theorem"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "formulating-null-and-alternative-hypotheses",
@@ -272,7 +271,6 @@ export const probabilityAndStatisticsHypothesisTestingTopics: TopicDef[] = [
     ),
     prerequisites: ["introduction-to-hypothesis-testing", "the-poisson-distribution"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "poisson-normal-test-statistic",
@@ -430,7 +428,6 @@ export const probabilityAndStatisticsHypothesisTestingTopics: TopicDef[] = [
     ),
     prerequisites: ["introduction-to-hypothesis-testing", "percentage-points-of-the-standard-normal-distribution"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "evaluating-left-tailed-critical-region",
@@ -604,7 +601,6 @@ export const probabilityAndStatisticsHypothesisTestingTopics: TopicDef[] = [
     ),
     prerequisites: ["critical-regions-for-left-tailed-hypothesis-tests"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "evaluating-right-tailed-critical-region",
@@ -789,7 +785,6 @@ export const probabilityAndStatisticsHypothesisTestingTopics: TopicDef[] = [
     ),
     prerequisites: ["critical-regions-for-right-tailed-hypothesis-tests"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "evaluating-two-tailed-critical-region",
@@ -982,7 +977,6 @@ export const probabilityAndStatisticsHypothesisTestingTopics: TopicDef[] = [
     ),
     prerequisites: ["introduction-to-hypothesis-testing"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "defining-type-i-and-ii-errors",
@@ -1160,7 +1154,6 @@ export const probabilityAndStatisticsHypothesisTestingTopics: TopicDef[] = [
     ),
     prerequisites: ["two-tailed-hypothesis-tests", "confidence-intervals-for-one-mean-known-population-variance"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "one-mean-known-variance-z-statistic",
@@ -1324,7 +1317,6 @@ export const probabilityAndStatisticsHypothesisTestingTopics: TopicDef[] = [
       "confidence-intervals-for-one-mean-unknown-population-variance",
     ],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "one-mean-unknown-variance-t-statistic",
@@ -1480,7 +1472,6 @@ export const probabilityAndStatisticsHypothesisTestingTopics: TopicDef[] = [
     ),
     prerequisites: ["confidence-intervals-for-one-variance"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "one-variance-chi-square-statistic",
@@ -1642,7 +1633,6 @@ export const probabilityAndStatisticsHypothesisTestingTopics: TopicDef[] = [
       "confidence-intervals-for-differences-between-two-means-known-population-variances",
     ],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "two-mean-known-variance-z-statistic",
@@ -1816,7 +1806,6 @@ export const probabilityAndStatisticsHypothesisTestingTopics: TopicDef[] = [
       "confidence-intervals-for-differences-between-two-means-unknown-equal-population-variances",
     ],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "pooled-variance-calculation",
@@ -1973,7 +1962,6 @@ export const probabilityAndStatisticsHypothesisTestingTopics: TopicDef[] = [
     ),
     prerequisites: ["confidence-intervals-for-differences-between-two-means-unknown-unequal-population-variances"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "welch-test-standard-error",
@@ -2122,7 +2110,6 @@ export const probabilityAndStatisticsHypothesisTestingTopics: TopicDef[] = [
     ),
     prerequisites: ["confidence-intervals-for-differences-between-two-proportions"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "pooled-sample-proportion-calculation",
@@ -2284,7 +2271,6 @@ export const probabilityAndStatisticsHypothesisTestingTopics: TopicDef[] = [
     ),
     prerequisites: ["confidence-intervals-for-paired-samples-known-variances", "hypothesis-tests-for-one-mean-known-population-variance"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "paired-z-test-statistic-calculation",
@@ -2419,7 +2405,6 @@ export const probabilityAndStatisticsHypothesisTestingTopics: TopicDef[] = [
     ),
     prerequisites: ["hypothesis-tests-for-two-means-paired-sample-z-test", "hypothesis-tests-for-one-mean-unknown-population-variance"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "paired-t-test-statistic-calculation",
@@ -2574,7 +2559,6 @@ export const probabilityAndStatisticsHypothesisTestingTopics: TopicDef[] = [
     ),
     prerequisites: ["the-f-distribution", "hypothesis-tests-for-one-variance"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "f-test-statistic-calculation",
@@ -2737,7 +2721,6 @@ export const probabilityAndStatisticsHypothesisTestingTopics: TopicDef[] = [
     ),
     prerequisites: ["hypothesis-tests-for-two-means-equal-but-unknown-population-variances"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "concept-of-ssb-and-ssw",
@@ -2930,7 +2913,6 @@ export const probabilityAndStatisticsHypothesisTestingTopics: TopicDef[] = [
     ),
     prerequisites: ["one-factor-within-groups-and-between-groups-variation"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "anova-sum-of-squares-identity-calc",
@@ -3101,7 +3083,6 @@ export const probabilityAndStatisticsHypothesisTestingTopics: TopicDef[] = [
     ),
     prerequisites: ["the-relationship-between-ssw-ssb-sst", "the-f-distribution"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       {
         id: "one-way-anova-f-statistic-calc",

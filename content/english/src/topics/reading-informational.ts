@@ -774,7 +774,6 @@ export const informationalReadingTopics: readonly TopicDef[] = [
     ),
     prerequisites: [],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       point(
         "main-idea-of-a-paragraph",
@@ -825,7 +824,6 @@ export const informationalReadingTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["main-idea"],
     encompasses: [{ topic: "main-idea", weight: 0.3 }],
-    xp: 12,
     knowledgePoints: [
       point(
         "finding-support",
@@ -875,7 +873,6 @@ export const informationalReadingTopics: readonly TopicDef[] = [
     ),
     prerequisites: [],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       point(
         "where-to-look",
@@ -922,7 +919,6 @@ export const informationalReadingTopics: readonly TopicDef[] = [
     ),
     prerequisites: [],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       point(
         "time-order-words",
@@ -969,7 +965,6 @@ export const informationalReadingTopics: readonly TopicDef[] = [
     ),
     prerequisites: [],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       point(
         "finding-the-cause",
@@ -1020,7 +1015,6 @@ export const informationalReadingTopics: readonly TopicDef[] = [
     ),
     prerequisites: [],
     encompasses: [],
-    xp: 10,
     knowledgePoints: [
       point(
         "alike-and-different-words",
@@ -1079,7 +1073,6 @@ export const informationalReadingTopics: readonly TopicDef[] = [
       { topic: "cause-and-effect-in-texts", weight: 0.2 },
       { topic: "compare-and-contrast-in-texts", weight: 0.2 },
     ],
-    xp: 12,
     knowledgePoints: [
       point(
         "naming-the-structure",

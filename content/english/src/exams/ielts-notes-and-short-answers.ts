@@ -425,7 +425,6 @@ export const notesAndShortAnswers: TopicDef = examTopic({
   strand: "reading",
   prerequisites: ["ielts-sentence-and-summary-completion"],
   encompasses: [{ topic: "ielts-sentence-and-summary-completion", weight: 0.3 }],
-  xp: 12,
   points: [
     point(
       "ielts-note-completion",

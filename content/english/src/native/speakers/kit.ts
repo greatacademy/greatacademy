@@ -109,7 +109,6 @@ export function speakerTopic(spec: SpeakerSpec): TopicDef {
     intro: t(...spec.intro),
     prerequisites: [...spec.prerequisites],
     encompasses: [{ topic: spec.prerequisites[0], weight: 0.2 }],
-    xp: 15,
     strand: "listening",
     knowledgePoints: steps,
   };

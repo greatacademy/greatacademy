@@ -384,7 +384,6 @@ export const findingEquationsOfParallelLines: TopicDef = {
     { topic: "parallel-lines-in-the-coordinate-plane", weight: 0.5 },
     { topic: "point-slope-form", weight: 0.3 },
   ],
-  xp: 14,
   standards: ["CCSS.HSG.GPE.B.5"],
   intro: t(
     `Two lines in the plane are **parallel** when they never meet. The direction of a slanted line is its slope, the rise for each step of run, so two lines that never meet must climb at the same rate: if one were steeper, it would sooner or later catch up with the other and cross it. Parallel lines have **equal slopes**, and lines with equal slopes are parallel (or the same line).
@@ -793,7 +792,6 @@ export const findingEquationsOfPerpendicularLines: TopicDef = {
     { topic: "perpendicular-lines-in-the-coordinate-plane", weight: 0.5 },
     { topic: "point-slope-form", weight: 0.3 },
   ],
-  xp: 14,
   standards: ["CCSS.HSG.GPE.B.5"],
   intro: t(
     `A parallel line keeps the slope of the given line. A **perpendicular** line, one that meets it at a right angle, needs a different slope, and a quarter turn shows which. The line $y = \\frac{2}{3}x$ climbs with a run of $3$ and a rise of $2$. Turn the line a quarter turn counterclockwise about the origin: the run of $3$ to the right becomes a climb of $3$, and the rise of $2$ becomes a move of $2$ to the left.
@@ -1240,7 +1238,6 @@ export const midpointsInTheCoordinatePlane: TopicDef = {
   ),
   prerequisites: ["the-coordinate-plane", "operations-with-rational-numbers"],
   encompasses: [],
-  xp: 10,
   standards: ["CCSS.HSG.GPE.B.6"],
   intro: t(
     `On a number line, the point halfway between $2$ and $8$ is their average, $\\frac{2 + 8}{2} = 5$: it is $3$ from each of them. A segment in the plane can be split in half the same way, one coordinate at a time.
@@ -1529,7 +1526,6 @@ export const partitioningLineSegments: TopicDef = {
   ),
   prerequisites: ["midpoints-in-the-coordinate-plane", "ratios"],
   encompasses: [{ topic: "ratios", weight: 0.2 }],
-  xp: 14,
   standards: ["CCSS.HSG.GPE.B.6"],
   intro: t(
     `The midpoint is the point halfway along a segment: from $A$ we make half of the move to $B$. Any other fraction works the same way.
@@ -1795,7 +1791,6 @@ export const theDistanceFormula: TopicDef = {
     { topic: "the-pythagorean-theorem", weight: 0.5 },
     { topic: "solving-equations-with-square-roots", weight: 0.2 },
   ],
-  xp: 14,
   standards: ["CCSS.8.G.B.8", "CCSS.HSG.GPE.B.7"],
   intro: t(
     `Along a grid line, a distance is a difference of coordinates: from $(1, 2)$ to $(6, 2)$ is $6 - 1 = 5$ units. A slanted segment does not follow the grid, but it is the hypotenuse of a right triangle whose legs do.
@@ -2193,7 +2188,6 @@ export const theShortestDistanceBetweenAPointAndALine: TopicDef = {
     { topic: "finding-equations-of-perpendicular-lines", weight: 0.4 },
     { topic: "intersection-of-two-lines", weight: 0.4 },
   ],
-  xp: 18,
   standards: ["CCSS.HSG.GPE.B.5"],
   intro: t(
     `A point and a line are joined by many segments, one to each point of the line. The **distance from the point to the line** is the length of the shortest of them, and the shortest is the one that meets the line at a right angle.
@@ -2568,7 +2562,6 @@ export const calculatingPerimetersInThePlane: TopicDef = {
     { topic: "the-distance-formula", weight: 0.6 },
     { topic: "perimeter", weight: 0.3 },
   ],
-  xp: 14,
   standards: ["CCSS.HSG.GPE.B.7"],
   intro: t(
     `The perimeter of a polygon is the distance around it: the sum of the lengths of its sides. When the vertices are given by coordinates, each side is a segment between two known points, so its length comes from the distance formula.
@@ -2835,7 +2828,6 @@ export const calculatingAreasOfRectanglesInThePlane: TopicDef = {
     { topic: "the-distance-formula", weight: 0.4 },
     { topic: "area-of-rectangles-and-squares", weight: 0.5 },
   ],
-  xp: 12,
   standards: ["CCSS.HSG.GPE.B.7"],
   intro: t(
     `The area of a rectangle is its length times its width: that many unit squares fit inside it. In the coordinate plane the length and width come from the coordinates of the vertices.
@@ -3190,7 +3182,6 @@ export const calculatingAreasOfTrianglesAndQuadrilateralsInThePlane: TopicDef = 
   ),
   prerequisites: ["calculating-areas-of-rectangles-in-the-plane", "area-of-triangles"],
   encompasses: [{ topic: "area-of-triangles", weight: 0.6 }],
-  xp: 16,
   standards: ["CCSS.HSG.GPE.B.7"],
   intro: t(
     `The area of a triangle is half its base times its height, $A = \\frac{1}{2}bh$, where the height is measured at a right angle to the base. On the grid that is easy when the base is horizontal: its length is a difference of $x$-coordinates, and the height is a difference of $y$-coordinates.

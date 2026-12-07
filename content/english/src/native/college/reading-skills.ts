@@ -64,7 +64,6 @@ const labelTopic = (spec: {
   ...(spec.intro ? { intro: spec.intro } : {}),
   prerequisites: spec.prerequisites,
   encompasses: spec.encompasses,
-  xp: 16,
   strand: "reading",
   knowledgePoints: [
     point(

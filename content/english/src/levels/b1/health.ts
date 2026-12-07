@@ -1158,7 +1158,6 @@ const firstConditional: TopicDef = {
     { topic: "will-for-the-future", weight: 0.3 },
     { topic: "subordinating-conjunctions", weight: 0.1 },
   ],
-  xp: 25,
   strand: "grammar",
   knowledgePoints: [
     point(

@@ -196,7 +196,6 @@ export const introductionToRadians: TopicDef = {
   ),
   prerequisites: ["calculating-arc-lengths-of-circular-sectors"],
   encompasses: [],
-  xp: 14,
   standards: ["CCSS.HSG.C.B.5", "CCSS.HSF.TF.A.1"],
   intro: t(
     `An arc with central angle $d^\\circ$ is the fraction $\\frac{d}{360}$ of the circumference $2\\pi r$. Degrees split a full turn into $360$ parts, a number chosen long ago for convenience. There is a measure of angle that comes from the circle itself, and it makes the formulas for arcs and sectors, and later all of trigonometry and calculus, simpler.
@@ -365,7 +364,6 @@ export const calculatingArcLengthUsingRadians: TopicDef = {
   ),
   prerequisites: ["introduction-to-radians"],
   encompasses: [{ topic: "introduction-to-radians", weight: 0.6 }],
-  xp: 14,
   standards: ["CCSS.HSG.C.B.5"],
   intro: t(
     `An angle in radians is the arc length divided by the radius, $\\theta = \\frac{s}{r}$: it says how many radii long the arc is. Turned around, that gives the arc length directly, with no fraction of $360^\\circ$ to work out, which is the main reason radians are used.
@@ -564,7 +562,6 @@ export const calculatingAreasOfSectorsUsingRadians: TopicDef = {
   ),
   prerequisites: ["calculating-arc-length-using-radians", "calculating-areas-of-circular-sectors"],
   encompasses: [{ topic: "calculating-areas-of-circular-sectors", weight: 0.5 }],
-  xp: 14,
   standards: ["CCSS.HSG.C.B.5"],
   intro: t(
     `A sector with central angle $d^\\circ$ is the fraction $\\frac{d}{360}$ of the disk, so its area is $\\frac{d}{360} \\cdot \\pi r^2$. With the angle in radians, the full turn is $2\\pi$ instead of $360^\\circ$, and the formula becomes simpler.
@@ -969,7 +966,6 @@ export const trigonometricRatiosWithRadians: TopicDef = {
     { topic: "introduction-to-radians", weight: 0.3 },
     { topic: "calculating-side-lengths-of-right-triangles-using-trigonometry", weight: 0.1 },
   ],
-  xp: 15,
   standards: ["CCSS.HSF.TF.A.3"],
   intro: t(
     `The sine, cosine and tangent of an acute angle are ratios of sides in a right triangle with that angle, and the special angles $30^\\circ$, $45^\\circ$ and $60^\\circ$ have exact ratios. In later mathematics angles are almost always given in radians, so the same facts are needed with $\\frac{\\pi}{6}$, $\\frac{\\pi}{4}$ and $\\frac{\\pi}{3}$.

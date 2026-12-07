@@ -66,7 +66,6 @@ export const anglesAndAngleMeasures: TopicDef = {
   summary: t("Classify angles by their measures, and add and subtract adjacent angles.", "按度数给角分类，并对相邻的角做加减。"),
   prerequisites: [],
   encompasses: [],
-  xp: 8,
   standards: ["CCSS.4.MD.C.5", "CCSS.4.MD.C.7"],
   intro: t(
     "The hands of a clock, the blades of a pair of scissors and the covers of a book all make angles. The wider they open, the bigger the angle.\n\nCheck: a book opened flat on the table makes a straight angle, $180^\\circ$.\n\nIn this lesson we name angles by their size and add and subtract angles that sit side by side.",
@@ -365,7 +364,6 @@ export const complementaryAndSupplementaryAngles: TopicDef = withIntro(
     summary: t("Find the complement and the supplement of an angle.", "求一个角的余角和补角。"),
     prerequisites: ["angles-and-angle-measures"],
     encompasses: [],
-    xp: 8,
     standards: ["CCSS.7.G.B.5"],
     knowledgePoints: [
       lesson(
@@ -485,7 +483,6 @@ export const verticalAngles: TopicDef = withIntro(
     ),
     prerequisites: ["complementary-and-supplementary-angles", "equations-with-variables-on-both-sides"],
     encompasses: [],
-    xp: 10,
     standards: ["CCSS.7.G.B.5"],
     knowledgePoints: [
       lesson(
@@ -918,7 +915,6 @@ export const parallelLinesAndTransversals: TopicDef = withIntro(
     ),
     prerequisites: ["vertical-angles"],
     encompasses: [],
-    xp: 12,
     standards: ["CCSS.8.G.A.5"],
     knowledgePoints: [
       lesson(
@@ -1245,7 +1241,6 @@ export const anglesOfATriangle: TopicDef = withIntro(
     summary: t("Use the fact that the angles of a triangle add up to 180° to find unknown angles.", "利用三角形内角和为 180° 求未知角。"),
     prerequisites: ["parallel-lines-and-transversals"],
     encompasses: [],
-    xp: 10,
     standards: ["CCSS.8.G.A.5"],
     knowledgePoints: [
       lesson(
@@ -1537,7 +1532,6 @@ export const exteriorAnglesOfTriangles: TopicDef = withIntro(
     summary: t("Find exterior angles of a triangle from the two remote interior angles.", "由两个不相邻的内角求三角形的外角。"),
     prerequisites: ["angles-of-a-triangle"],
     encompasses: [{ topic: "angles-of-a-triangle", weight: 0.5 }],
-    xp: 8,
     standards: ["CCSS.8.G.A.5"],
     knowledgePoints: [
       lesson(
@@ -1804,7 +1798,6 @@ export const classifyingTriangles: TopicDef = withIntro(
     summary: t("Classify triangles by their sides and by their angles.", "按边和按角给三角形分类。"),
     prerequisites: ["angles-and-angle-measures"],
     encompasses: [],
-    xp: 6,
     standards: ["CCSS.4.G.A.2"],
     knowledgePoints: [
       lesson(
@@ -2162,7 +2155,6 @@ export const isoscelesTriangles: TopicDef = withIntro(
     ),
     prerequisites: ["classifying-triangles", "angles-of-a-triangle"],
     encompasses: [{ topic: "angles-of-a-triangle", weight: 0.6 }],
-    xp: 10,
     standards: ["CCSS.8.G.A.5"],
     knowledgePoints: [
       lesson(
@@ -2473,7 +2465,6 @@ export const anglesOfPolygons: TopicDef = withIntro(
     ),
     prerequisites: ["angles-of-a-triangle"],
     encompasses: [],
-    xp: 12,
     knowledgePoints: [
       lesson(
         "the-angle-sum-of-a-polygon",

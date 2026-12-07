@@ -180,7 +180,6 @@ const pinyinTones: TopicDef = {
   ),
   prerequisites: [],
   encompasses: [],
-  xp: 8,
   strand: "pinyin",
   knowledgePoints: [
     point(
@@ -303,7 +302,6 @@ const pinyinInitials: TopicDef = {
   ),
   prerequisites: ["pinyin-tones"],
   encompasses: [],
-  xp: 8,
   strand: "pinyin",
   knowledgePoints: [
     point(
@@ -428,7 +426,6 @@ const pinyinFinals: TopicDef = {
   ),
   prerequisites: ["pinyin-initials"],
   encompasses: [],
-  xp: 8,
   strand: "pinyin",
   knowledgePoints: [
     point(
@@ -598,7 +595,6 @@ const pinyinSpelling: TopicDef = {
   ),
   prerequisites: ["pinyin-finals"],
   encompasses: [],
-  xp: 8,
   strand: "pinyin",
   knowledgePoints: [
     point(
@@ -873,7 +869,6 @@ const pinyinYiBu: TopicDef = {
   ),
   prerequisites: ["pinyin-tones"],
   encompasses: [],
-  xp: 6,
   strand: "pinyin",
   knowledgePoints: [
     point(
@@ -988,7 +983,6 @@ const pinyinThirdTones: TopicDef = {
   ),
   prerequisites: ["pinyin-tones"],
   encompasses: [],
-  xp: 6,
   strand: "pinyin",
   knowledgePoints: [
     point(

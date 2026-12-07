@@ -393,7 +393,6 @@ export const gradeThreeLanguage: readonly GradeTopic[] = [
       ),
       prerequisites: ["dictionary-radicals"],
       encompasses: [],
-      xp: 12,
       strand: "characters",
       knowledgePoints: [
         point(
@@ -432,7 +431,6 @@ export const gradeThreeLanguage: readonly GradeTopic[] = [
       ),
       prerequisites: ["dictionary-words"],
       encompasses: [],
-      xp: 12,
       strand: "characters",
       knowledgePoints: [
         point(

@@ -351,7 +351,6 @@ export const sentenceEndings: TopicDef = examTopic({
   strand: "reading",
   prerequisites: ["ielts-true-false-not-given"],
   encompasses: [{ topic: "ielts-true-false-not-given", weight: 0.2 }],
-  xp: 12,
   points: [
     point(
       "ielts-choosing-an-ending",
