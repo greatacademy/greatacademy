@@ -751,6 +751,7 @@ export const illustrations: readonly string[] = [
   "word-hair",
   "word-half",
   "word-hand",
+  "word-hardware",
   "word-harp",
   "word-hat",
   "word-hay",
