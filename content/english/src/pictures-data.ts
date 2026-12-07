@@ -2070,6 +2070,21 @@ export const notDrawn: readonly string[] = [
   "niece",
   "grandchild",
   "spouse",
+  "orphan",
+  "stepfather",
+  "fiance",
+  "newlywed",
+  "widow",
+  "in-law",
+  "cranky",
+  "jittery",
+  "grumpy",
+  "moody",
+  "sulky",
+  "dust",
+  "detergent",
+  "bleach",
+  "downtown",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
