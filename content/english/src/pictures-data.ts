@@ -1257,6 +1257,22 @@ export const notDrawn: readonly string[] = [
   "manor",
   "serf",
   "guild",
+  "plague",
+  "feudal",
+  "charter",
+  "authority",
+  "conquer",
+  "territory",
+  "govern",
+  "rank",
+  "oath",
+  "rebel",
+  "obey",
+  "command",
+  "currency",
+  "spice",
+  "luxury",
+  "ivory",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
