@@ -15,6 +15,7 @@ import {
   openFaces,
   pendingRemedial,
   quizTimeLimitMs,
+  quizXp,
   type RecallState,
   recallDueAt,
   recallSummary,
@@ -217,7 +218,9 @@ export function taskMessage(c: CourseEntry, task: Task, state: LearnerState): Me
       const p = c.ctx.params;
       const questions = task.retake ? (state.lastQuiz?.topics.length ?? 0) : Math.min(p.quizQuestions, learned);
       const minutes = Math.round(quizTimeLimitMs(p, questions) / 60_000);
-      return { kind: { case: "quiz", value: { questions, xp: p.quizXp, retake: task.retake === true, minutes } } };
+      // A retake earns only the answers the last quiz missed.
+      const missed = task.retake ? questions - (state.lastQuiz?.correct ?? 0) : questions;
+      return { kind: { case: "quiz", value: { questions, xp: quizXp(p, Math.max(0, missed)), retake: task.retake === true, minutes } } };
     }
     case "conversation": {
       const def = c.subject.conversations.get(task.conversation)!;

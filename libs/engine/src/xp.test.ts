@@ -4,7 +4,7 @@ import { applyEvent, type EngineEvent, type TaskEvent } from "./events.ts";
 import { ctx, graph } from "./fixture.test-util.ts";
 import { defaultParams as p } from "./params.ts";
 import { initialState, type LearnerState, newTopicState } from "./state.ts";
-import { blowOffPenalty, eventXp, fullXp, isBlownOff, nextBlowOffs, reviewXp } from "./xp.ts";
+import { blowOffPenalty, eventXp, fullXp, isBlownOff, nextBlowOffs, perfectBonus, quizXp, reviewXp } from "./xp.ts";
 
 const T0 = Date.UTC(2026, 0, 1);
 const topic = [...graph.graph.topics.keys()][0]!;
@@ -22,7 +22,7 @@ const xpOf = (e: EngineEvent, s: LearnerState = initialState) => eventXp(ctx, s,
 
 describe("the XP of a task", () => {
   it("adds a bonus to a perfect lesson", () => {
-    expect(xpOf(lesson(true, 4, 4))).toBe(full + p.xpPerfectBonus);
+    expect(xpOf(lesson(true, 4, 4))).toBe(full + perfectBonus(p, full));
   });
 
   it("is full for a nearly perfect lesson and a share of it for a passable one", () => {
@@ -45,26 +45,37 @@ describe("the XP of a task", () => {
       total,
       passed,
     });
-    expect(xpOf(review(3, 3, true))).toBe(worth + p.xpPerfectBonus);
+    expect(xpOf(review(3, 3, true))).toBe(worth + perfectBonus(p, worth));
     expect(xpOf(review(3, 5, true))).toBe(Math.round((worth * 3) / 5));
     expect(xpOf(review(2, 5, false))).toBe(0);
     // An answer looked up in the reference earns half, and the review no perfect bonus.
     expect(xpOf({ ...review(3, 3, true), referenced: 1 } as EngineEvent)).toBe(Math.round((worth * 2.5) / 3));
     const quiz = (flags: boolean[]): EngineEvent => ({ type: "quiz", at: T0, results: flags.map((correct) => ({ topic, correct })) });
-    expect(xpOf(quiz([true, true]))).toBe(p.quizXp);
-    expect(xpOf(quiz([true, false]))).toBe(Math.round(p.quizXp / 2));
+    expect(xpOf(quiz([true, true]))).toBe(quizXp(p, 2));
+    expect(xpOf(quiz([true, false]))).toBe(Math.round(quizXp(p, 2) / 2));
   });
 
   it("pays a quiz retake for the answers it improves on", () => {
     const results = [true, true, false, false].map((correct) => ({ topic, correct }));
     const state: LearnerState = { ...initialState, lastQuiz: { at: T0, topics: results.map(() => topic), correct: 1, followUps: [] } };
-    expect(xpOf({ type: "quiz", at: T0, results, retake: true }, state)).toBe(Math.round(p.quizXp / 4));
+    expect(xpOf({ type: "quiz", at: T0, results, retake: true }, state)).toBe(Math.round(quizXp(p, 4) / 4));
     expect(xpOf({ type: "quiz", at: T0, results: results.map((r) => ({ ...r, correct: false })), retake: true }, state)).toBe(0);
+  });
+
+  it("scales the perfect bonus with the task, at least 1", () => {
+    expect(perfectBonus(p, 3)).toBe(1);
+    expect(perfectBonus(p, 20)).toBe(3);
+    expect(perfectBonus(p, 0)).toBe(0);
+  });
+
+  it("prices a quiz at its time limit in minutes", () => {
+    expect(quizXp(p, 8)).toBe(16);
+    expect(quizXp(p, 4)).toBe(8);
   });
 
   it("reports what a task is worth, before any bonus", () => {
     expect(fullXp(ctx, initialState, lesson(false, 5, 0))).toBe(full);
-    expect(fullXp(ctx, initialState, { type: "quiz", at: T0, results: [] })).toBe(p.quizXp);
+    expect(fullXp(ctx, initialState, { type: "quiz", at: T0, results: [] })).toBe(0);
     expect(fullXp(ctx, initialState, { type: "placed", at: T0, course: "c", known: [], tested: [] })).toBe(0);
   });
 
@@ -72,9 +83,9 @@ describe("the XP of a task", () => {
     const results = Array.from({ length: 8 }, (_, i) => ({ topic, correct: i < 7 }));
     const state: LearnerState = { ...initialState, lastQuiz: { at: T0, topics: results.map(() => topic), correct: 6, followUps: [] } };
     const retake = { type: "quiz", at: T0, results, retake: true } as const;
-    expect(fullXp(ctx, state, retake)).toBe(Math.round((p.quizXp * 2) / 8));
-    expect(xpOf(retake, state)).toBe(Math.round(p.quizXp / 8));
-    expect(fullXp(ctx, state, { ...retake, retake: false })).toBe(p.quizXp);
+    expect(fullXp(ctx, state, retake)).toBe(quizXp(p, 2));
+    expect(xpOf(retake, state)).toBe(quizXp(p, 1));
+    expect(fullXp(ctx, state, { ...retake, retake: false })).toBe(quizXp(p, 8));
   });
 });
 

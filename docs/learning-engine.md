@@ -154,7 +154,7 @@ Each correct answer is an explicit repetition with result 0.5, and each wrong an
 
 **Follow-up reviews.** The topics missed on a quiz are kept in the state (`lastQuiz.followUps`) and offered at once as remedial reviews, first among the reviews, due or not. A review of such a topic, passed or not, is its follow-up.
 
-**Retake.** Once the follow-up reviews are done, a quiz that was not perfect may be taken once more, as an optional last task: the same topics with new questions. A retake earns the quiz's XP for each answer it improves on, (correct − correct the first time) / questions, and nothing for doing worse. Its answers are repetitions as a quiz's are, but it does not count as a quiz: the next one still comes 150 XP after the first, and a new quiz due replaces the offer.
+**Retake.** Once the follow-up reviews are done, a quiz that was not perfect may be taken once more, as an optional last task: the same topics with new questions. A retake earns a question's XP, 2, for each answer it improves on, correct − correct the first time, and nothing for doing worse. Its answers are repetitions as a quiz's are, but it does not count as a quiz: the next one still comes 150 XP after the first, and a new quiz due replaces the offer.
 
 ## 8. Parameters
 
@@ -195,12 +195,12 @@ Each correct answer is an explicit repetition with result 0.5, and each wrong an
 | `readingFailedXpShare` | 0.5 | The time was spent even when the check failed |
 | `readingRushWpm` | 600 | Faster than anyone reads with understanding |
 | `quizQuestions`, `quizMinTopics` | 8, 4 | Long enough to sample broadly, short enough for one sitting |
-| `quizCredit`, `quizXp` | 0.5, 15 | One question is half a review |
+| `quizCredit` | 0.5 | One question is half a review |
 | `quizSecondsPerQuestion`, `quizGraceSeconds` | 120, 5 | Enough to work a problem that is known; the grace covers the answer's way to the server |
 | `quizTargetAccuracy` | 0.8 | Hard enough to find the edge of what is known, easy enough not to discourage, as in Math Academy |
 | `minLessonShare` | 0.25 | At least one task in four is new learning |
 | `maxReviewStreak` | 4 | About half a study day; no day passes on reviews alone. Three slowed typical learners by putting lessons before the reviews of their prerequisites |
-| `xpPerfectBonus` | 2 | A small reward for all correct, as in Math Academy |
+| `xpPerfectBonusShare` | 0.15 | A reward for all correct, as in Math Academy, in proportion to the task: 2 on a lesson of 13, 1 on a short review |
 | `xpNearlyPerfect` | 0.8 | One slip in five costs nothing |
 | `xpNearlyPassable`, `xpNearlyPassableShare` | 0.5, 0.15 | A failed lesson with half right was real work, so it earns a little |
 | `rushSeconds`, `rushMinAnswers` | 6, 2 | Six seconds is too short to read a problem and the feedback before it and think; two such answers are not chance |
@@ -281,20 +281,20 @@ Unresolved topics are not counted as gaps, although placement teaches them: coun
 
 ## 10. XP
 
-XP approximates minutes of focused work and is computed from events. A task has a **full XP**: the topic's `xp` for a lesson, max(3, round(xp / 3)) for a review, 15 for a quiz and 15 × (questions − correct the first time) / questions for its retake, which can earn no more, the passage's `xp` for reading, its minutes for a conversation. What it earns depends on how it went:
+XP is minutes of focused work by a serious learner at the task's level, credited when the work is done well, as in Math Academy, and is computed from events. Progress is measured apart from it. A task has a **full XP**: the topic's price for a lesson, its standard minutes ([Content §3](content.md#3-topics)); max(3, round(price / 3)) for a review; the time limit in minutes for a quiz, 2 for each question (`quizXp`), and for its retake 2 for each question the first time missed, which is all it can earn; the passage's `xp` for reading; its minutes for a conversation. The diagnostic earns none: it measures what is known, and teaches nothing. What a task earns depends on how it went, and the **perfect bonus** is max(1, round(full × 0.15)):
 
 | Task | XP |
 | :--- | :--- |
-| Lesson with every answer correct | Full + 2 |
+| Lesson with every answer correct | Full + bonus |
 | Passed lesson, at least 80% correct | Full |
 | Passed lesson, under 80% correct | Full × fraction correct |
 | Failed lesson, at least 50% correct | max(1, round(full × 0.15)) |
 | Failed lesson, under 50% correct | 0 |
-| Passed review, every answer correct | Full + 2 |
+| Passed review, every answer correct | Full + bonus |
 | Passed review, some wrong | Full × fraction correct |
 | Failed review | 0 |
 | Quiz | Full × fraction correct, with no bonus |
-| Quiz retake | 15 × (correct − correct the first time) / questions, at least 0 |
+| Quiz retake | 2 × (correct − correct the first time), at least 0 |
 | Reading, at least half right | Full |
 | Reading, under half right | Full × 0.5 |
 | Conversation with every criterion met | Full, its minutes |

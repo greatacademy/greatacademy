@@ -122,14 +122,12 @@ export interface Params {
   readonly quizTargetAccuracy: number;
   /** quizCredit is the explicit credit of one correct quiz answer, as a fraction of a full review. */
   readonly quizCredit: number;
-  /** quizXp is the XP of a perfect quiz. */
-  readonly quizXp: number;
   /** minLessonShare is the smallest fraction of offered tasks that are lessons when lessons are available. */
   readonly minLessonShare: number;
   /** maxReviewStreak is how many reviews in a row put a lesson, when one is available, first among the offered tasks. */
   readonly maxReviewStreak: number;
-  /** xpPerfectBonus is the XP added to a task with every answer correct. */
-  readonly xpPerfectBonus: number;
+  /** xpPerfectBonusShare is the share of its full XP added to a lesson or review with every answer correct, at least 1 XP. */
+  readonly xpPerfectBonusShare: number;
   /** xpNearlyPerfect is the accuracy from which a passed lesson earns its full XP. */
   readonly xpNearlyPerfect: number;
   /** xpNearlyPassable is the accuracy from which a failed lesson still earns xpNearlyPassableShare of its XP. */
@@ -220,10 +218,9 @@ export const defaultParams: Params = {
   quizGraceSeconds: 5,
   quizTargetAccuracy: 0.8,
   quizCredit: 0.5,
-  quizXp: 15,
   minLessonShare: 0.25,
   maxReviewStreak: 4,
-  xpPerfectBonus: 2,
+  xpPerfectBonusShare: 0.15,
   xpNearlyPerfect: 0.8,
   xpNearlyPassable: 0.5,
   xpNearlyPassableShare: 0.15,

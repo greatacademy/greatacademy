@@ -24,7 +24,7 @@ export function fullXp(ctx: EngineContext, state: LearnerState, e: TaskEvent): n
     case "quiz": {
       const n = e.results.length;
       const before = quizBefore(state, e);
-      return n === 0 || before === 0 ? ctx.params.quizXp : Math.round((ctx.params.quizXp * Math.max(0, n - before)) / n);
+      return n === 0 ? 0 : Math.round((quizXp(ctx.params, n) * Math.max(0, n - before)) / n);
     }
     case "reading":
       return ctx.graph.graph.passages.get(e.passage)?.xp ?? 0;
@@ -36,6 +36,16 @@ export function fullXp(ctx: EngineContext, state: LearnerState, e: TaskEvent): n
   }
 }
 
+/** quizXp is the full XP of a quiz of n questions: its time limit in minutes, the most focused work it can take. */
+export function quizXp(p: Params, n: number): number {
+  return Math.round((n * p.quizSecondsPerQuestion) / 60);
+}
+
+/** perfectBonus is the XP a task with every answer right earns on top of its full XP: a share of it, at least 1. */
+export function perfectBonus(p: Params, full: number): number {
+  return full > 0 ? Math.max(1, Math.round(full * p.xpPerfectBonusShare)) : 0;
+}
+
 /** quizBefore is how many answers a quiz starts from: the last quiz's correct ones for a retake, none otherwise. */
 function quizBefore(state: LearnerState, e: Extract<TaskEvent, { type: "quiz" }>): number {
   return e.retake ? (state.lastQuiz?.correct ?? 0) : 0;
@@ -45,7 +55,7 @@ function quizBefore(state: LearnerState, e: Extract<TaskEvent, { type: "quiz" }>
 function lessonXp(p: Params, full: number, passed: boolean, asked: number, correct: number): number {
   const accuracy = asked === 0 ? 0 : correct / asked;
   if (passed) {
-    if (accuracy === 1) return full + p.xpPerfectBonus;
+    if (accuracy === 1) return full + perfectBonus(p, full);
     return accuracy >= p.xpNearlyPerfect ? full : Math.round(full * accuracy);
   }
   return accuracy >= p.xpNearlyPassable ? Math.max(1, Math.round(full * p.xpNearlyPassableShare)) : 0;
@@ -66,7 +76,7 @@ function earnedXp(ctx: EngineContext, state: LearnerState, e: TaskEvent): number
     case "review":
       if (!reviewPassed(e)) return 0;
       // An answer looked up in the reference earns part of its XP, and the review no perfect bonus.
-      return e.correct === e.total && !e.referenced ? full + p.xpPerfectBonus : Math.round((full * creditedCorrect(p, e)) / e.total);
+      return e.correct === e.total && !e.referenced ? full + perfectBonus(p, full) : Math.round((full * creditedCorrect(p, e)) / e.total);
     case "reading":
       return readingPassed(e) ? full : Math.round(full * p.readingFailedXpShare);
     case "recall":
@@ -79,7 +89,7 @@ function earnedXp(ctx: EngineContext, state: LearnerState, e: TaskEvent): number
       const n = e.results.length;
       const correct = e.results.filter((r) => r.correct).length;
       if (n === 0) return 0;
-      return Math.round((p.quizXp * Math.max(0, correct - quizBefore(state, e))) / n);
+      return Math.round((quizXp(p, n) * Math.max(0, correct - quizBefore(state, e))) / n);
     }
   }
 }

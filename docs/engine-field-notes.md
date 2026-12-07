@@ -59,8 +59,8 @@ These are facts about the engine as it stands, each a way one of the standards o
 | Student | Finding |
 | :--- | :--- |
 | Typical, Foundations of Algebra | Nothing held is taught again; the same lesson up to three times in a day |
-| Weak at some steps, Foundations of Algebra | Nothing held is taught again; the same lesson up to three times in a day |
-| Weak at some steps, Chinese grade 1 | A group of characters held is taught again for one student in six (the gap between the two tests of §3); a lesson up to four times in a day; three failures in a row at one step |
+| Weak at some steps, Foundations of Algebra | Nothing held is taught again; the same lesson up to four times in a day, for one student in six since lessons are priced by their minutes and quizzes by their questions, which moved when quizzes come |
+| Weak at some steps, Chinese grade 1 | A group of characters held is taught again for one student in six (the gap between the two tests of §3); a lesson up to five times in a day and four failures in a row at one step, for one student in six since lessons are priced by their minutes and quizzes by their questions |
 | Knows the foundations of Algebra I, 95% right on them | No foundation is taught that no answer spoke against, and the first lesson is of the course (before: up to 18 lessons on foundations first) |
 | The same, 80% right on them | In the first month the same (before: up to 14 unfounded lessons and 42 lessons on foundations first, case 6); over the whole course up to 17 unfounded lessons |
 | The same, the diagnostic taken again on the third day | In the first month the same (before: up to 10 unfounded lessons) |
