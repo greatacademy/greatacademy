@@ -1474,6 +1474,19 @@ export const notDrawn: readonly string[] = [
   "endure",
   "unite",
   "rival",
+  "numeral",
+  "digit",
+  "tally",
+  "solstice",
+  "equinox",
+  "almanac",
+  "interval",
+  "concrete",
+  "span",
+  "flexible",
+  "reinforce",
+  "tension",
+  "rigid",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
