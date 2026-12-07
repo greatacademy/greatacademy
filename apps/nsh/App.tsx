@@ -63,7 +63,11 @@ effect(() => {
   const status = access()?.status;
   if (status === AccessStatus.NEEDS_AGE) {
     if (top !== "age") nav.setRoutes([AGE]);
-  } else if (status === AccessStatus.MARKET_CLOSED || status === AccessStatus.NEEDS_GUARDIAN) {
+  } else if (
+    status === AccessStatus.MARKET_CLOSED ||
+    status === AccessStatus.NEEDS_GUARDIAN ||
+    status === AccessStatus.NEEDS_VERIFICATION
+  ) {
     if (top !== "access") nav.setRoutes([ACCESS]);
   } else if (status === AccessStatus.OK && ENTRY.has(top)) {
     const then = untracked(afterSignUp);

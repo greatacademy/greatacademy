@@ -132,7 +132,7 @@ describe("App Store", () => {
   });
 
   it("refuses minors, unticked statements, another subject beside an App Store one, and other people's purchases", async () => {
-    await db.insert(schema.user).values({ id: "teen", name: "teen", email: "teen@example.com" });
+    await db.insert(schema.user).values({ id: "teen", name: "teen", email: "teen@example.com", emailVerified: true });
     await db.insert(schema.learner).values({ userId: "teen", band: "teen", country: "US" });
     expect(await code(bill("teen").startApplePurchase({ scope: SUBJECT, interval: Interval.MONTH, ...statements }))).toBe(
       Code.PermissionDenied,

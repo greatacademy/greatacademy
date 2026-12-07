@@ -872,6 +872,13 @@ export enum AccessStatus {
    * @generated from enum value: ACCESS_STATUS_NEEDS_GUARDIAN = 4;
    */
   NEEDS_GUARDIAN = 4,
+
+  /**
+   * ACCESS_STATUS_NEEDS_VERIFICATION means the account has not verified its email address yet.
+   *
+   * @generated from enum value: ACCESS_STATUS_NEEDS_VERIFICATION = 5;
+   */
+  NEEDS_VERIFICATION = 5,
 }
 
 /**

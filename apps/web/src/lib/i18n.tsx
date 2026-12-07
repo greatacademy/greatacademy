@@ -543,6 +543,8 @@ const messages = {
     usernameHint:
       "3 to 20 letters, digits, _ or -. You can sign in with it, and leagues show it to others; use something other than your real name.",
     usernameTaken: "That username is taken.",
+    emailTaken: "An account already uses this email address. Sign in, or reset its password.",
+    emailDisposable: "Use an email address you will keep: throwaway mailboxes can't be used.",
     usernameInvalid: "That username is not valid.",
     // Guardians.
     guardian: "Guardians",
@@ -1258,6 +1260,8 @@ const messages = {
     username: "用户名",
     usernameHint: "3 到 20 个字母、数字、_ 或 -。可以用来登录，联赛中对他人可见，请不要用真实姓名。",
     usernameTaken: "这个用户名已被占用。",
+    emailTaken: "这个邮箱已经有账号了。请直接登录，或者重设密码。",
+    emailDisposable: "请使用你会长期使用的邮箱，不能用临时邮箱。",
     usernameInvalid: "这个用户名不符合要求。",
     // 监护人。
     guardian: "监护人",

@@ -36,6 +36,16 @@ export async function setSpeakingOffUntil(db: Db, learnerId: string, until: Date
   await db.update(learner).set({ speakingOffUntil: until }).where(eq(learner.id, learnerId));
 }
 
+/** addressVerified tells whether the account a learner belongs to has verified its email address. */
+export async function addressVerified(db: Db, learnerId: string): Promise<boolean> {
+  const [row] = await db
+    .select({ verified: user.emailVerified })
+    .from(learner)
+    .innerJoin(user, eq(user.id, learner.userId))
+    .where(eq(learner.id, learnerId));
+  return row?.verified ?? false;
+}
+
 /** learnerAge reads a learner's age band and limits. */
 export async function learnerAge(db: Db, learnerId: string): Promise<LearnerAge> {
   const [row] = await db

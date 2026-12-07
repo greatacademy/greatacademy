@@ -153,7 +153,7 @@ export async function changePassword(currentPassword: string, newPassword: strin
   if (issued) setToken(issued);
 }
 
-/** sendVerification sends the email that verifies the signed-in person's address again. */
-export async function sendVerification(email: string): Promise<void> {
-  await call("/send-verification-email", { email, callbackURL: `${SITE_URL}/settings` });
+/** sendVerification sends the email that verifies the signed-in person's address again; its link opens path on the site. */
+export async function sendVerification(email: string, path = "/settings"): Promise<void> {
+  await call("/send-verification-email", { email, callbackURL: `${SITE_URL}${path}` });
 }

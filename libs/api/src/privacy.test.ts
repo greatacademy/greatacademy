@@ -59,7 +59,7 @@ const accounts: ChildAccounts = {
     const id = `child-${username}`;
     await db
       .insert(schema.user)
-      .values({ id, name, email: `${id}@child.invalid`, username: username.toLowerCase(), displayUsername: username });
+      .values({ id, name, email: `${id}@child.invalid`, emailVerified: true, username: username.toLowerCase(), displayUsername: username });
     return id;
   },
   async setPassword() {},
@@ -95,7 +95,7 @@ async function code(p: Promise<unknown>): Promise<Code | undefined> {
 
 /** newUser signs someone up without answering the age question. */
 async function newUser(id: string) {
-  await db.insert(schema.user).values({ id, name: id, email: `${id}@example.com` });
+  await db.insert(schema.user).values({ id, name: id, email: `${id}@example.com`, emailVerified: true });
 }
 
 /** openMarket makes "root" an administrator and opens a market. */
@@ -162,6 +162,19 @@ describe("the age question", () => {
     await learning("u").chooseCourse({ courseId: COURSE });
     const columns = Object.keys((await db.select().from(learner).where(eq(learner.band, "adult")))[0]!);
     expect(columns.filter((c) => /birth/i.test(c))).toEqual([]);
+  });
+
+  it("waits for the email address to be verified, after the rules of age", async () => {
+    await db.insert(schema.user).values({ id: "u", name: "u", email: "u@example.com" });
+    await privacy("u").setAge({ country: "US", birthYear: 1990, birthMonth: 3 });
+    expect((await privacy("u").getAccess({})).status).toBe(AccessStatus.NEEDS_VERIFICATION);
+    expect(await code(learning("u").chooseCourse({ courseId: COURSE }))).toBe(Code.PermissionDenied);
+    await db.insert(schema.user).values({ id: "teen", name: "teen", email: "teen@example.com" });
+    await privacy("teen").setAge({ country: "BR", birthYear: 2009, birthMonth: 1 });
+    expect((await privacy("teen").getAccess({})).status).toBe(AccessStatus.MARKET_CLOSED);
+    await db.update(schema.user).set({ emailVerified: true }).where(eq(schema.user.id, "u"));
+    expect((await privacy("u").getAccess({})).status).toBe(AccessStatus.OK);
+    await learning("u").chooseCourse({ courseId: COURSE });
   });
 
   it("does not let a bypassed sign-up study as a child", async () => {

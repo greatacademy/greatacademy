@@ -77,7 +77,7 @@ const accounts: ChildAccounts = {
     const id = `child-${username}`;
     await db
       .insert(schema.user)
-      .values({ id, name, email: `${id}@child.invalid`, username: username.toLowerCase(), displayUsername: username });
+      .values({ id, name, email: `${id}@child.invalid`, emailVerified: true, username: username.toLowerCase(), displayUsername: username });
     return id;
   },
   async setPassword() {},
@@ -214,7 +214,7 @@ describe("checkout", () => {
   });
 
   it("refuses minors, other sites, unknown plans and learners, and an unset Stripe", async () => {
-    await db.insert(schema.user).values({ id: "teen", name: "teen", email: "teen@example.com" });
+    await db.insert(schema.user).values({ id: "teen", name: "teen", email: "teen@example.com", emailVerified: true });
     await db.insert(schema.learner).values({ userId: "teen", band: "teen", country: "US" });
     expect(await code(bill("teen").startCheckout(base))).toBe(Code.PermissionDenied);
     expect(await code(bill("parent").startCheckout({ ...base, returnUrl: "https://evil.example/plans" }))).toBe(Code.InvalidArgument);

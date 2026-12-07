@@ -104,12 +104,15 @@ export function NewPassword({ label, name = "password", hint = true }: { label: 
   );
 }
 
-/** usernameErrors are better-auth's username error codes and what they mean to the person signing up. */
-const usernameErrors: Record<string, "usernameTaken" | "usernameInvalid"> = {
+/** signUpErrors are the error codes of a sign-up and what they mean to the person signing up. */
+const signUpErrors: Record<string, "usernameTaken" | "usernameInvalid" | "emailTaken" | "emailDisposable"> = {
   USERNAME_IS_ALREADY_TAKEN: "usernameTaken",
   INVALID_USERNAME: "usernameInvalid",
   USERNAME_TOO_SHORT: "usernameInvalid",
   USERNAME_TOO_LONG: "usernameInvalid",
+  USER_ALREADY_EXISTS: "emailTaken",
+  USER_ALREADY_EXISTS_USE_ANOTHER_EMAIL: "emailTaken",
+  DISPOSABLE_EMAIL: "emailDisposable",
 };
 
 /**
@@ -161,7 +164,7 @@ export function AuthForm({
     if (res.error) {
       setBusy(false);
       check.reset();
-      const known = usernameErrors[res.error.code ?? ""];
+      const known = signUpErrors[res.error.code ?? ""];
       setError(res.error.status === 429 ? m.tooManyTries : known ? m[known] : (res.error.message ?? m.error));
       return;
     }

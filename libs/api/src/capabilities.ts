@@ -1,5 +1,6 @@
 import { Code, ConnectError } from "@connectrpc/connect";
 import {
+  addressVerified,
   type ConsentRow,
   type ConsentScope,
   calibratedItems,
@@ -30,7 +31,7 @@ export const CHECK_VALID_MS = 365 * 24 * 3600_000;
 
 /** Access says what stands between a learner and study, and which scopes are in force. */
 export interface Access {
-  readonly status: "ok" | "needs-age" | "market-closed" | "needs-guardian";
+  readonly status: "ok" | "needs-age" | "market-closed" | "needs-guardian" | "needs-verification";
   readonly scopes: readonly ConsentScope[];
   readonly age: LearnerAge;
 }
@@ -48,8 +49,19 @@ function scopesInForce(band: string, consents: readonly ConsentRow[]): ConsentSc
   return [...scopes];
 }
 
-/** accessOf decides what a learner may do at a time: everything below denies by default. */
+/**
+ * accessOf decides what a learner may do at a time: everything below denies by default. An account that could study
+ * waits for its email address to be verified last, so that the rules of age speak first; a child's account, which a
+ * guardian makes, has no address and counts as verified.
+ */
 export async function accessOf(db: Db, learnerId: string, at: number): Promise<Access> {
+  const access = await accessByAge(db, learnerId, at);
+  if (access.status !== "ok" || (await addressVerified(db, learnerId))) return access;
+  return { status: "needs-verification", scopes: [], age: access.age };
+}
+
+/** accessByAge is accessOf before the address: what the age question and consents allow. */
+async function accessByAge(db: Db, learnerId: string, at: number): Promise<Access> {
   const age = await learnerAge(db, learnerId);
   const consents = await currentConsents(db, learnerId, new Date(at));
   const given = scopesInForce(age.band ?? "", consents);

@@ -39,6 +39,12 @@ const en = {
   guardianBody:
     "Before you can study, a parent or guardian has to verify and agree. Make a code under Settings and give it to them, or ask them to check Learners if they already follow you.",
   toSettings: "Go to settings",
+  inboxTitle: "Verify your email address",
+  inboxBody: "We sent a link to {email}. Open it to start learning; the email may take a minute, and may land in spam.",
+  inboxResend: "Send the link again",
+  inboxSent: "Sent again. Check your inbox.",
+  inboxCheck: "I've opened the link",
+  inboxNotYet: "Not verified yet. Open the link in the email first.",
   // Sign-in
   emailOrUsername: "Email or username",
   // Settings
@@ -158,6 +164,12 @@ const zh: typeof en = {
   guardianBody:
     "开始学习之前，需要父母或监护人完成验证并同意。请在“设置”中生成一个邀请码交给他们；如果他们已经关注你，请让他们查看“学习者”页面。",
   toSettings: "前往设置",
+  inboxTitle: "验证你的邮箱",
+  inboxBody: "我们已向 {email} 发送了一个链接，打开它就可以开始学习。邮件可能要等一分钟，也可能被归入垃圾邮件。",
+  inboxResend: "重新发送链接",
+  inboxSent: "已重新发送，请查收邮件。",
+  inboxCheck: "我已打开链接",
+  inboxNotYet: "还没有验证。请先打开邮件里的链接。",
   emailOrUsername: "邮箱或用户名",
   privacyTitle: "隐私和你的数据",
   bandChild: "儿童账号",

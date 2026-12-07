@@ -62,6 +62,8 @@ enum AccessStatus {
   ACCESS_STATUS_MARKET_CLOSED = 3;
   // ACCESS_STATUS_NEEDS_GUARDIAN means a child has no current consent from a verified guardian.
   ACCESS_STATUS_NEEDS_GUARDIAN = 4;
+  // ACCESS_STATUS_NEEDS_VERIFICATION means the account has not verified its email address yet.
+  ACCESS_STATUS_NEEDS_VERIFICATION = 5;
 }
 
 message ListCountriesRequest {}

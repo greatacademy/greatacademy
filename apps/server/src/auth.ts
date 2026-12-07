@@ -8,6 +8,7 @@ import { setSessionCookie } from "better-auth/cookies";
 import { bearer, captcha, deviceAuthorization, username } from "better-auth/plugins";
 import { eq } from "drizzle-orm";
 
+import { gmailTwin, isDisposable } from "./addresses.ts";
 import type { SendEmail } from "./email.ts";
 import { type Locale, requestLocale, resetPasswordEmail, verifyEmail } from "./templates.ts";
 
@@ -22,6 +23,9 @@ export const CLI_SESSION_LIFE = 30 * 24 * 60 * 60 * 1000;
 
 /** DEVICE_REVIEW are the paths where a person signed in on the site reviews a device code: only platform admins may. */
 const DEVICE_REVIEW = new Set(["/device", "/device/approve", "/device/deny"]);
+
+/** SIGN_IN_BY_EMAIL are the paths that find an account by its address, where another spelling of a Gmail mailbox finds it too. */
+const SIGN_IN_BY_EMAIL = new Set(["/sign-in/email", "/request-password-reset"]);
 
 /**
  * TURNSTILE_ENDPOINTS are the paths that ask for a Cloudflare Turnstile token in x-captcha-response: the ones a script
@@ -45,9 +49,10 @@ const emailLocale = (request: Request | undefined, stored: unknown): Locale =>
  * a name, seen only by the person and their guardians, and a username, which
  * signs in as the email address does and is the learner's name in leagues. A
  * child's account, which a guardian makes, has no real address and signs in
- * with its username only; sessions are cookies on the web and signed bearer tokens in the native apps. A
- * learner can study before verifying the email address, which only recovery
- * depends on. A child cannot delete their whole account, and a guardian's
+ * with its username only; sessions are cookies on the web and signed bearer tokens in the native apps. Sign-up
+ * refuses a throwaway mailbox and a Gmail mailbox an account already has under another spelling, which signs in to
+ * that account. A new account is signed in at once but studies only once its address is verified (accessOf in
+ * libs/api). A child cannot delete their whole account, and a guardian's
  * deletion takes the accounts of the children only they guard. endPlans stops
  * what the person pays for from renewing before their plans' rows go.
  *
@@ -78,7 +83,12 @@ export function createAuth(
     trustedOrigins: [site, ...otherOrigins],
     advanced: {
       ipAddress: { ipAddressHeaders: ["cf-connecting-ip"] },
+      // Emails go out after the answer, so that how long a sign-up or a password reset takes does not tell whether the
+      // address has an account. The server is a long-lived process, which finishes them; a failure is only logged.
+      backgroundTasks: { handler: (task) => void task.catch((error) => console.error("auth email failed", error)) },
     },
+    // The tokens of password resets are kept hashed, so that a copy of the database opens no account.
+    verification: { storeIdentifier: "hashed" },
     rateLimit: AUTH_RATE_LIMIT,
     secret,
     database: drizzleAdapter(db, { provider: "pg", schema }),
@@ -117,6 +127,21 @@ export function createAuth(
     ],
     hooks: {
       before: createAuthMiddleware(async (ctx) => {
+        const email = typeof ctx.body?.email === "string" ? ctx.body.email.trim() : "";
+        if (ctx.path === "/sign-up/email" && email) {
+          if (isDisposable(email)) throw new APIError("BAD_REQUEST", { code: "DISPOSABLE_EMAIL", message: "use an address you will keep" });
+          if (await gmailTwin(db, email))
+            throw new APIError("UNPROCESSABLE_ENTITY", {
+              code: "USER_ALREADY_EXISTS_USE_ANOTHER_EMAIL",
+              message: "an account already uses this mailbox",
+            });
+          return;
+        }
+        if (SIGN_IN_BY_EMAIL.has(ctx.path) && email) {
+          const twin = await gmailTwin(db, email);
+          if (twin && twin !== email.toLowerCase()) return { context: { body: { ...ctx.body, email: twin } } };
+          return;
+        }
         if (!DEVICE_REVIEW.has(ctx.path)) return;
         const signedIn = await getSessionFromCtx(ctx);
         if (signedIn && !(await isPlatformAdmin(db, signedIn.user.id)))

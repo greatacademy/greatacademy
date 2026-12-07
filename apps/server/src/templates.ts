@@ -139,7 +139,7 @@ const compose = (to: string, locale: Locale, m: Message): Email => ({
   html: html(locale, to, m),
 });
 
-/** verifyEmail asks a new account to confirm its address, so that the account can be recovered. */
+/** verifyEmail asks a new account to confirm its address, which it studies only after, and which recovers the account. */
 export function verifyEmail(to: string, url: string, locale: Locale): Email {
   return compose(
     to,
@@ -147,18 +147,20 @@ export function verifyEmail(to: string, url: string, locale: Locale): Email {
     locale === "zh-CN"
       ? {
           subject: "请确认你的邮箱地址",
-          preheader: "确认后，忘记密码时也能找回账号。",
+          preheader: "确认后就可以开始学习。",
           heading: "确认你的邮箱地址",
-          paragraphs: ["欢迎加入 Great Academy。请确认这个邮箱属于你，这样将来忘记密码时，你可以用它找回账号。"],
+          paragraphs: [
+            "欢迎加入 Great Academy。请确认这个邮箱属于你，确认后就可以开始学习；将来忘记密码时，也能用它找回账号。链接一小时内有效。",
+          ],
           action: { label: "确认邮箱", url },
           note: "如果你没有注册过 Great Academy，忽略这封邮件即可。",
         }
       : {
           subject: "Confirm your email address",
-          preheader: "So that you can always get back into your account.",
+          preheader: "Confirm it to start learning.",
           heading: "Confirm your email address",
           paragraphs: [
-            "Welcome to Great Academy. Confirm that this address is yours, so that you can get back into your account if you ever forget your password.",
+            "Welcome to Great Academy. Confirm that this address is yours to start learning; it also gets you back into your account if you ever forget your password. The link lasts an hour.",
           ],
           action: { label: "Confirm email address", url },
           note: "If you didn't sign up for Great Academy, you can ignore this email.",

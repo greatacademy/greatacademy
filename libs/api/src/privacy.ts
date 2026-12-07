@@ -92,6 +92,7 @@ const statusMessage: Record<Access["status"], AccessStatus> = {
   "needs-age": AccessStatus.NEEDS_AGE,
   "market-closed": AccessStatus.MARKET_CLOSED,
   "needs-guardian": AccessStatus.NEEDS_GUARDIAN,
+  "needs-verification": AccessStatus.NEEDS_VERIFICATION,
 };
 
 /** looksLike checks a file's first bytes against its declared type, since an administrator will open it. */
