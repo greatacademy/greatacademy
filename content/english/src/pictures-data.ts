@@ -1579,7 +1579,10 @@ export const notDrawn: readonly string[] = [
   "longing",
   "cherish",
   "affection",
+  "reunite",
+  "farewell",
+  "grief",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
-export const finishedBatches = 6;
+export const finishedBatches = 7;
