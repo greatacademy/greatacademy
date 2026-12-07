@@ -1432,6 +1432,21 @@ export const notDrawn: readonly string[] = [
   "module",
   "weightless",
   "probe",
+  "countdown",
+  "democracy",
+  "assembly",
+  "agora",
+  "oracle",
+  "ballot",
+  "tyrant",
+  "geometry",
+  "debate",
+  "lecture",
+  "principle",
+  "logic",
+  "academy",
+  "mathematician",
+  "inquiry",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
