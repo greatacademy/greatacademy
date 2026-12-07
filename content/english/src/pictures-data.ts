@@ -924,6 +924,22 @@ export const notDrawn: readonly string[] = [
   "app",
   "message",
   "text",
+  "charge",
+  "password",
+  "click",
+  "type",
+  "download",
+  "upload",
+  "search",
+  "send",
+  "receive",
+  "delete",
+  "button",
+  "file",
+  "reply",
+  "chat",
+  "information",
+  "contact",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
