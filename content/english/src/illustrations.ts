@@ -1395,6 +1395,17 @@ export const illustrations: readonly string[] = [
   "word-waiter",
   "word-chef",
   "word-writer",
+  "word-mechanic",
+  "word-firefighter",
+  "word-businessman",
+  "word-boss",
+  "word-earn",
+  "word-salary",
+  "word-interview",
+  "word-colleague",
+  "word-manager",
+  "word-staff",
+  "word-classmate",
 ];
 
 const known = new Set(illustrations);
