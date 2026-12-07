@@ -686,7 +686,7 @@ const messages = {
     resetConfirmTitle: "Reset the knowledge profile?",
     resetConfirmBody:
       "Every topic of this subject is forgotten, including those taught in lessons, and the course starts with the diagnostic. XP and history stay. This cannot be undone.",
-    endDateSet: "Set an end date",
+    endDateSet: "Set end date",
     endDateChange: "Change",
     endDateClear: "Clear the date",
     endDateBody: "The day the course should be finished by.",

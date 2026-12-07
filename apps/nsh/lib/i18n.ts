@@ -688,7 +688,7 @@ const messages = {
     forecastRemaining: (xp: number) => `About ${xp} XP to go, reviews included`,
     forecastDone: "Every topic is learned.",
     endDate: "End date",
-    endDateSet: "Set an end date",
+    endDateSet: "Set end date",
     endDateClear: "Clear the date",
     endDateBody: "The month the course should be finished by.",
     endDateIs: (date: string) => `To finish by ${date}`,
