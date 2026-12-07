@@ -1910,6 +1910,19 @@ export const notDrawn: readonly string[] = [
   "privacy",
   "security",
   "hacker",
+  "spam",
+  "scam",
+  "cyberbullying",
+  "addicted",
+  "addiction",
+  "identity",
+  "anonymous",
+  "scientific",
+  "experiment",
+  "discovery",
+  "development",
+  "artificial",
+  "diagram",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
