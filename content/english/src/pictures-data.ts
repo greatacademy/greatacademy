@@ -2099,6 +2099,23 @@ export const notDrawn: readonly string[] = [
   "shortage",
   "overcrowded",
   "unemployment",
+  "congestion",
+  "lack",
+  "growth",
+  "beyond",
+  "distance",
+  "architecture",
+  "structure",
+  "construct",
+  "entrance",
+  "downstairs",
+  "exit",
+  "upper",
+  "site",
+  "county",
+  "gap",
+  "throughout",
+  "mayor",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
