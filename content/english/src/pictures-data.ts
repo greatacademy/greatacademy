@@ -1287,6 +1287,15 @@ export const notDrawn: readonly string[] = [
   "interpret",
   "ritual",
   "texture",
+  "clay",
+  "glaze",
+  "glossy",
+  "hue",
+  "tint",
+  "complementary",
+  "pigment",
+  "dye",
+  "blend",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
