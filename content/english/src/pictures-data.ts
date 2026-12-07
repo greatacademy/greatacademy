@@ -1273,6 +1273,20 @@ export const notDrawn: readonly string[] = [
   "spice",
   "luxury",
   "ivory",
+  "profit",
+  "destination",
+  "valuable",
+  "demand",
+  "import",
+  "depart",
+  "custom",
+  "belief",
+  "adopt",
+  "tolerance",
+  "convert",
+  "interpret",
+  "ritual",
+  "texture",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
