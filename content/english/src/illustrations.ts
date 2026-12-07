@@ -849,6 +849,7 @@ export const illustrations: readonly string[] = [
   "word-kite",
   "word-knee",
   "word-knife",
+  "word-label",
   "word-laboratory",
   "word-laborer",
   "word-lair",
