@@ -2262,6 +2262,23 @@ export const notDrawn: readonly string[] = [
   "rule out",
   "think over",
   "come up with",
+  "get along",
+  "look after",
+  "take after",
+  "bring up",
+  "let down",
+  "count on",
+  "stand up for",
+  "look down on",
+  "tell off",
+  "make up",
+  "use up",
+  "run out",
+  "sell out",
+  "die out",
+  "wipe out",
+  "catch up",
+  "keep up",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
