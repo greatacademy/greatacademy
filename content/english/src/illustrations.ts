@@ -1417,6 +1417,15 @@ export const illustrations: readonly string[] = [
   "word-physics",
   "word-geography",
   "word-literature",
+  "word-law",
+  "word-drama",
+  "word-education",
+  "word-term",
+  "word-exam",
+  "word-pass",
+  "word-attention",
+  "word-focus",
+  "word-progress",
 ];
 
 const known = new Set(illustrations);
