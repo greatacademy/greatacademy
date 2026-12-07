@@ -8,8 +8,11 @@ export function reviewXp(topicXp: number): number {
   return Math.max(3, Math.round(topicXp / 3));
 }
 
-/** fullXp is the XP an event's task is worth when done well, before any bonus. */
-export function fullXp(ctx: EngineContext, e: TaskEvent): number {
+/**
+ * fullXp is the XP an event's task is worth when done well, before any bonus. A quiz retake is worth the share of the
+ * answers the last quiz missed, since it earns only those it improves on.
+ */
+export function fullXp(ctx: EngineContext, state: LearnerState, e: TaskEvent): number {
   const topicXp = (id: string) => ctx.graph.graph.topics.get(id)?.xp ?? 0;
   switch (e.type) {
     case "placed":
@@ -18,8 +21,11 @@ export function fullXp(ctx: EngineContext, e: TaskEvent): number {
       return topicXp(e.topic);
     case "review":
       return reviewXp(topicXp(e.topic));
-    case "quiz":
-      return ctx.params.quizXp;
+    case "quiz": {
+      const n = e.results.length;
+      const before = quizBefore(state, e);
+      return n === 0 || before === 0 ? ctx.params.quizXp : Math.round((ctx.params.quizXp * Math.max(0, n - before)) / n);
+    }
     case "reading":
       return ctx.graph.graph.passages.get(e.passage)?.xp ?? 0;
     case "recall":
@@ -28,6 +34,11 @@ export function fullXp(ctx: EngineContext, e: TaskEvent): number {
     case "conversation":
       return e.minutes;
   }
+}
+
+/** quizBefore is how many answers a quiz starts from: the last quiz's correct ones for a retake, none otherwise. */
+function quizBefore(state: LearnerState, e: Extract<TaskEvent, { type: "quiz" }>): number {
+  return e.retake ? (state.lastQuiz?.correct ?? 0) : 0;
 }
 
 /** lessonXp is the XP of a lesson by how it went: a bonus when perfect, full when nearly so, a share when passable, a little when nearly passable. */
@@ -46,7 +57,7 @@ function lessonXp(p: Params, full: number, passed: boolean, asked: number, corre
  */
 function earnedXp(ctx: EngineContext, state: LearnerState, e: TaskEvent): number {
   const { params: p } = ctx;
-  const full = fullXp(ctx, e);
+  const full = fullXp(ctx, state, e);
   switch (e.type) {
     case "placed":
       return 0;
@@ -68,8 +79,7 @@ function earnedXp(ctx: EngineContext, state: LearnerState, e: TaskEvent): number
       const n = e.results.length;
       const correct = e.results.filter((r) => r.correct).length;
       if (n === 0) return 0;
-      const before = e.retake ? (state.lastQuiz?.correct ?? 0) : 0;
-      return Math.round((full * Math.max(0, correct - before)) / n);
+      return Math.round((p.quizXp * Math.max(0, correct - quizBefore(state, e))) / n);
     }
   }
 }
@@ -92,7 +102,7 @@ export function blowOffPenalty(p: Params, count: number, full: number): number {
 /** eventXp is the XP an event changes the state's total by; a blown-off task can lose XP, but the total never falls below zero. */
 export function eventXp(ctx: EngineContext, state: LearnerState, e: EngineEvent): number {
   if (e.type === "retake" || e.type === "reset" || e.type === "skip") return 0;
-  if (e.type !== "placed" && e.blownOff) return 0 - Math.min(state.xp, blowOffPenalty(ctx.params, state.blowOffs, fullXp(ctx, e)));
+  if (e.type !== "placed" && e.blownOff) return 0 - Math.min(state.xp, blowOffPenalty(ctx.params, state.blowOffs, fullXp(ctx, state, e)));
   return earnedXp(ctx, state, e);
 }
 

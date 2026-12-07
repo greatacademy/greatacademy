@@ -63,9 +63,18 @@ describe("the XP of a task", () => {
   });
 
   it("reports what a task is worth, before any bonus", () => {
-    expect(fullXp(ctx, lesson(false, 5, 0))).toBe(full);
-    expect(fullXp(ctx, { type: "quiz", at: T0, results: [] })).toBe(p.quizXp);
-    expect(fullXp(ctx, { type: "placed", at: T0, course: "c", known: [], tested: [] })).toBe(0);
+    expect(fullXp(ctx, initialState, lesson(false, 5, 0))).toBe(full);
+    expect(fullXp(ctx, initialState, { type: "quiz", at: T0, results: [] })).toBe(p.quizXp);
+    expect(fullXp(ctx, initialState, { type: "placed", at: T0, course: "c", known: [], tested: [] })).toBe(0);
+  });
+
+  it("reports a quiz retake as worth the answers the last quiz missed", () => {
+    const results = Array.from({ length: 8 }, (_, i) => ({ topic, correct: i < 7 }));
+    const state: LearnerState = { ...initialState, lastQuiz: { at: T0, topics: results.map(() => topic), correct: 6, followUps: [] } };
+    const retake = { type: "quiz", at: T0, results, retake: true } as const;
+    expect(fullXp(ctx, state, retake)).toBe(Math.round((p.quizXp * 2) / 8));
+    expect(xpOf(retake, state)).toBe(Math.round(p.quizXp / 8));
+    expect(fullXp(ctx, state, { ...retake, retake: false })).toBe(p.quizXp);
   });
 });
 

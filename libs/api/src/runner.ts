@@ -363,7 +363,7 @@ export function closeRecall(
   const reviews = follows.map((r): RecallReview => {
     const xp = eventXp(c.ctx, s, r);
     s = applyEvent(c.ctx, s, r);
-    return { topic: r.topic, correct: r.correct, total: r.total, xp, full: fullXp(c.ctx, r) };
+    return { topic: r.topic, correct: r.correct, total: r.total, xp, full: fullXp(c.ctx, s, r) };
   });
   const result = closed.run.result!;
   const sum = (f: (r: RecallReview) => number) => reviews.reduce((n, r) => n + f(r), 0);
@@ -693,7 +693,7 @@ function closeRun(
     correct: asked.filter((a) => a.correct).length,
     asked: asked.length,
     xp: eventXp(c.ctx, state, event),
-    full: fullXp(c.ctx, event),
+    full: fullXp(c.ctx, state, event),
     blownOff,
     placed,
   };

@@ -281,7 +281,7 @@ Unresolved topics are not counted as gaps, although placement teaches them: coun
 
 ## 10. XP
 
-XP approximates minutes of focused work and is computed from events. A task has a **full XP**: the topic's `xp` for a lesson, max(3, round(xp / 3)) for a review, 15 for a quiz, the passage's `xp` for reading, its minutes for a conversation. What it earns depends on how it went:
+XP approximates minutes of focused work and is computed from events. A task has a **full XP**: the topic's `xp` for a lesson, max(3, round(xp / 3)) for a review, 15 for a quiz and 15 × (questions − correct the first time) / questions for its retake, which can earn no more, the passage's `xp` for reading, its minutes for a conversation. What it earns depends on how it went:
 
 | Task | XP |
 | :--- | :--- |
@@ -294,7 +294,7 @@ XP approximates minutes of focused work and is computed from events. A task has 
 | Passed review, some wrong | Full × fraction correct |
 | Failed review | 0 |
 | Quiz | Full × fraction correct, with no bonus |
-| Quiz retake | Full × (correct − correct the first time) / questions, at least 0 |
+| Quiz retake | 15 × (correct − correct the first time) / questions, at least 0 |
 | Reading, at least half right | Full |
 | Reading, under half right | Full × 0.5 |
 | Conversation with every criterion met | Full, its minutes |
