@@ -89,10 +89,6 @@ export function AnswerInput({
                     aria-checked={selected}
                     disabled={disabled}
                     onClick={() => onChange(String(i))}
-                    onDoubleClick={() => {
-                      onChange(String(i));
-                      onSubmit();
-                    }}
                     className={`flex min-w-0 flex-1 gap-3 rounded-xl border-2 px-4 py-3 text-left transition disabled:cursor-default ${input.value.figures[i] ? "items-start" : "items-center"} ${tone}`}
                   >
                     <span className="flex size-7 shrink-0 items-center justify-center rounded-full border border-line bg-surface text-sm font-medium">
