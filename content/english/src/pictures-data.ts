@@ -2235,6 +2235,18 @@ export const notDrawn: readonly string[] = [
   "celebrity",
   "fame",
   "trend",
+  "variety",
+  "realistic",
+  "impressive",
+  "elegant",
+  "dull",
+  "inspiring",
+  "imaginative",
+  "booking",
+  "admission",
+  "premiere",
+  "venue",
+  "nightlife",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
