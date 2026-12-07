@@ -2116,6 +2116,22 @@ export const notDrawn: readonly string[] = [
   "gap",
   "throughout",
   "mayor",
+  "sting",
+  "heal",
+  "unharmed",
+  "unscathed",
+  "intact",
+  "composure",
+  "poise",
+  "sigh",
+  "clumsy",
+  "casual",
+  "fragile",
+  "hollow",
+  "vacant",
+  "moist",
+  "stained",
+  "gene",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
