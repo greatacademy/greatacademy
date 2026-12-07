@@ -1412,6 +1412,18 @@ export const notDrawn: readonly string[] = [
   "germ",
   "contaminate",
   "magnify",
+  "stain",
+  "sterile",
+  "harmful",
+  "thrive",
+  "resist",
+  "obtain",
+  "consist",
+  "infect",
+  "multiply",
+  "reproduce",
+  "gravity",
+  "rotate",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
