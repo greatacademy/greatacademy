@@ -1194,6 +1194,19 @@ export const notDrawn: readonly string[] = [
   "flow",
   "react",
   "reflex",
+  "sensation",
+  "numb",
+  "fuel",
+  "solar",
+  "electricity",
+  "appliance",
+  "transparent",
+  "opaque",
+  "translucent",
+  "beam",
+  "vibrate",
+  "spectrum",
+  "glare",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */

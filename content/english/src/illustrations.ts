@@ -1537,6 +1537,13 @@ export const illustrations: readonly string[] = [
   "word-retina",
   "word-eardrum",
   "word-nostril",
+  "word-iris",
+  "word-turbine",
+  "word-generator",
+  "word-spark",
+  "word-insulate",
+  "word-lens",
+  "word-prism",
 ];
 
 const known = new Set(illustrations);
