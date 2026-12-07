@@ -19,7 +19,7 @@ import { levelSixPlan } from "../level-6/plan.ts";
 import { levelSevenPlan } from "../level-7/plan.ts";
 import { levelEightPlan } from "../level-8/plan.ts";
 import { levelNinePlan } from "../level-9/plan.ts";
-import { HAND_BATCH, type HandTask, handSteps, handTopic, medians, strokeCount, wordTask } from "./hand.ts";
+import { HAND_BATCH, type HandTask, handLanes, handSteps, handTopic, medians, strokeCount, wordTask } from "./hand.ts";
 import { nativeHandExamples } from "./writing.ts";
 
 /** WRITTEN_BY_LEVEL is how many characters a learner writes by the end of each level, from level 1. */
@@ -161,16 +161,19 @@ const listed = (chars: readonly LevelOneCharacter[]): Text =>
     chars.map((c) => `- **${c.char}**（${c.reading}，${strokeCount(c.char)} 画）${c.meaning["zh-CN"]}`).join("\n"),
   );
 
-/** levelHandwritingByLevel are each level's writing batches, in order; each follows the batch before it, across levels. */
+/**
+ * levelHandwritingByLevel are each level's writing batches, in order. A batch builds on stroke order in level 1 and on its
+ * lane of the level before after it (handLanes), and on the latest character batch of each level its characters are
+ * taught in; it does not follow the batch before it in its level.
+ */
 export const levelHandwritingByLevel: readonly { readonly level: number; readonly batches: readonly LevelHandBatch[] }[] = (() => {
   const all = levelNinePlan.characters;
   const order = [...all.keys()];
-  let previous: string | undefined;
-  // The latest character batch of each level an earlier writing batch needs: those before it are implied.
-  const needed = new Map<number, number>();
+  let before: readonly string[] = [];
   return WRITTEN_BY_LEVEL.map((upTo, i) => {
     const level = i + 1;
     const from = i === 0 ? 0 : WRITTEN_BY_LEVEL[i - 1]!;
+    const lanes = handLanes(before, Math.ceil((upTo - from) / HAND_BATCH));
     const batches: LevelHandBatch[] = [];
     for (let k = from; k < upTo; k += HAND_BATCH) {
       const chars = order.slice(k, Math.min(k + HAND_BATCH, upTo)).map((char) => {
@@ -187,10 +190,7 @@ export const levelHandwritingByLevel: readonly { readonly level: number; readonl
         const { level: from, batch } = taughtIn.get(c.char)!;
         latest.set(from, Math.max(latest.get(from) ?? 0, batch));
       }
-      const reading = [...latest]
-        .filter(([from, batch]) => batch > (needed.get(from) ?? 0))
-        .map(([from, batch]) => levelCharacterId(from, batch));
-      for (const [from, batch] of latest) needed.set(from, Math.max(needed.get(from) ?? 0, batch));
+      const reading = [...latest].map(([from, batch]) => levelCharacterId(from, batch));
       // Character by character within each round of tasks, so consecutive seeds never show the same character.
       const each = chars.map((c) => tasksOf(c, level));
       const tasks = Array.from({ length: TASKS }, (_, r) => each.map((x) => x[r]!)).flat();
@@ -201,14 +201,14 @@ export const levelHandwritingByLevel: readonly { readonly level: number; readonl
         chars.map((c) => c.char),
         tasks,
         listed(chars),
-        // The first writing of level 1 follows the topics of strokes, whose names its explanations use.
-        [...(previous ? [previous] : ["strokes-order"]), ...reading],
+        // The writing of level 1 follows the topics of strokes, whose names its explanations use.
+        [...(i === 0 ? ["strokes-order"] : lanes[batches.length]!), ...reading],
         // The native writing courses write many of these characters too; this course takes other examples.
         nativeHandExamples,
       );
       batches.push({ level, topic, chars });
-      previous = id;
     }
+    before = batches.map((b) => b.topic.id);
     return { level, batches };
   });
 })();

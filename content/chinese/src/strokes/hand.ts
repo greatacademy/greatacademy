@@ -313,7 +313,8 @@ function buildHandTopic(
         handGenerator(tasks, true),
       ),
       // A character written wrong from memory is a matter of hand and stroke order, not of reading: a failed lesson waits
-      // for a review of the writing before it, or of stroke order for the first, not of the characters it reads.
+      // for a review of the writing it builds on (handLanes), or of stroke order in the first grade, not of the characters
+      // it reads.
       {
         ...point(
           `${id}-writing`,
@@ -324,10 +325,25 @@ function buildHandTopic(
           ),
           handGenerator(tasks, false),
         ),
-        keyPrerequisites: prerequisites.slice(0, 1),
+        keyPrerequisites: prerequisites.filter(handPrerequisite),
       },
     ],
   };
+}
+
+/** handPrerequisite tells whether a prerequisite of a writing topic is of the hand: writing, or strokes and their order. */
+const handPrerequisite = (id: string): boolean => /^(writing-characters-|level-\d+-handwriting-|strokes-)/.test(id);
+
+/**
+ * handLanes gives each of a grade's count writing batches the batches of the grade before that it builds on: those
+ * before are shared out among them in order, each to one, and a batch left without one takes the one at its place. A
+ * grade's batches do not follow each other, so a failed lesson holds back no other of its grade, while every batch of
+ * the grade before stays below the grade, its foundation.
+ */
+export function handLanes(before: readonly string[], count: number): string[][] {
+  const lanes: string[][] = Array.from({ length: count }, () => []);
+  for (const [j, id] of before.entries()) lanes[Math.floor((j * count) / before.length)]!.push(id);
+  return lanes.map((lane, k) => (lane.length > 0 || before.length === 0 ? lane : [before[Math.floor((k * before.length) / count)]!]));
 }
 
 /** handTopic builds a writing topic, keeping its problem banks only while they are used (see slimmed). */

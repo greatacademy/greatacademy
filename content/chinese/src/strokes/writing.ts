@@ -9,12 +9,12 @@ import { type TopicDef, t } from "@ga/content";
 
 import { recognitionByGrade, recognitionId } from "../characters/index.ts";
 import type { CharacterEntry } from "../characters/recognition.ts";
-import { HAND_BATCH, handExample, handTopic, medians, strokeCount, wordTask } from "./hand.ts";
+import { HAND_BATCH, handExample, handLanes, handTopic, medians, strokeCount, wordTask } from "./hand.ts";
 
 /** WRITTEN_BY_GRADE is how many characters a learner writes by the end of each grade, from grade 1. */
 export const WRITTEN_BY_GRADE = [400, 800, 1200, 1600, 2050, 2500, 2670, 2830, 3000] as const;
 
-/** FIRST_PREREQUISITE is the topic of stroke order the first writing batch follows. */
+/** FIRST_PREREQUISITE is the topic of stroke order the writing batches of the first grade follow. */
 const FIRST_PREREQUISITE = "strokes-order";
 
 const NUMERALS = ["零", "一", "二", "三", "四", "五", "六", "七", "八", "九"];
@@ -79,15 +79,18 @@ const nativeOrder: readonly string[] = (() => {
   return written;
 })();
 
-/** handwritingByGrade are each grade's writing batches, in order; each follows the batch before it, across grades. */
+/**
+ * handwritingByGrade are each grade's writing batches, in order. A batch builds on stroke order in the first grade and on
+ * its lane of the grade before after it (handLanes), and on the latest recognition batch of each grade its characters are
+ * read in; it does not follow the batch before it in its grade.
+ */
 export const handwritingByGrade: readonly { readonly grade: number; readonly batches: readonly HandBatch[] }[] = (() => {
   const order = nativeOrder;
-  let previous = FIRST_PREREQUISITE;
-  // The latest recognition batch of each grade an earlier writing batch needs: those before it are implied.
-  const needed = new Map<number, number>();
+  let before: readonly string[] = [];
   return WRITTEN_BY_GRADE.map((upTo, g) => {
     const grade = g + 1;
     const from = g === 0 ? 0 : WRITTEN_BY_GRADE[g - 1]!;
+    const lanes = handLanes(before, Math.ceil((upTo - from) / HAND_BATCH));
     const batches: HandBatch[] = [];
     for (let i = from; i < upTo; i += HAND_BATCH) {
       const entries = order.slice(i, Math.min(i + HAND_BATCH, upTo)).map((c) => {
@@ -103,19 +106,17 @@ export const handwritingByGrade: readonly { readonly grade: number; readonly bat
         const { grade: from, batch } = recognizedIn.get(e.char)!;
         latest.set(from, Math.max(latest.get(from) ?? 0, batch));
       }
-      const reading = [...latest]
-        .filter(([from, batch]) => batch > (needed.get(from) ?? 0))
-        .map(([from, batch]) => recognitionId(from, batch));
-      for (const [from, batch] of latest) needed.set(from, Math.max(needed.get(from) ?? 0, batch));
+      const reading = [...latest].map(([from, batch]) => recognitionId(from, batch));
+      const writing = g === 0 ? [FIRST_PREREQUISITE] : lanes[batches.length]!;
       const topic = nativeTopic(
         id,
         t(`Grade ${grade} Writing, Set ${batches.length + 1}`, `${NUMERALS[grade]}年级写字 第${batches.length + 1}组`),
         entries,
-        [previous, ...reading],
+        [...writing, ...reading],
       );
       batches.push({ grade, topic, entries });
-      previous = id;
     }
+    before = batches.map((b) => b.topic.id);
     return { grade, batches };
   });
 })();
