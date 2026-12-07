@@ -1127,6 +1127,19 @@ export const notDrawn: readonly string[] = [
   "realize",
   "believe",
   "consider",
+  "prefer",
+  "within",
+  "might",
+  "whom",
+  "although",
+  "though",
+  "however",
+  "unless",
+  "either",
+  "neither",
+  "whether",
+  "act",
+  "case",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
