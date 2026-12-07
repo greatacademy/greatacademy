@@ -1546,6 +1546,14 @@ export const illustrations: readonly string[] = [
   "word-prism",
   "word-lumberjack",
   "word-disguise",
+  "word-knight",
+  "word-armor",
+  "word-moat",
+  "word-drawbridge",
+  "word-banner",
+  "word-shield",
+  "word-monastery",
+  "word-monk",
 ];
 
 const known = new Set(illustrations);
