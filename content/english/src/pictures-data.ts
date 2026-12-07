@@ -991,6 +991,22 @@ export const notDrawn: readonly string[] = [
   "celebrate",
   "tradition",
   "traditional",
+  "parade",
+  "decorate",
+  "wedding",
+  "anniversary",
+  "magic",
+  "christmas",
+  "cartoon",
+  "opera",
+  "folk",
+  "present",
+  "honor",
+  "congratulations",
+  "invitation",
+  "special",
+  "surprise",
+  "luck",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
