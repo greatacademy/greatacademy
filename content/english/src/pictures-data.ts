@@ -940,6 +940,22 @@ export const notDrawn: readonly string[] = [
   "chat",
   "information",
   "contact",
+  "social",
+  "network",
+  "address",
+  "explain",
+  "mean",
+  "true",
+  "communication",
+  "invent",
+  "inventor",
+  "power",
+  "electric",
+  "useful",
+  "already",
+  "yet",
+  "communicate",
+  "control",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
