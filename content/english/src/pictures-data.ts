@@ -2220,6 +2220,21 @@ export const notDrawn: readonly string[] = [
   "creativity",
   "masterpiece",
   "plot",
+  "theme",
+  "lyrics",
+  "album",
+  "tune",
+  "poetry",
+  "fiction",
+  "biography",
+  "chapter",
+  "tale",
+  "fantasy",
+  "entertainment",
+  "leisure",
+  "celebrity",
+  "fame",
+  "trend",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
