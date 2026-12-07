@@ -1377,6 +1377,13 @@ export const illustrations: readonly string[] = [
   "word-mooncake",
   "word-envelope",
   "word-hug",
+  "word-everybody",
+  "word-host",
+  "word-discussion",
+  "word-introduction",
+  "word-couple",
+  "word-cooperate",
+  "word-bully",
 ];
 
 const known = new Set(illustrations);
