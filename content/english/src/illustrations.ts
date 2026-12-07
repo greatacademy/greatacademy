@@ -1325,6 +1325,12 @@ export const illustrations: readonly string[] = [
   "word-sunrise",
   "word-earthquake",
   "word-smoke",
+  "word-root",
+  "word-branch",
+  "word-bush",
+  "word-rainbow",
+  "word-sunflower",
+  "word-bamboo",
 ];
 
 const known = new Set(illustrations);

@@ -837,6 +837,20 @@ export const notDrawn: readonly string[] = [
   "create",
   "climate",
   "environment",
+  "pollute",
+  "recycle",
+  "waste",
+  "pick",
+  "nature",
+  "natural",
+  "could",
+  "ever",
+  "even",
+  "still",
+  "else",
+  "around",
+  "across",
+  "through",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
