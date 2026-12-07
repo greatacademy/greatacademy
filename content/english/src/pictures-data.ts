@@ -2247,6 +2247,21 @@ export const notDrawn: readonly string[] = [
   "premiere",
   "venue",
   "nightlife",
+  "set-off",
+  "put-off",
+  "call-off",
+  "give-up",
+  "give-in",
+  "drop-out",
+  "step-down",
+  "back-down",
+  "figure-out",
+  "deal-with",
+  "find-out",
+  "look-into",
+  "rule-out",
+  "think-over",
+  "come-up-with",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
