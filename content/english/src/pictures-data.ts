@@ -1742,6 +1742,21 @@ export const notDrawn: readonly string[] = [
   "specialist",
   "diagnose",
   "workout",
+  "marathon",
+  "lap",
+  "vitamin",
+  "protein",
+  "calorie",
+  "nutrition",
+  "vegetarian",
+  "junk",
+  "organic",
+  "fiber",
+  "mental",
+  "tense",
+  "depressed",
+  "mood",
+  "breathe",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
