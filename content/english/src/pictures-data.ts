@@ -1459,6 +1459,21 @@ export const notDrawn: readonly string[] = [
   "liberty",
   "codex",
   "highland",
+  "rugged",
+  "altitude",
+  "elevation",
+  "terrain",
+  "lowland",
+  "steep",
+  "settlement",
+  "decline",
+  "advanced",
+  "isolate",
+  "abandon",
+  "prosper",
+  "endure",
+  "unite",
+  "rival",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
