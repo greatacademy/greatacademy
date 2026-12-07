@@ -1347,6 +1347,22 @@ export const notDrawn: readonly string[] = [
   "runoff",
   "condense",
   "freshwater",
+  "groundwater",
+  "tide",
+  "aquifer",
+  "salinity",
+  "watershed",
+  "portion",
+  "majority",
+  "minority",
+  "available",
+  "approximately",
+  "abundant",
+  "fraction",
+  "entire",
+  "remainder",
+  "toxic",
+  "sewage",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
