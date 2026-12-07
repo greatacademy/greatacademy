@@ -1170,6 +1170,17 @@ export const notDrawn: readonly string[] = [
   "harsh",
   "zone",
   "typical",
+  "distinguish",
+  "differ",
+  "identical",
+  "rare",
+  "resemble",
+  "varied",
+  "pulse",
+  "tissue",
+  "immune",
+  "organ",
+  "saliva",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */

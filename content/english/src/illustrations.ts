@@ -1521,6 +1521,15 @@ export const illustrations: readonly string[] = [
   "word-moderate",
   "word-unique",
   "word-opposite",
+  "word-spine",
+  "word-skeleton",
+  "word-artery",
+  "word-vein",
+  "word-ligament",
+  "word-injury",
+  "word-recover",
+  "word-vaccine",
+  "word-muscle",
 ];
 
 const known = new Set(illustrations);
