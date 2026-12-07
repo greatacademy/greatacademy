@@ -1363,6 +1363,22 @@ export const notDrawn: readonly string[] = [
   "remainder",
   "toxic",
   "sewage",
+  "purify",
+  "desalination",
+  "drainage",
+  "solution",
+  "property",
+  "substance",
+  "particle",
+  "mass",
+  "volume",
+  "mixture",
+  "dissolve",
+  "evaporate",
+  "dense",
+  "physical",
+  "reaction",
+  "ingredient",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
