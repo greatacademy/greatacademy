@@ -1166,6 +1166,9 @@ export const notDrawn: readonly string[] = [
   "summit",
   "fault",
   "scarce",
+  "frigid",
+  "harsh",
+  "zone",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
