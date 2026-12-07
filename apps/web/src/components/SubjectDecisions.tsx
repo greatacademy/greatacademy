@@ -87,26 +87,29 @@ export function ForecastCard({ d, learnerId }: { d: GetDashboardResponse; learne
   };
   return (
     <Card className="space-y-3 p-5">
-      <div className="flex items-center justify-between gap-2 text-sm text-muted">
+      <div className="flex flex-wrap items-center justify-between gap-x-2 gap-y-1 text-sm text-muted">
         <span className="flex items-center gap-2">
-          <CalendarCheck size={18} /> {m.forecast}
-          <Popover.Root>
-            <Popover.Trigger aria-label={m.forecastHowLabel} className="text-muted hover:text-ink">
-              <Info size={16} />
-            </Popover.Trigger>
-            <Popover.Portal>
-              <Popover.Positioner side="bottom" align="start" sideOffset={4} className="z-50">
-                <Popover.Popup className="max-w-72 rounded-xl border border-line bg-surface p-3 text-sm text-ink shadow-lg outline-none">
-                  {m.forecastHow}
-                </Popover.Popup>
-              </Popover.Positioner>
-            </Popover.Portal>
-          </Popover.Root>
+          <CalendarCheck size={18} className="shrink-0" />
+          <span className="whitespace-nowrap">
+            {m.forecast}
+            <Popover.Root>
+              <Popover.Trigger aria-label={m.forecastHowLabel} className="ml-1 inline-flex align-[-3px] text-muted hover:text-ink">
+                <Info size={16} />
+              </Popover.Trigger>
+              <Popover.Portal>
+                <Popover.Positioner side="bottom" align="start" sideOffset={4} className="z-50">
+                  <Popover.Popup className="max-w-72 rounded-xl border border-line bg-surface p-3 text-sm text-ink shadow-lg outline-none">
+                    {m.forecastHow}
+                  </Popover.Popup>
+                </Popover.Positioner>
+              </Popover.Portal>
+            </Popover.Root>
+          </span>
         </span>
         {d.canDecide && !d.finished && (
           <button
             type="button"
-            className="text-accent"
+            className="shrink-0 text-accent"
             onClick={() => {
               setValue(d.endDate);
               setFailed(false);
