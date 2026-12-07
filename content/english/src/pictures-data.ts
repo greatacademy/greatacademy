@@ -1984,6 +1984,19 @@ export const notDrawn: readonly string[] = [
   "boarding",
   "medieval",
   "magnificent",
+  "spectacular",
+  "picturesque",
+  "charming",
+  "industrial",
+  "isolated",
+  "coastal",
+  "fare",
+  "detour",
+  "toll",
+  "garnish",
+  "marinate",
+  "roast",
+  "batter",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
