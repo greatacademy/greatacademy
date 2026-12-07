@@ -1181,6 +1181,19 @@ export const notDrawn: readonly string[] = [
   "immune",
   "organ",
   "saliva",
+  "oxygen",
+  "digest",
+  "endurance",
+  "system",
+  "respond",
+  "function",
+  "essential",
+  "supply",
+  "maintain",
+  "regulate",
+  "flow",
+  "react",
+  "reflex",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */

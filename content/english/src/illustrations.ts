@@ -1530,6 +1530,13 @@ export const illustrations: readonly string[] = [
   "word-recover",
   "word-vaccine",
   "word-muscle",
+  "word-hygiene",
+  "word-posture",
+  "word-pupil",
+  "word-nerve",
+  "word-retina",
+  "word-eardrum",
+  "word-nostril",
 ];
 
 const known = new Set(illustrations);
