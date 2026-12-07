@@ -1823,6 +1823,18 @@ export const notDrawn: readonly string[] = [
   "dump",
   "poison",
   "damp",
+  "muggy",
+  "chilly",
+  "breezy",
+  "stray",
+  "tame",
+  "purr",
+  "growl",
+  "bulletin",
+  "headline",
+  "editor",
+  "channel",
+  "broadcast",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
