@@ -2312,6 +2312,19 @@ export const notDrawn: readonly string[] = [
   "heir",
   "tribute",
   "sovereign",
+  "nostalgic",
+  "wistful",
+  "somber",
+  "jubilant",
+  "bleak",
+  "serene",
+  "ominous",
+  "whimsical",
+  "melancholy",
+  "exuberant",
+  "radiant",
+  "dazzling",
+  "gloom",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
