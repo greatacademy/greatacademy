@@ -23,8 +23,13 @@ export interface Params {
   /** minSpeed and maxSpeed bound a learner's speed on a topic. */
   readonly minSpeed: number;
   readonly maxSpeed: number;
-  /** placedRepNum is the repetition number of topics the diagnostic places as known. */
+  /** placedRepNum is the repetition number of topics the diagnostic places as known, the latest of them in teaching order. */
   readonly placedRepNum: number;
+  /**
+   * placedDeepRepNum is the repetition number of the earliest topic a diagnostic places as known; those between take
+   * first intervals evenly between the two, so a placement does not come due all at once.
+   */
+  readonly placedDeepRepNum: number;
   /** supplementalMinTopics is how many gaps below what a diagnosed learner knows call for a supplemental diagnostic. */
   readonly supplementalMinTopics: number;
   /**
@@ -169,6 +174,7 @@ export const defaultParams: Params = {
   minSpeed: 0.5,
   maxSpeed: 1.5,
   placedRepNum: 1,
+  placedDeepRepNum: 3,
   supplementalMinTopics: 2,
   diagnosticMinQuestions: 20,
   diagnosticMaxQuestions: 60,

@@ -168,6 +168,26 @@ function startOver(state: LearnerState, e: StartOverEvent): LearnerState {
   return { ...state, topics, diagnosed: state.diagnosed.filter((c) => c !== e.course) };
 }
 
+/**
+ * placementDepth gives each topic a placement places firmly its depth among them, by teaching order: 0 for the latest, 1
+ * for the earliest. A topic far below the newest placed ones was answered for, or inferred from, every topic above it.
+ */
+function placementDepth(g: EngineGraph, topics: readonly string[]): Map<string, number> {
+  const rank = new Map(g.graph.order.map((t, i) => [t, i]));
+  const sorted = [...new Set(topics)].sort((a, b) => rank.get(b)! - rank.get(a)!);
+  return new Map(sorted.map((t, i) => [t, sorted.length > 1 ? i / (sorted.length - 1) : 0]));
+}
+
+/**
+ * placedRepNum is the repetition number of a topic placed at a depth: its first interval lies evenly between those of
+ * placedRepNum and placedDeepRepNum, so the reviews of a placement are spread over days rather than due on one.
+ */
+function placedRepNum(p: Params, depth: number): number {
+  const days = (r: number) => p.baseIntervalDays * p.intervalGrowth ** r;
+  const interval = days(p.placedRepNum) + depth * (days(p.placedDeepRepNum) - days(p.placedRepNum));
+  return Math.log(interval / p.baseIntervalDays) / Math.log(p.intervalGrowth);
+}
+
 function applyTask(ctx: EngineContext, state: LearnerState, e: TaskEvent): LearnerState {
   const { params: p, graph: g } = ctx;
   const xp = state.xp + eventXp(ctx, state, e);
@@ -178,9 +198,14 @@ function applyTask(ctx: EngineContext, state: LearnerState, e: TaskEvent): Learn
       const supplemented = e.checked ? [...new Set([...(state.supplemented ?? []), ...e.checked])] : state.supplemented;
       let next: LearnerState = { ...state, diagnosed, ...(supplemented && { supplemented }) };
       const conditional = new Set(e.conditional ?? []);
+      const depth = placementDepth(
+        g,
+        e.known.filter((t) => !state.topics[t]?.learned && g.graph.topics.has(t) && !conditional.has(t)),
+      );
       for (const t of e.known) {
         if (next.topics[t]?.learned || !g.graph.topics.has(t)) continue;
-        const s = { ...newTopicState(e.at, p.placedRepNum + (tested.has(t) ? 0.5 : 0), 1, true), placedIn: e.course };
+        const repNum = placedRepNum(p, depth.get(t) ?? 0) + (tested.has(t) ? 0.5 : 0);
+        const s = { ...newTopicState(e.at, repNum, 1, true), placedIn: e.course };
         next = setTopic(next, t, conditional.has(t) ? { ...s, conditional: true } : s);
       }
       return next;

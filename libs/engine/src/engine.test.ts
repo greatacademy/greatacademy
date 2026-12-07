@@ -16,7 +16,7 @@ import { ctx, graph, planner } from "./fixture.test-util.ts";
 import { answerLesson, type LessonProgress, lessonKind, lessonSpeed, startLesson } from "./lesson.ts";
 import { DAY, defaultParams as p } from "./params.ts";
 import { creditedCorrect, reviewOutcome, reviewPlan, reviewResult } from "./review.ts";
-import { dueAt, initialState, isDue, type LearnerState, memory, newTopicState } from "./state.ts";
+import { dueAt, initialState, intervalMs, isDue, type LearnerState, memory, newTopicState } from "./state.ts";
 import {
   compressReviews,
   diagnosticCandidates,
@@ -393,8 +393,20 @@ describe("events", () => {
   it("places known topics and marks the course diagnosed", () => {
     const s = applyEvent(ctx, initialState, { type: "placed", at: T0, course: "course", known: ["a", "b"], tested: ["b"] });
     expect(s.diagnosed).toEqual(["course"]);
-    expect(s.topics.a).toMatchObject({ learned: true, placed: true, repNum: 1 });
-    expect(s.topics.b!.repNum).toBe(1.5);
+    // b, the later, is placed at placedRepNum, half a repetition more for being asked; a, the earlier, at placedDeepRepNum.
+    expect(s.topics.a).toMatchObject({ learned: true, placed: true });
+    expect(s.topics.a!.repNum).toBeCloseTo(3);
+    expect(s.topics.b!.repNum).toBeCloseTo(1.5);
+  });
+  it("spreads the first reviews of a placement evenly, the earliest topics last, and checks conditional ones first", () => {
+    const known = ["a", "b", "c", "d", "e"];
+    const s = applyEvent(ctx, initialState, { type: "placed", at: T0, course: "course", known, tested: [], conditional: ["e"] });
+    // a to d are placed firmly: their first intervals run evenly from 2.5 days (d) to 15.625 days (a).
+    const days = known.map((t) => intervalMs(p, s.topics[t]!.repNum) / DAY);
+    expect(days[3]).toBeCloseTo(2.5);
+    expect(days[2]! - days[3]!).toBeCloseTo(days[0]! - days[1]!);
+    expect(days[0]).toBeCloseTo(15.625);
+    expect(s.topics.e!.repNum).toBeCloseTo(1);
   });
   it("learns a topic on a passed lesson and credits what it encompasses", () => {
     const s0 = learnedState(["a", "b"]);
