@@ -1957,6 +1957,17 @@ export const notDrawn: readonly string[] = [
   "itinerary",
   "visa",
   "exchange",
+  "adventure",
+  "unforgettable",
+  "breathtaking",
+  "cuisine",
+  "flavor",
+  "dessert",
+  "tip",
+  "appetite",
+  "bar",
+  "eve",
+  "merry",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
