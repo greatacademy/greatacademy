@@ -1600,6 +1600,23 @@ export const notDrawn: readonly string[] = [
   "tutor",
   "professor",
   "lecturer",
+  "counselor",
+  "scholarship",
+  "certificate",
+  "diploma",
+  "dormitory",
+  "economics",
+  "philosophy",
+  "psychology",
+  "engineering",
+  "politics",
+  "intelligent",
+  "talented",
+  "independent",
+  "thoughtful",
+  "neat",
+  "eager",
+  "capable",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
