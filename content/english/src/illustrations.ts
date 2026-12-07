@@ -1162,6 +1162,7 @@ export const illustrations: readonly string[] = [
   "word-tall",
   "word-talon",
   "word-tape",
+  "word-target",
   "word-taxi",
   "word-tea",
   "word-teach",
