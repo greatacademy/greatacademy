@@ -1365,6 +1365,11 @@ export const illustrations: readonly string[] = [
   "word-television",
   "word-tool",
   "word-motor",
+  "word-mobile",
+  "word-radio",
+  "word-bell",
+  "word-lantern",
+  "word-firework",
 ];
 
 const known = new Set(illustrations);
