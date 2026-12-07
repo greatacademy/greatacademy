@@ -1512,6 +1512,15 @@ export const illustrations: readonly string[] = [
   "word-floe",
   "word-rainfall",
   "word-savanna",
+  "word-temperate",
+  "word-arctic",
+  "word-antarctic",
+  "word-grassland",
+  "word-biome",
+  "word-extreme",
+  "word-moderate",
+  "word-unique",
+  "word-opposite",
 ];
 
 const known = new Set(illustrations);
