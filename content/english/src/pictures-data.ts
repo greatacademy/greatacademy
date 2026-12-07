@@ -2150,6 +2150,23 @@ export const notDrawn: readonly string[] = [
   "indicate",
   "ensure",
   "explorer",
+  "patent",
+  "prototype",
+  "genius",
+  "innovation",
+  "invention",
+  "brilliant",
+  "percentage",
+  "rate",
+  "dozen",
+  "billion",
+  "plus",
+  "per",
+  "base",
+  "basis",
+  "addition",
+  "advance",
+  "exist",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
