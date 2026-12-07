@@ -1397,6 +1397,21 @@ export const notDrawn: readonly string[] = [
   "procedure",
   "outcome",
   "confirm",
+  "determine",
+  "trial",
+  "precise",
+  "consistent",
+  "category",
+  "classify",
+  "bacteria",
+  "microbe",
+  "fungus",
+  "yeast",
+  "membrane",
+  "nucleus",
+  "germ",
+  "contaminate",
+  "magnify",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
