@@ -26,7 +26,6 @@ Tired students do worse in school. They forget more, get sick more often and hav
 A later start would mean changing bus routes and practice times, and that will take work. But the goal of a school is to help students learn, and students learn best when they are awake. It is time for our school board to change the bell.`,
       topics: [claims],
       glossed: ["tempers", "attendance"],
-      xp: 5,
       questions: [
         {
           prompt: t("What is the writer's claim?", "作者的论点是什么？"),
@@ -104,7 +103,6 @@ Nadia Haddad`,
       topics: [claims],
       names: ["Nadia", "Haddad"],
       glossed: ["council", "sincerely"],
-      xp: 5,
       questions: [
         {
           prompt: t("What does Nadia want the town council to do?", "纳迪娅想让镇议会做什么？"),
@@ -184,7 +182,6 @@ She erased the board. "Now each of you write one claim about our school. It must
 Leo frowned at his paper. It was harder than it looked.`,
       topics: [claims],
       names: ["Okafor", "Okafor's", "Leo", "Priya"],
-      xp: 5,
       questions: [
         {
           prompt: t('Why is "Pizza is served on Fridays" not a claim worth arguing?', "为什么“周五供应比萨”不是值得争论的论点？"),
@@ -253,7 +250,6 @@ Trees cost little, grow for a hundred years and make every street better. Let's 
       topics: [support, claimsSome],
       names: ["Elm", "Market"],
       glossed: ["oaks", "degrees", "temperature", "measured", "shady"],
-      xp: 5,
       questions: [
         {
           prompt: t("Which is the strongest evidence for the claim that trees cool streets?", "哪一条是证明树能让街道降温的最有力证据？"),
@@ -328,7 +324,6 @@ Others say that phones are useful for schoolwork, for looking things up or using
 Lessons are short, and every interruption costs a little of them. Locking phones away for the day is a small price for a classroom where everyone can pay attention.`,
       topics: [support, claimsSome],
       glossed: ["lockers", "interruption", "interrupted", "emergency", "laptop", "laptops", "calculator"],
-      xp: 5,
       questions: [
         {
           prompt: t("Which evidence does the writer use to support the claim?", "作者用什么证据来支持论点？"),
@@ -406,7 +401,6 @@ There is also the problem of tired students. Adding an hour to each school day m
 So the reasoning goes like this. The goal of a school week is learning. A four-day week saves little money, puts a heavy load on families and makes the school day too long for young learners. A plan that hurts learning to save a little money is not a good plan.`,
       topics: [reasoning, supportSome],
       glossed: ["babysit", "heating", "heated"],
-      xp: 5,
       questions: [
         {
           prompt: t("Which statement links the writer's reasons to the claim?", "哪句话把作者的理由和论点联系起来？"),
@@ -491,7 +485,6 @@ Marcus thought about it. Then he tried again.
 His mother smiled. "Now," she said, "that is an argument. Let's talk about it."`,
       topics: [reasoning, claimsSome],
       names: ["Marcus", "Garcias", "Lin"],
-      xp: 5,
       questions: [
         {
           prompt: t('What is wrong with "Everyone in my class has one" as a reason?', "“我们班每个人都有狗”作为理由有什么问题？"),
@@ -574,7 +567,6 @@ There is also the question of fairness. Some students have quiet homes and paren
 Keeping skills fresh is important. So is giving students time to be young. We can do both, by keeping homework to the school week.`,
       topics: [rebuttals, reasoningSome],
       glossed: ["fairness", "concern"],
-      xp: 5,
       questions: [
         {
           prompt: t("What counterclaim does the writer answer?", "作者回应了哪个反方观点？"),
@@ -647,7 +639,6 @@ So the case for the parking lot rests on one fact that misses the point and one 
       topics: [rebuttals, supportSome],
       names: ["Hill"],
       glossed: ["paved", "paving", "profit", "downtown"],
-      xp: 5,
       questions: [
         {
           prompt: t("What are the two points made by those who favor the parking lot?", "支持建停车场的人提出了哪两点？"),
@@ -720,7 +711,6 @@ The second letter: "I understand why turf sounds good after a rainy spring. But 
 Both writers want a field students can use. They disagree about which choice serves that goal best over many years.`,
       topics: [rebuttals, supportSome, reasoningSome],
       glossed: ["artificial", "turf", "drainage", "mowing", "recycled", "canceled", "expense"],
-      xp: 5,
       questions: [
         {
           prompt: t("What does the second writer do before arguing against turf?", "第二位作者在反对人造草坪之前做了什么？"),

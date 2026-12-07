@@ -51,7 +51,6 @@ interface Judged {
   readonly intro: Text;
   readonly prerequisites: readonly string[];
   readonly encompasses: TopicDef["encompasses"];
-  readonly xp: number;
   readonly criteria: readonly [string, string, string];
   readonly bank: readonly WritingItem[];
   readonly limits: WritingLimits;
@@ -67,7 +66,6 @@ function judged(spec: Judged, practiceOnly = false): TopicDef {
     intro: spec.intro,
     prerequisites: [...spec.prerequisites],
     encompasses: spec.encompasses,
-    xp: spec.xp,
     strand: "writing",
     ...(practiceOnly && { practiceOnly: true }),
     criteria: spec.criteria.map(criterion),
@@ -94,7 +92,6 @@ export const laterWritingTopics: readonly GradeTopic[] = [
       ),
       prerequisites: ["writing-6-scene"],
       encompasses: [{ topic: "writing-5-person", weight: 0.2 }],
-      xp: 26,
       criteria: ["zh7-center-clear", "zh7-center-material", "zh7-center-emphasis"],
       bank: centerBank,
       limits: { minWords: 450, maxChars: 3000 },
@@ -159,7 +156,6 @@ export const laterWritingTopics: readonly GradeTopic[] = [
       ),
       prerequisites: ["writing-7-center"],
       encompasses: [{ topic: "writing-7-center", weight: 0.3 }],
-      xp: 26,
       criteria: ["zh7-detail-telling", "zh7-detail-meaning", "zh7-detail-whole"],
       bank: detailBank,
       limits: { minWords: 450, maxChars: 3000 },
@@ -224,7 +220,6 @@ export const laterWritingTopics: readonly GradeTopic[] = [
       ),
       prerequisites: ["writing-5-explain", "writing-7-center"],
       encompasses: [{ topic: "writing-5-explain", weight: 0.3 }],
-      xp: 26,
       criteria: ["zh8-explain-feature", "zh8-explain-order", "zh8-explain-accurate"],
       bank: explainOrderBank,
       limits: { minWords: 400, maxChars: 2800 },
@@ -289,7 +284,6 @@ export const laterWritingTopics: readonly GradeTopic[] = [
       ),
       prerequisites: ["writing-6-argue", "writing-7-center"],
       encompasses: [{ topic: "writing-6-argue", weight: 0.2 }],
-      xp: 24,
       criteria: ["zh8-speech-audience", "zh8-speech-view", "zh8-speech-spoken"],
       bank: speechBank,
       limits: { minWords: 400, maxChars: 2800 },
@@ -354,7 +348,6 @@ export const laterWritingTopics: readonly GradeTopic[] = [
       ),
       prerequisites: ["writing-8-speech", "writing-8-explain"],
       encompasses: [{ topic: "writing-6-argue", weight: 0.3 }],
-      xp: 28,
       criteria: ["zh9-argue-thesis", "zh9-argue-evidence", "zh9-argue-methods"],
       bank: argueBank,
       limits: { minWords: 500, maxChars: 3200 },
@@ -422,7 +415,6 @@ export const laterWritingTopics: readonly GradeTopic[] = [
         { topic: "writing-7-detail", weight: 0.3 },
         { topic: "writing-7-center", weight: 0.2 },
       ],
-      xp: 28,
       criteria: ["zh9-story-thread", "zh9-story-detail", "zh9-story-theme"],
       bank: storyBank,
       limits: { minWords: 600, maxChars: 3600 },
@@ -487,7 +479,6 @@ export const laterWritingTopics: readonly GradeTopic[] = [
       ),
       prerequisites: ["writing-9-argue"],
       encompasses: [{ topic: "writing-9-argue", weight: 0.3 }],
-      xp: 30,
       criteria: ["zh10-task-material", "zh10-task-depth", "zh10-task-evidence"],
       bank: materialBank,
       limits: { minWords: 700, maxChars: 4000 },
@@ -552,7 +543,6 @@ export const laterWritingTopics: readonly GradeTopic[] = [
       ),
       prerequisites: ["writing-10-material"],
       encompasses: [{ topic: "writing-10-material", weight: 0.2 }],
-      xp: 28,
       criteria: ["zh10-comment-event", "zh10-comment-view", "zh10-comment-analysis"],
       bank: commentaryBank,
       limits: { minWords: 650, maxChars: 4000 },
@@ -617,7 +607,6 @@ export const laterWritingTopics: readonly GradeTopic[] = [
       ),
       prerequisites: ["writing-10-material"],
       encompasses: [{ topic: "writing-10-material", weight: 0.3 }],
-      xp: 30,
       criteria: ["zh11-dialectic-sides", "zh11-dialectic-position", "zh11-dialectic-reasoning"],
       bank: dialecticBank,
       limits: { minWords: 700, maxChars: 4000 },
@@ -682,7 +671,6 @@ export const laterWritingTopics: readonly GradeTopic[] = [
       ),
       prerequisites: ["writing-8-speech", "writing-4-letter"],
       encompasses: [{ topic: "writing-4-letter", weight: 0.2 }],
-      xp: 24,
       criteria: ["zh11-proposal-form", "zh11-proposal-reason", "zh11-proposal-actions"],
       bank: proposalBank,
       limits: { minWords: 450, maxChars: 3000 },
@@ -752,7 +740,6 @@ export const gaokaoEssayTopic: TopicDef = judged(
       { topic: "writing-10-material", weight: 0.3 },
       { topic: "writing-11-dialectic", weight: 0.3 },
     ],
-    xp: 32,
     criteria: ["zhgk-essay-thesis", "zhgk-essay-structure", "zhgk-essay-argument"],
     bank: essayBank,
     limits: { minWords: 800, maxChars: 4500 },

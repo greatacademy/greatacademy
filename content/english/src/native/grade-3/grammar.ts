@@ -1578,7 +1578,6 @@ export const grammarTopics: readonly TopicDef[] = [
         ),
       ),
     ],
-    14,
     t(
       "You can hold a trophy in your hands, but you cannot hold *pride* or *patience*—yet all three are nouns. In this topic, you will spot abstract nouns for ideas and feelings and build them from base words.",
       "你能把手里的奖杯捧起来，却没法捧起“自豪”或“耐心”——但它们全都是名词。这节课，你会学会辨认表示想法和感受的抽象名词，并从基础词构出它们。",
@@ -1612,7 +1611,6 @@ export const grammarTopics: readonly TopicDef[] = [
         askGenerator(agreementBank),
       ),
     ],
-    14,
     t(
       "Watch a dozen geese cross the sky together: you can call them many *geese*, or you can call them one *flock*. Nouns like *flock*, *team*, and *swarm* wrap a whole group into one singular word—and match singular verbs.",
       "看一群大雁结伴飞过天空：你可以叫它们许多只 *geese*，也可以把它们合称作一群 *flock*。像 *flock*、*team*、*swarm* 这样的词把整个群体打包成一个单数名词，搭配单数动词。",
@@ -1659,7 +1657,6 @@ export const grammarTopics: readonly TopicDef[] = [
         ),
       ),
     ],
-    14,
     t(
       "Why does *tap* become *tapped* with two *p*'s while *tape* becomes *taped* with one? A few clear spelling rules at the end of a verb keep the vowel sound from changing when you add *-ed* or *-ing*.",
       "为什么 *tap* 变成 *tapped* 要写两个 *p*，而 *tape* 变成 *taped* 只写一个？掌握动词词尾的几条拼写规则，就能在加 *-ed* 和 *-ing* 时稳稳保住元音读法。",
@@ -1703,7 +1700,6 @@ export const grammarTopics: readonly TopicDef[] = [
         askGenerator([...greetingBank, ...closingBank]),
       ),
     ],
-    14,
     t(
       "Look at the top of an envelope or postcard: *Boston, Massachusetts* and *October 14, 2026*. Without commas, numbers and place names blur together. Let's place commas cleanly in dates, places, and friendly letters.",
       "看看信封和明信片上的写法：*Boston, Massachusetts* 和 *October 14, 2026*。少了逗号，数字和地名就会糊在一起。这节课我们来把日期、地名和书信里的逗号都放准。",
@@ -1747,7 +1743,6 @@ export const grammarTopics: readonly TopicDef[] = [
         askGenerator(possessiveBank),
       ),
     ],
-    14,
     t(
       "*It's* raining outside, so the cat shook *its* wet paws. Those two words sound identical, yet only one has an apostrophe! In this topic, you will form contractions and tell them apart from look-alike possessives.",
       "*It's* raining outside, so the cat shook *its* wet paws. 这两个词读音一模一样，却只有一个带撇号！这节课，你会练习拼写缩约形式，并把它们和同音的所有格区分清楚。",
@@ -1784,7 +1779,6 @@ export const grammarTopics: readonly TopicDef[] = [
         askGenerator(linkedBank),
       ),
     ],
-    14,
     t(
       "Compare *The chef **tasted** the soup* with *The soup **tasted** spicy*. In the first sentence, the chef does an action; in the second, *tasted* simply links *soup* to *spicy*. Let's tell action verbs from linking verbs and spot what follows a linking verb.",
       "比一比 *The chef **tasted** the soup* 和 *The soup **tasted** spicy*：第一句里厨师在做一个动作，第二句里 *tasted* 只是把汤和“辣”连在一起。这节课我们来区分行为动词和系动词，并找出系动词后面的表语词。",
@@ -1827,7 +1821,6 @@ export const grammarTopics: readonly TopicDef[] = [
         ),
       ),
     ],
-    14,
     t(
       "Listen to a music rehearsal: *The cello is ready.* *Can you hear the beat?* *Tap your foot.* *What a lively tune!* Four sentences, four different jobs—and each one has its own pattern and end mark.",
       "听听音乐排练现场：*The cello is ready.*（陈述）*Can you hear the beat?*（提问）*Tap your foot.*（指令）*What a lively tune!*（感叹）四句话有四种作用，各有句式和标点。",
@@ -1875,7 +1868,6 @@ export const grammarTopics: readonly TopicDef[] = [
         ),
       ),
     ],
-    14,
     t(
       "Why do *back* and *bike* end differently even though both end with the /k/ sound? The secret is the sound right before it! One short vowel calls for a thicker ending (*ck*, *tch*, *dge*) to keep the vowel short.",
       "为什么 *back* 和 *bike* 都以 /k/ 结尾，拼法却不同？秘密藏在它前面的那个音里！单个短元音后需要更厚的词尾（*ck*、*tch*、*dge*）来守住短音。",

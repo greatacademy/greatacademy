@@ -22,7 +22,6 @@ Different tissues join to form organs. Your heart, lungs, stomach and brain are 
 Organs work together too, in teams called systems. In the passages that follow, you will meet some of these systems and learn how they keep you alive and healthy.`,
       topics: [clues],
       glossed: ["microscope", "tissue", "organs"],
-      xp: 4,
       questions: [
         {
           prompt: t("What are cells?", "什么是细胞？"),
@@ -96,7 +95,6 @@ The places where two bones meet are called joints. Some joints, like the one in 
 To keep your bones strong, eat foods with calcium, such as milk, cheese and leafy greens, and stay active.`,
       topics: [clues],
       glossed: ["skeleton", "skull", "marrow", "joints", "calcium"],
-      xp: 4,
       questions: [
         {
           prompt: t("Why does a newborn baby have more bones than an adult?", "为什么新生儿的骨头比成年人多？"),
@@ -161,7 +159,6 @@ Some muscles work without your having to think about them. Your heart is a muscl
 Muscles grow stronger when you use them. Running, climbing, swimming and playing all give your muscles the exercise they need.`,
       topics: [clues],
       glossed: ["tendons"],
-      xp: 4,
       questions: [
         {
           prompt: t("Why do muscles that move bones work in pairs?", "为什么带动骨头的肌肉要成对工作？"),
@@ -231,7 +228,6 @@ Blood is a delivery service. It carries oxygen from your lungs and food from you
 You can feel your heart working. Press two fingers gently on the inside of your wrist. Each little throb you feel, called your pulse, is a beat of your heart. Count the throbs for a minute, then run in place and count again. Your heart beats faster when your body needs more oxygen.`,
       topics: [clues],
       glossed: ["vessels", "arteries", "veins", "pulse"],
-      xp: 4,
       questions: [
         {
           prompt: t("What is the difference between arteries and veins?", "动脉和静脉有什么不同？"),
@@ -303,7 +299,6 @@ A large, flat muscle under your lungs, called the diaphragm, does most of the wo
 Exercise makes your lungs work harder, and that helps keep them strong.`,
       topics: [clues],
       glossed: ["windpipe", "sacs", "diaphragm"],
-      xp: 4,
       questions: [
         {
           prompt: t("What happens in the tiny air sacs?", "在微小的肺泡里发生了什么？"),
@@ -375,7 +370,6 @@ Next, the food moves into the small intestine. It is not small at all: it is a c
 What is left moves into the large intestine, where water is taken back into the body. The waste that remains leaves the body when you use the toilet.`,
       topics: [clues, academic2],
       glossed: ["digestion", "saliva", "esophagus", "intestine"],
-      xp: 5,
       questions: [
         {
           prompt: t("Why must food be broken down?", "食物为什么必须被分解？"),
@@ -443,7 +437,6 @@ Some messages are so urgent that the spinal cord answers them before the brain d
 Your brain also stores memories, solves problems and lets you learn, which you are doing right now as you read these words.`,
       topics: [clues],
       glossed: ["spinal", "reflex"],
-      xp: 4,
       questions: [
         {
           prompt: t("What is the spinal cord?", "什么是脊髓？"),
@@ -518,7 +511,6 @@ Your nose and tongue work as partners. The tongue can taste only a few kinds of 
 Your skin is your largest organ of touch. It can sense heat, cold, pressure and pain, and your fingertips are among the most sensitive places of all.`,
       topics: [clues],
       glossed: ["pupil", "eardrum"],
-      xp: 4,
       questions: [
         {
           prompt: t("What turns light into nerve messages?", "什么把光变成神经信息？"),
@@ -584,7 +576,6 @@ If germs do get in, your body fights back. Your blood carries white blood cells,
 You can help your body too. Washing your hands with soap, covering your mouth when you cough, eating healthy food and getting enough sleep all make it harder for germs to win.`,
       topics: [clues],
       glossed: ["germs", "germ"],
-      xp: 4,
       questions: [
         {
           prompt: t("Which of these keeps germs out of the body?", "下面哪一项能把病菌挡在身体外面？"),
@@ -652,7 +643,6 @@ Exercise makes your heart, lungs, muscles and bones stronger. Try to be active f
 Finally, sleep. While you sleep, your body repairs itself and your brain sorts out what you learned during the day. Children need about nine to twelve hours every night.`,
       topics: [clues],
       glossed: ["intestines"],
-      xp: 4,
       questions: [
         {
           prompt: t("Why does the writer call the body's systems a team?", "作者为什么把身体的各个系统称为团队？"),

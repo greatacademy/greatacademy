@@ -28,7 +28,6 @@ Mr. Ortiz opened the back of the watch, looked at it for a long time, and closed
 "You fix it," he said. "Take as long as it needs."`,
       topics: [characterization],
       glossed: ["repair", "candies", "drawer", "ocean"],
-      xp: 5,
       questions: [
         {
           prompt: t("How does the writer show that Mr. Ortiz is kind?", "作者怎样表现奥尔蒂斯先生的善良？"),
@@ -105,7 +104,6 @@ The year he left for flight school, he gave me his oldest glider, the one with t
 He did not fall. He became a pilot, and later he taught others to fly. But every time he came home, our father still said, "Remember Icarus," and Leo still laughed, and I began to understand that the warning had never really been about flying. It was a father's way of saying he was afraid of losing his son.`,
       topics: [allusion, characterization],
       glossed: ["glider", "gliders", "glue", "mill", "wax", "melts", "patched", "pilot"],
-      xp: 5,
       questions: [
         {
           prompt: t('What does the father mean by "Remember Icarus"?', '父亲说 "Remember Icarus" 是什么意思？'),
@@ -182,7 +180,6 @@ Then, very softly, she began to hum one of them. She did not know all the notes.
 Sometimes, she thought, you have to lose something to hear it.`,
       topics: [paradox],
       glossed: ["hummed", "hum", "sorrow"],
-      xp: 5,
       questions: [
         {
           prompt: t("Which phrase is an oxymoron?", "哪个短语是矛盾修饰？"),
@@ -262,7 +259,6 @@ On the day Ana left for college, her mother asked for the key back. Ana took the
 "I'll keep it," she said. "So I can always let myself in."`,
       topics: [symbolism, characterization],
       glossed: ["apartment", "snack", "fist", "palm"],
-      xp: 5,
       questions: [
         {
           prompt: t("What does the key stand for at the start of the story?", "故事开头钥匙象征着什么？"),
@@ -340,7 +336,6 @@ Then he heard laughter. His parents were dancing on the wet grass, the way they 
 Daniel looked at the sky, at his laughing parents and at the cake, and began to laugh too.`,
       topics: [irony],
       glossed: ["picnic", "anniversary", "ironed", "soaked", "soggy", "sideways"],
-      xp: 5,
       questions: [
         {
           prompt: t(
@@ -415,7 +410,6 @@ Then, and I am not making this up, they both laughed, and the father put his arm
 Well. I suppose they were laughing at some joke. Families can be strange. But I still say that boy is miserable, and I will keep an eye on them.`,
       topics: [narrator, irony],
       glossed: ["roses", "shoulders"],
-      xp: 5,
       questions: [
         {
           prompt: t("What point of view is the story told from?", "这个故事是从什么视角讲述的？"),
@@ -494,7 +488,6 @@ Now, in the letter, he had written the same words. "Everyone is afraid of someth
 Nora folded the letter and held it for a long time. Tomorrow she would start her new job, in a new city, alone.`,
       topics: [timeOrder],
       glossed: ["envelope", "study"],
-      xp: 5,
       questions: [
         {
           prompt: t("What technique does the writer use in the third to fifth paragraphs?", "作者在第三到第五段运用了什么手法？"),
@@ -573,7 +566,6 @@ The principal looked at the drawings for a long time. Then she picked up the pho
 The gym was closed that afternoon. Two days later, under the weight of the snow, part of its roof fell in. The building was empty.`,
       topics: [timeOrder, characterization],
       glossed: ["crack", "ceiling", "gym", "creaking", "principal's", "principal"],
-      xp: 5,
       questions: [
         {
           prompt: t("How does the writer build suspense?", "作者怎样营造悬念？"),
@@ -648,7 +640,6 @@ When he finally arrived, thin and sunburned, she did not recognize him at first.
 He tells the story every year on the day he arrived. My little cousins think it is an adventure. My grandmother, who has heard it fifty times, always says the same thing at the end: "Four years. And he thinks he was the one who had a hard time."`,
       topics: [allusion, characterization],
       glossed: ["odyssey", "journey", "tempted", "sunburned", "recognize"],
-      xp: 5,
       questions: [
         {
           prompt: t("Why does the grandfather call his journey an odyssey?", "祖父为什么把他的旅程称为奥德赛？"),
@@ -727,7 +718,6 @@ Kayla did not win the race. She did not even place. That evening, the local news
 Years later, Kayla had forgotten her times and most of her medals. She had never forgotten the sound of the crowd when it began, slowly, to cheer.`,
       topics: [irony, characterization],
       glossed: ["freshman", "trophy", "lap", "track", "headline", "medals", "cheer"],
-      xp: 5,
       questions: [
         {
           prompt: t('Why is the headline "The Winner" ironic?', '标题 "The Winner" 为什么具有反讽意味？'),

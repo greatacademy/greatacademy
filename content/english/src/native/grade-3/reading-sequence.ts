@@ -504,7 +504,6 @@ export const sequenceTopics: readonly TopicDef[] = [
         askGenerator(apartBank),
       ),
     ],
-    undefined,
     t(
       "A museum wall shows two dates side by side: *1876: First telephone call* and *1927: First television picture*. A timeline puts dates in order so you can tell at a glance which event came first and how many years separate them.",
       "博物馆的墙上并排写着两个日期：*1876: First telephone call* 和 *1927: First television picture*。时间线把日期按顺序排好，让你一眼就能看出哪件事先发生、两件事相隔多少年。",
@@ -538,7 +537,6 @@ export const sequenceTopics: readonly TopicDef[] = [
         askGenerator(skipBank),
       ),
     ],
-    undefined,
     t(
       "Suppose you want to grow a bean in a bag: wet a paper towel, put the bean on it, seal the bag, and tape it to a sunny window. In a procedure, each step prepares what the next step needs.",
       "假如你想在袋子里种一颗豆子：先把纸巾打湿，放上豆子，封好袋子，再贴到有阳光的窗上。在操作步骤里，每一步都在为下一步准备条件。",
@@ -572,7 +570,6 @@ export const sequenceTopics: readonly TopicDef[] = [
         askGenerator(onlyBank),
       ),
     ],
-    undefined,
     t(
       "Two short books about volcanoes both say lava is melted rock, yet one explains how volcanoes erupt while the other explains how old lava becomes rich soil. Reading two texts on one topic lets you see what they share and what each adds.",
       "两本讲火山的小书都说熔岩是融化的岩石，但一本讲火山怎样喷发，另一本讲冷却后的熔岩怎样变成肥沃的土壤。读同一话题的两篇文章，能帮你看清它们共同说了什么、各自又补充了什么。",

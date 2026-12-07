@@ -519,7 +519,6 @@ export const scriptBioTopics4: readonly TopicDef[] = [
     ),
     prerequisites: ["script-format", "writing-a-narrative-paragraph"],
     encompasses: [{ topic: "script-format", weight: 0.3 }],
-    xp: 22,
     strand: "writing",
     criteria: ["g4-script-format", "g4-script-conflict", "g4-script-dialogue", "g4-script-directions"].map(criterion),
     knowledgePoints: [
@@ -580,7 +579,6 @@ export const scriptBioTopics4: readonly TopicDef[] = [
     ),
     prerequisites: ["writing-a-paragraph", "biography-or-autobiography", "turning-notes-into-sentences"],
     encompasses: [{ topic: "turning-notes-into-sentences", weight: 0.3 }],
-    xp: 22,
     strand: "writing",
     criteria: ["g4-bio-person", "g4-bio-order", "g4-bio-facts", "g4-bio-importance"].map(criterion),
     knowledgePoints: [

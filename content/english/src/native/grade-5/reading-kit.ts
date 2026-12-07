@@ -25,7 +25,7 @@ export const ask = (
   ...(why && { why }),
 });
 
-/** passage builds a passage worth 4 XP, with the proper names it uses outside the lexicon. */
+/** passage builds a passage with the proper names it uses outside the lexicon. */
 export const passage = (
   id: string,
   title: Text,
@@ -40,7 +40,6 @@ export const passage = (
   body,
   topics,
   questions,
-  xp: 4,
   ...(names.length > 0 ? { names } : {}),
   ...(glossed.length > 0 ? { glossed } : {}),
 });

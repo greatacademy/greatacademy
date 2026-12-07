@@ -231,7 +231,6 @@ export const judgedTopics11b: readonly TopicDef[] = [
     ),
     prerequisites: after("conclusions-that-widen-the-view", "writing-a-letter-to-a-leader"),
     encompasses: covers(0.2, "conclusions-that-widen-the-view"),
-    xp: 24,
     strand: "writing",
     criteria: ["g11-open-letter-audience", "g11-open-letter-case", "g11-open-letter-ending"].map(criterion),
     knowledgePoints: [
@@ -292,7 +291,6 @@ export const judgedTopics11b: readonly TopicDef[] = [
     ),
     prerequisites: after("free-indirect-discourse", "writing-a-coming-of-age-narrative"),
     encompasses: covers(0.2, "free-indirect-discourse"),
-    xp: 24,
     strand: "writing",
     criteria: ["g11-worlds-contrast", "g11-worlds-inner-voice", "g11-worlds-change"].map(criterion),
     knowledgePoints: [

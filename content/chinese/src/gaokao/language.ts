@@ -129,7 +129,6 @@ export function languageWritingTopic(after: string): TopicDef {
     ),
     prerequisites: [after],
     encompasses: [],
-    xp: 14,
     strand: "writing",
     practiceOnly: true,
     criteria: [...FILL_CRITERIA, ...REWRITE_CRITERIA].map(criterion),

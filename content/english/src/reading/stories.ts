@@ -37,7 +37,6 @@ That evening, Tomas told his grandmother the whole story. Pepper lay at his feet
 "Tomorrow," his grandmother said, "I am packing two sandwiches. One is for you, and one is for Ruby."`,
       topics: [inferences, charactersSome],
       names: ["Tomas", "Pepper", "Ruby"],
-      xp: 5,
       questions: [
         {
           prompt: t("Who is Pepper most likely to be?", "佩珀最有可能是谁？"),
@@ -125,7 +124,6 @@ When the bell rang, Mei closed her notebook slowly, as if she did not want reces
 The next morning, she did not sit at the back. She sat at the table next to Owen, and during math she raised her hand twice.`,
       topics: [characters, inferencesSome],
       names: ["Hillside", "Mei", "Grant", "Owen"],
-      xp: 5,
       questions: [
         {
           prompt: t("How does Mei feel in the first paragraph?", "第一段里小梅有什么感受？"),
@@ -211,7 +209,6 @@ The room went silent. Ms. Lee checked her list and nodded. The bee went on, and 
 After school, Ms. Lee gave Priya a ribbon too. It was blue, and it said "Honest Speller."`,
       topics: [characters, inferencesSome],
       names: ["Priya", "Sam", "Lee", "Lee's"],
-      xp: 5,
       questions: [
         {
           prompt: t(
@@ -295,7 +292,6 @@ By dinner time, the castle had two towers, a door that opened and a flag made fr
 I still have not told Ben, but I think he is a better builder than I am. Maybe tomorrow I will ask if I can help.`,
       topics: [pointOfView, charactersSome],
       names: ["Ben"],
-      xp: 5,
       questions: [
         {
           prompt: t("Who is telling this story?", "这个故事是谁讲的？"),
@@ -373,7 +369,6 @@ The next day was windy. On the hill behind the house, the girl ran, and I rose u
 
 I had forgotten how much I loved the sky.`,
       topics: [pointOfView, inferencesSome],
-      xp: 5,
       questions: [
         {
           prompt: t("Who is telling this story?", "这个故事是谁讲的？"),
@@ -458,7 +453,6 @@ The Next Day
 Jada found a note stuck in the fence. It said, "Sorry about your plants. I can help you fix them. Marco." Jada read it twice. Then she picked up the ball and walked next door.`,
       topics: [pointOfView, charactersSome],
       names: ["Jada", "Jada's", "Marco", "Marco's"],
-      xp: 5,
       questions: [
         {
           prompt: t("Why does Marco kick his ball against the fence?", "马可为什么对着篱笆踢球？"),
@@ -543,7 +537,6 @@ Pip scrambled back the way he had come, wet and shivering. Half of his fine tunn
 The next morning, he walked to the beetle's stone. "Will you show me where the river runs?" he asked. Together they drew a map in the dirt, and this time Pip dug around the willow tree. It took longer, but the tunnel stayed dry.`,
       topics: [lesson, charactersSome],
       names: ["Pip"],
-      xp: 5,
       questions: [
         {
           prompt: t("What is the lesson of this fable?", "这则寓言的道理是什么？"),
@@ -622,7 +615,6 @@ The next morning, the farmer's daughter came out to the field. She gently tied t
 The sunflower was quiet for a long time. "I am sorry for what I said," she told the clover at last. "From up here, I never really looked at you."`,
       topics: [lesson, inferencesSome],
       glossed: ["clover"],
-      xp: 5,
       questions: [
         {
           prompt: t("What is the lesson of this fable?", "这则寓言的道理是什么？"),
@@ -708,7 +700,6 @@ By lunch, their fingers were icicles, and they went inside. Mom gave them mugs o
 That night, Ivy looked out at the snowman. The moon was a silver coin above the roofs, and the snowman stood guard in the yard like a soldier who would not sleep.`,
       topics: [inferences],
       names: ["Ivy", "Ivy's", "Max"],
-      xp: 5,
       questions: [
         {
           prompt: t(
@@ -790,7 +781,6 @@ Afterward, Zoe found him by the door. "See?" she said. "That wasn't so hard."
 Theo grinned. "It was a piece of cake," he said. Then he paused. "Well, maybe a very big piece."`,
       topics: [inferences, lessonSome],
       names: ["Theo", "Theo's", "Zoe", "Park"],
-      xp: 5,
       questions: [
         {
           prompt: t('What does "he got cold feet" mean in this story?', "故事里的“he got cold feet”是什么意思？"),

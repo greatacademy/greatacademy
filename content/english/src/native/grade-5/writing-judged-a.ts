@@ -646,7 +646,6 @@ export const judgedTopics5a: readonly TopicDef[] = [
     ),
     prerequisites: after("reading-about-an-experiment", "writing-a-how-to-paragraph"),
     encompasses: [{ topic: "writing-a-how-to-paragraph", weight: 0.2 }],
-    xp: 22,
     strand: "writing",
     criteria: ["g5-lab-question", "g5-lab-method", "g5-lab-result", "g5-lab-conclusion"].map(criterion),
     knowledgePoints: [
@@ -707,7 +706,6 @@ export const judgedTopics5a: readonly TopicDef[] = [
     ),
     prerequisites: after("answering-a-question-in-sentences", "quoting-accurately"),
     encompasses: [{ topic: "quoting-accurately", weight: 0.2 }],
-    xp: 22,
     strand: "writing",
     criteria: ["g5-response-answer", "g5-response-evidence", "g5-response-explains"].map(criterion),
     knowledgePoints: [
@@ -771,7 +769,6 @@ export const judgedTopics5a: readonly TopicDef[] = [
       { topic: "writing-a-two-paragraph-report", weight: 0.3 },
       { topic: "previewing-the-topic", weight: 0.2 },
     ],
-    xp: 22,
     strand: "writing",
     criteria: ["g5-report-preview", "g5-report-sections", "g5-report-evidence", "g5-report-conclusion"].map(criterion),
     knowledgePoints: [
@@ -832,7 +829,6 @@ export const judgedTopics5a: readonly TopicDef[] = [
       { topic: "writing-an-opinion-paragraph", weight: 0.3 },
       { topic: "one-paragraph-per-reason", weight: 0.2 },
     ],
-    xp: 22,
     strand: "writing",
     criteria: ["w4-states-opinion", "g5-opinion-reasons-ordered", "g5-opinion-evidence", "g5-opinion-conclusion"].map(criterion),
     knowledgePoints: [
@@ -887,7 +883,6 @@ export const judgedTopics5a: readonly TopicDef[] = [
     ),
     prerequisites: after("combining-information-from-two-texts", "writing-a-compare-and-contrast-paragraph"),
     encompasses: [{ topic: "writing-a-compare-and-contrast-paragraph", weight: 0.3 }],
-    xp: 22,
     strand: "writing",
     criteria: ["g5-twotexts-both", "g5-twotexts-connects", "g5-twotexts-evidence"].map(criterion),
     knowledgePoints: [

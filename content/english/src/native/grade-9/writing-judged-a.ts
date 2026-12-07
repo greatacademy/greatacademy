@@ -339,7 +339,6 @@ export const judgedTopics9a: readonly TopicDef[] = [
     ),
     prerequisites: after("the-heros-journey", "writing-an-epic-simile"),
     encompasses: covers(0.2, "the-heros-journey"),
-    xp: 24,
     strand: "writing",
     criteria: ["g9-trial-stakes", "g9-trial-choice", "g9-trial-change"].map(criterion),
     knowledgePoints: [
@@ -400,7 +399,6 @@ export const judgedTopics9a: readonly TopicDef[] = [
     ),
     prerequisites: after("soliloquy-and-aside", "introducing-and-explaining-evidence", "citing-lines-of-plays-and-poems"),
     encompasses: covers(0.2, "soliloquy-and-aside", "introducing-and-explaining-evidence"),
-    xp: 24,
     strand: "writing",
     criteria: ["g9-soliloquy-claim", "g9-soliloquy-quotes", "g9-soliloquy-language"].map(criterion),
     knowledgePoints: [
@@ -461,7 +459,6 @@ export const judgedTopics9a: readonly TopicDef[] = [
     ),
     prerequisites: after("character-foils", "claims-in-topic-sentences", "how-dialogue-reveals-character"),
     encompasses: covers(0.2, "character-foils", "claims-in-topic-sentences"),
-    xp: 24,
     strand: "writing",
     criteria: ["g9-character-claim", "g9-character-evidence", "g9-character-method"].map(criterion),
     knowledgePoints: [

@@ -171,7 +171,6 @@ export const essayTopics9: readonly TopicDef[] = [
     ),
     prerequisites: after("writing-a-literary-analysis-essay", "reading-a-whole-play"),
     encompasses: [],
-    xp: 60,
     strand: "writing",
     essay: true,
     criteria: criteria.map(criterion),

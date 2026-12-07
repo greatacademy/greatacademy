@@ -298,7 +298,6 @@ export const advancedWritingTask1: TopicDef = judgedExamTopic({
   ),
   bank: task1Bank,
   limits: { minWords: 150, maxChars: 2600 },
-  xp: 25,
   what: t("report", "报告"),
   check: t(
     "Check that the report has at least 150 words, an overview of the stages or the main changes, every figure or stage reported accurately, sentences that vary in structure, and nothing added that the information does not show.",
@@ -345,7 +344,6 @@ export const advancedWritingTask2: TopicDef = judgedExamTopic({
   ),
   bank: task2Bank,
   limits: { minWords: 250, maxChars: 4200 },
-  xp: 50,
   what: t("essay", "议论文"),
   check: t(
     "Check that the essay has about 300 words, answers every part of the question, keeps one position from the introduction to the conclusion, develops each idea with a reason and an example, and varies its words and sentence structures.",

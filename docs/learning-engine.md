@@ -281,7 +281,7 @@ Unresolved topics are not counted as gaps, although placement teaches them: coun
 
 ## 10. XP
 
-XP is minutes of focused work by a serious learner at the task's level, credited when the work is done well, as in Math Academy, and is computed from events. Progress is measured apart from it. A task has a **full XP**: the topic's price for a lesson, its standard minutes ([Content §3](content.md#3-topics)); max(3, round(price / 3)) for a review; the time limit in minutes for a quiz, 2 for each question (`quizXp`), and for its retake 2 for each question the first time missed, which is all it can earn; the passage's `xp` for reading; its minutes for a conversation. The diagnostic earns none: it measures what is known, and teaches nothing. What a task earns depends on how it went, and the **perfect bonus** is max(1, round(full × 0.15)):
+XP is minutes of focused work by a serious learner at the task's level, credited when the work is done well, as in Math Academy, and is computed from events. Progress is measured apart from it. A task has a **full XP**: the topic's price for a lesson, its standard minutes ([Content §3](content.md#3-topics)); max(3, round(price / 3)) for a review; the time limit in minutes for a quiz, 2 for each question (`quizXp`), and for its retake 2 for each question the first time missed, which is all it can earn; the passage's price for reading, its standard minutes ([Content §3](content.md#3-topics)); its minutes for a conversation. The diagnostic earns none: it measures what is known, and teaches nothing. What a task earns depends on how it went, and the **perfect bonus** is max(1, round(full × 0.15)):
 
 | Task | XP |
 | :--- | :--- |

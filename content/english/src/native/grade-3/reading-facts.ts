@@ -523,7 +523,6 @@ export const factTopics: readonly TopicDef[] = [
         askGenerator(whichQuestionBank),
       ),
     ],
-    14,
     t(
       "Reading a science paragraph is like being a detective with the evidence right on the page: for every question, you can put your finger on the exact sentence that proves the answer.",
       "读科普短文就像拿着现场证据当小侦探：每个问题的答案，你都能用手指直接点在原文的那一句话上。",
@@ -557,7 +556,6 @@ export const factTopics: readonly TopicDef[] = [
         askGenerator(compareBank),
       ),
     ],
-    14,
     t(
       "A weather chart packs a whole week of highs and lows into a neat grid. Once you follow rows across and columns down, you can read any number—and compare days—in seconds.",
       "一张天气表把一整周的最高、最低气温整齐地装进格子里。学会横看行、竖看列，几秒钟就能读准数值并算出温差。",
@@ -594,7 +592,6 @@ export const factTopics: readonly TopicDef[] = [
         askGenerator(purposeBank),
       ),
     ],
-    14,
     t(
       "Walk into a library and you will see storybooks on one side and fact books on the other. Knowing fiction, nonfiction, and poetry helps you pick the right book for whatever you want to read or learn.",
       "走进图书馆，一边是故事书，一边是科普书。分清虚构作品、非虚构作品和诗歌，就能按自己的需要挑对书。",
@@ -628,7 +625,6 @@ export const factTopics: readonly TopicDef[] = [
         askGenerator(letterReasonBank),
       ),
     ],
-    14,
     t(
       "When a letter lands in your mailbox, its layout tells you the basics at a glance—date at the top, *Dear …* for the reader, and a signature at the bottom—while the body shares the news and any request.",
       "收到一封信时，版式一眼就能告诉你基本信息——顶部日期、开头称呼、末尾署名——而正文则藏着消息和请求。",

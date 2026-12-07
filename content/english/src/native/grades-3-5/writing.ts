@@ -804,7 +804,6 @@ export const writingTopics35: readonly TopicDef[] = [
       { topic: "verb-tense-consistency", weight: 0.2 },
       { topic: "choosing-transitions", weight: 0.2 },
     ],
-    xp: 20,
     strand: "writing",
     criteria: ["g35-narrative-situation", "g35-narrative-sequence", "g35-narrative-ending", "g35-narrative-shows"].map(criterion),
     knowledgePoints: [
@@ -868,7 +867,6 @@ export const writingTopics35: readonly TopicDef[] = [
       { topic: "supporting-details", weight: 0.3 },
       { topic: "main-idea", weight: 0.2 },
     ],
-    xp: 18,
     strand: "writing",
     criteria: ["g35-summary-main-idea", "g35-summary-key-points", "g35-summary-own-words", "g35-summary-no-opinion"].map(criterion),
     knowledgePoints: [
@@ -926,7 +924,6 @@ export const writingTopics35: readonly TopicDef[] = [
       { topic: "compare-and-contrast-in-texts", weight: 0.3 },
       { topic: "writing-a-paragraph", weight: 0.3 },
     ],
-    xp: 20,
     strand: "writing",
     criteria: ["g35-compare-names-both", "g35-compare-likeness", "g35-compare-difference", "g35-compare-signals"].map(criterion),
     knowledgePoints: [
@@ -969,7 +966,6 @@ export const writingTopics35: readonly TopicDef[] = [
       { topic: "cause-and-effect-in-texts", weight: 0.3 },
       { topic: "writing-a-paragraph", weight: 0.3 },
     ],
-    xp: 20,
     strand: "writing",
     criteria: ["g35-cause-names-cause", "g35-cause-names-effect", "g35-cause-explains-link", "g35-cause-signals"].map(criterion),
     knowledgePoints: [
@@ -1013,7 +1009,6 @@ export const writingTopics35: readonly TopicDef[] = [
       { topic: "adjectives-and-adverbs", weight: 0.2 },
       { topic: "writing-a-paragraph", weight: 0.2 },
     ],
-    xp: 20,
     strand: "writing",
     criteria: ["g35-describe-subject", "g35-describe-senses", "g35-describe-precise", "g35-describe-stays"].map(criterion),
     knowledgePoints: [

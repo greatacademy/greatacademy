@@ -289,7 +289,6 @@ export const writingTask1: TopicDef = judgedExamTopic({
   ),
   bank: task1Bank,
   limits: { minWords: 150, maxChars: 2200 },
-  xp: 25,
   what: t("report", "报告"),
   check: t(
     "Check four Task 1 essentials: at least 150 words, a clear *Overall* overview paragraph, accurate key figures and comparisons, and zero invented causes or personal opinions.",
@@ -329,7 +328,6 @@ export const writingTask2: TopicDef = judgedExamTopic({
   ),
   bank: task2Bank,
   limits: { minWords: 250, maxChars: 3400 },
-  xp: 45,
   what: t("essay", "议论文"),
   check: t(
     "Verify at least 250 words, every part of the prompt answered, a consistent position from introduction to conclusion, and each body paragraph developed with explanation and an example.",

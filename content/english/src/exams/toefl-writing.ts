@@ -325,7 +325,6 @@ export const writingAnEmail: TopicDef = judgedExamTopic({
   ),
   bank: emailBank,
   limits: { minWords: 80, maxChars: 1600 },
-  xp: 15,
   what: t("email", "邮件"),
   check: t(
     "Verify that every task bullet in the prompt is answered with concrete details, the greeting and tone fit the recipient, and the email opens clearly and closes politely.",
@@ -365,7 +364,6 @@ export const academicDiscussion: TopicDef = judgedExamTopic({
   ),
   bank: discussionBank,
   limits: { minWords: 100, maxChars: 1800 },
-  xp: 20,
   what: t("post", "帖子"),
   check: t(
     "Check that your post reaches at least 100 words, states your opinion immediately, references a classmate by name, and develops a genuinely new reason with an example.",

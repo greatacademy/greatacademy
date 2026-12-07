@@ -336,7 +336,6 @@ export const judgedTopics10b: readonly TopicDef[] = [
     ),
     prerequisites: after("writing-an-argument-with-sources", "identifying-bias-in-the-news"),
     encompasses: covers(0.2, "writing-an-argument-with-sources"),
-    xp: 24,
     strand: "writing",
     criteria: ["g10-editorial-position", "g10-editorial-evidence", "g10-editorial-other-side"].map(criterion),
     knowledgePoints: [
@@ -397,7 +396,6 @@ export const judgedTopics10b: readonly TopicDef[] = [
     ),
     prerequisites: after("showing-qualifications-with-evidence", "writing-a-letter-to-a-leader"),
     encompasses: covers(0.2, "showing-qualifications-with-evidence"),
-    xp: 24,
     strand: "writing",
     criteria: ["g10-application-purpose", "g10-application-evidence", "g10-application-format"].map(criterion),
     knowledgePoints: [
@@ -458,7 +456,6 @@ export const judgedTopics10b: readonly TopicDef[] = [
     ),
     prerequisites: after("understanding-satire", "writing-an-argument-with-sources"),
     encompasses: covers(0.2, "understanding-satire"),
-    xp: 24,
     strand: "writing",
     criteria: ["g10-satire-target", "g10-satire-exaggeration", "g10-satire-voice"].map(criterion),
     knowledgePoints: [

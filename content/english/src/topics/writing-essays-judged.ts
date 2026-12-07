@@ -848,7 +848,6 @@ export const judgedEssayTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["claims", "writing-an-opinion-paragraph"],
     encompasses: [{ topic: "claims", weight: 0.4 }],
-    xp: 14,
     criteria: thesisCriteria.map(criterion),
     knowledgePoints: [
       point(
@@ -891,7 +890,6 @@ export const judgedEssayTopics: readonly TopicDef[] = [
       { topic: "writing-a-thesis-statement", weight: 0.3 },
       { topic: "evidence", weight: 0.3 },
     ],
-    xp: 16,
     criteria: outlineCriteria.map(criterion),
     knowledgePoints: [
       point(
@@ -934,7 +932,6 @@ export const judgedEssayTopics: readonly TopicDef[] = [
       { topic: "reasoning", weight: 0.4 },
       { topic: "outlining-an-argument", weight: 0.2 },
     ],
-    xp: 20,
     criteria: evidenceCriteria.map(criterion),
     knowledgePoints: [
       point(
@@ -977,7 +974,6 @@ export const judgedEssayTopics: readonly TopicDef[] = [
       { topic: "counterclaims-and-rebuttals", weight: 0.4 },
       { topic: "writing-an-evidence-paragraph", weight: 0.2 },
     ],
-    xp: 20,
     criteria: counterCriteria.map(criterion),
     knowledgePoints: [
       point(
@@ -1017,7 +1013,6 @@ export const judgedEssayTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["writing-a-thesis-statement"],
     encompasses: [{ topic: "writing-a-thesis-statement", weight: 0.4 }],
-    xp: 18,
     criteria: [...introCriteria, ...conclusionCriteria].map(criterion),
     knowledgePoints: [
       point(
@@ -1079,7 +1074,6 @@ export const judgedEssayTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["writing-an-evidence-paragraph"],
     encompasses: [{ topic: "writing-an-evidence-paragraph", weight: 0.3 }],
-    xp: 20,
     criteria: revisionCriteria.map(criterion),
     knowledgePoints: [
       point(

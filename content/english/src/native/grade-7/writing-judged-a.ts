@@ -444,7 +444,6 @@ export const writingJudgedTopics7a: readonly TopicDef[] = [
     ),
     prerequisites: after("organizing-by-category", "writing-an-informative-paragraph"),
     encompasses: [{ topic: "organizing-by-category", weight: 0.2 }],
-    xp: 22,
     strand: "writing",
     criteria: ["g7-inform-preview", "g7-inform-categories", "g6-facts-from-notes", "w4-concludes"].map(criterion),
     knowledgePoints: [
@@ -505,7 +504,6 @@ export const writingJudgedTopics7a: readonly TopicDef[] = [
     ),
     prerequisites: after("using-period-details", "pacing-a-story"),
     encompasses: [{ topic: "using-period-details", weight: 0.2 }],
-    xp: 22,
     strand: "writing",
     criteria: ["g7-hist-period", "g7-hist-facts", "g7-hist-scene"].map(criterion),
     knowledgePoints: [
@@ -566,7 +564,6 @@ export const writingJudgedTopics7a: readonly TopicDef[] = [
     ),
     prerequisites: after("reporting-numbers-from-a-graph", "correlation-or-cause"),
     encompasses: [{ topic: "reporting-numbers-from-a-graph", weight: 0.2 }],
-    xp: 22,
     strand: "writing",
     criteria: ["g7-data-accurate", "g7-data-compares", "g7-data-limits"].map(criterion),
     knowledgePoints: [
@@ -627,7 +624,6 @@ export const writingJudgedTopics7a: readonly TopicDef[] = [
     ),
     prerequisites: after("writing-a-cause-and-effect-paragraph", "cause-and-effect-in-history"),
     encompasses: [{ topic: "writing-a-cause-and-effect-paragraph", weight: 0.2 }],
-    xp: 22,
     strand: "writing",
     criteria: ["g7-cause-chain", "g7-cause-evidence", "g35-cause-signals", "w4-concludes"].map(criterion),
     knowledgePoints: [

@@ -22,7 +22,6 @@ const gradeOneHome = unit(
 妹妹画完画。
 全家坐桌前，
 笑声满我家。`,
-      xp: 2,
       questions: [
         question(
           ["太阳下山了，谁回到了家？", "Who comes home when the sun goes down?"],
@@ -64,7 +63,6 @@ const gradeOneHome = unit(
 奶奶问：“汤好喝吗？”我说：“好喝！好喝极了！”哥哥说：“奶奶，我还要一碗！”
 
 喝了热汤，我的手和脚都暖和了。我想：奶奶的汤最香，奶奶的爱最暖。`,
-      xp: 2,
       questions: [
         question(
           ["奶奶给我们做了什么？", "What does Grandma make for us?"],
@@ -109,7 +107,6 @@ const gradeOneHome = unit(
 妹妹没有哭。她自己又站起来，向前走了五步，走到了奶奶身边。
 
 奶奶笑着说：“妹妹会走路了！”我们都为她拍手。`,
-      xp: 2,
       questions: [
         question(
           ["妹妹想学什么？", "What does the little sister want to learn?"],
@@ -165,7 +162,6 @@ const gradeOneAnimals = unit(
 小猫睡大觉。
 你也来，我也来，
 大家都来笑一笑。`,
-      xp: 2,
       questions: [
         question(
           ["谁在树上叫？", "Who is calling in the tree?"],
@@ -207,7 +203,6 @@ const gradeOneAnimals = unit(
 小鸟没有哭，也没有走。它飞来飞去，找来小草，又找来树叶，一点一点地做新家。
 
 到了晚上，新家做好了。小鸟住进新家，唱起了歌。我想：家没了不要紧，再做一个就好了。`,
-      xp: 2,
       questions: [
         question(
           ["大风过后，小鸟的家怎么了？", "What happened to the little bird's home after the storm?"],
@@ -252,7 +247,6 @@ const gradeOneAnimals = unit(
 有一天下大雪，我回家晚了。走到门前，我看见一只“雪狗”。“雪狗”站起来，跳了一下——原来是黄黄！
 
 我说：“黄黄，我回来了！”`,
-      xp: 2,
       questions: [
         question(
           ["我家的小黄狗叫什么？", "What is our little yellow dog called?"],
@@ -307,7 +301,6 @@ const gradeOneSeasons = unit(
 唱歌唱到我的家。
 妹妹听了笑哈哈，
 拉我出门去看它。`,
-      xp: 2,
       questions: [
         question(
           ["儿歌里的春风怎么样？", "What is the spring wind like in the rhyme?"],
@@ -349,7 +342,6 @@ const gradeOneSeasons = unit(
 我问奶奶：“知了知道什么呢？”奶奶笑着说：“它知道夏天热啊！”
 
 哥哥从冰箱里拿来西瓜，凉凉的，甜甜的。我们吃了西瓜，就不热了。我想：知了热不热呢？我要给它留一块西瓜！`,
-      xp: 2,
       questions: [
         question(
           ["知了在哪里叫？", "Where is the cicada calling?"],
@@ -389,7 +381,6 @@ const gradeOneSeasons = unit(
       body: `冬天的早上，我醒来一看，窗上有好多冰花。冰花有的像小草，有的像星星，有的像大树。我对着窗户哈了一口气，冰花慢慢不见了。
 
 太阳出来了，窗上的冰花都不见了。我想：冰花，冰花，明天再来啊！`,
-      xp: 2,
       questions: [
         question(
           ["冬天的早上，我在窗上看见了什么？", "What do I see on the window on a winter morning?"],
@@ -449,7 +440,6 @@ const gradeTwoSchool = unit(
 见了同学喜洋洋。
 读书写字用心学，
 我们一起来成长。`,
-      xp: 3,
       questions: [
         question(
           ["小鸟在哪里唱歌？", "Where is the little bird singing?"],
@@ -494,7 +484,6 @@ const gradeTwoSchool = unit(
 我走过去，问她：“你想和我们一起跳房子吗？”她点点头，笑了。
 
 跳完房子，林小雨教我们玩她家乡的一种游戏，大家玩得可开心了。放学的时候，林小雨拉着我的手说：“谢谢你，我有新朋友了！”`,
-      xp: 3,
       questions: [
         question(
           ["新同学叫什么名字？", "What is the new classmate's name?"],
@@ -542,7 +531,6 @@ const gradeTwoSchool = unit(
 老师说，大家轮流照顾金鱼。轮到我那天，我早早来到学校，先给金鱼换水，再放一点鱼食。老师还说，鱼食不能多放，吃多了金鱼会生病。
 
 我蹲在鱼缸边上看。“火苗”游得快，“墨点”游得慢，它们吐出一串串小泡泡，好像在说：“谢谢你！”`,
-      xp: 3,
       questions: [
         question(
           ["黑色的金鱼叫什么？", "What is the black goldfish called?"],
@@ -599,7 +587,6 @@ const gradeTwoGarden = unit(
 露出绿叶摇啊摇。
 我给菜园浇浇水，
 大家长得高又高。`,
-      xp: 3,
       questions: [
         question(
           ["谁穿上了紫外套？", "Who has put on a purple coat?"],
@@ -646,7 +633,6 @@ const gradeTwoGarden = unit(
 过了几天，土里冒出了一根根绿色的小芽，像一排小小的士兵。蒜苗长得可快了，一天比一天高。
 
 那天，妈妈剪下蒜苗，炒了一盘蒜苗鸡蛋。我吃得特别香。`,
-      xp: 3,
       questions: [
         question(
           ["我把蒜种在了哪里？", "Where do I plant the garlic?"],
@@ -688,7 +674,6 @@ const gradeTwoGarden = unit(
 蜜蜂爬进花里，用长长的嘴吸花蜜。它的身上、腿上都是黄色的花粉。它从这朵花飞到那朵花，就把花粉带了过去。
 
 爷爷说，有了蜜蜂帮忙，桃花谢了以后，才能结出又大又甜的桃子。原来，蜜蜂不光会采蜜，还是花儿的好朋友呢！`,
-      xp: 3,
       questions: [
         question(
           ["蜜蜂用什么吸花蜜？", "What does the bee use to sip nectar?"],
@@ -749,7 +734,6 @@ const gradeTwoHelping = unit(
 帮着爷爷浇浇花。
 弟弟摔倒扶起他，
 人人夸我好娃娃。`,
-      xp: 3,
       questions: [
         question(
           ["我帮爷爷做什么？", "What do I help Grandpa do?"],
@@ -794,7 +778,6 @@ const gradeTwoHelping = unit(
 “是哪个小朋友丢的呢？”我想。要是放在椅子上，可能会被风吹走。我把手套挂在长椅旁的小树枝上，红红的，很远就能看见。
 
 第二天，我又路过那里，手套不见了。树枝上挂着一张小纸条，上面写着：“谢谢你帮我找到手套！”我心里暖暖的。`,
-      xp: 3,
       questions: [
         question(
           ["我在哪里看见了红手套？", "Where do I see the red mitten?"],
@@ -844,7 +827,6 @@ const gradeTwoHelping = unit(
 小熊路过，问：“小猪，你在干什么？”小猪说：“修路啊！”小熊说：“我也来帮忙！”后来，小羊、小猴也都来了。
 
 没过几天，小路变得又平又宽。大家给这条路起了个名字，叫“大家路”。`,
-      xp: 3,
       questions: [
         question(
           ["大雨过后，小路怎样了？", "What is the path like after the heavy rain?"],

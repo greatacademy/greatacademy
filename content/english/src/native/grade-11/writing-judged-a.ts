@@ -339,7 +339,6 @@ export const judgedTopics11a: readonly TopicDef[] = [
     ),
     prerequisites: after("motifs-in-a-story", "writing-a-thematic-analysis"),
     encompasses: covers(0.2, "motifs-in-a-story"),
-    xp: 24,
     strand: "writing",
     criteria: ["g11-motif-claim", "g11-motif-trace", "g11-motif-quotes"].map(criterion),
     knowledgePoints: [
@@ -400,7 +399,6 @@ export const judgedTopics11a: readonly TopicDef[] = [
     ),
     prerequisites: after("moving-between-concrete-and-abstract", "writing-a-reflective-essay"),
     encompasses: covers(0.2, "moving-between-concrete-and-abstract"),
-    xp: 24,
     strand: "writing",
     criteria: ["g11-meditation-observation", "g11-meditation-movement", "g11-meditation-insight"].map(criterion),
     knowledgePoints: [
@@ -461,7 +459,6 @@ export const judgedTopics11a: readonly TopicDef[] = [
     ),
     prerequisites: after("unstated-assumptions", "summarizing-an-opposing-view-fairly"),
     encompasses: covers(0.2, "unstated-assumptions", "summarizing-an-opposing-view-fairly"),
-    xp: 24,
     strand: "writing",
     criteria: ["g11-critique-summary", "g11-critique-assumption", "g11-critique-judgment"].map(criterion),
     knowledgePoints: [

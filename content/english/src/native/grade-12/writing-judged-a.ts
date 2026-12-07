@@ -339,7 +339,6 @@ export const judgedTopics12a: readonly TopicDef[] = [
     ),
     prerequisites: after("reading-an-investigative-report", "choosing-precise-diction"),
     encompasses: covers(0.2, "reading-an-investigative-report"),
-    xp: 24,
     strand: "writing",
     criteria: ["g12-profile-choice", "g12-profile-detail", "g12-profile-meaning"].map(criterion),
     knowledgePoints: [
@@ -400,7 +399,6 @@ export const judgedTopics12a: readonly TopicDef[] = [
     ),
     prerequisites: after("following-a-thought-experiment", "defining-a-term-in-an-argument", "writing-a-critique-of-an-argument"),
     encompasses: covers(0.2, "following-a-thought-experiment", "defining-a-term-in-an-argument"),
-    xp: 24,
     strand: "writing",
     criteria: ["g12-philosophy-definition", "g12-philosophy-case", "g12-philosophy-objection"].map(criterion),
     knowledgePoints: [
@@ -461,7 +459,6 @@ export const judgedTopics12a: readonly TopicDef[] = [
     ),
     prerequisites: after("evaluating-a-review", "choosing-precise-diction"),
     encompasses: covers(0.2, "evaluating-a-review"),
-    xp: 24,
     strand: "writing",
     criteria: ["g12-review-description", "g12-review-reasons", "g12-review-verdict"].map(criterion),
     knowledgePoints: [

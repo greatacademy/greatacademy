@@ -21,7 +21,7 @@ export interface TopicSpec {
   readonly points: readonly KnowledgePointDef[];
 }
 
-/** topic builds a topic of a strand, worth 14 XP unless it says otherwise. */
+/** topic builds a topic of a strand. */
 export const topic = (strand: Strand, spec: TopicSpec): TopicDef => {
   const prerequisites = after(...spec.after);
   return {

@@ -21,7 +21,6 @@ Almost everyone in ancient Egypt lived in the Black Land, close to the river. Th
       topics: [clues],
       names: ["Africa", "Egypt", "Nile", "Egyptians"],
       glossed: ["civilizations", "civilization"],
-      xp: 4,
       questions: [
         {
           prompt: t("What is a civilization, according to the passage?", "根据文章，什么是文明？"),
@@ -99,7 +98,6 @@ The Egyptians depended on the flood, and they watched it closely. A flood that w
 Because the flood came at about the same time every year, the Egyptians used it to measure time. Their year began with the rising of the river.`,
       topics: [clues],
       names: ["Egypt", "Nile", "Egyptians"],
-      xp: 4,
       questions: [
         {
           prompt: t("What caused the Nile to flood every summer?", "是什么让尼罗河每年夏天泛滥？"),
@@ -168,7 +166,6 @@ Even with the flood's help, the fields far from the river needed more water. So 
       topics: [clues],
       names: ["Egypt", "Nile"],
       glossed: ["flax", "canals", "barley"],
-      xp: 4,
       questions: [
         {
           prompt: t("Why could farmers not plant during the first season?", "农民为什么在第一个季节不能播种？"),
@@ -233,7 +230,6 @@ Most pharaohs were men, but a few women also ruled Egypt as pharaoh. They wore t
       topics: [clues],
       names: ["Egypt", "Egyptians"],
       glossed: ["pharaoh", "pharaohs", "pharaoh's", "vizier"],
-      xp: 4,
       questions: [
         {
           prompt: t("What did the Egyptians believe about the pharaoh?", "埃及人对法老有什么看法？"),
@@ -300,7 +296,6 @@ The builders were not slaves, as people once thought. Many were skilled workers 
       topics: [clues, cluesAcademic],
       names: ["Egypt", "Giza", "Khufu", "Earth"],
       glossed: ["pyramids", "pyramid", "tombs"],
-      xp: 5,
       questions: [
         {
           prompt: t("What were the pyramids built for?", "金字塔是为了什么而建造的？"),
@@ -371,7 +366,6 @@ For hundreds of years after Egypt's civilization ended, no one could read hierog
       topics: [clues, cluesAcademic],
       names: ["Egyptians", "Egyptian", "Nile", "Egypt's", "Greek"],
       glossed: ["hieroglyphs", "scribes", "scribe", "papyrus", "reed"],
-      xp: 5,
       questions: [
         {
           prompt: t("What are hieroglyphs?", "什么是象形文字（hieroglyphs）？"),
@@ -444,7 +438,6 @@ The earliest boats were made from bundles of papyrus stems tied together. Later,
 The river connected the whole country. A message, a load of grain or an army could travel along it faster than any other way.`,
       topics: [clues],
       names: ["Egypt", "Nile", "Egyptian", "Egyptians"],
-      xp: 4,
       questions: [
         {
           prompt: t("Why was the Nile the main road of Egypt?", "尼罗河为什么是埃及的主要道路？"),
@@ -513,7 +506,6 @@ Bread and beer were the main foods, with onions, beans, fish and fruit. Meat was
       topics: [clues],
       names: ["Egyptians", "Egyptian"],
       glossed: ["archaeologists", "weavers"],
-      xp: 4,
       questions: [
         {
           prompt: t("Why did many families sleep on the roof on summer nights?", "为什么很多家庭夏天晚上睡在屋顶上？"),
@@ -584,7 +576,6 @@ Temples were also important places of work. They owned farms, stored grain and e
       topics: [clues],
       names: ["Egyptians"],
       glossed: ["priests", "shrines", "falcon"],
-      xp: 4,
       questions: [
         {
           prompt: t("Why did the Egyptians build temples?", "埃及人为什么要建造神庙？"),
@@ -662,7 +653,6 @@ Egyptian doctors were famous in the ancient world. Their writings describe how t
 When we compare our lives with the lives of people along the Nile long ago, we may find that they are not so different. They farmed, traded, wrote, built and played. And like us, they depended on water. Their whole civilization was a gift of the river.`,
       topics: [clues, cluesAcademic],
       names: ["Egypt", "Egyptians", "Egyptian", "Nile"],
-      xp: 5,
       questions: [
         {
           prompt: t("Why did the Egyptians make a calendar?", "埃及人为什么要制定历法？"),

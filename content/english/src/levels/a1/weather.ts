@@ -791,7 +791,6 @@ const writingAPostcard: TopicDef = {
     { topic: "it-for-weather", weight: 0.3 },
     { topic: "writing-a-short-note", weight: 0.3 },
   ],
-  xp: 25,
   strand: "writing",
   criteria: postcardCriteria.map(criterion),
   knowledgePoints: [

@@ -302,7 +302,6 @@ export const judgedTopics1: readonly TopicDef[] = [
     ),
     prerequisites: ["joining-with-but-or-so-because"],
     encompasses: [{ topic: "joining-with-but-or-so-because", weight: 0.2 }],
-    xp: 12,
     strand: "writing",
     criteria: ["g1-opinion-names", "g1-opinion-reason", "g1-opinion-closing"].map(criterion),
     knowledgePoints: [
@@ -342,7 +341,6 @@ export const judgedTopics1: readonly TopicDef[] = [
     ),
     prerequisites: ["finding-facts-in-a-text", "a-sentence-tells-a-whole-idea"],
     encompasses: [{ topic: "finding-facts-in-a-text", weight: 0.2 }],
-    xp: 12,
     strand: "writing",
     criteria: ["g1-facts-names", "g1-facts-some", "g1-facts-closing"].map(criterion),
     knowledgePoints: [
@@ -382,7 +380,6 @@ export const judgedTopics1: readonly TopicDef[] = [
     ),
     prerequisites: ["writing-steps-with-first-and-next", "past-tense-with-ed"],
     encompasses: [{ topic: "writing-steps-with-first-and-next", weight: 0.2 }],
-    xp: 12,
     strand: "writing",
     criteria: ["g1-event-sequence", "g1-event-time-words", "g1-event-detail", "g1-event-closing"].map(criterion),
     knowledgePoints: [

@@ -1089,7 +1089,6 @@ export const rhetoricTopics: readonly TopicDef[] = [
       { topic: "rhetorical-devices", weight: 0.3 },
       { topic: "writing-a-literary-analysis-paragraph", weight: 0.2 },
     ],
-    xp: 22,
     criteria: ["w5-names-rhetorical-choice", "w5-uses-source", "w5-explains-effect"].map(criterion),
     knowledgePoints: [
       point(
@@ -1132,7 +1131,6 @@ export const rhetoricTopics: readonly TopicDef[] = [
       { topic: "writing-an-evidence-paragraph", weight: 0.3 },
       { topic: "evaluating-sources", weight: 0.2 },
     ],
-    xp: 22,
     criteria: ["w4-topic-sentence", "w5-uses-both-sources", "w5-connects-sources"].map(criterion),
     knowledgePoints: [
       point(

@@ -338,7 +338,6 @@ export const writingJudgedTopics7b: readonly TopicDef[] = [
     ),
     prerequisites: after("pacing-with-sentence-length", "contrasting-points-of-view"),
     encompasses: [{ topic: "pacing-with-sentence-length", weight: 0.2 }],
-    xp: 22,
     strand: "writing",
     criteria: ["g7-suspense-builds", "g7-suspense-pacing", "g7-suspense-ending"].map(criterion),
     knowledgePoints: [
@@ -399,7 +398,6 @@ export const writingJudgedTopics7b: readonly TopicDef[] = [
     ),
     prerequisites: after("relevant-and-sufficient-evidence", "writing-a-counterclaim-paragraph"),
     encompasses: [{ topic: "writing-a-counterclaim-paragraph", weight: 0.2 }],
-    xp: 22,
     strand: "writing",
     criteria: ["g7-argument-claim", "g7-argument-evidence", "g6-answers-other-side", "g7-argument-structure"].map(criterion),
     knowledgePoints: [
@@ -460,7 +458,6 @@ export const writingJudgedTopics7b: readonly TopicDef[] = [
     ),
     prerequisites: after("writing-a-call-to-action", "loaded-language"),
     encompasses: [{ topic: "writing-a-call-to-action", weight: 0.2 }],
-    xp: 22,
     strand: "writing",
     criteria: ["g7-speech-opening", "g7-speech-moves", "g7-speech-call"].map(criterion),
     knowledgePoints: [

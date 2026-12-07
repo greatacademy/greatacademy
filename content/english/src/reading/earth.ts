@@ -22,7 +22,6 @@ At the center is the core, which is like the stone of the peach. The outer part 
 No one has ever dug down to the mantle, let alone the core. The deepest hole people have drilled goes only a small part of the way through the crust. So how do scientists know what is down there? They study the waves that earthquakes send through the planet and use them to infer what the inside is like.`,
       topics: [clues, cluesAcademic, academic3],
       glossed: ["crust", "mantle", "core"],
-      xp: 5,
       questions: [
         {
           prompt: t("Why does the writer compare the Earth to a peach?", "作者为什么把地球比作桃子？"),
@@ -92,7 +91,6 @@ Other rocks are made of layers. Wind and water carry bits of sand, mud and shell
 The third group are changed rocks. Heat and pressure deep inside the Earth can squeeze an old rock until it turns into a new one. Limestone can become marble this way. Rocks made like this are called metamorphic rocks, from words that mean "change of shape."`,
       topics: [clues],
       glossed: ["igneous", "granite", "lava", "sedimentary", "sandstone", "limestone", "marble", "metamorphic"],
-      xp: 5,
       questions: [
         {
           prompt: t("How are igneous rocks made?", "火成岩是怎样形成的？"),
@@ -164,7 +162,6 @@ Where plates meet, a lot happens. They may push together, pull apart or grind pa
       topics: [clues, cluesAcademic, academic3],
       names: ["Africa", "America", "Atlantic"],
       glossed: ["plates", "fossils", "centimeters", "kilometers"],
-      xp: 5,
       questions: [
         {
           prompt: t("What are plates?", "什么是板块？"),
@@ -236,7 +233,6 @@ Volcanoes can be dangerous, but they also make some of the richest soil on Earth
       topics: [clues],
       names: ["Fuji", "Japan", "Hawaii", "Pacific"],
       glossed: ["magma", "chamber", "ash"],
-      xp: 5,
       questions: [
         {
           prompt: t("What is the difference between magma and lava?", "岩浆（magma）和熔岩（lava）有什么区别？"),
@@ -303,7 +299,6 @@ No one can say yet exactly when an earthquake will strike. But scientists collec
       topics: [clues, academic3],
       names: ["Japan"],
       glossed: ["seismographs", "engineers", "sway"],
-      xp: 5,
       questions: [
         {
           prompt: t("Why does pressure build up where plates meet?", "为什么板块相接的地方会积聚压力？"),
@@ -374,7 +369,6 @@ Climbers on Mount Everest have found fossils of sea animals near the top. These 
       topics: [clues],
       names: ["Himalayas", "Everest", "India", "Asia"],
       glossed: ["collide", "crumpled", "millimeters"],
-      xp: 5,
       questions: [
         {
           prompt: t("Why does the writer describe pushing two rugs together?", "作者为什么描述把两块地毯推到一起？"),
@@ -445,7 +439,6 @@ Over a long time, weathering and erosion can wear a mountain down to a hill. The
       topics: [clues],
       names: ["Grand", "Canyon", "Colorado"],
       glossed: ["weathering", "dissolves", "erosion", "pebbles", "downstream", "kilometer"],
-      xp: 5,
       questions: [
         {
           prompt: t("What is the difference between weathering and erosion?", "风化和侵蚀有什么区别？"),
@@ -515,7 +508,6 @@ Fossils are found mostly in sedimentary rock, the kind made of layers. This is a
 By studying fossils, scientists can tell what living things were like long ago. We know about dinosaurs only from their fossils, since no person ever saw one alive. Fossils also show how plants and animals have changed over time, and how the land itself has changed.`,
       topics: [clues],
       glossed: ["minerals", "dinosaurs"],
-      xp: 5,
       questions: [
         {
           prompt: t("Why do most living things never become fossils?", "为什么大多数生物不会变成化石？"),
@@ -587,7 +579,6 @@ Good soil has air and water in the spaces between its pieces. Earthworms help by
 Making soil takes a very long time. It can take hundreds of years to make just a few centimeters. Yet soil can be lost quickly. When forests are cut down or fields are left bare, wind and rain can carry the soil away. Farmers protect it by planting trees as windbreaks and by keeping the ground covered with plants.`,
       topics: [clues, academic3],
       glossed: ["silt", "clay", "humus", "nutrients", "earthworms", "windbreaks"],
-      xp: 5,
       questions: [
         {
           prompt: t("What is humus?", "腐殖质是什么？"),
@@ -655,7 +646,6 @@ Today, satellites help too. From space, they can measure how far the plates move
 Geologists often survey a whole area, making maps of the rocks that lie under the soil. Builders use these maps to choose safe places for roads and bridges. Collecting data and interpreting it carefully helps people live safely on a planet that never stops changing.`,
       topics: [clues, academic3],
       glossed: ["geologists", "detective", "lab", "eruption"],
-      xp: 5,
       questions: [
         {
           prompt: t("Why is the work of geologists compared to detective work?", "为什么把地质学家的工作比作侦探工作？"),

@@ -120,7 +120,6 @@ export const cet6Writing: TopicDef = judgedExamTopic({
   question: t("Write the essay the task asks for.", "按要求写出这篇短文。"),
   bank,
   limits: { minWords: 120, maxChars: 1600 },
-  xp: 18,
   what: t("essay", "短文"),
   check: t(
     "Confirm that the essay has 150 to 200 words, weighs more than one side or limits its claims, supports each point with a reason or an example, and closes with a view that follows from the body.",

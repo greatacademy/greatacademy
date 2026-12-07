@@ -29,9 +29,6 @@ const ownWeight = 0.3;
 /** earlierWeight is the weight of a batch of another unit whose words the passage also uses. */
 const earlierWeight = 0.2;
 
-/** passageXp gives the minutes of reading a passage of so many words and answering its questions at a low level. */
-export const passageXp = (words: number) => 2 + Math.ceil(words / 40);
-
 /**
  * passageMaker returns a builder of passages for a unit. batches are the vocabulary of the level and the levels
  * below; own are the topics of the unit, whose batches weigh more. A word no batch teaches is left for the tests
@@ -73,7 +70,6 @@ export function passageMaker(batches: readonly WordBatch[], own: readonly string
       topics,
       ...(spec.names !== undefined && { names: spec.names }),
       ...(spec.glossed !== undefined && { glossed: spec.glossed }),
-      xp: passageXp(words.length),
       questions,
     };
   };

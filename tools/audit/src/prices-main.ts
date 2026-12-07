@@ -1,16 +1,16 @@
 import { writeFileSync } from "node:fs";
 
-import { priceTopics, renderPrices, type SubjectDef } from "@ga/content";
+import { renderPrices, type SubjectDef, standardPrices } from "@ga/content";
 import { chinese } from "@ga/content-chinese";
 import { english } from "@ga/content-english";
 import { math } from "@ga/content-math";
 
-// `pnpm nx run audit:prices` writes each subject's prices, the standard XP of the topics their authors do not price
-// (Content §3), into content/<subject>/src/prices.ts. Run it after changing topics; each content package's tests fail
-// while its prices are stale.
+// `pnpm nx run audit:prices` writes each subject's prices, the standard XP of its topics and passages (Content §3), into
+// content/<subject>/src/prices.ts. Run it after changing topics or passages; each content package's tests fail while
+// its prices are stale.
 const subjects: readonly SubjectDef[] = [math, english, chinese];
 for (const def of subjects) {
-  const prices = priceTopics(def);
+  const prices = standardPrices(def);
   const kept = def.prices ?? {};
   const stale = [...new Set([...Object.keys(prices), ...Object.keys(kept)])].filter((id) => prices[id] !== kept[id]);
   const path = `content/${def.id}/src/prices.ts`;

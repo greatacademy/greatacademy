@@ -116,7 +116,6 @@ export const cet6Translation: TopicDef = judgedExamTopic({
   question: t("Translate the passage into English.", "把这段话译成英语。"),
   bank,
   limits: { minWords: 90, maxChars: 1800 },
-  xp: 18,
   what: t("translation", "译文"),
   check: t(
     "Confirm that every sentence of the passage is translated, the items of each list share one form, and four-character phrases are given their plain meaning.",

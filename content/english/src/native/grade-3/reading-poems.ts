@@ -268,7 +268,6 @@ export const poemTopics: readonly TopicDef[] = [
         askGenerator(roleBank),
       ),
     ],
-    14,
     t(
       "Open a chapter book and open a book of poems: they even *look* different on the page! Knowing how chapters, lines, and stanzas are built helps you see how each piece moves a story or poem forward.",
       "翻开一本章节故事书和一本诗集，它们连版面都长得不一样！分清章节、诗行和诗节，就能看懂每一部分是如何推进全篇的。",
@@ -299,7 +298,6 @@ export const poemTopics: readonly TopicDef[] = [
         askGenerator(feelingBank),
       ),
     ],
-    14,
     t(
       "A short poem can paint a whole season in just eight lines—and let you feel whether the speaker is thrilled, cozy, or scared. Let's read poems for both their subject and the lines that carry their feeling.",
       "一首短短八行的小诗，就能画出一个完整的季节，还能让你体会到说话人是兴奋、惬意还是害怕。这节课我们来读懂诗的主题和藏着感受的诗行。",

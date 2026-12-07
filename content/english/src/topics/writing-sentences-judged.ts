@@ -566,7 +566,6 @@ export const judgedSentenceTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["expanding-with-because-but-so"],
     encompasses: [{ topic: "expanding-with-because-but-so", weight: 0.5 }],
-    xp: 12,
     criteria: ["w2-because-reason", "w2-but-contrast", "w2-so-result"].map(criterion),
     knowledgePoints: [
       point(
@@ -642,7 +641,6 @@ export const judgedSentenceTopics: readonly TopicDef[] = [
       { topic: "combining-with-relative-clauses", weight: 0.3 },
       { topic: "combining-with-appositives", weight: 0.2 },
     ],
-    xp: 12,
     criteria: combineCriteria.map(criterion),
     knowledgePoints: [
       point(

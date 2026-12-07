@@ -761,7 +761,6 @@ export const literaryAnalysisTopics: readonly TopicDef[] = [
       { topic: "citing-textual-evidence", weight: 0.4 },
       { topic: "writing-an-evidence-paragraph", weight: 0.3 },
     ],
-    xp: 20,
     criteria: ["w5-literary-claim", "w5-uses-source", "w5-explains-evidence"].map(criterion),
     knowledgePoints: [
       point(

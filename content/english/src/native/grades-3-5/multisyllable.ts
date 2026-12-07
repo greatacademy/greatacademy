@@ -290,7 +290,6 @@ export const multisyllableTopics: readonly TopicDef[] = [
           askGenerator(partBank),
         ),
       ],
-      14,
       t(
         "Leo meets **caterpillar** in a book about butterflies. It looks too long to read, but he claps it: *cat·er·pil·lar*, four short beats he can read one at a time.\n\nEvery syllable has one vowel sound. Breaking a long word into syllables, deciding whether a vowel is long or short from where the syllable ends, and spotting a prefix and a suffix turn a long word into short parts you already know how to read.",
         "利奥在一本讲蝴蝶的书里读到 **caterpillar**。它看起来太长，可是他拍着手念：*cat·er·pil·lar*，四个短短的拍子，可以一拍一拍地读。\n\n每个音节有一个元音。把长词分成音节，根据音节怎样结尾判断元音读长音还是短音，再找出前缀和后缀，长词就变成了你已经会读的短小部分。",

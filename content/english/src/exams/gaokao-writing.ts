@@ -278,7 +278,6 @@ export const practicalWriting: TopicDef = judgedExamTopic({
   question: t("Write the text the task asks for.", "按要求写出这篇应用文。"),
   bank: practicalBank,
   limits: { minWords: 60, maxChars: 1000 },
-  xp: 15,
   what: t("answer", "范文"),
   check: t(
     "Confirm you wrote around 80 words, covered every numbered point with a brief detail, used the right greeting/closing or notice title, and matched the tone to the reader.",
@@ -312,7 +311,6 @@ export const continuationWriting: TopicDef = judgedExamTopic({
   question: t("Continue the story as the task asks.", "按要求续写这个故事。"),
   bank: continuationBank,
   limits: { minWords: 120, maxChars: 1600 },
-  xp: 25,
   what: t("continuation", "续写"),
   check: t(
     "Check that your two paragraphs total around 150 words, start with the exact given sentences, bridge smoothly from paragraph 1 to paragraph 2, stay in past tense, and resolve the story's problem with vivid action and dialogue.",

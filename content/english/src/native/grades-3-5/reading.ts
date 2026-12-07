@@ -25,7 +25,6 @@ Without the sun, there would be no life on Earth. Its light lets plants grow, an
 Never look straight at the sun, even for a moment. Its light is strong enough to hurt your eyes.`,
       topics: [clues, spaceWords],
       names: ["Earth", "Earths"],
-      xp: 4,
       questions: [
         {
           prompt: t("Why does the sun look bigger and brighter than the stars we see at night?", "为什么太阳看起来比夜里的星星更大更亮？"),
@@ -111,7 +110,6 @@ At any moment, half of the earth faces the sun. On that half, it is day. The oth
 So when it is lunchtime for you, it is the middle of the night for children on the other side of the world.`,
       topics: [clues, spaceWords],
       names: ["North", "South", "Pole"],
-      xp: 4,
       questions: [
         {
           prompt: t("What really causes day and night?", "白天和黑夜真正的原因是什么？"),
@@ -192,7 +190,6 @@ As the moon moves along its orbit, we see different amounts of its bright side. 
 These changing shapes are called the phases of the moon. Long ago, people used them as a calendar. In fact, the word month comes from an old word for moon.`,
       topics: [clues, spaceWords],
       glossed: ["crescent", "phases"],
-      xp: 4,
       questions: [
         {
           prompt: t("Why does the moon shine?", "月亮为什么会发光？"),
@@ -271,7 +268,6 @@ Earth, the third planet, is the only one we know of with liquid water on its sur
 Mars, the fourth planet, is called the Red Planet because its dusty soil is red with rust. It has the tallest volcano in the solar system, which is almost three times as tall as the highest mountain on Earth. Scientists have sent robots to explore Mars, and they have found signs that rivers once flowed there long ago.`,
       topics: [clues, spaceWords],
       names: ["Mercury", "Venus", "Earth", "Mars", "Red", "Planet"],
-      xp: 4,
       questions: [
         {
           prompt: t("Why are these four planets called the rocky planets?", "为什么这四颗行星被称为岩石行星？"),
@@ -364,7 +360,6 @@ Uranus and Neptune are so far from the sun that they are bitterly cold. Both loo
 The giant planets also have many moons. Jupiter and Saturn each have more than ninety.`,
       topics: [clues, spaceWords],
       names: ["Mars", "Jupiter", "Saturn", "Uranus", "Neptune", "Earths", "Great", "Red", "Spot"],
-      xp: 4,
       questions: [
         {
           prompt: t("Why could a spaceship never land on the giant planets?", "为什么宇宙飞船永远无法在巨行星上着陆？"),
@@ -457,7 +452,6 @@ Constellations were useful as well as beautiful. Sailors used them to find their
 As the earth travels around the sun, we see different constellations in different seasons. The stars you see on a winter night are not the same as the ones you see in summer.`,
       topics: [clues, spaceWords],
       names: ["Big", "Dipper"],
-      xp: 4,
       questions: [
         {
           prompt: t("What is a constellation?", "什么是星座？"),
@@ -548,7 +542,6 @@ A comet is often called a dirty snowball, because it is a lump of ice mixed with
 Sometimes small pieces of rock from space fall toward the earth. Most burn up in the air, making bright streaks that people call shooting stars. They are not stars at all.`,
       topics: [clues, spaceWords],
       names: ["Mars", "Jupiter", "Earth"],
-      xp: 4,
       questions: [
         {
           prompt: t("Where do most asteroids travel?", "大多数小行星在哪里运行？"),
@@ -617,7 +610,6 @@ Most of the solar system is too far or too dangerous for people to visit, so sci
 Today, astronauts from many countries live and work together on a space station that circles the earth. Someday, some of you may travel even farther.`,
       topics: [clues, spaceWords],
       names: ["Italian", "Galileo", "Jupiter", "Mars"],
-      xp: 4,
       questions: [
         {
           prompt: t("What did Galileo see with his telescope?", "伽利略用望远镜看到了什么？"),

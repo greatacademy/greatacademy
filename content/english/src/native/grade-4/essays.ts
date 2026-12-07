@@ -278,7 +278,6 @@ export const essayTopics4: readonly TopicDef[] = [
     ),
     prerequisites: after("writing-a-two-paragraph-report", "outlining-a-report"),
     encompasses: [{ topic: "writing-a-two-paragraph-report", weight: 0.3 }],
-    xp: 60,
     strand: "writing",
     essay: true,
     criteria: PAGE_REPORT.map(criterion),
@@ -319,7 +318,6 @@ export const essayTopics4: readonly TopicDef[] = [
     ),
     prerequisites: after("a-short-research-project-grade-3", "listing-sources"),
     encompasses: [{ topic: "listing-sources", weight: 0.2 }],
-    xp: 30,
     strand: "writing",
     criteria: RESEARCH.map(criterion),
     knowledgePoints: [

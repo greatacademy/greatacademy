@@ -372,7 +372,6 @@ export const caeEssay: TopicDef = judgedExamTopic({
   ),
   bank: essayBank,
   limits: { minWords: 220, maxChars: 2200 },
-  xp: 35,
   what: t("essay", "议论文"),
   check: t(
     "Confirm your essay is 220–260 words, discusses exactly two of the three points, and ends by saying which is more important and why, in a formal style with varied structures.",
@@ -412,7 +411,6 @@ export const caePart2: TopicDef = judgedExamTopic({
   ),
   bank: part2Bank,
   limits: { minWords: 220, maxChars: 2200 },
-  xp: 35,
   what: t("answer", "范文"),
   check: t(
     "Verify the word count (220–260 words), the form the task asks for (headings for a proposal or report, a greeting and closing for a letter), a register that suits the reader, and every point of the task covered.",

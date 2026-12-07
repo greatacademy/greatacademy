@@ -208,7 +208,6 @@ export const storyTopics: readonly TopicDef[] = [
         askGenerator(problemBank),
       ),
     ],
-    14,
     t(
       "Almost every great story shares the same skeleton: a place and time (the setting), a trouble that gets things moving (the problem), and a way out (the solution). Let's spot all three in short tales.",
       "几乎每个好故事都有同样的骨架：发生的时间地点（背景）、推动故事的麻烦（问题）以及化解麻烦的办法（解决办法）。这节课我们在短故事里把它们一一找出来。",
@@ -242,7 +241,6 @@ export const storyTopics: readonly TopicDef[] = [
         askGenerator(changedBank),
       ),
     ],
-    14,
     t(
       "In a good story, the main character at the last page is not quite the same person as on page one. Tracking what they do first, what happens in the middle, and what they do last shows how—and why—they grew.",
       "在好故事里，最后一页的主角往往和第一页不一样了。对比他们开头、中间和结尾的做法，就能看清他们如何成长、为何改变。",
@@ -276,7 +274,6 @@ export const storyTopics: readonly TopicDef[] = [
         arrangeGenerator(orderBank),
       ),
     ],
-    14,
     t(
       "If a friend asks you to tell them a story in thirty seconds, you cannot repeat every single sentence—you pick the key events and tell them in order. Let's practice separating key events from small details.",
       "如果朋友让你用三十秒讲完一个故事，你没法把每句话都背出来，只能挑出关键事件并按顺序讲清。这节课我们练习把关键事件和小细节分开。",
@@ -307,7 +304,6 @@ export const storyTopics: readonly TopicDef[] = [
         askGenerator(whatIfBank),
       ),
     ],
-    14,
     t(
       "Stories move like dominoes: one choice a character makes tips over the next event. Seeing how actions cause outcomes also lets you predict how the whole story would change if a character chose differently.",
       "故事像多米诺骨牌：角色的一个选择会推倒下一件事。看懂行为如何引出结果，还能帮你推想“如果换一种做法会怎样”。",

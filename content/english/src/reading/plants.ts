@@ -19,7 +19,6 @@ If a plant is missing one of these things, it will show it. A plant kept in a da
 
 Animals must find their food. Plants are different. As you will read, a plant makes its own food from light, water and air.`,
       topics: [clues],
-      xp: 4,
       questions: [
         {
           prompt: t("Which list names the four things every plant needs?", "哪一项列出了每种植物都需要的四样东西？"),
@@ -102,7 +101,6 @@ The second job is to take in water. Most of the water a plant drinks enters thro
 
 Some plants also store food in their roots. Carrots, beets and sweet potatoes are roots that are full of food the plant saved for later. When we eat them, we are eating the plant's food supply.`,
       topics: [clues],
-      xp: 4,
       questions: [
         {
           prompt: t("What are the two main jobs of roots?", "根的两项主要工作是什么？"),
@@ -182,7 +180,6 @@ You can watch the upward traffic for yourself. Put a stalk of celery in a glass 
 
 Stems also help plants reach the light. Many plants grow tall stems so that their leaves rise above the plants around them. Vines have weak stems, so they climb up walls, fences and trees instead.`,
       topics: [clues],
-      xp: 4,
       questions: [
         {
           prompt: t("Why does the writer compare a stem to a highway?", "作者为什么把茎比作公路？"),
@@ -266,7 +263,6 @@ Some of the sugar is used right away to give the plant energy to grow. The rest 
 Leaves come in many shapes and sizes, from thin needles to leaves wider than an umbrella. But almost all of them do the same important work.`,
       topics: [clues],
       glossed: ["chlorophyll", "photosynthesis", "dioxide"],
-      xp: 5,
       questions: [
         {
           prompt: t("What does chlorophyll do?", "叶绿素起什么作用？"),
@@ -361,7 +357,6 @@ This is why so many flowers are bright and sweet smelling. Their colors and smel
 Other plants, such as grasses and many trees, let the wind carry their pollen. Their flowers are usually small and plain. They do not need to attract animals, so they do not waste energy on bright colors.`,
       topics: [clues],
       glossed: ["pollination", "nectar"],
-      xp: 4,
       questions: [
         {
           prompt: t("What is the main job of a flower?", "花的主要工作是什么？"),
@@ -430,7 +425,6 @@ Some seeds travel by water. A coconut is a large seed with a hard shell full of 
 Many seeds travel with animals. Some have tiny hooks that catch on fur or socks. Others are inside sweet fruits. An animal eats the fruit, walks or flies somewhere else, and drops the seeds in its waste, ready to grow.`,
       topics: [clues],
       glossed: ["dandelion", "maple"],
-      xp: 4,
       questions: [
         {
           prompt: t("Why is it a problem if all seeds fall right under the parent plant?", "如果所有种子都落在母株正下方，会有什么问题？"),
@@ -502,7 +496,6 @@ Until the shoot reaches the light, the young plant lives on the food stored insi
 When the shoot breaks through the soil, it opens its first leaves. Now the leaves can catch sunlight and begin to make food. The young plant, called a seedling, no longer needs the seed's food. It grows taller, adds more leaves, and after some weeks it may grow flowers and make new seeds of its own. Then the cycle begins again.`,
       topics: [clues, cluesAcademic],
       glossed: ["germination", "seedling"],
-      xp: 4,
       questions: [
         {
           prompt: t("What happens first when a bean seed is planted in warm, damp soil?", "豆子种在温暖潮湿的土壤里，首先会发生什么？"),
@@ -577,7 +570,6 @@ Other desert plants spread their roots wide, just under the surface, to catch ra
 And some desert plants simply wait. Their seeds lie in the dry ground for years. After a heavy rain, they sprout, flower and make new seeds within a few weeks, before the ground dries out again.`,
       topics: [clues],
       glossed: ["cactus"],
-      xp: 4,
       questions: [
         {
           prompt: t("What is a desert, according to the passage?", "根据文章，什么是沙漠？"),
@@ -645,7 +637,6 @@ Why drop all those leaves? In winter, the ground may freeze, and frozen water ca
 Trees that lose all their leaves each autumn are called deciduous. Pines and many other trees with needles stay green all year. Their narrow needles have a waxy coat that loses very little water, so they can keep them through the winter.`,
       topics: [clues],
       glossed: ["deciduous"],
-      xp: 4,
       questions: [
         {
           prompt: t("Why do the leaves of maples turn yellow and orange in autumn?", "枫树的叶子秋天为什么会变黄、变橙？"),
@@ -721,7 +712,6 @@ Plants depend on animals too. Bees and butterflies carry pollen. Birds and other
 There is good evidence that when one part of this web is harmed, other parts suffer. In places where many bees have disappeared, some fruit trees make less fruit. Protecting plants means protecting animals, and protecting animals means protecting plants.`,
       topics: [clues, cluesAcademic],
       glossed: ["clover"],
-      xp: 5,
       questions: [
         {
           prompt: t(

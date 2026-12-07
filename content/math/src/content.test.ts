@@ -31,7 +31,7 @@ describe("math content", () => {
     }
   });
 
-  it("prices by hand only the judged topics, and keeps the prices of the others current", () => {
+  it("prices no topic or passage by hand, and keeps the prices current", () => {
     expect(handPriced(math)).toEqual([]);
     // After a change to a topic's texts or problems, `pnpm nx run audit:prices` writes its new price.
     expect(stalePrices(math)).toEqual([]);

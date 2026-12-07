@@ -25,7 +25,6 @@ const gradeSevenHome = unit(
 不知过了多久，灯“啪”的一声亮了。屋里一下子明亮起来，我却有点舍不得。爸爸看看手机，妈妈看看电脑，两个人互相看了一眼，都把它们放到了一边。
 
 那一夜的烛光早已熄灭，可它照亮的那些笑声，我一直记得。`,
-      xp: 5,
       questions: [
         question(
           ["停电以前，一家人的晚上通常是什么样子？", "Before the power cut, what were the family's evenings usually like?"],
@@ -101,7 +100,6 @@ const gradeSevenHome = unit(
 后来，我到城里上学，很少回老家了。可每当遇到困难、想要放弃的时候，我就会想起那棵老枣树：它在风雪里站了几十年，从来没有倒下。
 
 去年秋天回家，老枣树又结满了枣子。我摘下一颗放进嘴里，又甜又脆，好像又听见了爷爷在树下喊我捡枣的声音。`,
-      xp: 5,
       questions: [
         question(
           ["第二至四段是按什么顺序描写老枣树的？", "In what order do paragraphs two to four describe the tree?"],
@@ -180,7 +178,6 @@ const gradeSevenHome = unit(
 晚上，妈妈打来电话，问我中午吃了什么。我说：“西红柿炒鸡蛋，我自己做的。”停了一下，我又说：“妈妈，等你回来，你教我做饭吧。”电话那头，妈妈笑了。
 
 那盘菜的味道，我早就忘了。可是那天我明白了：每天按时端上桌的饭菜，从来不是理所当然的。`,
-      xp: 5,
       questions: [
         question(
           ["下面哪一项不是“我”做菜时出的差错？", "Which of these was not one of the narrator's mistakes?"],
@@ -261,7 +258,6 @@ const gradeSevenWonders = unit(
 
 当然，并不是所有的蜘蛛都织网。有些蜘蛛在地上挖洞，躲在洞口等猎物经过；还有些蜘蛛善于跳跃，靠扑击捕捉昆虫。`,
       glossed: ["纺器", "黏液"],
-      xp: 5,
       questions: [
         question(
           ["第二段介绍圆网的织法，用的是什么说明顺序？", "In what order does the second paragraph explain how an orb web is made?"],
@@ -333,7 +329,6 @@ const gradeSevenWonders = unit(
 
 不过，并不是所有的树都会在秋天变色落叶。松树、柏树的叶子像细针或小鳞片，表面有一层蜡质，能减少水分散失，冬天也能保持绿色，所以人们叫它们常绿树。`,
       glossed: ["叶绿素", "类胡萝卜素", "花青素", "光合作用", "常绿树"],
-      xp: 5,
       questions: [
         question(
           ["春天和夏天，叶子为什么是绿色的？", "Why are leaves green in spring and summer?"],
@@ -405,7 +400,6 @@ const gradeSevenWonders = unit(
 
 全世界已知的萤火虫有两千多种。它们的幼虫大多生活在潮湿的草丛或水边，有的专吃蜗牛。可是近些年，在一些地方，萤火虫越来越少了。农药的大量使用、水源的污染，还有夜晚过亮的灯光，都在影响它们的生活。保护好干净的水和黑暗的夜空，夏夜的小灯笼才会一直亮下去。`,
       glossed: ["荧光素", "荧光素酶", "发光器", "白炽灯"],
-      xp: 5,
       questions: [
         question(
           ["萤火虫是怎样发出光的？", "How does a firefly make its light?"],
@@ -485,7 +479,6 @@ const gradeSevenHabits = unit(
 
 让我们都做一滴坚持的水吧。`,
       names: ["司马迁", "王羲之", "史记"],
-      xp: 5,
       questions: [
         question(
           ["本文的中心论点是什么？", "What is the thesis of the passage?"],
@@ -557,7 +550,6 @@ const gradeSevenHabits = unit(
 读书时，多问几个“为什么”吧。每一个问号，都可能是通向新知识的一扇门。`,
       names: ["魏格纳", "孔子", "南美洲", "非洲", "德国"],
       glossed: ["大陆漂移"],
-      xp: 5,
       questions: [
         question(
           ["本文的中心论点是什么？", "What is the thesis of the passage?"],
@@ -629,7 +621,6 @@ const gradeSevenHabits = unit(
 不要小看身边的小事吧。把小事做好，本身就是一件了不起的事。`,
       names: ["荀子"],
       glossed: ["跬步", "马蹄铁"],
-      xp: 5,
       questions: [
         question(
           ["本文的中心论点是什么？", "What is the thesis of the passage?"],
@@ -709,7 +700,6 @@ const gradeEightRemembered = unit(
 
 每次路过老街，我都会朝铺子里望一眼。那盏昏黄的台灯下，陈师傅还在低着头，一点一点地，修着别人的时间。`,
       glossed: ["镊子"],
-      xp: 6,
       questions: [
         question(
           ["第二段描写陈师傅修表的样子，主要突出了他的什么特点？", "What does the second paragraph's picture of him at work bring out?"],
@@ -787,7 +777,6 @@ const gradeEightRemembered = unit(
 后来，每逢下雨，我都会多带一把伞。有一次，我把伞递给车站里一个没带伞的小学生。他愣了一下，接过伞，小声说了句“谢谢”。看着他跑远的背影，我好像终于明白了那位阿姨当时的心情。
 
 那把蓝伞，我一直没能还给她。不过我想，也许她并不需要我还。`,
-      xp: 6,
       questions: [
         question(
           [
@@ -864,7 +853,6 @@ const gradeEightRemembered = unit(
 
 一条河的清与浊，连着一个地方人们的生活。愿故乡的河，永远这样清下去。`,
       names: ["江南"],
-      xp: 6,
       questions: [
         question(
           ["第二段是按什么顺序写童年的小河的？", "In what order does the second paragraph describe the river of childhood?"],
@@ -954,7 +942,6 @@ const gradeEightThings = unit(
 
 今天，拱的原理仍被广泛使用。许多大坝、隧道的顶部和大型体育馆的屋顶，都做成了拱形或类似拱的形状。`,
       names: ["赵州桥", "李春", "河北", "隋朝"],
-      xp: 6,
       questions: [
         question(
           [
@@ -1026,7 +1013,6 @@ const gradeEightThings = unit(
 
 后来，造纸术传到朝鲜、日本，又经阿拉伯传到欧洲，大大方便了知识的记录和传播。今天的造纸厂虽然用上了大型机器，但基本原理和一千九百多年前并没有根本的不同。`,
       names: ["蔡伦", "西汉", "东汉", "朝鲜", "日本", "阿拉伯", "欧洲", "105"],
-      xp: 6,
       questions: [
         question(
           ["第三段介绍手工造纸，用的是什么说明顺序？", "In what order does the third paragraph explain making paper by hand?"],
@@ -1109,7 +1095,6 @@ const gradeEightThings = unit(
 
 这个结构很简单，却十分巧妙。今天常见的不锈钢保温杯，也用了同样的原理。`,
       glossed: ["瓶胆", "传导", "对流", "辐射", "真空"],
-      xp: 6,
       questions: [
         question(
           [
@@ -1195,7 +1180,6 @@ const gradeEightReasoning = unit(
 
 种子发芽要时间，大树长成要时间，人的成长也是这样。少一些急躁，多一些耐心，路才能走得更远。`,
       names: ["论语", "孟子", "宋国", "曹雪芹", "红楼梦"],
-      xp: 6,
       questions: [
         question(
           ["本文的中心论点是什么？", "What is the thesis of the passage?"],
@@ -1267,7 +1251,6 @@ const gradeEightReasoning = unit(
 在班级里，在家庭中，在将来的工作里，我们都会成为某个团队的一员。学会与人合作，是我们成长中的重要一课。`,
       names: ["屠呦呦", "诺贝尔", "2015"],
       glossed: ["疟疾", "青蒿", "青蒿素"],
-      xp: 6,
       questions: [
         question(
           ["本文的中心论点是什么？", "What is the thesis of the passage?"],
@@ -1342,7 +1325,6 @@ const gradeEightReasoning = unit(
 人的一生不可能一帆风顺。与其害怕失败，不如学会面对失败。跌倒了，看看是什么绊倒了自己，再站起来往前走。`,
       names: ["爱迪生"],
       glossed: ["灯丝", "堑"],
-      xp: 6,
       questions: [
         question(
           ["本文的中心论点是什么？", "What is the thesis of the passage?"],
@@ -1432,7 +1414,6 @@ const gradeNineChoices = unit(
 
 那天以后，我常常想，所谓长大，也许就是在最想证明自己的时候，还能看清什么才是更重要的。`,
       names: ["小林", "阿杰", "阿明"],
-      xp: 6,
       questions: [
         question(
           [
@@ -1520,7 +1501,6 @@ const gradeNineChoices = unit(
 时代往前走了，有些东西注定要留在身后。可是，那些曾经把人们从此岸送到彼岸的人，值得被记住。`,
       names: ["老周"],
       glossed: ["摆渡"],
-      xp: 6,
       questions: [
         question(
           ["老周听说要修桥后说“这是好事”，表现了他怎样的品质？", "What does Old Zhou's “that's a good thing” about the bridge show?"],
@@ -1598,7 +1578,6 @@ const gradeNineChoices = unit(
 回到家，我又坐到书桌前。窗外，那盏灯照旧亮着。我忽然想到，在这座城市里，也许还有许多这样的灯：有的为等待的人而亮，有的为奋斗的人而亮。而我们每一个人，也可能在不知不觉中，成为别人窗外的那盏灯。
 
 那年夏天，我考上了理想的高中。搬家那天，我在窗前站了很久，在心里对那盏灯说了一声：谢谢。`,
-      xp: 6,
       questions: [
         question(
           ["“我”一开始以为那盏灯是谁点的？", "Who did the narrator first think kept the light on?"],
@@ -1683,7 +1662,6 @@ const gradeNineScience = unit(
 雷电威力巨大，可能击伤人畜、引发火灾。雷雨天，不要在大树下或空旷的高处避雨，在户外时应远离高大的金属物体。十八世纪，美国的富兰克林发明了避雷针，把闪电的电流引到地下，保护了许多高大的建筑。`,
       names: ["富兰克林", "美国"],
       glossed: ["积雨云", "冰晶", "避雷针", "摄氏度"],
-      xp: 6,
       questions: [
         question(
           ["“比太阳表面的温度还要高好几倍”运用了什么说明方法？", "Which method is “several times hotter than the surface of the sun”?"],
@@ -1761,7 +1739,6 @@ const gradeNineScience = unit(
 
 目前，科学家还不能准确地预报地震，但我们可以做好防范：建造能抗震的房屋，学习避险的知识。地震发生时，如果在室内，应迅速躲到坚固的桌子下面或者内墙的墙角，护住头部，等震动过去再有序地撤离，千万不要乘电梯。`,
       glossed: ["板块", "震源", "震中", "纵波", "横波", "震级", "烈度", "地震波", "预警"],
-      xp: 6,
       questions: [
         question(
           [
@@ -1837,7 +1814,6 @@ const gradeNineScience = unit(
 我国自主建设的北斗卫星导航系统，于2020年建成，开始向全球提供服务。今天，从手机导航、共享单车，到渔船出海、农田耕种，北斗已经走进了人们生活的方方面面。`,
       names: ["北斗", "2020"],
       glossed: ["原子钟", "导航"],
-      xp: 6,
       questions: [
         question(
           [
@@ -1923,7 +1899,6 @@ const gradeNineDebate = unit(
 
 一棵树要长得高，不仅需要看得见的枝叶，也需要看不见的根。那些看似“无用”的阅读和思考，正是人生的根。`,
       names: ["庄子", "法拉第", "英国"],
-      xp: 6,
       questions: [
         question(
           ["文章开头摆出了一种什么观点，作者对它的态度是什么？", "What view does the opening set out, and how does the writer judge it?"],
@@ -2000,7 +1975,6 @@ const gradeNineDebate = unit(
 
 种子再好，也要有人浇水施肥，才能长成大树。天赋是种子，勤奋才是让它生长的阳光和雨水。`,
       names: ["华罗庚", "清华大学", "王安石", "伤仲永", "方仲永"],
-      xp: 6,
       questions: [
         question(
           ["本文反驳的是什么观点？", "What view does the passage refute?"],
@@ -2078,7 +2052,6 @@ const gradeNineDebate = unit(
 当然，我们并不反对上网查资料。善于利用网络，能让学习事半功倍。但是，网络应当是我们的工具，而不能代替我们的头脑。
 
 查找答案的本领，人人都可以很快学会；能提出问题、判断答案的头脑，却只能靠自己一点一点地积累。`,
-      xp: 6,
       questions: [
         question(
           ["本文反驳的是什么观点？", "What view does the passage refute?"],

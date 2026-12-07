@@ -174,7 +174,6 @@ export const researchTopics6: readonly TopicDef[] = [
       "writing-an-explanation-of-a-process",
     ),
     encompasses: [],
-    xp: 60,
     strand: "writing",
     essay: true,
     criteria: ["g6-research-answers", "g6-research-sources", "g6-research-sections", "g6-facts-from-notes"].map(criterion),

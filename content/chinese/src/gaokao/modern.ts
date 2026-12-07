@@ -253,7 +253,6 @@ export function modernTopics(spec: ModernSpec): readonly [TopicDef, TopicDef] {
       ),
       prerequisites: [reading],
       encompasses: [],
-      xp: 16,
       strand: "reading",
       practiceOnly: true,
       criteria: spec.criteria.map(criterion),

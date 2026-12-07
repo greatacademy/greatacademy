@@ -518,7 +518,6 @@ export const taleArtTopics4: readonly TopicDef[] = [
     ),
     prerequisites: ["writing-a-narrative-paragraph", "showing-not-telling"],
     encompasses: [{ topic: "showing-not-telling", weight: 0.2 }],
-    xp: 22,
     strand: "writing",
     criteria: ["g4-talltale-hero", "g4-talltale-exaggeration", "g35-narrative-sequence", "g4-talltale-ending"].map(criterion),
     knowledgePoints: [
@@ -582,7 +581,6 @@ export const taleArtTopics4: readonly TopicDef[] = [
       { topic: "writing-a-descriptive-paragraph", weight: 0.2 },
       { topic: "writing-an-opinion-paragraph", weight: 0.2 },
     ],
-    xp: 22,
     strand: "writing",
     criteria: ["g35-describe-precise", "w4-states-opinion", "g4-art-details-support", "w4-concludes"].map(criterion),
     knowledgePoints: [

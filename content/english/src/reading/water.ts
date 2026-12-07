@@ -19,7 +19,6 @@ Only about three of the hundred cups would hold fresh water, and most of that is
 
 So the fresh water that people can easily reach in rivers and lakes would barely wet the bottom of the last cup. All the people, animals and plants on land share that small amount. That is one reason why water is so important to protect.`,
       topics: [clues],
-      xp: 4,
       questions: [
         {
           prompt: t("Where is most of Earth's water?", "地球上的大部分水在哪里？"),
@@ -99,7 +98,6 @@ When liquid water gets warm enough, some of it turns into a gas called water vap
 Water keeps changing from one form to another, and back again, all over the world, every day.`,
       topics: [clues],
       glossed: ["vapor"],
-      xp: 4,
       questions: [
         {
           prompt: t("What makes the three forms of water different?", "水的三种形态有什么不同的原因？"),
@@ -178,7 +176,6 @@ Evaporation happens on a much larger scale over the oceans. Every day the sun wa
 You can see this for yourself. Leave a dish of salty water on a sunny window for a few days. When the water is gone, a thin white layer of salt will be left in the dish.`,
       topics: [clues],
       glossed: ["evaporation", "evaporates"],
-      xp: 4,
       questions: [
         {
           prompt: t("What is evaporation?", "什么是蒸发？"),
@@ -246,7 +243,6 @@ When the air high up is cold enough, the drops freeze into tiny pieces of ice. M
 So a cloud is not smoke or cotton. It is water, the same water that rose from puddles, lakes and oceans.`,
       topics: [clues],
       glossed: ["condensation", "condenses"],
-      xp: 4,
       questions: [
         {
           prompt: t("Where does the water on the outside of the cold glass come from?", "冷杯子外面的水是从哪里来的？"),
@@ -321,7 +317,6 @@ Hail is different. Hail falls from tall storm clouds in which strong winds push 
 Rain, snow and hail all bring water from the sky back to the land and the sea.`,
       topics: [clues],
       glossed: ["hailstone"],
-      xp: 4,
       questions: [
         {
           prompt: t("Why do drops of water fall from a cloud?", "水滴为什么会从云里落下来？"),
@@ -399,7 +394,6 @@ This never-ending trip of water from the sea to the sky to the land and back to 
 
 The water cycle has been going on for billions of years. Earth does not get new water, and it does not lose its old water. The same water keeps going around. The water in your glass today may once have fallen as snow on a mountain, or been part of a cloud above the sea long before there were any people.`,
       topics: [clues],
-      xp: 4,
       questions: [
         {
           prompt: t("In the passage, what happens to the drop right after it evaporates?", "文中的水滴蒸发之后，紧接着发生了什么？"),
@@ -477,7 +471,6 @@ At last the river reaches its mouth, the place where it empties into a lake or t
 A single river can carry water from rain that fell in many different places, sometimes thousands of miles apart.`,
       topics: [clues, cluesAcademic],
       glossed: ["tributary"],
-      xp: 4,
       questions: [
         {
           prompt: t("What is the source of a river?", "河流的 source 是什么？"),
@@ -549,7 +542,6 @@ Groundwater moves too, but very slowly. Some of it flows into lakes and rivers f
 Groundwater can run low. If people pump water out faster than rain can soak in to replace it, wells can go dry. Taking care of groundwater means not using it up faster than nature can refill it.`,
       topics: [clues],
       glossed: ["groundwater"],
-      xp: 4,
       questions: [
         {
           prompt: t("What does the writer compare the ground to?", "作者把地面比作什么？"),
@@ -615,7 +607,6 @@ As a glacier moves, it scrapes the ground beneath it. It picks up rocks and carr
 Glaciers hold a large share of Earth's fresh water. In many places, the water that melts from glaciers in summer fills rivers that people depend on. When glaciers shrink, those rivers may carry less water in the years to come.`,
       topics: [clues],
       glossed: ["glacier", "glaciers"],
-      xp: 4,
       questions: [
         {
           prompt: t("How does a glacier form?", "冰川是怎样形成的？"),
@@ -695,7 +686,6 @@ Farms use more fresh water than anything else. Some farmers now water their crop
 
 Keeping water clean matters as much as saving it. Trash and chemicals that are dumped on the ground can wash into rivers or soak down into groundwater. Clean water is a gift that the water cycle gives us again and again, but only if we take care of it.`,
       topics: [clues, cluesAcademic],
-      xp: 4,
       questions: [
         {
           prompt: t("What uses the most fresh water, according to the passage?", "根据文章，什么用掉的淡水最多？"),

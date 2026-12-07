@@ -338,7 +338,6 @@ export const keyMessage: TopicDef = judgedExamTopic({
   question: t("Write the email the task asks for.", "按要求写出这封邮件。"),
   bank: messages,
   limits: { minWords: 25, maxChars: 500 },
-  xp: 8,
   what: t("email", "邮件"),
   check: t(
     "Confirm you wrote 25 words or more, answered all three points, and began and ended the email as the reader expects.",
@@ -372,7 +371,6 @@ export const keyStory: TopicDef = judgedExamTopic({
   question: t("Write the story the pictures tell.", "写出图片讲述的故事。"),
   bank: stories,
   limits: { minWords: 35, maxChars: 600 },
-  xp: 8,
   what: t("story", "故事"),
   check: t(
     "Confirm you wrote 35 words or more, told what happens in all three pictures in order, and used the past tense.",

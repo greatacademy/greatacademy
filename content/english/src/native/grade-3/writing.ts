@@ -467,7 +467,6 @@ export const writingRuleTopics: readonly TopicDef[] = [
         askGenerator(chooseDetailBank),
       ),
     ],
-    undefined,
     t(
       "*The bird sang* is a complete sentence, yet *The bird sang in the apple tree at sunrise* gives the reader a clear scene. Adding details that answer *where*, *when*, *why*, or *how* turns a bare kernel into a vivid sentence.",
       "*The bird sang* 是个完整的句子，而 *The bird sang in the apple tree at sunrise* 才把画面展现出来。加上回答 *where*、*when*、*why* 或 *how* 的细节，能让简单的基本句变得生动。",
@@ -498,7 +497,6 @@ export const writingRuleTopics: readonly TopicDef[] = [
         askGenerator(groupNameBank),
       ),
     ],
-    undefined,
     t(
       "Suppose your notes list *rain*, *snow*, *hail*, and *a ruler measures length*. Three of those facts belong under *Kinds of Weather*, while the ruler fact belongs somewhere else. Sorting facts into named groups helps you plan clear paragraphs.",
       "假如你的笔记里写着*雨*、*雪*、*冰雹*和*尺子用来量长度*，前三条属于 *Kinds of Weather*，而尺子那一条属于别处。把事实分好组并起好名称，能让段落更有条理。",
@@ -532,7 +530,6 @@ export const writingRuleTopics: readonly TopicDef[] = [
         askGenerator(chooseClosingBank),
       ),
     ],
-    undefined,
     t(
       "After a paragraph explains how exercise strengthens your heart, builds muscles, and helps you sleep, *Moving every day keeps you healthy* wraps up the whole idea in fresh words. A strong closing sentence gives a paragraph a clean finish.",
       "一段话先讲运动能强壮心脏、锻炼肌肉、帮助睡眠，最后用 *Moving every day keeps you healthy* 换种说法收束全段。好的结尾句能让段落收得干脆利落。",
@@ -566,7 +563,6 @@ export const writingRuleTopics: readonly TopicDef[] = [
         arrangeGenerator(orderLetterBank),
       ),
     ],
-    undefined,
     t(
       "When Mia writes a note to Grandpa—*March 8, 2026*, *Dear Grandpa,*, her news about a train book, *Love,*, and *Mia*—each piece has its own job and its own spot on the page. Knowing the five parts helps you read and write any friendly letter.",
       "Mia 给爷爷写信时，依次写上 *March 8, 2026*、*Dear Grandpa,*、讲火车书的正文、*Love,* 和 *Mia*——每一部分都有自己的位置和作用。认识这五个部分，就能读懂并写好任何一封书信。",
@@ -597,7 +593,6 @@ export const writingRuleTopics: readonly TopicDef[] = [
         askGenerator(shortestNoteBank),
       ),
     ],
-    undefined,
     t(
       "From *Butterflies taste their food with their feet*, a sharp note keeps just *butterflies taste with feet*. Good notes strip away extra words while holding onto the fact you need to remember.",
       "从 *Butterflies taste their food with their feet* 里记笔记，只要留下 *butterflies taste with feet* 就够了。好的笔记去掉多余的词，同时牢牢留住你需要记住的事实。",

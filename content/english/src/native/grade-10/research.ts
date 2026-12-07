@@ -171,7 +171,6 @@ export const researchTopics10: readonly TopicDef[] = [
     ),
     prerequisites: after("a-research-project-grade-8", "citing-in-mla-and-apa"),
     encompasses: [],
-    xp: 60,
     strand: "writing",
     essay: true,
     criteria: criteria.map(criterion),

@@ -125,14 +125,13 @@ export const kinded = (question: Pair, why: (right: string, shown: string) => Pa
   };
 };
 
-/** topic builds a topic of the course, worth 14 XP unless given; its strand comes from the list it is gathered in. */
+/** topic builds a topic of the course; its strand comes from the list it is gathered in. */
 export const topic = (
   id: string,
   title: Text,
   summary: Text,
   prerequisites: readonly string[],
   knowledgePoints: readonly KnowledgePointDef[],
-  xp = 14,
   intro?: Text,
 ): TopicDef => ({
   id,

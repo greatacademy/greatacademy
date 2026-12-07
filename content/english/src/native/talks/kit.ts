@@ -46,7 +46,6 @@ export function talkTopic(spec: TalkSpec): TopicDef {
     intro: spec.intro,
     prerequisites: [...spec.prerequisites],
     encompasses: [{ topic: spec.prerequisites[0], weight: 0.2 }],
-    xp: 16,
     strand: "speaking",
     spoken: LANGUAGE,
     criteria: spec.criteria.map(criterion),

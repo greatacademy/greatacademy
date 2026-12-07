@@ -65,7 +65,7 @@ const parseNotes = (id: string, notes: string) => {
   return byWord;
 };
 
-/** batch builds the specification of a vocabulary topic of grade 5, worth 15 XP for its ten words. */
+/** batch builds the specification of a vocabulary topic of grade 5 of ten words. */
 export const batch = (
   id: string,
   title: Pair,

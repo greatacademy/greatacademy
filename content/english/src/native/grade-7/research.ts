@@ -170,7 +170,6 @@ export const researchTopics7: readonly TopicDef[] = [
     ),
     prerequisites: after("citing-several-pieces-of-evidence", "a-basic-citation", "avoiding-plagiarism", "writing-an-informative-essay"),
     encompasses: [],
-    xp: 60,
     strand: "writing",
     essay: true,
     criteria: ["g6-research-answers", "g7-research-several-sources", "g7-research-follow-up", "g7-research-works-cited"].map(criterion),

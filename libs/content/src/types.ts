@@ -257,8 +257,8 @@ export interface TopicDef {
   /** encompasses are the simpler topics this topic practices implicitly. */
   readonly encompasses: readonly EncompassingDef[];
   /**
-   * xp is the minutes of the lesson for a serious learner at its level, given only for a topic judged by a model, such
-   * as an essay or a talk; the compiler prices every other topic by its standard minutes (pricing.ts).
+   * xp, given only in tests, sets the topic's XP; in content the compiler gives it, the standard minutes of its lesson
+   * for a serious learner at its level (pricing.ts).
    */
   readonly xp?: number;
   readonly knowledgePoints: readonly KnowledgePointDef[];
@@ -389,8 +389,11 @@ export interface PassageDef {
   readonly names?: readonly string[];
   /** glossed are the domain terms the passage itself explains, which are outside the lexicon. */
   readonly glossed?: readonly string[];
-  /** xp is the expected minutes of reading and answering for a serious learner. */
-  readonly xp: number;
+  /**
+   * xp, given only in tests, sets the passage's XP; in content the compiler gives it, the standard minutes of reading it
+   * and answering its questions (pricing.ts).
+   */
+  readonly xp?: number;
   readonly questions: readonly PassageQuestionDef[];
   /** audio names the recording of the body read aloud in the subject's audio, a file `<audio>.mp3`. */
   readonly audio?: string;

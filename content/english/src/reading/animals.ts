@@ -26,7 +26,6 @@ Hunters use camouflage too. A tiger's stripes look bold in a zoo, but in tall gr
 The next time you walk in a park or a forest, look carefully. Animals may be watching you from places you thought were empty.`,
       topics: [mainIdea],
       glossed: ["camouflage", "hare"],
-      xp: 5,
       questions: [
         {
           prompt: t("What is the main idea of the passage?", "这篇文章的主旨是什么？"),
@@ -111,7 +110,6 @@ Even its color helps. Its pale fur matches the snow, so a seal resting on the ic
       topics: [mainIdea, details],
       names: ["Earth"],
       glossed: ["polar", "seal", "snowshoes"],
-      xp: 5,
       questions: [
         {
           prompt: t("Which sentence best states the main idea?", "哪句话最好地说出了主旨？"),
@@ -189,7 +187,6 @@ The squirrel does not eat at all while it sleeps. It lives on the fat it stored 
 When the days grow warm again, the squirrel's body slowly warms up. It wakes, climbs out of its burrow and goes looking for its first meal in months.`,
       topics: [details],
       glossed: ["hibernation", "arctic", "squirrel", "burrow"],
-      xp: 5,
       questions: [
         {
           prompt: t("Which detail shows that the squirrel's body nearly shuts down?", "哪个细节说明松鼠的身体几乎停止了运转？"),
@@ -264,7 +261,6 @@ The salmon spend several years in the ocean, eating and growing large and strong
 Finally, in the stream of their birth, the females lay their eggs in the gravel, and the journey begins again.`,
       topics: [sequence],
       glossed: ["salmon", "gravel", "downstream", "upstream", "waterfalls", "hatch", "hatched", "females"],
-      xp: 5,
       questions: [
         {
           prompt: t("What do the young salmon do right after their bag of food is gone?", "小鲑鱼身上的食物袋用完后，紧接着做什么？"),
@@ -333,7 +329,6 @@ Then the clouds return. As soon as the rain falls, green grass springs up, the h
       topics: [causes],
       names: ["Africa"],
       glossed: ["grasslands", "zebras", "wildebeest", "herds", "tusks", "riverbeds"],
-      xp: 5,
       questions: [
         {
           prompt: t("Why do the herds of zebras and wildebeest begin to walk?", "斑马和角马群为什么开始迁徙？"),
@@ -406,7 +401,6 @@ The porcupine's armor is made of quills, thousands of sharp spines hidden in its
 Both animals are slow, and both would be easy to catch without their armor. But the turtle waits safely inside its shell, while the porcupine teaches its enemies a painful lesson they are not likely to forget.`,
       topics: [details],
       glossed: ["armor", "porcupine", "quills", "spines", "turtle", "turtle's", "porcupine's"],
-      xp: 5,
       questions: [
         {
           prompt: t("How are the box turtle and the porcupine alike?", "箱龟和豪猪有什么相同之处？"),
@@ -479,7 +473,6 @@ The fences work. Most elephants now turn back before they reach the crops. As a 
       topics: [causes],
       names: ["Kenya"],
       glossed: ["beehive", "hives", "sting", "trunk", "elephant's"],
-      xp: 5,
       questions: [
         {
           prompt: t("What happened when the farmers shouted, banged pots and lit fires?", "农民大喊、敲锅、生火之后发生了什么？"),
@@ -552,7 +545,6 @@ Ana stood still for a long time. Then she walked home, thinking about the story 
       topics: [inference],
       names: ["Ana"],
       glossed: ["snowfall", "tufts", "prints"],
-      xp: 5,
       questions: [
         {
           prompt: t("What can you infer the small animal was doing?", "你能推断出那只小动物在做什么？"),
@@ -627,7 +619,6 @@ People are far more dangerous to sharks. Every year, fishing boats catch million
 Sharks have lived in the oceans for millions of years, longer than trees have grown on land. In my opinion, they deserve our respect, not our fear. We should protect them before it is too late.`,
       topics: [mainIdea, details],
       glossed: ["sharks", "shark", "misunderstood", "terrified", "lightning", "deserve"],
-      xp: 5,
       questions: [
         {
           prompt: t("What is the main idea of the passage?", "这篇文章的主要意思是什么？"),
@@ -706,7 +697,6 @@ You can help, and it is easy. Milkweed grows quickly from seed, and it needs lit
 Imagine stepping outside on a summer morning and finding a striped caterpillar munching on a leaf, or an orange and black butterfly drifting past your window. With a few seeds and a little water, you can give the monarchs a place to land. Please plant milkweed this spring!`,
       topics: [mainIdea, inference],
       glossed: ["monarch", "monarchs", "milkweed", "caterpillars", "caterpillar", "lawns", "balcony", "munching", "striped"],
-      xp: 5,
       questions: [
         {
           prompt: t("What is the main idea of the passage?", "这篇文章的主要意思是什么？"),

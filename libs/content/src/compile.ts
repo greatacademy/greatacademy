@@ -1,7 +1,7 @@
 import { CheckerRegistry } from "./checkers.ts";
 import { figureIssue, placementIssue } from "./figure.ts";
 import { bodyWords, lexiconIndex } from "./passages.ts";
-import { authorPriced, pricingCourses, standardXp } from "./pricing.ts";
+import { passageXp, pricingCourses, pricingOptions, standardXp } from "./pricing.ts";
 import type { Text } from "./text.ts";
 import { isText, locales, sayIssue } from "./text.ts";
 import {
@@ -187,7 +187,6 @@ export function compileSubject(def: SubjectDef): CompiledSubject {
       if (topic.strand !== undefined) error(path, `strand ${topic.strand} is given but the subject declares no strands`);
     } else if (topic.strand === undefined) error(path, "a topic needs a strand");
     else if (!strands.has(topic.strand)) error(path, `strand ${topic.strand} does not exist`);
-    if (authorPriced(topic) && topic.xp === undefined) error(path, "a judged topic needs its xp");
     if (topic.xp !== undefined && !(Number.isFinite(topic.xp) && topic.xp > 0)) error(path, `xp must be positive, got ${topic.xp}`);
     if (topic.knowledgePoints.length === 0) error(path, "a topic needs at least one knowledge point");
     if (topic.intro !== undefined) {
@@ -332,6 +331,7 @@ export function compileSubject(def: SubjectDef): CompiledSubject {
       spellings.add(spelling);
     }
   }
+  const pricedBy = pricingCourses(def);
   const units = new Set<string>();
   const graphPassages = new Map<string, GraphPassage>();
   for (const unit of def.reading ?? []) {
@@ -347,7 +347,8 @@ export function compileSubject(def: SubjectDef): CompiledSubject {
       if (topics.has(passage.id) || graphPassages.has(passage.id)) error(path, "the id is already used by a topic or a passage");
       text(`${path} › title`, passage.title);
       if (passage.accent) text(`${path} › accent`, passage.accent);
-      if (!(Number.isFinite(passage.xp) && passage.xp > 0)) error(path, `xp must be positive, got ${passage.xp}`);
+      if (passage.xp !== undefined && !(Number.isFinite(passage.xp) && passage.xp > 0))
+        error(path, `xp must be positive, got ${passage.xp}`);
       const known = [...(passage.names ?? []), ...(passage.glossed ?? [])];
       const words = def.words ? def.words(passage.body, known) : bodyWords(passage.body);
       if (words.length === 0) error(path, "a passage needs a body");
@@ -386,7 +387,7 @@ export function compileSubject(def: SubjectDef): CompiledSubject {
         topics: passage.topics.map((e) => ({ topic: e.topic, weight: e.weight })),
         words: words.length,
         wordsByTopic,
-        xp: passage.xp,
+        xp: passage.xp ?? def.prices?.[passage.id] ?? passageXp(passage, pricingOptions(pricedBy.get(passage.id))),
         questions: passage.questions.length,
       });
     });
@@ -589,16 +590,14 @@ export function compileSubject(def: SubjectDef): CompiledSubject {
     }
   }
 
-  // Prices: the one its author gives, which only a judged topic has in content (handPriced), else the subject's prices,
-  // or else the standard minutes, read in the locale and at the pace of the first course that has it.
-  const pricedBy = pricingCourses(def);
+  // Prices: the one given, which only tests give (handPriced), else the subject's prices, or else the standard minutes,
+  // read in the locale and at the pace of the first course that has it.
   const priced = new Map<string, PricedTopic>();
   for (const topic of topics.values()) {
     if (topic.xp !== undefined) {
       priced.set(topic.id, { ...topic, xp: topic.xp });
       continue;
     }
-    if (authorPriced(topic)) continue;
     const kept = def.prices?.[topic.id];
     if (kept !== undefined) {
       priced.set(topic.id, { ...topic, xp: kept });
@@ -606,7 +605,7 @@ export function compileSubject(def: SubjectDef): CompiledSubject {
     }
     const course = pricedBy.get(topic.id);
     try {
-      priced.set(topic.id, { ...topic, xp: standardXp(topic, { locale: course?.explanationLocale ?? "en", pace: course?.pace ?? 1 }) });
+      priced.set(topic.id, { ...topic, xp: standardXp(topic, pricingOptions(course)) });
     } catch (e) {
       error(`topic ${topic.id}`, `pricing failed: ${(e as Error).message}`);
     }

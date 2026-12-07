@@ -23,7 +23,6 @@ const bridgeOneFamily = unitAfter(
 奶奶问我：“学校怎么样？饭吃得好吗？”我说：“都很好，您别担心。”奶奶笑了，拿着电脑走到门外，让我看她种的花。
 
 我们虽然离得很远，可是每个星期天，我们都离得很近。`,
-      xp: 2,
       questions: [
         question(
           ["“我”什么时候和奶奶说话？", "When does the narrator talk with Grandma?"],
@@ -71,7 +70,6 @@ const bridgeOneFamily = unitAfter(
 妈妈说：“没关系，我们自己过。”下午放学回家，爸爸已经买来了鱼和肉，妈妈做了一大桌子菜。我和弟弟穿上了红衣服。
 
 吃饭前，我们给爷爷奶奶打电话，大声说：“新年好！”窗外下着雪，家里很暖和。`,
-      xp: 2,
       questions: [
         question(
           ["春节那天，“我”和弟弟白天做什么？", "What do the narrator and the brother do during the day at New Year?"],
@@ -122,7 +120,6 @@ const bridgeOneFamily = unitAfter(
 我们老家的人说话很快，听起来像在唱歌。有的字，老家的话和老师说的完全不一样。
 
 在学校，我学老师的说法；回到家，我说老家的话。爷爷说：“两种话你都要会，这样你走到哪里，都能和人说上话。”`,
-      xp: 2,
       questions: [
         question(
           ["“我们家说的中文”是什么话？", "What kind of Chinese does the family speak at home?"],
@@ -176,7 +173,6 @@ const bridgeOneWeekends = unitAfter(
 有一个老先生，每次来都要一碗牛肉面。他对我说：“你们家的面，是我吃过最好吃的。”我听了，心里很高兴。
 
 晚上回到家，我的脚很累，可是我觉得自己长大了。`,
-      xp: 2,
       questions: [
         question(
           ["“我”在饭馆做什么工作？", "What is the narrator's job at the restaurant?"],
@@ -221,7 +217,6 @@ const bridgeOneWeekends = unitAfter(
 老师说：“你们已经会说了，认字就快多了。”她说得对。很多字，我一看就知道它怎么读，因为我早就会说。
 
 现在，我认识的字越来越多。上个星期，我自己读完了一本小书。`,
-      xp: 2,
       questions: [
         question(
           ["班里的同学有什么一样的地方？", "What do the classmates have in common?"],
@@ -269,7 +264,6 @@ const bridgeOneWeekends = unitAfter(
 信里说：“家门前的树又长高了。等你回来，我们一起去山上看花。”
 
 我把信读了两遍，放在床头。晚上，我也给爷爷写了几句话：“爷爷，我想您。明年夏天，我们一起去看花。”`,
-      xp: 2,
       questions: [
         question(
           ["爷爷为什么把字写得又大又好认？", "Why does Grandpa write in large, clear characters?"],
@@ -326,7 +320,6 @@ const bridgeTwoVisit = unitAfter(
 老家是一个小城，街道不宽，两边都是老房子。爷爷奶奶早就站在门口等我们。奶奶一见到我，就拉着我的手，说：“长这么高了！电脑上看着小，真人这么大！”
 
 我本来有点紧张，怕自己的中文说得不好。可是奶奶说的话我都听得懂，我说的话奶奶也都听得懂。那天晚上，我们一直说到很晚，好像从来没有分开过。`,
-      xp: 3,
       questions: [
         question(
           ["“我”和爸爸是怎样回到老家的？", "How do the narrator and Dad reach the home town?"],
@@ -379,7 +372,6 @@ const bridgeTwoVisit = unitAfter(
 奶奶让我自己去买两斤苹果。我有点怕，可还是走过去说：“阿姨，苹果多少钱一斤？”阿姨笑着说：“你的中文说得真好！”她还多给了我一个。
 
 回家的路上，奶奶说：“你看，你一开口，大家就知道你是我们这里的人。”`,
-      xp: 3,
       questions: [
         question(
           ["奶奶在市场里为什么走几步就要停下来？", "Why does Grandma keep stopping at the market?"],
@@ -427,7 +419,6 @@ const bridgeTwoVisit = unitAfter(
 爷爷不太说话，一直帮我们拿东西。到了车站，他从口袋里拿出一个红包，放在我手里：“好好学习，常回来看看。”
 
 汽车开了，我从窗口看见爷爷奶奶还站在那里，越来越小。我心里很难过。爸爸拍拍我的肩说：“我们明年还回来。”我点点头，把红包拿得紧紧的。`,
-      xp: 3,
       questions: [
         question(
           ["走的那天，奶奶为什么要给我们做面？", "Why does Grandma make noodles on the day they leave?"],
@@ -489,7 +480,6 @@ const bridgeTwoKitchen = unitAfter(
 今年，妈妈开始教我做。第一次，我的火太大，肉烧得有点黑。妈妈没有生气，她说：“我第一次做，比你的还黑呢。”
 
 我想，等我长大了，也要把这道菜教给我的孩子。`,
-      xp: 3,
       questions: [
         question(
           ["妈妈是跟谁学做红烧肉的？", "Who taught Mum to make red-braised pork?"],
@@ -537,7 +527,6 @@ const bridgeTwoKitchen = unitAfter(
 星期六下午，全家都在厨房里忙。妈妈和面，爸爸炒豆沙，我和妹妹把豆沙包进面里，再放进小木盒里压出花来。妹妹包的月饼大大小小，有的还破了口，可是她最开心。
 
 月饼做好了，我们给邻居送去了几个，还教他们说“中秋快乐”。晚上，月亮又大又圆，我们坐在院子里，一边吃月饼，一边给国内的家人打电话。电话里，外公说：“我们看的是同一个月亮。”`,
-      xp: 3,
       questions: [
         question(
           ["他们为什么自己做月饼？", "Why do they make mooncakes themselves?"],
@@ -587,7 +576,6 @@ const bridgeTwoKitchen = unitAfter(
 “先放水，水开了放姜，再放鸡肉……火小一点，好！”奶奶在电话那头看着，一步一步地教我。我手忙脚乱，可是奶奶一点儿也不急。
 
 汤做好了，我端给妈妈。妈妈喝了一口，眼睛红了：“这就是你奶奶的味道。”我知道，这碗汤是我和奶奶一起做的。`,
-      xp: 3,
       questions: [
         question(
           ["“我”为什么要做汤？", "Why does the narrator want to make soup?"],
@@ -651,7 +639,6 @@ const bridgeThreeWork = unitAfter(
 吃完饭，老奶奶拉着我的手说：“孩子，你的中文说得这么好，你爸妈一定很高兴。”我有点不好意思，因为平时在家，我常常不愿意说中文。
 
 那天下班后，我想了很久。原来会说两种语言，不只是多一个本领，有时候，它能让一个在外面的人觉得像在家里一样。`,
-      xp: 4,
       questions: [
         question(
           ["老奶奶为什么着急？", "Why is the old lady anxious?"],
@@ -707,7 +694,6 @@ const bridgeThreeWork = unitAfter(
 
 现在我明白了，同一个意思，对不同的人要用不同的说法。对老师说话要有礼貌，对小朋友说话要亲切有趣，这也是学中文的一部分。`,
       names: ["王"],
-      xp: 4,
       questions: [
         question(
           ["第一次上课，遇到了什么问题？", "What goes wrong in the first lesson?"],
@@ -756,7 +742,6 @@ const bridgeThreeWork = unitAfter(
 我听了心里有点酸。在老家，外公是一个很有学问的人，大家都来请教他。可是到了这里，他连一个电话都打不了，买东西、看病，都要等别人有空。
 
 从那以后，我每天晚上教外公几个英语句子，外公教我写毛笔字。外公说：“我们两个，一个是老学生，一个是小老师。”`,
-      xp: 4,
       questions: [
         question(
           ["给手机公司打电话时，“我”做了什么？", "What does the narrator do during the call?"],
@@ -820,7 +805,6 @@ const bridgeThreeRoots = unitAfter(
 信写了整整一个晚上，只有一页纸。妈妈看了，说有三个错字。我想重新写，妈妈却说：“不用改，外公看到你自己写的字，比什么礼物都高兴。”
 
 两个星期后，外公打来电话，声音有点哑：“你的信，我放在枕头边，每天都看一遍。”`,
-      xp: 4,
       questions: [
         question(
           ["给长辈写信和打电话有什么不同？", "How does writing to an elder differ from phoning?"],
@@ -875,7 +859,6 @@ const bridgeThreeRoots = unitAfter(
 最后一页是空的。爸爸说：“这一页，留给你。”
 
 那天晚上，我把相册里的故事写了下来，用中文写了一遍，又用英语写了一遍。我想，以后我的孩子也许只会说英语，可是他们应该知道，我们家是从哪里来的，是怎样一步一步走到今天的。`,
-      xp: 4,
       questions: [
         question(
           ["太爷爷是怎样来到这个国家的？", "How did the great-grandfather come to this country?"],
@@ -929,7 +912,6 @@ const bridgeThreeRoots = unitAfter(
 一种意思，可以有好几种说法。会用对的说法，别人才会真正明白你的心。`,
       names: ["广东", "北京"],
       glossed: ["钟意", "雪柜", "的士"],
-      xp: 4,
       questions: [
         question(
           ["同学听了“我好钟意你”，为什么脸红了？", "Why does the classmate blush at 我好钟意你?"],

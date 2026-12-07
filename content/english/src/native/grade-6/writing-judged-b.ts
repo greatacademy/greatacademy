@@ -335,7 +335,6 @@ export const writingJudgedTopics6b: readonly TopicDef[] = [
     ),
     prerequisites: after("writing-an-opinion-piece", "choosing-relevant-reasons"),
     encompasses: [{ topic: "writing-an-opinion-piece", weight: 0.2 }],
-    xp: 22,
     strand: "writing",
     criteria: ["g6-states-request", "g6-relevant-reasons", "g6-respectful-tone", "w4-concludes"].map(criterion),
     knowledgePoints: [
@@ -396,7 +395,6 @@ export const writingJudgedTopics6b: readonly TopicDef[] = [
     ),
     prerequisites: after("writing-a-letter-to-a-leader"),
     encompasses: [{ topic: "writing-a-letter-to-a-leader", weight: 0.2 }],
-    xp: 22,
     strand: "writing",
     criteria: ["g6-takes-a-position", "g6-supports-with-examples", "g6-answers-other-side"].map(criterion),
     knowledgePoints: [
@@ -457,7 +455,6 @@ export const writingJudgedTopics6b: readonly TopicDef[] = [
     ),
     prerequisites: after("writing-a-history-explanation", "words-from-other-languages"),
     encompasses: [{ topic: "words-from-other-languages", weight: 0.2 }],
-    xp: 22,
     strand: "writing",
     criteria: ["g6-word-origin", "g6-explains-change", "w4-concludes"].map(criterion),
     knowledgePoints: [

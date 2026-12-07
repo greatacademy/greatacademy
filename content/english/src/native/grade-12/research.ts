@@ -172,7 +172,6 @@ export const researchTopics12: readonly TopicDef[] = [
     ),
     prerequisites: after("a-sustained-research-paper-grade-10"),
     encompasses: [],
-    xp: 60,
     strand: "writing",
     essay: true,
     criteria: criteria.map(criterion),

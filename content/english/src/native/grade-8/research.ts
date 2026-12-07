@@ -181,7 +181,6 @@ export const researchTopics8: readonly TopicDef[] = [
       "facts-interpretations-and-judgments",
     ),
     encompasses: [],
-    xp: 60,
     strand: "writing",
     essay: true,
     criteria: criteria.map(criterion),

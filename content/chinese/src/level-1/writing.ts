@@ -122,7 +122,6 @@ export function writingTopic(spec: WritingSpec): TopicDef {
     intro: levelWritingIntro(w),
     prerequisites: [spec.after, ...(spec.n > 1 ? [levelWritingId(spec.level, spec.n - 1)] : [])],
     encompasses: [],
-    xp: 18,
     strand: "writing",
     criteria: w.criteria.map(criterion),
     knowledgePoints: w.points.map((p) =>

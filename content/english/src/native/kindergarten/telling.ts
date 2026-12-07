@@ -177,7 +177,6 @@ export const tellingTopicsK: readonly TopicDef[] = [
     ),
     prerequisites: ["storybook-or-poem"],
     encompasses: [],
-    xp: 10,
     strand: "writing",
     criteria: ["gk-opinion-topic", "gk-opinion-says"].map(criterion),
     knowledgePoints: [
@@ -214,7 +213,6 @@ export const tellingTopicsK: readonly TopicDef[] = [
     ),
     prerequisites: ["sorting-words-into-groups"],
     encompasses: [],
-    xp: 10,
     strand: "writing",
     criteria: ["gk-facts-topic", "gk-facts-information"].map(criterion),
     knowledgePoints: [
@@ -251,7 +249,6 @@ export const tellingTopicsK: readonly TopicDef[] = [
     ),
     prerequisites: ["question-words"],
     encompasses: [],
-    xp: 10,
     strand: "writing",
     criteria: ["gk-event-order", "gk-event-reaction"].map(criterion),
     knowledgePoints: [

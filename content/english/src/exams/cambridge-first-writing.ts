@@ -274,7 +274,6 @@ export const essayTopic: TopicDef = judgedExamTopic({
   ),
   bank: essayBank,
   limits: { minWords: 140, maxChars: 1600 },
-  xp: 30,
   what: t("essay", "议论文"),
   check: t(
     "Confirm your essay is 140–190 words, discusses both given notes plus a distinct third idea of your own, and keeps a neutral tone with clear paragraph links.",
@@ -316,7 +315,6 @@ export const part2Topic: TopicDef = judgedExamTopic({
   ),
   bank: part2Bank,
   limits: { minWords: 140, maxChars: 1600 },
-  xp: 30,
   what: t("answer", "范文"),
   check: t(
     "Verify the word count (140–190 words), the required format (title, headings, or greeting/closing), consistent register for the target reader, and coverage of every question in the prompt.",

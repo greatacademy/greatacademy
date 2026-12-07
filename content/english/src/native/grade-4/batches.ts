@@ -92,7 +92,7 @@ const parseWords = (id: string, lines: string, notes?: string): BatchWord[] => {
     });
 };
 
-/** batchSpec builds the spec of a batch from its lines, worth 1.5 XP a word. */
+/** batchSpec builds the spec of a batch from its lines. */
 export const batchSpec = (b: BatchLines): BatchSpec => {
   const words = parseWords(b.id, b.lines, b.notes);
   const shown = words.slice(0, 4).map((w) => w.word);

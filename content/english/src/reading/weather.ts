@@ -22,7 +22,6 @@ The atmosphere is thickest close to the ground. The higher you go, the thinner t
 Almost all of our weather happens in the lowest layer of the atmosphere, within a few miles of the ground. Clouds, rain, wind and storms all form there.`,
       topics: [clues],
       glossed: ["atmosphere", "nitrogen"],
-      xp: 4,
       questions: [
         {
           prompt: t("What is the atmosphere?", "什么是大气层？"),
@@ -90,7 +89,6 @@ Land and water warm up differently too. On a sunny summer day, sand on a beach c
 Because some places are warmer than others, the air above them is warmer too. These differences set the air moving, and moving air brings us our weather.`,
       topics: [clues],
       glossed: ["equator"],
-      xp: 4,
       questions: [
         {
           prompt: t("Why is it hot near the equator all year?", "赤道附近为什么全年都很热？"),
@@ -168,7 +166,6 @@ At night, the pattern turns around. The land cools faster than the water, so the
 The same thing happens on a much larger scale all over the world. Huge differences between warm and cold places drive the great winds that sweep across oceans and continents.`,
       topics: [clues],
       glossed: ["continents"],
-      xp: 4,
       questions: [
         {
           prompt: t("What makes the air move, according to the passage?", "根据文章，是什么让空气流动？"),
@@ -243,7 +240,6 @@ A wind vane, sometimes shaped like an arrow or a rooster, turns to point into th
 Today, weather stations around the world take these measurements every hour. Weather balloons carry instruments high into the sky, and satellites far above Earth take pictures of the clouds. Computers gather all of this information and use it to forecast, or tell ahead of time, what the weather will be.`,
       topics: [clues],
       glossed: ["thermometer", "gauge", "barometer", "anemometer", "forecast"],
-      xp: 4,
       questions: [
         {
           prompt: t("What does a barometer measure?", "气压计测量什么？"),
@@ -306,7 +302,6 @@ Light travels much faster than sound, so you see the flash before you hear the t
 
 When you hear thunder, go inside a building. Do not stand under a tree, which lightning often strikes.`,
       topics: [clues],
-      xp: 4,
       questions: [
         {
           prompt: t("What builds up electric charges inside a storm cloud?", "是什么让雷雨云中积累起电荷？"),
@@ -383,7 +378,6 @@ At the center of the storm is the eye, a calm area where the sky may even be cle
 When a hurricane moves over land or cold water, it loses its supply of warm, damp air. It slowly weakens and dies out. But before it does, its wind, rain and high waves can do great damage to places along the coast.`,
       topics: [clues],
       glossed: ["hurricanes", "hurricane", "typhoons", "tropical"],
-      xp: 4,
       questions: [
         {
           prompt: t("How are hurricanes and typhoons related?", "飓风和台风是什么关系？"),
@@ -459,7 +453,6 @@ For part of the year, the northern half of Earth leans toward the sun. Sunlight 
 The southern half always has the opposite season. When children in the north are building snowmen, children in the south may be swimming at the beach.`,
       topics: [clues],
       glossed: ["axis"],
-      xp: 4,
       questions: [
         {
           prompt: t("What mistaken idea does the passage correct?", "文章纠正了什么错误的想法？"),
@@ -523,7 +516,6 @@ Here is one way to remember the difference. Weather tells you what to wear today
 
 A single cold week does not change a place's climate, in the same way that one bad day does not change who you are. But when the pattern of weather over many years slowly shifts, the climate is changing.`,
       topics: [clues],
-      xp: 4,
       questions: [
         {
           prompt: t("What is the difference between weather and climate?", "天气和气候有什么区别？"),
@@ -597,7 +589,6 @@ Between them are the temperate zones. Most places there have four seasons: a war
 Within each zone, other things make a difference. A city by the ocean has milder winters and cooler summers than a city far inland, because water warms and cools slowly. A town high in the mountains is colder than a town in the valley below. Deserts can be found in several zones, wherever little rain falls.`,
       topics: [clues],
       glossed: ["temperate", "inland"],
-      xp: 5,
       questions: [
         {
           prompt: t("What does a place's climate zone depend on most?", "一个地方的气候带主要取决于什么？"),
@@ -668,7 +659,6 @@ A warmer climate changes many things. Glaciers and polar ice are melting, and as
 
 People around the world are working on ways to slow this change. They are building power plants that use sunlight and wind, making cars that run on electricity, and planting trees, which take in carbon dioxide as they grow.`,
       topics: [clues],
-      xp: 5,
       questions: [
         {
           prompt: t("How is today's climate change different from the changes of the past?", "如今的气候变化和过去的变化有什么不同？"),

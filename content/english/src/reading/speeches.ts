@@ -29,7 +29,6 @@ I know the budget is tight. I know there are other roads, other needs, other nei
 I am not an engineer, and I am not a politician. I am a grandmother who would like to stop holding her breath. Please vote tonight to repair the bridge on Mill Street.`,
       topics: [situation, appeals],
       glossed: ["stroller", "cane", "engineers", "inspected", "railing"],
-      xp: 5,
       questions: [
         {
           prompt: t("Who is the speaker's audience?", "演讲者的听众是谁？"),
@@ -108,7 +107,6 @@ I do not doubt that the board wants to save money, and it should. But our school
 A parent of two`,
       topics: [appealsSome, sources],
       glossed: ["childcare", "districts", "budgets"],
-      xp: 5,
       questions: [
         {
           prompt: t("What is the main purpose of the letter?", "这封信的主要目的是什么？"),
@@ -184,7 +182,6 @@ So bring your gloves. Bring your neighbors. Bring your children, so that one day
 Thank you. Now let us get to work.`,
       topics: [devices, appealsSome],
       glossed: ["volunteers", "shovel", "outlive"],
-      xp: 5,
       questions: [
         {
           prompt: t(
@@ -258,7 +255,6 @@ On the other side, a supporter claimed that "everyone wants the mall, so the boa
 There are real questions here. How much traffic would the mall bring to the narrow roads? What would happen to the shops on Main Street? Would the meadow's wetland be protected? These deserve answers. Let us argue about them, and leave the rest aside.`,
       topics: [fallacies],
       glossed: ["meadow", "wetland", "paved", "concrete"],
-      xp: 5,
       questions: [
         {
           prompt: t(
@@ -330,7 +326,6 @@ So go out and fall. Go out and get up. Ask questions that have no easy answers. 
 Congratulations, graduates.`,
       topics: [devicesSome, situation],
       glossed: ["graduates", "equation", "rival"],
-      xp: 5,
       questions: [
         {
           prompt: t("Which line uses antithesis?", "哪一句运用了对照？"),
@@ -410,7 +405,6 @@ Finally, the claim that thousands of people drink the tea is not evidence that i
 None of this means the tea is harmful. It may be a pleasant drink. But a careful reader should ask who is speaking, what they gain, and how much they really know.`,
       topics: [sources, fallacies, academicWords],
       glossed: ["advertisement", "energetic", "profit"],
-      xp: 5,
       questions: [
         {
           prompt: t(
@@ -483,7 +477,6 @@ Third, removing a book because it upsets some readers sets a rule that could emp
 Families who object should be able to choose another book for their own child, and our school already allows that. But one family's choice should not decide what every student may read.`,
       topics: [appeals],
       glossed: ["novel", "grief", "disturbs"],
-      xp: 5,
       questions: [
         {
           prompt: t("What does the writer do in the second paragraph before stating the claim?", "作者在第二段陈述论点之前做了什么？"),
@@ -562,7 +555,6 @@ The sign is gone. But the work is not finished. The law expires next year, and s
 I say we cannot afford to lose what we have won. Renew the law, and let the next boy who stands here see the stones again.`,
       topics: [devicesSome, appealsSome],
       glossed: ["factories", "generations", "expires", "renew"],
-      xp: 5,
       questions: [
         {
           prompt: t("How do the first three paragraphs persuade?", "前三段是怎样说服人的？"),
@@ -640,7 +632,6 @@ At first, the student thought the sources were simply on opposite sides. But rea
 In her report, she used the second source. She mentioned the first only as an example of a claim that sounds certain but rests on nothing.`,
       topics: [sources, academicWords],
       glossed: ["tutoring", "miserable"],
-      xp: 5,
       questions: [
         {
           prompt: t("Why is the web page a weak source?", "为什么那个网页是不可靠的来源？"),
@@ -715,7 +706,6 @@ The old theater is not just bricks. It is where this town has watched its childr
 So let us reject the false choice. Build the tower on Fourth Street. Keep the theater on Main. Let our town grow without forgetting what made it worth growing.`,
       topics: [fallacies, appealsSome],
       glossed: ["debate", "opponents", "perform", "couples", "weddings"],
-      xp: 5,
       questions: [
         {
           prompt: t(

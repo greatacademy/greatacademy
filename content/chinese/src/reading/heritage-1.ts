@@ -17,7 +17,6 @@ const bridgeOneDays = unitAfter(
 下雨的时候，妈妈给我们拿伞。我们坐在车上，看着窗外的雨，听同学们说话。
 
 到了学校，老人对我们说：“好好学习，下午见！”我们也大声说：“谢谢您，下午见！”`,
-      xp: 2,
       questions: [
         question(
           ["我们每天早上在哪里等校车？", "Where do the children wait for the school bus every morning?"],
@@ -62,7 +61,6 @@ const bridgeOneDays = unitAfter(
 爸爸晚上上班，第二天早上才回家。他回来的时候，我已经去学校了。妈妈说：“爸爸很累，你们放学回家要安静一点儿。”
 
 下午我回到家，爸爸已经睡醒了。他问我：“今天在学校过得怎么样？”我把今天学的字写给他看。`,
-      xp: 2,
       questions: [
         question(
           ["爸爸在哪里工作？", "Where does Dad work?"],
@@ -107,7 +105,6 @@ const bridgeOneDays = unitAfter(
 到了办公室，大家都很客气。一个同事带我去看我的桌子，又给了我一杯茶。
 
 中午我们一起去吃饭。她问我：“你是哪里人？”我说我是中国人，可是在这里长大。她笑着说：“我也是！”`,
-      xp: 2,
       questions: [
         question(
           ["上班第一天，我早上几点起床？", "What time does the writer get up on the first day?"],
@@ -152,7 +149,6 @@ const bridgeOneDays = unitAfter(
 我写汉字的时候，爷爷坐在我身边。他说：“这个字写得太大了，那个字少了一点。”我就把它们写了一遍又一遍。
 
 写完作业，爷爷给我讲故事。他小时候没有钱买书，只能听老人讲故事。现在他把这些故事讲给我听。`,
-      xp: 2,
       questions: [
         question(
           ["放学以后，我和谁一起写作业？", "Who does the child do homework with after school?"],
@@ -197,7 +193,6 @@ const bridgeOneDays = unitAfter(
 我走过去问他：“您好，我能帮您吗？”老人很高兴，说他要给家里的小孩子买一双鞋。
 
 我帮他找到了一双红色的鞋。老人走的时候说：“谢谢你！在这里能听到中文，真好。”`,
-      xp: 2,
       questions: [
         question(
           ["别的店员为什么不能帮老人？", "Why can the other staff not help the old man?"],
@@ -239,7 +234,6 @@ const bridgeOneDays = unitAfter(
 我给妈妈拿来水和药，又给弟弟做了早饭：两个鸡蛋和一杯牛奶。弟弟说：“哥哥做的饭真好吃！”
 
 晚上爸爸回来了，妈妈对他说：“今天孩子们长大了。”我听了，心里很高兴。`,
-      xp: 2,
       questions: [
         question(
           ["妈妈怎么了？", "What is wrong with Mum?"],
@@ -290,7 +284,6 @@ const bridgeOneFood = unitAfter(
 我包的包子有大有小，样子很丑。奶奶笑着说：“没关系，第一次都是这样。”
 
 包子做好了，我吃了三个。我说：“我包的包子最好吃！”大家都笑了。`,
-      xp: 2,
       questions: [
         question(
           ["星期天，谁教我包包子？", "Who teaches the child to make buns on Sunday?"],
@@ -332,7 +325,6 @@ const bridgeOneFood = unitAfter(
 我看了很久，只认识“鸡”“鱼”和“米饭”。最后我点了一个有“鸡”字的菜、一个有“鱼”字的菜和两碗米饭。
 
 菜来了，一个很辣，一个很甜。朋友问我：“你点的是什么？”我说：“我也不知道。”从那天起，我每天学十个字。`,
-      xp: 2,
       questions: [
         question(
           ["菜单上有什么？", "What is on the menu?"],
@@ -374,7 +366,6 @@ const bridgeOneFood = unitAfter(
 卖水果的人问妈妈：“您要什么？”妈妈说：“我要五个苹果。”他给了我们五个苹果，又送给我一个小桃子。
 
 回家的路上，我问妈妈：“他为什么送我桃子？”妈妈说：“因为你每次都对他笑，还说‘谢谢’。”`,
-      xp: 2,
       questions: [
         question(
           ["我们星期六去市场做什么？", "Why do they go to the market on Saturday?"],
@@ -416,7 +407,6 @@ const bridgeOneFood = unitAfter(
 上个月，爸爸妈妈来看我。我给他们做了一个鱼、一个汤，还有妈妈最爱吃的青菜。鱼做得太老了。
 
 妈妈吃了一口，说：“很好吃。”可是我看见她笑的时候，眼里有一点儿水。爸爸小声对我说：“你妈妈是高兴。”`,
-      xp: 2,
       questions: [
         question(
           ["我什么时候才知道做饭不是小事？", "When did the writer learn that cooking is no small thing?"],
@@ -458,7 +448,6 @@ const bridgeOneFood = unitAfter(
 奶奶说：“面条很长，吃了面条，就能健康长大。”
 
 今年，我请同学们来我家，奶奶给每个人都做了一碗面。同学们说：“这个生日真有意思！”`,
-      xp: 2,
       questions: [
         question(
           ["在我家，每年生日奶奶给我做什么？", "What does Grandma make on the child's birthday?"],
@@ -503,7 +492,6 @@ const bridgeOneFood = unitAfter(
 我住在外国，每年回去看他一次。每次回去，我都给他带一些这里的茶。他喝了说：“好是好，可是没有家里的茶香。”
 
 今年我没有带茶，只是坐在他身边，和他一起喝了一个下午的茶。他说：“今天的茶最香。”`,
-      xp: 2,
       questions: [
         question(
           ["爸爸最喜欢下午做什么？", "What does the father like to do in the afternoon?"],
@@ -557,7 +545,6 @@ const bridgeOneSeasons = unitAfter(
 我和弟弟穿上大衣和帽子，跑到外面去玩。我们用雪做了一个雪人，又给它找了两个黑石头做眼睛。
 
 妈妈叫我们回家吃饭。弟弟说：“雪人一个人在外面，它冷不冷？”`,
-      xp: 2,
       questions: [
         question(
           ["早上起床，我看见了什么？", "What does the child see on getting up?"],
@@ -599,7 +586,6 @@ const bridgeOneSeasons = unitAfter(
 我小时候住在北方，那里的冬天很长，常常下雪。春天来的时候，河里的冰化了，草绿了，大家都走出家门，去公园看花。
 
 现在我每年都有花看，可是我常常想起北方的春天：等了一个冬天，春天来了，才更让人高兴。`,
-      xp: 2,
       questions: [
         question(
           ["我现在住的城市冬天怎么样？", "What is winter like where the writer lives now?"],
@@ -644,7 +630,6 @@ const bridgeOneSeasons = unitAfter(
 弟弟很不高兴，坐在窗前不说话。爸爸说：“我们在家里也能玩。”他把一条大布放在客厅的地上，妈妈拿来水果、面包和茶。
 
 我们坐在布上吃东西、讲故事、唱歌，就像在山上一样。弟弟笑着说：“下雨天也很好玩！”`,
-      xp: 2,
       questions: [
         question(
           ["我们本来要去哪里？", "Where had the family planned to go?"],
@@ -686,7 +671,6 @@ const bridgeOneSeasons = unitAfter(
 每天早上，我和邻居家的孩子一起去河边玩。我们看鱼，捉小鱼。他们说我的中文有点儿怪，可是都喜欢跟我玩。
 
 走的那天，他们送我到车站，问我：“明年夏天你还来吗？”我说：“一定来！”`,
-      xp: 2,
       questions: [
         question(
           ["奶奶家门前有什么？", "What is in front of Grandma's house?"],
@@ -728,7 +712,6 @@ const bridgeOneSeasons = unitAfter(
 我拿了几片最好看的红叶子，放在一本书里。过了两个星期，叶子干了。我把它们贴在一张纸上，写上“奶奶，秋天好！”，放在给奶奶的信里。
 
 奶奶打电话来说：“我没有看见外国的秋天，可是我看见了你的秋天。”`,
-      xp: 2,
       questions: [
         question(
           ["风来了，树叶怎么样？", "What do the leaves do when the wind comes?"],
@@ -770,7 +753,6 @@ const bridgeOneSeasons = unitAfter(
 回到家，我给自己做了一碗面，又打电话给爸爸妈妈。电话里很热闹，有电视里的歌声，有哥哥姐姐的笑声，还有小孩子在喊“新年好”。
 
 妈妈问我：“你那里冷不冷？吃饭了吗？”我说：“都好。”放下电话，我打开电视看中国的春节晚会，一边吃面，一边和他们一起过年。`,
-      xp: 2,
       questions: [
         question(
           ["春节前一天，我在哪里？", "Where is the writer on the eve of New Year?"],

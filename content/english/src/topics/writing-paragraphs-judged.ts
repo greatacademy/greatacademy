@@ -610,7 +610,6 @@ export const judgedParagraphTopics: readonly TopicDef[] = [
       { topic: "identifying-topic-sentences", weight: 0.5 },
       { topic: "removing-off-topic-sentences", weight: 0.3 },
     ],
-    xp: 20,
     criteria: [...new Set([...notesCriteria, ...detailCriteria, ...fullCriteria])].map(criterion),
     knowledgePoints: [
       point(
@@ -691,7 +690,6 @@ export const judgedParagraphTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["writing-a-paragraph"],
     encompasses: [{ topic: "writing-a-paragraph", weight: 0.4 }],
-    xp: 20,
     criteria: [...new Set([...reasonsCriteria, ...opinionCriteria])].map(criterion),
     knowledgePoints: [
       point(
@@ -755,7 +753,6 @@ export const judgedParagraphTopics: readonly TopicDef[] = [
       { topic: "ordering-sentences-in-a-paragraph", weight: 0.3 },
       { topic: "choosing-transitions", weight: 0.2 },
     ],
-    xp: 20,
     criteria: stepsCriteria.map(criterion),
     knowledgePoints: [
       point(

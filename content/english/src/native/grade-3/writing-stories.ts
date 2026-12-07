@@ -386,7 +386,6 @@ export const writingStoryTopics: readonly TopicDef[] = [
         askGenerator(hintBank),
       ),
     ],
-    undefined,
     t(
       "*Early one summer morning at the beach, Sam let his puppy off the leash for just a minute, and it ran off.* In a single sentence, the reader knows who, where, when, and the trouble ahead. A strong opening hooks the reader right away.",
       "*Early one summer morning at the beach, Sam let his puppy off the leash for just a minute, and it ran off.* 短短一句话，读者就知道了人物、地点、时间和即将到来的麻烦。好的开头一下子就能抓住读者。",
@@ -417,7 +416,6 @@ export const writingStoryTopics: readonly TopicDef[] = [
         askGenerator(fittingEndBank),
       ),
     ],
-    undefined,
     t(
       "When Sam loses his puppy at the beach, a satisfying ending shows him calling along the shore until Rex runs back—not a passing dolphin carrying the dog out of nowhere. A good ending settles the problem in a way that fits the character.",
       "Sam 在海滩丢了小狗，令人满意的结尾是他沿着海岸一路呼喊直到小狗跑回来——而不是突然游来一只海豚把狗送回。好的结尾既解决开头的问题，又符合角色的性格和愿望。",
@@ -451,7 +449,6 @@ export const writingStoryTopics: readonly TopicDef[] = [
         askGenerator(linkBank),
       ),
     ],
-    undefined,
     t(
       "Saying *Our school should have a longer recess* is only a start; adding *because playing outside helps us focus in class* gives readers a reason to agree. Strong opinion writing pairs clear reasons with the right linking words.",
       "只说 *Our school should have a longer recess* 还不够；加上 *because playing outside helps us focus in class*，读者才会觉得有道理。有力的观点写作要把理由和恰当的连接词配合起来。",
@@ -485,7 +482,6 @@ export const writingStoryTopics: readonly TopicDef[] = [
         askGenerator(replaceBank),
       ),
     ],
-    undefined,
     t(
       "*The tired hikers walked up the hill* tells what happened, whereas *The tired hikers trudged up the hill* lets you feel every heavy step. Choosing exact, strong verbs brings actions and sounds to life.",
       "*The tired hikers walked up the hill* 只说出发生了什么，而 *The tired hikers trudged up the hill* 让你感受到每一步的沉重。选对生动的动词，动作和声音就立刻鲜活起来。",

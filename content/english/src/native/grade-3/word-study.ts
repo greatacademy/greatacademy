@@ -653,7 +653,6 @@ export const wordStudyTopics: readonly TopicDef[] = [
         askGenerator(antonymBank),
       ),
     ],
-    14,
     t(
       "When you revise a story, swapping *big* for *enormous* keeps your meaning while making it sharper; swapping *quiet* for *noisy* flips the scene completely. Knowing synonyms and antonyms gives you control over exact word choice.",
       "修改故事时，把 *big* 换成 *enormous* 意思不变却更生动；把 *quiet* 换成 *noisy* 则让画面彻底反转。掌握同义词和反义词，能让你精准选词。",
@@ -687,7 +686,6 @@ export const wordStudyTopics: readonly TopicDef[] = [
         askGenerator(compoundBuildBank),
       ),
     ],
-    14,
     t(
       "Even if you have never seen the word *starfish* or *raincoat* before, you already know both halves inside it! Splitting and building compound words unlocks dozens of longer words at once.",
       "就算你第一次见到 *starfish* 或 *raincoat*，里面的两个小词你早就认识了！学会拆分和组合复合词，一次就能解锁一大批长词。",
@@ -736,7 +734,6 @@ export const wordStudyTopics: readonly TopicDef[] = [
         ),
       ),
     ],
-    14,
     t(
       "If someone writes, *I ate a pair for lunch*, you might wonder—a pair of shoes?! *Pair* and *pear* sound identical, yet spelling changes the whole picture. Let's pick and fix homophones by meaning.",
       "如果有人写 *I ate a pair for lunch*，你可能会纳闷——午饭吃了一双鞋？！*pair* 和 *pear* 读音一样，拼写不同意思却天差地别。这节课我们来按句意选对、改对同音词。",
@@ -770,7 +767,6 @@ export const wordStudyTopics: readonly TopicDef[] = [
         askGenerator(shadeChoiceBank),
       ),
     ],
-    14,
     t(
       "A drizzle leaves your jacket *damp*; falling into a creek leaves it *soaked*. Both mean wet, yet they paint completely different pictures. In this topic, you will rank words by strength and choose the exact shade a sentence needs.",
       "毛毛雨只会让外套有点潮（*damp*），掉进小溪则会湿透（*soaked*）。两个词都表示湿，画面却完全不同。这节课你会按程度给词排序，并选出最贴切的那个词。",
@@ -813,7 +809,6 @@ export const wordStudyTopics: readonly TopicDef[] = [
         askGenerator(entryBank),
       ),
     ],
-    14,
     t(
       "Opening a thick dictionary can feel like hunting for a needle in a haystack—unless you know alphabetical order, guide words at the top corners, and numbered definitions. Let's put all three tools to work.",
       "翻开厚厚的词典，如果不懂字母顺序、页顶导词和编号义项，找起词来就像大海捞针。这节课我们把这三个查词工具全部练熟。",
@@ -847,7 +842,6 @@ export const wordStudyTopics: readonly TopicDef[] = [
         askGenerator(idiomBank),
       ),
     ],
-    14,
     t(
       "If your coach says, *Break a leg!* before the school play, she is not wishing you an injury—she is wishing you good luck! Everyday English is full of playful nonliteral phrases, and context clues help you decode them.",
       "演出前老师对你说 *Break a leg!*，可不是盼着你摔断腿，而是在祝你好运！日常英语里充满有趣的非字面短语，这节课我们来辨认并读懂它们。",

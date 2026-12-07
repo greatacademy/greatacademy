@@ -832,7 +832,6 @@ const writingAShortNote: TopicDef = {
     { topic: "joining-with-and-but-or", weight: 0.2 },
     { topic: "writing-capital-letters-for-names", weight: 0.2 },
   ],
-  xp: 25,
   strand: "writing",
   criteria: noteCriteria.map(criterion),
   knowledgePoints: [

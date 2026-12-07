@@ -280,7 +280,6 @@ export const petEmail: TopicDef = judgedExamTopic({
   question: t("Write the email the task asks for.", "按要求写出这封邮件。"),
   bank: emails,
   limits: { minWords: 80, maxChars: 1100 },
-  xp: 10,
   what: t("email", "邮件"),
   check: t(
     "Confirm you wrote about 100 words, answered all four notes in order with a detail for each, and began and ended the email as a friend would.",
@@ -317,7 +316,6 @@ export const petPart2: TopicDef = judgedExamTopic({
   question: t("Write the article or story the task asks for.", "按要求写出这篇文章或故事。"),
   bank: part2,
   limits: { minWords: 80, maxChars: 1100 },
-  xp: 10,
   what: t("text", "文章"),
   check: t(
     "Confirm you wrote about 100 words, answered every question of the article or began the story with the given sentence, and joined the ideas in paragraphs.",

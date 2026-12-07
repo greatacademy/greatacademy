@@ -337,7 +337,6 @@ export const judgedTopics2: readonly TopicDef[] = [
     ),
     prerequisites: ["writing-an-opinion-sentence", "reasons-that-support-a-point"],
     encompasses: [{ topic: "writing-an-opinion-sentence", weight: 0.2 }],
-    xp: 14,
     strand: "writing",
     criteria: ["g2-opinion-states", "g2-opinion-reasons", "g2-opinion-linking", "g2-opinion-closing"].map(criterion),
     knowledgePoints: [
@@ -377,7 +376,6 @@ export const judgedTopics2: readonly TopicDef[] = [
     ),
     prerequisites: ["writing-facts-about-a-topic", "facts-that-belong-together", "steps-in-a-procedure"],
     encompasses: [{ topic: "writing-facts-about-a-topic", weight: 0.2 }],
-    xp: 14,
     strand: "writing",
     criteria: ["g2-info-topic", "g2-info-facts", "g2-info-closing"].map(criterion),
     knowledgePoints: [
@@ -417,7 +415,6 @@ export const judgedTopics2: readonly TopicDef[] = [
     ),
     prerequisites: ["writing-what-happened", "telling-a-story-in-order"],
     encompasses: [{ topic: "writing-what-happened", weight: 0.2 }],
-    xp: 14,
     strand: "writing",
     criteria: ["g2-story-sequence", "g2-story-details", "g2-story-time-words", "g2-story-closing"].map(criterion),
     knowledgePoints: [

@@ -145,7 +145,6 @@ export const argumentEssayTopics: readonly TopicDef[] = [
       { topic: "writing-a-counterclaim-paragraph", weight: 0.3 },
       { topic: "introductions-and-conclusions", weight: 0.3 },
     ],
-    xp: 30,
     essay: true,
     criteria: essayCriteria.map(criterion),
     knowledgePoints: [

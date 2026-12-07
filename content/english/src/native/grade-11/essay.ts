@@ -171,7 +171,6 @@ export const essayTopics11: readonly TopicDef[] = [
     ),
     prerequisites: after("foundational-american-literature", "a-literary-analysis-of-a-whole-work"),
     encompasses: [],
-    xp: 60,
     strand: "writing",
     essay: true,
     criteria: criteria.map(criterion),

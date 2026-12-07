@@ -1,7 +1,7 @@
 import { wordCount } from "./checkers.ts";
 import { createRng } from "./rng.ts";
 import type { Locale } from "./text.ts";
-import type { CourseDef, InputSpec, Problem, SubjectDef, TopicDef } from "./types.ts";
+import type { AnswerSpec, CourseDef, InputSpec, PassageDef, Problem, SubjectDef, TopicDef } from "./types.ts";
 
 /**
  * PRICING holds the constants of a lesson's standard minutes: how long a serious learner at the lesson's level takes
@@ -23,6 +23,13 @@ export const PRICING = {
     InputSpec["kind"],
     number
   >,
+  /**
+   * composeWordsPerMinute is the pace of writing a text a model judges: planning, drafting and checking it, as exams
+   * allow about forty minutes for 250 words. A Chinese character counts as half a word, as in reading.
+   */
+  composeWordsPerMinute: 6,
+  /** talkMinutesPerMinute is the time of a talk for each minute it may last: preparing it, then saying it. */
+  talkMinutesPerMinute: 3,
   /** samples are the seeds a knowledge point's problems are sampled with. */
   samples: [1, 2, 3],
 } as const;
@@ -55,6 +62,21 @@ export function readingWords(text: string): number {
   return wordCount(plain) - han / 2;
 }
 
+/**
+ * entryMinutes is the time of giving an answer once it is known; a text a model judges takes its writing, at least
+ * its fewest words at the pace of composing, and a talk its preparing and saying.
+ */
+function entryMinutes(answer: AnswerSpec, canonical: string): number {
+  const p = PRICING;
+  const input = answer.input;
+  if (input.kind !== "writing" || answer.judged === undefined) return p.entryMinutes[input.kind];
+  if (input.spoken !== undefined && input.maxSeconds !== undefined) return (input.maxSeconds / 60) * p.talkMinutesPerMinute;
+  // minWords counts each Chinese character as a word; the model answer tells how many words a reader takes them for.
+  const counted = wordCount(canonical);
+  const scale = counted > 0 ? readingWords(canonical) / counted : 1;
+  return Math.max(p.entryMinutes.writing, (input.minWords * scale) / p.composeWordsPerMinute);
+}
+
 /** workMinutes is the time of working one problem: reading it, working it through, and giving each answer. */
 function workMinutes(problem: Problem, locale: Locale): number {
   const p = PRICING;
@@ -64,7 +86,7 @@ function workMinutes(problem: Problem, locale: Locale): number {
   const answers = steps.reduce(
     (sum, s) =>
       sum +
-      p.entryMinutes[s.answer.input.kind] +
+      entryMinutes(s.answer, s.canonical) +
       (readingWords(s.prompt[locale]) + readingWords(s.solution[locale])) / p.workWordsPerMinute,
     0,
   );
@@ -76,8 +98,8 @@ function workMinutes(problem: Problem, locale: Locale): number {
 /**
  * standardMinutes is the time a serious learner at the topic's level takes over its lesson: reading the intro, and for
  * each knowledge point its explanation and worked example, unless the topic is practice-only, then working the fewest
- * problems that pass it. Problems are sampled with fixed seeds, at medium difficulty when tiered, so the time is
- * deterministic.
+ * problems that pass it, two, or the one text of an essay. Problems are sampled with fixed seeds, at medium difficulty
+ * when tiered, so the time is deterministic.
  */
 export function standardMinutes(topic: TopicDef, options: PricingOptions): number {
   const p = PRICING;
@@ -94,7 +116,7 @@ export function standardMinutes(topic: TopicDef, options: PricingOptions): numbe
     work /= p.samples.length;
     example /= p.samples.length;
     if (!topic.practiceOnly) minutes += readingWords(kp.explanation[locale]) / p.readWordsPerMinute + example;
-    minutes += p.problemsPerPoint * work;
+    minutes += (topic.essay ? 1 : p.problemsPerPoint) * work;
   }
   return minutes * options.pace;
 }
@@ -105,47 +127,74 @@ export function standardXp(topic: TopicDef, options: PricingOptions): number {
 }
 
 /**
- * authorPriced tells whether a topic is priced by its author rather than by its standard minutes: one judged by a
- * model, such as an essay or a talk, whose time is the writing or speaking, which its texts do not show.
+ * passageMinutes is the time a serious reader at the passage's level takes over it: reading the body at the pace of
+ * study, then reading each question with its options and choosing one.
  */
-export function authorPriced(topic: TopicDef): boolean {
-  return topic.criteria !== undefined;
+export function passageMinutes(passage: PassageDef, options: PricingOptions): number {
+  const p = PRICING;
+  const { locale } = options;
+  let minutes = readingWords(passage.body) / p.readWordsPerMinute;
+  for (const q of passage.questions) {
+    const words = [q.prompt, q.right, ...q.wrong].reduce((sum, text) => sum + readingWords(text[locale]), 0);
+    minutes += words / p.workWordsPerMinute + p.entryMinutes.choice;
+  }
+  return minutes * options.pace;
 }
 
-/** pricingCourses maps each topic to the course it is priced by: the first course of the subject that has it. */
+/** passageXp is a passage's XP: its standard minutes, rounded, at least 1. */
+export function passageXp(passage: PassageDef, options: PricingOptions): number {
+  return Math.max(1, Math.round(passageMinutes(passage, options)));
+}
+
+/** pricingCourses maps each topic and passage to the course it is priced by: the first course of the subject that has it. */
 export function pricingCourses(def: SubjectDef): ReadonlyMap<string, CourseDef> {
   const by = new Map<string, CourseDef>();
-  for (const course of def.courses)
-    for (const unit of course.units) for (const mod of unit.modules) for (const id of mod.topics) if (!by.has(id)) by.set(id, course);
+  const units = new Map((def.reading ?? []).map((u) => [u.id, u]));
+  for (const course of def.courses) {
+    for (const unit of course.units) {
+      for (const mod of unit.modules) for (const id of mod.topics) if (!by.has(id)) by.set(id, course);
+      for (const id of unit.reading ?? [])
+        for (const passage of units.get(id)?.passages ?? []) if (!by.has(passage.id)) by.set(passage.id, course);
+    }
+    for (const id of course.reading ?? [])
+      for (const passage of units.get(id)?.passages ?? []) if (!by.has(passage.id)) by.set(passage.id, course);
+  }
   return by;
 }
 
+/** pricingOptions are the locale and pace an item is priced at: those of its course, else English at the usual pace. */
+export function pricingOptions(course: CourseDef | undefined): PricingOptions {
+  return { locale: course?.explanationLocale ?? "en", pace: course?.pace ?? 1 };
+}
+
 /**
- * priceTopics gives the standard XP of every topic of a subject its author does not price, by id in definition order:
- * what SubjectDef.prices holds, written by `pnpm nx run audit:prices`.
+ * standardPrices gives the standard XP of every topic and passage of a subject not given an xp, by id in definition
+ * order, topics first: what SubjectDef.prices holds, written by `pnpm nx run audit:prices`.
  */
-export function priceTopics(def: SubjectDef): Record<string, number> {
+export function standardPrices(def: SubjectDef): Record<string, number> {
   const courses = pricingCourses(def);
   const prices: Record<string, number> = {};
-  for (const topic of def.topics) {
-    if (authorPriced(topic) || topic.xp !== undefined) continue;
-    const course = courses.get(topic.id);
-    prices[topic.id] = standardXp(topic, { locale: course?.explanationLocale ?? "en", pace: course?.pace ?? 1 });
-  }
+  for (const topic of def.topics) if (topic.xp === undefined) prices[topic.id] = standardXp(topic, pricingOptions(courses.get(topic.id)));
+  for (const unit of def.reading ?? [])
+    for (const passage of unit.passages)
+      if (passage.xp === undefined) prices[passage.id] = passageXp(passage, pricingOptions(courses.get(passage.id)));
   return prices;
 }
 
 /**
- * handPriced lists the topics given an xp that are not judged: in content, only a judged topic is priced by its author,
- * and every other one by its standard minutes, which each content package's tests hold it to.
+ * handPriced lists the topics and passages given an xp: in content every one is priced by its standard minutes, which
+ * each content package's tests hold it to; an xp is for tests of the engine and the compiler.
  */
 export function handPriced(def: SubjectDef): string[] {
-  return def.topics.filter((t) => t.xp !== undefined && !authorPriced(t)).map((t) => t.id);
+  return [
+    ...def.topics.filter((t) => t.xp !== undefined).map((t) => t.id),
+    ...(def.reading ?? []).flatMap((u) => u.passages.filter((p) => p.xp !== undefined).map((p) => p.id)),
+  ];
 }
 
-/** stalePrices lists the topics whose price in SubjectDef.prices differs from their standard XP, or is missing or left over. */
+/** stalePrices lists the ids whose price in SubjectDef.prices differs from their standard XP, or is missing or left over. */
 export function stalePrices(def: SubjectDef): string[] {
-  const now = priceTopics(def);
+  const now = standardPrices(def);
   const kept = def.prices ?? {};
   return [...new Set([...Object.keys(now), ...Object.keys(kept)])].filter((id) => now[id] !== kept[id]);
 }
@@ -153,5 +202,5 @@ export function stalePrices(def: SubjectDef): string[] {
 /** renderPrices writes a subject's prices as the TypeScript module its content package keeps them in. */
 export function renderPrices(prices: Readonly<Record<string, number>>): string {
   const lines = Object.entries(prices).map(([id, xp]) => `  "${id}": ${xp},`);
-  return `/** PRICES are the standard XP of the topics their authors do not price, written by \`pnpm nx run audit:prices\`. */\nexport const PRICES: Readonly<Record<string, number>> = {\n${lines.join("\n")}\n};\n`;
+  return `/** PRICES are the standard XP of the topics and passages, written by \`pnpm nx run audit:prices\`. */\nexport const PRICES: Readonly<Record<string, number>> = {\n${lines.join("\n")}\n};\n`;
 }

@@ -170,7 +170,6 @@ export const researchTopics3: readonly TopicDef[] = [
     ),
     prerequisites: after("writing-a-fact-paragraph"),
     encompasses: [],
-    xp: 60,
     strand: "writing",
     essay: true,
     criteria: CRITERIA.map(criterion),

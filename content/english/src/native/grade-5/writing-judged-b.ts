@@ -441,7 +441,6 @@ export const judgedTopics5b: readonly TopicDef[] = [
     ),
     prerequisites: after("reading-a-news-article", "formal-style"),
     encompasses: [{ topic: "formal-style", weight: 0.2 }],
-    xp: 22,
     strand: "writing",
     criteria: ["g5-news-lead", "g5-news-order", "g5-news-quote", "g5-news-objective"].map(criterion),
     knowledgePoints: [
@@ -505,7 +504,6 @@ export const judgedTopics5b: readonly TopicDef[] = [
       { topic: "planning-a-story-arc", weight: 0.2 },
       { topic: "clues-and-red-herrings", weight: 0.2 },
     ],
-    xp: 22,
     strand: "writing",
     criteria: ["g5-mystery-puzzle", "g5-mystery-clues", "g5-mystery-solution", "g35-narrative-shows"].map(criterion),
     knowledgePoints: [
@@ -566,7 +564,6 @@ export const judgedTopics5b: readonly TopicDef[] = [
       { topic: "writing-a-narrative-paragraph", weight: 0.3 },
       { topic: "pacing-a-story", weight: 0.2 },
     ],
-    xp: 22,
     strand: "writing",
     criteria: ["g35-narrative-situation", "g5-personal-pacing", "g5-personal-feelings", "g5-personal-reflection"].map(criterion),
     knowledgePoints: [
@@ -624,7 +621,6 @@ export const judgedTopics5b: readonly TopicDef[] = [
     ),
     prerequisites: after("reading-diaries-and-letters", "writing-a-narrative-paragraph"),
     encompasses: [{ topic: "reading-diaries-and-letters", weight: 0.2 }],
-    xp: 22,
     strand: "writing",
     criteria: ["g5-diary-voice", "g5-diary-period", "g5-diary-feelings", "g5-diary-order"].map(criterion),
     knowledgePoints: [

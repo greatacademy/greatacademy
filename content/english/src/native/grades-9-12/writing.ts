@@ -29,7 +29,6 @@ interface Judged {
   readonly intro?: Text;
   readonly prerequisites: readonly string[];
   readonly encompasses: readonly { readonly topic: string; readonly weight: number }[];
-  readonly xp: number;
   readonly criteria: readonly string[];
   readonly point: string;
   readonly pointTitle: Text;
@@ -48,7 +47,6 @@ const judged = (spec: Judged): TopicDef => ({
   ...(spec.intro ? { intro: spec.intro } : {}),
   prerequisites: spec.prerequisites,
   encompasses: spec.encompasses,
-  xp: spec.xp,
   strand: "writing",
   criteria: spec.criteria.map(criterion),
   knowledgePoints: [
@@ -79,7 +77,6 @@ export const writingTopics912: readonly TopicDef[] = [
       { topic: "writing-a-literary-analysis-paragraph", weight: 0.4 },
       { topic: "introductions-and-conclusions", weight: 0.3 },
     ],
-    xp: 30,
     criteria: ["g912-litessay-thesis", "g912-litessay-evidence", "g912-litessay-analysis", "g912-litessay-structure"],
     point: "arguing-about-a-story",
     pointTitle: t("Arguing About a Story", "就故事展开论证"),
@@ -115,7 +112,6 @@ export const writingTopics912: readonly TopicDef[] = [
       { topic: "writing-a-narrative-from-a-point-of-view", weight: 0.3 },
       { topic: "punctuating-dialogue", weight: 0.2 },
     ],
-    xp: 25,
     criteria: ["g912-scene-format", "g912-scene-conflict", "g912-scene-character", "g912-scene-shape"],
     point: "staging-a-conflict",
     pointTitle: t("Staging a Conflict", "把冲突搬上舞台"),
@@ -148,7 +144,6 @@ export const writingTopics912: readonly TopicDef[] = [
       { topic: "writing-a-counterclaim-paragraph", weight: 0.4 },
       { topic: "introductions-and-conclusions", weight: 0.3 },
     ],
-    xp: 30,
     criteria: ["g912-argument-thesis", "g912-argument-evidence", "g912-argument-counterclaim", "g912-argument-structure"],
     point: "arguing-a-position",
     pointTitle: t("Arguing a Position", "论证一个立场"),
@@ -181,7 +176,6 @@ export const writingTopics912: readonly TopicDef[] = [
       { topic: "writing-an-informative-paragraph", weight: 0.4 },
       { topic: "introductions-and-conclusions", weight: 0.3 },
     ],
-    xp: 30,
     criteria: ["g912-explain-focus", "g912-explain-development", "g912-explain-organization", "g912-explain-objective"],
     point: "explaining-a-topic",
     pointTitle: t("Explaining a Topic", "说明一个话题"),
@@ -214,7 +208,6 @@ export const writingTopics912: readonly TopicDef[] = [
       { topic: "responding-to-a-poem", weight: 0.3 },
       { topic: "writing-a-literary-analysis-essay", weight: 0.3 },
     ],
-    xp: 30,
     criteria: ["g912-poetry-claim", "g912-poetry-quotes", "g912-poetry-craft", "g912-poetry-structure"],
     point: "analyzing-a-poem",
     pointTitle: t("Analyzing a Poem", "分析一首诗"),
@@ -247,7 +240,6 @@ export const writingTopics912: readonly TopicDef[] = [
       { topic: "writing-a-narrative-from-a-point-of-view", weight: 0.3 },
       { topic: "introductions-and-conclusions", weight: 0.2 },
     ],
-    xp: 25,
     criteria: ["g912-personal-experience", "g912-personal-reflection", "g912-personal-voice", "g912-personal-shape"],
     point: "telling-and-reflecting",
     pointTitle: t("Telling and Reflecting", "讲述与反思"),
@@ -277,7 +269,6 @@ export const writingTopics912: readonly TopicDef[] = [
     ),
     prerequisites: ["writing-a-personal-essay"],
     encompasses: [{ topic: "writing-a-personal-essay", weight: 0.4 }],
-    xp: 30,
     criteria: ["g912-college-prompt", "g912-college-specific", "g912-college-insight", "g912-college-craft"],
     point: "answering-an-application-prompt",
     pointTitle: t("Answering an Application Prompt", "回应申请文书题目"),

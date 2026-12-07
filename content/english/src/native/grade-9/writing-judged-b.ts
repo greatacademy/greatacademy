@@ -337,7 +337,6 @@ export const judgedTopics9b: readonly TopicDef[] = [
     ),
     prerequisites: after("writing-a-reflective-essay", "manipulating-time-in-a-story"),
     encompasses: covers(0.2, "writing-a-reflective-essay"),
-    xp: 24,
     strand: "writing",
     criteria: ["g9-coming-turning-point", "g9-coming-before-after", "g9-coming-reflection"].map(criterion),
     knowledgePoints: [
@@ -398,7 +397,6 @@ export const judgedTopics9b: readonly TopicDef[] = [
     ),
     prerequisites: after("reading-speculative-fiction", "writing-a-heros-trial"),
     encompasses: covers(0.2, "reading-speculative-fiction"),
-    xp: 24,
     strand: "writing",
     criteria: ["g9-speculative-world", "g9-speculative-consequence", "g9-speculative-mirror"].map(criterion),
     knowledgePoints: [
@@ -459,7 +457,6 @@ export const judgedTopics9b: readonly TopicDef[] = [
     ),
     prerequisites: after("writing-a-five-paragraph-argument", "weighing-health-claims", "introducing-and-explaining-evidence"),
     encompasses: covers(0.2, "writing-a-five-paragraph-argument", "weighing-health-claims"),
-    xp: 24,
     strand: "writing",
     criteria: ["g9-argument-claim", "g9-argument-weighs-sources", "g9-argument-counterclaim"].map(criterion),
     knowledgePoints: [

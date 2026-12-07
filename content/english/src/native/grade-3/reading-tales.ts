@@ -490,7 +490,6 @@ export const taleTopics: readonly TopicDef[] = [
         askGenerator(changeBank),
       ),
     ],
-    undefined,
     t(
       "Dark clouds pile up over the park and Mom reaches for her umbrella—you can already predict rain. Readers use clues like these to guess what comes next, and they revise their guess whenever a new fact changes the picture.",
       "公园上空乌云密布，妈妈伸手去拿雨伞——你马上就能预测快下雨了。读者用这样的线索猜测接下来会发生什么，并在新事实改变局势时及时修改猜测。",
@@ -524,7 +523,6 @@ export const taleTopics: readonly TopicDef[] = [
         askGenerator(diffBank),
       ),
     ],
-    undefined,
     t(
       "*The Tortoise and the Hare* and *The Snail and the Deer* come from different traditions, yet both tell of a slow animal beating a boastful fast one. Comparing two stories shows what they share and where each takes its own path.",
       "《龟兔赛跑》和《蜗牛与鹿》来自不同的传统，却都讲了慢动物赢过骄傲快动物的故事。比较两个故事，能看出它们有哪些共同点，又在哪些地方各有讲法。",

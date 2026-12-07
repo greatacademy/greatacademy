@@ -637,7 +637,6 @@ export const writingJudgedTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["parts-of-a-friendly-letter", "writing-a-paragraph"],
     encompasses: [{ topic: "parts-of-a-friendly-letter", weight: 0.3 }],
-    xp: 22,
     strand: "writing",
     criteria: ["g3-letter-parts", "g3-letter-purpose", "w4-gives-detail"].map(criterion),
     knowledgePoints: [
@@ -698,7 +697,6 @@ export const writingJudgedTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["writing-a-paragraph", "taking-notes-from-a-text", "grouping-related-facts"],
     encompasses: [{ topic: "taking-notes-from-a-text", weight: 0.3 }],
-    xp: 22,
     strand: "writing",
     criteria: ["w4-topic-sentence", "g3-facts-from-notes", "w4-supports-point", "w4-concludes"].map(criterion),
     knowledgePoints: [
@@ -759,7 +757,6 @@ export const writingJudgedTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["writing-a-paragraph", "lesson-of-a-story", "choosing-a-story-opening"],
     encompasses: [{ topic: "choosing-a-story-opening", weight: 0.2 }],
-    xp: 22,
     strand: "writing",
     criteria: ["g3-fable-characters", "g3-fable-problem", "g35-narrative-ending", "g3-fable-moral"].map(criterion),
     knowledgePoints: [
@@ -820,7 +817,6 @@ export const writingJudgedTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["answering-questions-from-the-text", "complete-sentences-and-fragments"],
     encompasses: [{ topic: "answering-questions-from-the-text", weight: 0.3 }],
-    xp: 22,
     strand: "writing",
     criteria: ["g3-answer-restates", "g3-answer-correct", "g3-answer-detail"].map(criterion),
     knowledgePoints: [
@@ -881,7 +877,6 @@ export const writingJudgedTopics: readonly TopicDef[] = [
     ),
     prerequisites: ["what-a-poem-is-about", "strong-verbs"],
     encompasses: [{ topic: "strong-verbs", weight: 0.2 }],
-    xp: 22,
     strand: "writing",
     criteria: ["g3-poem-subject", "g35-describe-senses", "g3-poem-pattern"].map(criterion),
     knowledgePoints: [

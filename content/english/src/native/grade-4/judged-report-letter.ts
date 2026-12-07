@@ -443,7 +443,6 @@ export const reportLetterTopics4: readonly TopicDef[] = [
       { topic: "choosing-headings", weight: 0.2 },
       { topic: "ordering-paragraphs", weight: 0.2 },
     ],
-    xp: 22,
     strand: "writing",
     criteria: ["g4-report-topic", "g4-report-grouped", "g4-report-facts", "g4-report-close"].map(criterion),
     knowledgePoints: [
@@ -504,7 +503,6 @@ export const reportLetterTopics4: readonly TopicDef[] = [
       { topic: "writing-an-opinion-paragraph", weight: 0.3 },
       { topic: "supporting-reasons-with-facts", weight: 0.2 },
     ],
-    xp: 22,
     strand: "writing",
     criteria: ["g4-letter-request", "w4-gives-reasons", "g4-letter-facts", "g4-letter-audience"].map(criterion),
     knowledgePoints: [

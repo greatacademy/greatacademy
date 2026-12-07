@@ -337,7 +337,6 @@ export const writingJudgedTopics8b: readonly TopicDef[] = [
     ),
     prerequisites: after("writing-stage-directions", "comparing-a-play-and-its-production"),
     encompasses: [{ topic: "writing-stage-directions", weight: 0.2 }],
-    xp: 24,
     strand: "writing",
     criteria: ["g4-script-format", "g8-scene-turn", "g8-scene-shows"].map(criterion),
     knowledgePoints: [
@@ -398,7 +397,6 @@ export const writingJudgedTopics8b: readonly TopicDef[] = [
     ),
     prerequisites: after("interviewing-and-quoting-a-person", "comparing-a-memoir-and-a-report"),
     encompasses: [{ topic: "interviewing-and-quoting-a-person", weight: 0.2 }],
-    xp: 24,
     strand: "writing",
     criteria: ["g8-reflect-moment", "g8-reflect-then-now", "g8-reflect-insight"].map(criterion),
     knowledgePoints: [
@@ -459,7 +457,6 @@ export const writingJudgedTopics8b: readonly TopicDef[] = [
     ),
     prerequisites: after("how-modern-stories-use-old-tales", "writing-a-literary-analysis-paragraph"),
     encompasses: [{ topic: "how-modern-stories-use-old-tales", weight: 0.2 }],
-    xp: 24,
     strand: "writing",
     criteria: ["g8-retold-pattern", "g8-retold-change", "g8-retold-meaning"].map(criterion),
     knowledgePoints: [

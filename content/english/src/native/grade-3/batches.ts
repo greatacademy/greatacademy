@@ -85,7 +85,7 @@ export interface Grade3Batch {
   readonly notes?: string;
 }
 
-/** spec builds the batch of a grade 3 topic, after context clues and worth 15 XP for its ten words. */
+/** spec builds the batch of a grade 3 topic, after context clues, of ten words. */
 export const spec = (b: Grade3Batch): BatchSpec => ({
   id: b.id,
   title: b.title,

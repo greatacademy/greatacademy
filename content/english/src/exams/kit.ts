@@ -79,7 +79,6 @@ export interface JudgedExamSpec {
   readonly question: Text;
   readonly bank: readonly WritingItem[];
   readonly limits: WritingLimits;
-  readonly xp: number;
   /** what names the kind of text in the solution, such as an essay. */
   readonly what: Text;
   /** check overrides the default self-check paragraph appended to the model answer. */
@@ -106,7 +105,6 @@ export function judgedExamTopic(spec: JudgedExamSpec): TopicDef {
     strand: "writing",
     prerequisites: spec.prerequisites,
     encompasses: spec.encompasses,
-    xp: spec.xp,
     practiceOnly: true,
     criteria: spec.criteria.map(criterion),
     knowledgePoints: [

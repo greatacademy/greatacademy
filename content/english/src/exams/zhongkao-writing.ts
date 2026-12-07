@@ -145,7 +145,6 @@ export const zhongkaoWriting: TopicDef = judgedExamTopic({
   question: t("Write the text the task asks for.", "按要求写出这篇短文。"),
   bank,
   limits: { minWords: 60, maxChars: 1100 },
-  xp: 12,
   what: t("answer", "范文"),
   check: t(
     "Confirm you wrote about 80 words, covered every numbered point with a detail or a reason, used the right tense and linked your sentences.",

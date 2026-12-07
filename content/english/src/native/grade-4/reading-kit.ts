@@ -41,6 +41,5 @@ export const passage = (
   topics,
   ...(extra.names && { names: extra.names }),
   ...(extra.glossed && { glossed: extra.glossed }),
-  xp: 4,
   questions,
 });

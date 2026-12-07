@@ -33,7 +33,6 @@ Sam came out onto the porch. "I think it was lonely," he said. "It just wanted s
 Nadia picked up one of Mrs. Okafor's sheets from the yard. "Next time," she said, "it can play with your toys instead."`,
       topics: [figures],
       names: ["Tuesday", "Pine", "Mrs", "Okafor's", "Nadia", "Sam"],
-      xp: 5,
       questions: [
         {
           prompt: t("Which sentence from the story is an example of hyperbole?", "故事中哪一句是夸张？"),
@@ -129,7 +128,6 @@ It pulls the dark over its shoulders like a blanket
 and falls asleep before I do.`,
       topics: [figures],
       names: ["Leo"],
-      xp: 5,
       questions: [
         {
           prompt: t("Which line of the poem is hyperbole?", "诗中哪一行是夸张？"),
@@ -211,7 +209,6 @@ And in the quiet, damp and deep,
 the tin roof hums itself to sleep.`,
       topics: [sounds],
       names: ["Ana", "Ana's"],
-      xp: 5,
       questions: [
         {
           prompt: t("Which group of words from the poem is onomatopoeia?", "诗中哪一组词是拟声词？"),
@@ -291,7 +288,6 @@ By seven, the street is one long song,
 and I know every word.`,
       topics: [sounds, figuresSome],
       names: ["Bell", "Ravi"],
-      xp: 5,
       questions: [
         {
           prompt: t("Which line of the poem uses alliteration?", "诗中哪一行用了头韵？"),
@@ -367,7 +363,6 @@ At last his boots touched the mud on the far side, and the goats scrambled up th
 That night the bridge was gone. In the morning, Jonah's father stood looking at the empty bank for a long time. Then he put a hand on Jonah's shoulder and said nothing at all, which from his father meant a great deal.`,
       topics: [plot],
       names: ["Jonah", "Jonah's", "Bella"],
-      xp: 5,
       questions: [
         {
           prompt: t("What is the main conflict of the story?", "这个故事的主要冲突是什么？"),
@@ -450,7 +445,6 @@ Runner after runner passed them. By the time the two girls crossed the finish li
 Marta did not win a medal that day. Bea, however, knocked on her door the next morning with a box of cookies and a question: would Marta like a running partner?`,
       topics: [plot, themeSome],
       names: ["Marta", "Marta's", "Bea", "Bea's", "Collins", "Diaz"],
-      xp: 5,
       questions: [
         {
           prompt: t("What kind of conflict does Marta face when Bea falls?", "贝亚摔倒时，玛尔塔面对的是哪种冲突？"),
@@ -526,7 +520,6 @@ The next day, Pablo climbed the hill with a basket of fish. He did not laugh at 
 From then on, on the nights when Nell's knees ached, a boy's footsteps could be heard on her stairs at sunset.`,
       topics: [theme],
       names: ["Nell", "Nell's", "Pablo"],
-      xp: 5,
       questions: [
         {
           prompt: t("Which sentence best states the theme of the story?", "哪一句最能概括这个故事的主题？"),
@@ -622,7 +615,6 @@ as if they always knew
 it would come back.`,
       topics: [theme, figuresSome],
       names: ["Grace's", "Grandpa", "January", "February", "May"],
-      xp: 5,
       questions: [
         {
           prompt: t("Which sentence best states the theme of the poem?", "哪一句最能概括这首诗的主题？"),
@@ -709,7 +701,6 @@ Max laughed so hard he had to sit down. Ivy picked the kitten up, and it began t
 They named the kitten Ghost and carried it home.`,
       topics: [tone],
       names: ["Ivy", "Max", "Ghost"],
-      xp: 5,
       questions: [
         {
           prompt: t("What is the mood of the first four paragraphs?", "前四段的氛围是怎样的？"),
@@ -786,7 +777,6 @@ Your son, Danny
 One more thing. Ben and I found a frog by the lake. It is the best frog. Maybe one more week would be okay.`,
       topics: [tone],
       names: ["Rosa", "Ben", "Danny"],
-      xp: 5,
       questions: [
         {
           prompt: t("What is the tone of Rosa's letter?", "罗莎这封信的语气是怎样的？"),

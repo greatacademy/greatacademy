@@ -339,7 +339,6 @@ export const judgedTopics10a: readonly TopicDef[] = [
     ),
     prerequisites: after("stating-a-theme", "writing-a-literary-analysis-essay"),
     encompasses: covers(0.2, "stating-a-theme"),
-    xp: 24,
     strand: "writing",
     criteria: ["g10-theme-statement", "g10-theme-development", "g10-theme-quotes"].map(criterion),
     knowledgePoints: [
@@ -400,7 +399,6 @@ export const judgedTopics10a: readonly TopicDef[] = [
     ),
     prerequisites: after("a-subject-in-two-mediums", "writing-a-compare-and-contrast-essay"),
     encompasses: covers(0.2, "a-subject-in-two-mediums"),
-    xp: 24,
     strand: "writing",
     criteria: ["g10-compare-claim", "g10-compare-language", "g10-compare-purpose"].map(criterion),
     knowledgePoints: [
@@ -461,7 +459,6 @@ export const judgedTopics10a: readonly TopicDef[] = [
     ),
     prerequisites: after("creating-atmosphere-with-sensory-details", "writing-a-descriptive-paragraph"),
     encompasses: covers(0.2, "creating-atmosphere-with-sensory-details"),
-    xp: 24,
     strand: "writing",
     criteria: ["g10-place-senses", "g10-place-impression", "g10-place-order"].map(criterion),
     knowledgePoints: [

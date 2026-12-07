@@ -17,7 +17,6 @@ const bridgeThreeCity = unitAfter(
 刚开始的时候，生意不太好。叔叔想了一个办法：他在车上挂了一块牌子，用中文和英文写着“现做现卖，不好吃不要钱”。没过多久，来买烧饼的人就排起了长队。
 
 有一天，一位老奶奶吃完以后对他说：“这个味道，和我小时候在家乡吃的一模一样。”叔叔说，那天晚上他特别累，可是心里特别甜。`,
-      xp: 2,
       questions: [
         question(
           ["叔叔的小摊卖什么？", "What does the uncle's stall sell?"],
@@ -65,7 +64,6 @@ const bridgeThreeCity = unitAfter(
 大家分成了几块地，每家种自己喜欢的菜。张阿姨种了番茄，李爷爷种了黄瓜，我们家种了很多小白菜。夏天的时候，菜园里红的、绿的、黄的，特别好看。
 
 最有意思的是，大家常常把自己种的菜送给别人。以前，我们住在一个楼里，见面也不说话；现在，大家成了好朋友。`,
-      xp: 2,
       questions: [
         question(
           ["菜园以前是什么样子的？", "What was the garden like before?"],
@@ -113,7 +111,6 @@ const bridgeThreeCity = unitAfter(
 有一次，我看见妈妈在书房里学到很晚，就问她：“您都这么大了，为什么还要学习？”妈妈笑着说：“学习没有早晚。我年轻的时候没有机会，现在有了，就不想错过。”
 
 两年以后，妈妈毕业了。那天，我们全家都去了她的学校。妈妈穿着黑色的衣服，手里拿着一张纸，笑得像个孩子。`,
-      xp: 2,
       questions: [
         question(
           ["妈妈什么时候去上课？", "When does Mum go to class?"],
@@ -158,7 +155,6 @@ const bridgeThreeCity = unitAfter(
 有一次，下着大雨，他给一位老人送饭。老人一个人住在七楼，楼里没有电梯。小王把饭送上去，发现老人生病了，躺在床上起不来。他马上打电话叫了医生，一直等到医生来了才走。
 
 那天他晚送了好几单，被扣了钱。可是第二天，老人的儿子专门打电话到公司来感谢他。公司知道以后，不但没有扣他的钱，还给了他一个奖。`,
-      xp: 2,
       questions: [
         question(
           ["那位老人住在哪里？", "Where does the old man live?"],
@@ -203,7 +199,6 @@ const bridgeThreeCity = unitAfter(
 爷爷不服气，说：“我也要学。”我教了他三遍：先打开手机，再对着二维码，然后写上多少钱，最后按一下。爷爷戴着老花镜，一步一步地记在小本子上。
 
 第二天，他一个人去买菜，回来以后得意地说：“今天我一分现金都没带！”可是奶奶在旁边小声说：“你买的那把葱，多付了十块钱。”`,
-      xp: 2,
       questions: [
         question(
           ["爷爷以前怎么买东西？", "How did Grandpa use to pay?"],
@@ -248,7 +243,6 @@ const bridgeThreeCity = unitAfter(
 陈老师讲故事的时候，声音一会儿大，一会儿小，还会学小动物叫。孩子们坐在地上，听得眼睛都不眨一下。故事讲完了，她还会教大家写故事里的一个字。
 
 我问陈老师，为什么每个星期都来，又不拿钱。她说：“我教了一辈子书，看见孩子们喜欢中文，就是对我最好的回报。”`,
-      xp: 2,
       questions: [
         question(
           ["中文故事会在什么时候？", "When is the Chinese story hour?"],
@@ -302,7 +296,6 @@ const bridgeThreeCulture = unitAfter(
 一块白布挂在台上，后面点着灯。老艺人一边用手拿着小小的皮人动来动去，一边唱，白布上就出现了会走路、会打仗的人。台下的大人孩子看得哈哈大笑。
 
 演完以后，老艺人让我到后台看。原来，那些皮人是用牛皮做的，上面画着漂亮的颜色。他说：“现在学这个的年轻人越来越少了。”我听了，心里有点难过。`,
-      xp: 2,
       questions: [
         question(
           ["皮影戏是在哪里演的？", "Where is the shadow play performed?"],
@@ -347,7 +340,6 @@ const bridgeThreeCulture = unitAfter(
 很久以前，天上的大王说要选十二种动物，按到达的先后排名。老鼠个子小，就跳到牛的背上。快到的时候，它一下子跳下来，跑到了牛的前面，得了第一名。猫睡过了头，没有赶上，所以猫和老鼠到现在还是不和。
 
 同学听完哈哈大笑，问我属什么。我说我属牛。他说：“那你可要小心老鼠！”`,
-      xp: 2,
       questions: [
         question(
           ["老鼠是怎么得第一名的？", "How does the rat come first?"],
@@ -392,7 +384,6 @@ const bridgeThreeCulture = unitAfter(
 一个师傅拿着长长的铜壶走过来，离茶碗还有一米远，就把热水倒了进去，一滴都没有洒出来。我看呆了，爸爸说：“这是真功夫。”
 
 爸爸说，他小时候常常跟着爷爷来这里。那时候一碗茶只要几毛钱，现在贵了一些，可是这里的声音和味道，一点都没有变。`,
-      xp: 2,
       questions: [
         question(
           ["茶馆里的老人们在做什么？", "What are the old people doing in the teahouse?"],
@@ -437,7 +428,6 @@ const bridgeThreeCulture = unitAfter(
 我写的第一个字是“永”。老师说，这个字里有写字最重要的几种笔画。我写了好几遍，不是太粗，就是太歪，纸上还滴了好多墨。
 
 老师看了我的字，没有批评我，只是说：“写字和做人一样，要一笔一画，慢慢来。”回家以后，我把写得最好的一张贴在了床头。`,
-      xp: 2,
       questions: [
         question(
           ["老师说拿毛笔的时候，手心里像握着什么？", "What does the teacher say the palm should feel like it holds?"],
@@ -482,7 +472,6 @@ const bridgeThreeCulture = unitAfter(
 院子里摆了二十多张桌子，大人们忙着做饭，孩子们跑来跑去。门上贴着大红的“喜”字，表哥穿着新衣服，脸上一直在笑。
 
 最热闹的是吃饭的时候。一道菜接着一道菜，好像永远也上不完。一位不认识的老人拉着我的手说：“你就是从外国回来的那个孩子吧？长这么大了！”我这才知道，村子里的人都记得我们家。`,
-      xp: 2,
       questions: [
         question(
           ["我们为什么回国？", "Why does the family fly back?"],
@@ -524,7 +513,6 @@ const bridgeThreeCulture = unitAfter(
 我小时候，奶奶每天晚上都给我唱歌，我常常没听完就睡着了。后来我长大了，去外国读书，就很少听到她唱了。
 
 上个月，我在网上找到了一首奶奶常唱的歌，放给她听。奶奶听着听着，就跟着唱了起来，眼睛里有泪光。她说：“这首歌，我已经三十年没有听到了。”`,
-      xp: 2,
       questions: [
         question(
           ["奶奶年轻的时候在哪里工作？", "Where did Grandma work when young?"],
@@ -578,7 +566,6 @@ const bridgeThreeNature = unitAfter(
 燕子用嘴衔来泥和小草，一点一点地把窝做好。过了不久，窝里就多了几只小燕子，它们张着黄黄的小嘴，等着爸爸妈妈喂。
 
 到了秋天，天气冷了，燕子一家就飞到南方去了。外公每年都在等它们。他说：“只要燕子回来了，春天就真的来了。”`,
-      xp: 2,
       questions: [
         question(
           ["燕子在哪里做窝？", "Where do the swallows build their nest?"],
@@ -620,7 +607,6 @@ const bridgeThreeNature = unitAfter(
 我在书上看到过。叶子里有一种绿色的东西，能帮树把阳光变成养料。夏天阳光多，叶子是绿的。到了秋天，天气变冷，白天变短，这种绿色的东西就慢慢少了，叶子里本来就有的黄色和红色就露了出来。
 
 妹妹听完，拾起一片红叶子，说：“原来它一直都是红的，只是以前藏起来了。”`,
-      xp: 2,
       questions: [
         question(
           ["夏天的时候，叶子为什么是绿的？", "Why are leaves green in summer?"],
@@ -668,7 +654,6 @@ const bridgeThreeNature = unitAfter(
 爸爸指着天上说：“那七颗星连在一起，像一把汤匙，叫北斗七星。”他又告诉我，从汤匙口上那两颗星往前看，就能找到北极星。以前的人在夜里走路，就是看着北极星找方向的。
 
 那天晚上，我躺在草地上，看了很久很久。我想，几千年前的人看见的，也是这样的星空吧。`,
-      xp: 2,
       questions: [
         question(
           ["为什么在城里很难看见星星？", "Why are stars hard to see in the city?"],
@@ -710,7 +695,6 @@ const bridgeThreeNature = unitAfter(
 我蹲下来看了很久。奶奶走过来说：“蚂蚁搬家，大雨要来了。”我不太相信，可是到了晚上，天上真的下起了大雨。
 
 第二天，我问科学老师这是为什么。老师说，下雨以前，空气里的水多了，蚂蚁能感觉到，就会把家搬到高的地方，不让雨水把家冲坏。奶奶没有学过科学，可是她从生活里知道了这个道理。`,
-      xp: 2,
       questions: [
         question(
           ["蚂蚁背着东西往哪里走？", "Where are the ants carrying things?"],
@@ -755,7 +739,6 @@ const bridgeThreeNature = unitAfter(
 我每长高一点，那棵树也长高一点。我五岁的时候，它已经比我高了；我十岁的时候，它已经比房子高了。夏天，我们在树下吃西瓜；秋天，我们一起扫地上的叶子。
 
 今年我要去外地上大学了。走以前，我和爸爸在树下照了一张相。爸爸说：“你走了，它还在这里，替我们看着这个家。”`,
-      xp: 2,
       questions: [
         question(
           ["爸爸是什么时候种的这棵树？", "When did Dad plant the tree?"],
@@ -800,7 +783,6 @@ const bridgeThreeNature = unitAfter(
 一位老人提着一个大口袋，一边走，一边拾地上的垃圾。我问他是不是在这里工作，他说不是，他只是住在附近，每天早上都来拾一个小时。
 
 我和弟弟也拿了一个口袋，跟着他一起拾。一个早上，我们拾了满满两袋。老人说：“海是大家的，每个人拾一点，它就会干净很多。”那天下午，我觉得那里的海比哪里都美。`,
-      xp: 2,
       questions: [
         question(
           ["沙滩上有什么不好的地方？", "What is wrong with the beach?"],

@@ -25,7 +25,6 @@ const gradeThreeReading = unit(
 中午，我们坐在树下休息。爷爷切开一个大苹果，分给大家吃。苹果又甜又脆，我一口气吃了两块。爷爷笑着说：“这些果子是我们一年的劳动换来的。春天要浇水、除草，夏天要捉虫，到了秋天才有这么好的收成。”
 
 我看着满园的果子，心想：原来甜甜的果子里，藏着爷爷那么多的汗水啊！`,
-      xp: 4,
       questions: [
         question(
           ["爷爷说，摘苹果应该怎样做？", "How does Grandpa say an apple should be picked?"],
@@ -75,7 +74,6 @@ const gradeThreeReading = unit(
 我又看见几只燕子贴着地面飞来飞去。奶奶告诉我，下雨前空气很潮湿，小虫子的翅膀沾了水汽，飞不高，燕子低飞是为了捉虫子吃。
 
 果然，没过多久，天上乌云密布，接着下起了大雨。我想：小动物们真聪明，它们比我们还早知道要下雨呢！`,
-      xp: 4,
       questions: [
         question(
           ["蚂蚁为什么要搬家？", "Why are the ants moving house?"],
@@ -130,7 +128,6 @@ const gradeThreeReading = unit(
 
 你看，植物妈妈的办法真多呀！`,
       glossed: ["苍耳", "豆荚", "蒲公英"],
-      xp: 3,
       questions: [
         question(
           ["苍耳的种子靠什么去远方？", "How do the seeds of the cocklebur travel?"],
@@ -194,7 +191,6 @@ const gradeThreeFriends = unit(
 第二年春天，山坡上冒出了许多绿绿的小芽。老树爷爷说：“看，这些都是你去年埋下的松子长出来的。再过一些年，它们就会长成一片松树林。”
 
 小松鼠高兴得跳了起来：“原来我还是一个种树的能手呢！”`,
-      xp: 3,
       questions: [
         question(
           ["小松鼠为什么把松子埋在土里？", "Why does the little squirrel bury pine nuts?"],
@@ -250,7 +246,6 @@ const gradeThreeFriends = unit(
 
 回家的路上，我想，朋友就是在你需要的时候，愿意分给你一半的人。`,
       names: ["小林"],
-      xp: 3,
       questions: [
         question(
           ["小林是怎样帮助“我”的？", "How does Xiaolin help the narrator?"],
@@ -312,7 +307,6 @@ const gradeThreeFriends = unit(
 
 十一月五日`,
       names: ["北京", "小明"],
-      xp: 3,
       questions: [
         question(
           ["这封信是谁写给谁的？", "Who writes the letter, and to whom?"],
@@ -377,7 +371,6 @@ const gradeThreeCurious = unit(
 四月十二日 星期一 小雨
 
 我想，小乌龟也会想念它的家吧。放学后，我和爸爸把它送回了小河边。它慢慢地爬进了水里，我看着它，心里有点舍不得。`,
-      xp: 4,
       questions: [
         question(
           ["“我”碰了一下小乌龟的头，它怎么样了？", "What does the turtle do when its head is touched?"],
@@ -430,7 +423,6 @@ const gradeThreeCurious = unit(
 月亮一直围着地球转。它转到不同的地方，被太阳照亮的那一面，对着我们的部分就不一样。全部对着我们时，就是圆圆的满月；只有一小部分对着我们时，就是弯弯的月牙；一点也不对着我们时，我们就看不见月亮了。
 
 月亮围着地球转一圈，大约要一个月。所以，每个月里，月亮都会从弯到圆，再从圆到弯。中秋节的晚上，月亮常常又大又圆，一家人坐在一起看月亮、吃月饼。`,
-      xp: 3,
       questions: [
         question(
           ["我们看到的月光是从哪里来的？", "Where does the moonlight we see come from?"],
@@ -485,7 +477,6 @@ const gradeThreeCurious = unit(
 后来，小水滴流进小河，又从小河流进大江。它跟着江水一路向东，走了很多很多天，最后又回到了大海。
 
 小水滴说：“我去了那么多地方，转了一大圈，又回到了家。下一次，我还要去旅行！”`,
-      xp: 3,
       questions: [
         question(
           ["小水滴是怎样飞到天上的？", "How does the water drop get up into the sky?"],
@@ -548,7 +539,6 @@ const gradeFourReading = unit(
 
 骆驼还有别的本领。它的脚掌又宽又厚，走在松软的沙子上不会陷下去。它的眼睛周围长着长长的毛，鼻孔也能关上，风沙再大也不怕。正因为有这些本领，骆驼才成了沙漠里人们最好的帮手。`,
       glossed: ["驼峰"],
-      xp: 4,
       questions: [
         question(
           ["驼峰里储存的是什么？", "What does a camel's hump store?"],
@@ -602,7 +592,6 @@ const gradeFourReading = unit(
 
 小小的蜜蜂，竟然有这样了不起的本领！`,
       names: ["8"],
-      xp: 4,
       questions: [
         question(
           ["花离蜂房很近时，蜜蜂跳什么舞？", "Which dance does a bee dance when the flowers are near the hive?"],
@@ -656,7 +645,6 @@ const gradeFourReading = unit(
 
 大雁排成队伍飞，也有道理。领头的大雁扇动翅膀，后面的大雁飞起来就省力多了。领头的大雁累了，就会换另一只大雁来带队。`,
       glossed: ["候鸟"],
-      xp: 4,
       questions: [
         question(
           ["候鸟来回飞行，主要是为了什么？", "Why do migrating birds fly back and forth?"],
@@ -717,7 +705,6 @@ const gradeFourWisdom = unit(
 这时，老乌龟慢慢地爬过来，对小猴说：“晴天也有人需要伞呀，太阳那么晒，打一把伞多凉快。再说，下雨天你就涨价，大家以后还愿意来你这儿买吗？”
 
 小猴红着脸，想了很久。第二天，它在门口挂出一块牌子：“晴天遮太阳，雨天挡风雨，价钱永远不变。”从那以后，伞店的生意越来越好了。`,
-      xp: 4,
       questions: [
         question(
           ["下大雨那天，小猴做了什么？", "What does the monkey do on the rainy day?"],
@@ -772,7 +759,6 @@ const gradeFourWisdom = unit(
 我把结果记在本子上，带到学校。老师说：“你的实验做得很仔细。第二个杯子说明，豆子发芽需要水；第三个杯子说明，豆子发芽还需要合适的温度。”
 
 同学们都很佩服我。我心里想：原来科学的道理，就藏在一个个小小的实验里。`,
-      xp: 4,
       questions: [
         question(
           ["哪个杯子里的豆子发芽了？", "In which cup do the beans sprout?"],
@@ -830,7 +816,6 @@ const gradeFourWisdom = unit(
 有一次，一颗铜球突然落了下来，可是京城的人一点也没有感觉到。有人说地动仪不准。几天以后，西边送来消息，那里果然发生了地震。大家这才佩服起张衡来。`,
       names: ["张衡", "东汉", "132"],
       glossed: ["地动仪", "蟾蜍"],
-      xp: 4,
       questions: [
         question(
           ["张衡为什么要造地动仪？", "Why did Zhang Heng build the seismoscope?"],
@@ -902,7 +887,6 @@ const gradeFourJourneys = unit(
 七月二十日`,
       names: ["小雨"],
       glossed: ["潮汐"],
-      xp: 4,
       questions: [
         question(
           ["第二天早上，海边有什么变化？", "What has changed at the shore the next morning?"],
@@ -954,7 +938,6 @@ const gradeFourJourneys = unit(
 表姐教我堆雪人。我们先滚了一个大雪球做身子，又滚了一个小雪球做头，再用两颗黑扣子做眼睛，用一根胡萝卜做鼻子。姑父说：“这场雪下得好，明年麦子会有好收成。厚厚的雪像一床大被子，能给麦苗保暖，还能冻死土里的害虫。”
 
 那天晚上，我在日记里写道：雪不只是好看，原来它还是农民的好朋友。`,
-      xp: 4,
       questions: [
         question(
           ["雪花落在“我”的手心里，怎么样了？", "What happens to the snowflakes that land on the narrator's palm?"],
@@ -1008,7 +991,6 @@ const gradeFourJourneys = unit(
 认识了这些颜色，就算没有去过一个地方，看看地图，也能知道那里是高山还是平原，是靠近大海还是离海很远。地图真像一位不会说话的向导啊！`,
       names: ["青藏高原"],
       glossed: ["地形图"],
-      xp: 4,
       questions: [
         question(
           ["地形图上的绿色表示什么？", "What does green show on a relief map?"],
@@ -1066,7 +1048,6 @@ const gradeFiveReading = unit(
 吃着自家种的菜，母亲笑着说：“还是你有办法。”父亲说：“哪有什么办法？地是硬的，人的手比它更硬。只要肯下力气，荒地也能长出好东西。”
 
 那句话我一直记在心里。后来，每当我遇到难题想放弃的时候，就会想起父亲在菜园里弯着腰的背影。`,
-      xp: 5,
       questions: [
         question(
           ["父亲开菜园，最先做的是什么？", "What does Father do first to make the garden?"],
@@ -1120,7 +1101,6 @@ const gradeFiveReading = unit(
 
 我国古人十分喜爱竹子。竹子的茎是空心的，一节一节地向上长，人们常用它比喻谦虚、有气节的人。很多诗人写诗赞美竹子，画家也喜欢画竹子。`,
       glossed: ["竹简"],
-      xp: 4,
       questions: [
         question(
           ["纸发明以前，人们把字写在哪里？", "Before paper, what did people write on?"],
@@ -1173,7 +1153,6 @@ const gradeFiveReading = unit(
 如果靠近地面的一层空气都变冷了，水汽就会在空中凝结成无数细小的水滴，飘浮在空气里，这就是雾。雾很浓的时候，几米以外的东西都看不清楚，汽车要慢慢地开。
 
 太阳出来以后，气温升高，露珠和雾里的小水滴又变成水汽，回到空气中。所以，露和雾到了中午就看不见了。`,
-      xp: 4,
       questions: [
         question(
           ["露是怎样形成的？", "How does dew form?"],
@@ -1236,7 +1215,6 @@ const gradeFiveCharacter = unit(
 
 他用了二十七年，前后改了三次稿，终于写成了《本草纲目》。这部书记载了一千八百多种药物，还画了一千多幅图。后来，它被翻译成多种文字，传到了世界各地。`,
       names: ["李时珍", "明朝", "曼陀罗", "本草纲目"],
-      xp: 4,
       questions: [
         question(
           ["李时珍为什么要重新写一部药书？", "Why did Li Shizhen set out to write a new book of medicines?"],
@@ -1291,7 +1269,6 @@ const gradeFiveCharacter = unit(
 外婆常说：“东西用旧了，修一修还能用。”她一辈子都是这样过的。
 
 现在，外婆已经老了，眼睛看不清针眼了。可是那台缝纫机还放在窗边，外婆每天都要用布把它擦得干干净净。我知道，她舍不得的不只是一台机器，还有那些一针一线的日子。`,
-      xp: 5,
       questions: [
         question(
           ["“我”的棉衣破了，外婆是怎样做的？", "What does Grandmother do when the narrator's coat tears?"],
@@ -1353,7 +1330,6 @@ const gradeFiveCharacter = unit(
 屋檐下的猫头鹰对灯笼说：“你的光是蜡烛给的，蜡烛一灭，光就没了。星星的光是自己的，所以它们能一直亮到天明。”
 
 大红灯笼低下了头，再也不说话了。`,
-      xp: 4,
       questions: [
         question(
           ["大红灯笼为什么得意极了？", "Why is the red lantern so pleased with itself?"],
@@ -1417,7 +1393,6 @@ const gradeFiveScience = unit(
 傍晚，太阳快落山了，阳光要斜着穿过很厚的一层空气，才能到达我们的眼睛。一路上，蓝光差不多都被散开了，剩下的主要是红光和橙光，所以晚霞是红色的。
 
 如果没有空气，天空会是什么颜色呢？宇航员在月球上看到，即使是白天，天空也是黑色的。`,
-      xp: 5,
       questions: [
         question(
           ["太阳光其实是由什么组成的？", "What is sunlight really made of?"],
@@ -1483,7 +1458,6 @@ const gradeFiveScience = unit(
 
 蚕茧上破了一个小洞，钻出来一只白色的蛾子。看着它，我想：一粒小小的蚕卵，竟然要经过这么多变化，生命真奇妙啊！`,
       glossed: ["蚕茧", "蛾子"],
-      xp: 4,
       questions: [
         question(
           ["刚出来的蚕宝宝是什么样子的？", "What do the newly hatched silkworms look like?"],
@@ -1537,7 +1511,6 @@ const gradeFiveScience = unit(
 
 不过，水结冰时会胀大，也会带来麻烦。冬天，装满水的玻璃瓶放在室外，可能会被冻裂；露在外面的水管，也要包上一层东西保暖。`,
       glossed: ["摄氏度"],
-      xp: 5,
       questions: [
         question(
           ["同样多的水结成冰以后，体积会怎样？", "What happens to the volume of water when it freezes?"],
@@ -1601,7 +1574,6 @@ const gradeSixReading = unit(
 印刷术是我国古代的四大发明之一，活字印刷让印书变得又快又省。它后来传到世界各地，对人类文化的发展作出了重大贡献。`,
       names: ["毕昇", "北宋"],
       glossed: ["雕版印刷", "活字"],
-      xp: 5,
       questions: [
         question(
           ["雕版印刷有什么不足？", "What was the trouble with block printing?"],
@@ -1656,7 +1628,6 @@ const gradeSixReading = unit(
 2016年，二十四节气被列入联合国教科文组织人类非物质文化遗产代表作名录。今天，它仍然提醒着人们按时耕种，也成为中国人生活的一部分。`,
       names: ["联合国教科文组织", "2016"],
       glossed: ["节气", "惊蛰", "芒种"],
-      xp: 5,
       questions: [
         question(
           ["二十四节气是根据什么划分的？", "What are the solar terms divided by?"],
@@ -1708,7 +1679,6 @@ const gradeSixReading = unit(
 后来，风筝传到了世界各地。有人说，人们研究风筝怎样在空中飞得稳，对后来发明飞机也有帮助。今天，山东潍坊每年都举办国际风筝会，吸引了很多国内外的风筝爱好者。`,
       names: ["潍坊", "山东"],
       glossed: ["木鸢"],
-      xp: 4,
       questions: [
         question(
           ["传说最早的风筝是用什么做的？", "What were the first kites made of, the story says?"],
@@ -1772,7 +1742,6 @@ const gradeSixHistory = unit(
 为了纪念他，后来人们把月球上的一座环形山命名为“祖冲之环形山”。`,
       names: ["祖冲之", "刘徽", "南北朝", "3", "1415926", "1415927"],
       glossed: ["割圆术", "算筹", "环形山"],
-      xp: 5,
       questions: [
         question(
           ["什么叫圆周率？", "What is pi?"],
@@ -1832,7 +1801,6 @@ const gradeSixHistory = unit(
 郑和第一次远航，比哥伦布到达美洲早了八十多年。他的船队带去的不是战争，而是友谊和交流。`,
       names: ["郑和", "明朝", "江苏", "东南亚", "印度洋", "非洲", "哥伦布", "美洲", "1405", "1433"],
       glossed: ["宝船", "罗盘"],
-      xp: 5,
       questions: [
         question(
           ["船上带着罗盘有什么用？", "What was the compass on board for?"],
@@ -1884,7 +1852,6 @@ const gradeSixHistory = unit(
 从此，松江的棉布越织越多，越织越好，远近闻名，有了“衣被天下”的说法。黄道婆去世以后，乡亲们为她修了祠堂，一代一代地纪念她。`,
       names: ["黄道婆", "元朝", "松江", "海南岛", "黎族"],
       glossed: ["搅车", "纺车"],
-      xp: 5,
       questions: [
         question(
           ["黄道婆在海南岛向谁学习织布？", "From whom did Huang Daopo learn weaving on Hainan?"],
@@ -1951,7 +1918,6 @@ const gradeSixThinking = unit(
 
 第二天早上，主人看了看钟，准时出门上班去了。他不知道，这只钟里的三根指针，昨天夜里刚刚想明白了一个道理。`,
       glossed: ["秒针", "分针", "时针"],
-      xp: 4,
       questions: [
         question(
           ["秒针为什么觉得不公平？", "Why does the second hand feel it is unfair?"],
@@ -2016,7 +1982,6 @@ const gradeSixThinking = unit(
 
 十月八日`,
       names: ["明明"],
-      xp: 5,
       questions: [
         question(
           ["明明在信里向爷爷说了什么烦恼？", "What trouble did Mingming write to Grandpa about?"],
@@ -2070,7 +2035,6 @@ const gradeSixThinking = unit(
 
 这些存下来的雨水，还能重新利用，比如浇灌花草、冲洗马路。下雨时吸水，缺水时放水，这样的城市，就像一块会呼吸的海绵。`,
       glossed: ["海绵城市", "透水砖"],
-      xp: 4,
       questions: [
         question(
           ["城市里下大雨，为什么容易积水？", "Why do city streets flood in heavy rain?"],

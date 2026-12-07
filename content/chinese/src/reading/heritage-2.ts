@@ -17,7 +17,6 @@ const bridgeTwoNeighbours = unitAfter(
 妈妈说：“你去和他玩吧，你会说中文呀。”我走过去，用中文问他：“你叫什么名字？”他眼睛一亮，说：“我叫小林！你也会说中文？”
 
 现在，我们每天放学都一起玩。我教他说这里的话，他教我下中国象棋。我们说好了，谁学得快，谁就是老师。`,
-      xp: 2,
       questions: [
         question(
           ["小林为什么每天一个人拍球？", "Why does Xiao Lin play ball alone every day?"],
@@ -62,7 +61,6 @@ const bridgeTwoNeighbours = unitAfter(
 有一次，我看见他提着两大袋米，走得很慢。我跑过去说：“王爷爷，我帮您拿吧。”从那以后，我每个星期都帮他买一次东西。
 
 王爷爷说他没有什么能送给我，就教我写毛笔字。现在，我写的“春”字已经贴在他家的门上了。`,
-      xp: 2,
       questions: [
         question(
           ["王爷爷为什么一个人住？", "Why does Grandpa Wang live alone?"],
@@ -107,7 +105,6 @@ const bridgeTwoNeighbours = unitAfter(
 奶奶不会打字，就发语音。她说话很快，还带着家乡口音，我常常要听两三遍才明白。有一次她说“明天来吃饭”，我听成了“明天去爬山”，还问她要不要带水。
 
 大家都笑了。现在我听奶奶的语音，已经不用听两遍了。我想，这也是一种学习吧。`,
-      xp: 2,
       questions: [
         question(
           ["奶奶为什么发语音？", "Why does Grandma send voice messages?"],
@@ -152,7 +149,6 @@ const bridgeTwoNeighbours = unitAfter(
 丽丽的中文说得比我好，可是她的字写得没有我好看。每次上课，我们就坐在一起：她帮我练习说话，我帮她写字。
 
 去年丽丽搬到了很远的地方。我们就每个星期用中文写一封信。老师说，我们的信是全班写得最好的作文。`,
-      xp: 2,
       questions: [
         question(
           ["我和丽丽平时为什么很少见面？", "Why do the narrator and Lili rarely meet?"],
@@ -194,7 +190,6 @@ const bridgeTwoNeighbours = unitAfter(
 我以前觉得，女儿只说这里的话，不会说中文也没关系。可是那天回家的路上，女儿问我：“妈妈，你小时候上学是什么样子的？”我用中文讲了很久，她听得很认真。
 
 那天晚上我想明白了：中文是我们两个人之间的一座桥。从那以后，我每天晚上都和她说半个小时中文。`,
-      xp: 2,
       questions: [
         question(
           ["家长会上，我是怎么听懂老师的话的？", "How does the mother follow the teacher at the meeting?"],
@@ -242,7 +237,6 @@ const bridgeTwoNeighbours = unitAfter(
 爸爸以前也常去看。他说，在外国，能和说中文的人坐在一起，就像回到了家乡。
 
 后来爸爸也开始下棋了。他下得不好，常常输，可是每次回家都很开心。妈妈问他：“输了还这么高兴？”爸爸笑着说：“我去又不是为了下棋。”`,
-      xp: 2,
       questions: [
         question(
           ["公园里的老人说什么话？", "What do the old men in the park speak?"],
@@ -293,7 +287,6 @@ const bridgeTwoJourneys = unitAfter(
 我很害怕，想哭。这时候，一位穿着蓝衣服的阿姨走过来，用中文问我：“小朋友，你怎么了？”我说：“我找不到妈妈了。”
 
 阿姨带我到服务台，用广播找人。没过多久，妈妈就跑来了。她抱着我说：“以后要拉着妈妈的手。”那天我才知道，会说中文有多重要。`,
-      xp: 2,
       questions: [
         question(
           ["我是怎么和妈妈走散的？", "How does the child get separated from Mum?"],
@@ -338,7 +331,6 @@ const bridgeTwoJourneys = unitAfter(
 车上的床很窄，分上中下三层，我睡在最上面。对面的一位叔叔给我们讲西安的故事：古时候的城墙、钟楼，还有好吃的面食。
 
 夜里我醒了一次，听见火车一直在响，窗外一片黑，只有远处有几点灯光。我想，这些灯下面，也住着和我一样的孩子吧。`,
-      xp: 2,
       questions: [
         question(
           ["我们坐火车从哪里到哪里？", "Where does the family travel by train?"],
@@ -380,7 +372,6 @@ const bridgeTwoJourneys = unitAfter(
 我问一个卖水果的阿姨。她说的是本地话，我只听懂了“往前走”和“右边”。我又问了一个骑车的学生，他用普通话说：“过了这座桥，右边第三个路口就是。”
 
 我找到外公家的时候，外公正站在门口等我。他说：“你自己找到的？中文没白学！”我心里比吃了糖还甜。`,
-      xp: 2,
       questions: [
         question(
           ["我为什么去那个小城？", "Why does the writer go to the small town?"],
@@ -425,7 +416,6 @@ const bridgeTwoJourneys = unitAfter(
 他问我是哪里人，我说我在外国长大，他很吃惊：“你的中文说得这么好！”我说我小时候爸爸妈妈只让我在家说中文。他点点头说：“你爸妈做得对。”
 
 快到饭店的时候，他说成都哪家火锅最好吃，还写了一个地方的名字给我。那天晚上我去了，火锅很辣，可是我吃得很开心。`,
-      xp: 2,
       questions: [
         question(
           ["我是怎么去饭店的？", "How does the writer get to the hotel?"],
@@ -470,7 +460,6 @@ const bridgeTwoJourneys = unitAfter(
 一开始，我骑得很慢，看见车多就停下来。爸爸说：“别怕，看好了再走。”他每天骑车跟在我后面，一直送到学校门口。
 
 过了一个月，我骑得又快又稳。有一天，我回头一看，爸爸不在后面了。放学回家，他笑着说：“你已经不用我送了。”我心里又高兴，又有一点儿难过。`,
-      xp: 2,
       questions: [
         question(
           ["一开始，我看见车多就怎么样？", "At first, what does the child do when there is a lot of traffic?"],
@@ -519,7 +508,6 @@ const bridgeTwoJourneys = unitAfter(
 我给你们每个人都买了一张长城的明信片。下个星期见！
 
 你们的朋友 小明`,
-      xp: 2,
       questions: [
         question(
           ["小明把长城比作什么？", "What does Xiaoming liken the Great Wall to?"],
@@ -570,7 +558,6 @@ const bridgeTwoFestivals = unitAfter(
 今年，爸爸也参加了。开始了，鼓声响起来，大家一起用力划，龙船像箭一样往前冲。我和妈妈在河边大声喊：“加油！加油！”
 
 爸爸的队得了第二名。回家以后，妈妈给我们做了一桌好吃的。爸爸说：“今天的饭特别香。”`,
-      xp: 2,
       questions: [
         question(
           ["龙船上坐着多少人？", "How many people sit in the dragon boat?"],
@@ -615,7 +602,6 @@ const bridgeTwoFestivals = unitAfter(
 奶奶给我们讲月亮的故事：很久很久以前，有一个女子吃了一种药，飞到了月亮上，从此一个人住在那里。我问奶奶：“她不想家吗？”奶奶说：“想啊，所以中秋节的月亮特别亮，她在看我们呢。”
 
 我想起了住在中国的外公。我对着月亮说：“外公，中秋快乐！”妈妈说，外公这个时候也在看月亮。`,
-      xp: 2,
       questions: [
         question(
           ["中秋节晚上，我们在哪里看月亮？", "Where does the family watch the moon?"],
@@ -657,7 +643,6 @@ const bridgeTwoFestivals = unitAfter(
 今年我十八岁，上大学了，第一次有了自己工作得来的钱。春节回家，我给爷爷奶奶每人包了一个红包。爷爷拿着红包，手有一点儿抖，说：“我们家的孩子长大了。”
 
 奶奶没有打开红包，把它放在了柜子里。妈妈小声对我说，奶奶要一直留着，舍不得用。`,
-      xp: 2,
       questions: [
         question(
           ["我小时候为什么最喜欢过年？", "Why did the writer love New Year as a child?"],
@@ -699,7 +684,6 @@ const bridgeTwoFestivals = unitAfter(
 我在班上说：“春节是中国人最大的节日。过春节的时候，大家贴春联、吃年夜饭、发红包。”同学们听得很认真。
 
 最后，我出了一个字的问题：“一口吃掉牛尾巴，是什么字？”大家想了很久，没有人想出来。我说：“是‘告’字！”同学们都说：“中文真有意思！”`,
-      xp: 2,
       questions: [
         question(
           ["妈妈帮我做的红灯上写着什么字？", "What character is on the lantern Mum helped make?"],
@@ -741,7 +725,6 @@ const bridgeTwoFestivals = unitAfter(
 每到清明，爸爸就在家里摆上一张爷爷奶奶的照片，放上水果和他们生前爱吃的点心。我们一家人站在照片前，安安静静地站一会儿。
 
 爸爸说，爷爷最喜欢听他唱歌。所以每年清明，他都轻轻地唱一首爷爷教他的歌。我听不懂歌里所有的话，可是我听得懂爸爸的想念。`,
-      xp: 2,
       questions: [
         question(
           ["我们为什么不能每年清明都回中国？", "Why can the family not go to China every Qingming?"],
@@ -786,7 +769,6 @@ const bridgeTwoFestivals = unitAfter(
 桌上的菜一个比一个香：红烧肉、白切鸡、一条大鱼，还有奶奶包的包子。奶奶说：“鱼不要吃完，要留一点儿，这叫‘年年有余’。”
 
 吃完饭，大人们一边看电视一边聊天，孩子们到院子里放烟花。十二点的时候，外面响起了鞭炮声，新的一年来了。`,
-      xp: 2,
       questions: [
         question(
           ["今年有多少人来吃年夜饭？", "How many people come to the reunion dinner this year?"],

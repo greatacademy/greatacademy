@@ -1,4 +1,4 @@
-/** PRICES are the standard XP of the topics their authors do not price, written by `pnpm nx run audit:prices`. */
+/** PRICES are the standard XP of the topics and passages, written by `pnpm nx run audit:prices`. */
 export const PRICES: Readonly<Record<string, number>> = {
   "place-value-with-numbers-up-to-four-digits": 11,
   "place-value-with-numbers-up-to-seven-digits": 11,

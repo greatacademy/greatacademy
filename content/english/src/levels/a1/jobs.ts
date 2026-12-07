@@ -684,7 +684,6 @@ const writingAboutAPerson: TopicDef = {
     { topic: "a1-words-describing-people", weight: 0.2 },
     { topic: "writing-a-short-note", weight: 0.2 },
   ],
-  xp: 25,
   strand: "writing",
   criteria: personCriteria.map(criterion),
   knowledgePoints: [

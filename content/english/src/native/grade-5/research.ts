@@ -176,7 +176,6 @@ export const researchTopics5: readonly TopicDef[] = [
       "a-short-research-project-grade-4",
     ),
     encompasses: [],
-    xp: 60,
     strand: "writing",
     essay: true,
     criteria: CRITERIA.map(criterion),

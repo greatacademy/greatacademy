@@ -378,7 +378,6 @@ function writingExam(spec: HskSpec): readonly TopicDef[] {
       ),
       prerequisites: [levelWritingId(last.level, last.n)],
       encompasses: [],
-      xp: 18,
       strand: "writing",
       practiceOnly: true,
       criteria: [...new Set(kinds.flatMap((k) => k.w.criteria))].map(criterion),

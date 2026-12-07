@@ -83,7 +83,6 @@ function paperTopic(spec: {
     intro: spec.intro,
     prerequisites: [spec.after],
     encompasses: [],
-    xp: 12,
     strand: "writing",
     practiceOnly: true,
     criteria: spec.criteria.map(criterion),

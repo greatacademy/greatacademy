@@ -444,7 +444,6 @@ export const writingJudgedTopics8a: readonly TopicDef[] = [
     ),
     prerequisites: after("quoting-a-primary-source", "acknowledging-conflicting-viewpoints"),
     encompasses: [{ topic: "quoting-a-primary-source", weight: 0.2 }],
-    xp: 24,
     strand: "writing",
     criteria: ["g8-history-claim", "g8-history-sources", "g8-history-other-view"].map(criterion),
     knowledgePoints: [
@@ -505,7 +504,6 @@ export const writingJudgedTopics8a: readonly TopicDef[] = [
     ),
     prerequisites: after("using-statistics-in-a-sentence", "tracking-a-central-idea"),
     encompasses: [{ topic: "using-statistics-in-a-sentence", weight: 0.2 }],
-    xp: 24,
     strand: "writing",
     criteria: ["g8-sources-both", "g8-sources-credits", "g8-sources-objective"].map(criterion),
     knowledgePoints: [
@@ -566,7 +564,6 @@ export const writingJudgedTopics8a: readonly TopicDef[] = [
     ),
     prerequisites: after("qualifying-a-claim"),
     encompasses: [{ topic: "qualifying-a-claim", weight: 0.2 }],
-    xp: 24,
     strand: "writing",
     criteria: ["g8-science-claim", "g8-science-reasoning", "g8-science-qualified"].map(criterion),
     knowledgePoints: [
@@ -627,7 +624,6 @@ export const writingJudgedTopics8a: readonly TopicDef[] = [
     ),
     prerequisites: after("creating-atmosphere-with-sensory-details"),
     encompasses: [{ topic: "creating-atmosphere-with-sensory-details", weight: 0.2 }],
-    xp: 24,
     strand: "writing",
     criteria: ["g8-gothic-atmosphere", "g8-gothic-elements", "g7-suspense-ending"].map(criterion),
     knowledgePoints: [

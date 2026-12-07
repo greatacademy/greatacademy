@@ -231,7 +231,6 @@ export const judgedTopics12b: readonly TopicDef[] = [
     ),
     prerequisites: after("comparing-translations", "writing-a-comparison-of-two-texts"),
     encompasses: covers(0.2, "comparing-translations"),
-    xp: 24,
     strand: "writing",
     criteria: ["g12-translation-claim", "g12-translation-evidence", "g12-translation-judgment"].map(criterion),
     knowledgePoints: [
@@ -292,7 +291,6 @@ export const judgedTopics12b: readonly TopicDef[] = [
     ),
     prerequisites: after("explaining-a-risk-clearly", "writing-an-editorial"),
     encompasses: covers(0.2, "explaining-a-risk-clearly"),
-    xp: 24,
     strand: "writing",
     criteria: ["g12-proposal-risk", "g12-proposal-plan", "g12-proposal-objection"].map(criterion),
     knowledgePoints: [

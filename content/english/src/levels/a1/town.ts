@@ -936,7 +936,6 @@ const writingDirectionsToYourHome: TopicDef = {
     { topic: "prepositions-of-place", weight: 0.2 },
     { topic: "writing-a-short-note", weight: 0.2 },
   ],
-  xp: 25,
   strand: "writing",
   criteria: directionsCriteria.map(criterion),
   knowledgePoints: [

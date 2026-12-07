@@ -26,7 +26,6 @@ const gradeTenIdeas = unit(
 
 对今天的学生来说，这个道理同样适用。学习科学，不应只是背下公式和结论，也要常常问一问“如果……会怎样”。在课堂上保护好这份好奇和想象，再用事实和推理去检验它，也许就是走向科学最好的起点。`,
       names: ["爱因斯坦"],
-      xp: 7,
       questions: [
         question(
           ["下列对文章中心论点的概括，最准确的一项是", "Which best states the thesis of the passage?"],
@@ -109,7 +108,6 @@ const gradeTenIdeas = unit(
 但是，一条河之所以是这条河，而不是别的河，是因为它有自己的河道。创新如果离开了传统的根本，只取一个名字、一点花样，就像水漫出河岸，四处流散，最后什么也留不下。一首流行歌加上几声古筝，一件衣服绣上几朵牡丹，未必就是传统的新生。要让传统真正向前流，先要弄懂它为什么是这个样子，它好在哪里。一种戏曲的唱腔和身段里，藏着几百年来观众的趣味和艺人的心血，只有先学懂了这些，改动才有方向。
 
 因此，对待传统，既要有守的耐心，也要有变的勇气。守，是认清河道，不让它断流；变，是让河水流向新的土地。我们每个人都站在这条河中，既是从上游接过水的人，也是把水送向下游的人。`,
-      xp: 7,
       questions: [
         question(
           ["文章把传统比作“河”，主要想说明什么？", "In likening tradition to a river, what does the writer mainly mean?"],
@@ -185,7 +183,6 @@ const gradeTenIdeas = unit(
 当然，这并不是说快速阅读毫无用处。查找资料、了解新闻，快速浏览正合适；面对大量信息，先快读一遍，判断哪些值得细读，也是一种本领。问题不在于“快”，而在于只会“快”。如果一个人的阅读全是碎片，习惯了每几秒钟就换一个话题，那么他慢慢会发现，自己很难再静下心来读完一篇长文章，更难跟着一个复杂的道理想到底。
 
 因此，我们需要的是两种阅读的平衡：用快读来拓宽眼界，用慢读来加深思考。不妨每天留出一段不被打扰的时间，放下手机，拿起一本值得反复读的书。慢下来，不是落在了时代后面，而是为了走得更稳、更远。`,
-      xp: 7,
       questions: [
         question(
           ["下列对作者观点的概括，最准确的一项是", "Which best sums up the writer's view?"],
@@ -281,7 +278,6 @@ const gradeTenKnowledge = unit(
 今天，斗拱已经很少用在新建的房屋上了，可它的样子仍然出现在许多现代建筑的设计中。人们看重的，不仅是它的美，更是它所代表的那种智慧：用一块块小木头，经过巧妙的组合，承担起巨大的重量。`,
       names: ["山西", "应县", "辽代", "明清"],
       glossed: ["斗拱", "榫卯", "榫", "卯"],
-      xp: 7,
       questions: [
         question(
           ["下列对斗拱的理解，不正确的一项是", "Which statement about the dougong is NOT correct?"],
@@ -365,7 +361,6 @@ const gradeTenKnowledge = unit(
 正因为看不到，到月球背面去也格外困难。月球挡在中间，背面的探测器无法直接和地球通信。2019年，中国的嫦娥四号探测器在月球背面成功着陆，这是人类的探测器第一次在那里实现软着陆。为了让它和地球保持联系，科学家事先在月球背后的太空中放置了一颗中继卫星“鹊桥”，由它把信号转送回地球。`,
       names: ["嫦娥四号", "鹊桥", "2019"],
       glossed: ["潮汐锁定", "中继卫星", "软着陆", "椭圆"],
-      xp: 7,
       questions: [
         question(
           [
@@ -445,7 +440,6 @@ const gradeTenKnowledge = unit(
 
 当然，这种方法也有局限。在一些常年温暖湿润的热带地区，树木全年都在生长，往往形成不了清楚的年轮。可是在许多地方，一棵棵沉默的树，就像一本本写满了数字的日记，静静地记着大地的过去。`,
       glossed: ["年轮", "序列"],
-      xp: 7,
       questions: [
         question(
           ["下列对年轮颜色深浅的解释，符合原文的一项是", "Which explanation of the light and dark bands agrees with the text?"],
@@ -544,7 +538,6 @@ const gradeTenLives = unit(
 
 那是关于第一节课上笑出声的那几个人——里面有我。`,
       names: ["许正平", "许老师"],
-      xp: 7,
       questions: [
         question(
           [
@@ -629,7 +622,6 @@ const gradeTenLives = unit(
 隔壁屋里，祖母咳嗽了两声，问：“下雨了？”我说：“下了，是秋雨。”她应了一声，再没说话。雨声里，我听见她翻了个身，又听见她轻轻地叹了口气。
 
 雨年年都是一样的雨，听雨的人却在一年年地变。小时候，我在雨声里听见的是故事；如今，我听见的是祖母越来越轻的呼吸，是自己再也回不去的那些夜晚。而那块石板上的小坑，是雨一滴一滴写给时间的信。`,
-      xp: 7,
       questions: [
         question(
           [
@@ -730,7 +722,6 @@ const gradeTenLives = unit(
 
 “就让它们在一起吧。”她说。`,
       names: ["阿宁", "沈文远", "沈伯伯", "沈家"],
-      xp: 7,
       questions: [
         question(
           [
@@ -828,7 +819,6 @@ const gradeElevenDebates = unit(
 
 技术越是聪明，人越需要清醒。让算法替我们找东西并不可怕，可怕的是我们渐渐忘了，自己本来还可以去找别的东西。`,
       glossed: ["算法", "个性化"],
-      xp: 8,
       questions: [
         question(
           ["下列对作者观点的概括，最准确的一项是", "Which best sums up the writer's position?"],
@@ -917,7 +907,6 @@ const gradeElevenDebates = unit(
 
 记住，是为了不重复错误；遗忘，是为了让人能够继续向前。在数字时代，我们要学的，也许不是二者选其一，而是在二者之间保持平衡。`,
       glossed: ["知情权", "失职"],
-      xp: 8,
       questions: [
         question(
           ["下列对作者观点的概括，最准确的一项是", "Which best sums up the writer's position?"],
@@ -1001,7 +990,6 @@ const gradeElevenDebates = unit(
 所以，不必害怕模仿，也不必迷信“凭空”。先老老实实地学，再认认真真地问，最后勇敢地走出一步，这或许才是创造真实的样子。`,
       names: ["齐白石"],
       glossed: ["临帖"],
-      xp: 8,
       questions: [
         question(
           ["第一段写关于创造的“浪漫的想象”，在文中起什么作用？", "What does the “romantic picture” of creation in paragraph one do?"],
@@ -1092,7 +1080,6 @@ const gradeElevenDisciplines = unit(
 
 正因为如此，历史结论总是可以随着新史料的发现和新方法的出现而修正。这不是历史学的弱点，恰恰是它求真的方式。`,
       glossed: ["史料", "孤证不立", "碑刻"],
-      xp: 8,
       questions: [
         question(
           ["下列对一手史料的理解，符合原文的一项是", "Which understanding of primary sources agrees with the text?"],
@@ -1179,7 +1166,6 @@ const gradeElevenDisciplines = unit(
 懂得对照实验的道理，对普通人也有用处。下一次再看到“某某产品效果明显”的说法，不妨问一问：和谁比？怎么比的？`,
       names: ["林德", "英国", "1747", "C"],
       glossed: ["坏血病", "维生素", "柠檬", "安慰剂", "双盲", "随机"],
-      xp: 8,
       questions: [
         question(
           ["第一段在文中起什么作用？", "What does the first paragraph do?"],
@@ -1267,7 +1253,6 @@ const gradeElevenDisciplines = unit(
 
 人们常用“修旧如旧”来概括这门手艺的追求。它的意思不是把古画修得像新的一样，而是让它保持原有的样子，带着岁月的痕迹，继续活下去。修复师的名字很少出现在画上，可正是他们一双双耐心的手，让我们今天还能站在一幅古画前，看见几百年前的笔墨。`,
       glossed: ["装裱", "裱", "命纸", "全色", "淀粉", "浆糊", "修旧如旧", "绢"],
-      xp: 8,
       questions: [
         question(
           ["下列对“命纸”的理解，符合原文的一项是", "Which understanding of the “life paper” agrees with the text?"],
@@ -1368,7 +1353,6 @@ const gradeElevenFiction = unit(
 
 第二天一早，山路上的人远远看见，小站的站台，已经扫得干干净净。`,
       names: ["老韩", "韩站长", "王婶"],
-      xp: 8,
       questions: [
         question(
           ["下列对老韩形象的分析，最恰当的一项是", "Which is the best analysis of Old Han?"],
@@ -1471,7 +1455,6 @@ const gradeElevenFiction = unit(
 
 窗外的天快黑了，护士进来开了灯，屋里一下子亮了。棋盘上，红的黑的，都回到了开始的位置。`,
       glossed: ["象棋", "将死"],
-      xp: 8,
       questions: [
         question(
           ["下列对父亲形象的分析，最恰当的一项是", "Which is the best analysis of the father?"],
@@ -1576,7 +1559,6 @@ const gradeElevenFiction = unit(
 小舟想了想，说：“你自己听。”`,
       names: ["小舟", "鲁师傅"],
       glossed: ["拉坯", "泥坯", "青瓷", "学徒"],
-      xp: 8,
       questions: [
         question(
           ["下列对鲁师傅形象的分析，最恰当的一项是", "Which is the best analysis of Master Lu?"],

@@ -441,7 +441,6 @@ export const writingJudgedTopics6a: readonly TopicDef[] = [
     ),
     prerequisites: after("writing-a-three-paragraph-report", "paraphrasing-a-source"),
     encompasses: [{ topic: "writing-a-three-paragraph-report", weight: 0.2 }],
-    xp: 22,
     strand: "writing",
     criteria: ["w4-topic-sentence", "g6-explains-how", "g6-facts-from-notes", "w4-concludes"].map(criterion),
     knowledgePoints: [
@@ -502,7 +501,6 @@ export const writingJudgedTopics6a: readonly TopicDef[] = [
     ),
     prerequisites: after("defining-a-term-in-a-sentence", "writing-an-informative-paragraph"),
     encompasses: [{ topic: "defining-a-term-in-a-sentence", weight: 0.2 }],
-    xp: 22,
     strand: "writing",
     criteria: ["g6-process-in-order", "g6-defines-terms", "w4-gives-detail", "w4-concludes"].map(criterion),
     knowledgePoints: [
@@ -563,7 +561,6 @@ export const writingJudgedTopics6a: readonly TopicDef[] = [
     ),
     prerequisites: after("writing-a-compare-and-contrast-paragraph", "transitions-between-ideas"),
     encompasses: [{ topic: "writing-a-compare-and-contrast-paragraph", weight: 0.2 }],
-    xp: 22,
     strand: "writing",
     criteria: ["g6-compare-basis", "g6-likeness-and-difference", "g6-uses-transitions", "w4-concludes"].map(criterion),
     knowledgePoints: [
@@ -624,7 +621,6 @@ export const writingJudgedTopics6a: readonly TopicDef[] = [
     ),
     prerequisites: after("writing-a-personal-narrative", "showing-character-through-action"),
     encompasses: [{ topic: "writing-a-personal-narrative", weight: 0.2 }],
-    xp: 22,
     strand: "writing",
     criteria: ["g6-scene-in-a-moment", "g35-narrative-shows", "g6-reflects-on-meaning"].map(criterion),
     knowledgePoints: [

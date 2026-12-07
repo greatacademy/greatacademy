@@ -719,7 +719,6 @@ export const writingTopics68: readonly TopicDef[] = [
       { topic: "writing-a-narrative-paragraph", weight: 0.4 },
       { topic: "plot-and-conflict", weight: 0.2 },
     ],
-    xp: 25,
     strand: "writing",
     criteria: ["g68-myth-conflict", "g68-myth-sequence", "g68-myth-telling", "g68-myth-lesson"].map(criterion),
     knowledgePoints: [
@@ -759,7 +758,6 @@ export const writingTopics68: readonly TopicDef[] = [
       { topic: "tone-and-mood", weight: 0.3 },
       { topic: "writing-a-paragraph", weight: 0.3 },
     ],
-    xp: 20,
     strand: "writing",
     criteria: ["g68-poem-feeling", "g68-poem-quotes", "g68-poem-how", "g68-poem-focus"].map(criterion),
     knowledgePoints: [
@@ -799,7 +797,6 @@ export const writingTopics68: readonly TopicDef[] = [
       { topic: "writing-a-paragraph", weight: 0.3 },
       { topic: "text-structures", weight: 0.2 },
     ],
-    xp: 20,
     strand: "writing",
     criteria: ["g68-inform-topic", "g68-inform-facts", "g68-inform-order", "g68-inform-close"].map(criterion),
     knowledgePoints: [
@@ -839,7 +836,6 @@ export const writingTopics68: readonly TopicDef[] = [
       { topic: "writing-a-summary", weight: 0.4 },
       { topic: "citing-textual-evidence", weight: 0.2 },
     ],
-    xp: 20,
     strand: "writing",
     criteria: ["g68-summary-central", "g68-summary-development", "g68-summary-objective", "g68-summary-concise"].map(criterion),
     knowledgePoints: [
@@ -882,7 +878,6 @@ export const writingTopics68: readonly TopicDef[] = [
       { topic: "writing-a-narrative-paragraph", weight: 0.4 },
       { topic: "narrative-point-of-view", weight: 0.3 },
     ],
-    xp: 20,
     strand: "writing",
     criteria: ["g68-pov-consistent", "g68-pov-limits", "g68-pov-inner", "g68-pov-event"].map(criterion),
     knowledgePoints: [
