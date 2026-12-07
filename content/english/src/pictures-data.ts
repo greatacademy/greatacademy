@@ -1424,6 +1424,14 @@ export const notDrawn: readonly string[] = [
   "reproduce",
   "gravity",
   "rotate",
+  "lunar",
+  "phase",
+  "horizon",
+  "twilight",
+  "mission",
+  "module",
+  "weightless",
+  "probe",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
