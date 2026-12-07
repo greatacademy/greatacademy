@@ -1728,6 +1728,20 @@ export const notDrawn: readonly string[] = [
   "extent",
   "ought",
   "specific",
+  "infection",
+  "allergy",
+  "symptom",
+  "treatment",
+  "cure",
+  "operation",
+  "surgery",
+  "clinic",
+  "prescription",
+  "insurance",
+  "therapy",
+  "specialist",
+  "diagnose",
+  "workout",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
