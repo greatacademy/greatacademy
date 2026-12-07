@@ -1426,6 +1426,19 @@ export const illustrations: readonly string[] = [
   "word-attention",
   "word-focus",
   "word-progress",
+  "word-copy",
+  "word-correct",
+  "word-repeat",
+  "word-calendar",
+  "word-form",
+  "word-sign",
+  "word-absent",
+  "word-chalk",
+  "word-notebook",
+  "word-diary",
+  "word-passage",
+  "word-dialogue",
+  "word-lab",
 ];
 
 const known = new Set(illustrations);
