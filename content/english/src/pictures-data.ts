@@ -2297,6 +2297,21 @@ export const notDrawn: readonly string[] = [
   "gallant",
   "renown",
   "adversary",
+  "inevitable",
+  "fate",
+  "omen",
+  "destiny",
+  "prophecy",
+  "doom",
+  "foretell",
+  "vengeance",
+  "seer",
+  "wrath",
+  "decree",
+  "realm",
+  "heir",
+  "tribute",
+  "sovereign",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
