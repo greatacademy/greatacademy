@@ -19,6 +19,8 @@ const config: Config = {
   forms: undefined,
   stripe: undefined,
   apple: undefined,
+  google: undefined,
+  appleSignIn: undefined,
   voice: undefined,
   version: "abc123",
 };

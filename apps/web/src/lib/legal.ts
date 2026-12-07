@@ -210,6 +210,7 @@ const en: Record<LegalPageName, LegalPage> = {
         items: [
           "Our hosting providers, Cloudflare (serving pages and security, including the check that you are a person when you sign in, sign up or reset a password) and Hetzner (database and services in Oregon, United States), and our email providers, Cloudflare Email Service and Resend. They process it only on our instructions.",
           "Stripe, for adults' payments on the web and a guardian's card check; we never keep card numbers. Apple, for subscriptions bought in the iPhone app.",
+          "Google, and Apple once it is offered, only if you choose to sign in with them: they tell us your account's identifier, name and email address, and we send them nothing about you.",
           "AI companies only if an AI feature is on, only for that feature, and only companies named in the notice you agreed to. They may not train on it, and keep nothing, or only for a short agreed time.",
           "For speaking, Microsoft (Azure AI Speech), only if speaking is on, to turn your recordings into words and score how clearly they were said. The recordings are not kept and may not be used for training.",
           "Your guardian, if you have one, can see your progress, your activity and what you agreed to. They don't see the text of your answers in the app, though a child's guardian may download the child's data.",
@@ -548,6 +549,7 @@ const zh: Record<LegalPageName, LegalPage> = {
         items: [
           "我们的托管服务商 Cloudflare（页面分发与安全，包括登录、注册或重置密码时确认你是真人的验证）和 Hetzner（位于美国俄勒冈州的数据库与服务），以及邮件服务商 Cloudflare Email Service 和 Resend。它们只按我们的指示处理。",
           "Stripe，处理成年人在网页上的付款和监护人的银行卡验证；我们从不保存银行卡号。Apple，处理在 iPhone 应用中购买的订阅。",
+          "Google，以及开放后的 Apple，仅在你选择用它们登录时：它们告诉我们你的账号标识、名字和邮箱，我们不向它们发送任何关于你的信息。",
           "只有开启 AI 功能时才会发送给 AI 公司，仅用于该功能，且仅限你同意的通知中写明的公司。它们不得用这些数据训练模型，不保存或只在约定的短时间内保存。",
           "口语：仅在开启口语时发送给 Microsoft（Azure AI Speech），用于把你的录音转成文字并评估是否说清楚。录音不被保存，也不得用于训练。",
           "你的监护人（如果有）可以看到你的进度、活动和你同意了什么。他们在应用中看不到你答案的文本，但儿童的监护人可以下载孩子的数据。",

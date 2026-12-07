@@ -6,6 +6,7 @@ import type { VoiceConfig } from "@ga/api";
 import type { AppleKeys } from "./apple.ts";
 import type { EmailSettings } from "./email.ts";
 import type { R2Bucket } from "./forms.ts";
+import type { AppleSignInKeys, GoogleSignIn } from "./sign-in.ts";
 import type { StripeKeys } from "./stripe.ts";
 
 /** Config is everything the server reads from its environment. */
@@ -41,6 +42,10 @@ export interface Config {
   readonly stripe: StripeKeys | undefined;
   /** apple is the App Store Server API's in-app purchase key; without it the iOS app sells nothing (docs/billing.md §8). */
   readonly apple: AppleKeys | undefined;
+  /** google is the OAuth client of Sign in with Google; without it the button is not shown. */
+  readonly google: GoogleSignIn | undefined;
+  /** appleSignIn is the Services ID and key of Sign in with Apple; without them the button is not shown. */
+  readonly appleSignIn: AppleSignInKeys | undefined;
   /** voice is the voice service of English; without it no conversation is offered. */
   readonly voice: VoiceConfig | undefined;
   /** version is the commit the server's image was built from, GA_VERSION, recorded with learners' reports. */
@@ -82,6 +87,12 @@ export function readConfig(env: Env): Config {
   const appleKeyId = value("APPLE_IAP_KEY_ID");
   const appleIssuer = value("APPLE_IAP_ISSUER_ID");
   const appleKey = value("APPLE_IAP_KEY");
+  const googleId = value("GOOGLE_CLIENT_ID");
+  const googleSecret = value("GOOGLE_CLIENT_SECRET");
+  const appleServiceId = value("APPLE_SIGN_IN_SERVICE_ID");
+  const appleTeam = value("APPLE_SIGN_IN_TEAM_ID");
+  const appleSignInKeyId = value("APPLE_SIGN_IN_KEY_ID");
+  const appleSignInKey = value("APPLE_SIGN_IN_KEY");
   const voiceUrl = value("VOICE_URL");
   const voiceKey = value("VOICE_TICKET_PRIVATE_KEY");
   const voiceCredential = value("VOICE_SERVICE_CREDENTIAL");
@@ -121,6 +132,11 @@ export function readConfig(env: Env): Config {
           }
         : undefined,
     apple: appleKeyId && appleIssuer && appleKey ? { keyId: appleKeyId, issuerId: appleIssuer, privateKey: appleKey } : undefined,
+    google: googleId && googleSecret ? { clientId: googleId, clientSecret: googleSecret } : undefined,
+    appleSignIn:
+      appleServiceId && appleTeam && appleSignInKeyId && appleSignInKey
+        ? { serviceId: appleServiceId, teamId: appleTeam, keyId: appleSignInKeyId, privateKey: appleSignInKey }
+        : undefined,
     voice: voiceUrl && voiceKey && voiceCredential ? { url: voiceUrl, privateKey: voiceKey, credential: voiceCredential } : undefined,
     version: value("GA_VERSION"),
   };

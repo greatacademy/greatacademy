@@ -4,16 +4,17 @@ import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { createFileRoute, useLocation, useNavigate } from "@tanstack/react-router";
 import { type FormEvent, type ReactNode, useEffect, useState } from "react";
 
-import { ChangePasswordDialog, DeleteAccountDialog } from "../../components/AccountSecurity.tsx";
+import { ChangePasswordDialog, DeleteAccountDialog, SetPasswordDialog } from "../../components/AccountSecurity.tsx";
 import { field } from "../../components/AuthForm.tsx";
 import { ConfirmDialog } from "../../components/Dialog.tsx";
 import { LoadError } from "../../components/LoadError.tsx";
 import { PrivacySettings } from "../../components/PrivacySettings.tsx";
+import { SignInWays } from "../../components/SignInWays.tsx";
 import { SpeakingSetting } from "../../components/SpeakingSetting.tsx";
 import { Subscriptions } from "../../components/Subscriptions.tsx";
 import { Button, Card, ErrorNote, Spinner } from "../../components/ui.tsx";
 import { hasInbox, useAccess } from "../../lib/access.ts";
-import { authClient } from "../../lib/auth.ts";
+import { authClient, useAuthAccounts } from "../../lib/auth.ts";
 import { useRequireSession } from "../../lib/hooks.ts";
 import { useI18n } from "../../lib/i18n.tsx";
 import { usePrivacyText } from "../../lib/privacy-text.ts";
@@ -22,7 +23,7 @@ import { account, failureCode } from "../../lib/rpc.ts";
 export const Route = createFileRoute("/settings/")({ component: Settings });
 
 /** SettingsSection names the sections this page draws itself; each is reachable by its anchor, as `/settings#league`. */
-export type SettingsSection = "profile" | "league" | "guardian" | "security";
+export type SettingsSection = "profile" | "league" | "guardian" | "sign-in" | "security";
 
 function Section({ id, title, children }: { id: SettingsSection; title: string; children: ReactNode }) {
   return (
@@ -82,7 +83,10 @@ function Settings() {
   const [profileError, setProfileError] = useState<string>();
   const [profileSaved, setProfileSaved] = useState(false);
   const [verification, setVerification] = useState(false);
-  const [security, setSecurity] = useState<"password" | "delete">();
+  const [security, setSecurity] = useState<"password" | "set-password" | "delete">();
+  const accounts = useAuthAccounts(!!session);
+  // An account made with Google or Apple has no password until it sets one; while unknown, it is taken to have one.
+  const hasPassword = accounts.data?.some((a) => a.provider === "credential") ?? true;
   const [passwordChanged, setPasswordChanged] = useState(false);
 
   const leagues = useMutation({ mutationFn: (enabled: boolean) => account.setLeagues({ enabled }), onSuccess: refresh });
@@ -253,17 +257,25 @@ function Settings() {
         />
       </Section>
 
+      <Section id="sign-in" title={m.signInWays}>
+        <SignInWays managed={!!access?.managed} />
+      </Section>
+
       <Section id="security" title={m.security}>
         <div className="divide-y divide-line">
-          <SecurityRow
-            title={m.changePassword}
-            detail={m.changePasswordDetail}
-            dialog
-            onPress={() => {
-              setPasswordChanged(false);
-              setSecurity("password");
-            }}
-          />
+          {hasPassword ? (
+            <SecurityRow
+              title={m.changePassword}
+              detail={m.changePasswordDetail}
+              dialog
+              onPress={() => {
+                setPasswordChanged(false);
+                setSecurity("password");
+              }}
+            />
+          ) : (
+            <SecurityRow title={m.setPassword} detail={m.setPasswordDetail} dialog onPress={() => setSecurity("set-password")} />
+          )}
           <SecurityRow title={m.signOut} onPress={() => void signOut()} />
           {access?.managed ? (
             <p className="py-3 text-sm text-muted">{t.childDelete}</p>
@@ -281,8 +293,17 @@ function Settings() {
           onOpenChange={(open) => setSecurity(open ? "password" : undefined)}
           onChanged={() => setPasswordChanged(true)}
         />
+        <SetPasswordDialog
+          open={security === "set-password"}
+          email={session.user.email}
+          onOpenChange={(open) => setSecurity(open ? "set-password" : undefined)}
+        />
         {!access?.managed && (
-          <DeleteAccountDialog open={security === "delete"} onOpenChange={(open) => setSecurity(open ? "delete" : undefined)} />
+          <DeleteAccountDialog
+            open={security === "delete"}
+            hasPassword={hasPassword}
+            onOpenChange={(open) => setSecurity(open ? "delete" : undefined)}
+          />
         )}
       </Section>
     </div>

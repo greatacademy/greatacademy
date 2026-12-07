@@ -168,6 +168,29 @@ export function verifyEmail(to: string, url: string, locale: Locale): Email {
   );
 }
 
+/** signInCodeEmail carries the code that signs in without a password, which lasts ten minutes. */
+export function signInCodeEmail(to: string, code: string, locale: Locale): Email {
+  return compose(
+    to,
+    locale,
+    locale === "zh-CN"
+      ? {
+          subject: `你的登录验证码：${code}`,
+          preheader: "验证码十分钟内有效。",
+          heading: "登录验证码",
+          paragraphs: ["在登录页输入下面的验证码，就能登录你的 Great Academy 账号。", code],
+          note: "验证码十分钟内有效，只能使用一次。如果不是你本人操作，请忽略这封邮件，没有人能进入你的账号。",
+        }
+      : {
+          subject: `Your sign-in code: ${code}`,
+          preheader: "The code lasts ten minutes.",
+          heading: "Your sign-in code",
+          paragraphs: ["Enter this code on the sign-in page to sign in to your Great Academy account.", code],
+          note: "The code lasts ten minutes and works once. If you didn't ask for it, ignore this email: no one can get into your account with it.",
+        },
+  );
+}
+
 /** resetPasswordEmail carries the link to choose a new password, which lasts an hour. */
 export function resetPasswordEmail(to: string, url: string, locale: Locale): Email {
   return compose(

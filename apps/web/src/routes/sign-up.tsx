@@ -5,6 +5,7 @@ import { useEffect, useState } from "react";
 
 import { type AgeAnswer, AgeQuestion } from "../components/AgeQuestion.tsx";
 import { AuthForm } from "../components/AuthForm.tsx";
+import { PENDING_AGE, socialError } from "../components/SignInOptions.tsx";
 import { Button, Card } from "../components/ui.tsx";
 import { useSignedOutOnly } from "../lib/hooks.ts";
 import { useI18n } from "../lib/i18n.tsx";
@@ -14,7 +15,11 @@ import { sessionHint } from "../lib/session-cookie.ts";
 import { rememberStop, stoppedBefore } from "../lib/sign-up-stop.ts";
 
 export const Route = createFileRoute("/sign-up")({
-  validateSearch: (s: Record<string, unknown>): { next?: string } => (typeof s.next === "string" ? { next: s.next } : {}),
+  validateSearch: (s: Record<string, unknown>): { next?: string; error?: string; provider?: string } => {
+    const text = (v: unknown) => (typeof v === "string" ? v : undefined);
+    const [next, error, provider] = [text(s.next), text(s.error), text(s.provider)];
+    return { ...(next && { next }), ...(error && { error }), ...(provider && { provider }) };
+  },
   loader: sessionHint,
   staleTime: Number.POSITIVE_INFINITY,
   component: SignUp,
@@ -94,7 +99,7 @@ function Stop({ onParent }: { onParent: () => void }) {
 function SignUp() {
   const { m, locale } = useI18n();
   const t = usePrivacyText();
-  const { next } = Route.useSearch();
+  const { next, error: cameBack, provider } = Route.useSearch();
   const [who, setWho] = useState<Who>();
   const [stopped, setStopped] = useState(false);
   const [answer, setAnswer] = useState<{ age: AgeAnswer; teen: boolean }>();
@@ -114,13 +119,23 @@ function SignUp() {
   };
 
   if (!show) return null;
+  // Google or Apple came back without signing up: the age answer went with the page, so sign-in explains.
+  if (cameBack && !who) {
+    const notice = socialError(m, cameBack, provider);
+    return <AuthForm mode="sign-in" next={next} {...(notice && { notice })} />;
+  }
   if (!who) return <WhoQuestion onChoose={choose} />;
   if (stopped) return <Stop onParent={() => choose("children")} />;
   if (answer)
     return (
       <div className="mx-auto mt-6 max-w-sm">
         <BackButton onPress={() => setAnswer(undefined)} />
-        <AuthForm mode="sign-up" next={parent ? "/guardian" : next} afterSignUp={() => privacy.setAge(answer.age).then(() => undefined)} />
+        <AuthForm
+          mode="sign-up"
+          next={parent ? "/guardian" : next}
+          afterSignUp={() => privacy.setAge(answer.age).then(() => undefined)}
+          beforeSocialSignUp={() => sessionStorage.setItem(PENDING_AGE, JSON.stringify(answer.age))}
+        />
         <p className="mx-auto mt-4 max-w-sm text-center text-xs text-muted">
           {t.signUpNotice}{" "}
           <Link to="/legal/$page" params={{ page: "privacy" }} className="text-accent">

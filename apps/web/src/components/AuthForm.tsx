@@ -1,13 +1,12 @@
 import { Eye, EyeSlash } from "@phosphor-icons/react";
 import { useQueryClient } from "@tanstack/react-query";
-import { Link, useNavigate } from "@tanstack/react-router";
+import { Link } from "@tanstack/react-router";
 import { type ComponentProps, type FormEvent, type ReactNode, useEffect, useId, useRef, useState } from "react";
 
-import { authClient, useSession } from "../lib/auth.ts";
-import { nextPath } from "../lib/hooks.ts";
+import { authClient } from "../lib/auth.ts";
 import { useI18n } from "../lib/i18n.tsx";
 import { usePrivacyText } from "../lib/privacy-text.ts";
-import { forgetShownSubject } from "../lib/subject.tsx";
+import { CodeSignIn, Or, PasskeyButton, SocialButtons, useFinishSignIn } from "./SignInOptions.tsx";
 import { useTurnstile } from "./Turnstile.tsx";
 import { Button, Card, ErrorNote } from "./ui.tsx";
 
@@ -116,26 +115,34 @@ const signUpErrors: Record<string, "usernameTaken" | "usernameInvalid" | "emailT
 };
 
 /**
- * AuthForm signs in, with an email address or a username, or signs up with a name, a username, an email address and a
- * password, then goes to next.
+ * AuthForm signs in, with an email address or a username and the password, a passkey, a code emailed to the address,
+ * or Google or Apple where the server has them; or signs up with a name, a username, an email address and a password,
+ * or with Google or Apple. Then it goes to next.
  */
 export function AuthForm({
   mode,
   next,
   afterSignUp,
+  beforeSocialSignUp,
+  notice,
 }: {
   mode: "sign-in" | "sign-up";
   next?: string;
   /** afterSignUp stores the age answer; if it fails, the account answers again at /age. */
   afterSignUp?: () => Promise<void>;
+  /** beforeSocialSignUp keeps the age answer while Google or Apple signs up, which /signed-in stores. */
+  beforeSocialSignUp?: () => void;
+  /** notice is a message the page came back with, as from Google or Apple. */
+  notice?: string;
 }) {
   const { m } = useI18n();
   const t = usePrivacyText();
-  const navigate = useNavigate();
   const qc = useQueryClient();
-  const { refetch: refetchSession } = useSession();
+  const finish = useFinishSignIn(next);
   const [error, setError] = useState<string>();
   const [busy, setBusy] = useState(false);
+  const [method, setMethod] = useState<"password" | "code">("password");
+  const [login, setLogin] = useState("");
   const check = useTurnstile();
 
   async function submit(e: FormEvent<HTMLFormElement>) {
@@ -174,59 +181,85 @@ export function AuthForm({
       // would read that and send the account to /age.
       await qc.invalidateQueries({ queryKey: ["access"] });
     }
-    // The page after this one knows the account only from the session: arriving before it is fetched would show the
-    // landing page for a moment.
-    await refetchSession();
-    forgetShownSubject();
+    await finish();
     setBusy(false);
-    await navigate({ to: nextPath(next) });
   }
 
   const title = mode === "sign-up" ? m.signUp : m.signIn;
+  const signIn = mode === "sign-in";
   return (
     <Card className="mx-auto mt-6 max-w-sm">
       <h1 className="mb-6 text-2xl font-semibold">{title}</h1>
-      <form onSubmit={submit} className="space-y-4">
-        {mode === "sign-up" && (
-          <>
-            <label className="block space-y-1.5 text-sm font-medium">
-              <span>{m.name}</span>
-              <input name="name" required maxLength={100} autoComplete="name" className={field} />
-              <span className="block text-xs font-normal text-muted">{m.nameHint}</span>
-            </label>
-            <label className="block space-y-1.5 text-sm font-medium">
-              <span>{m.username}</span>
-              <input name="username" required minLength={3} maxLength={20} autoComplete="username" className={field} />
-              <span className="block text-xs font-normal text-muted">{m.usernameHint}</span>
-            </label>
-          </>
-        )}
-        <label className="block space-y-1.5 text-sm font-medium">
-          <span>{mode === "sign-in" ? t.emailOrUsername : m.email}</span>
-          <input
-            name="email"
-            type={mode === "sign-in" ? "text" : "email"}
-            required
-            autoComplete={mode === "sign-in" ? "username" : "email"}
-            className={field}
-          />
-        </label>
-        {mode === "sign-up" ? (
-          <NewPassword label={m.password} />
-        ) : (
-          <PasswordField label={m.password} name="password" required autoComplete="current-password" />
-        )}
-        {mode === "sign-in" && (
-          <Link to="/forgot-password" className="block text-sm text-accent">
-            {m.forgotPassword}
-          </Link>
-        )}
-        {check.box}
-        {error && <ErrorNote message={error} />}
-        <Button type="submit" disabled={busy || !check.ready} className="w-full py-2.5">
-          {title}
-        </Button>
-      </form>
+      <div className="mb-4 space-y-2">
+        {notice && <ErrorNote message={notice} />}
+        <SocialButtons
+          signUp={!signIn}
+          next={next}
+          back={signIn ? "/sign-in" : "/sign-up"}
+          {...(beforeSocialSignUp && { beforeLeave: beforeSocialSignUp })}
+        />
+        {signIn && <PasskeyButton onSignedIn={finish} />}
+      </div>
+      <div className="mb-4">
+        <Or />
+      </div>
+      {signIn && method === "code" ? (
+        <CodeSignIn email={login} onSignedIn={finish} />
+      ) : (
+        <form onSubmit={submit} className="space-y-4">
+          {mode === "sign-up" && (
+            <>
+              <label className="block space-y-1.5 text-sm font-medium">
+                <span>{m.name}</span>
+                <input name="name" required maxLength={100} autoComplete="name" className={field} />
+                <span className="block text-xs font-normal text-muted">{m.nameHint}</span>
+              </label>
+              <label className="block space-y-1.5 text-sm font-medium">
+                <span>{m.username}</span>
+                <input name="username" required minLength={3} maxLength={20} autoComplete="username" className={field} />
+                <span className="block text-xs font-normal text-muted">{m.usernameHint}</span>
+              </label>
+            </>
+          )}
+          <label className="block space-y-1.5 text-sm font-medium">
+            <span>{mode === "sign-in" ? t.emailOrUsername : m.email}</span>
+            <input
+              name="email"
+              type={mode === "sign-in" ? "text" : "email"}
+              required
+              // On sign-in the browser offers passkeys among its suggestions (PasskeyButton listens for one).
+              autoComplete={mode === "sign-in" ? "username webauthn" : "email"}
+              value={login}
+              onChange={(e) => setLogin(e.target.value)}
+              className={field}
+            />
+          </label>
+          {mode === "sign-up" ? (
+            <NewPassword label={m.password} />
+          ) : (
+            <PasswordField label={m.password} name="password" required autoComplete="current-password" />
+          )}
+          {mode === "sign-in" && (
+            <Link to="/forgot-password" className="block text-sm text-accent">
+              {m.forgotPassword}
+            </Link>
+          )}
+          {check.box}
+          {error && <ErrorNote message={error} />}
+          <Button type="submit" disabled={busy || !check.ready} className="w-full py-2.5">
+            {title}
+          </Button>
+        </form>
+      )}
+      {signIn && (
+        <button
+          type="button"
+          className="mt-4 block w-full text-center text-sm text-accent"
+          onClick={() => setMethod(method === "code" ? "password" : "code")}
+        >
+          {method === "code" ? m.signInWithPassword : m.signInWithCode}
+        </button>
+      )}
       <p className="mt-6 text-center text-sm text-muted">
         {mode === "sign-up" ? m.haveAccount : m.noAccount}{" "}
         <Link to={mode === "sign-up" ? "/sign-in" : "/sign-up"} search={{ next }} className="font-medium text-accent">

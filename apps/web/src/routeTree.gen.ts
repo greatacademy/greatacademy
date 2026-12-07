@@ -32,6 +32,7 @@ import { Route as ScienceRouteImport } from './routes/science'
 import { Route as SettingsRouteRouteImport } from './routes/settings/route'
 import { Route as SignInRouteImport } from './routes/sign-in'
 import { Route as SignUpRouteImport } from './routes/sign-up'
+import { Route as SignedInRouteImport } from './routes/signed-in'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as SubjectIndexRouteImport } from './routes/$subject/index'
 import { Route as SubjectByHeartRouteImport } from './routes/$subject/by-heart'
@@ -183,6 +184,11 @@ const SignInRoute = SignInRouteImport.update({
 const SignUpRoute = SignUpRouteImport.update({
   id: '/sign-up',
   path: '/sign-up',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SignedInRoute = SignedInRouteImport.update({
+  id: '/signed-in',
+  path: '/signed-in',
   getParentRoute: () => rootRouteImport,
 } as any)
 const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
@@ -399,6 +405,7 @@ export interface FileRoutesByFullPath {
   '/science': typeof ScienceRoute
   '/sign-in': typeof SignInRoute
   '/sign-up': typeof SignUpRoute
+  '/signed-in': typeof SignedInRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/$subject/by-heart': typeof SubjectByHeartRoute
   '/$subject/course': typeof SubjectCourseRoute
@@ -458,6 +465,7 @@ export interface FileRoutesByTo {
   '/science': typeof ScienceRoute
   '/sign-in': typeof SignInRoute
   '/sign-up': typeof SignUpRoute
+  '/signed-in': typeof SignedInRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/$subject/by-heart': typeof SubjectByHeartRoute
   '/$subject/course': typeof SubjectCourseRoute
@@ -521,6 +529,7 @@ export interface FileRoutesById {
   '/science': typeof ScienceRoute
   '/sign-in': typeof SignInRoute
   '/sign-up': typeof SignUpRoute
+  '/signed-in': typeof SignedInRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/$subject/by-heart': typeof SubjectByHeartRoute
   '/$subject/course': typeof SubjectCourseRoute
@@ -585,6 +594,7 @@ export interface FileRouteTypes {
     | '/science'
     | '/sign-in'
     | '/sign-up'
+    | '/signed-in'
     | '/sitemap.xml'
     | '/$subject/by-heart'
     | '/$subject/course'
@@ -644,6 +654,7 @@ export interface FileRouteTypes {
     | '/science'
     | '/sign-in'
     | '/sign-up'
+    | '/signed-in'
     | '/sitemap.xml'
     | '/$subject/by-heart'
     | '/$subject/course'
@@ -706,6 +717,7 @@ export interface FileRouteTypes {
     | '/science'
     | '/sign-in'
     | '/sign-up'
+    | '/signed-in'
     | '/sitemap.xml'
     | '/$subject/by-heart'
     | '/$subject/course'
@@ -769,6 +781,7 @@ export interface RootRouteChildren {
   ScienceRoute: typeof ScienceRoute
   SignInRoute: typeof SignInRoute
   SignUpRoute: typeof SignUpRoute
+  SignedInRoute: typeof SignedInRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   AudioSplatRoute: typeof AudioSplatRoute
   BlogSlugRoute: typeof BlogSlugRoute
@@ -944,6 +957,13 @@ declare module '@tanstack/react-router' {
       path: '/sign-up'
       fullPath: '/sign-up'
       preLoaderRoute: typeof SignUpRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/signed-in': {
+      id: '/signed-in'
+      path: '/signed-in'
+      fullPath: '/signed-in'
+      preLoaderRoute: typeof SignedInRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/sitemap.xml': {
@@ -1313,6 +1333,7 @@ const rootRouteChildren: RootRouteChildren = {
   ScienceRoute: ScienceRoute,
   SignInRoute: SignInRoute,
   SignUpRoute: SignUpRoute,
+  SignedInRoute: SignedInRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   AudioSplatRoute: AudioSplatRoute,
   BlogSlugRoute: BlogSlugRoute,

@@ -2,10 +2,11 @@ import { useQueryClient } from "@tanstack/react-query";
 import { useNavigate } from "@tanstack/react-router";
 import { type FormEvent, useEffect, useState } from "react";
 
-import { authClient } from "../lib/auth.ts";
+import { authClient, errorCode } from "../lib/auth.ts";
 import { useI18n } from "../lib/i18n.tsx";
 import { NewPassword, PasswordField } from "./AuthForm.tsx";
 import { ConfirmDialog, Dialog } from "./Dialog.tsx";
+import { useTurnstile } from "./Turnstile.tsx";
 import { Button, ErrorNote } from "./ui.tsx";
 
 /** ChangePasswordDialog changes the password, which signs the other devices out, and says so once it is done. */
@@ -64,30 +65,83 @@ export function ChangePasswordDialog({
   );
 }
 
-/** DeleteAccountDialog deletes the account once the password confirms it, then leaves for the landing page. */
-export function DeleteAccountDialog({ open, onOpenChange }: { open: boolean; onOpenChange: (open: boolean) => void }) {
+/**
+ * SetPasswordDialog gives an account without a password, as one made with Google or Apple, a way to choose one: it
+ * emails a link to the reset page, which the security check guards as everywhere else.
+ */
+export function SetPasswordDialog({ open, email, onOpenChange }: { open: boolean; email: string; onOpenChange: (open: boolean) => void }) {
+  const { m } = useI18n();
+  const check = useTurnstile();
+  const [busy, setBusy] = useState(false);
+  const [result, setResult] = useState<"sent" | "failed">();
+  useEffect(() => {
+    if (open) setResult(undefined);
+  }, [open]);
+
+  async function send() {
+    setBusy(true);
+    const res = await authClient.requestPasswordReset({
+      email,
+      redirectTo: `${window.location.origin}/reset-password`,
+      fetchOptions: { headers: check.headers },
+    });
+    check.reset();
+    setBusy(false);
+    setResult(res.error ? "failed" : "sent");
+  }
+
+  return (
+    <ConfirmDialog
+      open={open}
+      onOpenChange={onOpenChange}
+      title={m.setPassword}
+      body={result === "sent" ? m.setPasswordSent : m.setPasswordDetail}
+      confirm={m.setPassword}
+      busy={busy}
+      disabled={!check.ready || result === "sent"}
+      error={result === "failed" ? m.error : undefined}
+      onConfirm={() => void send()}
+    >
+      {check.box}
+    </ConfirmDialog>
+  );
+}
+
+/**
+ * DeleteAccountDialog deletes the account once the password confirms it, then leaves for the landing page. An account
+ * without a password confirms by a recent sign-in instead, as better-auth asks.
+ */
+export function DeleteAccountDialog({
+  open,
+  hasPassword = true,
+  onOpenChange,
+}: {
+  open: boolean;
+  hasPassword?: boolean;
+  onOpenChange: (open: boolean) => void;
+}) {
   const { m } = useI18n();
   const qc = useQueryClient();
   const navigate = useNavigate();
   const [password, setPassword] = useState("");
   const [busy, setBusy] = useState(false);
-  const [failed, setFailed] = useState(false);
+  const [failed, setFailed] = useState<string>();
   // Each opening starts afresh, the password typed before forgotten.
   useEffect(() => {
     if (!open) return;
     setPassword("");
     setBusy(false);
-    setFailed(false);
+    setFailed(undefined);
   }, [open]);
 
   async function remove() {
-    if (!password) return;
+    if (hasPassword && !password) return;
     setBusy(true);
-    setFailed(false);
-    const res = await authClient.deleteUser({ password });
+    setFailed(undefined);
+    const res = await authClient.deleteUser(hasPassword ? { password } : {});
     if (res.error) {
       setBusy(false);
-      setFailed(true);
+      setFailed(errorCode(res.error) === "SESSION_EXPIRED" ? m.deleteSignInAgain : m.error);
       return;
     }
     qc.clear();
@@ -99,29 +153,31 @@ export function DeleteAccountDialog({ open, onOpenChange }: { open: boolean; onO
       open={open}
       onOpenChange={onOpenChange}
       title={m.deleteAccountTitle}
-      body={m.deleteBody}
+      body={hasPassword ? m.deleteBody : m.deleteBodyNoPassword}
       confirm={m.deleteAccount}
       danger
       busy={busy}
-      disabled={!password}
-      error={failed ? m.error : undefined}
+      disabled={hasPassword && !password}
+      error={failed}
       onConfirm={() => void remove()}
     >
-      <form
-        onSubmit={(e) => {
-          e.preventDefault();
-          void remove();
-        }}
-      >
-        <PasswordField
-          label={m.password}
-          name="password"
-          required
-          autoComplete="current-password"
-          value={password}
-          onChange={(e) => setPassword(e.target.value)}
-        />
-      </form>
+      {hasPassword && (
+        <form
+          onSubmit={(e) => {
+            e.preventDefault();
+            void remove();
+          }}
+        >
+          <PasswordField
+            label={m.password}
+            name="password"
+            required
+            autoComplete="current-password"
+            value={password}
+            onChange={(e) => setPassword(e.target.value)}
+          />
+        </form>
+      )}
     </ConfirmDialog>
   );
 }

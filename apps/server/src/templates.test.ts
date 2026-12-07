@@ -8,6 +8,7 @@ import {
   privacyEmail,
   requestLocale,
   resetPasswordEmail,
+  signInCodeEmail,
   verifyEmail,
 } from "./templates.ts";
 
@@ -23,6 +24,7 @@ const alarm: Alarm = {
 const every = (locale: Locale): Email[] => [
   verifyEmail(TO, "https://example.test/verify?token=a&b=1", locale),
   resetPasswordEmail(TO, "https://example.test/reset", locale),
+  signInCodeEmail(TO, "123456", locale),
   ...(["consent-expiring", "child-reduced", "account-inactive", "verification-decided"] as NoticeKind[]).map((k) =>
     privacyEmail(TO, k, locale),
   ),

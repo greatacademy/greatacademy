@@ -40,7 +40,7 @@ async function refusal(response: Response): Promise<AuthError> {
   return new AuthError(data.code ?? (response.status === 429 ? "TOO_MANY_REQUESTS" : ""), data.message ?? "");
 }
 
-async function startSession(path: string, body: unknown, captcha: string): Promise<void> {
+async function startSession(path: string, body: unknown, captcha?: string): Promise<void> {
   const response = await post(path, body, captcha);
   if (!response.ok) throw await refusal(response);
   const issued = response.headers.get("set-auth-token");
@@ -54,6 +54,17 @@ export function signIn(login: string, password: string, captcha: string): Promis
   return name.includes("@")
     ? startSession("/sign-in/email", { email: name, password }, captcha)
     : startSession("/sign-in/username", { username: name, password }, captcha);
+}
+
+/** sendSignInCode emails a code that signs in to the address's account, if it has one; it takes a Turnstile token. */
+export async function sendSignInCode(email: string, captcha: string): Promise<void> {
+  const response = await post("/email-otp/send-verification-otp", { email: email.trim(), type: "sign-in" }, captcha);
+  if (!response.ok) throw await refusal(response);
+}
+
+/** signInWithCode starts a session with a code sendSignInCode emailed, which also verifies the address. */
+export function signInWithCode(email: string, code: string): Promise<void> {
+  return startSession("/sign-in/email-otp", { email: email.trim(), otp: code.replace(/\s+/g, "") });
 }
 
 // While sign-up stores the age answer, the new account's access waits, since it would still say to answer.
@@ -86,9 +97,12 @@ export async function requestPasswordReset(email: string, captcha: string): Prom
   if (!response.ok) throw await refusal(response);
 }
 
-/** deleteAccount deletes the signed-in account for good, once its password is confirmed, and signs out on the device. */
+/**
+ * deleteAccount deletes the signed-in account for good, once its password is confirmed, and signs out on the device. An
+ * account without a password, as one made with Google or Apple on the web, passes none and must have signed in lately.
+ */
 export async function deleteAccount(password: string): Promise<void> {
-  const response = await post("/delete-user", { password });
+  const response = await post("/delete-user", password ? { password } : {});
   if (!response.ok) throw await refusal(response);
   setToken(null);
 }
@@ -130,6 +144,20 @@ export const sessionUser = resource(
     if (!response.ok) throw new AuthError("", `get-session ${response.status}`);
     const data = (await response.json().catch(() => null)) as { user?: SessionUser } | null;
     return data?.user ?? null;
+  },
+);
+
+/** hasPassword is whether the signed-in account has a password, which accounts made with Google or Apple may lack. */
+export const hasPassword = resource(
+  () => token(),
+  async (current, { signal }): Promise<boolean> => {
+    const response = await netFetch(`${SITE_URL}/api/auth/list-accounts`, {
+      headers: { Authorization: `Bearer ${current}`, Origin: SITE_URL },
+      signal,
+    });
+    if (!response.ok) return true;
+    const accounts = (await response.json().catch(() => [])) as { providerId?: string }[];
+    return accounts.some((a) => a.providerId === "credential");
   },
 );
 

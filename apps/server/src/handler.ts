@@ -47,6 +47,7 @@ import type { Config } from "./config.ts";
 import { emailSender, type SendEmail } from "./email.ts";
 import { r2Forms } from "./forms.ts";
 import { rpcLimit, rpcLimitKey } from "./limits.ts";
+import { type SignInProviders, signInProviders } from "./sign-in.ts";
 import { readWebhook, stripePayments, WebhookError } from "./stripe.ts";
 import { alarmEmail, billingEmail, privacyEmail, requestLocale } from "./templates.ts";
 import { logUnexpected } from "./unexpected.ts";
@@ -86,6 +87,8 @@ export interface Services {
   readonly notify: Notify;
   readonly payments: Payments | undefined;
   readonly appStore: AppStore | undefined;
+  /** signIn are the outside accounts that sign in, as configured. */
+  readonly signIn: SignInProviders;
 }
 
 /** openServices opens the registry of the subjects and the links to the outside services, all once per process. */
@@ -109,6 +112,7 @@ export async function openServices(config: Config, db: Db, subjects: readonly Co
     notify,
     payments: config.stripe ? stripePayments(config.stripe, config.siteUrl) : undefined,
     appStore: config.apple ? appStore(config.apple) : undefined,
+    signIn: await signInProviders(config, Date.now()),
   };
 }
 
@@ -155,7 +159,16 @@ export function createApi(services: Services): Api {
   const endPlans = async (userId: string) => {
     if (payments) await endPlansOf(db, payments, userId, Date.now());
   };
-  const auth = createAuth(db, config.authSecret, config.siteUrl, services.mail, endPlans, config.otherOrigins, config.turnstileSecret);
+  const auth = createAuth(
+    db,
+    config.authSecret,
+    config.siteUrl,
+    services.mail,
+    endPlans,
+    config.otherOrigins,
+    config.turnstileSecret,
+    services.signIn,
+  );
   const accounts = childAccounts(auth, db);
   const limit = rpcLimit(db);
 
