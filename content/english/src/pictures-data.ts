@@ -1504,6 +1504,21 @@ export const notDrawn: readonly string[] = [
   "urban",
   "rural",
   "district",
+  "witness",
+  "detective",
+  "suspect",
+  "alibi",
+  "motive",
+  "clue",
+  "accuse",
+  "culprit",
+  "deduce",
+  "suspicious",
+  "puzzling",
+  "baffled",
+  "mysterious",
+  "eerie",
+  "peculiar",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
