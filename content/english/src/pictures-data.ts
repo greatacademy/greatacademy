@@ -2204,6 +2204,18 @@ export const notDrawn: readonly string[] = [
   "worthless",
   "priceless",
   "fortune",
+  "precious",
+  "owe",
+  "bet",
+  "bonus",
+  "delivery",
+  "track",
+  "stock",
+  "payment",
+  "secure",
+  "voucher",
+  "shopper",
+  "coupon",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
