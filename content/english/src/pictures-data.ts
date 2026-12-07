@@ -1968,6 +1968,22 @@ export const notDrawn: readonly string[] = [
   "bar",
   "eve",
   "merry",
+  "region",
+  "bilingual",
+  "fluent",
+  "dialect",
+  "nationality",
+  "immigrant",
+  "overseas",
+  "province",
+  "stuck",
+  "strike",
+  "check-in",
+  "departure",
+  "arrival",
+  "boarding",
+  "medieval",
+  "magnificent",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
