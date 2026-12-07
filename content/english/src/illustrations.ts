@@ -1545,6 +1545,7 @@ export const illustrations: readonly string[] = [
   "word-lens",
   "word-prism",
   "word-lumberjack",
+  "word-disguise",
 ];
 
 const known = new Set(illustrations);
