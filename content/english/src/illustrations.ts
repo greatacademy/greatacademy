@@ -1496,6 +1496,15 @@ export const illustrations: readonly string[] = [
   "word-epicenter",
   "word-cinder",
   "word-tropical",
+  "word-arid",
+  "word-oasis",
+  "word-dune",
+  "word-cactus",
+  "word-understory",
+  "word-lush",
+  "word-polar",
+  "word-tundra",
+  "word-iceberg",
 ];
 
 const known = new Set(illustrations);
