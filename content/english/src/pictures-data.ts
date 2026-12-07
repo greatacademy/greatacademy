@@ -1163,6 +1163,8 @@ export const notDrawn: readonly string[] = [
   "shift",
   "gradual",
   "constant",
+  "summit",
+  "fault",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */

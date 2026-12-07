@@ -1488,6 +1488,14 @@ export const illustrations: readonly string[] = [
   "word-extend",
   "word-crumble",
   "word-tsunami",
+  "word-debris",
+  "word-lava",
+  "word-vent",
+  "word-seismic",
+  "word-aftershock",
+  "word-epicenter",
+  "word-cinder",
+  "word-tropical",
 ];
 
 const known = new Set(illustrations);
