@@ -2085,6 +2085,20 @@ export const notDrawn: readonly string[] = [
   "detergent",
   "bleach",
   "downtown",
+  "resident",
+  "rent",
+  "facility",
+  "commute",
+  "transport",
+  "transportation",
+  "vehicle",
+  "parking",
+  "vandalism",
+  "homeless",
+  "poverty",
+  "shortage",
+  "overcrowded",
+  "unemployment",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
