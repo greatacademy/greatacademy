@@ -1784,6 +1784,19 @@ export const notDrawn: readonly string[] = [
   "nausea",
   "stitches",
   "tackle",
+  "knockout",
+  "rematch",
+  "underdog",
+  "global",
+  "extinction",
+  "petrol",
+  "agriculture",
+  "species",
+  "wildlife",
+  "extinct",
+  "endangered",
+  "ecosystem",
+  "creature",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
