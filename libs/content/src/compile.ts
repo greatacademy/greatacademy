@@ -45,6 +45,8 @@ export interface GraphTopic {
   readonly knowledgePoints: readonly GraphKnowledgePoint[];
   /** diagnosticKp is the index of the knowledge point the diagnostic asks. */
   readonly diagnosticKp: number;
+  /** judged tells that the topic is judged by a model (TopicDef.criteria): each knowledge point passes with one text. */
+  readonly judged?: boolean;
   /** essay tells that the topic is an essay (TopicDef.essay). */
   readonly essay?: boolean;
   /** spoken is the language a spoken topic is answered in (TopicDef.spoken). */
@@ -103,7 +105,7 @@ export type PricedTopic = TopicDef & { readonly xp: number };
 export interface CompiledSubject {
   readonly def: SubjectDef;
   readonly graph: Graph;
-  /** topics are the subject's topics, each with its XP: the author's for a judged topic, else its standard minutes. */
+  /** topics are the subject's topics, each with its XP: the one given in tests, else its standard minutes. */
   readonly topics: ReadonlyMap<string, PricedTopic>;
   readonly courses: ReadonlyMap<string, CompiledCourse>;
   readonly checkers: CheckerRegistry;
@@ -630,6 +632,7 @@ export function compileSubject(def: SubjectDef): CompiledSubject {
         topic.diagnostic === undefined
           ? topic.knowledgePoints.length - 1
           : topic.knowledgePoints.findIndex((kp) => kp.id === topic.diagnostic),
+      ...(topic.criteria && { judged: true }),
       ...(topic.essay && { essay: true }),
       ...(topic.spoken && { spoken: topic.spoken }),
       ...(topic.verbatim && { verbatim: true }),

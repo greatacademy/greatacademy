@@ -19,6 +19,7 @@ import {
   initialRecall,
   initialState,
   type LearnerState,
+  lessonKind,
   memory,
   newTopicState,
   nextDiagnosticTopic,
@@ -257,7 +258,7 @@ export function simulate(
         today.set(task.topic, attempts);
         met.sameLessonInADay = Math.max(met.sameLessonInADay, attempts);
         reviewRun = 0;
-        let l = startLesson(task.topic, kpCount);
+        let l = startLesson(task.topic, kpCount, lessonKind(graph.graph.topics.get(task.topic)));
         let kp = 0;
         while (!l.outcome) {
           kp = l.kp;

@@ -13,7 +13,7 @@ import {
 import { applyEvent, type EngineEvent, replay } from "./events.ts";
 import { applyRepetition, credited, earlyFactor } from "./fire.ts";
 import { ctx, graph, planner } from "./fixture.test-util.ts";
-import { answerLesson, type LessonProgress, lessonSpeed, startLesson } from "./lesson.ts";
+import { answerLesson, type LessonProgress, lessonKind, lessonSpeed, startLesson } from "./lesson.ts";
 import { DAY, defaultParams as p } from "./params.ts";
 import { creditedCorrect, reviewOutcome, reviewPlan, reviewResult } from "./review.ts";
 import { dueAt, initialState, isDue, type LearnerState, memory, newTopicState } from "./state.ts";
@@ -139,9 +139,24 @@ describe("lessons", () => {
     const old: LessonProgress = { topic: "t", kpCount: 2, kp: 0, streak: 1, kpAsked: 2, asked: 2, correct: 1 };
     expect(answerLesson(p, old, true).kp).toBe(1);
   });
+  it("passes a knowledge point judged by a model with one text that outnumbers the wrong ones", () => {
+    const judged = (answers: boolean[]) => answers.reduce<LessonProgress>((l, a) => answerLesson(p, l, a), startLesson("t", 2, "judged"));
+    expect(judged([true]).kp).toBe(1);
+    expect(judged([true, true]).outcome).toBe("passed");
+    expect(judged([false, true]).kp).toBe(0);
+    expect(judged([false, true, true]).kp).toBe(1);
+    expect(judged([false, false, false]).outcome).toBe("failed");
+    expect(lessonKind({ judged: true })).toBe("judged");
+    expect(lessonKind({ judged: true, essay: true })).toBe("essay");
+    expect(lessonKind(undefined)).toBe("checked");
+    // A judged lesson begun before keeps two texts.
+    const before: LessonProgress = { topic: "t", kpCount: 1, kp: 0, streak: 0, kpAsked: 0, kpCorrect: 0, kpWrong: 0, asked: 0, correct: 0 };
+    expect(answerLesson(p, before, true).outcome).toBeUndefined();
+  });
   it("estimates speed from the questions needed", () => {
     expect(lessonSpeed(p, 2, 4)).toBe(1.5);
     expect(lessonSpeed(p, 2, 8)).toBe(1);
+    expect(lessonSpeed(p, 2, 2, 1)).toBe(1.5);
   });
 });
 

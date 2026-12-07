@@ -117,7 +117,7 @@ One review of an advanced topic thereby replaces several reviews of the simpler 
 
 **Lessons.** A lesson walks through the topic's knowledge points in order. For each, the learner reads the explanation and a worked example, then answers practice problems from the knowledge point's generator:
 
-- the knowledge point **passes** once at least two answers on it are correct and the correct ones outnumber the wrong ones: two right in a row, or three after two slips;
+- the knowledge point **passes** once at least two answers on it are correct and the correct ones outnumber the wrong ones: two right in a row, or three after two slips; when a model judges its answers, each a whole text such as a paragraph or a talk, one is enough, or two after a slip, since writing a second text proves little more for a long time;
 - the lesson **fails** at the third wrong answer on one knowledge point.
 
 A **practice-only** topic ([Content §3](content.md#3-topics)) starts directly with the practice problems. A learner who failed its lesson gets the explanations and worked examples when they come back to it.

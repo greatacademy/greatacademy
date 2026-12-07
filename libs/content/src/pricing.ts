@@ -16,7 +16,7 @@ export const PRICING = {
   hearWordsPerMinute: 130,
   /** listenMinutes is the time of one recording played to answer, heard once or twice. */
   listenMinutes: 0.5,
-  /** problemsPerPoint is the fewest practice problems a knowledge point passes with. */
+  /** problemsPerPoint is the fewest practice problems a knowledge point passes with, unless a model judges them: then one. */
   problemsPerPoint: 2,
   /** entryMinutes is the time of giving an answer of each kind, once it is known. */
   entryMinutes: { choice: 0.25, order: 0.5, text: 0.5, math: 0.75, plot: 1, strokes: 0.5, speech: 0.5, writing: 1 } satisfies Record<
@@ -98,8 +98,8 @@ function workMinutes(problem: Problem, locale: Locale): number {
 /**
  * standardMinutes is the time a serious learner at the topic's level takes over its lesson: reading the intro, and for
  * each knowledge point its explanation and worked example, unless the topic is practice-only, then working the fewest
- * problems that pass it, two, or the one text of an essay. Problems are sampled with fixed seeds, at medium difficulty
- * when tiered, so the time is deterministic.
+ * problems that pass it: two, or one text when a model judges them. Problems are sampled with fixed seeds, at medium
+ * difficulty when tiered, so the time is deterministic.
  */
 export function standardMinutes(topic: TopicDef, options: PricingOptions): number {
   const p = PRICING;
@@ -116,7 +116,7 @@ export function standardMinutes(topic: TopicDef, options: PricingOptions): numbe
     work /= p.samples.length;
     example /= p.samples.length;
     if (!topic.practiceOnly) minutes += readingWords(kp.explanation[locale]) / p.readWordsPerMinute + example;
-    minutes += (topic.essay ? 1 : p.problemsPerPoint) * work;
+    minutes += (topic.criteria ? 1 : p.problemsPerPoint) * work;
   }
   return minutes * options.pace;
 }

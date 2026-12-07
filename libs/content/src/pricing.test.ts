@@ -75,7 +75,7 @@ describe("pricing a topic", () => {
     expect(standardXp(topic("a"), { locale: "en", pace: 1 })).toBe(5);
   });
 
-  it("gives a text a model judges the time of composing its fewest words, a talk its preparing and saying, and an essay one text", () => {
+  it("gives one text a model judges the time of composing its fewest words, and a talk its preparing and saying", () => {
     const writing = (input: InputSpec, canonical: string): TopicDef =>
       topic("w", {
         practiceOnly: true,
@@ -95,12 +95,12 @@ describe("pricing a topic", () => {
         ],
       });
     const options = { locale: "en", pace: 1 } as const;
-    // 60 words at 6 a minute, twice; 60 characters count as 30 words; a talk of 90 seconds takes 4.5 minutes.
-    expect(standardMinutes(writing({ kind: "writing", minWords: 60, maxChars: 900 }, "a b c"), options)).toBeCloseTo(20);
-    expect(standardMinutes(writing({ kind: "writing", minWords: 60, maxChars: 900 }, "我们今天去公园"), options)).toBeCloseTo(10);
-    expect(standardMinutes(writing({ kind: "writing", minWords: 2, maxChars: 900 }, "a b"), options)).toBeCloseTo(2);
+    // One text: 60 words at 6 a minute; 60 characters count as 30 words; a talk of 90 seconds takes 4.5 minutes.
+    expect(standardMinutes(writing({ kind: "writing", minWords: 60, maxChars: 900 }, "a b c"), options)).toBeCloseTo(10);
+    expect(standardMinutes(writing({ kind: "writing", minWords: 60, maxChars: 900 }, "我们今天去公园"), options)).toBeCloseTo(5);
+    expect(standardMinutes(writing({ kind: "writing", minWords: 2, maxChars: 900 }, "a b"), options)).toBeCloseTo(1);
     const talk: InputSpec = { kind: "writing", minWords: 60, maxChars: 900, spoken: "en-US", maxSeconds: 90 };
-    expect(standardMinutes(writing(talk, "a"), options)).toBeCloseTo(9);
+    expect(standardMinutes(writing(talk, "a"), options)).toBeCloseTo(4.5);
     expect(standardMinutes({ ...writing({ kind: "writing", minWords: 60, maxChars: 900 }, "a"), essay: true }, options)).toBeCloseTo(10);
   });
 

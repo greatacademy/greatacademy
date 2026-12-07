@@ -71,7 +71,7 @@ const learned = (topics: string[]) => ({
 
 describe("essays", () => {
   it("pass or fail their lesson on one text", () => {
-    const lesson = startLesson("w", 1, true);
+    const lesson = startLesson("w", 1, "essay");
     expect(answerLesson(defaultParams, lesson, true).outcome).toBe("passed");
     expect(answerLesson(defaultParams, lesson, false).outcome).toBe("failed");
     expect(answerLesson(defaultParams, startLesson("b", 1), true).outcome).toBeUndefined();

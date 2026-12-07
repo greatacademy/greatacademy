@@ -1,6 +1,6 @@
 import { applyRepetition, credited } from "./fire.ts";
 import { type EngineGraph, remedialSet } from "./graph.ts";
-import { lessonSpeed } from "./lesson.ts";
+import { kpPassOf, lessonSpeed } from "./lesson.ts";
 import type { Params } from "./params.ts";
 import { applyRecall, type EngineItems, type RecallResult, type RecallState } from "./recall.ts";
 import { creditedCorrect, reviewPassed, reviewResult } from "./review.ts";
@@ -218,7 +218,7 @@ function applyTask(ctx: EngineContext, state: LearnerState, e: TaskEvent): Learn
         return { ...setTopic(after, e.topic, taught), xp, reviewsSinceLesson: 0 };
       }
       // One essay says nothing about how fast its writer learns.
-      const speed = topic.essay ? 1 : clampSpeed(p, lessonSpeed(p, topic.knowledgePoints.length, e.asked));
+      const speed = topic.essay ? 1 : clampSpeed(p, lessonSpeed(p, topic.knowledgePoints.length, e.asked, kpPassOf(p, topic)));
       const learned = setTopic(state, e.topic, newTopicState(e.at, 0, speed, false));
       // A lesson is also a full repetition of the topics it encompasses. The new topic itself starts at repNum 0.
       const after = applyRepetition(p, g, learned, e.topic, 1, e.at);

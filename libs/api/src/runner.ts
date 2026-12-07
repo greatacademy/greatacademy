@@ -19,6 +19,7 @@ import {
   type LearnerState,
   type LessonProgress,
   lessonDifficulty,
+  lessonKind,
   nextDiagnosticTopic,
   openFaces,
   otherFace,
@@ -254,7 +255,7 @@ export function startRun(c: CourseEntry, task: Task, state: LearnerState, now: n
   switch (task.kind) {
     case "lesson": {
       const example = newSeed(rng);
-      const lesson = startLesson(task.topic, kpCount(c, task.topic), c.ctx.graph.graph.topics.get(task.topic)?.essay === true);
+      const lesson = startLesson(task.topic, kpCount(c, task.topic), lessonKind(c.ctx.graph.graph.topics.get(task.topic)));
       return {
         kind: "lesson",
         topic: task.topic,

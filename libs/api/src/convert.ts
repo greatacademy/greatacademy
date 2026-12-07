@@ -11,6 +11,7 @@ import {
   isRecallDue,
   kpAnswers,
   kpNeeded,
+  kpPassOf,
   type LearnerState,
   openFaces,
   pendingRemedial,
@@ -576,7 +577,7 @@ async function question(
     streak: kpAnswers(l).correct,
     needed: kpNeeded(c.ctx.params, l),
     practice: run.practice === true,
-    pass: l.essay ? 1 : c.ctx.params.kpPass,
+    pass: kpPassOf(c.ctx.params, l),
   };
   if (!intro) return { ...q, lesson };
   const kp = await c.source.lesson(run.topic, l.kp);

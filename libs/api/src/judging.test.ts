@@ -95,6 +95,8 @@ const def: SubjectDef = {
       criteria: [states, details],
       knowledgePoints: [
         { id: "write", title: t("Write", "写"), explanation: t("Explain", "讲解"), generate: (rng) => writing(rng.int(1, 50)) },
+        // One good text passes a judged step, so a second step asks the next question.
+        { id: "write-more", title: t("Write more", "再写"), explanation: t("Explain", "讲解"), generate: (rng) => writing(rng.int(1, 50)) },
       ],
     }),
     topic("talks", {
