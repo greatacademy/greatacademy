@@ -1773,6 +1773,17 @@ export const notDrawn: readonly string[] = [
   "routine",
   "lifestyle",
   "alcohol",
+  "overweight",
+  "skip",
+  "regular",
+  "meditation",
+  "quit",
+  "splinter",
+  "concussion",
+  "migraine",
+  "nausea",
+  "stitches",
+  "tackle",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
