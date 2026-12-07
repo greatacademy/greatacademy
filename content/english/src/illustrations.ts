@@ -1463,6 +1463,14 @@ export const illustrations: readonly string[] = [
   "word-toward",
   "word-human",
   "word-similar",
+  "word-erode",
+  "word-sediment",
+  "word-magma",
+  "word-tremor",
+  "word-crater",
+  "word-boulder",
+  "word-pebble",
+  "word-molten",
 ];
 
 const known = new Set(illustrations);
