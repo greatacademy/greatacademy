@@ -2325,6 +2325,22 @@ export const notDrawn: readonly string[] = [
   "radiant",
   "dazzling",
   "gloom",
+  "saunter",
+  "trudge",
+  "scurry",
+  "hurtle",
+  "lurch",
+  "stagger",
+  "thud",
+  "clatter",
+  "screech",
+  "wail",
+  "shriek",
+  "bellow",
+  "whimper",
+  "clang",
+  "hiss",
+  "chime",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
