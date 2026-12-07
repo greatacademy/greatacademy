@@ -1447,6 +1447,13 @@ export const illustrations: readonly string[] = [
   "word-hard-working",
   "word-list",
   "word-news",
+  "word-brain",
+  "word-balance",
+  "word-survey",
+  "word-nearly",
+  "word-several",
+  "word-main",
+  "word-rapid",
 ];
 
 const known = new Set(illustrations);
