@@ -2462,6 +2462,20 @@ export const notDrawn: readonly string[] = [
   "conditioning",
   "regimen",
   "diesel",
+  "boycott",
+  "maverick",
+  "pasteurize",
+  "idiom",
+  "slang",
+  "jargon",
+  "vocabulary",
+  "evolve",
+  "obsolete",
+  "contemporary",
+  "prehistoric",
+  "epoch",
+  "millennium",
+  "chronological",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
