@@ -1,8 +1,10 @@
 // Judging a character written by hand (docs/chinese-development-plan.md C3.3). The standard form of a character is the
 // median of each of its strokes in the standard order: the line along its middle from where the brush lands to where
-// it lifts, in the pad's box. A drawing is first moved and scaled as a whole onto the standard form, since a child may
-// write small or off centre; then each stroke is compared with the stroke of the standard order at its place. The first
-// stroke that goes wrong is named, with how: written the wrong way, out of order, or in the wrong shape or place.
+// it lifts, in the pad's box. A drawing is first laid onto the standard form, since a child may write small or off
+// centre, and from memory narrow, tall or with its parts not quite where the model has them. Its strokes are then paired
+// with the medians they lie on best, whatever their order: strokes that lie clearly better in another order were written
+// out of order. Otherwise each stroke is compared with the stroke of the standard order at its place, and the first that
+// goes wrong is named, with how: written the wrong way, or in the wrong shape or place.
 
 import { type Checker, type Json, MAX_STROKES_LENGTH, parseStrokes, STROKE_BOX, type Stroke, t } from "@ga/content";
 
@@ -23,16 +25,40 @@ export const TOLERANCE = 0.11;
 
 /**
  * MEMORY_TOLERANCE is how far a stroke written from memory may stray: with no model under the pen, a child's stroke on a
- * phone or with a mouse strays further, up to about a sixth of the pad, though written right; a stroke written in
- * another's place strays further still, so the order is still caught.
+ * phone or with a mouse strays further, up to about a sixth of the pad, though written right. A looser tolerance than
+ * TOLERANCE also lays the drawing onto the standard form loosely (align) and lets each stroke lie a little off its place
+ * (SHIFT).
  */
 export const MEMORY_TOLERANCE = 0.18;
 
 /**
- * ORDER_MARGIN is how much nearer another stroke's median a loosely written stroke must be, as a share of how far it is
- * from its own, to be taken for that stroke written out of order.
+ * ORDER_GAIN is how much nearer the standard form a drawing's strokes lie when paired with the medians in their best
+ * order than in the standard order, summed over the strokes, for them to be taken as written out of order: a little
+ * nearer is the parts of a character written off their places, not strokes in another's place.
  */
-export const ORDER_MARGIN = 2 / 3;
+export const ORDER_GAIN = 0.1;
+
+/**
+ * TURN is how far, in degrees, the way a stroke goes, from where it starts to where it ends, may turn from its median's:
+ * a 点 written for a short 撇, or a 提 written downwards, lies on its place but goes another way.
+ */
+const TURN = 60;
+
+/** TURN_LENGTH is the shortest median, from start to end as a share of the pad's side, whose way is compared (TURN). */
+const TURN_LENGTH = 0.08;
+
+/**
+ * SHIFT is how far a stroke written from memory may lie off its place, as a share of the pad's side, before it is
+ * compared with its median: a part of a character written narrow or high moves its strokes a little.
+ */
+const SHIFT = 0.05;
+
+/**
+ * SQUASH is how much more a drawing written from memory may be scaled along one axis than along the other to lie on the
+ * standard form, and BOUND how far its least squares scales may stray from the scales of its box.
+ */
+const SQUASH = 1.5;
+const BOUND = 1.25;
 
 /**
  * END_TOLERANCE is how far the ends of a stroke may be from those of its median, as a share of the pad's side: at least
@@ -62,11 +88,30 @@ export function resample(stroke: Stroke, n = SAMPLES): readonly P[] {
   });
 }
 
-/** Frame is where a set of strokes lies: its centre and its size, the longer side of the box around it. */
+/** sampled keeps the samples of each stroke compared, so that a stroke compared with every median is resampled once. */
+const sampled = new WeakMap<Stroke, readonly P[]>();
+
+/** samples are the SAMPLES points of a stroke (resample). */
+function samples(stroke: Stroke): readonly P[] {
+  let r = sampled.get(stroke);
+  if (!r) {
+    r = resample(stroke);
+    sampled.set(stroke, r);
+  }
+  return r;
+}
+
+/** centre is the mean of a set of points. */
+function centre(points: readonly P[]): P {
+  return [points.reduce((t, p) => t + p[0], 0) / points.length, points.reduce((t, p) => t + p[1], 0) / points.length];
+}
+
+/** Frame is where a set of strokes lies: its centre and the width and height of the box around it. */
 interface Frame {
   readonly cx: number;
   readonly cy: number;
-  readonly size: number;
+  readonly w: number;
+  readonly h: number;
 }
 
 function frame(strokes: readonly Stroke[]): Frame {
@@ -74,31 +119,76 @@ function frame(strokes: readonly Stroke[]): Frame {
   const xs = pts.map((p) => p[0]);
   const ys = pts.map((p) => p[1]);
   const [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
-  return { cx: (x0 + x1) / 2, cy: (y0 + y1) / 2, size: Math.max(x1 - x0, y1 - y0) };
+  return { cx: (x0 + x1) / 2, cy: (y0 + y1) / 2, w: x1 - x0, h: y1 - y0 };
+}
+
+const between = (lo: number, hi: number, v: number) => Math.min(hi, Math.max(lo, v));
+
+/** squash keeps two scales within SQUASH of each other about their geometric mean, and each between a half and twice. */
+function squash(sx: number, sy: number): readonly [number, number] {
+  const mean = Math.sqrt(sx * sy);
+  const r = Math.sqrt(between(1 / SQUASH, SQUASH, sx / sy));
+  return [between(0.5, 2, mean * r), between(0.5, 2, mean / r)];
 }
 
 /**
- * align moves and scales a drawing as a whole so that the box around it falls on the box around the standard form. The
- * scale stays between a half and twice, so that a scribble is not blown up into a match.
+ * align moves and scales a drawing onto the standard form, so that the box around it falls on the box around the
+ * standard form. The scale stays between a half and twice, so that a scribble is not blown up into a match. A drawing
+ * written from memory (loose) is laid on more closely: each axis is scaled on its own, then by least squares on the
+ * samples of each stroke and its median, so that a character written narrow or tall, or with a long stroke sticking
+ * out, still lies on the standard; within SQUASH and BOUND, so that it is not stretched into a match.
  */
-export function align(drawn: readonly Stroke[], medians: readonly Stroke[]): readonly Stroke[] {
+export function align(drawn: readonly Stroke[], medians: readonly Stroke[], loose = false): readonly Stroke[] {
   const from = frame(drawn);
   const to = frame(medians);
-  const scale = from.size < STROKE_BOX / 50 || to.size === 0 ? 1 : Math.min(2, Math.max(0.5, to.size / from.size));
-  return drawn.map((s) => s.map(([x, y]) => [to.cx + (x - from.cx) * scale, to.cy + (y - from.cy) * scale] as const));
+  const fromSize = Math.max(from.w, from.h);
+  const toSize = Math.max(to.w, to.h);
+  const whole = fromSize < STROKE_BOX / 50 || toSize === 0 ? 1 : between(0.5, 2, toSize / fromSize);
+  let [sx, sy] = [whole, whole];
+  let [tx, ty] = [to.cx - from.cx * whole, to.cy - from.cy * whole];
+  if (loose && whole === toSize / fromSize && drawn.length === medians.length) {
+    // An axis along which either form is flat, as in 一, takes the scale of the whole.
+    const flat = STROKE_BOX / 8;
+    [sx, sy] = squash(from.w < flat || to.w < flat ? whole : to.w / from.w, from.h < flat || to.h < flat ? whole : to.h / from.h);
+    const a = drawn.flatMap(samples);
+    const b = medians.flatMap(samples);
+    const [ca, cb] = [centre(a), centre(b)];
+    const fit = (k: 0 | 1, box: number) => {
+      let cov = 0;
+      let v = 0;
+      for (let i = 0; i < a.length; i++) {
+        cov += (a[i]![k] - ca[k]) * (b[i]![k] - cb[k]);
+        v += (a[i]![k] - ca[k]) ** 2;
+      }
+      return v < (flat / 2) ** 2 * a.length ? box : between(box / BOUND, box * BOUND, cov / v);
+    };
+    [sx, sy] = squash(fit(0, sx), fit(1, sy));
+    [tx, ty] = [cb[0] - sx * ca[0], cb[1] - sy * ca[1]];
+  }
+  return drawn.map((s) => s.map(([x, y]) => [tx + x * sx, ty + y * sy] as const));
 }
 
 /** strayed is how far a stroke strays from a median, as a share of the pad's side: the mean distance of their samples. */
 export function strayed(stroke: Stroke, median: Stroke): number {
-  const a = resample(stroke);
-  const b = resample(median);
+  const a = samples(stroke);
+  const b = samples(median);
   return a.reduce((sum, p, i) => sum + dist(p, b[i]!), 0) / a.length / STROKE_BOX;
 }
 
-/** fits tells whether a stroke is the median drawn: near it all along, and its ends near the median's. */
+/** turn is the angle, in degrees, between the ways two strokes go from start to end; 0 for a median too short to tell. */
+function turn(stroke: Stroke, median: Stroke): number {
+  const way = (s: Stroke) => [s.at(-1)![0] - s[0]![0], s.at(-1)![1] - s[0]![1]] as const;
+  const [a, b] = [way(stroke), way(median)];
+  if (Math.hypot(...b) < TURN_LENGTH * STROKE_BOX) return 0;
+  const d = Math.abs(Math.atan2(a[1], a[0]) - Math.atan2(b[1], b[0])) * (180 / Math.PI);
+  return d > 180 ? 360 - d : d;
+}
+
+/** fits tells whether a stroke is the median drawn: going its way, near it all along, and its ends near the median's. */
 function fits(stroke: Stroke, median: Stroke, tolerance: number): boolean {
   const ends = Math.max(END_TOLERANCE, 1.5 * tolerance);
   return (
+    turn(stroke, median) <= TURN &&
     strayed(stroke, median) <= tolerance &&
     dist(stroke[0]!, median[0]!) / STROKE_BOX <= ends &&
     dist(stroke.at(-1)!, median.at(-1)!) / STROKE_BOX <= ends
@@ -106,6 +196,62 @@ function fits(stroke: Stroke, median: Stroke, tolerance: number): boolean {
 }
 
 const reversed = (s: Stroke): Stroke => [...s].reverse();
+
+/** shifted moves a stroke towards a median by the offset of their centres, at most SHIFT of the pad's side. */
+function shifted(stroke: Stroke, median: Stroke): Stroke {
+  const [a, b] = [centre(samples(stroke)), centre(samples(median))];
+  const [dx, dy] = [b[0] - a[0], b[1] - a[1]];
+  const k = Math.min(1, (SHIFT * STROKE_BOX) / (Math.hypot(dx, dy) || 1));
+  return stroke.map(([x, y]) => [x + dx * k, y + dy * k] as const);
+}
+
+/** assignment pairs each row of a square matrix of costs with a column, so that their costs sum least (the Hungarian method). */
+function assignment(cost: readonly (readonly number[])[]): readonly number[] {
+  const n = cost.length;
+  const u = new Array<number>(n + 1).fill(0);
+  const v = new Array<number>(n + 1).fill(0);
+  const row = new Array<number>(n + 1).fill(0);
+  const way = new Array<number>(n + 1).fill(0);
+  for (let i = 1; i <= n; i++) {
+    row[0] = i;
+    let j0 = 0;
+    const least = new Array<number>(n + 1).fill(Number.POSITIVE_INFINITY);
+    const used = new Array<boolean>(n + 1).fill(false);
+    do {
+      used[j0] = true;
+      const i0 = row[j0]!;
+      let delta = Number.POSITIVE_INFINITY;
+      let j1 = 0;
+      for (let j = 1; j <= n; j++) {
+        if (used[j]) continue;
+        const c = cost[i0 - 1]![j - 1]! - u[i0]! - v[j]!;
+        if (c < least[j]!) {
+          least[j] = c;
+          way[j] = j0;
+        }
+        if (least[j]! < delta) {
+          delta = least[j]!;
+          j1 = j;
+        }
+      }
+      for (let j = 0; j <= n; j++) {
+        if (used[j]) {
+          u[row[j]!] = u[row[j]!]! + delta;
+          v[j] = v[j]! - delta;
+        } else least[j] = least[j]! - delta;
+      }
+      j0 = j1;
+    } while (row[j0] !== 0);
+    do {
+      const j1 = way[j0]!;
+      row[j0] = row[j1]!;
+      j0 = j1;
+    } while (j0);
+  }
+  const paired = new Array<number>(n).fill(0);
+  for (let j = 1; j <= n; j++) paired[row[j]! - 1] = j - 1;
+  return paired;
+}
 
 /** medians reads the expected data of the strokes checker. */
 function medians(expected: Json): readonly Stroke[] {
@@ -128,25 +274,30 @@ export type StrokeFault =
   | { readonly kind: "shape"; readonly stroke: number };
 
 /**
- * strokeFault finds the first thing wrong with strokes drawn against the medians of a character, or undefined; a stroke
- * fits its median within tolerance.
+ * strokeFault finds the first thing wrong with strokes drawn against the medians of a character, or undefined. The
+ * strokes are paired with the medians they lie on best, whatever their order (assignment): when that pairing lies nearer
+ * than the standard order by ORDER_GAIN, the first stroke paired with another's median, which it fits, was written out of
+ * order. Then each stroke must fit its median within tolerance; written from memory, a stroke may first be moved a little
+ * towards its place (SHIFT).
  */
 export function strokeFault(drawn: readonly Stroke[], standard: readonly Stroke[], tolerance = TOLERANCE): StrokeFault | undefined {
   if (drawn.length !== standard.length) return { kind: "count", drawn: drawn.length, needed: standard.length };
-  const placed = align(drawn, standard);
+  const loose = tolerance > TOLERANCE;
+  const placed = align(drawn, standard, loose);
+  const near = (s: Stroke, m: Stroke) => (loose ? shifted(s, m) : s);
+  const cost = placed.map((s) => standard.map((m) => strayed(s, m)));
+  const best = assignment(cost);
+  const gain = best.reduce((sum, j, i) => sum + cost[i]![i]! - cost[i]![j]!, 0);
+  if (gain > ORDER_GAIN) {
+    const i = best.findIndex((j, i) => j !== i);
+    const other = standard[best[i]!]!;
+    if (fits(near(placed[i]!, other), other, tolerance)) return { kind: "order", stroke: i + 1, standard: best[i]! + 1 };
+  }
   for (let i = 0; i < placed.length; i++) {
     const s = placed[i]!;
-    if (fits(s, standard[i]!, Math.min(tolerance, TOLERANCE))) continue;
-    // A stroke is another's, written out of order, when it fits that one and is clearly nearer it than its own. Only a
-    // little nearer is a stroke of its own written large or off its place, as a hand from memory does.
-    const own = strayed(s, standard[i]!);
-    const other = standard.findIndex((m, j) => j !== i && strayed(s, m) < ORDER_MARGIN * own && fits(s, m, tolerance));
-    if (fits(s, standard[i]!, tolerance)) {
-      if (other < 0) continue;
-      return { kind: "order", stroke: i + 1, standard: other + 1 };
-    }
-    if (fits(reversed(s), standard[i]!, tolerance)) return { kind: "direction", stroke: i + 1 };
-    if (other >= 0) return { kind: "order", stroke: i + 1, standard: other + 1 };
+    const m = standard[i]!;
+    if (fits(near(s, m), m, tolerance)) continue;
+    if (fits(near(reversed(s), m), m, tolerance)) return { kind: "direction", stroke: i + 1 };
     return { kind: "shape", stroke: i + 1 };
   }
   return undefined;

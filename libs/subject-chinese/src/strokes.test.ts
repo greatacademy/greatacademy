@@ -146,19 +146,40 @@ describe("strokes", () => {
     expect(strokeFault([SAN[0]!, SAN[2]!, SAN[1]!], SAN, MEMORY_TOLERANCE)).toEqual({ kind: "order", stroke: 2, standard: 3 });
   });
 
-  it("takes a stroke for another only when it is clearly nearer that one than its own", () => {
-    // The middle stroke of 三 written low and long, a little nearer the last stroke than its own: still the middle one.
+  it("takes strokes for written out of order only when they lie in each other's places", () => {
+    // The middle stroke of 三 written low, while the last stays in its own place: the order is right, the middle stroke low.
     const low: Stroke = [
-      [260, 660],
-      [780, 660],
-    ];
-    expect(strokeFault([SAN[0]!, low, SAN[2]!], SAN, MEMORY_TOLERANCE)).toBeUndefined();
-    // Written lower still, it is clearly the last stroke, written out of order.
-    const lower: Stroke = [
       [240, 700],
       [800, 700],
     ];
-    expect(strokeFault([SAN[0]!, lower, SAN[2]!], SAN, MEMORY_TOLERANCE)).toEqual({ kind: "order", stroke: 2, standard: 3 });
+    expect(strokeFault([SAN[0]!, low, SAN[2]!], SAN, MEMORY_TOLERANCE)?.kind).not.toBe("order");
+    // The last two written in each other's places, a little off them: out of order.
+    const [a, b] = wobble([SAN[2]!, SAN[1]!], { dy: 30, shake: 15 });
+    expect(strokeFault([SAN[0]!, a!, b!], SAN, MEMORY_TOLERANCE)).toEqual({ kind: "order", stroke: 2, standard: 3 });
+  });
+
+  it("lays a character written from memory narrow, tall or with a part off its place onto the standard form", () => {
+    // 口 written narrow and tall, its last stroke a little low, as a hand writes it from memory: right.
+    const narrow = KOU.map((s, i) => s.map(([x, y]) => [512 + (x - 512) * 0.6, 512 + (y - 512) * 1.1 + (i === 2 ? 40 : 0)] as const));
+    expect(strokeFault(narrow, KOU, MEMORY_TOLERANCE)).toBeUndefined();
+    // Traced over the model, the same drawing is off it.
+    expect(strokeFault(narrow, KOU)).toBeDefined();
+  });
+
+  it("names a short stroke written the wrong way, though it lies on its place", () => {
+    // A 提 of a fifth of the pad, written from its end to its start.
+    const TI: readonly Stroke[] = [
+      [
+        [300, 300],
+        [300, 800],
+      ],
+      [
+        [200, 700],
+        [400, 560],
+      ],
+    ];
+    expect(strokeFault([TI[0]!, [...TI[1]!].reverse()], TI, MEMORY_TOLERANCE)).toEqual({ kind: "direction", stroke: 2 });
+    expect(strokeFault(TI, TI, MEMORY_TOLERANCE)).toBeUndefined();
   });
 
   it("treats two drawings as the same mistake when the same thing is wrong", () => {
