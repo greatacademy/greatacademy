@@ -2902,6 +2902,21 @@ export const notDrawn: readonly string[] = [
   "arise",
   "occupy",
   "reserve",
+  "bound",
+  "revolution",
+  "independence",
+  "invasion",
+  "confucianism",
+  "bc",
+  "conflict",
+  "weapon",
+  "ally",
+  "defend",
+  "missile",
+  "civilian",
+  "minister",
+  "opposition",
+  "monarchy",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
