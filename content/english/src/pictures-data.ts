@@ -3177,6 +3177,23 @@ export const notDrawn: readonly string[] = [
   "humane",
   "captive",
   "poacher",
+  "precaution",
+  "safeguard",
+  "hazardous",
+  "harmless",
+  "lethal",
+  "contamination",
+  "exposure",
+  "expose",
+  "minimize",
+  "methane",
+  "warming",
+  "neutral",
+  "ozone",
+  "nuclear",
+  "generate",
+  "reactor",
+  "efficiency",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
