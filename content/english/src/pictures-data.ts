@@ -2521,6 +2521,22 @@ export const notDrawn: readonly string[] = [
   "swell",
   "undertow",
   "ebb",
+  "restore",
+  "sanctuary",
+  "conservation",
+  "quota",
+  "ecotourism",
+  "overfishing",
+  "poaching",
+  "threatened",
+  "deplete",
+  "renaissance",
+  "humanism",
+  "patron",
+  "classical",
+  "revival",
+  "reformation",
+  "heresy",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
