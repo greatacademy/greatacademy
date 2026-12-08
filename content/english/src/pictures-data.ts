@@ -3227,6 +3227,22 @@ export const notDrawn: readonly string[] = [
   "implication",
   "accelerate",
   "intensify",
+  "worsen",
+  "diminish",
+  "alleviate",
+  "unprecedented",
+  "foreseeable",
+  "long-term",
+  "short-term",
+  "potential",
+  "potentially",
+  "projected",
+  "scenario",
+  "prospect",
+  "outlook",
+  "synthetic",
+  "alloy",
+  "crude",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
