@@ -2537,6 +2537,15 @@ export const notDrawn: readonly string[] = [
   "revival",
   "reformation",
   "heresy",
+  "cosmos",
+  "commission",
+  "prosperity",
+  "pilgrimage",
+  "sultan",
+  "griot",
+  "reign",
+  "succession",
+  "oral",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
