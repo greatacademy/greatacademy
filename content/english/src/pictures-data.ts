@@ -2367,6 +2367,20 @@ export const notDrawn: readonly string[] = [
   "nomad",
   "surplus",
   "specialization",
+  "code",
+  "domesticate",
+  "steward",
+  "census",
+  "alphabet",
+  "decipher",
+  "ledger",
+  "chronicle",
+  "literate",
+  "commerce",
+  "tariff",
+  "wares",
+  "haggle",
+  "merchandise",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
