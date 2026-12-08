@@ -3380,6 +3380,21 @@ export const notDrawn: readonly string[] = [
   "inclusion",
   "curriculum",
   "syllabus",
+  "instruct",
+  "discipline",
+  "motivate",
+  "motivation",
+  "engage",
+  "encouragement",
+  "educator",
+  "guidance",
+  "recreation",
+  "interaction",
+  "adaptation",
+  "conventional",
+  "worthwhile",
+  "maturity",
+  "foster",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
