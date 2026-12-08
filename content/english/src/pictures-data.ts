@@ -3425,6 +3425,18 @@ export const notDrawn: readonly string[] = [
   "self-paced",
   "tutorial",
   "vocational",
+  "profession",
+  "occupation",
+  "aspire",
+  "aspiration",
+  "fulfill",
+  "devoted",
+  "rewarding",
+  "dedicated",
+  "vocation",
+  "politician",
+  "consultant",
+  "applicant",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
