@@ -2805,6 +2805,22 @@ export const notDrawn: readonly string[] = [
   "tragedian",
   "usurper",
   "villainy",
+  "banish",
+  "duel",
+  "emigrate",
+  "homeland",
+  "assimilate",
+  "diaspora",
+  "persecution",
+  "asylum",
+  "emigrant",
+  "displaced",
+  "ancestry",
+  "resettle",
+  "naturalize",
+  "deport",
+  "newcomer",
+  "settler",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
