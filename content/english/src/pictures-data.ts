@@ -3364,6 +3364,22 @@ export const notDrawn: readonly string[] = [
   "cognitive",
   "literacy",
   "assessment",
+  "evaluation",
+  "criterion",
+  "feedback",
+  "plagiarism",
+  "qualify",
+  "standardized",
+  "aptitude",
+  "numeracy",
+  "privileged",
+  "disadvantaged",
+  "mobility",
+  "merit",
+  "inclusive",
+  "inclusion",
+  "curriculum",
+  "syllabus",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
