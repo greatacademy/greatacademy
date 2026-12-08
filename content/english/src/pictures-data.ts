@@ -3300,6 +3300,22 @@ export const notDrawn: readonly string[] = [
   "assumption",
   "logical",
   "illogical",
+  "fallacy",
+  "contradiction",
+  "counterargument",
+  "comparison",
+  "distinct",
+  "vary",
+  "contrary",
+  "contradictory",
+  "correspond",
+  "sarcastic",
+  "ironic",
+  "cynical",
+  "optimistic",
+  "pessimistic",
+  "skeptical",
+  "critical",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
