@@ -2637,6 +2637,20 @@ export const notDrawn: readonly string[] = [
   "aerodynamic",
   "autopilot",
   "altimeter",
+  "adjust",
+  "setback",
+  "triumph",
+  "iterate",
+  "refine",
+  "coverage",
+  "tabloid",
+  "byline",
+  "edition",
+  "slogan",
+  "endorse",
+  "sponsor",
+  "commercial",
+  "jingle",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
