@@ -2888,6 +2888,20 @@ export const notDrawn: readonly string[] = [
   "overdraft",
   "transaction",
   "lender",
+  "institution",
+  "norm",
+  "status",
+  "welfare",
+  "racism",
+  "demographic",
+  "refugee",
+  "inhabitant",
+  "urbanization",
+  "revolutionize",
+  "undergo",
+  "arise",
+  "occupy",
+  "reserve",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
