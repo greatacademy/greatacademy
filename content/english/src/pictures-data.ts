@@ -3243,6 +3243,12 @@ export const notDrawn: readonly string[] = [
   "synthetic",
   "alloy",
   "crude",
+  "polyester",
+  "inner",
+  "internal",
+  "domestic",
+  "respective",
+  "investigative",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
