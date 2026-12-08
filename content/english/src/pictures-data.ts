@@ -2936,6 +2936,20 @@ export const notDrawn: readonly string[] = [
   "deprived",
   "vulnerable",
   "marginalized",
+  "widespread",
+  "increasingly",
+  "considerably",
+  "dramatically",
+  "relatively",
+  "largely",
+  "mainly",
+  "mostly",
+  "roughly",
+  "virtually",
+  "adolescence",
+  "lifespan",
+  "expectancy",
+  "furthermore",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
