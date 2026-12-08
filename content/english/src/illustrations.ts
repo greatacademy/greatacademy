@@ -1550,6 +1550,7 @@ export const illustrations: readonly string[] = [
   "word-straw",
   "word-street",
   "word-streetlight",
+  "word-strengthen",
   "word-stretch",
   "word-student",
   "word-studio",
