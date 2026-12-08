@@ -2743,6 +2743,16 @@ export const notDrawn: readonly string[] = [
   "liberate",
   "servitude",
   "fugitive",
+  "manumission",
+  "enslaved",
+  "insurrection",
+  "output",
+  "industrialist",
+  "foreman",
+  "sweatshop",
+  "tycoon",
+  "capitalist",
+  "exploit",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
