@@ -2859,6 +2859,19 @@ export const notDrawn: readonly string[] = [
   "inauguration",
   "electorate",
   "caucus",
+  "filibuster",
+  "lobbyist",
+  "bipartisan",
+  "articulate",
+  "colloquial",
+  "vernacular",
+  "connotation",
+  "denotation",
+  "nuance",
+  "cliche",
+  "verbose",
+  "succinct",
+  "diction",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
