@@ -2448,6 +2448,20 @@ export const notDrawn: readonly string[] = [
   "opponent",
   "championship",
   "contender",
+  "regulation",
+  "eligible",
+  "violate",
+  "foul",
+  "disqualify",
+  "sportsmanship",
+  "forfeit",
+  "stamina",
+  "agility",
+  "strain",
+  "coordination",
+  "conditioning",
+  "regimen",
+  "diesel",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
