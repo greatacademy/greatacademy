@@ -2611,6 +2611,22 @@ export const notDrawn: readonly string[] = [
   "composed",
   "distraught",
   "exasperated",
+  "equality",
+  "inequality",
+  "prejudice",
+  "discrimination",
+  "abolish",
+  "integrate",
+  "oppression",
+  "civil",
+  "segregation",
+  "emancipation",
+  "reform",
+  "legislation",
+  "activist",
+  "injustice",
+  "nonviolent",
+  "conviction",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
