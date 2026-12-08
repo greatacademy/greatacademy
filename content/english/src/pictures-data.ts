@@ -2981,6 +2981,22 @@ export const notDrawn: readonly string[] = [
   "enterprise",
   "startup",
   "merger",
+  "partnership",
+  "multinational",
+  "corporate",
+  "finance",
+  "hire",
+  "reputation",
+  "consultation",
+  "influential",
+  "objective",
+  "delegate",
+  "supervise",
+  "coordinate",
+  "negotiate",
+  "negotiation",
+  "implement",
+  "evaluate",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
