@@ -2791,6 +2791,20 @@ export const notDrawn: readonly string[] = [
   "wretched",
   "gaunt",
   "pallid",
+  "frenzy",
+  "madness",
+  "delirium",
+  "paranoia",
+  "hysteria",
+  "stagecraft",
+  "blocking",
+  "dramatist",
+  "groundling",
+  "matinee",
+  "theatergoer",
+  "tragedian",
+  "usurper",
+  "villainy",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
