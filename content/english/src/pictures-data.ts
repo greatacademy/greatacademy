@@ -2967,6 +2967,20 @@ export const notDrawn: readonly string[] = [
   "barracks",
   "infantry",
   "artillery",
+  "break out",
+  "break into",
+  "set up",
+  "turn out",
+  "economic",
+  "recession",
+  "investor",
+  "boom",
+  "deficit",
+  "wealthy",
+  "firm",
+  "enterprise",
+  "startup",
+  "merger",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
