@@ -600,6 +600,7 @@ const messages = {
     awaitingBody:
       "The diagnostic recommends another course. Until your guardian answers it, new lessons wait; the reviews that are due go on.",
     reportHolds: "Until you answer, the learner only does the reviews that are due.",
+    reportHoldsSelf: "Until you choose, you only do the reviews that are due.",
     awaitingDecision: "A diagnostic report waits for your answer.",
     promotedTitle: (course: string) => `On to ${course}`,
     promotedBody: (from: string) =>
@@ -1304,6 +1305,7 @@ const messages = {
     awaitingTitle: "等待监护人确认",
     awaitingBody: "诊断建议换一门课。在监护人确认之前，新课暂停，到期的复习照常进行。",
     reportHolds: "在你确认之前，孩子只能做到期的复习。",
+    reportHoldsSelf: "在你选择之前，只能做到期的复习。",
     awaitingDecision: "诊断结果在等你确认。",
     promotedTitle: (course: string) => `进入${course}`,
     promotedBody: (from: string) => `你学完了${from}，已进入接下来的课程。在那门课中学会的知识点，在这里同样计为已学会。`,

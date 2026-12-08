@@ -690,6 +690,7 @@ const messages = {
     awaitingBody:
       "The diagnostic recommends another course. Until your guardian answers it, new lessons wait; the reviews that are due go on.",
     reportHolds: "Until you answer, the learner only does the reviews that are due.",
+    reportHoldsSelf: "Until you choose, you only do the reviews that are due.",
     warningDecide: "A diagnostic report waits for your answer: open the learner to choose the course they start with.",
     courseDone: "Course complete",
     courseDoneBody:
@@ -1444,6 +1445,7 @@ const messages = {
     awaitingTitle: "等待监护人确认",
     awaitingBody: "诊断建议换一门课。在监护人确认之前，新课暂停，到期的复习照常进行。",
     reportHolds: "在你确认之前，孩子只能做到期的复习。",
+    reportHoldsSelf: "在你选择之前，只能做到期的复习。",
     warningDecide: "诊断结果在等你确认：打开孩子的页面，决定从哪门课开始。",
     courseDone: "课程完成",
     courseDoneBody: "这门课的所有知识点都已学会，也没有后续课程；复习会帮你保持记忆。可以从课程目录中另选一门课。",

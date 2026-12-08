@@ -73,6 +73,9 @@ export function PlacementReport(props: { dash: GetDashboardResponse; learnerId?:
           <If when={props.learnerId && props.dash.awaitingGuardian}>
             <Muted>{m().reportHolds}</Muted>
           </If>
+          <If when={!props.learnerId && props.dash.canDecide}>
+            <Muted>{m().reportHoldsSelf}</Muted>
+          </If>
           <If when={choice.error()}>
             <ErrorNote message={choice.error()} />
           </If>

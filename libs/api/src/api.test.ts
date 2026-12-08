@@ -361,14 +361,26 @@ describe("LearningService", () => {
     expect(after?.enrollments[0]?.awaitingDecision).toBe(false);
   });
 
-  it("does not hold a learner who chooses their course: the report waits for them", async () => {
+  it("holds a learner who chooses their course until they answer a report that recommends another", async () => {
     await learning.chooseCourse({ courseId: COURSE });
     await placeKnowingUnits(3);
     const placed = await learning.getDashboard({ courseId: COURSE });
     expect(placed.report?.recommended).toBe("algebra-i");
     expect(placed.canDecide).toBe(true);
     expect(placed.awaitingGuardian).toBe(false);
-    expect(placed.tasks.some((t) => t.kind.case === "lesson")).toBe(true);
+    expect(placed.tasks.every((t) => t.kind.case === "review")).toBe(true);
+    const c = (await registry.course(COURSE))!;
+    const { state: s } = await loadState(db, await learnerFor(db, "u1"), "math", initialState);
+    const open = frontier(c.planner, s);
+    expect(open.length).toBeGreaterThan(0);
+    await expectCode(
+      learning.startTask({ courseId: COURSE, task: { kind: { case: "lesson", value: { topicId: open[0]! } } } }),
+      Code.FailedPrecondition,
+    );
+    await learning.keepCourse({ courseId: COURSE });
+    const kept = await learning.getDashboard({ courseId: COURSE });
+    expect(kept.report).toBeUndefined();
+    expect(kept.tasks.some((t) => t.kind.case === "lesson")).toBe(true);
   });
 
   it("keeps a learner on the honors route only while they keep its pace", async () => {
@@ -591,6 +603,8 @@ describe("LearningService", () => {
     const known = [...compiled.topics.keys()].filter((id) => id !== "composite-shapes");
     const c = (await registry.course(course))!;
     await appendTo(db, await learnerFor(db, "u1"), c, { type: "placed", at: now, course, known, tested: known });
+    // The report recommends a later course; the learner keeps this one.
+    await learning.keepCourse({ courseId: course });
     const dash = await learning.getDashboard({ courseId: course });
     const lesson = dash.tasks.find((t) => t.kind.case === "lesson" && t.kind.value.topicId === "composite-shapes")!;
     let s = (await learning.startTask({ courseId: course, task: lesson })).session!;

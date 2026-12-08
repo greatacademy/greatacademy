@@ -493,9 +493,10 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
     const { route } = await routeOf(db, learnerId, c);
     const diagnosed = !diagnosticDue(c.planner, s);
     const report = await waitingReport(db, learnerId, c, s, decided, now);
-    // A report that recommends another course waits for the learner's guardian when the learner does not choose their
-    // course; meanwhile only reviews are offered.
-    const awaitingGuardian = !!report && !(await learnerDecides(db, learnerId, now));
+    // A report that recommends another course holds the learner until it is answered: by the learner who chooses their
+    // course, or else by their guardian. Meanwhile only reviews are offered.
+    const held = !!report;
+    const awaitingGuardian = held && !(await learnerDecides(db, learnerId, now));
     const foundations = foundationsLeft(c, s);
     // A finished course stays current only when no course follows it: the learner is promoted otherwise, once its report
     // is answered.
@@ -511,7 +512,7 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
       waiting,
       await draftTopics(db, learnerId, c.id),
       left,
-      awaitingGuardian ? undefined : await playable(db, c, learnerId, s, isFree, now),
+      held ? undefined : await playable(db, c, learnerId, s, isFree, now),
     );
     return {
       courseId: c.id,
@@ -526,7 +527,7 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
       endDate: settings.endDate ?? "",
       foundations,
       startEarlier: startEarlier(c, diagnosed, foundations, route),
-      tasks: (awaitingGuardian ? tasks.filter((t) => t.kind === "review") : tasks).map((t) => taskMessage(c, t, s)),
+      tasks: (held ? tasks.filter((t) => t.kind === "review") : tasks).map((t) => taskMessage(c, t, s)),
       ...(c.ctx.items && { byHeart: await byHeartNow(db, learnerId, c, s, recall, now, run) }),
       ...(isFree && { free: { lessons: freeLessons, lessonsLeft: left } }),
       essays: essays.map((row) => ({
@@ -814,8 +815,8 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
           ),
         );
         const { state: s } = await state(tx, learnerId, c, true);
-        // While a report that recommends another course waits for the learner's guardian, only reviews start.
-        const holding = !(await learnerDecides(tx, learnerId, now)) && !!(await waitingReport(tx, learnerId, c, s, decided, now));
+        // While a report that recommends another course waits for an answer, only reviews start.
+        const holding = !!(await waitingReport(tx, learnerId, c, s, decided, now));
         const task = offered(c, s, now, waiting, await draftTopics(tx, learnerId, c.id), left).find(
           (t) => sameTask(req.task, t) && (!holding || t.kind === "review"),
         );

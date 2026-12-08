@@ -545,7 +545,8 @@ export declare type GetDashboardResponse = Message<"ga.learning.v1.GetDashboardR
   pace: number;
 
   /**
-   * report is the diagnostic report, until it is answered; unset after a skipped diagnostic.
+   * report is the diagnostic report while it recommends another course and waits for an
+   * answer: until then only reviews are offered. Unset otherwise, and after a skipped diagnostic.
    *
    * @generated from field: optional ga.learning.v1.PlacementReport report = 10;
    */
@@ -631,9 +632,8 @@ export declare type GetDashboardResponse = Message<"ga.learning.v1.GetDashboardR
   byHeart?: ByHeart | undefined;
 
   /**
-   * awaiting_guardian tells that the diagnostic report recommends another course and
-   * the learner, who does not choose their course, waits for their guardian to answer
-   * it: until then only reviews are offered.
+   * awaiting_guardian tells that the diagnostic report waits for the learner's guardian
+   * to answer it, since the learner does not choose their course.
    *
    * @generated from field: bool awaiting_guardian = 23;
    */

@@ -232,7 +232,8 @@ message GetDashboardResponse {
   int32 remaining_xp = 8;
   // pace is the learner's average XP per day over the last 14 days.
   double pace = 9;
-  // report is the diagnostic report, until it is answered; unset after a skipped diagnostic.
+  // report is the diagnostic report while it recommends another course and waits for an
+  // answer: until then only reviews are offered. Unset otherwise, and after a skipped diagnostic.
   optional PlacementReport report = 10;
   // finished tells that every topic of the course is learned and no course follows it:
   // a learner who finishes a course is otherwise promoted into the next on their route.
@@ -261,9 +262,8 @@ message GetDashboardResponse {
   optional FreeAllowance free = 21;
   // by_heart counts the learner's items kept by heart; unset in a subject without items.
   optional ByHeart by_heart = 22;
-  // awaiting_guardian tells that the diagnostic report recommends another course and
-  // the learner, who does not choose their course, waits for their guardian to answer
-  // it: until then only reviews are offered.
+  // awaiting_guardian tells that the diagnostic report waits for the learner's guardian
+  // to answer it, since the learner does not choose their course.
   bool awaiting_guardian = 23;
 }
 

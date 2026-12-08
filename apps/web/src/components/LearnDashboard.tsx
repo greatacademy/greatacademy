@@ -400,8 +400,8 @@ export function LearnDashboard({
               {goalNote && <p className="text-sm text-muted">{goalNote}</p>}
             </div>
             {start.isError && <ErrorNote message={m.error} />}
-            {/* A learner held for their guardian's answer, with no review due, has nothing next to label. */}
-            {(d.active || d.tasks.length > 0 || !d.awaitingGuardian) && <PathLabel>{m.nextUp}</PathLabel>}
+            {/* A learner held until the diagnostic report is answered, with no review due, has nothing next to label. */}
+            {(d.active || d.tasks.length > 0 || !d.report) && <PathLabel>{m.nextUp}</PathLabel>}
             {/* Where the list ends the section, it keeps room for the line's tail below its last row. */}
             <ol className="space-y-3 last:pb-5">
               {d.active?.task && (
@@ -466,7 +466,7 @@ export function LearnDashboard({
                   />
                 </li>
               ))}
-              {!d.active && d.tasks.length === 0 && !d.awaitingGuardian && (
+              {!d.active && d.tasks.length === 0 && !d.report && (
                 <li className="relative pl-12">
                   <Card className="text-muted">{m.nothingToDo}</Card>
                 </li>

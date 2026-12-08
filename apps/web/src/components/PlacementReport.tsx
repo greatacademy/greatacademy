@@ -70,6 +70,7 @@ export function PlacementReport({ d, learnerId }: { d: GetDashboardResponse; lea
       )}
       <p className="font-medium">{advice}</p>
       {learnerId && d.awaitingGuardian && <p className="text-sm text-muted">{m.reportHolds}</p>}
+      {!learnerId && d.canDecide && <p className="text-sm text-muted">{m.reportHoldsSelf}</p>}
       {failed && <ErrorNote message={m.error} />}
       <div className="flex flex-wrap gap-3">
         {r.recommended && (

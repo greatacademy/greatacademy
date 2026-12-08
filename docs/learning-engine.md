@@ -272,7 +272,7 @@ Both keep the XP, the quizzes taken and the passages read: they change what the 
 
 Unresolved topics are not counted as gaps, although placement teaches them: counting them would send every learner to the first course. The `placed` event records the topics answered wrongly for this reason.
 
-**Waiting for the guardian.** While a report that recommends another course waits, a learner who does not choose their course is held: the path offers only the reviews that are due, no lesson, quiz or conversation starts, and the Learn page says the guardian decides. The guardian's list of learners marks the report, and the learner's page shows it to answer. A learner who chooses their own course is not held: the report waits for them beside the path.
+**Waiting for an answer.** While a report that recommends another course waits, the learner is held: the path offers only the reviews that are due, and no lesson, quiz or conversation starts, since a lesson taken now might belong to a course the answer leaves. A learner who chooses their own course answers it on their Learn page, where the report says so. For a learner who does not, the Learn page says the guardian decides, the guardian's list of learners marks the report, and the learner's page shows it to answer.
 
 **Labels.** A foundation offered as a lesson or review names the course it comes from: the nearest earlier course that teaches it, else the first course of the catalog that does.
 

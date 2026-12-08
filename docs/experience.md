@@ -124,7 +124,7 @@ The header holds the logo, the subject chip with the switcher, the subject's thr
 | Weekly goals | Learn, Progress | The XP to earn on each weekday in this subject. |
 | End date | Learn, Progress | When the course should be finished; the forecast then says whether the pace is enough and what daily XP would be. |
 
-A guardian makes these decisions on the learner's page, which has the same subject switcher and shows the learner's Learn, Progress and Course pages read-only, with the decisions enabled. A learner who is not their own supervisor sees each decision's current value and the words "Your guardian decides", without a control; the diagnostic report, which only asks for a decision, is not shown to them at all. While a report that recommends another course waits, such a learner does only the reviews that are due, and their Learn page says their guardian decides ([Learning engine §9](learning-engine.md#9-diagnostic)).
+A guardian makes these decisions on the learner's page, which has the same subject switcher and shows the learner's Learn, Progress and Course pages read-only, with the decisions enabled. A learner who is not their own supervisor sees each decision's current value and the words "Your guardian decides", without a control; the diagnostic report, which only asks for a decision, is not shown to them at all. While a report that recommends another course waits, any learner does only the reviews that are due; such a learner's Learn page says their guardian decides ([Learning engine §9](learning-engine.md#9-diagnostic)).
 
 ## 6. Guardians
 

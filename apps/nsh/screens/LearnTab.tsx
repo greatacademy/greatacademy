@@ -491,7 +491,7 @@ function Today(props: {
                   the latest first, on one line. */}
               <Path
                 label={
-                  <If when={d().active || d().tasks.length > 0 || !d().awaitingGuardian}>
+                  <If when={d().active || d().tasks.length > 0 || !d().report}>
                     <PathLabel>{m().nextUp}</PathLabel>
                   </If>
                 }
@@ -528,7 +528,7 @@ function Today(props: {
                     );
                   }}
                 </Each>
-                <If when={!d().active && d().tasks.length === 0 && !d().awaitingGuardian}>
+                <If when={!d().active && d().tasks.length === 0 && !d().report}>
                   <View style={{ paddingLeft: NODE + 12 }}>
                     <Muted>{m().nothingToDo}</Muted>
                   </View>
