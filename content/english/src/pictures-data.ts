@@ -2627,6 +2627,16 @@ export const notDrawn: readonly string[] = [
   "injustice",
   "nonviolent",
   "conviction",
+  "stirring",
+  "momentous",
+  "cadence",
+  "solemn",
+  "thrust",
+  "turbulence",
+  "aviation",
+  "aerodynamic",
+  "autopilot",
+  "altimeter",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
