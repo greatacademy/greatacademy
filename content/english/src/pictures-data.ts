@@ -3145,6 +3145,21 @@ export const notDrawn: readonly string[] = [
   "cope",
   "trauma",
   "burnout",
+  "resilience",
+  "self-esteem",
+  "loneliness",
+  "healthcare",
+  "pharmaceutical",
+  "discharge",
+  "intensive",
+  "rehabilitation",
+  "preventive",
+  "screening",
+  "insured",
+  "drug",
+  "disability",
+  "disabled",
+  "abnormal",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
