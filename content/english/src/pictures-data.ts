@@ -3329,6 +3329,23 @@ export const notDrawn: readonly string[] = [
   "novelist",
   "poll",
   "consensus",
+  "backlash",
+  "criticism",
+  "sentiment",
+  "perception",
+  "perceive",
+  "albeit",
+  "notwithstanding",
+  "conversely",
+  "alternatively",
+  "additionally",
+  "admittedly",
+  "arguably",
+  "inevitably",
+  "essentially",
+  "specifically",
+  "notably",
+  "particularly",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
