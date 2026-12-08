@@ -2354,6 +2354,19 @@ export const notDrawn: readonly string[] = [
   "governor",
   "tribune",
   "statesman",
+  "invade",
+  "treaty",
+  "surrender",
+  "uprising",
+  "betrayal",
+  "revolt",
+  "overthrow",
+  "rebellion",
+  "conquest",
+  "allegiance",
+  "nomad",
+  "surplus",
+  "specialization",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
