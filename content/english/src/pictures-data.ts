@@ -3285,6 +3285,21 @@ export const notDrawn: readonly string[] = [
   "confess",
   "remark",
   "reiterate",
+  "trending",
+  "meme",
+  "livestream",
+  "creator",
+  "engagement",
+  "troll",
+  "subscriber",
+  "visible",
+  "vision",
+  "visual",
+  "format",
+  "premise",
+  "assumption",
+  "logical",
+  "illogical",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
