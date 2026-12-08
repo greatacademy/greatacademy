@@ -3194,6 +3194,20 @@ export const notDrawn: readonly string[] = [
   "generate",
   "reactor",
   "efficiency",
+  "hydrogen",
+  "biofuel",
+  "ecology",
+  "ecological",
+  "sustainability",
+  "recyclable",
+  "biodegradable",
+  "disposable",
+  "eco-friendly",
+  "consumerism",
+  "reusable",
+  "wasteful",
+  "thrifty",
+  "agricultural",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
