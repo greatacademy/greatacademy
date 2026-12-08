@@ -2433,6 +2433,21 @@ export const notDrawn: readonly string[] = [
   "sodium",
   "wholesome",
   "yield",
+  "fallow",
+  "distribute",
+  "famine",
+  "scarcity",
+  "starve",
+  "abundance",
+  "hoard",
+  "plentiful",
+  "malnutrition",
+  "defeat",
+  "rally",
+  "league",
+  "opponent",
+  "championship",
+  "contender",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
