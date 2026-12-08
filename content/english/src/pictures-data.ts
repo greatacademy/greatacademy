@@ -3112,6 +3112,23 @@ export const notDrawn: readonly string[] = [
   "immunity",
   "antibiotic",
   "transplant",
+  "ethics",
+  "ethical",
+  "justification",
+  "controversial",
+  "controversy",
+  "clinical",
+  "placebo",
+  "variable",
+  "statistic",
+  "statistical",
+  "replicate",
+  "verify",
+  "methodology",
+  "acid",
+  "radiation",
+  "radium",
+  "pure",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
