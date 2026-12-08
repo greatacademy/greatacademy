@@ -1197,6 +1197,7 @@ export const illustrations: readonly string[] = [
   "word-plane",
   "word-plankton",
   "word-plant",
+  "word-plantation",
   "word-plaster",
   "word-plate",
   "word-plateau",
