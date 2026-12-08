@@ -2690,6 +2690,13 @@ export const notDrawn: readonly string[] = [
   "cliffhanger",
   "backstory",
   "interlude",
+  "transmit",
+  "horsepower",
+  "algorithm",
+  "bandwidth",
+  "encrypt",
+  "binary",
+  "byte",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
