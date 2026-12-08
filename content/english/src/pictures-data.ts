@@ -2705,6 +2705,12 @@ export const notDrawn: readonly string[] = [
   "voyage",
   "navigate",
   "frontier",
+  "uncharted",
+  "perilous",
+  "bearing",
+  "knot",
+  "flagship",
+  "mutiny",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
