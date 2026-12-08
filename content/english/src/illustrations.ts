@@ -437,6 +437,7 @@ export const illustrations: readonly string[] = [
   "word-bib",
   "word-bike",
   "word-bin",
+  "word-biodiversity",
   "word-bird",
   "word-birthday",
   "word-blackboard",
