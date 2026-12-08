@@ -1211,6 +1211,7 @@ export const illustrations: readonly string[] = [
   "word-pan",
   "word-pancreas",
   "word-panda",
+  "word-panel",
   "word-pants",
   "word-paparazzi",
   "word-paper",
