@@ -2558,6 +2558,22 @@ export const notDrawn: readonly string[] = [
   "outbreak",
   "carrier",
   "chronic",
+  "remedy",
+  "antiseptic",
+  "inoculate",
+  "fatal",
+  "sanitation",
+  "mortality",
+  "prevention",
+  "pathogen",
+  "smallpox",
+  "cholera",
+  "vaccinate",
+  "inflation",
+  "investment",
+  "wages",
+  "shareholder",
+  "corporation",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
