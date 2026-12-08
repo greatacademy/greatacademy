@@ -2884,6 +2884,10 @@ export const notDrawn: readonly string[] = [
   "scoop",
   "masthead",
   "statement",
+  "debit",
+  "overdraft",
+  "transaction",
+  "lender",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
