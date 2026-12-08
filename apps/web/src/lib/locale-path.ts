@@ -12,7 +12,7 @@ export const ZH_PREFIX = "/zh";
  * The other pages, of a learner's account, follow the language chosen in the browser at one address.
  */
 const PUBLIC_PATH =
-  /^\/(?:|landing|approach|how-it-works|science|adults|families|faq|pricing|courses(?:\/[^/]+)?|subjects\/[^/]+|blog(?:\/[^/]+)?|legal\/[^/]+|docs(?:\/.*)?)$/;
+  /^\/(?:|home|approach|how-it-works|science|adults|families|faq|pricing|courses(?:\/[^/]+)?|subjects\/[^/]+|blog(?:\/[^/]+)?|legal\/[^/]+|docs(?:\/.*)?)$/;
 
 /** isPublicPath reports whether a path, without the language's prefix, is a public page. */
 export const isPublicPath = (path: string): boolean => PUBLIC_PATH.test(path);
@@ -36,8 +36,8 @@ export function localizedPath(path: string, locale: Locale): string {
   return path === "/" ? ZH_PREFIX : `${ZH_PREFIX}${path}`;
 }
 
-/** canonicalPath is the path search engines are pointed to for a public page: /landing is the same page as /. */
-export const canonicalPath = (path: string): string => (path === "/landing" ? "/" : path);
+/** canonicalPath is the path search engines are pointed to for a public page: /home is the same page as /. */
+export const canonicalPath = (path: string): string => (path === "/home" ? "/" : path);
 
 /**
  * alternateLinks are the head links of a public page in a language: its canonical address in that language and its

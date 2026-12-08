@@ -415,7 +415,7 @@ function AccountMenu({ children, up, guards }: { children: ReactNode; up?: boole
                 {m.navAdmin}
               </Menu.Item>
             )}
-            <Menu.Item className={menuItem} onClick={() => navigate({ to: "/landing" })}>
+            <Menu.Item className={menuItem} onClick={() => navigate({ to: "/home" })}>
               {m.navAbout}
             </Menu.Item>
             <Menu.Item

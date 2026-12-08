@@ -77,7 +77,7 @@ XP 在某个学科中获得，也计在该学科。账户的总数是各学科�
 | `/{subject}/course` | 课程 |
 | `/{subject}/topics/{topic}` | 重读一个知识点 |
 | `/session/{id}` | 一个任务 |
-| `/landing` | 落地页，所有人都可访问 |
+| `/home` | 落地页，所有人都可访问 |
 | `/subjects/{subject}` | 学科的公开介绍页 |
 | `/approach` | 我们的理念：愿景和原则 |
 | `/how-it-works` | 学习方式：诊断、任务、新课、复习、测验、目标，以及课程如何做决定 |

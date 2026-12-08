@@ -32,7 +32,7 @@ const organization = JSON.stringify({
 
 /** MARKETING_ROUTES are the pages that introduce Great Academy: edge to edge, in the logo's colors, without a sidebar. */
 const MARKETING_ROUTES = [
-  "/landing",
+  "/home",
   "/subjects/$subject",
   "/approach",
   "/how-it-works",
@@ -68,7 +68,7 @@ export const Route = createRootRoute({
     const zh = loaderData?.locale === "zh-CN";
     const path = matches.at(-1)?.pathname ?? "/";
     // The home page's title says what it teaches; every other page names itself, or is Great Academy.
-    const title = path === "/" || path === "/landing" ? (zh ? homeTitles.zh : homeTitles.en) : "Great Academy";
+    const title = path === "/" || path === "/home" ? (zh ? homeTitles.zh : homeTitles.en) : "Great Academy";
     return {
       meta: [
         { charSet: "utf-8" },

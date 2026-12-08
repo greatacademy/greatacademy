@@ -30,7 +30,7 @@ describe("localizedPath", () => {
   });
 
   test("the public pages", () => {
-    for (const p of ["/", "/landing", "/approach", "/pricing", "/courses", "/subjects/math", "/legal/terms", "/docs"]) {
+    for (const p of ["/", "/home", "/approach", "/pricing", "/courses", "/subjects/math", "/legal/terms", "/docs"]) {
       expect(isPublicPath(p)).toBe(true);
     }
     for (const p of ["/math", "/sign-up", "/admin", "/guardian", "/courses/a/b"]) expect(isPublicPath(p)).toBe(false);
@@ -45,7 +45,7 @@ describe("alternateLinks", () => {
       { rel: "alternate", hrefLang: "zh-CN", href: "https://greatacademy.dev/zh/pricing" },
       { rel: "alternate", hrefLang: "x-default", href: "https://greatacademy.dev/pricing" },
     ]);
-    expect(alternateLinks("/landing", "en")[0]).toEqual({ rel: "canonical", href: "https://greatacademy.dev/" });
+    expect(alternateLinks("/home", "en")[0]).toEqual({ rel: "canonical", href: "https://greatacademy.dev/" });
     expect(alternateLinks("/math", "en")).toEqual([]);
   });
 });

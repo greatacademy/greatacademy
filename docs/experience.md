@@ -77,7 +77,7 @@ A topic's page and a session belong to the subject of their course and show its 
 | `/{subject}/course` | Course |
 | `/{subject}/topics/{topic}` | A topic to reread |
 | `/session/{id}` | A task |
-| `/landing` | The landing page, for everyone |
+| `/home` | The landing page, for everyone |
 | `/subjects/{subject}` | A subject's public page |
 | `/approach` | Our approach: the vision and the principles |
 | `/how-it-works` | How a course works: the diagnostic, tasks, lessons, reviews, quizzes, goals, and how it decides |

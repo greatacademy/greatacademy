@@ -21,8 +21,8 @@ import { Route as DocsSearchRouteImport } from './routes/docs-search'
 import { Route as FamiliesRouteImport } from './routes/families'
 import { Route as FaqRouteImport } from './routes/faq'
 import { Route as ForgotPasswordRouteImport } from './routes/forgot-password'
+import { Route as HomeRouteImport } from './routes/home'
 import { Route as HowItWorksRouteImport } from './routes/how-it-works'
-import { Route as LandingRouteImport } from './routes/landing'
 import { Route as LeagueRouteImport } from './routes/league'
 import { Route as LlmsDottxtRouteImport } from './routes/llms[.]txt'
 import { Route as PlansRouteImport } from './routes/plans'
@@ -131,14 +131,14 @@ const ForgotPasswordRoute = ForgotPasswordRouteImport.update({
   path: '/forgot-password',
   getParentRoute: () => rootRouteImport,
 } as any)
+const HomeRoute = HomeRouteImport.update({
+  id: '/home',
+  path: '/home',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const HowItWorksRoute = HowItWorksRouteImport.update({
   id: '/how-it-works',
   path: '/how-it-works',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const LandingRoute = LandingRouteImport.update({
-  id: '/landing',
-  path: '/landing',
   getParentRoute: () => rootRouteImport,
 } as any)
 const LeagueRoute = LeagueRouteImport.update({
@@ -395,8 +395,8 @@ export interface FileRoutesByFullPath {
   '/families': typeof FamiliesRoute
   '/faq': typeof FaqRoute
   '/forgot-password': typeof ForgotPasswordRoute
+  '/home': typeof HomeRoute
   '/how-it-works': typeof HowItWorksRoute
-  '/landing': typeof LandingRoute
   '/league': typeof LeagueRoute
   '/llms.txt': typeof LlmsDottxtRoute
   '/plans': typeof PlansRoute
@@ -455,8 +455,8 @@ export interface FileRoutesByTo {
   '/families': typeof FamiliesRoute
   '/faq': typeof FaqRoute
   '/forgot-password': typeof ForgotPasswordRoute
+  '/home': typeof HomeRoute
   '/how-it-works': typeof HowItWorksRoute
-  '/landing': typeof LandingRoute
   '/league': typeof LeagueRoute
   '/llms.txt': typeof LlmsDottxtRoute
   '/plans': typeof PlansRoute
@@ -519,8 +519,8 @@ export interface FileRoutesById {
   '/families': typeof FamiliesRoute
   '/faq': typeof FaqRoute
   '/forgot-password': typeof ForgotPasswordRoute
+  '/home': typeof HomeRoute
   '/how-it-works': typeof HowItWorksRoute
-  '/landing': typeof LandingRoute
   '/league': typeof LeagueRoute
   '/llms.txt': typeof LlmsDottxtRoute
   '/plans': typeof PlansRoute
@@ -584,8 +584,8 @@ export interface FileRouteTypes {
     | '/families'
     | '/faq'
     | '/forgot-password'
+    | '/home'
     | '/how-it-works'
-    | '/landing'
     | '/league'
     | '/llms.txt'
     | '/plans'
@@ -644,8 +644,8 @@ export interface FileRouteTypes {
     | '/families'
     | '/faq'
     | '/forgot-password'
+    | '/home'
     | '/how-it-works'
-    | '/landing'
     | '/league'
     | '/llms.txt'
     | '/plans'
@@ -707,8 +707,8 @@ export interface FileRouteTypes {
     | '/families'
     | '/faq'
     | '/forgot-password'
+    | '/home'
     | '/how-it-works'
-    | '/landing'
     | '/league'
     | '/llms.txt'
     | '/plans'
@@ -771,8 +771,8 @@ export interface RootRouteChildren {
   FamiliesRoute: typeof FamiliesRoute
   FaqRoute: typeof FaqRoute
   ForgotPasswordRoute: typeof ForgotPasswordRoute
+  HomeRoute: typeof HomeRoute
   HowItWorksRoute: typeof HowItWorksRoute
-  LandingRoute: typeof LandingRoute
   LeagueRoute: typeof LeagueRoute
   LlmsDottxtRoute: typeof LlmsDottxtRoute
   PlansRoute: typeof PlansRoute
@@ -882,18 +882,18 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ForgotPasswordRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/home': {
+      id: '/home'
+      path: '/home'
+      fullPath: '/home'
+      preLoaderRoute: typeof HomeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/how-it-works': {
       id: '/how-it-works'
       path: '/how-it-works'
       fullPath: '/how-it-works'
       preLoaderRoute: typeof HowItWorksRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/landing': {
-      id: '/landing'
-      path: '/landing'
-      fullPath: '/landing'
-      preLoaderRoute: typeof LandingRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/league': {
@@ -1323,8 +1323,8 @@ const rootRouteChildren: RootRouteChildren = {
   FamiliesRoute: FamiliesRoute,
   FaqRoute: FaqRoute,
   ForgotPasswordRoute: ForgotPasswordRoute,
+  HomeRoute: HomeRoute,
   HowItWorksRoute: HowItWorksRoute,
-  LandingRoute: LandingRoute,
   LeagueRoute: LeagueRoute,
   LlmsDottxtRoute: LlmsDottxtRoute,
   PlansRoute: PlansRoute,
