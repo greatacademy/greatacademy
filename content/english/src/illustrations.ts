@@ -1145,6 +1145,7 @@ export const illustrations: readonly string[] = [
   "word-nail",
   "word-nap",
   "word-naturalist",
+  "word-navy",
   "word-nebula",
   "word-neck",
   "word-neighbor",
