@@ -71,6 +71,7 @@ import {
   itemView,
   knowledgePointIntro,
   recallReviews,
+  runTaskMessage,
   sessionMessage,
   sounds,
   taskMessage,
@@ -534,7 +535,7 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
         judged: row.status === "completed",
         passed: (row.state as RunState).result?.passed ?? false,
       })),
-      ...(active && run && { active: { id: active.id, task: taskMessage(c, runTask(run), s) } }),
+      ...(active && run && { active: { id: active.id, task: runTaskMessage(c, run, s) } }),
       stats: courseStats(c.planner, c.ctx.params, s, now),
       xp,
       xpToQuiz: Math.max(0, c.ctx.params.quizEveryXp - xpSinceQuiz(s)),
@@ -779,7 +780,7 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
         return [
           {
             id: row.id,
-            task: taskMessage(c, runTask(run), s),
+            task: runTaskMessage(c, run, s),
             completedAt: BigInt(row.completedAt?.getTime() ?? row.updatedAt.getTime()),
             passed: r.passed,
             correct: r.correct,

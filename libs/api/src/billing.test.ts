@@ -1,7 +1,8 @@
 import { type Client, Code, ConnectError, createClient, createRouterTransport, type Interceptor } from "@connectrpc/connect";
 import { compileMath } from "@ga/content-math";
-import { type Db, guardianVerification, payment, planByStripe, schema, subscription } from "@ga/db";
+import { type Db, getSession, guardianVerification, payment, planByStripe, schema, subscription } from "@ga/db";
 import { createTestDb, createUser } from "@ga/db/testing";
+import { initialState } from "@ga/engine";
 import { AdminService } from "@ga/proto/admin/v1/admin_pb";
 import { Account, BillingService, Interval } from "@ga/proto/billing/v1/billing_pb";
 import { LearningService } from "@ga/proto/learning/v1/learning_pb";
@@ -28,9 +29,11 @@ import {
   unusedValue,
 } from "./billing.ts";
 import { accountsKey, type ChildAccounts, dbKey, userIdKey } from "./context.ts";
+import { runTaskMessage, taskMessage } from "./convert.ts";
 import { learningService } from "./learning.ts";
 import { type FormStore, privacyService } from "./privacy.ts";
 import { localGateway, Registry } from "./registry.ts";
+import type { RunState } from "./runner.ts";
 
 const registry = await Registry.open([localGateway(compileMath())]);
 const COURSE = "algebra-foundations";
@@ -426,6 +429,25 @@ describe("plans", () => {
     await learning().chooseCourse({ courseId: COURSE });
     expect((await client(PrivacyService, "parent").getAccess({})).billing).toBe(true);
     expect((await dashboard()).free).toMatchObject({ lessons: FREE_LESSONS, lessonsLeft: FREE_LESSONS });
+    // The diagnostic, over the free part, asks as many questions at most as its card said, however long it runs.
+    const card = (await dashboard()).tasks[0]!;
+    const bound = (k: { case?: string; value?: unknown } | undefined) => {
+      const v = k?.case === "diagnostic" ? (k.value as { maxQuestions?: number; topics?: number }) : {};
+      return { max: v.maxQuestions, topics: v.topics };
+    };
+    const { session } = await learning().startTask({ courseId: COURSE, task: card, timeZone: "UTC" });
+    expect(card.kind.case).toBe("diagnostic");
+    expect(bound(session?.task?.kind)).toEqual(bound(card.kind));
+    const shown = await learning().getSession({ id: session!.id });
+    expect(bound(shown.session?.task?.kind)).toEqual(bound(card.kind));
+    // It does so whatever the course is narrowed to since: the bound was fixed when it began.
+    const row = (await getSession(db, await learnerOf("parent"), session!.id))!;
+    const entry = (await registry.course(COURSE))!;
+    const { scope } = entry.planner;
+    const kept = scope.topics.slice(0, Math.floor(scope.topics.length / 2));
+    const narrowed = { ...entry, planner: { ...entry.planner, scope: { ...scope, topics: kept, inCourse: new Set(kept) } } };
+    expect(bound(runTaskMessage(narrowed, row.state as RunState, initialState).kind)).toEqual(bound(card.kind));
+    expect(bound(taskMessage(narrowed, { kind: "diagnostic" }, initialState).kind)).not.toEqual(bound(card.kind));
     await client(AdminService, "root").grantPlan({ email: "parent@example.com", scope: SUBJECT, days: 7 });
     expect((await client(PrivacyService, "parent").getAccess({})).covered).toEqual([SUBJECT]);
     expect((await dashboard()).free).toBeUndefined();

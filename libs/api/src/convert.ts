@@ -3,6 +3,7 @@ import type { Figure, InputSpec, ItemDef, KnowledgePointLesson, PassageView, Pro
 import { MAX_SPEECH_SECONDS } from "@ga/content";
 import {
   byHeartPlan,
+  type DiagnosticProgress,
   diagnosticBound,
   diagnosticCandidates,
   diagnosticStart,
@@ -160,19 +161,27 @@ function fromCourse(c: CourseEntry, topic: string): { fromCourse?: ReturnType<ty
   return course ? { fromCourse: text(course.def.title) } : {};
 }
 
-/** taskMessage describes an engine task for the dashboard. */
-export function taskMessage(c: CourseEntry, task: Task, state: LearnerState): MessageInitShape<typeof TaskSchema> {
+/**
+ * taskMessage describes an engine task for the dashboard. A diagnostic under way gives its own progress, whose bound
+ * and topics were fixed when it began; one not begun is measured as it would begin now.
+ */
+export function taskMessage(
+  c: CourseEntry,
+  task: Task,
+  state: LearnerState,
+  begun?: DiagnosticProgress,
+): MessageInitShape<typeof TaskSchema> {
   const topic = (id: string) => c.subject.topics.get(id)!;
   switch (task.kind) {
     case "diagnostic": {
       const supplemental = task.supplemental === true;
-      const candidates = supplemental ? supplementalCandidates(c.planner, state) : diagnosticCandidates(c.planner, state);
-      return {
-        kind: {
-          case: "diagnostic",
-          value: { maxQuestions: diagnosticBound(diagnosticStart(c.planner, state, candidates)), supplemental, topics: candidates.length },
-        },
-      };
+      const candidates = begun
+        ? begun.candidates
+        : supplemental
+          ? supplementalCandidates(c.planner, state)
+          : diagnosticCandidates(c.planner, state);
+      const d = begun ?? diagnosticStart(c.planner, state, candidates);
+      return { kind: { case: "diagnostic", value: { maxQuestions: diagnosticBound(d), supplemental, topics: candidates.length } } };
     }
     case "lesson": {
       const t = topic(task.topic);
@@ -708,6 +717,11 @@ export interface EssayView {
   readonly feedback?: MessageInitShape<typeof FeedbackSchema>;
 }
 
+/** runTaskMessage describes the task of a session under way, a diagnostic by its own progress. */
+export function runTaskMessage(c: CourseEntry, run: RunState, state: LearnerState): MessageInitShape<typeof TaskSchema> {
+  return taskMessage(c, runTask(run), state, run.kind === "diagnostic" ? run.diagnostic : undefined);
+}
+
 /** sessionMessage describes a session: its task and its current question, its submitted essay, or its result. */
 export async function sessionMessage(
   c: CourseEntry,
@@ -720,7 +734,7 @@ export async function sessionMessage(
   itemsNow?: ItemsNow,
 ): Promise<MessageInitShape<typeof SessionSchema>> {
   const answered = run.kind === "quiz" && !run.result ? quizRun(run).slots.filter((s) => s.answer).length : run.asked.length;
-  const base = { id, courseId: c.id, task: taskMessage(c, runTask(run), state), answered };
+  const base = { id, courseId: c.id, task: runTaskMessage(c, run, state), answered };
   if (essay?.submitted) return { ...base, step: { case: "submitted", value: essay.submitted } };
   if (run.result) return { ...base, step: { case: "result", value: await result(c, run, state, essay?.feedback, guardian, itemsNow) } };
   const [q, behind] = await Promise.all([question(c, run, judging), trail(c, run)]);
