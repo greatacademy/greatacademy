@@ -2767,6 +2767,14 @@ export const notDrawn: readonly string[] = [
   "hybrid",
   "taxonomy",
   "genus",
+  "phylum",
+  "eon",
+  "geologic",
+  "genome",
+  "macabre",
+  "foreboding",
+  "grotesque",
+  "ghastly",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
