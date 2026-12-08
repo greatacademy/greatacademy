@@ -3104,6 +3104,14 @@ export const notDrawn: readonly string[] = [
   "slow down",
   "stick to",
   "look up",
+  "set aside",
+  "give away",
+  "get rid of",
+  "diagnosis",
+  "acute",
+  "immunity",
+  "antibiotic",
+  "transplant",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
