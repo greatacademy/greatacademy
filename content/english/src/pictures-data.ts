@@ -2386,6 +2386,19 @@ export const notDrawn: readonly string[] = [
   "volcanic",
   "magnitude",
   "metric",
+  "approximate",
+  "organelle",
+  "cellular",
+  "specialized",
+  "hormone",
+  "metabolism",
+  "respiration",
+  "photosynthesis",
+  "circulate",
+  "glucose",
+  "excrete",
+  "secrete",
+  "enzyme",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
