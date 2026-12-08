@@ -3129,6 +3129,22 @@ export const notDrawn: readonly string[] = [
   "radiation",
   "radium",
   "pure",
+  "botanical",
+  "genetic",
+  "biological",
+  "demonstrate",
+  "assess",
+  "identify",
+  "detect",
+  "simulate",
+  "wellbeing",
+  "anxiety",
+  "depression",
+  "therapist",
+  "counseling",
+  "cope",
+  "trauma",
+  "burnout",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
