@@ -786,6 +786,7 @@ export const illustrations: readonly string[] = [
   "word-exhaust",
   "word-exhibition",
   "word-explore",
+  "word-extension",
   "word-eye",
   "word-fabric",
   "word-face",
