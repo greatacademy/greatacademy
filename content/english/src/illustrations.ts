@@ -1495,6 +1495,7 @@ export const illustrations: readonly string[] = [
   "word-trader",
   "word-train",
   "word-tram",
+  "word-transformation",
   "word-trash",
   "word-travel",
   "word-tray",
