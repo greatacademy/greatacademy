@@ -2872,6 +2872,12 @@ export const notDrawn: readonly string[] = [
   "verbose",
   "succinct",
   "diction",
+  "donor",
+  "bloodstream",
+  "frequency",
+  "amplify",
+  "decibel",
+  "infrared",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
