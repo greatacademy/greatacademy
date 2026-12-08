@@ -1086,6 +1086,7 @@ export const illustrations: readonly string[] = [
   "word-man",
   "word-mansion",
   "word-mantle",
+  "word-manufacture",
   "word-manuscript",
   "word-map",
   "word-market",
