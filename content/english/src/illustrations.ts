@@ -1389,6 +1389,7 @@ export const illustrations: readonly string[] = [
   "word-protect",
   "word-provisions",
   "word-prune",
+  "word-publicity",
   "word-pudding",
   "word-pulley",
   "word-pumice",
