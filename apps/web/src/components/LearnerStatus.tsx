@@ -34,6 +34,7 @@ export function ActiveLine({ learner }: { learner: GuardedLearner }) {
 
 /** signText words a sign for the guardian. */
 export function signText(sign: Sign, m: Messages): string {
+  if (sign.kind === "decide") return m.warningDecide;
   if (sign.kind === "failing") return m.warningFailing;
   if (sign.kind === "rushing") return m.warningRushing;
   return m.warningInactive(sign.days);

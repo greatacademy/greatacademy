@@ -1,13 +1,16 @@
 import { type Client, Code, ConnectError, createClient, createRouterTransport, type Interceptor } from "@connectrpc/connect";
 import { createRng, generateProblem } from "@ga/content";
 import { compileMath } from "@ga/content-math";
-import { type Db, events, getSession, learnerFor, loadState } from "@ga/db";
+import { addGuardian, currentCourse, type Db, events, getSession, learnerFor, loadState, schema, setMarketLaunch } from "@ga/db";
 import { createTestDb, createUser } from "@ga/db/testing";
-import { applyEvent, DAY, defaultParams, initialState, type LearnerState, replay } from "@ga/engine";
+import { applyEvent, DAY, defaultParams, frontier, initialState, type LearnerState, replay } from "@ga/engine";
+import { AccountService } from "@ga/proto/account/v1/account_pb";
 import { CatalogService } from "@ga/proto/catalog/v1/catalog_pb";
 import { LearningService, type Session, TopicStatus } from "@ga/proto/learning/v1/learning_pb";
+import { eq } from "drizzle-orm";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 
+import { accountService } from "./account.ts";
 import { catalogService } from "./catalog.ts";
 import { dbKey, userIdKey } from "./context.ts";
 import { sessionMessage } from "./convert.ts";
@@ -27,6 +30,7 @@ let seed: number;
 let learning: Client<typeof LearningService>;
 let anonymous: Client<typeof LearningService>;
 let catalog: Client<typeof CatalogService>;
+let transport: (user?: string) => ReturnType<typeof createRouterTransport>;
 
 beforeEach(async () => {
   db = await createTestDb();
@@ -40,11 +44,12 @@ beforeEach(async () => {
     if (user) req.contextValues.set(userIdKey, user);
     return next(req);
   };
-  const transport = (user?: string) =>
+  transport = (user?: string) =>
     createRouterTransport(
       (router) => {
         router.service(CatalogService, catalogService(registry));
         router.service(LearningService, learningService({ registry, now: () => now, seed: () => seed++ }));
+        router.service(AccountService, accountService({ registry, now: () => now }));
       },
       {
         router: { interceptors: [auth] },
@@ -93,6 +98,27 @@ async function expectCode(p: Promise<unknown>, code: Code) {
     (e: unknown) => e,
   );
   expect(ConnectError.from(err).code).toBe(code);
+}
+
+/** placeKnowingUnits takes the course's diagnostic as a learner who knows its first `units` units and nothing after. */
+async function placeKnowingUnits(units: number) {
+  const knows = new Set(
+    (await registry.course(COURSE))!.course.def.units.slice(0, units).flatMap((u) => u.modules.flatMap((m) => m.topics)),
+  );
+  const dash = await learning.getDashboard({ courseId: COURSE });
+  let s = (await learning.startTask({ courseId: COURSE, task: dash.tasks[0] })).session!;
+  while (s.step.case === "question") {
+    const step = s.step.value;
+    const row = await getSession(db, await learnerFor(db, "u1"), s.id);
+    const topic = (row!.state as RunState).current!.topic;
+    s = (
+      await learning.submitAnswer(
+        knows.has(topic)
+          ? { sessionId: s.id, index: step.index, response: await correctAnswer(s) }
+          : { sessionId: s.id, index: step.index, skip: true },
+      )
+    ).session!;
+  }
 }
 
 async function skipToLessons() {
@@ -197,11 +223,11 @@ describe("LearningService", () => {
     expect(after.stats?.learned).toBe(knows.size);
     const firstLesson = after.tasks.find((t) => t.kind.case === "lesson");
     expect(firstLesson?.kind.case === "lesson" && firstLesson.kind.value.topicId).toBe("one-step-equations-addition");
-    // The report stands until the course is kept or another taken.
-    expect(after.report).toMatchObject({ placed: knows.size, total: 20 });
+    // A report that recommends no other course asks nothing: the course is kept without an answer.
+    expect(after.report).toBeUndefined();
+    expect(after.awaitingGuardian).toBe(false);
     expect(after.canDecide).toBe(true);
-    await learning.keepCourse({ courseId: COURSE });
-    expect((await learning.getDashboard({ courseId: COURSE })).report).toBeUndefined();
+    expect((await currentCourse(db, await learnerFor(db, "u1"), COURSE))?.decided).toBe(true);
 
     // Another course of the subject has its own diagnostic, over the topics not placed yet.
     await learning.chooseCourse({ courseId: "prealgebra" });
@@ -271,6 +297,8 @@ describe("LearningService", () => {
     const placed = await learning.getDashboard({ courseId: COURSE });
     expect(placed.courseId).toBe(COURSE);
     expect(placed.report?.recommended).toBe("algebra-i");
+    // Finished, but a course follows: the learner is promoted once the report is answered, not congratulated.
+    expect(placed.finished).toBe(false);
     await learning.keepCourse({ courseId: COURSE });
 
     const promoted = await learning.getDashboard({ courseId: COURSE });
@@ -285,6 +313,62 @@ describe("LearningService", () => {
     // Starting work in the new course settles the promotion.
     await learning.startTask({ courseId: "algebra-i", task: promoted.tasks[0] });
     expect((await learning.getDashboard({ courseId: "algebra-i" })).promotedFrom).toBe("");
+  });
+
+  it("holds a learner who does not choose their course while a report that recommends another waits for their guardian", async () => {
+    await learning.chooseCourse({ courseId: COURSE });
+    // The learner turns out a teen whom a guardian follows: the guardian chooses their course.
+    const learnerId = await learnerFor(db, "u1");
+    await setMarketLaunch(db, { country: "US", minorsOpen: true, updatedAt: new Date(now), updatedBy: "root" });
+    await db.update(schema.learner).set({ band: "teen" }).where(eq(schema.learner.userId, "u1"));
+    await createUser(db, "parent");
+    await addGuardian(db, "parent", learnerId);
+
+    // Knowing most of the course, the diagnostic recommends the course after it.
+    await placeKnowingUnits(3);
+    const held = await learning.getDashboard({ courseId: COURSE });
+    expect(held.report?.recommended).toBe("algebra-i");
+    expect(held.canDecide).toBe(false);
+    expect(held.awaitingGuardian).toBe(true);
+    expect(held.tasks.every((t) => t.kind.case === "review")).toBe(true);
+    // No lesson starts meanwhile, though one is open.
+    const c = (await registry.course(COURSE))!;
+    const { state: s } = await loadState(db, learnerId, "math", initialState);
+    const open = frontier(c.planner, s);
+    expect(open.length).toBeGreaterThan(0);
+    await expectCode(
+      learning.startTask({ courseId: COURSE, task: { kind: { case: "lesson", value: { topicId: open[0]! } } } }),
+      Code.FailedPrecondition,
+    );
+    await expectCode(learning.keepCourse({ courseId: COURSE }), Code.PermissionDenied);
+
+    // The guardian sees the report waiting, on the list of learners and on the learner's dashboard, and answers it.
+    const parentLearning = createClient(LearningService, transport("parent"));
+    const parentAccount = createClient(AccountService, transport("parent"));
+    const [listed] = (await parentAccount.listGuardedLearners({ timeZone: "UTC" })).learners;
+    expect(listed?.enrollments.map((e) => [e.courseId, e.awaitingDecision])).toEqual([[COURSE, true]]);
+    const seen = await parentLearning.getDashboard({ courseId: COURSE, learnerId });
+    expect(seen.report?.recommended).toBe(held.report?.recommended);
+    expect(seen.canDecide).toBe(true);
+    expect(seen.awaitingGuardian).toBe(true);
+    await parentLearning.keepCourse({ courseId: COURSE, learnerId });
+
+    const free = await learning.getDashboard({ courseId: COURSE });
+    expect(free.report).toBeUndefined();
+    expect(free.awaitingGuardian).toBe(false);
+    expect(free.tasks.some((t) => t.kind.case === "lesson")).toBe(true);
+    const [after] = (await parentAccount.listGuardedLearners({ timeZone: "UTC" })).learners;
+    expect(after?.enrollments[0]?.awaitingDecision).toBe(false);
+  });
+
+  it("does not hold a learner who chooses their course: the report waits for them", async () => {
+    await learning.chooseCourse({ courseId: COURSE });
+    await placeKnowingUnits(3);
+    const placed = await learning.getDashboard({ courseId: COURSE });
+    expect(placed.report?.recommended).toBe("algebra-i");
+    expect(placed.canDecide).toBe(true);
+    expect(placed.awaitingGuardian).toBe(false);
+    expect(placed.tasks.some((t) => t.kind.case === "lesson")).toBe(true);
   });
 
   it("keeps a learner on the honors route only while they keep its pace", async () => {

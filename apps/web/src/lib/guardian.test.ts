@@ -48,6 +48,12 @@ describe("signsOf", () => {
     ]);
   });
 
+  it("tells of a diagnostic report waiting for the guardian's answer first", () => {
+    const waiting = learner(NOW - 4 * DAY);
+    waiting.enrollments[0]!.awaitingDecision = true;
+    expect(signsOf(waiting, NOW)).toEqual([{ kind: "decide" }, { kind: "inactive", days: 4 }]);
+  });
+
   it("does not call a learner who never started inactive", () => {
     expect(signsOf(learner(0), NOW)).toEqual([]);
   });

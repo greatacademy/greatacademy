@@ -7,11 +7,15 @@ const DAY = 86_400_000;
 const inactiveDays = 3;
 
 /** Sign is something about a learner that a guardian may want to look at. */
-export type Sign = { kind: "failing" } | { kind: "rushing" } | { kind: "inactive"; days: number };
+export type Sign = { kind: "decide" } | { kind: "failing" } | { kind: "rushing" } | { kind: "inactive"; days: number };
 
-/** signsOf lists what is worth a guardian's look: often failed lessons, rushed tasks, and days away from a course. */
+/**
+ * signsOf lists what is worth a guardian's look: a diagnostic report waiting for their answer, often failed lessons,
+ * rushed tasks, and days away from a course.
+ */
 export function signsOf(learner: GuardedLearner, now: number): Sign[] {
   const signs: Sign[] = [];
+  if (learner.enrollments.some((e) => e.awaitingDecision)) signs.push({ kind: "decide" });
   const recent = learner.recent;
   if (recent && recent.lessons >= 3 && recent.failedLessons * 10 > recent.lessons) signs.push({ kind: "failing" });
   if (recent?.blownOff) signs.push({ kind: "rushing" });

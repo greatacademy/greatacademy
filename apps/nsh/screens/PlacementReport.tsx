@@ -70,6 +70,9 @@ export function PlacementReport(props: { dash: GetDashboardResponse; learnerId?:
           <Text style={{ color: colors().ink, fontSize: 15, fontWeight: "600" }}>
             {r().recommended ? (r().earlier ? m().reportEarlier : m().reportLater)(title(r().recommended)) : m().reportStay}
           </Text>
+          <If when={props.learnerId && props.dash.awaitingGuardian}>
+            <Muted>{m().reportHolds}</Muted>
+          </If>
           <If when={choice.error()}>
             <ErrorNote message={choice.error()} />
           </If>
@@ -114,6 +117,21 @@ export function StartEarlier(props: { dash: GetDashboardResponse; learnerId?: st
             onPress={() => void choice.choose(props.dash.startEarlier)}
           />
         </If>
+      </Card>
+    </If>
+  );
+}
+
+/**
+ * AwaitingGuardian tells a learner who does not choose their course that a diagnostic report recommending another waits
+ * for their guardian, and that only reviews go on meanwhile, as on the web.
+ */
+export function AwaitingGuardian(props: { dash: GetDashboardResponse; learnerId?: string }) {
+  return (
+    <If when={props.dash.awaitingGuardian && !props.learnerId}>
+      <Card tone="warn">
+        <Text style={{ color: colors().warn, fontSize: 17, fontWeight: "600" }}>{m().awaitingTitle}</Text>
+        <Text style={{ color: colors().ink, fontSize: 15 }}>{m().awaitingBody}</Text>
       </Card>
     </If>
   );

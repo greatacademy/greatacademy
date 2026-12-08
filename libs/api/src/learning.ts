@@ -6,7 +6,6 @@ import {
   chooseCourse,
   completedSessions,
   conversationEvents,
-  courseLessons,
   createJudgment,
   createSession,
   currentCourse,
@@ -20,21 +19,18 @@ import {
   essaySessions,
   fixedReports,
   getSession,
-  guardiansOf,
   isGuardian,
   type JudgmentRow,
   judgedConversations,
   latestJudgment,
   learnedTopics,
   learnerFor,
-  placedEvent,
   recallSessions,
   reopenPlacement,
   type SessionRow,
   saveDraft,
   settlePromotion,
   speakingOffUntil,
-  subjectCourses,
   subjectSettings,
   topicSessions,
   updateSession,
@@ -44,24 +40,17 @@ import {
   conversationCandidates,
   conversationDone,
   courseFinished,
-  courseRoute,
-  courseStanding,
   coursesAfter,
   diagnosticCandidates,
   diagnosticDue,
   frontier,
-  isKnown,
-  keepsPace,
   type LearnerState,
   memory,
-  nextCourse,
   nextTasks,
   openFaces,
-  placementAdvice,
   type RecallState,
   remainingXp,
   retakeEvent,
-  routeTarget,
   supplementalCandidates,
   supplementalDue,
   type Task,
@@ -71,7 +60,7 @@ import { criterionKey } from "@ga/judge";
 import type { LearningService, Task as TaskMessage } from "@ga/proto/learning/v1/learning_pb";
 
 import { FREE_LESSONS, planCovers } from "./billing.ts";
-import { accessOf, requireStudy, speechRoute, studiedToday } from "./capabilities.ts";
+import { requireStudy, studiedToday } from "./capabilities.ts";
 import { dbKey, userIdKey } from "./context.ts";
 import { playableConversation } from "./conversation.ts";
 import {
@@ -90,6 +79,16 @@ import {
 import { requireJudgingQuota } from "./costs.ts";
 import { ESSAY_NOTICE_MS, essayRun, essayTopics, finishEssay, judgeEssay } from "./essays.ts";
 import { forLearner, type JudgingDeps, judgedCriteria, runJudgment, viewJudgment } from "./judging.ts";
+import {
+  followingOf,
+  foundationsLeft,
+  learnerDecides,
+  promote,
+  routeOf,
+  settledCourse,
+  speakingWaits,
+  waitingReport,
+} from "./placement.ts";
 import { courseStats, strengthOf, topicStatus, unitStats } from "./progress.ts";
 import type { CourseEntry, Registry } from "./registry.ts";
 import { placeOf, reportContent } from "./reports.ts";
@@ -116,7 +115,7 @@ import {
 } from "./runner.ts";
 import { appendTo, learnerState, settleAnswer } from "./sessions.ts";
 import { speakingTime } from "./speaking-time.ts";
-import { hearRecording, SPEAKING_OFF_FOREVER, setSpeaking, speakingAvailable, speakingOff, speakingUntil, spokenTopics } from "./speech.ts";
+import { hearRecording, SPEAKING_OFF_FOREVER, setSpeaking, speakingAvailable, speakingOff, speakingUntil } from "./speech.ts";
 import { xpSummary } from "./summary.ts";
 
 /** maxDailyGoal bounds a weekday's goal, far above what anyone studies in a day. */
@@ -145,31 +144,6 @@ const sequenceSide = 3;
 
 /** historyLength bounds the finished sessions a learner's history lists. */
 const historyLength = 100;
-
-/** placementReport sums up what a course's diagnostic found, with the course it recommends (docs/learning-engine.md §9). */
-function placementReport(
-  c: CourseEntry,
-  s: LearnerState,
-  placed: { known: readonly string[]; tested: readonly string[]; missed?: readonly string[] },
-  route: SequenceDef | undefined,
-) {
-  const own = c.course.topics;
-  const known = new Set(placed.known);
-  const advice = placementAdvice(c.planner, c.index, s, { known: placed.known, tested: placed.tested, missed: placed.missed ?? [] }, route);
-  return {
-    placed: own.filter((id) => known.has(id)).length,
-    total: own.length,
-    foundations: foundationsLeft(c, s),
-    recommended: advice.kind === "stay" ? "" : advice.course,
-    earlier: advice.kind === "earlier",
-  };
-}
-
-/** foundationsLeft counts the course's foundations the learner has not shown they know. */
-function foundationsLeft(c: CourseEntry, s: LearnerState): number {
-  const { scope } = c.planner;
-  return scope.topics.filter((id) => !scope.inCourse.has(id) && !scope.assumed.has(id) && !isKnown(c.planner, s, id)).length;
-}
 
 /**
  * startEarlier is the course a learner new to the subject may start with instead: while the diagnostic is due and the
@@ -204,18 +178,6 @@ export interface LearningDeps {
   readonly version?: string;
   /** voice tells that the voice service is configured; without it no conversation is offered on the path. */
   readonly voice?: boolean;
-}
-
-/**
- * speakingWaits tells whether spoken topics of a course are left unlearned only because the learner turned speaking
- * off: the course is not finished then, since they come back when speaking does.
- */
-async function speakingWaits(db: Db, full: CourseEntry, learnerId: string, s: LearnerState, now: number): Promise<boolean> {
-  if (!(await speakingOff(db, learnerId, now))) return false;
-  for (const g of spokenTopics(full)) {
-    if (g.ids.some((id) => !s.topics[id]?.learned) && (await speechRoute(db, "stt", g.language, learnerId, now, g.verbatim))) return true;
-  }
-  return false;
 }
 
 /** speakingOf tells whether spoken topics are taught to a learner, and whether a speech service serves them at all. */
@@ -299,9 +261,7 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
    * end date: a guardian of the learner, or the learner themself when an adult, or a teen no guardian follows.
    */
   const canDecide = async (db: Db, learnerId: string, guardian: boolean) => {
-    if (guardian) return true;
-    const band = (await accessOf(db, learnerId, deps.now())).age.band;
-    return band === "adult" || (band === "teen" && (await guardiansOf(db, learnerId)).length === 0);
+    return guardian || learnerDecides(db, learnerId, deps.now());
   };
 
   /** free tells whether a learner studies only the free part of a subject: billing is on and no plan covers it (docs/billing.md §1). */
@@ -515,61 +475,6 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
 
   const rng = (): Rng => createRng(deps.seed());
 
-  /**
-   * routeOf finds the route a learner follows from their current course of a subject and how well they are doing in
-   * it (docs/learning-engine.md §9), with the courses they took before it and the course they set out to take, if
-   * they moved back from one and the route still leads to it.
-   */
-  const routeOf = async (db: Db, learnerId: string, c: CourseEntry) => {
-    const taken = (await subjectCourses(db, learnerId, c.subject.def.id)).filter((id) => id !== c.id);
-    const aim = (await subjectSettings(db, learnerId, c.subject.def.id)).targetCourseId;
-    const aimed = aim && aim !== c.id && c.index.courses.has(aim) ? aim : undefined;
-    const p = c.ctx.params;
-    const { state: s } = await state(db, learnerId, c);
-    const standing = courseStanding(p, s, await courseLessons(db, learnerId, c.subject.def.id, c.id, p.standingLessons));
-    const route = courseRoute(c.index, c.id, taken, aimed, keepsPace(p, standing));
-    return { taken, target: routeTarget(c.index, route, aimed), route };
-  };
-
-  /** placedReport gives the diagnostic report of a learner's current course while it waits for an answer. */
-  const placedReport = async (db: Db, learnerId: string, c: CourseEntry, s: LearnerState, decided: boolean) => {
-    if (decided || diagnosticDue(c.planner, s)) return undefined;
-    const placed = await placedEvent(db, learnerId, c.subject.def.id, c.id);
-    return placed && (placed.tested.length > 0 || (placed.missed?.length ?? 0) > 0) ? placed : undefined;
-  };
-
-  /**
-   * promote moves a learner who finished their current course on to the course they are promoted into
-   * (docs/learning-engine.md §9) and returns it; it returns undefined when they stay: when no course follows, or while
-   * the course's diagnostic report, which may recommend the next course itself, waits for an answer.
-   */
-  const promote = async (
-    db: Db,
-    learnerId: string,
-    c: CourseEntry,
-    s: LearnerState,
-    now: number,
-    decided: boolean,
-  ): Promise<string | undefined> => {
-    if (!courseFinished(c.planner, s) || (await speakingWaits(db, await course(c.id), learnerId, s, now))) return undefined;
-    if (await placedReport(db, learnerId, c, s, decided)) return undefined;
-    const { route, target } = await routeOf(db, learnerId, c);
-    const next = nextCourse(c.index, route, c.id, target);
-    const entry = next ? await registry.course(next) : undefined;
-    if (!next || !entry || entry.course.def.retired) return undefined;
-    const at = new Date(now);
-    const subjectId = c.subject.def.id;
-    await db.transaction(async (tx) => {
-      await decidePlacement(tx, learnerId, c.id, at);
-      await updateSubjectSettings(tx, learnerId, subjectId, {
-        endDate: null,
-        ...((next === target || !target) && { targetCourseId: null }),
-      });
-      await chooseCourse(tx, learnerId, subjectId, next, at, c.id);
-    });
-    return next;
-  };
-
   /** dashboard is GetDashboard: a learner who finished the course is promoted first, and the dashboard is the next course's. */
   const dashboard = async (req: { courseId: string; learnerId: string; timeZone: string }, ctx: HandlerContext) => {
     const { db, c, learnerId, guardian, free: isFree, decided, promotedFrom } = await current(ctx, req.courseId, req.learnerId);
@@ -577,7 +482,7 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
     const waiting = await settleEssays(db, c, learnerId, now);
     const left = await lessonsLeft(db, learnerId, c.subject.def.id, isFree);
     const { state: s, items: recall } = await state(db, learnerId, c);
-    const promoted = await promote(db, learnerId, c, s, now, decided);
+    const promoted = await promote(db, registry, learnerId, c, s, now, decided);
     if (promoted) return dashboard({ ...req, courseId: promoted }, ctx);
     const active = await activeSession(db, learnerId, c.id);
     const essays = await essaySessions(db, learnerId, c.id, essayTopics(c), new Date(now - ESSAY_NOTICE_MS));
@@ -586,14 +491,33 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
     const settings = await subjectSettings(db, learnerId, c.subject.def.id);
     const { route } = await routeOf(db, learnerId, c);
     const diagnosed = !diagnosticDue(c.planner, s);
-    const placed = await placedReport(db, learnerId, c, s, decided);
-    const report = placed && placementReport(c, s, placed, route);
+    const report = await waitingReport(db, learnerId, c, s, decided, now);
+    // A report that recommends another course waits for the learner's guardian when the learner does not choose their
+    // course; meanwhile only reviews are offered.
+    const awaitingGuardian = !!report && !(await learnerDecides(db, learnerId, now));
     const foundations = foundationsLeft(c, s);
+    // A finished course stays current only when no course follows it: the learner is promoted otherwise, once its report
+    // is answered.
+    const finished =
+      !report &&
+      courseFinished(c.planner, s) &&
+      !(await speakingWaits(db, await course(c.id), learnerId, s, now)) &&
+      !(await followingOf(db, registry, learnerId, c));
+    const tasks = offered(
+      c,
+      s,
+      now,
+      waiting,
+      await draftTopics(db, learnerId, c.id),
+      left,
+      awaitingGuardian ? undefined : await playable(db, c, learnerId, s, isFree, now),
+    );
     return {
       courseId: c.id,
       diagnosed,
       ...(report && { report }),
-      finished: courseFinished(c.planner, s) && !(await speakingWaits(db, await course(c.id), learnerId, s, now)),
+      awaitingGuardian,
+      finished,
       promotedFrom,
       canDecide: await canDecide(db, learnerId, guardian),
       subjectId: c.subject.def.id,
@@ -601,15 +525,7 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
       endDate: settings.endDate ?? "",
       foundations,
       startEarlier: startEarlier(c, diagnosed, foundations, route),
-      tasks: offered(
-        c,
-        s,
-        now,
-        waiting,
-        await draftTopics(db, learnerId, c.id),
-        left,
-        await playable(db, c, learnerId, s, isFree, now),
-      ).map((t) => taskMessage(c, t, s)),
+      tasks: (awaitingGuardian ? tasks.filter((t) => t.kind === "review") : tasks).map((t) => taskMessage(c, t, s)),
       ...(c.ctx.items && { byHeart: await byHeartNow(db, learnerId, c, s, recall, now, run) }),
       ...(isFree && { free: { lessons: freeLessons, lessonsLeft: left } }),
       essays: essays.map((row) => ({
@@ -636,21 +552,15 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
       for (const e of await currentCourses(db, learnerId)) {
         const entry = await registry.course(e.courseId);
         if (!entry) continue;
-        // The learner's own view, as on the dashboard: without the topics no route may judge for them, or that their plan leaves out.
+        // The learner's own view, as on the dashboard: without the topics no route may judge for them, or that their plan
+        // leaves out, and promoted through the courses they finished, so that the profile names the course.
         const isFree = await free(db, learnerId, e.subjectId, now);
-        let c = await forLearner(db, entry, learnerId, now, isFree);
-        let { state: s } = await state(db, learnerId, c);
-        // A learner who finished the course is promoted, as the dashboard would, so that the profile names the course.
-        let decided = e.decided;
-        for (let next = await promote(db, learnerId, c, s, now, decided); next; next = await promote(db, learnerId, c, s, now, decided)) {
-          c = await forLearner(db, await course(next), learnerId, now, isFree);
-          ({ state: s } = await state(db, learnerId, c));
-          decided = (await currentCourse(db, learnerId, next))?.decided ?? false;
-        }
+        const { c, s, report } = await settledCourse(db, registry, learnerId, entry, e.decided, now, isFree);
         list.push({
           courseId: c.id,
           subjectId: e.subjectId,
           stats: courseStats(c.planner, c.ctx.params, s, now),
+          awaitingDecision: !!report,
           xp: await xpSummary(db, learnerId, now, req.timeZone, e.subjectId),
         });
       }
@@ -886,7 +796,7 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
     },
 
     async startTask(req, ctx) {
-      const { db, c, learnerId, free: isFree, promotedFrom } = await current(ctx, req.courseId);
+      const { db, c, learnerId, free: isFree, decided, promotedFrom } = await current(ctx, req.courseId);
       const now = deps.now();
       if (promotedFrom) await settlePromotion(db, learnerId, c.id);
       const left = await lessonsLeft(db, learnerId, c.subject.def.id, isFree);
@@ -903,7 +813,11 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
           ),
         );
         const { state: s } = await state(tx, learnerId, c, true);
-        const task = offered(c, s, now, waiting, await draftTopics(tx, learnerId, c.id), left).find((t) => sameTask(req.task, t));
+        // While a report that recommends another course waits for the learner's guardian, only reviews start.
+        const holding = !(await learnerDecides(tx, learnerId, now)) && !!(await waitingReport(tx, learnerId, c, s, decided, now));
+        const task = offered(c, s, now, waiting, await draftTopics(tx, learnerId, c.id), left).find(
+          (t) => sameTask(req.task, t) && (!holding || t.kind === "review"),
+        );
         if (!task) throw new ConnectError("that task is not offered now", Code.FailedPrecondition);
         const started = startRun(c, task, s, now, rng());
         // A lesson or review does not ask again what the learner's latest ones on the topic asked.

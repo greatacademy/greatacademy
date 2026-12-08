@@ -1,5 +1,5 @@
 import type { GetDashboardResponse } from "@ga/proto/learning/v1/learning_pb";
-import { Compass, GraduationCap } from "@phosphor-icons/react";
+import { Compass, GraduationCap, HourglassMedium } from "@phosphor-icons/react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { Link } from "@tanstack/react-router";
 import { useEffect } from "react";
@@ -69,6 +69,7 @@ export function PlacementReport({ d, learnerId }: { d: GetDashboardResponse; lea
         </div>
       )}
       <p className="font-medium">{advice}</p>
+      {learnerId && d.awaitingGuardian && <p className="text-sm text-muted">{m.reportHolds}</p>}
       {failed && <ErrorNote message={m.error} />}
       <div className="flex flex-wrap gap-3">
         {r.recommended && (
@@ -107,6 +108,23 @@ export function StartEarlier({ d, learnerId }: { d: GetDashboardResponse; learne
       ) : (
         <p className="text-sm text-muted">{m.earlierAskGuardian}</p>
       )}
+    </Card>
+  );
+}
+
+/**
+ * AwaitingGuardian tells a learner who does not choose their course that a diagnostic report recommending another waits
+ * for their guardian, and that only reviews go on meanwhile (docs/learning-engine.md §9).
+ */
+export function AwaitingGuardian({ d, learnerId }: { d: GetDashboardResponse; learnerId?: string }) {
+  const { m } = useI18n();
+  if (!d.awaitingGuardian || learnerId) return null;
+  return (
+    <Card className="space-y-2 border-warn/40 bg-warn-soft">
+      <h2 className="flex items-center gap-2 text-lg font-semibold">
+        <HourglassMedium size={22} weight="duotone" className="text-warn" /> {m.awaitingTitle}
+      </h2>
+      <p className="text-sm">{m.awaitingBody}</p>
     </Card>
   );
 }

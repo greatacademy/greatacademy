@@ -129,7 +129,7 @@ export function createApi(services: Services): Api {
   const judging = config.aiKeysSecret ? { judging: { aiKeysSecret: config.aiKeysSecret } } : {};
   const router = createConnectRouter({ interceptors: [logUnexpected] });
   router.service(CatalogService, catalogService(registry));
-  router.service(AccountService, accountService({ registry, now: Date.now }));
+  router.service(AccountService, accountService({ registry, now: Date.now, billing }));
   router.service(
     LearningService,
     learningService({

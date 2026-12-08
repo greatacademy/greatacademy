@@ -39,9 +39,11 @@ import { type QualifiedRoute, qualifyingRoute, requireStudy, speechRoute } from 
 import { dbKey, userIdKey } from "./context.ts";
 import { judgeEndedConversation } from "./conversation-judging.ts";
 import { illustrationPath, text } from "./convert.ts";
-import type { JudgingDeps } from "./judging.ts";
+import { forLearner, type JudgingDeps } from "./judging.ts";
+import { learnerDecides, waitingReport } from "./placement.ts";
 import type { CourseEntry, Registry } from "./registry.ts";
 import { decryptSecret } from "./secrets.ts";
+import { learnerState } from "./sessions.ts";
 import { speakingTime } from "./speaking-time.ts";
 
 /** TICKET_LIFETIME_SECS is how long a ticket for the voice service is valid. */
@@ -289,6 +291,14 @@ export function conversationService(deps: ConversationDeps): ServiceImpl<typeof 
         throw new ConnectError(`conversations are not available: speech-${left.limit}`, Code.ResourceExhausted);
       if (!(await conversationRoute(db, def, learnerId, now)))
         throw new ConnectError("conversations are not available: no-route", Code.FailedPrecondition);
+      // While a report that recommends another course waits for the learner's guardian, only reviews start.
+      if (!(await learnerDecides(db, learnerId, now))) {
+        const narrowed = await forLearner(db, c, learnerId, now);
+        const { state: s } = await learnerState(db, learnerId, narrowed);
+        const decided = (await currentCourse(db, learnerId, c.id))?.decided ?? false;
+        if (await waitingReport(db, learnerId, narrowed, s, decided, now))
+          throw new ConnectError("conversations are not available: awaiting-guardian", Code.FailedPrecondition);
+      }
       const row = await createConversation(db, {
         learnerId,
         subjectId: c.subject.def.id,

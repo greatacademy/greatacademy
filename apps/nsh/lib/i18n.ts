@@ -596,6 +596,11 @@ const messages = {
       "Every topic of this course is learned, and no course follows it; reviews keep it fresh. Another course can be chosen from the catalog.",
     courseDoneBrowse: "Browse courses",
     courseDoneAsk: "Ask your guardian to choose another course.",
+    awaitingTitle: "Waiting for your guardian",
+    awaitingBody:
+      "The diagnostic recommends another course. Until your guardian answers it, new lessons wait; the reviews that are due go on.",
+    reportHolds: "Until you answer, the learner only does the reviews that are due.",
+    awaitingDecision: "A diagnostic report waits for your answer.",
     promotedTitle: (course: string) => `On to ${course}`,
     promotedBody: (from: string) =>
       `You finished ${from}, so you moved on to the course that follows it. Topics learned there count here too.`,
@@ -1296,6 +1301,10 @@ const messages = {
     courseDoneBody: "这门课的所有知识点都已学会，也没有后续课程；复习会帮你保持记忆。可以从课程目录中另选一门课。",
     courseDoneBrowse: "浏览课程",
     courseDoneAsk: "请监护人另选一门课。",
+    awaitingTitle: "等待监护人确认",
+    awaitingBody: "诊断建议换一门课。在监护人确认之前，新课暂停，到期的复习照常进行。",
+    reportHolds: "在你确认之前，孩子只能做到期的复习。",
+    awaitingDecision: "诊断结果在等你确认。",
     promotedTitle: (course: string) => `进入${course}`,
     promotedBody: (from: string) => `你学完了${from}，已进入接下来的课程。在那门课中学会的知识点，在这里同样计为已学会。`,
     lastDays: "最近 14 天",

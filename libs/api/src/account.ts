@@ -14,7 +14,6 @@ import {
   learnerFor,
   learnerSettings,
   leaveWeek,
-  loadState,
   recentEvents,
   removeGuardian,
   setLeagues,
@@ -22,11 +21,12 @@ import {
   takeGuardianInvite,
   usernameTaken,
 } from "@ga/db";
-import { DAY, initialState, leagueZones, type LeagueOutcome as Outcome, rankMembers, WEEK, weekStart } from "@ga/engine";
+import { DAY, leagueZones, type LeagueOutcome as Outcome, rankMembers, WEEK, weekStart } from "@ga/engine";
 import { type AccountService, type GuardedLearnerSchema, LeagueOutcome } from "@ga/proto/account/v1/account_pb";
-
+import { planCovers } from "./billing.ts";
 import { dbKey, userIdKey } from "./context.ts";
 import { joinLeague, leaguePlace } from "./league.ts";
+import { settledCourse } from "./placement.ts";
 import { courseStats } from "./progress.ts";
 import type { Registry } from "./registry.ts";
 import { xpSummary } from "./summary.ts";
@@ -39,6 +39,8 @@ export interface AccountDeps {
   readonly registry: Registry;
   /** now is the clock, in milliseconds since the epoch. */
   now(): number;
+  /** billing limits a learner to a subject's free part until a plan covers it (docs/billing.md §1, §6). */
+  readonly billing?: boolean;
 }
 
 /** usernamePattern is what a username may be: 3 to 20 letters, digits, underscores or hyphens, of any script. */
@@ -93,15 +95,25 @@ export function accountService(deps: AccountDeps): ServiceImpl<typeof AccountSer
     return db;
   };
 
-  /** courses lists a learner's courses that still exist, most recently worked on first, with their standing. */
+  /**
+   * courses lists a learner's courses that still exist, most recently worked on first, with their standing as the
+   * learner's dashboard gives it: narrowed to what they can be taught, promoted through the courses they finished, and
+   * whether a diagnostic report waits for an answer.
+   */
   const courses = async (db: Db, learnerId: string) => {
     const now = deps.now();
     const list = [];
     for (const e of await currentCourses(db, learnerId)) {
-      const c = await registry.course(e.courseId);
-      if (!c) continue;
-      const { state } = await loadState(db, learnerId, c.subject.def.id, initialState);
-      list.push({ courseId: c.id, subjectId: e.subjectId, stats: courseStats(c.planner, c.ctx.params, state, now) });
+      const entry = await registry.course(e.courseId);
+      if (!entry) continue;
+      const free = !!deps.billing && !(await planCovers(db, learnerId, e.subjectId, now));
+      const { c, s, report } = await settledCourse(db, registry, learnerId, entry, e.decided, now, free);
+      list.push({
+        courseId: c.id,
+        subjectId: e.subjectId,
+        stats: courseStats(c.planner, c.ctx.params, s, now),
+        awaitingDecision: !!report,
+      });
     }
     return list;
   };

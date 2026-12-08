@@ -18,7 +18,7 @@ import { CourseBar } from "./CourseMap.tsx";
 import { SubjectStart } from "./CourseTab.tsx";
 import { openFinished, sessionKey } from "./History.tsx";
 import { firstPageReady } from "./Launch.tsx";
-import { CourseDone, PlacementReport, Promoted, StartEarlier } from "./PlacementReport.tsx";
+import { AwaitingGuardian, CourseDone, PlacementReport, Promoted, StartEarlier } from "./PlacementReport.tsx";
 import { FixedReports } from "./ReportProblem.tsx";
 import { EarnedCard, ForecastCard, LeagueCard, useDashboard, WeeklyGoals } from "./SubjectCards.tsx";
 import { describeTask, sameTask, TaskCard } from "./TaskCard.tsx";
@@ -470,6 +470,7 @@ function Today(props: {
                 <FixedReports visible={props.visible} />
               </If>
               <PlacementReport dash={d()} learnerId={props.place.learnerId} onAnswered={props.onAnswered} />
+              <AwaitingGuardian dash={d()} learnerId={props.place.learnerId} />
               <StartEarlier dash={d()} learnerId={props.place.learnerId} onChosen={props.onAnswered} />
               <CourseDone dash={d()} />
               <FreePart dash={d()} />
@@ -488,7 +489,13 @@ function Today(props: {
               </If>
               {/* The path, as on the web: the task to do now, lit, and those after it in order, then the last tasks done,
                   the latest first, on one line. */}
-              <Path label={<PathLabel>{m().nextUp}</PathLabel>}>
+              <Path
+                label={
+                  <If when={d().active || d().tasks.length > 0 || !d().awaitingGuardian}>
+                    <PathLabel>{m().nextUp}</PathLabel>
+                  </If>
+                }
+              >
                 <If when={d().active?.task}>
                   {(task) => (
                     <PathRow node={<PathNode state="now" />}>
@@ -521,7 +528,7 @@ function Today(props: {
                     );
                   }}
                 </Each>
-                <If when={!d().active && d().tasks.length === 0}>
+                <If when={!d().active && d().tasks.length === 0 && !d().awaitingGuardian}>
                   <View style={{ paddingLeft: NODE + 12 }}>
                     <Muted>{m().nothingToDo}</Muted>
                   </View>

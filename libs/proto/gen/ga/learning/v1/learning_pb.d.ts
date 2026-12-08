@@ -111,6 +111,14 @@ export declare type Enrollment = Message<"ga.learning.v1.Enrollment"> & {
    * @generated from field: ga.learning.v1.XpSummary xp = 4;
    */
   xp?: XpSummary | undefined;
+
+  /**
+   * awaiting_decision tells that the course's diagnostic report recommends another
+   * course and waits for the learner's supervisor to answer it.
+   *
+   * @generated from field: bool awaiting_decision = 5;
+   */
+  awaitingDecision: boolean;
 };
 
 /**
@@ -621,6 +629,15 @@ export declare type GetDashboardResponse = Message<"ga.learning.v1.GetDashboardR
    * @generated from field: optional ga.learning.v1.ByHeart by_heart = 22;
    */
   byHeart?: ByHeart | undefined;
+
+  /**
+   * awaiting_guardian tells that the diagnostic report recommends another course and
+   * the learner, who does not choose their course, waits for their guardian to answer
+   * it: until then only reviews are offered.
+   *
+   * @generated from field: bool awaiting_guardian = 23;
+   */
+  awaitingGuardian: boolean;
 };
 
 /**

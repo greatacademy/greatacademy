@@ -93,6 +93,9 @@ export function Learners() {
                                     <Muted>
                                       {`${m().subjectToday(e().xp?.today ?? 0, e().xp?.goalToday ?? 0)} · ${m().subjectWeek(e().xp?.week ?? 0, e().xp?.goalWeek ?? 0)}`}
                                     </Muted>
+                                    <If when={e().awaitingDecision}>
+                                      <Text style={{ color: colors().warn, fontSize: 14 }}>{m().awaitingDecision}</Text>
+                                    </If>
                                   </View>
                                 </View>
                               );

@@ -686,6 +686,11 @@ const messages = {
       `This course also needs ${n} topics of earlier courses. The diagnostic finds the ones already known so they are skipped; without it, all of them are taught first. To start from the beginning, ${title} is the better place.`,
     earlierSwitch: (title: string) => `Start with ${title}`,
     earlierAskGuardian: "Your guardian may change your course.",
+    awaitingTitle: "Waiting for your guardian",
+    awaitingBody:
+      "The diagnostic recommends another course. Until your guardian answers it, new lessons wait; the reviews that are due go on.",
+    reportHolds: "Until you answer, the learner only does the reviews that are due.",
+    warningDecide: "A diagnostic report waits for your answer: open the learner to choose the course they start with.",
     courseDone: "Course complete",
     courseDoneBody:
       "Every topic of this course is learned, and no course follows it; reviews keep it fresh. Another course can be chosen from the catalog.",
@@ -1436,6 +1441,10 @@ const messages = {
       `这门课还需要前面课程的 ${n} 个知识点。诊断会找出已经掌握的，把它们跳过；不做诊断的话，这些都要先学一遍。如果从零开始，「${title}」是更好的起点。`,
     earlierSwitch: (title: string) => `从「${title}」开始`,
     earlierAskGuardian: "监护人可以为你换课。",
+    awaitingTitle: "等待监护人确认",
+    awaitingBody: "诊断建议换一门课。在监护人确认之前，新课暂停，到期的复习照常进行。",
+    reportHolds: "在你确认之前，孩子只能做到期的复习。",
+    warningDecide: "诊断结果在等你确认：打开孩子的页面，决定从哪门课开始。",
     courseDone: "课程完成",
     courseDoneBody: "这门课的所有知识点都已学会，也没有后续课程；复习会帮你保持记忆。可以从课程目录中另选一门课。",
     courseDoneBrowse: "浏览课程",

@@ -221,7 +221,10 @@ export type PlacementAdvice =
  * (one skipped) recommends nothing. Gaps count only where the answers showed
  * them: a topic answered wrongly and everything that depends on it, since
  * placement counts unresolved topics as not known to err on the side of
- * teaching, which says nothing about where the learner stands.
+ * teaching, which says nothing about where the learner stands. How much of
+ * the course is known counts only the course's topics in the planner's scope,
+ * which leaves out those the learner cannot be taught, as the course's
+ * progress does.
  */
 export function placementAdvice(
   pl: Planner,
@@ -236,8 +239,9 @@ export function placementAdvice(
   const course = index.courses.get(pl.scope.course);
   if (!course) return { kind: "stay" };
 
-  const total = course.topics.reduce((sum, id) => sum + xp(id), 0);
-  const known = course.topics.reduce((sum, id) => sum + (isKnown(pl, state, id) ? xp(id) : 0), 0);
+  const own = course.topics.filter((id) => pl.scope.inCourse.has(id));
+  const total = own.reduce((sum, id) => sum + xp(id), 0);
+  const known = own.reduce((sum, id) => sum + (isKnown(pl, state, id) ? xp(id) : 0), 0);
   const after = followingCourse(index, route, course.def.id);
   if (after && total > 0 && known >= pl.params.adviceAheadShare * total) return { kind: "later", course: after };
 

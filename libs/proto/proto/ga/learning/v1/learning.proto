@@ -122,6 +122,9 @@ message Enrollment {
   string subject_id = 3;
   // xp is the learner's XP in the subject, against the subject's goals.
   XpSummary xp = 4;
+  // awaiting_decision tells that the course's diagnostic report recommends another
+  // course and waits for the learner's supervisor to answer it.
+  bool awaiting_decision = 5;
 }
 
 // Goals are the XP to earn on each weekday in a subject.
@@ -258,6 +261,10 @@ message GetDashboardResponse {
   optional FreeAllowance free = 21;
   // by_heart counts the learner's items kept by heart; unset in a subject without items.
   optional ByHeart by_heart = 22;
+  // awaiting_guardian tells that the diagnostic report recommends another course and
+  // the learner, who does not choose their course, waits for their guardian to answer
+  // it: until then only reviews are offered.
+  bool awaiting_guardian = 23;
 }
 
 // ByHeart counts a learner's items kept by heart in a subject.

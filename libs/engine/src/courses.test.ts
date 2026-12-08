@@ -124,6 +124,19 @@ describe("placementAdvice", () => {
     const p = { known: [...ids("p", 1, 10), ...ids("q", 1, 9)], tested: ["q9"], missed: ["q10"] };
     expect(placementAdvice(planner("mid"), index, placed("mid", p), p)).toEqual({ kind: "later", course: "top" });
   });
+
+  it("counts only the topics the learner can be taught", () => {
+    const p = { known: [...ids("p", 1, 10), ...ids("q", 1, 7)], tested: ["q7"], missed: [] };
+    expect(placementAdvice(planner("mid"), index, placed("mid", p), p)).toEqual({ kind: "stay" });
+    // Without q8–q10, which this learner cannot be taught, the course is all but known.
+    const full = planner("mid");
+    const off = new Set(ids("q", 8, 10));
+    const narrowed: Planner = {
+      ...full,
+      scope: { ...full.scope, inCourse: new Set([...full.scope.inCourse].filter((id) => !off.has(id))) },
+    };
+    expect(placementAdvice(narrowed, index, placed("mid", p), p)).toEqual({ kind: "later", course: "top" });
+  });
 });
 
 describe("courseFinished", () => {

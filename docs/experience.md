@@ -124,10 +124,10 @@ The header holds the logo, the subject chip with the switcher, the subject's thr
 | Weekly goals | Learn, Progress | The XP to earn on each weekday in this subject. |
 | End date | Learn, Progress | When the course should be finished; the forecast then says whether the pace is enough and what daily XP would be. |
 
-A guardian makes these decisions on the learner's page, which has the same subject switcher and shows the learner's Learn, Progress and Course pages read-only, with the decisions enabled. A learner who is not their own supervisor sees each decision's current value and the words "Your guardian decides", without a control; the diagnostic report, which only asks for a decision, is not shown to them at all.
+A guardian makes these decisions on the learner's page, which has the same subject switcher and shows the learner's Learn, Progress and Course pages read-only, with the decisions enabled. A learner who is not their own supervisor sees each decision's current value and the words "Your guardian decides", without a control; the diagnostic report, which only asks for a decision, is not shown to them at all. While a report that recommends another course waits, such a learner does only the reviews that are due, and their Learn page says their guardian decides ([Learning engine §9](learning-engine.md#9-diagnostic)).
 
 ## 6. Guardians
 
-The guardian's list shows each learner with their subjects' chips and, per subject, today's and this week's XP against the goals. A learner's page opens on the subject most recently worked in.
+The guardian's list shows each learner with their subjects' chips and, per subject, the course's progress as the learner's own page counts it, today's and this week's XP against the goals, and a note when a diagnostic report waits for the guardian's answer. A learner's page opens on the subject most recently worked in.
 
 From the learner's recent tasks, whose See all turns to the history on their Progress page, and from that history a guardian opens any finished task, read-only, with only a way back: its result as the learner saw it, and for a diagnostic each question with the answer given and the solution, which the learner's own result does not list ([Learning engine §9](learning-engine.md#9-diagnostic)). A task in progress does not open.
