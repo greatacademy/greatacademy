@@ -51,7 +51,7 @@ import { ItemCard } from "./ItemCard.tsx";
 import { Listen } from "./Listen.tsx";
 import { blurMathField, MathKeyboard, mathKeyboardHeight } from "./MathKeyboard.tsx";
 import { type ReportPlace, ReportProblem } from "./ReportProblem.tsx";
-import { FigureView, Rich } from "./Rich.tsx";
+import { FigureView, Rich, webPages } from "./Rich.tsx";
 import { ReadAloud, Sounds, spokenPassage } from "./Sounds.tsx";
 import { SpeechFlow } from "./Speech.tsx";
 import { StepArrow, StepsBar } from "./Steps.tsx";
@@ -644,10 +644,10 @@ function StepsFlow(props: {
     else inView.set(Math.min(Math.max(0, row?.index ?? 0), liveAt()));
   };
   // A new step scrolled to smoothly is scrolled to once the stream's layout is still, the step before it moved into
-  // the steps above and measured: scrolled to at once, the scroll toward where it was would be turned back. On Android
-  // the step is shown at once, as soon as the stream is laid out: its pages are built while it is scrolled to, and the
-  // scroll there stutters. The stream keeps following the step as the steps above it are measured, until the learner
-  // scrolls or opens another step.
+  // the steps above and measured: scrolled to at once, the scroll toward where it was would be turned back. On Android a
+  // step shown in web views is shown at once, as soon as the stream is laid out: its pages are built while it is
+  // scrolled to, and the scroll there stutters. The stream keeps following the step as the steps above it are measured,
+  // until the learner scrolls or opens another step.
   let following = false;
   let smoothly = false;
   let liveTop = Number.NaN;
@@ -690,7 +690,7 @@ function StepsFlow(props: {
       const smooth = underWay;
       underWay = true;
       following = smooth || liveAt() > 0;
-      smoothly = smooth && !reduceMotion() && platform.os !== "android";
+      smoothly = smooth && !reduceMotion() && !(platform.os === "android" && webPages() > 0);
       if (following) follow();
     });
   });
