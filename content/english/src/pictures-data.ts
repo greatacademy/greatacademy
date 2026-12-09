@@ -3669,6 +3669,23 @@ export const notDrawn: readonly string[] = [
   "investigation",
   "interrogate",
   "warrant",
+  "raid",
+  "informant",
+  "governance",
+  "bureaucracy",
+  "bureaucratic",
+  "servant",
+  "administration",
+  "administrative",
+  "jurisdiction",
+  "disobedience",
+  "resistance",
+  "riot",
+  "mobilize",
+  "grassroots",
+  "constitute",
+  "compliance",
+  "terminate",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
