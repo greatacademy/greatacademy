@@ -3468,6 +3468,17 @@ export const notDrawn: readonly string[] = [
   "myth",
   "mythology",
   "superstition",
+  "superstitious",
+  "taboo",
+  "etiquette",
+  "ancestral",
+  "sacred",
+  "preservation",
+  "curator",
+  "authentic",
+  "craftsmanship",
+  "literary",
+  "phrase",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
