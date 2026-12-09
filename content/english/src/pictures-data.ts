@@ -3437,6 +3437,23 @@ export const notDrawn: readonly string[] = [
   "politician",
   "consultant",
   "applicant",
+  "determination",
+  "persistence",
+  "patience",
+  "self-discipline",
+  "decent",
+  "genuine",
+  "pleasant",
+  "sincerely",
+  "gifted",
+  "harmonious",
+  "ethnic",
+  "ethnicity",
+  "integration",
+  "multicultural",
+  "cosmopolitan",
+  "indigenous",
+  "globalization",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
