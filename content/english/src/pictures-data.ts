@@ -3573,6 +3573,19 @@ export const notDrawn: readonly string[] = [
   "specification",
   "feasible",
   "feasibility",
+  "commercialize",
+  "telecommunications",
+  "broadband",
+  "transmission",
+  "streaming",
+  "latency",
+  "interface",
+  "compatible",
+  "domain",
+  "input",
+  "item",
+  "mode",
+  "dynamic",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
