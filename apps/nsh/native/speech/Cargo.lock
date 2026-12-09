@@ -972,7 +972,7 @@ dependencies = [
 [[package]]
 name = "nsh-base"
 version = "0.9.0"
-source = "git+https://github.com/greatacademy/nsh?rev=b92f7161a9d3f7e1a64826dcf328e092ba97c585#b92f7161a9d3f7e1a64826dcf328e092ba97c585"
+source = "git+https://github.com/greatacademy/nsh?rev=2b9bcbb5908113d4585fd653943bad200ac53819#2b9bcbb5908113d4585fd653943bad200ac53819"
 dependencies = [
  "chrono",
  "html5ever",
@@ -991,7 +991,7 @@ dependencies = [
 [[package]]
 name = "nsh-core"
 version = "0.9.0"
-source = "git+https://github.com/greatacademy/nsh?rev=b92f7161a9d3f7e1a64826dcf328e092ba97c585#b92f7161a9d3f7e1a64826dcf328e092ba97c585"
+source = "git+https://github.com/greatacademy/nsh?rev=2b9bcbb5908113d4585fd653943bad200ac53819#2b9bcbb5908113d4585fd653943bad200ac53819"
 dependencies = [
  "cap-std",
  "crc32fast",
@@ -1020,7 +1020,7 @@ dependencies = [
 [[package]]
 name = "nsh-engine"
 version = "0.9.0"
-source = "git+https://github.com/greatacademy/nsh?rev=b92f7161a9d3f7e1a64826dcf328e092ba97c585#b92f7161a9d3f7e1a64826dcf328e092ba97c585"
+source = "git+https://github.com/greatacademy/nsh?rev=2b9bcbb5908113d4585fd653943bad200ac53819#2b9bcbb5908113d4585fd653943bad200ac53819"
 dependencies = [
  "crossbeam-channel",
  "env_filter",
@@ -1038,7 +1038,7 @@ dependencies = [
 [[package]]
 name = "nsh-macros"
 version = "0.9.0"
-source = "git+https://github.com/greatacademy/nsh?rev=b92f7161a9d3f7e1a64826dcf328e092ba97c585#b92f7161a9d3f7e1a64826dcf328e092ba97c585"
+source = "git+https://github.com/greatacademy/nsh?rev=2b9bcbb5908113d4585fd653943bad200ac53819#2b9bcbb5908113d4585fd653943bad200ac53819"
 dependencies = [
  "imagesize",
  "proc-macro2",
@@ -1051,7 +1051,7 @@ dependencies = [
 [[package]]
 name = "nsh-platform-android"
 version = "0.9.0"
-source = "git+https://github.com/greatacademy/nsh?rev=b92f7161a9d3f7e1a64826dcf328e092ba97c585#b92f7161a9d3f7e1a64826dcf328e092ba97c585"
+source = "git+https://github.com/greatacademy/nsh?rev=2b9bcbb5908113d4585fd653943bad200ac53819#2b9bcbb5908113d4585fd653943bad200ac53819"
 dependencies = [
  "jni",
  "libc",
