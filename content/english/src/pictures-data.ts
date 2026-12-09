@@ -4068,6 +4068,20 @@ export const notDrawn: readonly string[] = [
   "attrition",
   "carnage",
   "conscript",
+  "pacifist",
+  "insurgency",
+  "reprisal",
+  "devastation",
+  "lament",
+  "reminiscence",
+  "memorialize",
+  "atrocity",
+  "obliterate",
+  "oblivion",
+  "vestige",
+  "remembrance",
+  "requiem",
+  "pollutant",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
