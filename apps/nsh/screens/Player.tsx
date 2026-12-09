@@ -643,16 +643,22 @@ function StepsFlow(props: {
     if (here.pagePosition.y - view.pagePosition.y <= view.bounds.size.height / 3) inView.set(-1);
     else inView.set(Math.min(Math.max(0, row?.index ?? 0), liveAt()));
   };
-  // A new step is scrolled to once the stream's layout is still, the step before it moved into the steps above and
-  // measured: scrolled to at once, a scroll toward where it was would be turned back. The stream keeps following the
-  // step as the steps above it are measured, until the learner scrolls or opens another step. On Android the step is
-  // shown at once: its pages are built while it is scrolled to, and the scroll there stutters.
+  // A new step scrolled to smoothly is scrolled to once the stream's layout is still, the step before it moved into
+  // the steps above and measured: scrolled to at once, the scroll toward where it was would be turned back. On Android
+  // the step is shown at once, as soon as the stream is laid out: its pages are built while it is scrolled to, and the
+  // scroll there stutters. The stream keeps following the step as the steps above it are measured, until the learner
+  // scrolls or opens another step.
   let following = false;
   let smoothly = false;
   let liveTop = Number.NaN;
   let settle: ReturnType<typeof setTimeout> | undefined;
   const follow = () => {
     clearTimeout(settle);
+    // Shown at once, the step is shown as the stream is laid out, before the steps above it are drawn again.
+    if (!smoothly) {
+      mark?.reveal({ vertical: "start", animated: false });
+      return;
+    }
     settle = setTimeout(() => {
       if (following) mark?.reveal({ vertical: "start", animated: smoothly });
     }, SETTLE_MS);
