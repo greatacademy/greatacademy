@@ -3544,6 +3544,17 @@ export const notDrawn: readonly string[] = [
   "loophole",
   "colonize",
   "colonization",
+  "habitable",
+  "cosmic",
+  "extraterrestrial",
+  "infrastructure",
+  "high-speed",
+  "ride-sharing",
+  "commuter",
+  "carpool",
+  "logistics",
+  "dependence",
+  "dependent",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
