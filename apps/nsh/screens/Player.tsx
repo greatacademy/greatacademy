@@ -4,7 +4,6 @@ import {
   type AnsweredPart,
   type AnsweredQuestion,
   type Feedback,
-  ItemFace,
   type ItemView,
   type KnowledgePointIntro,
   type Passage,
@@ -21,8 +20,11 @@ import {
   cleanup,
   computed,
   createMotion,
+  effect,
   type JSX,
   keymap,
+  List,
+  type ListRef,
   platform,
   reduceMotion,
   resource,
@@ -30,7 +32,9 @@ import {
   type ScrollRef,
   signal,
   Text,
+  untracked,
   View,
+  type ViewRef,
 } from "nsh";
 import { AlertDialog, NavPage } from "nsh/base";
 import lightning from "../assets/icons/lightning.svg";
@@ -81,30 +85,6 @@ function taskLabel(session: Session): string {
 function clock(ms: number): string {
   const seconds = Math.max(0, Math.ceil(ms / 1000));
   return `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, "0")}`;
-}
-
-/** stepLabel names the task and where in it the question asked now is. */
-function stepLabel(session: Session, question: Question): string {
-  const lesson = question.lesson;
-  const task = session.task?.kind;
-  const recall = question.recall;
-  // A By Heart session counts its items and names the face asked, as on the web.
-  if (recall) {
-    const face = recall.again
-      ? m().byHeartAgain
-      : recall.face === ItemFace.RECOGNIZE
-        ? m().faceRecognize
-        : recall.face === ItemFace.PRODUCE
-          ? m().faceProduce
-          : m().faceRecall;
-    return `${m().byHeartStep(recall.step + 1, recall.steps)} · ${face}`;
-  }
-  const at = lesson
-    ? m().step(lesson.knowledgePoint + 1, lesson.knowledgePoints)
-    : task?.case === "diagnostic"
-      ? m().questionUpTo(question.index + 1, task.value.maxQuestions)
-      : m().question(question.index + 1, question.total);
-  return at;
 }
 
 /**
@@ -537,51 +517,63 @@ function PassageReport(props: { session: Session }) {
   return <ReportProblem place={{ courseId: props.session.courseId, sessionId: props.session.id, step: "passage" }} />;
 }
 
-/** LookBack shows a step gone through, read only, with the way back to the step now. */
-function LookBack(props: { session: Session; question: Question; target: StepTarget; onBack: () => void }) {
+/** stepId names a step of the stream for as long as it shows, as on the web: the question asked keeps its name as it turns into its answer. */
+const stepId = (t: StepTarget, asking: number): string =>
+  t.kind === "intro" || t.kind === "example" ? `${t.kind}-${t.knowledgePoint}` : `question-${t.kind === "answered" ? t.index : asking}`;
+
+/** STEP_GUESS is the height of a step gone through before it is measured, in points. */
+const STEP_GUESS = 480;
+/** STEP_ROOM is the room kept above a step scrolled to, under the bar. */
+const STEP_ROOM = 16;
+
+/** PastStep is a step gone through, read only, in the stream above the step now. */
+function PastStep(props: { session: Session; question: Question; target: StepTarget }) {
   const target = props.target;
   const seen =
     target.kind === "intro" || target.kind === "example" ? introOf(props.session, props.question, target.knowledgePoint) : undefined;
   const answered = target.kind === "answered" ? props.session.trail?.answered.find((a) => a.index === target.index) : undefined;
   return (
-    <Body>
-      <View style={{ backgroundColor: colors().surface, borderColor: colors().line, borderRadius: 10, borderWidth: 1, padding: 10 }}>
-        <Muted>{target.kind === "answered" ? m().lookingBack : target.kind === "example" ? m().workedExample : m().stepIntro}</Muted>
-      </View>
+    <View style={{ gap: 12 }}>
       <If when={seen}>{(intro) => (target.kind === "intro" ? <IntroCard intro={intro()} /> : <ExampleCard intro={intro()} />)}</If>
       <If when={answered}>{(shown) => <AnsweredView answered={shown()} />}</If>
       <ReportProblem place={stepPlace(props.session, props.question, target)} />
-      <Actions>
-        <Action label={m().backToCurrent} onPress={props.onBack} />
-      </Actions>
-    </Body>
+    </View>
   );
 }
 
 /**
- * StepsFlow is a session answered a question at a time, under its bar of steps, as on the web: a lesson's knowledge
- * point opens with its explanation and worked example, one step each, and the steps gone through may be looked at
- * again, read only, with the bar, its arrows or ← and →, while the step now keeps what was written.
+ * StepsFlow is a session answered a question at a time, under its bar of steps, as on the web: one stream of steps,
+ * each new one added below those gone through and scrolled to, a lesson's knowledge point opening with its
+ * explanation and worked example, one step each. The steps gone through stay above, read only, in a list that draws
+ * only those near the view; the bar, its arrows or ← and → scroll to them, while the step now keeps what was written.
  */
 function StepsFlow(props: {
-  session: Session;
-  question: Question;
+  session: () => Session;
+  question: () => Question;
   answered: () => Answered | undefined;
   onAnswered: OnAnswered;
   onContinue: () => void;
   onClose: () => void;
   subject: Subject | undefined;
 }) {
-  const { session, question } = props;
-  const lesson = question.lesson;
-  const header = () => <PlayerHeader session={session} subject={props.subject} at={stepLabel(session, question)} />;
-  const intro = question.intro && question.earlier.length === 0 && !question.judging ? question.intro : undefined;
-  const stage = signal<Stage>(intro ? "intro" : "question");
-  const viewing = signal<StepTarget | undefined>(undefined);
-  const task = session.task?.kind;
-  const parts = (question.problem?.parts ?? 0) > 1 ? (question.problem?.parts ?? 1) : 1;
+  const asked = computed(() => `${props.question().index}:${props.question().problem?.part ?? 0}`);
+  const intro = computed(() => {
+    const question = props.question();
+    return question.intro && question.earlier.length === 0 && !question.judging ? question.intro : undefined;
+  });
+  // The stage belongs to the question asked: a new question starts at its explanation where it brings one.
+  const staged = signal<{ asked: string; stage: Stage } | undefined>(undefined);
+  const stage = computed((): Stage => {
+    const now = staged();
+    return now?.asked === asked() ? now.stage : intro() ? "intro" : "question";
+  });
   const groups = computed(() => {
+    const session = props.session();
+    const question = props.question();
+    const lesson = question.lesson;
+    const task = session.task?.kind;
     const pending = props.answered();
+    const parts = (question.problem?.parts ?? 0) > 1 ? (question.problem?.parts ?? 1) : 1;
     return sessionSteps({
       // A By Heart session shows its steps as a review does: a segment a question, judged at once.
       // A conversation is never played here: it has a page of its own.
@@ -614,37 +606,87 @@ function StepsFlow(props: {
   });
   const live = computed((): StepTarget => {
     const now = stage();
+    const lesson = props.question().lesson;
     return now === "question" || !lesson ? { kind: "current" } : { kind: now, knowledgePoint: lesson.knowledgePoint };
   });
-  const looking = computed(() => viewing() ?? live());
+  // The stream is every step that may be opened, in the bar's order: those gone through, then the one now.
   const targets = computed(() => stepTargets(groups()));
-  const at = computed(() => targets().findIndex((t) => sameTarget(t, looking())));
-  const open = (t: StepTarget | undefined) => {
-    if (t) viewing.set(sameTarget(t, live()) ? undefined : t);
+  const liveAt = computed(() =>
+    Math.max(
+      0,
+      targets().findIndex((t) => sameTarget(t, live())),
+    ),
+  );
+  const past = computed(() => targets().slice(0, liveAt()));
+  // The step now, named so that it is drawn afresh when another takes its place, and only then.
+  const now = computed(() => ({ target: live(), key: `${asked()}:${stepId(live(), props.question().index)}` }));
+  const advance = () => {
+    const at = stage();
+    if (at === "intro") staged.set({ asked: asked(), stage: intro()?.example ? "example" : "question" });
+    else if (at === "example") staged.set({ asked: asked(), stage: "question" });
   };
-  const previous = () => (at() > 0 ? open(targets()[at() - 1]) : undefined);
-  const next = () => (at() >= 0 && at() < targets().length - 1 ? open(targets()[at() + 1]) : undefined);
+
+  let scroller: ScrollRef | undefined;
+  let list: ListRef | undefined;
+  let liveView: ViewRef | undefined;
+  let mark: ViewRef | undefined;
+  // The view's height: the step now is at least as tall, so that it can be scrolled to the top under the bar.
+  const viewport = signal(0);
+  // The step in view, for the bar: the step now while its top is near the top of the view, else the step gone through there.
+  const inView = signal(-1);
+  const looking = computed(() => targets()[inView() < 0 ? liveAt() : inView()] ?? live());
+  const place = async () => {
+    const [view, here, row] = await Promise.all([scroller?.measure(), liveView?.measure(), list?.measureScrollPosition()]);
+    if (!view || !here) return;
+    if (here.pagePosition.y - view.pagePosition.y <= view.bounds.size.height / 3) inView.set(-1);
+    else inView.set(Math.min(Math.max(0, row?.index ?? 0), liveAt()));
+  };
+  const scrollTo = (i: number) => {
+    inView.set(i >= liveAt() ? -1 : i);
+    if (i >= liveAt()) mark?.reveal({ vertical: "start", animated: !reduceMotion() });
+    else list?.scrollToIndex({ index: i, viewOffset: STEP_ROOM, animated: !reduceMotion() });
+  };
+  const open = (t: StepTarget | undefined) => {
+    const i = t ? targets().findIndex((x) => sameTarget(x, t)) : -1;
+    if (i >= 0) scrollTo(i);
+  };
+  const at = () => (inView() < 0 ? liveAt() : inView());
+  const previous = () => (at() > 0 ? scrollTo(at() - 1) : undefined);
+  const next = () => (at() < targets().length - 1 ? scrollTo(at() + 1) : undefined);
   keymap.bind("left", previous, { when: "notEditing" });
   keymap.bind("right", next, { when: "notEditing" });
-  const advance = () => {
-    const now = stage();
-    if (now === "intro") stage.set(intro?.example ? "example" : "question");
-    else if (now === "example") stage.set("question");
-  };
+  // Each new step is scrolled to: smoothly once the stream is under way, at once when it opens on a step after
+  // others, and an opening first step leaves the stream at its top, the task's title in view.
+  let underWay = false;
+  effect(() => {
+    now();
+    untracked(() => {
+      inView.set(-1);
+      const smooth = underWay;
+      underWay = true;
+      if (smooth) mark?.reveal({ vertical: "start", animated: !reduceMotion() });
+      else if (liveAt() > 0) setTimeout(() => mark?.reveal({ vertical: "start", animated: false }), 0);
+    });
+  });
   // Return moves on on a keyboard, as the main button does, but never checks an answer: pressed by mistake, it would
   // judge one half written. Mod with Return checks it, in an input too.
   let answer: ((check: boolean) => void) | undefined;
   keymap.bind(
     "enter",
     () => {
-      if (viewing()) viewing.set(undefined);
-      else if (stage() !== "question") advance();
+      if (stage() !== "question") advance();
       else answer?.(false);
     },
     { when: "notEditing" },
   );
   keymap.bind("mod+enter", () => {
-    if (!viewing() && stage() === "question") answer?.(true);
+    if (stage() === "question") answer?.(true);
+  });
+  // Far enough down to show the math keyboard's field above it; the view stops at the end.
+  const toEnd = () => setTimeout(() => scroller?.scrollTo({ y: 100_000, animated: true }), 50);
+  const scenario = computed(() => {
+    const problem = props.question().problem;
+    return stage() === "question" && (problem?.parts ?? 0) > 1 ? problem?.scenario : undefined;
   });
   return (
     <>
@@ -654,62 +696,93 @@ function StepsFlow(props: {
           looking={looking()}
           onOpen={open}
           onPrevious={at() > 0 ? previous : undefined}
-          onNext={at() >= 0 && at() < targets().length - 1 ? next : undefined}
+          onNext={at() < targets().length - 1 ? next : undefined}
         />
       </FocusBar>
-      {/* A step looked back at replaces the view, keyed so that each opens afresh. */}
-      <Each of={viewing() ? [viewing() as StepTarget] : []} key={(t) => JSON.stringify(t)}>
-        {(target) => <LookBack session={session} question={question} target={target()} onBack={() => viewing.set(undefined)} />}
-      </Each>
-      {/* The step now stays as it was, hidden, while another is looked at. */}
-      <View style={{ display: viewing() ? "none" : "flex", flex: 1 }}>
-        <If when={intro && stage() === "intro" ? intro : undefined}>
-          {(shown) => (
-            <>
-              <Body>
-                {header()}
-                <Entering motion="fadeInUp">
-                  <IntroCard intro={shown()} />
-                </Entering>
-                <Actions>
-                  <Action label={shown().example ? m().next : m().gotIt} onPress={advance} />
-                </Actions>
-                <ReportProblem place={stepPlace(session, question, { kind: "intro", knowledgePoint: shown().index })} />
-              </Body>
-            </>
-          )}
-        </If>
-        <If when={intro?.example && stage() === "example" ? intro : undefined}>
-          {(shown) => (
-            <>
-              <Body>
-                {header()}
-                <Entering motion="fadeInUp">
-                  <ExampleCard intro={shown()} />
-                </Entering>
-                <Actions>
-                  <Action label={m().gotIt} onPress={advance} />
-                </Actions>
-                <ReportProblem place={stepPlace(session, question, { kind: "example", knowledgePoint: shown().index })} />
-              </Body>
-            </>
-          )}
-        </If>
-        <If when={stage() === "question"}>
-          <QuestionFlow
-            session={session}
-            question={question}
-            answered={props.answered}
-            onAnswered={props.onAnswered}
-            onContinue={props.onContinue}
-            paused={() => !!viewing()}
-            header={header}
-            onEnter={(run) => {
-              answer = run;
-            }}
-          />
-        </If>
-      </View>
+      <If when={scenario()}>{(shown) => <ScenarioCard scenario={shown()} />}</If>
+      <Scroll
+        ref={(node) => (scroller = node)}
+        style={{ flex: 1 }}
+        keyboardDismissMode="on-drag"
+        keyboardShouldPersistTaps="handled"
+        onLayout={(e) => viewport.set(e.bounds.size.height)}
+        onScroll={() => void place()}
+        scrollEventThrottle={100}
+      >
+        <View
+          onPress={blurMathField}
+          style={{ alignSelf: "center", flexGrow: 1, gap: 16, maxWidth: 720, padding: 16, paddingBottom: 48, width: "100%" }}
+        >
+          {/* The task's title and a reading task's passage head the stream once, as on the web. */}
+          <PlayerHeader session={props.session()} subject={props.subject} />
+          <If when={props.question().passage}>
+            {(passage) => (
+              <>
+                <Card>
+                  <WorkLine passage={passage()} />
+                  <Illustration path={passage().illustration} />
+                  <PassageListen passage={passage()} />
+                  <Text style={{ color: colors().ink, fontSize: 18, lineHeight: 28 }}>{passage().body}</Text>
+                </Card>
+                <PassageReport session={props.session()} />
+              </>
+            )}
+          </If>
+          <List
+            ref={(node) => (list = node)}
+            viewport="parent"
+            each={past()}
+            keyExtractor={(t) => stepId(t, props.question().index)}
+            estimatedItemSize={STEP_GUESS}
+            contentStyle={{ gap: 16 }}
+          >
+            {/* A row's cell is reused for other steps: what it shows is drawn afresh for each. */}
+            {(item) => (
+              <Each of={[item()]} key={(t) => stepId(t, props.question().index)}>
+                {(target) => <PastStep session={props.session()} question={props.question()} target={target()} />}
+              </Each>
+            )}
+          </List>
+          <View ref={(node) => (liveView = node)} style={{ gap: 16, minHeight: Math.max(0, viewport() - 48 - STEP_ROOM) }}>
+            {/* Scrolled to rather than the step itself, so that a little room is left above the step under the bar. */}
+            <View ref={(node) => (mark = node)} style={{ height: 1, left: 0, position: "absolute", top: -STEP_ROOM, width: 1 }} />
+            <Each of={[now()]} key={(step) => step.key}>
+              {(step) => {
+                const target = step().target;
+                const shown =
+                  target.kind === "intro" || target.kind === "example"
+                    ? introOf(props.session(), props.question(), target.knowledgePoint)
+                    : undefined;
+                if (target.kind === "current" || !shown)
+                  return (
+                    <QuestionFlow
+                      session={props.session()}
+                      question={props.question()}
+                      answered={props.answered}
+                      onAnswered={props.onAnswered}
+                      onContinue={props.onContinue}
+                      onKeyboard={toEnd}
+                      onEnter={(run) => {
+                        answer = run;
+                      }}
+                    />
+                  );
+                return (
+                  <View style={{ gap: 16 }}>
+                    <Entering motion="fadeInUp">
+                      {target.kind === "intro" ? <IntroCard intro={shown} /> : <ExampleCard intro={shown} />}
+                    </Entering>
+                    <Actions>
+                      <Action label={target.kind === "intro" && shown.example ? m().next : m().gotIt} onPress={advance} />
+                    </Actions>
+                    <ReportProblem place={stepPlace(props.session(), props.question(), target)} />
+                  </View>
+                );
+              }}
+            </Each>
+          </View>
+        </View>
+      </Scroll>
     </>
   );
 }
@@ -744,11 +817,10 @@ function QuestionFlow(props: {
   answered: () => Answered | undefined;
   onAnswered: OnAnswered;
   onContinue: () => void;
-  /** paused is true while another step is looked at: the answer then takes no keys. */
-  paused: () => boolean;
+  /** onKeyboard brings the answer above the math keyboard as it shows. */
+  onKeyboard: () => void;
   /** onEnter hands the flow's way on by Return, to the flow of steps, which binds the key: with check, it checks the answer. */
   onEnter: (run: (check: boolean) => void) => void;
-  header: () => JSX.Element;
 }) {
   const question = props.question;
   const problem = question.problem;
@@ -776,13 +848,8 @@ function QuestionFlow(props: {
       busy.set(false);
     }
   };
-  let scroll: ScrollRef | undefined;
-  // Far enough down to show what was added below, the verdict or the math keyboard; the view stops at the end.
-  const toEnd = () => setTimeout(() => scroll?.scrollTo({ y: 100_000, animated: true }), 50);
-  const answered: OnAnswered = (feedback, next, given, item) => {
-    props.onAnswered(feedback, next, given, item);
-    if (feedback) toEnd();
-  };
+  // The verdict shows in the card where the answer was given: the page stays where it is, as on the web.
+  const answered = props.onAnswered;
   // timeUp sends what is written when a quiz's time runs out, even nothing, and the quiz ends.
   const send = async (skip: boolean, timeUp = false) => {
     if (writing || speech || busy() || props.answered() || (!skip && !timeUp && response().trim() === "")) return;
@@ -815,103 +882,86 @@ function QuestionFlow(props: {
     else if (check) void send(false);
   });
   return (
-    <>
-      <If when={scenario}>{(shown) => <ScenarioCard scenario={shown()} />}</If>
-      <Body ref={(node) => (scroll = node)}>
-        {props.header()}
-        <If when={question.passage}>
-          {(passage) => (
-            <Card>
-              <WorkLine passage={passage()} />
-              <Illustration path={passage().illustration} />
-              <PassageListen passage={passage()} />
-              <Text style={{ color: colors().ink, fontSize: 18, lineHeight: 28 }}>{passage().body}</Text>
-            </Card>
-          )}
-        </If>
-        <If when={question.passage}>
-          <PassageReport session={props.session} />
-        </If>
-        <EarlierParts parts={question.earlier} />
-        <If when={reference()}>
-          {(shown) => (
-            <Card tone="warn">
-              <Text style={{ color: colors().warn, fontSize: 13, fontWeight: "600" }}>{m().reference}</Text>
-              <Rich source={tx(shown().title)} inline bold />
-              <Rich source={tx(shown().explanation)} figures={shown().figures} />
-              <ReadAloud text={shown().explanation} />
-              <If when={shown().figure}>{(drawn) => <FigureView figure={drawn()} />}</If>
-            </Card>
-          )}
-        </If>
-        {/* The question's card holds the answer and, once given, its verdict, as on the web. */}
-        <Card tone={toneOf(props.answered()?.feedback)}>
-          <View style={{ alignItems: "flex-start", flexDirection: "row", gap: 12 }}>
-            <View style={{ flex: 1, gap: 8 }}>
-              <If when={question.lesson}>
-                <Muted>{m().practice}</Muted>
-              </If>
-              <If when={problem}>{(shown) => <Prompt problem={shown()} answering apart={!!scenario} />}</If>
-            </View>
-            <If when={question.canReference && !reference() && !props.answered()}>
-              <ReferenceAsk asking={asking()} onToggle={() => asking.set(!asking())} />
+    <View style={{ gap: 16 }}>
+      <EarlierParts parts={question.earlier} />
+      <If when={reference()}>
+        {(shown) => (
+          <Card tone="warn">
+            <Text style={{ color: colors().warn, fontSize: 13, fontWeight: "600" }}>{m().reference}</Text>
+            <Rich source={tx(shown().title)} inline bold />
+            <Rich source={tx(shown().explanation)} figures={shown().figures} />
+            <ReadAloud text={shown().explanation} />
+            <If when={shown().figure}>{(drawn) => <FigureView figure={drawn()} />}</If>
+          </Card>
+        )}
+      </If>
+      {/* The question's card holds the answer and, once given, its verdict, as on the web. */}
+      <Card tone={toneOf(props.answered()?.feedback)}>
+        <View style={{ alignItems: "flex-start", flexDirection: "row", gap: 12 }}>
+          <View style={{ flex: 1, gap: 8 }}>
+            <If when={question.lesson}>
+              <Muted>{m().practice}</Muted>
             </If>
+            <If when={problem}>{(shown) => <Prompt problem={shown()} answering apart={!!scenario} />}</If>
           </View>
-          <If when={asking() && question.canReference && !reference() && !props.answered()}>
-            <View style={{ backgroundColor: colors()["warn-soft"], borderRadius: 8, gap: 8, padding: 12 }}>
-              <Muted>{m().referenceNote(question.referenceCredit)}</Muted>
-              <Quiet label={m().reference} disabled={busy()} onPress={() => void look()} />
-            </View>
+          <If when={question.canReference && !reference() && !props.answered()}>
+            <ReferenceAsk asking={asking()} onToggle={() => asking.set(!asking())} />
           </If>
-          <If when={speech && !props.answered() ? speech : undefined}>
-            {(input) => <SpeechFlow session={props.session} question={question} input={input()} onAnswered={answered} />}
-          </If>
-          <If when={problem && ((!writing && !speech) || props.answered()) ? problem : undefined}>
-            {(shown) => (
-              <AnswerInput
-                problem={shown()}
-                value={props.answered()?.response ?? response()}
-                onChange={(value) => response.set(value)}
-                onSubmit={() => void send(false)}
-                onKeyboard={(height) => height > 0 && toEnd()}
-                disabled={busy() || !!props.answered() || props.paused()}
-                feedback={props.answered()?.feedback}
-              />
-            )}
-          </If>
-          <If when={error()}>
-            <ErrorNote message={error()} />
-          </If>
-          <If when={!props.answered() && !writing && !speech}>
-            <AnswerActions
-              main={{ label: m().submit, onPress: () => void send(false) }}
-              quiet={question.canSkip ? { label: m().dontKnow, onPress: () => void send(true) } : undefined}
-              disabled={busy()}
-              mainDisabled={response().trim() === ""}
-            />
-          </If>
-          <If when={props.answered()}>
-            {(shown) => (
-              <View style={{ borderColor: colors().line, borderTopWidth: 1, gap: 12, paddingTop: 12 }}>
-                <VerdictBody feedback={shown().feedback} problem={problem} live />
-                {/* A By Heart asking that this answer ended shows its item whole. */}
-                <If when={shown().item}>{(item) => <ItemCard item={item()} />}</If>
-                {/* The way on ends the card, in the flow of its content, as on the web. */}
-                <Actions end>
-                  <View style={{ minWidth: 120 }}>
-                    <Action label={m().next} onPress={props.onContinue} />
-                  </View>
-                </Actions>
-              </View>
-            )}
-          </If>
-        </Card>
-        <If when={writing && !props.answered()}>
-          <WritingFlow session={props.session} question={question} onAnswered={answered} />
+        </View>
+        <If when={asking() && question.canReference && !reference() && !props.answered()}>
+          <View style={{ backgroundColor: colors()["warn-soft"], borderRadius: 8, gap: 8, padding: 12 }}>
+            <Muted>{m().referenceNote(question.referenceCredit)}</Muted>
+            <Quiet label={m().reference} disabled={busy()} onPress={() => void look()} />
+          </View>
         </If>
-        <ReportProblem place={stepPlace(props.session, question)} />
-      </Body>
-    </>
+        <If when={speech && !props.answered() ? speech : undefined}>
+          {(input) => <SpeechFlow session={props.session} question={question} input={input()} onAnswered={answered} />}
+        </If>
+        <If when={problem && ((!writing && !speech) || props.answered()) ? problem : undefined}>
+          {(shown) => (
+            <AnswerInput
+              problem={shown()}
+              value={props.answered()?.response ?? response()}
+              onChange={(value) => response.set(value)}
+              onSubmit={() => void send(false)}
+              onKeyboard={(height) => height > 0 && props.onKeyboard()}
+              disabled={busy() || !!props.answered()}
+              feedback={props.answered()?.feedback}
+            />
+          )}
+        </If>
+        <If when={error()}>
+          <ErrorNote message={error()} />
+        </If>
+        <If when={!props.answered() && !writing && !speech}>
+          <AnswerActions
+            main={{ label: m().submit, onPress: () => void send(false) }}
+            quiet={question.canSkip ? { label: m().dontKnow, onPress: () => void send(true) } : undefined}
+            disabled={busy()}
+            mainDisabled={response().trim() === ""}
+          />
+        </If>
+        <If when={props.answered()}>
+          {(shown) => (
+            <View style={{ borderColor: colors().line, borderTopWidth: 1, gap: 12, paddingTop: 12 }}>
+              <VerdictBody feedback={shown().feedback} problem={problem} live />
+              {/* A By Heart asking that this answer ended shows its item whole. */}
+              <If when={shown().item}>{(item) => <ItemCard item={item()} />}</If>
+              {/* The way on ends the card, in the flow of its content, as on the web. */}
+              <Actions end>
+                <View style={{ minWidth: 120 }}>
+                  <Action label={m().next} onPress={props.onContinue} />
+                </View>
+              </Actions>
+            </View>
+          )}
+        </If>
+      </Card>
+      <If when={writing && !props.answered()}>
+        <WritingFlow session={props.session} question={question} onAnswered={answered} />
+      </If>
+      <ReportProblem place={stepPlace(props.session, question)} />
+    </View>
   );
 }
 
@@ -1559,7 +1609,7 @@ export function Player(props: { sessionId: string; learnerId?: string }) {
     const current = session();
     return current ? taskLabel(current) : "";
   });
-  // A new question replaces the whole flow, so that nothing of the last answer stays; a quiz's question also when its answer is saved.
+  // The question asked now; its steps run in one stream.
   const steps = computed(() => {
     const current = session();
     return current?.step.case === "question" ? [current] : [];
@@ -1605,11 +1655,12 @@ export function Player(props: { sessionId: string; learnerId?: string }) {
         <Loaded rpc={loaded}>
           {() => (
             <View style={{ flex: 1 }}>
+              {/* A quiz's sheet is made anew for each question, and when its answer is saved; the stream of steps stays, its steps added below. */}
               <Each
                 of={steps()}
                 key={(current) => {
                   const q = current.step.case === "question" ? current.step.value : undefined;
-                  return q ? `${q.index}:${q.problem?.part ?? 0}:${q.sheet ? q.saved : ""}` : "-";
+                  return q?.sheet ? `${q.index}:${q.problem?.part ?? 0}:${q.saved}` : "steps";
                 }}
               >
                 {(current) => {
@@ -1619,8 +1670,8 @@ export function Player(props: { sessionId: string; learnerId?: string }) {
                       when={question.sheet}
                       else={
                         <StepsFlow
-                          session={current()}
-                          question={question}
+                          session={current}
+                          question={() => current().step.value as Question}
                           answered={answered}
                           onAnswered={(feedback, next, response, item) => {
                             if (feedback) answered.set({ feedback, next, response, ...(item && { item }) });

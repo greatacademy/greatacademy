@@ -446,10 +446,10 @@ test("studies a lesson from the course list to its result", async () => {
   // The explanation and the worked example are steps of their own; the example shows its solution at once.
   await app.press("role:button[Continue]");
   await app.waitFor("text:Four splits in two.");
-  // A step gone through opens again from its segment of the bar, read only, and the way back returns to the step now.
+  // The steps run in one stream: the explanation stays above the worked example, and its segment of the bar scrolls
+  // back to it while the step now stays as it is.
+  expect(app.shows("Even numbers split in two.")).toBe(true);
   await app.press("role:button[Explanation]");
-  await app.waitFor("text:Even numbers split in two.");
-  await app.press("role:button[Back to where you are]");
   await app.waitFor("text:Four splits in two.");
   await app.press("text:Start practicing");
   // B picks the second option on a keyboard; Return alone, easily pressed by mistake, checks nothing, and ⌘ or Ctrl
