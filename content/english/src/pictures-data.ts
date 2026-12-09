@@ -3929,6 +3929,20 @@ export const notDrawn: readonly string[] = [
   "autocrat",
   "subjugate",
   "edict",
+  "conformist",
+  "coerce",
+  "repression",
+  "authoritarian",
+  "purge",
+  "terrestrial",
+  "celestial",
+  "telemetry",
+  "thruster",
+  "sentient",
+  "cybernetic",
+  "programmable",
+  "sapient",
+  "deficiency",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
