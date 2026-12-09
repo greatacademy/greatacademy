@@ -3528,6 +3528,22 @@ export const notDrawn: readonly string[] = [
   "bilateral",
   "intelligence",
   "autonomous",
+  "computing",
+  "cutting-edge",
+  "state-of-the-art",
+  "outdated",
+  "revolutionary",
+  "groundbreaking",
+  "disruptive",
+  "high-tech",
+  "sophisticated",
+  "primitive",
+  "breach",
+  "phishing",
+  "authenticate",
+  "loophole",
+  "colonize",
+  "colonization",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
