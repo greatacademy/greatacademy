@@ -3983,6 +3983,21 @@ export const notDrawn: readonly string[] = [
   "sonata",
   "improvise",
   "repertoire",
+  "etymology",
+  "lexicon",
+  "neologism",
+  "archaic",
+  "loanword",
+  "coinage",
+  "syntax",
+  "phonetic",
+  "pidgin",
+  "creole",
+  "validate",
+  "postulate",
+  "elucidate",
+  "contextualize",
+  "hypothesize",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
