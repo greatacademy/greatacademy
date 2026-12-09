@@ -3511,6 +3511,8 @@ export const notDrawn: readonly string[] = [
   "staple",
   "delicacy",
   "bland",
+  "charismatic",
+  "eccentric",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
