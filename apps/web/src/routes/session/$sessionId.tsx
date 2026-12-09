@@ -17,7 +17,6 @@ import {
   TopicStatus,
 } from "@ga/proto/learning/v1/learning_pb";
 import {
-  ArrowArcLeft,
   ArrowLeft,
   ArrowRight,
   BookOpen,
@@ -35,7 +34,8 @@ import {
 } from "@phosphor-icons/react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { createFileRoute, Link, useRouter } from "@tanstack/react-router";
-import { type ReactNode, useEffect, useRef, useState } from "react";
+import { useWindowVirtualizer } from "@tanstack/react-virtual";
+import { type ReactNode, useEffect, useLayoutEffect, useRef, useState } from "react";
 
 import { AnswerInput, checkedByKey } from "../../components/AnswerInput.tsx";
 import { RecallMissed, RecallNext, RecallReviews } from "../../components/ByHeartItems.tsx";
@@ -204,7 +204,7 @@ function Player() {
         <QuizFlow key={key} session={session} subject={subject} header={header} question={question} onSession={moveTo} />
       ) : question ? (
         <StepsFlow
-          key={key}
+          key={session.id}
           session={session}
           subject={subject}
           header={header}
@@ -359,9 +359,25 @@ function introOf(session: Session, question: Question, knowledgePoint: number): 
   );
 }
 
+/** stepId names a step of the stream, for its key and its element. */
+const stepId = (t: StepTarget): string =>
+  t.kind === "answered" ? `answered-${t.index}` : t.kind === "current" ? "current" : `${t.kind}-${t.knowledgePoint}`;
+
+/** BAR_ROOM is the room the session's bar takes at the top of the window: a step scrolled to starts below it. */
+const BAR_ROOM = 80;
+
+/** STEP_GUESS is the height a step is taken to have until it has been drawn and measured. */
+const STEP_GUESS = 560;
+
+/** STEP_GAP is the room between two steps of the stream. */
+const STEP_GAP = 40;
+
 /**
- * StepsFlow is a session answered a question at a time, under its bar of steps: the steps gone through may be looked
- * at again, read only, with the arrows, the bar or ← and →.
+ * StepsFlow is a session answered a question at a time, laid out as one page that grows downward: the explanations,
+ * worked examples and questions gone through stay in place, read only, and each new step is laid below them and
+ * scrolled to smoothly, so that the learner may scroll back up to anything seen. Only the steps near the window are
+ * drawn, as a virtual list measured step by step, so that a long session stays light. The bar of steps stays at the
+ * top; it rings the step in view, and its segments, its arrows and ← and → scroll to a step.
  */
 function StepsFlow({
   session,
@@ -383,8 +399,11 @@ function StepsFlow({
   const { m } = useI18n();
   const lesson = question.lesson;
   const intro = question.intro && question.earlier.length === 0 ? question.intro : undefined;
-  const [stage, setStage] = useState<Stage>(intro ? "intro" : "question");
-  const [viewing, setViewing] = useState<StepTarget>();
+  // The stage belongs to the question asked: a new question starts at its explanation where it brings one.
+  const asked = `${question.index}:${question.problem?.part ?? 0}`;
+  const [staged, setStaged] = useState<{ asked: string; stage: Stage }>();
+  const stage: Stage = staged?.asked === asked ? staged.stage : intro ? "intro" : "question";
+  const setStage = (next: Stage) => setStaged({ asked, stage: next });
   const task = session.task?.kind;
   // A By Heart session shows its steps as a review does: a segment a question, judged at once.
   // A conversation never runs as a session; it is had on its own page.
@@ -418,76 +437,107 @@ function StepsFlow({
     },
   });
   const live: StepTarget = stage === "question" || !lesson ? { kind: "current" } : { kind: stage, knowledgePoint: lesson.knowledgePoint };
-  const looking = viewing ?? live;
+  // The stream is every step that may be opened, in the bar's order: those gone through, then the one now.
   const targets = stepTargets(groups);
-  const at = targets.findIndex((t) => sameTarget(t, looking));
-  const open = (t: StepTarget | undefined) => t && setViewing(sameTarget(t, live) ? undefined : t);
-  const previous = at > 0 ? () => open(targets[at - 1]) : undefined;
-  const next = at >= 0 && at < targets.length - 1 ? () => open(targets[at + 1]) : undefined;
-  useArrowKeys(previous, next);
-  const back = () => setViewing(undefined);
-  // Each step starts at the top of the page, its bar in view.
-  // biome-ignore lint/correctness/useExhaustiveDependencies: on each step shown
-  useEffect(() => {
-    window.scrollTo({ top: 0 });
-  }, [stage, viewing]);
-
-  let body: ReactNode;
-  if (viewing?.kind === "intro" || viewing?.kind === "example") {
-    const seen = introOf(session, question, viewing.knowledgePoint);
-    body = seen && (viewing.kind === "intro" ? <IntroCard intro={seen} /> : seen.example && <ExampleCard intro={seen} />);
-  } else if (viewing?.kind === "answered") {
-    const seen = session.trail?.answered.find((a) => a.index === viewing.index);
-    body = seen && <AnsweredView answered={seen} />;
-  } else if (intro && stage === "intro") {
-    body = (
-      <>
-        <IntroCard intro={intro} />
-        <div className="flex justify-end">
-          <Button onClick={() => setStage(intro.example ? "example" : "question")} className="px-6">
-            {intro.example ? m.next : m.gotIt} <ArrowRight size={16} />
-          </Button>
-        </div>
-      </>
-    );
-  } else if (intro?.example && stage === "example") {
-    body = (
-      <>
-        <ExampleCard intro={intro} />
-        <div className="flex justify-end">
-          <Button onClick={() => setStage("question")} className="px-6">
-            {m.gotIt} <ArrowRight size={16} />
-          </Button>
-        </div>
-      </>
-    );
-  } else {
-    body = <QuestionFlow session={session} question={question} pending={pending} onAnswered={onAnswered} onContinue={onContinue} />;
-  }
-  const place = stepPlace(
-    session,
-    question,
-    viewing ?? (stage === "question" ? undefined : { kind: stage, knowledgePoint: intro?.index ?? 0 }),
+  const liveAt = Math.max(
+    0,
+    targets.findIndex((t) => sameTarget(t, live)),
   );
+  const stream = useRef<HTMLDivElement>(null);
+  const [top, setTop] = useState(0);
+  // biome-ignore lint/correctness/useExhaustiveDependencies: the stream moves down when what is above it changes
+  useLayoutEffect(() => {
+    const el = stream.current;
+    if (el) setTop(el.getBoundingClientRect().top + window.scrollY);
+  }, [question.passage, header]);
+  const list = useWindowVirtualizer({
+    count: targets.length,
+    estimateSize: () => STEP_GUESS,
+    getItemKey: (i) => (targets[i] ? stepId(targets[i]) : i),
+    overscan: 2,
+    gap: STEP_GAP,
+    scrollMargin: top,
+    scrollPaddingStart: BAR_ROOM,
+  });
+  // The step in view is the last whose top has passed under the bar.
+  const offset = (list.scrollOffset ?? 0) - top + BAR_ROOM + 40;
+  let inView = 0;
+  for (const item of list.measurementsCache) if (item.start - top <= offset) inView = item.index;
+  const looking = targets[inView] ?? live;
+  const scrollTo = (i: number) => list.scrollToIndex(i, { align: "start", behavior: "smooth" });
+  const open = (t: StepTarget | undefined) => {
+    const i = targets.findIndex((x) => sameTarget(x, t));
+    if (i >= 0) scrollTo(i);
+  };
+  const previous = inView > 0 ? () => scrollTo(inView - 1) : undefined;
+  const next = inView < targets.length - 1 ? () => scrollTo(inView + 1) : undefined;
+  useArrowKeys(previous, next);
+  // Each new step is scrolled to: smoothly once the page is under way, at once when it opens on a step after others,
+  // and an opening first step leaves the page at its top, the task's title in view.
+  const arrived = useRef(false);
+  // biome-ignore lint/correctness/useExhaustiveDependencies: on each new step
+  useEffect(() => {
+    if (arrived.current) list.scrollToIndex(liveAt, { align: "start", behavior: "smooth" });
+    else if (liveAt > 0) list.scrollToIndex(liveAt, { align: "start" });
+    else window.scrollTo({ top: 0 });
+    arrived.current = true;
+  }, [`${asked}:${stepId(live)}`]);
+
+  const stepBody = (t: StepTarget, isLive: boolean): ReactNode => {
+    if (t.kind === "intro" || t.kind === "example") {
+      const seen = introOf(session, question, t.knowledgePoint);
+      if (!seen) return null;
+      const card = t.kind === "intro" ? <IntroCard intro={seen} rise={isLive} /> : <ExampleCard intro={seen} rise={isLive} />;
+      if (!isLive) return card;
+      const onward = t.kind === "intro" && seen.example ? "example" : "question";
+      return (
+        <>
+          {card}
+          <div className="flex justify-end">
+            <Button onClick={() => setStage(onward)} className="px-6">
+              {onward === "example" ? m.next : m.gotIt} <ArrowRight size={16} />
+            </Button>
+          </div>
+        </>
+      );
+    }
+    if (t.kind === "answered") {
+      const seen = session.trail?.answered.find((a) => a.index === t.index);
+      return seen && <AnsweredView answered={seen} />;
+    }
+    return (
+      <QuestionFlow key={asked} session={session} question={question} pending={pending} onAnswered={onAnswered} onContinue={onContinue} />
+    );
+  };
   return (
     <div className="space-y-5">
       <SessionBar subject={subject}>
         <StepsBar groups={groups} looking={looking} onOpen={open} onPrevious={previous} onNext={next} />
       </SessionBar>
       {header}
-      {viewing && (
-        <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-line bg-surface px-4 py-2 text-sm">
-          <span className="text-muted">
-            {viewing.kind === "answered" ? m.lookingBack : viewing.kind === "example" ? m.workedExample : m.stepIntro}
-          </span>
-          <Button variant="secondary" onClick={back}>
-            <ArrowArcLeft size={16} /> {m.backToCurrent}
-          </Button>
-        </div>
-      )}
-      {body}
-      <div className="flex justify-end">
-        <ReportProblem place={place} />
+      {question.passage && <ReportedPassage session={session} passage={question.passage} />}
+      <div ref={stream} className="relative w-full" style={{ height: list.getTotalSize() }}>
+        {list.getVirtualItems().map((item) => {
+          const t = targets[item.index];
+          if (!t) return null;
+          const isLive = item.index === liveAt;
+          return (
+            <section
+              key={item.key}
+              ref={list.measureElement}
+              data-index={item.index}
+              aria-current={isLive ? "step" : undefined}
+              // The step now is at least as tall as the window below the bar, so that it can be scrolled to the top.
+              className={`absolute top-0 left-0 w-full space-y-3 ${isLive ? "min-h-[calc(100dvh-6rem)]" : ""}`}
+              style={{ transform: `translateY(${item.start - top}px)` }}
+            >
+              {stepBody(t, isLive)}
+              <div className="flex justify-end">
+                <ReportProblem place={stepPlace(session, question, t.kind === "current" ? undefined : t)} />
+              </div>
+            </section>
+          );
+        })}
       </div>
     </div>
   );
@@ -518,11 +568,11 @@ function ReportedPassage({ session, passage }: { session: Session; passage: Pass
   );
 }
 
-/** IntroCard is a knowledge point's explanation and its drawings, after the topic's introduction for the first. */
-function IntroCard({ intro }: { intro: KnowledgePointIntro }) {
+/** IntroCard is a knowledge point's explanation and its drawings, after the topic's introduction for the first; `rise` lifts it in as it arrives. */
+function IntroCard({ intro, rise }: { intro: KnowledgePointIntro; rise?: boolean }) {
   const { tx } = useI18n();
   return (
-    <div className="space-y-4 motion-safe:animate-rise">
+    <div className={`space-y-4 ${rise ? "motion-safe:animate-rise" : ""}`}>
       <TopicIntro step={intro} />
       <Card className="space-y-4">
         <h2 className="text-lg font-semibold">
@@ -561,13 +611,13 @@ function useSkipKey(onSkip: (() => void) | undefined) {
   }, []);
 }
 
-/** ExampleCard is a knowledge point's worked example, its solution shown in full. */
-function ExampleCard({ intro }: { intro: KnowledgePointIntro }) {
+/** ExampleCard is a knowledge point's worked example, its solution shown in full; `rise` lifts it in as it arrives. */
+function ExampleCard({ intro, rise }: { intro: KnowledgePointIntro; rise?: boolean }) {
   const { m, tx } = useI18n();
   const ex = intro.example;
   if (!ex) return null;
   return (
-    <Card className="space-y-4 border-accent/25 bg-accent-soft/40 motion-safe:animate-rise">
+    <Card className={`space-y-4 border-accent/25 bg-accent-soft/40 ${rise ? "motion-safe:animate-rise" : ""}`}>
       <div className="flex items-center gap-2 text-sm font-semibold text-accent">
         <Lightbulb size={18} weight="duotone" /> {m.workedExample}
       </div>
@@ -857,7 +907,6 @@ function QuestionFlow({
   const label = question.lesson && <div className="text-xs font-medium tracking-wide text-muted uppercase">{m.practice}</div>;
   const above = (
     <>
-      {question.passage && <ReportedPassage session={session} passage={question.passage} />}
       {scenario && <ScenarioCard scenario={scenario} />}
       <EarlierParts parts={question.earlier} />
     </>
