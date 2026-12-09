@@ -8,11 +8,24 @@ import { colors } from "../lib/ui.tsx";
 import { saySound, stopSaying } from "./Sounds.tsx";
 
 /**
+ * heights are the heights pages last reported, by their HTML: a page drawn again, as a step of a task is when it moves
+ * into the steps gone through or is scrolled back to, starts as tall as it was rather than a line tall, so that what is
+ * below it does not move once it has loaded.
+ */
+const heights = new Map<string, number>();
+const HEIGHTS_KEPT = 400;
+
+function keepHeight(html: string, height: number) {
+  heights.delete(html);
+  heights.set(html, height);
+  if (heights.size > HEIGHTS_KEPT) heights.delete(heights.keys().next().value as string);
+}
+
+/**
  * Page shows HTML in a web view as tall as its content; a press anywhere on it calls onPress, except on a play button,
  * which plays its recording.
  */
 function Page(props: { label: string; body: () => string; fontSize?: number; onPress?: () => void }) {
-  const height = signal(props.fontSize ? props.fontSize * 1.6 : 26);
   let view: WebViewRef | undefined;
   let mine = false;
   cleanup(() => {
@@ -27,6 +40,7 @@ function Page(props: { label: string; body: () => string; fontSize?: number; onP
       script: props.onPress ? `addEventListener("click",function(){post({press:true})});` : "",
     }),
   );
+  const height = signal(heights.get(html()) ?? (props.fontSize ? props.fontSize * 1.6 : 26));
   return (
     <View accessibilityLabel={props.label} onPress={props.onPress} style={{ alignSelf: "stretch" }}>
       <WebView
@@ -39,7 +53,10 @@ function Page(props: { label: string; body: () => string; fontSize?: number; onP
         style={{ backgroundColor: "transparent", height: height() }}
         onMessage={({ data }) => {
           const message = JSON.parse(data) as { height?: number; press?: boolean; say?: string };
-          if (message.height) height.set(message.height);
+          if (message.height) {
+            height.set(message.height);
+            keepHeight(html(), message.height);
+          }
           if (message.press) props.onPress?.();
           if (message.say !== undefined) {
             mine = message.say !== "";

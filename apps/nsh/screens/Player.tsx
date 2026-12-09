@@ -525,6 +525,8 @@ const stepId = (t: StepTarget, asking: number): string =>
 const STEP_GUESS = 480;
 /** STEP_ROOM is the room kept above a step scrolled to, under the bar. */
 const STEP_ROOM = 16;
+/** FOLLOW_MS is how long the stream follows a new step while the steps above it are measured. */
+const FOLLOW_MS = 1000;
 
 /** PastStep is a step gone through, read only, in the stream above the step now. */
 function PastStep(props: { session: Session; question: Question; target: StepTarget }) {
@@ -641,7 +643,14 @@ function StepsFlow(props: {
     if (here.pagePosition.y - view.pagePosition.y <= view.bounds.size.height / 3) inView.set(-1);
     else inView.set(Math.min(Math.max(0, row?.index ?? 0), liveAt()));
   };
+  // While a new step is being scrolled to, the steps above it are still measured, and grow: the stream follows the
+  // step for a moment, until the learner scrolls or opens another step. Not longer: steps scrolled back to are
+  // measured too, and the stream would pull the learner away from them.
+  let followUntil = 0;
+  let smoothly = false;
+  let liveTop = Number.NaN;
   const scrollTo = (i: number) => {
+    followUntil = 0;
     inView.set(i >= liveAt() ? -1 : i);
     if (i >= liveAt()) mark?.reveal({ vertical: "start", animated: !reduceMotion() });
     else list?.scrollToIndex({ index: i, viewOffset: STEP_ROOM, animated: !reduceMotion() });
@@ -664,6 +673,8 @@ function StepsFlow(props: {
       inView.set(-1);
       const smooth = underWay;
       underWay = true;
+      followUntil = smooth || liveAt() > 0 ? Date.now() + FOLLOW_MS : 0;
+      smoothly = smooth && !reduceMotion();
       if (smooth) mark?.reveal({ vertical: "start", animated: !reduceMotion() });
       else if (liveAt() > 0) setTimeout(() => mark?.reveal({ vertical: "start", animated: false }), 0);
     });
@@ -705,8 +716,14 @@ function StepsFlow(props: {
         style={{ flex: 1 }}
         keyboardDismissMode="on-drag"
         keyboardShouldPersistTaps="handled"
+        // Android stretches a page pulled past its end through a layer, and its renderer crashes drawing the steps'
+        // web views there: the stream, which always scrolls, stops at its ends.
+        bounces={platform.os !== "android"}
         onLayout={(e) => viewport.set(e.bounds.size.height)}
         onScroll={() => void place()}
+        onScrollDragStart={() => {
+          followUntil = 0;
+        }}
         scrollEventThrottle={100}
       >
         <View
@@ -743,7 +760,16 @@ function StepsFlow(props: {
               </Each>
             )}
           </List>
-          <View ref={(node) => (liveView = node)} style={{ gap: 16, minHeight: Math.max(0, viewport() - 48 - STEP_ROOM) }}>
+          <View
+            ref={(node) => (liveView = node)}
+            onLayout={(e) => {
+              const top = e.bounds.origin.y;
+              if (top === liveTop) return;
+              liveTop = top;
+              if (Date.now() < followUntil) mark?.reveal({ vertical: "start", animated: smoothly });
+            }}
+            style={{ gap: 16, minHeight: Math.max(0, viewport() - 48 - STEP_ROOM) }}
+          >
             {/* Scrolled to rather than the step itself, so that a little room is left above the step under the bar. */}
             <View ref={(node) => (mark = node)} style={{ height: 1, left: 0, position: "absolute", top: -STEP_ROOM, width: 1 }} />
             <Each of={[now()]} key={(step) => step.key}>
