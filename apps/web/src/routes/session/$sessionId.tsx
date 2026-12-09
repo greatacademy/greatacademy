@@ -459,6 +459,10 @@ function StepsFlow({
     scrollMargin: top,
     scrollPaddingStart: BAR_ROOM,
   });
+  // A step above the window that changes size moves the page with it, so what is in view stays put; the step now
+  // only grows at its foot, as its verdict appears, and moves nothing.
+  list.shouldAdjustScrollPositionOnItemSizeChange = (item, _delta, instance) =>
+    item.index !== liveAt && item.start < (instance.scrollOffset ?? 0) + instance.scrollAdjustments;
   // A step is not measured while the list scrolls, and one drawn then, as the steps above the one a page opens on, is
   // not measured again unless its size changes: each step drawn is measured once the scrolling stops.
   // biome-ignore lint/correctness/useExhaustiveDependencies: when the scrolling stops
@@ -757,9 +761,8 @@ function LiveVerdict({
   const subjectId = useSubjectOfCourse(session.courseId)?.id ?? "";
   const task = session.task?.kind;
   const topicId = task?.case === "lesson" || task?.case === "review" ? task.value.topicId : undefined;
-  const here = useRef<HTMLDivElement>(null);
+  // The page stays where it is: the learner's eyes are still on the question, and they scroll down to the verdict.
   useEffect(() => {
-    here.current?.scrollIntoView({ behavior: "smooth", block: "nearest" });
     // Return, or Ctrl or ⌘ with Return as for checking, continues; Shift with them says "I don't know" and does not.
     const onKey = (e: KeyboardEvent) => {
       if ((e.key === "Enter" && !e.ctrlKey && !e.metaKey && !e.shiftKey && !e.altKey) || checkKey(e)) {
@@ -775,10 +778,7 @@ function LiveVerdict({
     };
   }, [onContinue]);
   return (
-    <div
-      ref={here}
-      className={`scroll-mb-6 space-y-4 border-t pt-5 motion-safe:animate-rise ${feedback.correct ? "border-good/30" : "border-bad/30"}`}
-    >
+    <div className={`space-y-4 border-t pt-5 motion-safe:animate-rise ${feedback.correct ? "border-good/30" : "border-bad/30"}`}>
       <VerdictBody feedback={feedback} problem={problem} live />
       {item && <ItemCard item={item} autoPlay />}
       <div className={`flex items-center gap-3 ${topicId && !feedback.correct ? "justify-between" : "justify-end"}`}>
