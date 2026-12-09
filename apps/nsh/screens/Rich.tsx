@@ -1,7 +1,9 @@
 import type { Figure } from "@ga/proto/common/v1/figure_pb";
-import { cleanup, computed, signal, Text, View, WebView, type WebViewRef } from "nsh";
+import { cleanup, computed, Image, signal, Text, untracked, View, WebView, type WebViewRef } from "nsh";
+import { TextView, type TextViewCustomNode, type TextViewDocument } from "nsh/base";
 
-import { contentHtml, figureHtml, isPlain, pageHtml, texHtml } from "../lib/content.ts";
+import { contentHtml, isPlain, pageHtml } from "../lib/content.ts";
+import { contentDocument, texDocument } from "../lib/document.ts";
 import { tx } from "../lib/i18n.ts";
 import { SITE_URL } from "../lib/rpc.ts";
 import { colors } from "../lib/ui.tsx";
@@ -21,6 +23,9 @@ function keepHeight(key: string, height: number) {
   if (heights.size > HEIGHTS_KEPT) heights.delete(heights.keys().next().value as string);
 }
 
+/** webPages counts the pages shown in web views now. */
+export const webPages = signal(0);
+
 /**
  * Page shows HTML in a web view as tall as its content; a press anywhere on it calls onPress, except on a play button,
  * which plays its recording.
@@ -28,7 +33,9 @@ function keepHeight(key: string, height: number) {
 function Page(props: { label: string; body: () => string; fontSize?: number; onPress?: () => void }) {
   let view: WebViewRef | undefined;
   let mine = false;
+  webPages.set(untracked(webPages) + 1);
   cleanup(() => {
+    webPages.set(untracked(webPages) - 1);
     view = undefined;
     if (mine) stopSaying();
   });
@@ -73,9 +80,137 @@ function Page(props: { label: string; body: () => string; fontSize?: number; onP
   );
 }
 
+/** saying is the recording of the play button playing in a native text, by its path. */
+const saying = signal<string | undefined>(undefined);
+
+/** SayButton is a play button in a text (sayHtml of @ga/content): it plays its recording, and a second press stops it. */
+function SayButton(props: { audio: string; label: string; fontSize: number }) {
+  const playing = () => saying() === props.audio;
+  const size = Math.round(props.fontSize * 1.28);
+  // Inside a text the room beside it is padding of a box around it, and it sits as the web's button, .3em under the
+  // baseline: a little above the middle of the line.
+  return (
+    <View
+      accessibilityLabel={props.label}
+      role="button"
+      onPress={() => {
+        if (playing()) {
+          saying.set(undefined);
+          stopSaying();
+          return;
+        }
+        saying.set(props.audio);
+        saySound(props.audio, (path) => {
+          if (saying() === path) saying.set(undefined);
+        });
+      }}
+      style={{ paddingHorizontal: props.fontSize * 0.25, transform: [{ translateY: -props.fontSize * 0.1 }], verticalAlign: "middle" }}
+    >
+      <View
+        style={{
+          alignItems: "center",
+          borderColor: playing() ? colors().accent : colors().muted,
+          borderRadius: size,
+          borderWidth: 1,
+          height: size,
+          justifyContent: "center",
+          width: size,
+        }}
+      >
+        <Text style={{ color: playing() ? colors().accent : colors().ink, fontSize: size * 0.45 }}>{playing() ? "■" : "▶"}</Text>
+      </View>
+    </View>
+  );
+}
+
+/** Picture is a picture in a text (pictureHtml of @ga/content): a word's beside it, a text's above it. */
+function Picture(props: { src: string; alt: string; kind: string; fontSize: number }) {
+  const src = () => `${SITE_URL}${props.src.startsWith("/") ? "" : "/"}${props.src}`;
+  return (
+    <If
+      when={props.kind !== "text"}
+      else={
+        <Image
+          fadeDuration={0}
+          accessibilityLabel={props.alt}
+          src={src()}
+          style={{
+            alignSelf: "center",
+            aspectRatio: 3 / 2,
+            backgroundColor: colors().surface,
+            borderRadius: 12,
+            marginBottom: props.fontSize * 0.75,
+            maxWidth: "100%",
+            width: 512,
+          }}
+        />
+      }
+    >
+      {/* Inside a text the room before it is padding of a box around it. */}
+      <View style={{ paddingLeft: props.fontSize * 0.5, verticalAlign: "middle" }}>
+        <Image
+          fadeDuration={0}
+          accessibilityLabel={props.alt}
+          src={src()}
+          style={{ backgroundColor: colors().surface, borderRadius: 8, height: props.fontSize * 3.5, width: props.fontSize * 3.5 }}
+        />
+      </View>
+    </If>
+  );
+}
+
+/** Document shows a content text read for a native text view, styled as the web's pages. */
+function Document(props: {
+  label: string;
+  document: TextViewDocument;
+  figures?: readonly Figure[];
+  fontSize?: number;
+  bold?: boolean;
+  onPress?: () => void;
+}) {
+  const size = props.fontSize ?? 16;
+  const rule = () => `${colors().muted.slice(0, 7)}73`;
+  const custom = (node: TextViewCustomNode) => {
+    const at = node.attributes ?? {};
+    if (node.name === "figure") {
+      const figure = props.figures?.[Number(at.index)];
+      return figure ? <FigureView figure={figure} caption /> : <View />;
+    }
+    if (node.name === "say") return <SayButton audio={at.audio ?? ""} label={at.label ?? ""} fontSize={size} />;
+    return <Picture src={at.src ?? ""} alt={at.alt ?? ""} kind={at.kind ?? "word"} fontSize={size} />;
+  };
+  return (
+    <View accessibilityLabel={props.label} onPress={props.onPress} style={{ alignSelf: "stretch" }}>
+      <TextView
+        document={props.document}
+        renderCustom={custom}
+        styles={{
+          root: {
+            color: colors().ink,
+            fontSize: size,
+            fontWeight: props.bold ? "600" : "400",
+            gap: size * 0.75,
+            lineHeight: size * 1.6,
+          },
+          paragraph: { margin: 0 },
+          strong: { fontWeight: "600" },
+          blockquote: { borderLeftColor: colors().muted, borderLeftWidth: 3, gap: size * 0.75, margin: 0, paddingLeft: size * 0.75 },
+          list: { gap: 0, margin: 0 },
+          listItemContent: { gap: size * 0.75 },
+          math: { color: colors().ink },
+          mathBlock: { color: colors().ink, margin: 0 },
+          tableGrid: { borderColor: rule() },
+          tableCell: { borderColor: rule(), paddingHorizontal: size * 0.9, paddingVertical: size * 0.3 },
+          tableHeaderCell: { fontWeight: "600" },
+        }}
+      />
+    </View>
+  );
+}
+
 /**
- * Rich shows a content text: as a native text where it is plain, which is cheap,
- * and otherwise in a web view that typesets its math and draws its figures.
+ * Rich shows a content text: as a native text where it is plain, which is cheap, as a native document where a native
+ * text view can show it, typesetting its math and drawing its figures, and otherwise in a web view.
  */
 export function Rich(props: {
   source: string;
@@ -85,19 +220,37 @@ export function Rich(props: {
   bold?: boolean;
   onPress?: () => void;
 }) {
+  const plain = () => isPlain(props.source) && !props.source.includes("{{figure");
+  const document = computed(() => (plain() ? undefined : contentDocument(props.source, props.inline)));
   return (
     <If
-      when={isPlain(props.source) && !props.source.includes("{{figure")}
+      when={plain()}
       else={
-        <Page
-          label={props.source}
-          fontSize={props.fontSize}
-          onPress={props.onPress}
-          body={() => {
-            const html = contentHtml(props.source, props.figures, props.inline);
-            return props.bold ? `<strong>${html}</strong>` : html;
-          }}
-        />
+        <If
+          when={document()}
+          else={
+            <Page
+              label={props.source}
+              fontSize={props.fontSize}
+              onPress={props.onPress}
+              body={() => {
+                const html = contentHtml(props.source, props.figures, props.inline);
+                return props.bold ? `<strong>${html}</strong>` : html;
+              }}
+            />
+          }
+        >
+          {(doc) => (
+            <Document
+              label={props.source}
+              document={doc()}
+              figures={props.figures}
+              fontSize={props.fontSize}
+              bold={props.bold}
+              onPress={props.onPress}
+            />
+          )}
+        </If>
       }
     >
       <Text
@@ -118,13 +271,58 @@ export function Rich(props: {
 /** Tex shows a LaTeX string such as an answer, as a native text where it is only a number. */
 export function Tex(props: { tex: string; fontSize?: number }) {
   return (
-    <If when={/^[-\d.,\s]+$/.test(props.tex)} else={<Page label={props.tex} fontSize={props.fontSize} body={() => texHtml(props.tex)} />}>
+    <If
+      when={/^[-\d.,\s]+$/.test(props.tex)}
+      else={<Document label={props.tex} fontSize={props.fontSize} document={texDocument(props.tex)} />}
+    >
       <Text style={{ color: colors().ink, fontSize: props.fontSize ?? 16 }}>{props.tex}</Text>
     </If>
   );
 }
 
-/** FigureView shows a content figure. */
+/** FIGURE_STYLE is what the web's pages give a figure's drawing: its colors by class, and text in the page's font. */
+const figureStyle = (palette: ReturnType<typeof colors>) =>
+  `<style>.accent{color:${palette.accent}}.action{color:${palette.warn}}.result{color:${palette.good}}text{fill:currentColor;stroke:none;font-family:sans-serif}</style>`;
+
+/** figureImage is a figure's drawing as an image: its source, in the colors of the palette, and its width over its height. */
+function figureImage(svg: string, palette: ReturnType<typeof colors>): { src: string; aspect: number } {
+  const box = /viewBox="([-\d.]+)[ ,]+([-\d.]+)[ ,]+([\d.]+)[ ,]+([\d.]+)"/u.exec(svg);
+  const aspect = box ? Number(box[3]) / Number(box[4]) : 2;
+  const styled = svg.replace(/<svg\b([^>]*)>/u, `<svg$1 color="${palette.ink.slice(0, 7)}">${figureStyle(palette)}`);
+  return { src: `data:image/svg+xml;charset=utf-8,${encodeURIComponent(styled)}`, aspect };
+}
+
+/** FigureView shows a content figure: its color picture where it has one and it loads, else its drawing. */
 export function FigureView(props: { figure: Figure; caption?: boolean; onPress?: () => void }) {
-  return <Page label={tx(props.figure.alt)} onPress={props.onPress} body={() => figureHtml(props.figure, props.caption)} />;
+  const failed = signal(false);
+  const drawing = computed(() => figureImage(props.figure.svg, colors()));
+  return (
+    <View
+      accessibilityLabel={tx(props.figure.alt)}
+      role="image"
+      onPress={props.onPress}
+      style={{ alignItems: "center", alignSelf: "stretch" }}
+    >
+      <If
+        when={props.figure.picture && !failed()}
+        else={
+          <Image
+            fadeDuration={0}
+            src={drawing().src}
+            style={{ aspectRatio: drawing().aspect, maxWidth: "100%", width: Math.min(448, 288 * drawing().aspect) }}
+          />
+        }
+      >
+        <Image
+          fadeDuration={0}
+          src={`${SITE_URL}/${props.figure.picture}.webp`}
+          onError={() => failed.set(true)}
+          style={{ aspectRatio: 1, borderRadius: 12, maxWidth: "100%", width: 192 }}
+        />
+      </If>
+      <If when={props.caption}>
+        <Text style={{ alignSelf: "stretch", color: colors().muted, fontSize: 14, marginTop: 8 }}>{tx(props.figure.alt)}</Text>
+      </If>
+    </View>
+  );
 }

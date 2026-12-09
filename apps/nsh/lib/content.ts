@@ -8,7 +8,8 @@ import { tx } from "./i18n.ts";
 import { SITE_URL } from "./rpc.ts";
 
 // Content is Markdown with TeX between $…$ and $$…$$ (docs/content.md §2), set up as on the web.
-const marked = new Marked(markedKatex({ throwOnError: false, nonStandard: true }), quoteLines(), {
+/** marked reads content as the web does. */
+export const marked = new Marked(markedKatex({ throwOnError: false, nonStandard: true }), quoteLines(), {
   extensions: [cjkEmphasis<Token>()],
 });
 
