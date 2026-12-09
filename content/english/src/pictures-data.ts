@@ -3454,6 +3454,20 @@ export const notDrawn: readonly string[] = [
   "cosmopolitan",
   "indigenous",
   "globalization",
+  "outsource",
+  "dominate",
+  "cross-cultural",
+  "cultural",
+  "intercultural",
+  "borderless",
+  "linguistic",
+  "proverb",
+  "fluency",
+  "multilingual",
+  "folklore",
+  "myth",
+  "mythology",
+  "superstition",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
