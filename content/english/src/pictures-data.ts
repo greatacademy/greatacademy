@@ -3834,6 +3834,20 @@ export const notDrawn: readonly string[] = [
   "own up",
   "show up",
   "come across",
+  "hang out",
+  "ambiguity",
+  "motif",
+  "archetype",
+  "protagonist",
+  "antagonist",
+  "catharsis",
+  "epiphany",
+  "satire",
+  "allegory",
+  "sardonic",
+  "wry",
+  "reverent",
+  "contemptuous",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
