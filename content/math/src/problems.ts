@@ -131,11 +131,12 @@ export function lowestTerms(num: number, den: number): string {
   return value === `\\frac{${num}}{${den}}` ? "" : ` = ${value}`;
 }
 
-/** unitLatex writes a unit after a number: "^{\\circ}" for degrees, "\\text{ cm}^{2}" for "cm^2". */
+/** unitLatex writes a unit after a number: "^{\\circ}" for degrees, "\\text{ cm}^{2}" for "cm^2", "\\text{ \\%}" for "%". */
 export function unitLatex(unit: string): string {
   if (unit === "°") return "^{\\circ}";
-  const [name, power] = unit.split("^");
-  return `\\text{ ${name}}${power ? `^{${power}}` : ""}`;
+  const [name = "", power] = unit.split("^");
+  // TeX reads $, % and the like in a text as its own: they are escaped.
+  return `\\text{ ${name.replace(/[$%&#_]/gu, "\\$&")}}${power ? `^{${power}}` : ""}`;
 }
 
 /** isTerminating tells whether a number has a terminating decimal expansion. */
