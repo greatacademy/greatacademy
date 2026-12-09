@@ -4015,6 +4015,23 @@ export const notDrawn: readonly string[] = [
   "inference",
   "corollary",
   "syllogism",
+  "specious",
+  "fallacious",
+  "untenable",
+  "equivocate",
+  "caveat",
+  "conjecture",
+  "sonnet",
+  "ballad",
+  "haiku",
+  "ode",
+  "elegy",
+  "enjambment",
+  "synecdoche",
+  "caesura",
+  "metonymy",
+  "anaphora",
+  "assonance",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
