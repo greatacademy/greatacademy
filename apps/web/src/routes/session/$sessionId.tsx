@@ -359,9 +359,12 @@ function introOf(session: Session, question: Question, knowledgePoint: number): 
   );
 }
 
-/** stepId names a step of the stream, for its key and its element. */
-const stepId = (t: StepTarget): string =>
-  t.kind === "answered" ? `answered-${t.index}` : t.kind === "current" ? "current" : `${t.kind}-${t.knowledgePoint}`;
+/**
+ * stepId names a step of the stream, for its key and its element. A question keeps its name, `asking` being the one
+ * asked now, as it turns into its answer: the list keeps the step's place and size rather than taking it for a new step.
+ */
+const stepId = (t: StepTarget, asking: number): string =>
+  t.kind === "intro" || t.kind === "example" ? `${t.kind}-${t.knowledgePoint}` : `question-${t.kind === "answered" ? t.index : asking}`;
 
 /** BAR_ROOM is the room the session's bar takes at the top of the window: a step scrolled to starts below it. */
 const BAR_ROOM = 80;
@@ -453,7 +456,7 @@ function StepsFlow({
   const list = useWindowVirtualizer({
     count: targets.length,
     estimateSize: () => STEP_GUESS,
-    getItemKey: (i) => (targets[i] ? stepId(targets[i]) : i),
+    getItemKey: (i) => (targets[i] ? stepId(targets[i], question.index) : i),
     overscan: 2,
     gap: STEP_GAP,
     scrollMargin: top,
@@ -539,7 +542,7 @@ function StepsFlow({
   // carried is the step last scrolled to and whether the page was under way then, so that an effect run again for
   // the same step, as React does in development, scrolls the same way.
   const carried = useRef<{ step: string; underWay: boolean }>(undefined);
-  const now = `${asked}:${stepId(live)}`;
+  const now = `${asked}:${stepId(live, question.index)}`;
   // Laid out before the steps are measured, so that the steering is on before any step's new size is taken.
   // biome-ignore lint/correctness/useExhaustiveDependencies: on each new step
   useLayoutEffect(() => {
@@ -547,7 +550,9 @@ function StepsFlow({
     carried.current = { step: now, underWay };
     if (underWay) {
       // The steps are measured as they now stand before the scrolling starts: the step left behind has just lost its
-      // button, or turned into its answer, so the scrolling aims where the new step is from the start.
+      // button, or turned into its answer, so the scrolling aims where the new step is from the start. The steering
+      // is on before they are, so the list does not move the page for a step that shrank at its foot.
+      steering.current = { index: liveAt, aim: Number.NaN, smooth: true };
       for (const el of stream.current?.querySelectorAll<HTMLElement>("[data-index]") ?? []) list.measureElement(el);
       carry(liveAt, true);
     } else if (liveAt > 0) carry(liveAt, false);
