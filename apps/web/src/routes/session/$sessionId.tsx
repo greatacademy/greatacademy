@@ -459,6 +459,13 @@ function StepsFlow({
     scrollMargin: top,
     scrollPaddingStart: BAR_ROOM,
   });
+  // A step is not measured while the list scrolls, and one drawn then, as the steps above the one a page opens on, is
+  // not measured again unless its size changes: each step drawn is measured once the scrolling stops.
+  // biome-ignore lint/correctness/useExhaustiveDependencies: when the scrolling stops
+  useEffect(() => {
+    if (list.isScrolling) return;
+    for (const el of stream.current?.querySelectorAll<HTMLElement>("[data-index]") ?? []) list.measureElement(el);
+  }, [list.isScrolling]);
   // The step in view is the last whose top has passed under the bar.
   const offset = (list.scrollOffset ?? 0) - top + BAR_ROOM + 40;
   let inView = 0;
