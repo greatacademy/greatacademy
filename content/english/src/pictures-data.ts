@@ -3733,6 +3733,22 @@ export const notDrawn: readonly string[] = [
   "mercy",
   "passion",
   "sorrow",
+  "impulse",
+  "rational",
+  "irrational",
+  "intuition",
+  "intuitive",
+  "preference",
+  "trade-off",
+  "misbehave",
+  "tendency",
+  "compulsive",
+  "procrastinate",
+  "procrastination",
+  "willpower",
+  "self-control",
+  "tempt",
+  "forgetful",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
