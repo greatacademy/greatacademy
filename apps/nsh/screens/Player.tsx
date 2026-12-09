@@ -527,6 +527,8 @@ const STEP_GUESS = 480;
 const STEP_ROOM = 16;
 /** FOLLOW_MS is how long the stream follows a new step while the steps above it are measured. */
 const FOLLOW_MS = 1000;
+/** SETTLE_MS is how long the stream's layout stays still before a new step is scrolled to. */
+const SETTLE_MS = 80;
 
 /** PastStep is a step gone through, read only, in the stream above the step now. */
 function PastStep(props: { session: Session; question: Question; target: StepTarget }) {
@@ -643,14 +645,24 @@ function StepsFlow(props: {
     if (here.pagePosition.y - view.pagePosition.y <= view.bounds.size.height / 3) inView.set(-1);
     else inView.set(Math.min(Math.max(0, row?.index ?? 0), liveAt()));
   };
-  // While a new step is being scrolled to, the steps above it are still measured, and grow: the stream follows the
-  // step for a moment, until the learner scrolls or opens another step. Not longer: steps scrolled back to are
-  // measured too, and the stream would pull the learner away from them.
+  // A new step is scrolled to once the stream's layout is still, the step before it moved into the steps above and
+  // measured: scrolled to at once, a scroll toward where it was would be turned back. The stream follows the step for
+  // a moment, until the learner scrolls or opens another step. Not longer: steps scrolled back to are measured too,
+  // and the stream would pull the learner away from them.
   let followUntil = 0;
   let smoothly = false;
   let liveTop = Number.NaN;
+  let settle: ReturnType<typeof setTimeout> | undefined;
+  const follow = () => {
+    clearTimeout(settle);
+    settle = setTimeout(() => {
+      if (Date.now() < followUntil) mark?.reveal({ vertical: "start", animated: smoothly });
+    }, SETTLE_MS);
+  };
+  cleanup(() => clearTimeout(settle));
   const scrollTo = (i: number) => {
     followUntil = 0;
+    clearTimeout(settle);
     inView.set(i >= liveAt() ? -1 : i);
     if (i >= liveAt()) mark?.reveal({ vertical: "start", animated: !reduceMotion() });
     else list?.scrollToIndex({ index: i, viewOffset: STEP_ROOM, animated: !reduceMotion() });
@@ -675,8 +687,7 @@ function StepsFlow(props: {
       underWay = true;
       followUntil = smooth || liveAt() > 0 ? Date.now() + FOLLOW_MS : 0;
       smoothly = smooth && !reduceMotion();
-      if (smooth) mark?.reveal({ vertical: "start", animated: !reduceMotion() });
-      else if (liveAt() > 0) setTimeout(() => mark?.reveal({ vertical: "start", animated: false }), 0);
+      if (followUntil) follow();
     });
   });
   // Return moves on on a keyboard, as the main button does, but never checks an answer: pressed by mistake, it would
@@ -723,6 +734,7 @@ function StepsFlow(props: {
         onScroll={() => void place()}
         onScrollDragStart={() => {
           followUntil = 0;
+          clearTimeout(settle);
         }}
         scrollEventThrottle={100}
       >
@@ -766,7 +778,7 @@ function StepsFlow(props: {
               const top = e.bounds.origin.y;
               if (top === liveTop) return;
               liveTop = top;
-              if (Date.now() < followUntil) mark?.reveal({ vertical: "start", animated: smoothly });
+              if (Date.now() < followUntil) follow();
             }}
             style={{ gap: 16, minHeight: Math.max(0, viewport() - 48 - STEP_ROOM) }}
           >
