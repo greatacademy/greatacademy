@@ -3779,6 +3779,16 @@ export const notDrawn: readonly string[] = [
   "convey",
   "verbal",
   "tone",
+  "misinterpret",
+  "clarification",
+  "eloquent",
+  "seize",
+  "mindfulness",
+  "relaxation",
+  "therapeutic",
+  "holistic",
+  "rejuvenate",
+  "self-care",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
