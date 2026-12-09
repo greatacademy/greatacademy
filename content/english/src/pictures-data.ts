@@ -3513,6 +3513,21 @@ export const notDrawn: readonly string[] = [
   "bland",
   "charismatic",
   "eccentric",
+  "introverted",
+  "extroverted",
+  "assertive",
+  "witty",
+  "naive",
+  "pragmatic",
+  "idealistic",
+  "temperamental",
+  "diplomatic",
+  "embassy",
+  "sanction",
+  "alliance",
+  "bilateral",
+  "intelligence",
+  "autonomous",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
