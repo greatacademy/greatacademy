@@ -459,27 +459,74 @@ function StepsFlow({
     scrollMargin: top,
     scrollPaddingStart: BAR_ROOM,
   });
-  // steering is true while the page is carried to a new step, until the scrolling stops.
-  const steering = useRef(false);
+  // steering is the step the page is being carried to, smoothly or at once, and the offset last aimed at; it lasts
+  // until the page rests there or the learner scrolls themselves.
+  const steering = useRef<{ index: number; aim: number; smooth: boolean } | null>(null);
   // A step above the window that changes size moves the page with it, so what is in view stays put; the step now
   // only grows at its foot, as its verdict appears, and moves nothing; and nothing is moved while the page is carried
-  // to a new step, which the scrolling there already follows, so the two never pull against each other.
+  // to a step, which follows the step itself, so the two never pull against each other.
   list.shouldAdjustScrollPositionOnItemSizeChange = (item, _delta, instance) =>
     !steering.current && item.index !== liveAt && item.start < (instance.scrollOffset ?? 0) + instance.scrollAdjustments;
-  // A step is not measured while the list scrolls, and one drawn then, as the steps above the one a page opens on, is
-  // not measured again unless its size changes: each step drawn is measured once the scrolling stops.
+  // The page is carried by the browser's own scrolling rather than the list's, which ends a smooth scroll in a jump
+  // when the step aimed at moves late in the way, as steps above it are measured. Here the aim follows the step: the
+  // scrolling glides on to where it now is, and a page opened on a later step settles on it as the steps above it are
+  // measured.
+  const aimAt = (i: number) => list.getOffsetForIndex(i, "start")?.[0] ?? 0;
+  const carry = (index: number, smooth: boolean) => {
+    const aim = aimAt(index);
+    steering.current = { index, aim, smooth };
+    if (Math.abs(aim - window.scrollY) < 1) return;
+    window.scrollTo({ top: aim, behavior: smooth ? "smooth" : "instant" });
+  };
+  const follow = () => {
+    const steer = steering.current;
+    if (!steer) return;
+    // A page opened on a later step does not wait for the scrolling to stop: the steps drawn are taken at their size
+    // now, which the list leaves until then, so it settles in a frame or two.
+    if (!steer.smooth)
+      for (const el of stream.current?.querySelectorAll<HTMLElement>("[data-index]") ?? [])
+        list.resizeItem(Number(el.dataset.index), el.offsetHeight);
+    const aim = aimAt(steer.index);
+    if (Math.abs(aim - steer.aim) < 1) return;
+    steer.aim = aim;
+    window.scrollTo({ top: aim, behavior: steer.smooth ? "smooth" : "instant" });
+  };
+  // After each render, as the steps are measured.
+  useEffect(follow);
+  // A step is not measured while the page scrolls, and one drawn then, as the steps passed on the way, is not
+  // measured again unless its size changes: each step drawn is measured once the scrolling stops, and the page is
+  // carried on if the step it was going to has moved, or else rests.
+  const wasScrolling = useRef(false);
   // biome-ignore lint/correctness/useExhaustiveDependencies: when the scrolling stops
   useEffect(() => {
+    const stopped = wasScrolling.current;
+    wasScrolling.current = list.isScrolling;
     if (list.isScrolling) return;
-    steering.current = false;
     for (const el of stream.current?.querySelectorAll<HTMLElement>("[data-index]") ?? []) list.measureElement(el);
+    if (!stopped) return;
+    const steer = steering.current;
+    if (steer && Math.abs(aimAt(steer.index) - window.scrollY) >= 1) {
+      steer.aim = Number.NaN;
+      follow();
+    } else steering.current = null;
   }, [list.isScrolling]);
+  useEffect(() => {
+    const yours = () => {
+      steering.current = null;
+    };
+    // Caught on the way down, before any button or key of the page acts and perhaps carries the page itself.
+    const events = ["wheel", "touchstart", "pointerdown", "keydown"] as const;
+    for (const e of events) window.addEventListener(e, yours, { capture: true, passive: true });
+    return () => {
+      for (const e of events) window.removeEventListener(e, yours, { capture: true });
+    };
+  }, []);
   // The step in view is the last whose top has passed under the bar.
   const offset = (list.scrollOffset ?? 0) - top + BAR_ROOM + 40;
   let inView = 0;
   for (const item of list.measurementsCache) if (item.start - top <= offset) inView = item.index;
   const looking = targets[inView] ?? live;
-  const scrollTo = (i: number) => list.scrollToIndex(i, { align: "start", behavior: "smooth" });
+  const scrollTo = (i: number) => carry(i, true);
   const open = (t: StepTarget | undefined) => {
     const i = targets.findIndex((x) => sameTarget(x, t));
     if (i >= 0) scrollTo(i);
@@ -489,17 +536,23 @@ function StepsFlow({
   useArrowKeys(previous, next);
   // Each new step is scrolled to: smoothly once the page is under way, at once when it opens on a step after others,
   // and an opening first step leaves the page at its top, the task's title in view.
-  const arrived = useRef(false);
+  // carried is the step last scrolled to and whether the page was under way then, so that an effect run again for
+  // the same step, as React does in development, scrolls the same way.
+  const carried = useRef<{ step: string; underWay: boolean }>(undefined);
+  const now = `${asked}:${stepId(live)}`;
   // Laid out before the steps are measured, so that the steering is on before any step's new size is taken.
   // biome-ignore lint/correctness/useExhaustiveDependencies: on each new step
   useLayoutEffect(() => {
-    if (arrived.current) {
-      steering.current = true;
-      list.scrollToIndex(liveAt, { align: "start", behavior: "smooth" });
-    } else if (liveAt > 0) list.scrollToIndex(liveAt, { align: "start" });
+    const underWay = carried.current?.step === now ? carried.current.underWay : carried.current !== undefined;
+    carried.current = { step: now, underWay };
+    if (underWay) {
+      // The steps are measured as they now stand before the scrolling starts: the step left behind has just lost its
+      // button, or turned into its answer, so the scrolling aims where the new step is from the start.
+      for (const el of stream.current?.querySelectorAll<HTMLElement>("[data-index]") ?? []) list.measureElement(el);
+      carry(liveAt, true);
+    } else if (liveAt > 0) carry(liveAt, false);
     else window.scrollTo({ top: 0 });
-    arrived.current = true;
-  }, [`${asked}:${stepId(live)}`]);
+  }, [now]);
 
   const stepBody = (t: StepTarget, isLive: boolean): ReactNode => {
     if (t.kind === "intro" || t.kind === "example") {
