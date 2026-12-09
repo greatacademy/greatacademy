@@ -3621,6 +3621,22 @@ export const notDrawn: readonly string[] = [
   "legalize",
   "prohibition",
   "prosecute",
+  "verdict",
+  "offense",
+  "offender",
+  "criminal",
+  "fraud",
+  "burglary",
+  "burglar",
+  "assault",
+  "kidnap",
+  "smuggle",
+  "bribe",
+  "bribery",
+  "arson",
+  "bomb",
+  "murder",
+  "theft",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
