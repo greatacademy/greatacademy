@@ -3654,6 +3654,21 @@ export const notDrawn: readonly string[] = [
   "violation",
   "entitlement",
   "rights",
+  "restrict",
+  "tolerate",
+  "entitle",
+  "appropriate",
+  "suitable",
+  "unfair",
+  "compensate",
+  "uphold",
+  "retribution",
+  "wrongful",
+  "equitable",
+  "impartiality",
+  "investigation",
+  "interrogate",
+  "warrant",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
