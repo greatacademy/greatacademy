@@ -1427,6 +1427,8 @@ export const illustrations: readonly string[] = [
   "word-potato",
   "word-potion",
   "word-pottery",
+  "word-pray",
+  "word-prayer",
   "word-precipitation",
   "word-predator",
   "word-pregnant",
