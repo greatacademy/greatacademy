@@ -3497,6 +3497,20 @@ export const notDrawn: readonly string[] = [
   "ignorant",
   "misunderstanding",
   "misconception",
+  "judgmental",
+  "empathize",
+  "tourism",
+  "overtourism",
+  "attraction",
+  "excursion",
+  "hospitality",
+  "airline",
+  "elsewhere",
+  "gourmet",
+  "culinary",
+  "staple",
+  "delicacy",
+  "bland",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
