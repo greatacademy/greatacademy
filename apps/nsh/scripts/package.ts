@@ -132,7 +132,7 @@ function androidManifest(cleartext: boolean): string {
         <intent><action android:name="android.intent.action.TTS_SERVICE" /></intent>
     </queries>
     <application android:label="${name}" android:icon="@mipmap/ic_launcher"${cleartext ? ' android:usesCleartextTraffic="true"' : ""}
-        android:extractNativeLibs="false" android:enableOnBackInvokedCallback="true" android:supportsRtl="true"
+        android:extractNativeLibs="true" android:enableOnBackInvokedCallback="true" android:supportsRtl="true"
         android:theme="@android:style/Theme.Material.Light.NoActionBar">
         <provider android:name="com.longbridge.nsh.FilesProvider" android:exported="false"
             android:authorities="${peek("--id") ?? config.id}.files" android:grantUriPermissions="true" />

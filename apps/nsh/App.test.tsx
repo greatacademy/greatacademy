@@ -1,6 +1,7 @@
 import { expect, open, test } from "nsh/test";
 
 const url = "http://localhost:4700/api/rpc/ga.catalog.v1.CatalogService";
+const learningUrl = "http://localhost:4700/api/rpc/ga.learning.v1.LearningService";
 const json = (body: unknown) => ({ status: 200, headers: { "content-type": "application/json" }, body: JSON.stringify(body) });
 const text = (en: string, zh: string) => ({ values: { en, "zh-CN": zh } });
 
@@ -102,6 +103,9 @@ test("says when there is no connection, and loads once it is back", async () => 
 });
 
 const privacyUrl = "http://localhost:4700/api/rpc/ga.privacy.v1.PrivacyService";
+// The home page reads the learner's profile beside the catalog; a test that signs in answers it, as the server does,
+// or the one failing and the other answering would take the app off line and back without end.
+const profile = { [`POST ${learningUrl}/GetProfile`]: json({ enrollments: [], xp: {} }) };
 const authUrl = "http://localhost:4700/api/auth";
 const countries = { [`POST ${privacyUrl}/ListCountries`]: json({ countries: ["US", "CN"] }) };
 const accessIs = (status: string) => ({ [`POST ${privacyUrl}/GetAccess`]: json({ status }) });
@@ -119,6 +123,7 @@ test("signs in, keeps the token and sends it", async () => {
   const app = await open("./App.tsx", {
     network: {
       ...network,
+      ...profile,
       ...accessIs("ACCESS_STATUS_OK"),
       [`POST ${authUrl}/sign-in/email`]: {
         status: 200,
@@ -131,7 +136,7 @@ test("signs in, keeps the token and sends it", async () => {
   await app.type("label:Email or username", "a@example.test");
   await app.type("label:Password", "correct horse");
   await app.press("role:button[Sign in]");
-  await app.waitFor("text:Learn");
+  await app.waitFor("text:Choose a course in Mathematics");
   expect(app.storage()["ga.session"]).toBe("tok.sig");
   const call = app.requests().find((r) => r.url.endsWith("/GetAccess"));
   expect(call?.headers.authorization ?? call?.headers.Authorization).toBe("Bearer tok.sig");
@@ -162,6 +167,7 @@ test("holds an unanswered account on the age question until it answers", async (
     storage: { "ga.session": "tok.sig" },
     network: {
       ...network,
+      ...profile,
       ...countries,
       [`POST ${privacyUrl}/GetAccess`]: () => json({ status: answered ? "ACCESS_STATUS_OK" : "ACCESS_STATUS_NEEDS_AGE" }),
       [`POST ${privacyUrl}/SetAge`]: () => {
@@ -172,7 +178,7 @@ test("holds an unanswered account on the age question until it answers", async (
   });
   await app.waitFor("text:Before you start");
   await answerAge(app, "1990");
-  await app.waitFor("text:Learn");
+  await app.waitFor("text:Choose a course in Mathematics");
 });
 
 test("explains a market that is closed and can sign out", async () => {
@@ -267,6 +273,7 @@ test("takes a parent who signs up on to their learners", async () => {
       },
       [`POST ${learningUrl}/GetProfile`]: json({ enrollments: [], xp: {} }),
       [`POST ${accountUrl}/GetSettings`]: json({}),
+      [`POST ${privacyUrl}/GetVerification`]: json({ status: "none" }),
       [`POST ${accountUrl}/ListGuardedLearners`]: json({ learners: [] }),
     },
   });
@@ -280,7 +287,8 @@ test("takes a parent who signs up on to their learners", async () => {
   await app.type("label:Password", "correct horse");
   await app.type("label:Confirm password", "correct horse");
   await app.press("role:button[Create account]");
-  await app.waitFor("text:Learners you follow");
+  await app.waitFor("text:You are not following anyone yet.");
+  expect(app.shows("Offline. Trying again when the connection is back.")).toBe(false);
 });
 
 test("asks for the password twice and shows it on request", async () => {
@@ -316,6 +324,7 @@ test("signs up and goes straight to the courses once the answer is stored", asyn
   const app = await open("./App.tsx", {
     network: {
       ...network,
+      ...profile,
       ...countries,
       [`POST ${privacyUrl}/CheckAge`]: json({ band: "BAND_ADULT" }),
       [`POST ${privacyUrl}/GetAccess`]: () => json({ status: answered ? "ACCESS_STATUS_OK" : "ACCESS_STATUS_NEEDS_AGE" }),
@@ -340,11 +349,10 @@ test("signs up and goes straight to the courses once the answer is stored", asyn
   await app.type("label:Password", "correct horse");
   await app.type("label:Confirm password", "correct horse");
   await app.press("role:button[Create account]");
-  await app.waitFor("text:Learn");
+  await app.waitFor("text:Choose a course in Mathematics");
   expect(app.shows("Before you start")).toBe(false);
 });
 
-const learningUrl = "http://localhost:4700/api/rpc/ga.learning.v1.LearningService";
 const lessonTask = { lesson: { topicId: "linear", title: text("Linear equations", "一次方程"), xp: 10, knowledgePoints: 1 } };
 const choiceProblem = {
   prompt: text("Pick the even number", "选出偶数"),
