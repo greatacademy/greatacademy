@@ -459,15 +459,19 @@ function StepsFlow({
     scrollMargin: top,
     scrollPaddingStart: BAR_ROOM,
   });
+  // steering is true while the page is carried to a new step, until the scrolling stops.
+  const steering = useRef(false);
   // A step above the window that changes size moves the page with it, so what is in view stays put; the step now
-  // only grows at its foot, as its verdict appears, and moves nothing.
+  // only grows at its foot, as its verdict appears, and moves nothing; and nothing is moved while the page is carried
+  // to a new step, which the scrolling there already follows, so the two never pull against each other.
   list.shouldAdjustScrollPositionOnItemSizeChange = (item, _delta, instance) =>
-    item.index !== liveAt && item.start < (instance.scrollOffset ?? 0) + instance.scrollAdjustments;
+    !steering.current && item.index !== liveAt && item.start < (instance.scrollOffset ?? 0) + instance.scrollAdjustments;
   // A step is not measured while the list scrolls, and one drawn then, as the steps above the one a page opens on, is
   // not measured again unless its size changes: each step drawn is measured once the scrolling stops.
   // biome-ignore lint/correctness/useExhaustiveDependencies: when the scrolling stops
   useEffect(() => {
     if (list.isScrolling) return;
+    steering.current = false;
     for (const el of stream.current?.querySelectorAll<HTMLElement>("[data-index]") ?? []) list.measureElement(el);
   }, [list.isScrolling]);
   // The step in view is the last whose top has passed under the bar.
@@ -486,10 +490,13 @@ function StepsFlow({
   // Each new step is scrolled to: smoothly once the page is under way, at once when it opens on a step after others,
   // and an opening first step leaves the page at its top, the task's title in view.
   const arrived = useRef(false);
+  // Laid out before the steps are measured, so that the steering is on before any step's new size is taken.
   // biome-ignore lint/correctness/useExhaustiveDependencies: on each new step
-  useEffect(() => {
-    if (arrived.current) list.scrollToIndex(liveAt, { align: "start", behavior: "smooth" });
-    else if (liveAt > 0) list.scrollToIndex(liveAt, { align: "start" });
+  useLayoutEffect(() => {
+    if (arrived.current) {
+      steering.current = true;
+      list.scrollToIndex(liveAt, { align: "start", behavior: "smooth" });
+    } else if (liveAt > 0) list.scrollToIndex(liveAt, { align: "start" });
     else window.scrollTo({ top: 0 });
     arrived.current = true;
   }, [`${asked}:${stepId(live)}`]);
@@ -499,16 +506,18 @@ function StepsFlow({
       const seen = introOf(session, question, t.knowledgePoint);
       if (!seen) return null;
       const card = t.kind === "intro" ? <IntroCard intro={seen} rise={isLive} /> : <ExampleCard intro={seen} rise={isLive} />;
-      if (!isLive) return card;
       const onward = t.kind === "intro" && seen.example ? "example" : "question";
+      // The card keeps its place in the tree as its step stops being the one now, so it is not drawn afresh.
       return (
         <>
           {card}
-          <div className="flex justify-end">
-            <Button onClick={() => setStage(onward)} className="px-6">
-              {onward === "example" ? m.next : m.gotIt} <ArrowRight size={16} />
-            </Button>
-          </div>
+          {isLive && (
+            <div className="flex justify-end">
+              <Button onClick={() => setStage(onward)} className="px-6">
+                {onward === "example" ? m.next : m.gotIt} <ArrowRight size={16} />
+              </Button>
+            </div>
+          )}
         </>
       );
     }
