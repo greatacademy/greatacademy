@@ -3818,6 +3818,22 @@ export const notDrawn: readonly string[] = [
   "initial",
   "interpreter",
   "translation",
+  "straightforward",
+  "thorough",
+  "intense",
+  "unusual",
+  "random",
+  "get over",
+  "pull through",
+  "get by",
+  "do without",
+  "put up with",
+  "calm down",
+  "settle down",
+  "live up to",
+  "own up",
+  "show up",
+  "come across",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
