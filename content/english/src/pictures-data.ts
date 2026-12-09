@@ -3895,6 +3895,23 @@ export const notDrawn: readonly string[] = [
   "infatuation",
   "devotion",
   "ardor",
+  "elope",
+  "clandestine",
+  "portent",
+  "providence",
+  "calamity",
+  "serendipity",
+  "happenstance",
+  "predestined",
+  "auspicious",
+  "fluke",
+  "autonomy",
+  "impressionable",
+  "juvenile",
+  "callow",
+  "precocious",
+  "angst",
+  "kinship",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
