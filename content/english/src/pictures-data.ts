@@ -3943,6 +3943,20 @@ export const notDrawn: readonly string[] = [
   "programmable",
   "sapient",
   "deficiency",
+  "moderation",
+  "abstain",
+  "dietary",
+  "gluten",
+  "cholesterol",
+  "obesity",
+  "malnourished",
+  "insulin",
+  "prognosis",
+  "dosage",
+  "anesthetic",
+  "incision",
+  "ailment",
+  "triage",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
