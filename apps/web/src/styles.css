@@ -233,7 +233,7 @@ body > .ML__keyboard.is-visible.ga-hiding > .MLK__backdrop {
 }
 /* The whole text that opens a recited poem or passage (content/chinese opening.ts), laid out as in a textbook: larger
    and more widely spaced than a question, a poem centered in its lines, prose in indented paragraphs; the apps show it
-   the same way (apps/nsh/lib/content.ts). */
+   the same way (apps/nsh/screens/Rich.tsx). */
 .whole-text {
   margin: 0.5em 0 1.25em;
   font-size: 1.25em;
@@ -260,7 +260,7 @@ body > .ML__keyboard.is-visible.ga-hiding > .MLK__backdrop {
   font-size: 0.8em;
 }
 /* A play button beside a word, a character or a sentence of a text (sayHtml of libs/content); the apps show it the same
-   way (apps/nsh/lib/content.ts). */
+   way (apps/nsh/screens/Rich.tsx). */
 button.say {
   display: inline-flex;
   align-items: center;
@@ -292,7 +292,7 @@ button.say.playing::before {
   content: "■";
 }
 /* A picture inside a text (pictureHtml of libs/content): above a poem as wide as it, or small beside a word of a list;
-   the apps show it the same way (apps/nsh/lib/content.ts). */
+   the apps show it the same way (apps/nsh/screens/Rich.tsx). */
 img.picture {
   border-radius: 0.75rem;
   background: var(--color-line);
@@ -313,7 +313,7 @@ img.picture.word {
   vertical-align: middle;
 }
 /* Pinyin over a character not yet taught, and a word whose pinyin and meaning a learner may open (libs/subject-chinese
-   annotate.ts); the apps show them the same way (apps/nsh/lib/content.ts). */
+   annotate.ts); the apps show them the same way (apps/nsh/screens/Rich.tsx). */
 ruby rt {
   font-size: 0.6em;
   font-weight: 400;

@@ -11,7 +11,7 @@ path = "src/lib.rs"
 
 # The commit of Native Shell the app builds with, as native/store's.
 [dependencies]
-nsh-core = { git = "https://github.com/greatacademy/nsh", rev = "2b9bcbb5908113d4585fd653943bad200ac53819" }
+nsh-core = { git = "https://github.com/greatacademy/nsh", rev = "47be213dfb046cebbd5ff34b80371cabc0cfd77a" }
 
 [target.'cfg(target_os = "ios")'.dependencies]
 block2 = "0.6.2"
@@ -24,4 +24,4 @@ tokio = { version = "1", default-features = false, features = ["sync"] }
 [target.'cfg(target_os = "android")'.dependencies]
 log = "0.4"
 # Its library is `nsh`; the app's Android host chooses its features.
-nsh = { package = "nsh-platform-android", git = "https://github.com/greatacademy/nsh", rev = "2b9bcbb5908113d4585fd653943bad200ac53819", default-features = false }
+nsh = { package = "nsh-platform-android", git = "https://github.com/greatacademy/nsh", rev = "47be213dfb046cebbd5ff34b80371cabc0cfd77a", default-features = false }

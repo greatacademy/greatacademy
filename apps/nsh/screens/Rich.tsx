@@ -1,9 +1,9 @@
 import type { Figure } from "@ga/proto/common/v1/figure_pb";
-import { cleanup, computed, Image, signal, Text, untracked, View, WebView, type WebViewRef } from "nsh";
-import { TextView, type TextViewCustomNode, type TextViewDocument } from "nsh/base";
+import { cleanup, computed, Image, type JSX, signal, Text, untracked, View, WebView, type WebViewRef } from "nsh";
+import { Popover, TextView, type TextViewCustomNode, type TextViewDocument, type TextViewInline, type TextViewStyles } from "nsh/base";
 
 import { contentHtml, isPlain, pageHtml } from "../lib/content.ts";
-import { contentDocument, texDocument } from "../lib/document.ts";
+import { contentDocument, texDocument, type WholeTextRow } from "../lib/document.ts";
 import { tx } from "../lib/i18n.ts";
 import { SITE_URL } from "../lib/rpc.ts";
 import { colors } from "../lib/ui.tsx";
@@ -160,6 +160,119 @@ function Picture(props: { src: string; alt: string; kind: string; fontSize: numb
 }
 
 /** Document shows a content text read for a native text view, styled as the web's pages. */
+/** styles are a native text view's styles for content in type of size `size`. */
+function styles(size: number, bold?: boolean): TextViewStyles {
+  const rule = `${colors().muted.slice(0, 7)}73`;
+  return {
+    root: { color: colors().ink, fontSize: size, fontWeight: bold ? "600" : "400", gap: size * 0.75, lineHeight: size * 1.6 },
+    paragraph: { margin: 0 },
+    strong: { fontWeight: "600" },
+    blockquote: { borderLeftColor: colors().muted, borderLeftWidth: 3, gap: size * 0.75, margin: 0, paddingLeft: size * 0.75 },
+    list: { gap: 0, margin: 0 },
+    listItemContent: { gap: size * 0.75 },
+    math: { color: colors().ink },
+    mathBlock: { color: colors().ink, margin: 0 },
+    tableGrid: { borderColor: rule },
+    tableCell: { borderColor: rule, paddingHorizontal: size * 0.9, paddingVertical: size * 0.3 },
+    tableHeaderCell: { fontWeight: "600" },
+    // Pinyin as the web's `rt`: .6em, never bold, with a little room either side, so that the syllables of neighbouring
+    // characters, wider than them, do not run together.
+    rubyText: { color: colors().ink, fontSize: size * 0.6, fontWeight: "400", lineHeight: size * 0.72, paddingHorizontal: size * 0.1 },
+  };
+}
+
+/** plainText is the text of inline content. */
+function plainText(content: readonly TextViewInline[] | undefined): string {
+  return (content ?? [])
+    .map((c) => ("text" in c && typeof c.text === "string" ? c.text : "content" in c ? plainText(c.content) : ""))
+    .join("");
+}
+
+/** Gloss is a word a learner may open to see its pinyin and meaning, dotted under as on the web. */
+function Gloss(props: { word: string; gloss: string; fontSize: number }) {
+  const open = signal(false);
+  return (
+    <Popover
+      open={open()}
+      onOpenChange={({ open: next }) => open.set(next)}
+      placement="bottom"
+      align="start"
+      offset={4}
+      margin={8}
+      popupStyle={{
+        backgroundColor: colors().surface,
+        borderColor: colors().line,
+        borderRadius: 6,
+        borderWidth: 1,
+        maxWidth: 256,
+        paddingHorizontal: 8,
+        paddingVertical: 4,
+      }}
+      trigger={
+        <View role="button" accessibilityLabel={`${props.word}: ${props.gloss}`} style={{ verticalAlign: "baseline" }}>
+          <Text
+            style={{
+              backgroundColor: open() ? colors()["accent-soft"] : undefined,
+              color: colors().ink,
+              fontSize: props.fontSize,
+              textDecorationLine: "underline",
+              textDecorationStyle: "dotted",
+            }}
+          >
+            {props.word}
+          </Text>
+        </View>
+      }
+    >
+      <Text style={{ color: colors().ink, fontSize: 14, lineHeight: 14 * 1.4 }}>{props.gloss}</Text>
+    </Popover>
+  );
+}
+
+/**
+ * WholeText is the whole text of a recited poem or passage as a textbook sets it out: larger, with wider lines, its title
+ * and byline centred, a poem's lines centred and a passage's paragraphs indented (the web's `.whole-text`).
+ */
+function WholeText(props: {
+  kind: string;
+  picture?: { src: string; alt: string };
+  rows: readonly WholeTextRow[];
+  fontSize: number;
+  custom: (node: TextViewCustomNode) => JSX.Element;
+}) {
+  const size = props.fontSize * 1.25;
+  return (
+    <View style={{ gap: size * 0.25, marginBottom: size * 1.25 - size * 0.75, marginTop: size * 0.5 - size * 0.75 }}>
+      <If when={props.picture}>{(picture) => <Picture src={picture().src} alt={picture().alt} kind="text" fontSize={props.fontSize} />}</If>
+      {props.rows.map((row) => {
+        const rowSize = row.role === "by" ? size * 0.8 : size;
+        const base = styles(rowSize, row.role === "title");
+        return (
+          <TextView
+            document={{
+              blocks: [
+                { type: "paragraph", content: row.content, align: row.role !== "line" || props.kind === "poem" ? "center" : "left" },
+              ],
+            }}
+            renderCustom={props.custom}
+            styles={{
+              ...base,
+              root: {
+                ...base.root,
+                color: row.role === "by" ? colors().muted : colors().ink,
+                letterSpacing: rowSize * 0.05,
+                lineHeight: size * 2.1,
+                marginBottom: row.role === "by" ? size * 0.5 : 0,
+              },
+              paragraph: { margin: 0, textIndent: row.role === "line" && props.kind === "prose" ? "2em" : 0 },
+            }}
+          />
+        );
+      })}
+    </View>
+  );
+}
+
 function Document(props: {
   label: string;
   document: TextViewDocument;
@@ -169,41 +282,29 @@ function Document(props: {
   onPress?: () => void;
 }) {
   const size = props.fontSize ?? 16;
-  const rule = () => `${colors().muted.slice(0, 7)}73`;
-  const custom = (node: TextViewCustomNode) => {
+  const custom = (node: TextViewCustomNode): JSX.Element => {
     const at = node.attributes ?? {};
     if (node.name === "figure") {
       const figure = props.figures?.[Number(at.index)];
       return figure ? <FigureView figure={figure} caption /> : <View />;
     }
     if (node.name === "say") return <SayButton audio={at.audio ?? ""} label={at.label ?? ""} fontSize={size} />;
+    if (node.name === "gloss") return <Gloss word={plainText(node.content)} gloss={at.gloss ?? ""} fontSize={size} />;
+    if (node.name === "wholeText")
+      return (
+        <WholeText
+          kind={at.kind ?? "poem"}
+          picture={at.src ? { src: at.src, alt: at.alt ?? "" } : undefined}
+          rows={(node.data ?? []) as WholeTextRow[]}
+          fontSize={size}
+          custom={custom}
+        />
+      );
     return <Picture src={at.src ?? ""} alt={at.alt ?? ""} kind={at.kind ?? "word"} fontSize={size} />;
   };
   return (
     <View accessibilityLabel={props.label} onPress={props.onPress} style={{ alignSelf: "stretch" }}>
-      <TextView
-        document={props.document}
-        renderCustom={custom}
-        styles={{
-          root: {
-            color: colors().ink,
-            fontSize: size,
-            fontWeight: props.bold ? "600" : "400",
-            gap: size * 0.75,
-            lineHeight: size * 1.6,
-          },
-          paragraph: { margin: 0 },
-          strong: { fontWeight: "600" },
-          blockquote: { borderLeftColor: colors().muted, borderLeftWidth: 3, gap: size * 0.75, margin: 0, paddingLeft: size * 0.75 },
-          list: { gap: 0, margin: 0 },
-          listItemContent: { gap: size * 0.75 },
-          math: { color: colors().ink },
-          mathBlock: { color: colors().ink, margin: 0 },
-          tableGrid: { borderColor: rule() },
-          tableCell: { borderColor: rule(), paddingHorizontal: size * 0.9, paddingVertical: size * 0.3 },
-          tableHeaderCell: { fontWeight: "600" },
-        }}
-      />
+      <TextView document={props.document} renderCustom={custom} styles={styles(size, props.bold)} />
     </View>
   );
 }

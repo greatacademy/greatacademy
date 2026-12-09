@@ -71,9 +71,63 @@ test("quote lines keep their breaks and tables keep their cells", () => {
   });
 });
 
+test("pinyin over characters reads as rubies, one a character", () => {
+  expect(contentDocument("写<ruby>汉<rt>hàn</rt>字<rt>zì</rt></ruby>。")?.blocks[0]).toEqual({
+    type: "paragraph",
+    content: [
+      { type: "text", text: "写" },
+      { type: "ruby", content: [{ type: "text", text: "汉" }], text: "hàn" },
+      { type: "ruby", content: [{ type: "text", text: "字" }], text: "zì" },
+      { type: "text", text: "。" },
+    ],
+  });
+});
+
+test("a gloss reads as a custom node with its word and gloss", () => {
+  expect(contentDocument('读<span class="gloss" tabindex="0" data-gloss="dú shū · to read">读书</span>', true)?.blocks[0]).toEqual({
+    type: "paragraph",
+    content: [
+      { type: "text", text: "读" },
+      { type: "custom", name: "gloss", attributes: { gloss: "dú shū · to read" }, content: [{ type: "text", text: "读书" }] },
+    ],
+  });
+});
+
+test("a recited text's whole text reads as a custom block of its rows", () => {
+  const source = [
+    '<div class="whole-text poem">',
+    '<p class="whole-title">静夜思</p>',
+    '<p class="whole-by">唐 · 李白</p>',
+    "<p>床前<ruby>明<rt>míng</rt></ruby>月光，</p>",
+    "</div>",
+    "",
+    "After.",
+  ].join("\n");
+  expect(contentDocument(source)?.blocks).toEqual([
+    {
+      type: "custom",
+      name: "wholeText",
+      attributes: { kind: "poem" },
+      data: [
+        { role: "title", content: [{ type: "text", text: "静夜思" }] },
+        { role: "by", content: [{ type: "text", text: "唐 · 李白" }] },
+        {
+          role: "line",
+          content: [
+            { type: "text", text: "床前" },
+            { type: "ruby", content: [{ type: "text", text: "明" }], text: "míng" },
+            { type: "text", text: "月光，" },
+          ],
+        },
+      ],
+    },
+    { type: "paragraph", content: [{ type: "text", text: "After." }] },
+  ]);
+});
+
 test("a text with other HTML is left to a web view", () => {
-  expect(contentDocument("<ruby>字<rt>zì</rt></ruby>")).toBeUndefined();
-  expect(contentDocument('<span class="gloss" data-gloss="x">词</span>')).toBeUndefined();
+  expect(contentDocument("<video src=x></video>")).toBeUndefined();
+  expect(contentDocument("<ruby>字<rt>zì</rt>")).toBeUndefined();
 });
 
 test("character references read as their characters", () => {
