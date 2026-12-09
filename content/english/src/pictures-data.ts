@@ -3998,6 +3998,23 @@ export const notDrawn: readonly string[] = [
   "elucidate",
   "contextualize",
   "hypothesize",
+  "implicit",
+  "qualitative",
+  "coherent",
+  "arbitrary",
+  "cogent",
+  "anecdote",
+  "concession",
+  "analogy",
+  "euphemism",
+  "inflammatory",
+  "rebuttal",
+  "polemic",
+  "demagogue",
+  "axiom",
+  "inference",
+  "corollary",
+  "syllogism",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
