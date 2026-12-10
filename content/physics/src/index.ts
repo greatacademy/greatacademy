@@ -6,6 +6,7 @@ import { physicsCourses } from "./courses.ts";
 import { PRICES } from "./prices.ts";
 import { significantFigures } from "./topics/measurement.ts";
 import { acceleration, averageSpeed, averageVelocity, distanceAndDisplacement } from "./topics/motion-1d.ts";
+import { angledLaunch, horizontalLaunch, relativeVelocity } from "./topics/motion-2d.ts";
 import { positionTimeGraphs, velocityTimeGraphs } from "./topics/motion-graphs.ts";
 import { equationsOfUniformAcceleration, freeFall, stoppingDistance, thrownUpwards } from "./topics/uniform-acceleration.ts";
 import { convertingSpeedUnits, siUnitsAndPrefixes } from "./topics/units.ts";
@@ -25,6 +26,9 @@ export const physics: SubjectDef = {
     distanceAndDisplacement,
     scalarsAndVectors,
     vectorComponents,
+    relativeVelocity,
+    horizontalLaunch,
+    angledLaunch,
     averageSpeed,
     averageVelocity,
     acceleration,

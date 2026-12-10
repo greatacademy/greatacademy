@@ -33,7 +33,10 @@ export const physicsCourses: readonly CourseDef[] = [
       },
       {
         title: t("Vectors and Motion in Two Dimensions", "矢量与平面运动"),
-        modules: [{ title: t("Vectors", "矢量"), topics: ["scalars-and-vectors", "vector-components"] }],
+        modules: [
+          { title: t("Vectors", "矢量"), topics: ["scalars-and-vectors", "vector-components", "relative-velocity"] },
+          { title: t("Projectiles", "抛体运动"), topics: ["horizontal-launch", "angled-launch"] },
+        ],
       },
     ],
   },

@@ -66,6 +66,7 @@ P0 核心 ─► PG0 ─► P1 力学 ─► PG1 ─┬─► P2 初中
 | 位置—时间图像和速度—时间图像，以及 `libs/subject-physics` 中的图像绘图工具 `graph`，它的两条坐标轴各有自己的标度（已完成） | `motion-graphs.ts`、`libs/subject-physics/src/graph.ts` |
 | 竖直上抛运动（已完成） | `uniform-acceleration.ts` |
 | 标量和矢量、矢量的分解（已完成），即"矢量与平面运动"单元的头两个主题 | `vectors.ts` |
+| 相对速度、平抛运动和斜抛运动（已完成），轨迹由 `graph` 绘制，坐标轴末端带箭头 | `motion-2d.ts` |
 
 ### P1.2 矢量和平面运动（M）
 

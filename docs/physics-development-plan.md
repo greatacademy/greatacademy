@@ -66,6 +66,7 @@ The mechanics that Physics, Senior Required Physics and AP Physics 1 share, abou
 | Position–time and velocity–time graphs with the kit of graphs, `graph` in `libs/subject-physics`, whose two axes have scales of their own (done) | `motion-graphs.ts`, `libs/subject-physics/src/graph.ts` |
 | Bodies thrown upwards (done) | `uniform-acceleration.ts` |
 | Scalars and vectors, vector components (done), the first topics of the unit on vectors and motion in two dimensions | `vectors.ts` |
+| Relative velocity, horizontal launch and launch at an angle (done), with trajectories drawn by `graph`, whose axes end in arrowheads | `motion-2d.ts` |
 
 ### P1.2 Vectors and Motion in Two Dimensions (M)
 
