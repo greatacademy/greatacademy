@@ -2162,7 +2162,12 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Lagrangians", "拉格朗日量"),
-            topics: ["generalized-coordinates", "writing-lagrangians", "lagrangian-equations-of-motion"],
+            topics: [
+              "generalized-coordinates",
+              "writing-lagrangians",
+              "lagrangian-equations-of-motion",
+              "lagrange-multipliers-and-constraint-forces",
+            ],
           },
           {
             title: t("Symmetry and conservation", "对称性与守恒量"),
@@ -2202,7 +2207,13 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Normal modes", "简正模式"),
-            topics: ["coupled-oscillators", "normal-modes-and-beats", "small-oscillations-about-equilibrium", "chain-of-masses"],
+            topics: [
+              "coupled-oscillators",
+              "normal-modes-and-beats",
+              "small-oscillations-about-equilibrium",
+              "chain-of-masses",
+              "normal-modes-of-a-plucked-string",
+            ],
           },
         ],
       },
@@ -2217,6 +2228,50 @@ export const physicsCourses: readonly CourseDef[] = [
               "poisson-brackets",
               "phase-space-and-liouvilles-theorem",
             ],
+          },
+        ],
+      },
+      {
+        title: t("Two Bodies, Collisions and Scattering", "二体问题、碰撞与散射"),
+        modules: [
+          {
+            title: t("Two bodies and collisions", "二体问题与碰撞"),
+            topics: ["two-body-problem-and-reduced-mass", "tidal-forces", "collisions-in-the-centre-of-mass-frame"],
+          },
+          {
+            title: t("Scattering", "散射"),
+            topics: ["scattering-cross-sections", "rutherford-scattering"],
+          },
+        ],
+      },
+      {
+        title: t("Nonlinear Dynamics and Chaos", "非线性动力学与混沌"),
+        modules: [
+          {
+            title: t("The road to chaos", "通向混沌之路"),
+            topics: [
+              "driven-damped-pendulum",
+              "the-logistic-map",
+              "period-doubling-and-bifurcation-diagrams",
+              "sensitivity-and-lyapunov-exponents",
+            ],
+          },
+          {
+            title: t("Fixed points and phase portraits", "不动点与相图"),
+            topics: ["fixed-points-and-linear-stability", "phase-portraits-and-poincare-sections"],
+          },
+        ],
+      },
+      {
+        title: t("Relativity and Continuous Media", "相对论与连续介质"),
+        modules: [
+          {
+            title: t("Four-vectors", "四维矢量"),
+            topics: ["four-vectors-and-invariant-mass"],
+          },
+          {
+            title: t("Stress and elastic waves", "应力与弹性波"),
+            topics: ["the-stress-tensor", "elastic-moduli-and-seismic-waves"],
           },
         ],
       },

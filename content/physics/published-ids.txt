@@ -64,6 +64,7 @@ topic changes-of-state-in-daily-life absorbs-or-gives-out-heat name-the-change-o
 topic charles-and-gay-lussacs-laws constant-pressure-gas constant-volume-gas v-t-and-p-t-graphs
 topic chasing-and-meeting braking-to-avoid-a-collision greatest-separation-before-catching-up time-to-catch-up
 topic circular-motion-in-a-magnetic-field how-radius-and-period-change period-of-the-circle radius-of-the-circle
+topic collisions-in-the-centre-of-mass-frame energy-available-in-a-collision from-cm-to-lab-angles largest-deflection-of-a-heavy-projectile
 topic combinations-of-resistors current-in-a-combination resistance-of-a-combination voltage-in-a-combination
 topic comparing-orbits higher-and-lower-orbits ratio-of-orbital-speeds same-orbit-different-masses
 topic composition-and-resolution-of-forces range-of-a-resultant resultant-of-two-forces-at-an-angle tension-in-two-ropes-holding-a-load
@@ -106,6 +107,7 @@ topic doped-semiconductors-and-the-p-n-junction diode-current n-type-and-p-type 
 topic doppler-effect doppler-facts frequency-from-a-moving-source frequency-heard-by-a-moving-listener
 topic dot-and-cross-products angle-between-vectors cross-product-and-torque dot-product-and-work
 topic double-slit-interference bright-or-dark-fringe changing-the-fringes fringe-spacing
+topic driven-damped-pendulum drive-strength-of-a-pendulum linear-or-nonlinear period-of-a-large-swing
 topic driven-oscillations amplitude-of-a-driven-oscillator phase-lag-of-a-driven-oscillator width-of-a-resonance
 topic dynamic-circuit-analysis maximum-output-power meters-when-a-rheostat-changes rules-of-changing-circuits
 topic echoes distance-from-an-echo echo-from-a-moving-car hearing-an-echo-apart
@@ -114,6 +116,7 @@ topic effective-potential reading-an-effective-potential turning-points-of-an-or
 topic efficiency efficiency-from-energies energy-in-from-efficiency useful-energy-from-efficiency
 topic einstein-solid adding-a-unit-of-energy energy-of-an-einstein-solid multiplicity-of-an-einstein-solid
 topic elastic-and-inelastic-collisions elastic-collision-with-a-body-at-rest elastic-or-inelastic kinetic-energy-lost-in-a-collision
+topic elastic-moduli-and-seismic-waves distance-to-an-earthquake shear-and-bulk-moduli speeds-of-p-and-s-waves
 topic elastic-potential-energy compression-from-stored-energy energy-stored-in-a-spring launch-speed-from-a-spring
 topic electric-charge number-of-elementary-charges sharing-charge-on-contact ways-of-charging
 topic electric-charge-middle conductor-or-insulator how-an-electroscope-works like-and-unlike-charges
@@ -161,6 +164,7 @@ topic fine-structure-of-hydrogen fine-structure-shift fine-structure-splitting l
 topic finite-well-and-tunnelling finite-wells-and-tunnelling-facts penetration-depth tunnelling-probability
 topic first-law-of-thermodynamics energy-conservation-and-perpetual-motion first-law-calculations predicting-internal-energy-changes
 topic fission-and-fusion energy-released-in-a-nuclear-reaction identifying-the-particle-in-a-reaction reactors-and-fusion
+topic fixed-points-and-linear-stability escape-time-from-a-saddle falling-from-an-unstable-equilibrium stability-from-the-jacobian
 topic floating-and-sinking float-or-sink fraction-submerged load-a-raft-can-carry
 topic floating-and-sinking-middle float-suspend-or-sink floating-body-buoyancy ships-submarines-and-balloons
 topic force-and-its-effects elements-of-a-force forces-are-interactions what-the-force-changes
@@ -169,6 +173,7 @@ topic forces-between-parallel-currents field-of-one-wire-at-the-other forces-bet
 topic forces-from-several-charges direction-of-the-net-force net-force-from-two-charges where-the-forces-balance
 topic forces-on-a-slope acceleration-down-a-smooth-slope components-of-weight-on-a-slope force-to-hold-a-body-on-a-smooth-slope
 topic foucault-pendulum-and-falling-bodies deflection-of-a-horizontal-projectile eastward-deflection-of-a-falling-body foucault-precession-period
+topic four-vectors-and-invariant-mass energy-in-the-centre-of-mass-frame invariant-mass-of-a-system invariant-mass-of-two-photons
 topic free-electron-gas-and-fermi-energy energy-and-pressure-of-an-electron-gas fermi-energy-of-a-metal fermi-velocity-and-fermi-temperature
 topic free-fall distance-fallen-in-a-time speed-after-falling-for-a-time time-to-fall-a-height
 topic free-particle-and-wave-packets phase-and-group-velocity spreading-of-a-gaussian-packet time-for-a-packet-to-double
@@ -309,6 +314,7 @@ topic kinetic-and-potential-energy-middle what-kinetic-energy-depends-on what-po
 topic kinetic-energy kinetic-energy-and-speed kinetic-energy-of-a-moving-body speed-from-kinetic-energy
 topic kinetic-theory-and-equipartition average-kinetic-energy-of-a-molecule molar-heat-capacities-of-gases rms-speed-of-gas-molecules
 topic ladder-operators ladder-operator-algebra spread-of-an-oscillator-state swing-of-an-oscillator-superposition
+topic lagrange-multipliers-and-constraint-forces leaving-a-smooth-hemisphere tension-from-a-multiplier tension-in-an-atwood-machine
 topic lagrangian-equations-of-motion atwood-machine-with-a-heavy-pulley bead-on-a-rotating-hoop equation-of-motion-from-a-lagrangian
 topic lasers-and-stimulated-emission laser-photons-and-power populations-in-thermal-equilibrium stimulated-emission-and-population-inversion
 topic law-of-reflection angle-between-the-rays angle-of-reflection
@@ -371,6 +377,7 @@ topic newtons-third-law accelerations-of-a-pair action-and-reaction-pairs force-
 topic noise-and-its-control noise-limits three-ways-to-control-noise
 topic nondegenerate-perturbation-theory first-order-energy-shift second-order-energy-shift when-the-first-order-shift-vanishes
 topic normal-modes-and-beats amplitude-during-beats beat-period-of-coupled-pendulums time-for-energy-to-pass-between-pendulums
+topic normal-modes-of-a-plucked-string energy-of-a-normal-mode harmonics-of-a-plucked-string missing-harmonics
 topic normalization-and-expectation-values energy-of-a-superposition probability-from-a-wave-function spread-in-position
 topic nuclear-binding-energy binding-energy-per-nucleon-curve mass-defect-and-binding-energy mass-energy-equivalence
 topic nuclear-decay counting-alpha-and-beta-decays decay-equations decay-in-a-magnetic-field
@@ -388,6 +395,8 @@ topic particles-and-conservation-laws conservation-of-baryon-and-lepton-number f
 topic particles-and-frames-of-reference moments-and-intervals motion-depends-on-the-frame when-a-body-is-a-particle
 topic particles-in-a-bounded-field aimed-at-a-circular-field crossing-a-strip leaving-a-straight-boundary
 topic pauli-principle-and-x-ray-spectra cutoff-wavelength-of-x-rays electron-configurations moseleys-law
+topic period-doubling-and-bifurcation-diagrams feigenbaums-constant period-of-an-attractor repeat-time-of-a-periodic-attractor
+topic phase-portraits-and-poincare-sections amplitude-from-the-speed-at-the-bottom motion-on-the-separatrix reading-a-poincare-section
 topic phase-space-and-liouvilles-theorem energy-after-a-slow-change liouvilles-theorem phase-space-area-of-an-oscillator
 topic photoelectric-effect cutoff-frequency einsteins-photoelectric-equation laws-of-the-photoelectric-effect
 topic photon-momentum compton-effect force-of-light momentum-of-a-photon
@@ -445,13 +454,16 @@ topic rolling-without-slipping acceleration-of-a-rolling-body energy-of-a-rollin
 topic rotational-equilibrium balancing-a-see-saw force-to-balance-a-lever weight-of-a-uniform-beam
 topic rotational-kinematics angle-turned-while-accelerating angular-acceleration-from-angular-velocities turns-before-stopping
 topic rotational-kinetic-energy kinetic-energy-of-a-rolling-body kinetic-energy-of-a-spinning-body speed-after-rolling-down-a-slope
+topic rutherford-scattering closest-approach-to-a-nucleus counts-at-two-angles impact-parameter-for-a-deflection
 topic satellite-orbits keplers-third-law orbital-period orbital-speed
 topic scalars-and-vectors adding-perpendicular-vectors adding-vectors-along-a-line scalar-or-vector
 topic scattering-at-a-step reflection-at-a-step-up transmission-at-a-step-down when-a-step-reflects-everything
+topic scattering-cross-sections fraction-of-a-beam-scattered hard-sphere-cross-section mean-free-path-from-a-cross-section
 topic schrodinger-equation-in-three-dimensions degeneracy-in-a-cubical-box energy-in-a-rectangular-box energy-in-a-spherical-well
 topic schrodinger-hydrogen-atom most-probable-radius probability-beyond-a-radius radial-probability-density
 topic second-law-and-heat-engines entropy-and-irreversibility heat-engine-efficiency second-law-statements
 topic self-and-mutual-induction mutual-induction self-induced-emf self-induction-in-circuits
+topic sensitivity-and-lyapunov-exponents growth-of-a-small-separation lyapunov-exponent-from-data prediction-horizon
 topic sensors a-sensor-in-a-potential-divider sensing-elements sensors-in-circuits
 topic separation-of-variables fourier-series-for-the-boundary how-far-a-mode-reaches separable-solutions-in-a-slot
 topic series-circuits resistors-in-series series-circuit-from-a-reading voltage-divider
@@ -489,13 +501,16 @@ topic temperature-and-thermometers clinical-thermometer reading-a-thermometer us
 topic temperature-from-entropy temperature-as-a-slope-of-entropy temperature-of-an-einstein-solid why-heat-flows-from-hot-to-cold
 topic the-eye-and-correcting-sight short-and-long-sight the-eye-as-a-camera
 topic the-inertia-tensor kinetic-energy-from-the-inertia-tensor principal-moments-of-a-flat-body product-of-inertia
+topic the-logistic-map fixed-point-of-the-logistic-map iterating-the-logistic-map two-cycle-of-the-logistic-map
 topic the-motor-effect force-on-a-side-of-a-coil moving-coil-meter turning-of-a-coil
+topic the-stress-tensor maximum-shear-stress normal-stress-on-a-tilted-plane principal-stresses
 topic the-wave-equation speed-from-frequency-and-wavelength wavelength-from-a-count-of-oscillations wavelength-from-speed-and-frequency
 topic thermal-expansion linear-thermal-expansion overflow-from-a-heated-container volume-thermal-expansion
 topic thermodynamic-processes first-law-on-a-p-v-graph naming-gas-processes work-from-a-p-v-graph
 topic thin-film-interference air-wedge-fringes antireflection-coating thin-film-colours
 topic thin-lens-equation images-in-a-diverging-lens magnification-of-a-lens the-thin-lens-equation
 topic thrown-upwards greatest-height time-to-the-top velocity-of-a-body-thrown-up
+topic tidal-forces comparing-two-tides roche-limit tidal-acceleration
 topic timbre pitch-loudness-or-timbre timbre-from-waveforms
 topic time-dependent-perturbation-theory absorption-or-stimulated-emission first-order-transition-probability golden-rule-lifetime
 topic time-dependent-schrodinger-equation oscillation-of-a-superposition period-of-a-stationary-state what-stays-constant-in-a-stationary-state
@@ -503,6 +518,7 @@ topic time-dilation muons-reaching-the-ground time-dilation-calculations whose-c
 topic torque force-for-a-torque torque-at-an-angle torque-from-force-and-distance
 topic total-internal-reflection conditions-for-total-internal-reflection critical-angle optical-fibres-and-prisms
 topic transformers changing-the-load currents-in-a-transformer voltage-and-turns
+topic two-body-problem-and-reduced-mass orbits-about-the-centre-of-mass period-of-a-binary-star reduced-mass
 topic two-level-systems-and-rabi-oscillations pi-pulses-and-detuning rabi-oscillation-on-resonance tunnelling-in-a-double-well
 topic two-state-systems-and-multiplicity multiplicity-of-a-two-state-system probability-of-a-macrostate width-of-the-multiplicity-peak
 topic uniform-field-and-potential-difference distance-along-the-field field-between-plates potential-difference-in-a-uniform-field
