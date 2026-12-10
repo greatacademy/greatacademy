@@ -2199,4 +2199,131 @@ export const physicsCourses: readonly CourseDef[] = [
       },
     ],
   },
+  {
+    id: "electromagnetism",
+    title: t("Electromagnetism", "电动力学"),
+    description: t(
+      "The upper-division course in electricity and magnetism: vector calculus for fields, boundary-value problems, fields in matter, Maxwell's equations, conservation laws, electromagnetic waves, radiation and relativistic electrodynamics.",
+      "大学高年级的电磁学课程：场的矢量分析、边值问题、物质中的场、麦克斯韦方程组、守恒定律、电磁波、辐射和相对论电动力学。",
+    ),
+    group: t("University", "大学"),
+    requires: [
+      { subject: "math", course: "multivariable-calculus" },
+      { subject: "math", course: "differential-equations" },
+    ],
+    units: [
+      {
+        title: t("Vector Calculus for Fields", "场的矢量分析"),
+        modules: [
+          {
+            title: t("Divergence and curl", "散度与旋度"),
+            topics: ["vector-calculus-for-fields"],
+          },
+        ],
+      },
+      {
+        title: t("Electrostatics", "静电学"),
+        modules: [
+          {
+            title: t("Gauss's law in differential form", "微分形式的高斯定理"),
+            topics: ["gausss-law-in-differential-form"],
+          },
+        ],
+      },
+      {
+        title: t("Potentials and Boundary-Value Problems", "电势与边值问题"),
+        modules: [
+          {
+            title: t("Poisson's equation and its solutions", "泊松方程及其解法"),
+            topics: ["poissons-and-laplaces-equations", "method-of-images", "separation-of-variables", "multipole-expansion"],
+          },
+        ],
+      },
+      {
+        title: t("Fields in Matter", "物质中的电场"),
+        modules: [
+          {
+            title: t("Dielectrics", "电介质"),
+            topics: ["polarization-and-bound-charges", "displacement-field-and-linear-dielectrics"],
+          },
+        ],
+      },
+      {
+        title: t("Magnetostatics", "静磁学"),
+        modules: [
+          {
+            title: t("Currents and their fields", "电流及其磁场"),
+            topics: ["lorentz-force-and-current-density", "amperes-law-in-differential-form", "vector-potential"],
+          },
+        ],
+      },
+      {
+        title: t("Magnetic Fields in Matter", "物质中的磁场"),
+        modules: [
+          {
+            title: t("Magnetization", "磁化"),
+            topics: ["magnetization-and-bound-currents", "h-field-and-linear-magnetic-materials"],
+          },
+        ],
+      },
+      {
+        title: t("Electrodynamics and Maxwell's Equations", "电动力学与麦克斯韦方程组"),
+        modules: [
+          {
+            title: t("Induction and the displacement current", "感应与位移电流"),
+            topics: [
+              "faradays-law-in-differential-form",
+              "displacement-current-and-maxwells-equations",
+              "boundary-conditions-in-electrodynamics",
+            ],
+          },
+        ],
+      },
+      {
+        title: t("Conservation Laws", "守恒定律"),
+        modules: [
+          {
+            title: t("Energy and momentum in fields", "场的能量与动量"),
+            topics: ["energy-in-electromagnetic-fields", "poynting-theorem-and-energy-flow", "momentum-in-fields-and-radiation-pressure"],
+          },
+        ],
+      },
+      {
+        title: t("Electromagnetic Waves", "电磁波"),
+        modules: [
+          {
+            title: t("Waves in vacuum and in matter", "真空与介质中的波"),
+            topics: [
+              "plane-waves-in-vacuum",
+              "polarization-of-electromagnetic-waves",
+              "waves-in-linear-media-and-normal-incidence",
+              "fresnel-equations-and-brewsters-angle",
+            ],
+          },
+          {
+            title: t("Conductors, dispersion and guides", "导体、色散与波导"),
+            topics: ["waves-in-conductors-and-skin-depth", "dispersion-and-the-plasma-frequency", "rectangular-waveguides"],
+          },
+        ],
+      },
+      {
+        title: t("Potentials, Fields and Radiation", "势、场与辐射"),
+        modules: [
+          {
+            title: t("Retarded potentials and radiation", "推迟势与辐射"),
+            topics: ["potentials-and-gauges", "retarded-potentials", "electric-dipole-radiation", "antennas-and-magnetic-dipole-radiation"],
+          },
+        ],
+      },
+      {
+        title: t("Relativistic Electrodynamics", "相对论电动力学"),
+        modules: [
+          {
+            title: t("Transforming the fields", "场的变换"),
+            topics: ["relativistic-transformation-of-fields"],
+          },
+        ],
+      },
+    ],
+  },
 ];

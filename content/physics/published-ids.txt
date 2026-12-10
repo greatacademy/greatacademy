@@ -3,6 +3,7 @@ course ap-physics-2
 course ap-physics-c-em
 course ap-physics-c-mechanics
 course classical-mechanics
+course electromagnetism
 course gaokao-physics
 course modern-physics
 course physics
@@ -23,6 +24,7 @@ topic angled-launch greatest-height-at-an-angle range-on-level-ground time-of-fl
 topic angular-momentum angular-momentum-of-a-spinning-body conservation-of-angular-momentum discs-that-join-while-turning
 topic angular-momentum-as-a-vector angular-momentum-of-a-particle bullet-into-a-rod child-on-a-turntable
 topic angular-velocity angular-velocity-from-period period-and-frequency speed-in-a-circle
+topic antennas-and-magnetic-dipole-radiation magnetic-dipole-radiation power-radiated-by-a-short-antenna radiation-resistance
 topic apparent-weight acceleration-from-a-scale-reading overweight-and-weightlessness scale-reading-in-a-lift
 topic archimedes-principle-middle buoyancy-in-two-liquids buoyant-force-from-displaced-volume displaced-water-and-buoyancy
 topic atmospheric-pressure-middle air-pressure-around-us force-of-the-air torricelli-experiment
@@ -36,6 +38,7 @@ topic binding-energy-and-the-liquid-drop-model binding-energy-from-masses liquid
 topic biot-savart-law field-at-the-centre-of-a-loop-or-arc field-of-a-finite-wire field-on-the-axis-of-a-loop
 topic blackbody-radiation-and-energy-quanta blackbody-radiation energy-of-a-quantum quanta-given-out-per-second
 topic bohr-model counting-spectral-lines energy-levels-of-hydrogen photons-from-transitions
+topic boundary-conditions-in-electrodynamics field-across-a-dielectric-boundary surface-charge-from-a-jump-in-e surface-current-from-a-jump-in-b
 topic boyles-law boyles-law-calculations isotherms-on-a-p-v-graph p-against-1-over-v
 topic brownian-motion-and-molecular-forces brownian-motion force-between-molecules potential-energy-between-molecules
 topic buoyancy density-from-weighing-in-water spring-balance-reading-in-a-liquid upthrust-on-a-submerged-body
@@ -87,6 +90,8 @@ topic dielectrics capacitance-with-a-dielectric how-dielectrics-work partly-fill
 topic diffraction-of-light interference-or-diffraction-pattern single-slit-diffraction-pattern when-light-diffracts
 topic dirac-notation-and-hilbert-space normalizing-a-state-vector probability-from-an-inner-product rules-of-dirac-notation
 topic dispersion-and-colour colour-of-an-object-in-coloured-light dispersion-and-primary-colours
+topic dispersion-and-the-plasma-frequency electron-density-from-reflection phase-and-group-velocity-in-a-plasma plasma-frequency
+topic displacement-current-and-maxwells-equations conduction-and-displacement-current displacement-current-density displacement-current-in-a-capacitor
 topic displacement-field-and-linear-dielectrics boundary-conditions-for-d-and-e linear-dielectrics the-displacement-field
 topic displacement-time-graphs-of-shm amplitude-from-a-graph maximum-speed-from-a-graph period-from-a-graph
 topic distance-and-displacement displacement-along-a-line displacement-with-a-turn distance-with-a-turn
@@ -106,6 +111,7 @@ topic electric-charge number-of-elementary-charges sharing-charge-on-contact way
 topic electric-charge-middle conductor-or-insulator how-an-electroscope-works like-and-unlike-charges
 topic electric-circuits-middle open-short-or-closed parts-of-a-circuit series-or-parallel
 topic electric-current current-from-charge-and-time electrons-through-a-wire the-picture-of-a-current
+topic electric-dipole-radiation dipole-radiation-pattern larmor-formula power-of-an-oscillating-dipole
 topic electric-field-lines field-line-facts force-on-a-charge-in-a-field reading-field-lines
 topic electric-field-of-continuous-charge-distributions field-of-a-charged-rod field-on-the-axis-of-a-disk field-on-the-axis-of-a-ring
 topic electric-field-strength field-of-a-point-charge field-strength-from-force superposing-fields
@@ -153,6 +159,7 @@ topic foucault-pendulum-and-falling-bodies deflection-of-a-horizontal-projectile
 topic free-fall distance-fallen-in-a-time speed-after-falling-for-a-time time-to-fall-a-height
 topic free-particle-and-wave-packets phase-and-group-velocity spreading-of-a-gaussian-packet time-for-a-packet-to-double
 topic free-symmetric-top period-of-a-free-wobble precession-rate-in-space precession-rate-in-the-body
+topic fresnel-equations-and-brewsters-angle brewsters-angle reflectance-for-p-polarization reflectance-for-s-polarization
 topic friction acceleration-against-friction sliding-friction static-friction
 topic friction-middle friction-from-a-steady-pull increase-or-reduce-friction what-sliding-friction-depends-on
 topic gaokao-ac-generator exam-question harder-exam-question
@@ -305,6 +312,7 @@ topic molecular-motion-middle diffusion forces-between-molecules molecular-or-vi
 topic moment-of-inertia comparing-moments-of-inertia moment-of-inertia-of-point-masses moment-of-inertia-of-standard-shapes
 topic moment-of-inertia-by-integration moment-of-inertia-of-a-rod-of-varying-density moments-of-inertia-by-integration parallel-axis-theorem
 topic momentum change-of-momentum-on-rebound comparing-momenta momentum-from-mass-and-velocity
+topic momentum-in-fields-and-radiation-pressure momentum-delivered-by-a-beam pressure-at-oblique-incidence solar-sail
 topic motion-and-reference-objects moving-or-at-rest relative-rest which-reference-object
 topic motion-of-charged-particles accelerated-through-a-potential-difference sideways-displacement time-and-acceleration-between-plates
 topic motion-with-drag acceleration-with-linear-drag terminal-speed-with-linear-drag the-shape-of-motion-with-drag
@@ -338,17 +346,21 @@ topic photon-momentum compton-effect force-of-light momentum-of-a-photon
 topic physical-and-torsion-pendulums period-of-a-physical-pendulum period-of-a-torsion-pendulum torsion-constant-from-a-period
 topic pitch-and-frequency comparing-pitches frequency-of-a-vibration what-sets-the-pitch
 topic plane-mirror-images image-distance-in-a-plane-mirror properties-of-a-plane-mirror-image walking-towards-a-mirror
+topic plane-waves-in-vacuum energy-and-intensity-of-a-plane-wave magnetic-field-of-a-plane-wave the-wave-equation-for-the-fields
 topic poisson-brackets conserved-quantities-from-poisson-brackets rules-of-poisson-brackets value-of-a-poisson-bracket
 topic poissons-and-laplaces-equations potential-from-poissons-equation properties-of-laplaces-equation the-uniqueness-theorem
 topic polarization-and-bound-charges bound-surface-charge bound-volume-charge polarization
 topic polarization-and-lasers light-through-polarizers polarization-of-light properties-and-uses-of-lasers
+topic polarization-of-electromagnetic-waves malus-law polarizers-in-series wave-plates
 topic position-time-graphs distance-and-displacement-from-a-position-time-graph reading-a-position-time-graph velocity-from-a-position-time-graph
 topic postulates-of-special-relativity relativity-of-simultaneity speed-of-light-in-every-frame two-postulates
 topic potential-by-integration field-from-potential potential-difference-from-a-field potential-of-a-ring-and-a-sphere
 topic potential-energy-and-force finding-equilibrium-positions force-from-potential-energy stability-from-a-potential-energy-graph
+topic potentials-and-gauges fields-from-potentials gauge-transformations the-lorenz-gauge
 topic power power-force-and-speed power-from-work-and-time power-of-lifting
 topic power-middle power-from-force-and-speed power-from-work-and-time what-power-means
 topic power-transmission power-lost-in-transmission-lines raising-the-transmission-voltage step-up-and-step-down
+topic poynting-theorem-and-energy-flow energy-flow-into-a-charging-capacitor energy-flow-into-a-resistor the-poynting-vector
 topic pressure force-from-pressure pressure-from-force-and-area pressure-under-a-weight
 topic pressure-and-flow-speed flow-speed-and-pressure lift-and-safety where-the-pressure-is-lower
 topic pressure-in-a-liquid depth-from-pressure pressure-at-a-depth total-pressure-at-a-depth
@@ -362,6 +374,7 @@ topic radioactivity alpha-beta-and-gamma-rays composition-of-a-nucleus rays-in-f
 topic ratios-in-uniform-acceleration acceleration-from-successive-intervals distance-in-the-nth-second distances-in-successive-intervals
 topic rays-in-blocks-and-prisms refraction-through-a-prism semicircular-glass-block total-reflection-in-a-prism
 topic rc-circuits charging-a-capacitor discharging-a-capacitor time-constant-of-an-rc-circuit
+topic rectangular-waveguides cutoff-frequency-of-a-waveguide-mode group-velocity-and-guide-wavelength single-mode-operation-of-a-waveguide
 topic reflection-refraction-and-diffraction-of-waves diffraction-through-a-gap wavelength-after-refraction what-changes-at-a-boundary
 topic refraction things-raised-by-refraction which-way-light-bends
 topic refractive-index-and-speed speed-of-light-in-a-medium wavelength-in-a-medium what-changes-on-refraction
@@ -369,11 +382,13 @@ topic regimes-of-damping classifying-damping critical-damping-constant frequency
 topic relative-velocity crossing-a-river relative-velocity-along-a-line speed-across-a-current
 topic relativistic-doppler-effect doppler-shifted-wavelength speed-from-a-doppler-shift transverse-and-low-speed-doppler
 topic relativistic-momentum-and-energy energy-momentum-relation relativistic-momentum total-and-kinetic-energy
+topic relativistic-transformation-of-fields electric-field-seen-from-a-moving-frame invariants-of-the-electromagnetic-field magnetic-field-seen-from-a-moving-frame
 topic relativistic-velocity-addition adding-relativistic-velocities relative-velocity-of-two-spacecraft velocity-in-the-moving-frame
 topic resistance-and-ohms-law ohms-law reading-characteristic-graphs resistance-from-an-i-u-graph
 topic resistance-middle rheostat-connections units-of-resistance what-resistance-depends-on
 topic resistivity resistance-from-resistivity resistivity-from-measurements stretching-a-wire
 topic resultant-force force-for-a-given-resultant resultant-along-a-line resultant-of-perpendicular-forces
+topic retarded-potentials lienard-wiechert-potentials potential-of-a-changing-charge retarded-time
 topic rockets-and-variable-mass fuel-for-a-speed-change the-rocket-equation thrust-and-launch-acceleration
 topic rods-on-rails charge-through-a-rod-circuit heat-from-a-moving-rod terminal-speed-of-a-rod
 topic rolling-without-slipping acceleration-of-a-rolling-body energy-of-a-rolling-body friction-on-a-rolling-body which-rolls-down-first
@@ -451,6 +466,8 @@ topic wave-function-and-probability meaning-of-the-wave-function normalizing-a-w
 topic wave-graphs direction-of-particle-motion reading-a-wave-graph speed-from-a-wave-graph
 topic wave-properties transverse-or-longitudinal wavelength-from-a-distance what-a-wave-carries
 topic wave-speed-on-a-string speed-from-mass-and-length-of-a-string speed-from-tension-and-linear-density tension-for-a-wave-speed
+topic waves-in-conductors-and-skin-depth attenuation-in-a-conductor skin-depth wave-speed-in-a-conductor
+topic waves-in-linear-media-and-normal-incidence reflectance-at-normal-incidence reflected-and-transmitted-amplitudes speed-in-a-linear-medium
 topic weight-and-mass mass-and-weight-elsewhere mass-from-weight weight-from-mass
 topic work-by-a-variable-force work-by-a-power-law-force work-from-a-force-graph work-stretching-a-spring
 topic work-done-by-a-force positive-negative-and-zero-work work-along-the-motion work-at-an-angle
