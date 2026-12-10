@@ -103,6 +103,26 @@ import {
 } from "./topics/light.ts";
 import { massAndBalance, measuringDensity, measuringVolume, usesOfDensity } from "./topics/mass-and-density.ts";
 import { significantFigures } from "./topics/measurement.ts";
+import {
+  archimedesMiddle,
+  atmosphericPressure,
+  balancedForces,
+  buoyancyByWeighing,
+  firstLawMiddle,
+  floatingSinkingMiddle,
+  forceAndEffects,
+  frictionMiddle,
+  gravityMiddle,
+  liquidPressureMiddle,
+  measuringAverageSpeed,
+  measuringLengthAndTime,
+  motionAndReference,
+  pressureAndFlow,
+  pressureOfSolids,
+  speedAndUniformMotion,
+  springBalanceTopic,
+  uniformMotionGraphs,
+} from "./topics/mechanics-middle.ts";
 import { conservationOfMomentum, elasticAndInelasticCollisions, explosionsAndRecoil, impulse, momentum } from "./topics/momentum.ts";
 import { acceleration, averageSpeed, averageVelocity, distanceAndDisplacement } from "./topics/motion-1d.ts";
 import { angledLaunch, horizontalLaunch, relativeVelocity } from "./topics/motion-2d.ts";
@@ -297,6 +317,24 @@ export const physics: SubjectDef = {
     measuringVolume,
     measuringDensity,
     usesOfDensity,
+    measuringLengthAndTime,
+    motionAndReference,
+    speedAndUniformMotion,
+    uniformMotionGraphs,
+    measuringAverageSpeed,
+    forceAndEffects,
+    springBalanceTopic,
+    gravityMiddle,
+    frictionMiddle,
+    firstLawMiddle,
+    balancedForces,
+    pressureOfSolids,
+    liquidPressureMiddle,
+    atmosphericPressure,
+    pressureAndFlow,
+    buoyancyByWeighing,
+    archimedesMiddle,
+    floatingSinkingMiddle,
     electricCurrent,
     ohmsLaw,
     resistivity,

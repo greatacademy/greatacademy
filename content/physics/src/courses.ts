@@ -10,12 +10,25 @@ export const physicsCourses: readonly CourseDef[] = [
     id: "physics-middle-1",
     title: t("Middle School Physics I", "初中物理（一）"),
     description: t(
-      "The first year of middle school physics, grade 8: sound, changes of state, light, and mass and density.",
-      "初中物理第一年（八年级）：声现象、物态变化、光现象、质量与密度。",
+      "The first year of middle school physics, grade 8: motion, sound, changes of state, light, mass and density, force, pressure and buoyancy.",
+      "初中物理第一年（八年级）：机械运动、声现象、物态变化、光现象、质量与密度、力、压强和浮力。",
     ),
     group: middleSchool,
     requires: [{ subject: "math", course: "6th-grade-math" }],
     units: [
+      {
+        title: t("Mechanical Motion", "机械运动"),
+        modules: [
+          {
+            title: t("Measuring and describing motion", "测量与运动的描述"),
+            topics: ["si-units-and-prefixes", "measuring-length-and-time", "motion-and-reference-objects"],
+          },
+          {
+            title: t("Speed", "运动的快慢"),
+            topics: ["speed-and-uniform-motion", "graphs-of-uniform-motion", "measuring-average-speed"],
+          },
+        ],
+      },
       {
         title: t("Sound", "声现象"),
         modules: [
@@ -76,9 +89,49 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Mass and volume", "质量与体积"),
-            topics: ["si-units-and-prefixes", "mass-and-the-balance", "measuring-volume"],
+            topics: ["mass-and-the-balance", "measuring-volume"],
           },
           { title: t("Density", "密度"), topics: ["density", "measuring-density", "uses-of-density"] },
+        ],
+      },
+      {
+        title: t("Force", "力"),
+        modules: [
+          {
+            title: t("Force, elasticity and gravity", "力、弹力与重力"),
+            topics: ["force-and-its-effects", "spring-balance-and-elastic-force", "gravity-middle", "friction-middle"],
+          },
+        ],
+      },
+      {
+        title: t("Motion and Force", "运动和力"),
+        modules: [
+          {
+            title: t("Inertia and balanced forces", "惯性与二力平衡"),
+            topics: ["newtons-first-law-middle", "balanced-forces-middle"],
+          },
+        ],
+      },
+      {
+        title: t("Pressure", "压强"),
+        modules: [
+          {
+            title: t("Pressure of solids and liquids", "固体和液体的压强"),
+            topics: ["pressure-of-solids", "liquid-pressure-middle"],
+          },
+          {
+            title: t("Air pressure and flow", "大气压强与流体压强"),
+            topics: ["atmospheric-pressure-middle", "pressure-and-flow-speed"],
+          },
+        ],
+      },
+      {
+        title: t("Buoyancy", "浮力"),
+        modules: [
+          {
+            title: t("Buoyancy and floating", "浮力与物体的浮沉"),
+            topics: ["buoyancy-by-weighing", "archimedes-principle-middle", "floating-and-sinking-middle"],
+          },
         ],
       },
     ],

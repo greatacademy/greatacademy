@@ -161,8 +161,14 @@ export function springBalance(view: SpringBalanceView): string {
   const py = y(view.reading);
   const pointer = `<path class="accent" d="M88,${py - 5} L76,${py} L88,${py + 5} Z" fill="currentColor" stroke-linejoin="miter"/><line class="accent" x1="88" y1="${py}" x2="96" y2="${py}" stroke-width="2"/>`;
   const hook = `<line x1="82" y1="${bottom}" x2="82" y2="${bottom + 16}"/><path d="M82,${bottom + 16} q0,10 -8,10 q-6,0 -6,-6"/>`;
-  const block = view.load ? `<line x1="74" y1="${bottom + 22}" x2="74" y2="${bottom + 34}" stroke-width="1"/><rect x="56" y="${bottom + 34}" width="36" height="30" fill="currentColor" fill-opacity="0.15"/>` : "";
-  return svg(150, bottom + (view.load ? 72 : 34), `${ring}${casing}<g stroke-width="1">${ticks}</g>${numbers}${text(52, top - 4, "N", "end")}${pointer}${hook}${block}`);
+  const block = view.load
+    ? `<line x1="74" y1="${bottom + 22}" x2="74" y2="${bottom + 34}" stroke-width="1"/><rect x="56" y="${bottom + 34}" width="36" height="30" fill="currentColor" fill-opacity="0.15"/>`
+    : "";
+  return svg(
+    150,
+    bottom + (view.load ? 72 : 34),
+    `${ring}${casing}<g stroke-width="1">${ticks}</g>${numbers}${text(52, top - 4, "N", "end")}${pointer}${hook}${block}`,
+  );
 }
 
 /** StopwatchView is the time a mechanical stopwatch shows, in seconds. */
@@ -189,7 +195,9 @@ export function stopwatch(view: StopwatchView): string {
     if (i % 10 === 0) {
       const [ox, oy] = at(a, r + 13);
       const [ix, iy] = at(a, r - 26);
-      big += text(ox, oy + 4, String(i / 2)) + `<text x="${round(ix)}" y="${round(iy + 4)}" stroke="none" fill="currentColor" font-size="10">${i / 2 + 30}</text>`;
+      big +=
+        text(ox, oy + 4, String(i / 2)) +
+        `<text x="${round(ix)}" y="${round(iy + 4)}" stroke="none" fill="currentColor" font-size="10">${i / 2 + 30}</text>`;
     }
   }
   const [mx, my, mr] = [cx, cy - 38, 28];
