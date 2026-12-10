@@ -295,6 +295,14 @@ import {
   gaokaoSatelliteChangingOrbit,
 } from "./topics/gaokao-mechanics-3.ts";
 import {
+  gaokaoBlockOnARoughIncline,
+  gaokaoCarOverABridge,
+  gaokaoConicalPendulum,
+  gaokaoExplosions,
+  gaokaoOverweightAndWeightlessness,
+  gaokaoThrownUpFromAHeight,
+} from "./topics/gaokao-mechanics-4.ts";
+import {
   gaokaoEnergyLevelsAndNuclei,
   gaokaoFirstLawWithAGas,
   gaokaoGasInACylinder,
@@ -1049,6 +1057,12 @@ export const physics: SubjectDef = {
     gaokaoGasAtConstantPressureOrVolume,
     gaokaoEstimatesOfMolecules,
     gaokaoSimplePendulum,
+    gaokaoOverweightAndWeightlessness,
+    gaokaoConicalPendulum,
+    gaokaoExplosions,
+    gaokaoThrownUpFromAHeight,
+    gaokaoCarOverABridge,
+    gaokaoBlockOnARoughIncline,
     linearAndQuadraticDrag,
     rocketsAndVariableMass,
     regimesOfDamping,

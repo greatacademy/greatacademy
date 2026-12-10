@@ -196,14 +196,17 @@ topic gaokao-ball-bouncing-off-the-floor exam-question harder-exam-question
 topic gaokao-ball-on-a-string-in-a-field exam-question harder-exam-question
 topic gaokao-block-on-a-board exam-question harder-exam-question
 topic gaokao-block-on-a-movable-arc exam-question harder-exam-question
+topic gaokao-block-on-a-rough-incline exam-question harder-exam-question
 topic gaokao-bullet-into-a-block exam-question harder-exam-question
 topic gaokao-capacitor-plates-moved exam-question harder-exam-question
 topic gaokao-car-on-a-banked-bend exam-question harder-exam-question
+topic gaokao-car-over-a-bridge exam-question harder-exam-question
 topic gaokao-charge-through-a-coil exam-question harder-exam-question
 topic gaokao-chasing-and-meeting exam-question harder-exam-question
 topic gaokao-circular-field-region exam-question harder-exam-question
 topic gaokao-coil-entering-a-field exam-question harder-exam-question
 topic gaokao-collisions-with-a-spring exam-question harder-exam-question
+topic gaokao-conical-pendulum exam-question harder-exam-question
 topic gaokao-connected-bodies exam-question harder-exam-question
 topic gaokao-conveyor-belts exam-question harder-exam-question
 topic gaokao-crossing-a-river exam-question harder-exam-question
@@ -212,6 +215,7 @@ topic gaokao-decay-in-a-magnetic-field exam-question harder-exam-question
 topic gaokao-effective-value-of-a-current exam-question harder-exam-question
 topic gaokao-energy-levels-and-nuclei exam-question harder-exam-question
 topic gaokao-estimates-of-molecules exam-question harder-exam-question
+topic gaokao-explosions exam-question harder-exam-question
 topic gaokao-field-of-two-point-charges exam-question harder-exam-question
 topic gaokao-first-law-with-a-gas exam-question harder-exam-question
 topic gaokao-force-then-removed exam-question harder-exam-question
@@ -249,6 +253,7 @@ topic gaokao-matter-waves exam-question harder-exam-question
 topic gaokao-mercury-in-a-tube exam-question harder-exam-question
 topic gaokao-motor-in-a-circuit exam-question harder-exam-question
 topic gaokao-nuclear-energy exam-question harder-exam-question
+topic gaokao-overweight-and-weightlessness exam-question harder-exam-question
 topic gaokao-particle-crossing-a-field-strip exam-question harder-exam-question
 topic gaokao-particles-in-magnetic-fields exam-question harder-exam-question
 topic gaokao-photoelectric-effect exam-question harder-exam-question
@@ -266,6 +271,7 @@ topic gaokao-selector-and-spectrometer exam-question harder-exam-question
 topic gaokao-simple-pendulum exam-question harder-exam-question
 topic gaokao-spring-oscillator exam-question harder-exam-question
 topic gaokao-three-charges-in-balance exam-question harder-exam-question
+topic gaokao-thrown-up-from-a-height exam-question harder-exam-question
 topic gaokao-two-source-interference exam-question harder-exam-question
 topic gaokao-up-and-back-down-a-slope exam-question harder-exam-question
 topic gaokao-vertical-loop exam-question harder-exam-question
