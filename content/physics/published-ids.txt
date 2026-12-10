@@ -2,6 +2,7 @@ course ap-physics-1
 course ap-physics-2
 course ap-physics-c-em
 course ap-physics-c-mechanics
+course gaokao-physics
 course physics
 course physics-hs-required
 course physics-hs-selective
@@ -48,6 +49,7 @@ topic circular-motion-in-a-magnetic-field how-radius-and-period-change period-of
 topic combinations-of-resistors current-in-a-combination resistance-of-a-combination voltage-in-a-combination
 topic comparing-orbits higher-and-lower-orbits ratio-of-orbital-speeds same-orbit-different-masses
 topic composition-and-resolution-of-forces range-of-a-resultant resultant-of-two-forces-at-an-angle tension-in-two-ropes-holding-a-load
+topic compton-scattering compton-shift energy-of-a-compton-scattered-photon scattering-angle-from-the-compton-shift
 topic condensation condensation-in-daily-life which-side-the-mist-forms
 topic conductors-in-electrostatic-equilibrium charges-on-conducting-shells field-around-a-conducting-shell properties-of-conductors
 topic conical-pendulum period-of-a-conical-pendulum speed-of-a-conical-pendulum tension-in-a-conical-pendulum
@@ -113,6 +115,7 @@ topic evaporation-and-boiling boiling-and-pressure reading-a-boiling-curve what-
 topic explosions-and-recoil a-moving-body-that-splits bodies-pushed-apart recoil-of-a-gun
 topic faradays-law emf-from-a-change-of-flux emf-from-a-changing-field when-a-current-is-induced
 topic faradays-law-with-calculus emf-from-a-changing-flux-by-calculus emf-of-a-rotating-coil-by-calculus induced-electric-fields
+topic finite-well-and-tunnelling finite-wells-and-tunnelling-facts penetration-depth tunnelling-probability
 topic first-law-of-thermodynamics energy-conservation-and-perpetual-motion first-law-calculations predicting-internal-energy-changes
 topic fission-and-fusion energy-released-in-a-nuclear-reaction identifying-the-particle-in-a-reaction reactors-and-fusion
 topic floating-and-sinking float-or-sink fraction-submerged load-a-raft-can-carry
@@ -125,6 +128,13 @@ topic forces-on-a-slope acceleration-down-a-smooth-slope components-of-weight-on
 topic free-fall distance-fallen-in-a-time speed-after-falling-for-a-time time-to-fall-a-height
 topic friction acceleration-against-friction sliding-friction static-friction
 topic friction-middle friction-from-a-steady-pull increase-or-reduce-friction what-sliding-friction-depends-on
+topic gaokao-block-on-a-board exam-question harder-exam-question
+topic gaokao-collisions-with-a-spring exam-question harder-exam-question
+topic gaokao-conveyor-belts exam-question harder-exam-question
+topic gaokao-force-then-removed exam-question harder-exam-question
+topic gaokao-gravitation-and-orbits exam-question harder-exam-question
+topic gaokao-projectile-onto-a-slope exam-question harder-exam-question
+topic gaokao-vertical-loop exam-question harder-exam-question
 topic gas-columns-and-pistons gas-in-a-piston-cylinder pressure-of-trapped-gas turning-a-tube-of-mercury
 topic gas-pressure-from-molecules molecular-speed-distribution what-gas-pressure-depends-on why-gases-exert-pressure
 topic gausss-law electric-flux-and-gausss-law field-of-a-charged-sphere field-of-a-line-and-a-plane
@@ -141,12 +151,14 @@ topic heat-conduction conduction-through-layers rate-of-heat-conduction temperat
 topic heat-engines-middle energy-in-the-strokes strokes-and-flywheel-turns which-stroke
 topic heat-value-middle fuel-needed-for-heat heat-from-burning-fuel meaning-of-heat-value
 topic heating-effect-and-motors joule-heating motor-held-still power-of-a-motor
+topic heisenberg-uncertainty-principle confinement-energy-estimate energy-time-uncertainty position-momentum-uncertainty
 topic hookes-law length-of-a-loaded-spring spring-constant-from-a-load spring-force-from-extension
 topic horizontal-launch range-of-a-horizontal-launch speed-on-landing time-of-flight-of-a-horizontal-launch
 topic household-electricity-middle home-wiring safe-use-of-electricity total-current-of-appliances
 topic how-sound-is-produced making-small-vibrations-visible the-vibrating-part when-vibration-stops
 topic how-sound-travels sound-needs-a-medium time-for-sound-to-travel two-sounds-through-a-pipe
 topic hydraulic-systems distance-moved-by-the-pistons effort-to-lift-a-load force-on-the-large-piston
+topic hydrogen-quantum-numbers allowed-quantum-numbers counting-states-and-angular-momentum selection-rules
 topic ideal-gas-law combined-gas-law ideal-gas-equation number-of-molecules-in-a-gas
 topic images-by-a-convex-lens focal-length-from-an-equal-image nature-of-the-image where-the-real-image-forms
 topic impulse average-force-from-change-of-momentum impulse-from-a-force-time-graph impulse-from-force-and-time
@@ -169,11 +181,13 @@ topic levers-middle kinds-of-levers lever-balance-condition moment-arm-of-a-forc
 topic limits-of-newtonian-mechanics range-of-newtonian-mechanics tiny-relativistic-effects which-theory-applies
 topic liquid-pressure-middle connected-vessels features-of-liquid-pressure liquid-pressure-at-a-depth
 topic lorentz-force direction-of-the-lorentz-force size-of-the-lorentz-force the-lorentz-force-does-no-work
+topic lorentz-transformations lorentz-factor lorentz-transformation-of-an-event simultaneity-by-lorentz-transformation
 topic loudness-and-amplitude loudness-in-decibels reading-waveforms what-sets-the-loudness
 topic magnetic-fields-and-field-lines field-of-a-loop-and-a-solenoid field-of-a-straight-wire magnetic-field-lines
 topic magnetic-flux-density-and-flux change-in-flux flux-density-from-force magnetic-flux
 topic magnets-middle earths-magnetic-field field-lines-of-magnets magnetic-poles
 topic mass-and-the-balance mass-as-a-property reading-a-balance using-a-balance
+topic mass-energy-in-reactions-and-decays energy-released-in-a-particle-decay threshold-energy two-body-decay-at-rest
 topic mass-of-a-planet density-from-a-low-orbit mass-from-an-orbit mass-from-surface-gravity
 topic mass-on-a-spring changing-the-mass-on-a-spring period-of-a-mass-on-a-spring spring-constant-from-the-period
 topic mass-spectrometer isotopes-side-by-side mass-from-a-landing-point radius-in-a-mass-spectrometer
@@ -212,8 +226,10 @@ topic nuclear-decay counting-alpha-and-beta-decays decay-equations decay-in-a-ma
 topic ohms-law-in-circuits-middle meters-when-the-slider-moves parallel-circuit-calculations series-circuit-calculations
 topic ohms-law-middle meaning-of-ohms-law resistance-from-an-i-u-graph using-ohms-law
 topic parallel-circuits current-divider parallel-circuit-currents resistors-in-parallel
+topic particle-in-an-infinite-well energy-levels-in-a-box photons-from-a-box probability-in-a-box
 topic particles-and-frames-of-reference moments-and-intervals motion-depends-on-the-frame when-a-body-is-a-particle
 topic particles-in-a-bounded-field aimed-at-a-circular-field crossing-a-strip leaving-a-straight-boundary
+topic pauli-principle-and-x-ray-spectra cutoff-wavelength-of-x-rays electron-configurations moseleys-law
 topic photoelectric-effect cutoff-frequency einsteins-photoelectric-equation laws-of-the-photoelectric-effect
 topic photon-momentum compton-effect force-of-light momentum-of-a-photon
 topic physical-and-torsion-pendulums period-of-a-physical-pendulum period-of-a-torsion-pendulum torsion-constant-from-a-period
@@ -232,6 +248,7 @@ topic pressure-and-flow-speed flow-speed-and-pressure lift-and-safety where-the-
 topic pressure-in-a-liquid depth-from-pressure pressure-at-a-depth total-pressure-at-a-depth
 topic pressure-of-solids increase-or-reduce-pressure pressure-from-force-and-area-middle pressure-of-a-brick
 topic pulleys-middle fixed-and-movable-pulleys pull-on-a-pulley-block rope-and-load-distance
+topic quantum-harmonic-oscillator oscillator-energy-levels oscillator-from-its-spectrum photons-from-an-oscillator
 topic radioactivity alpha-beta-and-gamma-rays composition-of-a-nucleus rays-in-fields
 topic ratios-in-uniform-acceleration acceleration-from-successive-intervals distance-in-the-nth-second distances-in-successive-intervals
 topic rays-in-blocks-and-prisms refraction-through-a-prism semicircular-glass-block total-reflection-in-a-prism
@@ -240,6 +257,9 @@ topic reflection-refraction-and-diffraction-of-waves diffraction-through-a-gap w
 topic refraction things-raised-by-refraction which-way-light-bends
 topic refractive-index-and-speed speed-of-light-in-a-medium wavelength-in-a-medium what-changes-on-refraction
 topic relative-velocity crossing-a-river relative-velocity-along-a-line speed-across-a-current
+topic relativistic-doppler-effect doppler-shifted-wavelength speed-from-a-doppler-shift transverse-and-low-speed-doppler
+topic relativistic-momentum-and-energy energy-momentum-relation relativistic-momentum total-and-kinetic-energy
+topic relativistic-velocity-addition adding-relativistic-velocities relative-velocity-of-two-spacecraft velocity-in-the-moving-frame
 topic resistance-and-ohms-law ohms-law reading-characteristic-graphs resistance-from-an-i-u-graph
 topic resistance-middle rheostat-connections units-of-resistance what-resistance-depends-on
 topic resistivity resistance-from-resistivity resistivity-from-measurements stretching-a-wire
@@ -263,6 +283,7 @@ topic simple-pendulum length-of-a-pendulum-for-a-period measuring-g-with-a-pendu
 topic slopes-with-friction acceleration-down-a-rough-slope friction-on-a-body-at-rest-on-a-slope sliding-down-a-slope-at-constant-speed
 topic snells-law angle-of-refraction refractive-index-from-angles towards-or-away-from-the-normal
 topic solids-and-liquids crystals-and-amorphous-solids surface-tension wetting-capillarity-and-liquid-crystals
+topic spacetime-interval-and-proper-time proper-time-from-the-interval spacetime-diagrams spacetime-interval
 topic specific-heat-middle comparing-heating-curves heat-from-specific-heat uses-of-specific-heat
 topic specular-and-diffuse-reflection seeing-by-reflected-light specular-or-diffuse
 topic speed-and-uniform-motion comparing-how-fast train-crossing-a-bridge uniform-or-variable
@@ -302,6 +323,7 @@ topic velocity-selector speed-a-selector-passes what-a-selector-selects which-wa
 topic velocity-time-graphs acceleration-from-a-velocity-time-graph displacement-from-a-velocity-time-graph reading-a-velocity-time-graph
 topic vertical-circles over-a-hump slowest-speed-at-the-top tension-at-the-bottom
 topic voltage-middle reading-a-voltmeter using-a-voltmeter voltage-in-series-and-parallel
+topic wave-function-and-probability meaning-of-the-wave-function normalizing-a-wave-function probability-in-a-region
 topic wave-graphs direction-of-particle-motion reading-a-wave-graph speed-from-a-wave-graph
 topic wave-properties transverse-or-longitudinal wavelength-from-a-distance what-a-wave-carries
 topic wave-speed-on-a-string speed-from-mass-and-length-of-a-string speed-from-tension-and-linear-density tension-for-a-wave-speed

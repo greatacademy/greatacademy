@@ -900,6 +900,35 @@ export const physicsCourses: readonly CourseDef[] = [
     ],
   },
   {
+    id: "gaokao-physics",
+    title: t("Gaokao Physics", "高考物理"),
+    description: t(
+      "Exam questions in the style of the Gaokao papers on the senior standard: mechanics, electricity and magnetism, thermal physics, optics and modern physics, and experiments.",
+      "按普通高中物理课程标准、仿高考试卷风格的考试题：力学、电磁学、热学、光学与近代物理，以及实验。",
+    ),
+    group: t("Exams", "考试"),
+    requires: [{ subject: "math", course: "precalculus" }],
+    units: [
+      {
+        title: t("Mechanics", "力学"),
+        modules: [
+          {
+            title: t("Motion and force", "运动与力"),
+            topics: ["gaokao-force-then-removed", "gaokao-projectile-onto-a-slope", "gaokao-conveyor-belts"],
+          },
+          {
+            title: t("Circular motion and gravitation", "圆周运动与万有引力"),
+            topics: ["gaokao-vertical-loop", "gaokao-gravitation-and-orbits"],
+          },
+          {
+            title: t("Momentum and energy", "动量与能量"),
+            topics: ["gaokao-block-on-a-board", "gaokao-collisions-with-a-spring"],
+          },
+        ],
+      },
+    ],
+  },
+  {
     id: "ap-physics-1",
     title: t("AP Physics 1", "AP 物理 1"),
     description: t(
