@@ -28,6 +28,7 @@ topic antennas-and-magnetic-dipole-radiation magnetic-dipole-radiation power-rad
 topic apparent-weight acceleration-from-a-scale-reading overweight-and-weightlessness scale-reading-in-a-lift
 topic archimedes-principle-middle buoyancy-in-two-liquids buoyant-force-from-displaced-volume displaced-water-and-buoyancy
 topic atmospheric-pressure-middle air-pressure-around-us force-of-the-air torricelli-experiment
+topic average-energy-and-equipartition average-energy-of-a-quantum-oscillator average-energy-of-a-two-level-system heat-capacity-of-an-einstein-solid
 topic average-speed average-speed-over-two-legs distance-or-time-from-speed speed-from-distance-and-time
 topic average-velocity average-velocity-with-a-turn speed-and-velocity-of-a-round-trip velocity-from-positions
 topic balanced-forces-middle balanced-pair-or-interaction-pair conditions-for-balance force-from-balance
@@ -37,7 +38,9 @@ topic bernoullis-equation lift-on-a-wing pressure-in-a-narrowing speed-of-efflux
 topic binding-energy-and-the-liquid-drop-model binding-energy-from-masses liquid-drop-model reading-the-binding-energy-curve
 topic biot-savart-law field-at-the-centre-of-a-loop-or-arc field-of-a-finite-wire field-on-the-axis-of-a-loop
 topic blackbody-radiation-and-energy-quanta blackbody-radiation energy-of-a-quantum quanta-given-out-per-second
+topic blackbody-radiation-from-statistics number-of-photons-in-blackbody-radiation peak-of-the-planck-spectrum stefan-boltzmann-law-derived
 topic bohr-model counting-spectral-lines energy-levels-of-hydrogen photons-from-transitions
+topic boltzmann-factor-and-partition-function boltzmann-factor-with-degeneracy partition-function-and-probabilities rotational-level-populations
 topic boundary-conditions-in-electrodynamics field-across-a-dielectric-boundary surface-charge-from-a-jump-in-e surface-current-from-a-jump-in-b
 topic boyles-law boyles-law-calculations isotherms-on-a-p-v-graph p-against-1-over-v
 topic brownian-motion-and-molecular-forces brownian-motion force-between-molecules potential-energy-between-molecules
@@ -83,6 +86,7 @@ topic cyclic-coordinates-and-conserved-momenta angular-speed-from-a-conserved-mo
 topic cyclotron frequency-of-a-cyclotron maximum-energy-from-a-cyclotron turns-in-a-cyclotron
 topic damped-and-driven-oscillations amplitude-decay-with-damping damping-constant-from-a-graph resonance-and-the-q-factor
 topic damping-and-resonance effects-of-damping examples-of-damping-and-resonance resonance
+topic degenerate-fermi-gas degeneracy-pressure fermi-energy-of-a-metal fermi-temperature
 topic delta-function-well bound-state-of-a-delta-well size-of-a-delta-bound-state transmission-past-a-delta-well
 topic density density-from-mass-and-volume mass-from-density-and-volume volume-from-mass-and-density
 topic describing-alternating-current power-with-alternating-current reading-an-ac-graph rms-values
@@ -105,6 +109,7 @@ topic echoes distance-from-an-echo echo-from-a-moving-car hearing-an-echo-apart
 topic eddy-currents-and-damping eddy-currents electromagnetic-damping electromagnetic-drive
 topic effective-potential reading-an-effective-potential turning-points-of-an-orbit value-of-the-effective-potential
 topic efficiency efficiency-from-energies energy-in-from-efficiency useful-energy-from-efficiency
+topic einstein-solid adding-a-unit-of-energy energy-of-an-einstein-solid multiplicity-of-an-einstein-solid
 topic elastic-and-inelastic-collisions elastic-collision-with-a-body-at-rest elastic-or-inelastic kinetic-energy-lost-in-a-collision
 topic elastic-potential-energy compression-from-stored-energy energy-stored-in-a-spring launch-speed-from-a-spring
 topic electric-charge number-of-elementary-charges sharing-charge-on-contact ways-of-charging
@@ -134,7 +139,9 @@ topic energy-in-shm maximum-speed-in-shm speed-at-a-displacement total-energy-of
 topic energy-sources-and-sustainability energy-and-the-environment pumped-storage solar-panel-output wind-turbine-power
 topic energy-sources-middle nuclear-and-solar-energy primary-or-secondary-source renewable-or-not
 topic engine-efficiency-middle efficiency-of-an-engine efficiency-of-heating-water raising-engine-efficiency
+topic entropy-as-k-ln-omega entropy-from-multiplicity entropy-of-a-large-einstein-solid stirlings-approximation
 topic entropy-changes entropy-change-of-an-expanding-gas entropy-change-on-heating entropy-change-when-heat-flows
+topic entropy-of-an-ideal-gas entropy-of-mixing quantum-length-of-a-gas sackur-tetrode-equation
 topic equations-of-uniform-acceleration displacement-from-acceleration-and-time displacement-from-average-velocity velocity-from-displacement
 topic equilibrium-of-forces balancing-two-perpendicular-forces normal-force-when-pulled-at-an-angle tension-in-two-supporting-strings
 topic equipotential-surfaces equipotential-facts field-from-equipotential-spacing work-between-equipotentials
@@ -247,12 +254,14 @@ topic half-life half-life-and-dating mass-left-after-decay nature-of-half-life
 topic hall-effect flowmeters-and-hall-sensors hall-voltage which-face-is-at-higher-potential
 topic hamiltons-equations hamiltons-equations-of-a-system phase-space-orbit-of-an-oscillator rate-of-change-of-a-momentum
 topic hearing-range-ultrasound-and-infrasound audible-ultrasound-or-infrasound hearing-ranges-of-animals
+topic heat-capacities-and-degrees-of-freedom degrees-of-freedom-and-gamma dulong-petit-law heating-a-gas-at-constant-pressure
 topic heat-conduction conduction-through-layers rate-of-heat-conduction temperature-at-an-interface
 topic heat-engines-middle energy-in-the-strokes strokes-and-flywheel-turns which-stroke
 topic heat-value-middle fuel-needed-for-heat heat-from-burning-fuel meaning-of-heat-value
 topic heating-effect-and-motors joule-heating motor-held-still power-of-a-motor
 topic heavy-symmetric-top precession-period-of-a-gyroscope slow-precession-of-a-heavy-top spin-for-a-sleeping-top
 topic heisenberg-uncertainty-principle confinement-energy-estimate energy-time-uncertainty position-momentum-uncertainty
+topic helmholtz-and-gibbs-free-energies free-energy-from-the-partition-function gibbs-free-energy-of-a-reaction helmholtz-free-energy-and-work
 topic hohmann-transfers duration-of-a-hohmann-transfer first-burn-of-a-hohmann-transfer second-burn-of-a-hohmann-transfer
 topic hookes-law length-of-a-loaded-spring spring-constant-from-a-load spring-force-from-extension
 topic horizontal-launch range-of-a-horizontal-launch speed-on-landing time-of-flight-of-a-horizontal-launch
@@ -268,6 +277,7 @@ topic impulse average-force-from-change-of-momentum impulse-from-a-force-time-gr
 topic impulse-by-integration impulse-from-a-force-time-graph impulse-of-a-varying-force speed-from-a-varying-force
 topic inductance-and-rl-circuits current-in-an-rl-circuit energy-in-an-inductor inductance-of-a-solenoid
 topic intensity-of-a-wave intensity-and-amplitude intensity-at-another-distance intensity-from-power-and-distance
+topic interacting-systems-and-equilibrium most-probable-energy-split multiplicity-of-two-solids probability-of-an-energy-split
 topic internal-energy-middle heat-temperature-and-internal-energy what-internal-energy-is work-or-heat-transfer
 topic invisible-light infrared-or-ultraviolet properties-of-invisible-light
 topic joules-law-middle heat-from-joules-law heater-settings the-heating-effect-of-current
@@ -303,6 +313,7 @@ topic mass-of-a-planet density-from-a-low-orbit mass-from-an-orbit mass-from-sur
 topic mass-on-a-spring changing-the-mass-on-a-spring period-of-a-mass-on-a-spring spring-constant-from-the-period
 topic mass-spectrometer isotopes-side-by-side mass-from-a-landing-point radius-in-a-mass-spectrometer
 topic matter-waves de-broglie-wavelength wave-particle-duality wavelength-of-accelerated-electrons
+topic maxwell-speed-distribution fraction-of-molecules-in-a-speed-range most-probable-speed three-characteristic-speeds
 topic maxwells-equations displacement-current magnetic-field-between-charging-plates maxwells-four-equations
 topic measurement-and-uncertainty mean-of-repeated-readings percentage-uncertainty reading-a-ruler
 topic measuring-average-speed average-speed-down-a-ramp average-speed-from-a-timetable average-speed-with-a-stop
@@ -347,6 +358,7 @@ topic ohms-law-middle meaning-of-ohms-law resistance-from-an-i-u-graph using-ohm
 topic operators-and-commutators commutators-of-position-and-momentum hermitian-operators kinetic-energy-of-a-gaussian-packet
 topic orbital-angular-momentum algebra-of-angular-momentum angle-of-the-angular-momentum-vector spread-of-a-transverse-component
 topic parallel-circuits current-divider parallel-circuit-currents resistors-in-parallel
+topic paramagnetism-from-statistics curies-law fraction-of-dipoles-aligned magnetization-of-a-two-state-paramagnet
 topic particle-in-an-infinite-well energy-levels-in-a-box photons-from-a-box probability-in-a-box
 topic particles-and-conservation-laws conservation-of-baryon-and-lepton-number families-of-particles strangeness-and-the-weak-force
 topic particles-and-frames-of-reference moments-and-intervals motion-depends-on-the-frame when-a-body-is-a-particle
@@ -374,12 +386,14 @@ topic power-middle power-from-force-and-speed power-from-work-and-time what-powe
 topic power-transmission power-lost-in-transmission-lines raising-the-transmission-voltage step-up-and-step-down
 topic poynting-theorem-and-energy-flow energy-flow-into-a-charging-capacitor energy-flow-into-a-resistor the-poynting-vector
 topic pressure force-from-pressure pressure-from-force-and-area pressure-under-a-weight
+topic pressure-and-chemical-potential chemical-potential pressure-from-entropy thermodynamic-identity
 topic pressure-and-flow-speed flow-speed-and-pressure lift-and-safety where-the-pressure-is-lower
 topic pressure-in-a-liquid depth-from-pressure pressure-at-a-depth total-pressure-at-a-depth
 topic pressure-of-solids increase-or-reduce-pressure pressure-from-force-and-area-middle pressure-of-a-brick
 topic pulleys-middle fixed-and-movable-pulleys pull-on-a-pulley-block rope-and-load-distance
 topic quantum-harmonic-oscillator oscillator-energy-levels oscillator-from-its-spectrum photons-from-an-oscillator
 topic quantum-measurement-and-generalized-uncertainty ehrenfests-theorem generalized-uncertainty-bound probability-of-an-energy-measurement
+topic quantum-statistics bose-einstein-distribution fermi-dirac-distribution photons-in-a-mode
 topic quarks-and-the-standard-model charges-of-quark-combinations quarks-leptons-and-force-carriers range-of-a-force-from-its-carrier
 topic radioactive-decay-law activity decay-constant-and-mean-life radioactive-dating
 topic radioactivity alpha-beta-and-gamma-rays composition-of-a-nucleus rays-in-fields
@@ -448,6 +462,7 @@ topic sublimation-and-deposition sublimation-or-deposition uses-of-sublimation
 topic superposition-and-interference constructive-or-destructive frequency-for-interference overlapping-pulses
 topic temperature-and-internal-energy internal-energy-of-matter kelvin-and-celsius temperature-and-molecular-motion
 topic temperature-and-thermometers clinical-thermometer reading-a-thermometer using-a-thermometer
+topic temperature-from-entropy temperature-as-a-slope-of-entropy temperature-of-an-einstein-solid why-heat-flows-from-hot-to-cold
 topic the-eye-and-correcting-sight short-and-long-sight the-eye-as-a-camera
 topic the-inertia-tensor kinetic-energy-from-the-inertia-tensor principal-moments-of-a-flat-body product-of-inertia
 topic the-motor-effect force-on-a-side-of-a-coil moving-coil-meter turning-of-a-coil
@@ -463,6 +478,7 @@ topic time-dilation muons-reaching-the-ground time-dilation-calculations whose-c
 topic torque force-for-a-torque torque-at-an-angle torque-from-force-and-distance
 topic total-internal-reflection conditions-for-total-internal-reflection critical-angle optical-fibres-and-prisms
 topic transformers changing-the-load currents-in-a-transformer voltage-and-turns
+topic two-state-systems-and-multiplicity multiplicity-of-a-two-state-system probability-of-a-macrostate width-of-the-multiplicity-peak
 topic uniform-field-and-potential-difference distance-along-the-field field-between-plates potential-difference-in-a-uniform-field
 topic universal-gravitation gravitational-force-between-masses inverse-square-law surface-gravity-from-mass-and-radius
 topic uses-of-density hollow-ball identify-the-substance mass-or-volume-by-density
