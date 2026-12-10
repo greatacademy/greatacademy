@@ -952,6 +952,17 @@ export const physicsCourses: readonly CourseDef[] = [
             title: t("Electromagnetic induction and alternating current", "电磁感应与交变电流"),
             topics: ["gaokao-rods-on-rails", "gaokao-power-transmission"],
           },
+          {
+            title: t("More exam models of fields and induction", "更多电场与电磁感应的高考模型"),
+            topics: [
+              "gaokao-work-and-potential",
+              "gaokao-ball-on-a-string-in-a-field",
+              "gaokao-coil-entering-a-field",
+              "gaokao-rod-falling-on-rails",
+              "gaokao-ac-generator",
+              "gaokao-ideal-transformer",
+            ],
+          },
         ],
       },
       {

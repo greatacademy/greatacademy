@@ -160,6 +160,14 @@ import {
   gaokaoSelectorAndSpectrometer,
 } from "./topics/gaokao-em.ts";
 import {
+  gaokaoAcGenerator,
+  gaokaoBallOnAStringInAField,
+  gaokaoCoilEnteringAField,
+  gaokaoIdealTransformer,
+  gaokaoRodFallingOnRails,
+  gaokaoWorkAndPotential,
+} from "./topics/gaokao-em-2.ts";
+import {
   gaokaoLabDoubleSlit,
   gaokaoLabEmfAndInternalResistance,
   gaokaoLabMechanicalEnergy,
@@ -802,6 +810,12 @@ export const physics: SubjectDef = {
     gaokaoPowerOfAVehicle,
     gaokaoBulletIntoABlock,
     gaokaoWaveGraphs,
+    gaokaoWorkAndPotential,
+    gaokaoBallOnAStringInAField,
+    gaokaoCoilEnteringAField,
+    gaokaoAcGenerator,
+    gaokaoIdealTransformer,
+    gaokaoRodFallingOnRails,
     linearAndQuadraticDrag,
     rocketsAndVariableMass,
     regimesOfDamping,
