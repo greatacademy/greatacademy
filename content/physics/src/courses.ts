@@ -241,6 +241,27 @@ export const physicsCourses: readonly CourseDef[] = [
           { title: t("Fluids in motion", "流体的运动"), topics: ["continuity-equation", "bernoullis-equation"] },
         ],
       },
+      {
+        title: t("Electric Fields", "静电场"),
+        modules: [
+          {
+            title: t("Charges and forces", "电荷与库仑定律"),
+            topics: ["electric-charge", "coulombs-law", "forces-from-several-charges"],
+          },
+          {
+            title: t("The electric field", "电场"),
+            topics: ["electric-field-strength", "electric-field-lines"],
+          },
+          {
+            title: t("Potential and potential difference", "电势与电势差"),
+            topics: ["electric-potential", "uniform-field-and-potential-difference", "equipotential-surfaces"],
+          },
+          {
+            title: t("Capacitors and charged particles", "电容器与带电粒子的运动"),
+            topics: ["capacitors", "motion-of-charged-particles"],
+          },
+        ],
+      },
     ],
   },
   {
@@ -349,6 +370,27 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           { title: t("Conservation of mechanical energy", "机械能守恒定律"), topics: ["conservation-of-mechanical-energy"] },
           { title: t("Power and efficiency", "功率与效率"), topics: ["power", "efficiency"] },
+        ],
+      },
+      {
+        title: t("Electrostatic Field", "静电场"),
+        modules: [
+          {
+            title: t("Charges and forces", "电荷与库仑定律"),
+            topics: ["electric-charge", "coulombs-law", "forces-from-several-charges"],
+          },
+          {
+            title: t("The electric field", "电场"),
+            topics: ["electric-field-strength", "electric-field-lines"],
+          },
+          {
+            title: t("Potential and potential difference", "电势与电势差"),
+            topics: ["electric-potential", "uniform-field-and-potential-difference", "equipotential-surfaces"],
+          },
+          {
+            title: t("Capacitors and charged particles", "电容器与带电粒子的运动"),
+            topics: ["capacitors", "motion-of-charged-particles"],
+          },
         ],
       },
     ],

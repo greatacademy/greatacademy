@@ -120,6 +120,8 @@ Stages 2 to 5 follow [design §14](physics-curriculum.md#14-order-of-work). Each
 
 Stage 2 is begun with `physics-middle-1`, the grade 8 course: sound (how sound is produced and travels, echoes, pitch, loudness, timbre, ultrasound and infrasound, noise, uses of sound; `sound.ts`) and light (straight-line propagation, the speed of light, reflection, plane mirrors, refraction, lenses and their images, cameras and the eye, dispersion and colour, invisible light; `light.ts`), with mirrors, lenses and waveforms drawn by `libs/subject-physics/src/optics-figures.ts`. Changes of state (thermometers, melting and boiling curves, condensation, sublimation; `heat-middle.ts`) and mass and density (the balance, the measuring cylinder, measuring and using density; `mass-and-density.ts`) follow, with thermometers, balances and measuring cylinders drawn by `libs/subject-physics/src/lab-figures.ts`.
 
+Electrostatics is written for `physics` and `physics-hs-required`: electric charge, Coulomb's law, forces from several charges, field strength, field lines, potential, the uniform field, equipotential surfaces, capacitors and the motion of charged particles (`electrostatics.ts`), with field lines, plates, deflected particles and charges on a line drawn by `libs/subject-physics/src/field-figures.ts`.
+
 ## 5. Across All Stages
 
 - **Testing.** Each content package's tests compile the subject without warnings, check that every course it requires exists (`requirementIssues` with mathematics), sample every generator, keep the prices current and hold the teaching standard. Generated problems are read at a few seeds before each commit.

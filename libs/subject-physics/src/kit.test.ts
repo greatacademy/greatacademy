@@ -1,8 +1,8 @@
 import { createRng } from "@ga/content";
-import { quantityChecker } from "@ga/subject-math";
+import { Q, quantityChecker } from "@ga/subject-math";
 import { describe, expect, it } from "vitest";
 
-import { choiceProblem, qty, quantityProblem, show } from "./kit.ts";
+import { approx, choiceProblem, qty, quantityProblem, show, toQ } from "./kit.ts";
 
 const say = { en: "x", "zh-CN": "x" };
 
@@ -17,6 +17,23 @@ describe("show", () => {
     expect(show("1234.5678")).toBe("1235");
     expect(show("2/3", 2)).toBe("0.67");
     expect(qty("12.5", "m/s")).toBe("12.5\\ \\mathrm{m/s}");
+  });
+});
+
+describe("approx", () => {
+  it("is = when four significant figures are exact and \\approx otherwise, at any size", () => {
+    expect(approx("2.5")).toBe("=");
+    expect(approx(Q.of(1, 3))).toBe("\\approx");
+    expect(approx(1234.5)).toBe("\\approx");
+    expect(approx(0)).toBe("=");
+    expect(approx(Q.parse("1.6").mul(Q.of(10).pow(-19)))).toBe("=");
+    expect(approx(Q.of(1, 3).mul(Q.of(10).pow(-7)))).toBe("\\approx");
+    expect(approx(Q.parse("-4.8").mul(Q.of(10).pow(25)))).toBe("=");
+    expect(approx(Q.of(10).pow(25).add(Q.one))).toBe("\\approx");
+  });
+  it("reads numbers in scientific notation", () => {
+    expect(toQ(1.6e-19).eq(Q.parse("1.6").mul(Q.of(10).pow(-19)))).toBe(true);
+    expect(toQ("3e8").eq(Q.of(300000000))).toBe(true);
   });
 });
 

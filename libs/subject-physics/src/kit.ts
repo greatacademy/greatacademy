@@ -5,8 +5,14 @@ import { Q, quantity, quantityChecker, quantityLatex, roundSignificant, unitLate
 /** Num is a number as a generator writes it: an exact Q, an integer, or a decimal string such as "2.5". */
 export type Num = Q | number | string;
 
-/** toQ reads a Num as an exact Q. */
-export const toQ = (v: Num): Q => (v instanceof Q ? v : typeof v === "number" ? Q.parse(String(v)) : Q.parse(v));
+/** toQ reads a Num as an exact Q, a number or string in scientific notation such as 1.6e-19 included. */
+export const toQ = (v: Num): Q => (v instanceof Q ? v : parseDecimal(String(v)));
+
+/** parseDecimal reads a decimal or fraction, with an optional exponent such as "1.6e-19". */
+function parseDecimal(s: string): Q {
+  const m = /^([^eE]+)[eE]([+-]?\d+)$/.exec(s);
+  return m ? Q.parse(m[1] as string).mul(Q.of(10).pow(Number(m[2]))) : Q.parse(s);
+}
 
 /**
  * show writes a value as LaTeX for a prompt or a solution: a decimal, exact when it ends within six places and has at most
@@ -53,7 +59,7 @@ function decimalOf(q: Q, places: number): string | undefined {
 /** approx is "=" when show writes v exactly and "\\approx" when it rounds it, for the last step of a calculation. */
 export const approx = (v: Num, digits = 4): string => {
   const q = toQ(v);
-  return Q.parse(String(Number(q.toNumber().toPrecision(digits)))).eq(q) ? "=" : "\\approx";
+  return q.isZero() || roundSignificant(q, digits).eq(q) ? "=" : "\\approx";
 };
 
 /** decimal reads a floating-point result, such as a square root or a sine, as an exact Q to eight decimal places. */

@@ -14,6 +14,7 @@ topic banked-curves angle-of-banking friction-on-a-banked-curve speed-for-a-bank
 topic bernoullis-equation lift-on-a-wing pressure-in-a-narrowing speed-of-efflux
 topic buoyancy density-from-weighing-in-water spring-balance-reading-in-a-liquid upthrust-on-a-submerged-body
 topic cameras-projectors-and-magnifiers camera-projector-or-magnifier making-the-image-larger-or-smaller
+topic capacitors capacitance-of-parallel-plates charge-on-a-capacitor energy-in-a-capacitor parallel-plate-changes
 topic centre-of-mass centre-of-mass-of-three-masses centre-of-mass-of-two-masses mass-to-place-the-centre-of-mass
 topic centripetal-acceleration centripetal-acceleration-from-angular-velocity centripetal-acceleration-from-speed direction-of-centripetal-acceleration
 topic centripetal-force centripetal-force-from-speed speed-on-a-flat-bend what-provides-the-centripetal-force
@@ -30,6 +31,7 @@ topic continuity-equation speed-in-a-narrower-pipe time-to-fill-a-tank volume-fl
 topic converting-speed-units comparing-speeds-in-different-units kilometres-per-hour-to-metres-per-second metres-per-second-to-kilometres-per-hour
 topic convex-and-concave-lenses converging-or-diverging focal-length-from-the-sun three-special-rays
 topic cosmic-velocities cosmic-velocities-and-geostationary-satellites first-cosmic-velocity height-of-a-synchronous-orbit
+topic coulombs-law changing-the-charges-or-distance distance-for-a-coulomb-force force-between-two-charges
 topic damping-and-resonance effects-of-damping examples-of-damping-and-resonance resonance
 topic density density-from-mass-and-volume mass-from-density-and-volume volume-from-mass-and-density
 topic dispersion-and-colour colour-of-an-object-in-coloured-light dispersion-and-primary-colours
@@ -40,13 +42,19 @@ topic echoes distance-from-an-echo echo-from-a-moving-car hearing-an-echo-apart
 topic efficiency efficiency-from-energies energy-in-from-efficiency useful-energy-from-efficiency
 topic elastic-and-inelastic-collisions elastic-collision-with-a-body-at-rest elastic-or-inelastic kinetic-energy-lost-in-a-collision
 topic elastic-potential-energy compression-from-stored-energy energy-stored-in-a-spring launch-speed-from-a-spring
+topic electric-charge number-of-elementary-charges sharing-charge-on-contact ways-of-charging
+topic electric-field-lines field-line-facts force-on-a-charge-in-a-field reading-field-lines
+topic electric-field-strength field-of-a-point-charge field-strength-from-force superposing-fields
+topic electric-potential change-in-potential-energy potential-from-potential-energy work-by-the-field
 topic energy-in-shm maximum-speed-in-shm speed-at-a-displacement total-energy-of-an-oscillator
 topic equations-of-uniform-acceleration displacement-from-acceleration-and-time displacement-from-average-velocity velocity-from-displacement
 topic equilibrium-of-forces balancing-two-perpendicular-forces normal-force-when-pulled-at-an-angle tension-in-two-supporting-strings
+topic equipotential-surfaces equipotential-facts field-from-equipotential-spacing work-between-equipotentials
 topic errors-in-measurement accuracy-and-precision correcting-a-zero-error systematic-and-random-errors
 topic evaporation-and-boiling boiling-and-pressure reading-a-boiling-curve what-speeds-evaporation
 topic explosions-and-recoil a-moving-body-that-splits bodies-pushed-apart recoil-of-a-gun
 topic floating-and-sinking float-or-sink fraction-submerged load-a-raft-can-carry
+topic forces-from-several-charges direction-of-the-net-force net-force-from-two-charges where-the-forces-balance
 topic forces-on-a-slope acceleration-down-a-smooth-slope components-of-weight-on-a-slope force-to-hold-a-body-on-a-smooth-slope
 topic free-fall distance-fallen-in-a-time speed-after-falling-for-a-time time-to-fall-a-height
 topic friction acceleration-against-friction sliding-friction static-friction
@@ -75,6 +83,7 @@ topic measuring-volume measuring-cylinder-errors reading-a-measuring-cylinder vo
 topic melting-and-solidifying crystal-or-amorphous melting-absorbs-solidifying-releases reading-a-melting-curve
 topic moment-of-inertia comparing-moments-of-inertia moment-of-inertia-of-point-masses moment-of-inertia-of-standard-shapes
 topic momentum change-of-momentum-on-rebound comparing-momenta momentum-from-mass-and-velocity
+topic motion-of-charged-particles accelerated-through-a-potential-difference sideways-displacement time-and-acceleration-between-plates
 topic newtons-first-law forces-at-constant-velocity inertia resultant-force-and-motion
 topic newtons-second-law acceleration-from-the-resultant-force driving-force-for-an-acceleration force-from-a-change-of-velocity
 topic newtons-second-law-for-rotation angular-acceleration-from-torque rope-pulled-round-a-pulley torque-to-spin-up-a-disc
@@ -116,6 +125,7 @@ topic the-wave-equation speed-from-frequency-and-wavelength wavelength-from-a-co
 topic thrown-upwards greatest-height time-to-the-top velocity-of-a-body-thrown-up
 topic timbre pitch-loudness-or-timbre timbre-from-waveforms
 topic torque force-for-a-torque torque-at-an-angle torque-from-force-and-distance
+topic uniform-field-and-potential-difference distance-along-the-field field-between-plates potential-difference-in-a-uniform-field
 topic universal-gravitation gravitational-force-between-masses inverse-square-law surface-gravity-from-mass-and-radius
 topic uses-of-density hollow-ball identify-the-substance mass-or-volume-by-density
 topic uses-of-sound echolocation-of-a-bat information-or-energy sonar-depth

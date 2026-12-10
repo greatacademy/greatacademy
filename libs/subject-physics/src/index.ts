@@ -1,4 +1,5 @@
 export * from "./checkers.ts";
+export * from "./field-figures.ts";
 export * from "./fluid-figures.ts";
 export * from "./graph.ts";
 export * from "./instruments.ts";
