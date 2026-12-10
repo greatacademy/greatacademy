@@ -51,6 +51,21 @@ import {
   newtonsThirdLaw,
   slopesWithFriction,
 } from "./topics/forces-2.ts";
+import { accelerationTimeGraphs, chasingAndMeeting, framesOfReference, ratiosInUniformAcceleration } from "./topics/kinematics-2.ts";
+import {
+  convexAndConcaveLenses,
+  convexLensImages,
+  dispersionAndColour,
+  eyeAndSight,
+  invisibleLight,
+  lawOfReflection,
+  lensDevices,
+  planeMirrorImages,
+  refractionOfLight,
+  specularAndDiffuse,
+  speedOfLight,
+  straightLinePropagation,
+} from "./topics/light.ts";
 import { significantFigures } from "./topics/measurement.ts";
 import { conservationOfMomentum, elasticAndInelasticCollisions, explosionsAndRecoil, impulse, momentum } from "./topics/momentum.ts";
 import { acceleration, averageSpeed, averageVelocity, distanceAndDisplacement } from "./topics/motion-1d.ts";
@@ -74,6 +89,17 @@ import {
   rotationalKineticEnergy,
   torque,
 } from "./topics/rotation.ts";
+import {
+  echoes,
+  hearingRange,
+  loudnessAndAmplitude,
+  noiseAndItsControl,
+  pitchAndFrequency,
+  soundProduction,
+  soundTravel,
+  timbre,
+  usesOfSound,
+} from "./topics/sound.ts";
 import { errorsInMeasurement, measurementAndUncertainty } from "./topics/uncertainty.ts";
 import { equationsOfUniformAcceleration, freeFall, stoppingDistance, thrownUpwards } from "./topics/uniform-acceleration.ts";
 import { convertingSpeedUnits, siUnitsAndPrefixes } from "./topics/units.ts";
@@ -93,6 +119,7 @@ export const physics: SubjectDef = {
     measurementAndUncertainty,
     errorsInMeasurement,
     distanceAndDisplacement,
+    framesOfReference,
     scalarsAndVectors,
     vectorComponents,
     relativeVelocity,
@@ -107,6 +134,9 @@ export const physics: SubjectDef = {
     thrownUpwards,
     positionTimeGraphs,
     velocityTimeGraphs,
+    accelerationTimeGraphs,
+    ratiosInUniformAcceleration,
+    chasingAndMeeting,
     weightAndMass,
     resultantForce,
     newtonsFirstLaw,
@@ -167,6 +197,27 @@ export const physics: SubjectDef = {
     floatingAndSinking,
     continuityEquation,
     bernoullisEquation,
+    soundProduction,
+    soundTravel,
+    echoes,
+    pitchAndFrequency,
+    loudnessAndAmplitude,
+    timbre,
+    hearingRange,
+    noiseAndItsControl,
+    usesOfSound,
+    straightLinePropagation,
+    speedOfLight,
+    lawOfReflection,
+    specularAndDiffuse,
+    planeMirrorImages,
+    refractionOfLight,
+    convexAndConcaveLenses,
+    convexLensImages,
+    lensDevices,
+    eyeAndSight,
+    dispersionAndColour,
+    invisibleLight,
   ],
   courses: physicsCourses,
   checkers: physicsCheckers,

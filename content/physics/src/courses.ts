@@ -1,10 +1,62 @@
 import type { CourseDef } from "@ga/content";
 import { t } from "@ga/content";
 
+const middleSchool = t("Middle school", "初中");
 const highSchool = t("High school", "高中");
 
 /** physicsCourses are the courses of physics, in the order of the course map (docs/physics-curriculum.md §7). */
 export const physicsCourses: readonly CourseDef[] = [
+  {
+    id: "physics-middle-1",
+    title: t("Middle School Physics I", "初中物理（一）"),
+    description: t("The first year of middle school physics, grade 8: sound and light.", "初中物理第一年（八年级）：声现象和光现象。"),
+    group: middleSchool,
+    requires: [{ subject: "math", course: "6th-grade-math" }],
+    units: [
+      {
+        title: t("Sound", "声现象"),
+        modules: [
+          {
+            title: t("How sound is made and travels", "声音的产生与传播"),
+            topics: ["how-sound-is-produced", "how-sound-travels", "echoes"],
+          },
+          {
+            title: t("Characteristics of sound", "声音的特性"),
+            topics: ["pitch-and-frequency", "loudness-and-amplitude", "timbre", "hearing-range-ultrasound-and-infrasound"],
+          },
+          { title: t("Noise and uses of sound", "噪声与声的利用"), topics: ["noise-and-its-control", "uses-of-sound"] },
+        ],
+      },
+      {
+        title: t("Light", "光现象"),
+        modules: [
+          {
+            title: t("Light and reflection", "光的传播与反射"),
+            topics: [
+              "straight-line-propagation",
+              "speed-of-light",
+              "law-of-reflection",
+              "specular-and-diffuse-reflection",
+              "plane-mirror-images",
+            ],
+          },
+          {
+            title: t("Refraction and colour", "光的折射与色散"),
+            topics: ["refraction", "dispersion-and-colour", "invisible-light"],
+          },
+          {
+            title: t("Lenses and their uses", "透镜及其应用"),
+            topics: [
+              "convex-and-concave-lenses",
+              "images-by-a-convex-lens",
+              "cameras-projectors-and-magnifiers",
+              "the-eye-and-correcting-sight",
+            ],
+          },
+        ],
+      },
+    ],
+  },
   {
     id: "physics",
     title: t("Physics", "物理"),
@@ -28,13 +80,23 @@ export const physicsCourses: readonly CourseDef[] = [
       {
         title: t("Motion in One Dimension", "直线运动"),
         modules: [
-          { title: t("Position and speed", "位置与速率"), topics: ["distance-and-displacement", "average-speed"] },
+          {
+            title: t("Position and speed", "位置与速率"),
+            topics: ["particles-and-frames-of-reference", "distance-and-displacement", "average-speed"],
+          },
           { title: t("Velocity and acceleration", "速度与加速度"), topics: ["average-velocity", "acceleration"] },
           {
             title: t("Uniform acceleration", "匀变速直线运动"),
-            topics: ["equations-of-uniform-acceleration", "free-fall", "stopping-distance", "thrown-upwards"],
+            topics: [
+              "equations-of-uniform-acceleration",
+              "ratios-in-uniform-acceleration",
+              "free-fall",
+              "stopping-distance",
+              "thrown-upwards",
+              "chasing-and-meeting",
+            ],
           },
-          { title: t("Motion graphs", "运动图像"), topics: ["position-time-graphs", "velocity-time-graphs"] },
+          { title: t("Motion graphs", "运动图像"), topics: ["position-time-graphs", "velocity-time-graphs", "acceleration-time-graphs"] },
         ],
       },
       {
@@ -163,7 +225,7 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Describing motion", "运动的描述"),
-            topics: ["distance-and-displacement", "average-speed", "average-velocity", "acceleration"],
+            topics: ["particles-and-frames-of-reference", "distance-and-displacement", "average-speed", "average-velocity", "acceleration"],
           },
           {
             title: t("Uniformly accelerated motion", "匀变速直线运动的研究"),
@@ -171,9 +233,11 @@ export const physicsCourses: readonly CourseDef[] = [
               "equations-of-uniform-acceleration",
               "position-time-graphs",
               "velocity-time-graphs",
+              "ratios-in-uniform-acceleration",
               "free-fall",
               "thrown-upwards",
               "stopping-distance",
+              "chasing-and-meeting",
             ],
           },
         ],
@@ -268,7 +332,10 @@ export const physicsCourses: readonly CourseDef[] = [
               "thrown-upwards",
             ],
           },
-          { title: t("Representing motion", "运动的表示"), topics: ["position-time-graphs", "velocity-time-graphs"] },
+          {
+            title: t("Representing motion", "运动的表示"),
+            topics: ["position-time-graphs", "velocity-time-graphs", "acceleration-time-graphs"],
+          },
           {
             title: t("Motion in two dimensions", "平面运动"),
             topics: ["scalars-and-vectors", "vector-components", "relative-velocity", "horizontal-launch", "angled-launch"],

@@ -67,6 +67,7 @@ The mechanics that Physics, Senior Required Physics and AP Physics 1 share, abou
 | Bodies thrown upwards (done) | `uniform-acceleration.ts` |
 | Scalars and vectors, vector components (done), the first topics of the unit on vectors and motion in two dimensions | `vectors.ts` |
 | Relative velocity, horizontal launch and launch at an angle (done), with trajectories drawn by `graph`, whose axes end in arrowheads | `motion-2d.ts` |
+| Particles and frames of reference, patterns of uniform acceleration (the distance in the nth second, the odd-number ratios, Δx = aT²), catching up and meeting, acceleration–time graphs (done) | `kinematics-2.ts` |
 
 ### P1.2 Vectors and Motion in Two Dimensions (M)
 
@@ -113,6 +114,8 @@ The three courses are written with the mechanics done so far: `physics-hs-requir
 ## 4. Later Stages
 
 Stages 2 to 5 follow [design §14](physics-curriculum.md#14-order-of-work). Each course is done when every topic of its outline is written to the teaching standard, its generators pass their samples, the audit finds no gap against its outline, and its figures are drawn.
+
+Stage 2 is begun with `physics-middle-1`, the grade 8 course: sound (how sound is produced and travels, echoes, pitch, loudness, timbre, ultrasound and infrasound, noise, uses of sound; `sound.ts`) and light (straight-line propagation, the speed of light, reflection, plane mirrors, refraction, lenses and their images, cameras and the eye, dispersion and colour, invisible light; `light.ts`), with mirrors, lenses and waveforms drawn by `libs/subject-physics/src/optics-figures.ts`.
 
 ## 5. Across All Stages
 
