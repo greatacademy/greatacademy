@@ -993,15 +993,26 @@ export const physicsCourses: readonly CourseDef[] = [
               "gaokao-lab-spring-constant",
               "gaokao-lab-mechanical-energy",
               "gaokao-lab-pendulum",
+              "gaokao-lab-projectile-motion",
+              "gaokao-lab-momentum-conservation",
             ],
           },
           {
             title: t("Experiments of electricity", "电学实验"),
-            topics: ["gaokao-lab-resistivity", "gaokao-lab-emf-and-internal-resistance"],
+            topics: [
+              "gaokao-lab-resistivity",
+              "gaokao-lab-emf-and-internal-resistance",
+              "gaokao-lab-converting-a-galvanometer",
+              "gaokao-lab-ohmmeter",
+            ],
+          },
+          {
+            title: t("Experiments of heat", "热学实验"),
+            topics: ["gaokao-lab-oil-film"],
           },
           {
             title: t("Experiments of optics", "光学实验"),
-            topics: ["gaokao-lab-double-slit"],
+            topics: ["gaokao-lab-double-slit", "gaokao-lab-refractive-index-of-glass"],
           },
         ],
       },

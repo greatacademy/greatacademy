@@ -178,6 +178,14 @@ import {
   gaokaoLabTickerTape,
 } from "./topics/gaokao-experiments.ts";
 import {
+  gaokaoLabConvertingAGalvanometer,
+  gaokaoLabMomentumConservation,
+  gaokaoLabOhmmeter,
+  gaokaoLabOilFilm,
+  gaokaoLabProjectileMotion,
+  gaokaoLabRefractiveIndexOfGlass,
+} from "./topics/gaokao-experiments-2.ts";
+import {
   gaokaoBlockOnABoard,
   gaokaoCollisionsWithASpring,
   gaokaoConveyorBelts,
@@ -816,6 +824,12 @@ export const physics: SubjectDef = {
     gaokaoAcGenerator,
     gaokaoIdealTransformer,
     gaokaoRodFallingOnRails,
+    gaokaoLabProjectileMotion,
+    gaokaoLabMomentumConservation,
+    gaokaoLabConvertingAGalvanometer,
+    gaokaoLabOhmmeter,
+    gaokaoLabOilFilm,
+    gaokaoLabRefractiveIndexOfGlass,
     linearAndQuadraticDrag,
     rocketsAndVariableMass,
     regimesOfDamping,
