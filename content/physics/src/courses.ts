@@ -190,7 +190,13 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Ohm's law and its uses", "欧姆定律及其应用"),
-            topics: ["ohms-law-middle", "ohms-law-in-circuits-middle", "measuring-resistance-middle"],
+            topics: [
+              "ohms-law-middle",
+              "ohms-law-in-circuits-middle",
+              "measuring-resistance-middle",
+              "ratios-in-series-and-parallel-middle",
+              "sensor-circuits-middle",
+            ],
           },
         ],
       },
@@ -199,11 +205,18 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Electrical energy and power", "电能与电功率"),
-            topics: ["electrical-energy-middle", "electrical-power-middle", "measuring-lamp-power-middle", "joules-law-middle"],
+            topics: [
+              "electrical-energy-middle",
+              "electrical-power-middle",
+              "measuring-lamp-power-middle",
+              "joules-law-middle",
+              "actual-power-middle",
+              "kettle-efficiency-middle",
+            ],
           },
           {
             title: t("Electricity at home", "生活用电"),
-            topics: ["household-electricity-middle"],
+            topics: ["household-electricity-middle", "fuses-and-overload-middle"],
           },
         ],
       },

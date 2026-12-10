@@ -16,6 +16,7 @@ course university-physics-1
 course university-physics-2
 topic acceleration acceleration-from-velocities final-velocity-from-acceleration speeding-up-or-slowing-down
 topic acceleration-time-graphs change-of-velocity-from-an-acceleration-time-graph motion-from-an-acceleration-time-graph
+topic actual-power-middle power-on-another-voltage two-lamps-in-series
 topic addition-of-angular-momenta allowed-total-angular-momenta dot-product-of-two-angular-momenta spin-probability-in-a-coupled-state
 topic adiabatic-approximation-and-berrys-phase adiabatic-or-sudden berry-phase-of-a-spin slowly-expanding-well
 topic adiabatic-processes pressure-after-an-adiabatic-change temperature-after-an-adiabatic-change work-in-an-adiabatic-process
@@ -181,6 +182,7 @@ topic free-symmetric-top period-of-a-free-wobble precession-rate-in-space preces
 topic fresnel-equations-and-brewsters-angle brewsters-angle reflectance-for-p-polarization reflectance-for-s-polarization
 topic friction acceleration-against-friction sliding-friction static-friction
 topic friction-middle friction-from-a-steady-pull increase-or-reduce-friction what-sliding-friction-depends-on
+topic fuses-and-overload-middle choosing-a-fuse most-power-a-circuit-takes
 topic gaokao-ac-generator exam-question harder-exam-question
 topic gaokao-accelerate-then-deflect exam-question harder-exam-question
 topic gaokao-ball-bouncing-off-the-floor exam-question harder-exam-question
@@ -310,6 +312,7 @@ topic invisible-light infrared-or-ultraviolet properties-of-invisible-light
 topic joules-law-middle heat-from-joules-law heater-settings the-heating-effect-of-current
 topic kepler-orbits eccentricity-of-an-orbit semimajor-axis-from-a-speed speeds-at-periapsis-and-apoapsis
 topic keplers-laws keplers-first-and-second-laws period-of-an-elliptical-orbit speeds-at-perihelion-and-aphelion
+topic kettle-efficiency-middle efficiency-of-a-kettle time-to-heat-water
 topic kinetic-and-potential-energy-middle what-kinetic-energy-depends-on what-potential-energy-depends-on which-mechanical-energy
 topic kinetic-energy kinetic-energy-and-speed kinetic-energy-of-a-moving-body speed-from-kinetic-energy
 topic kinetic-theory-and-equipartition average-kinetic-energy-of-a-molecule molar-heat-capacities-of-gases rms-speed-of-gas-molecules
@@ -430,6 +433,7 @@ topic quantum-statistics bose-einstein-distribution fermi-dirac-distribution pho
 topic quarks-and-the-standard-model charges-of-quark-combinations quarks-leptons-and-force-carriers range-of-a-force-from-its-carrier
 topic radioactive-decay-law activity decay-constant-and-mean-life radioactive-dating
 topic radioactivity alpha-beta-and-gamma-rays composition-of-a-nucleus rays-in-fields
+topic ratios-in-series-and-parallel-middle dividing-current-in-parallel dividing-voltage-in-series ratios-from-the-resistances
 topic ratios-in-uniform-acceleration acceleration-from-successive-intervals distance-in-the-nth-second distances-in-successive-intervals
 topic rays-in-blocks-and-prisms refraction-through-a-prism semicircular-glass-block total-reflection-in-a-prism
 topic rc-circuits charging-a-capacitor discharging-a-capacitor time-constant-of-an-rc-circuit
@@ -464,6 +468,7 @@ topic schrodinger-hydrogen-atom most-probable-radius probability-beyond-a-radius
 topic second-law-and-heat-engines entropy-and-irreversibility heat-engine-efficiency second-law-statements
 topic self-and-mutual-induction mutual-induction self-induced-emf self-induction-in-circuits
 topic sensitivity-and-lyapunov-exponents growth-of-a-small-separation lyapunov-exponent-from-data prediction-horizon
+topic sensor-circuits-middle meter-reading-with-a-sensor sensor-resistance-from-a-meter
 topic sensors a-sensor-in-a-potential-divider sensing-elements sensors-in-circuits
 topic separation-of-variables fourier-series-for-the-boundary how-far-a-mode-reaches separable-solutions-in-a-slot
 topic series-circuits resistors-in-series series-circuit-from-a-reading voltage-divider

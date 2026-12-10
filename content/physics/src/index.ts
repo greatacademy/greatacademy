@@ -127,6 +127,13 @@ import {
   voltageMiddle,
 } from "./topics/electricity-middle.ts";
 import {
+  actualPowerMiddle,
+  fusesAndOverloadMiddle,
+  kettleEfficiencyMiddle,
+  ratiosInSeriesAndParallelMiddle,
+  sensorCircuitsMiddle,
+} from "./topics/electricity-middle-2.ts";
+import {
   amperesDifferential,
   displacementTopic,
   faradayDifferential,
@@ -803,6 +810,11 @@ export const physics: SubjectDef = {
     measuringLampPowerMiddle,
     joulesLawMiddle,
     householdElectricityMiddle,
+    ratiosInSeriesAndParallelMiddle,
+    kettleEfficiencyMiddle,
+    sensorCircuitsMiddle,
+    fusesAndOverloadMiddle,
+    actualPowerMiddle,
     magnetsMiddle,
     currentMagnetismMiddle,
     electricMotorsMiddle,
