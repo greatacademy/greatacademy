@@ -480,7 +480,7 @@ test("studies a lesson from the course list to its result", async () => {
   await app.press("role:button[Continue]");
   await app.waitFor("text:Lesson complete");
   await app.waitFor("text:+10 XP");
-  await app.press("text:Back to dashboard");
+  await app.press("text:Continue learning");
   await app.waitFor("text:100%");
   expect(app.shows("Nothing to do right now: every topic is learned and no review is due. Come back tomorrow.")).toBe(true);
   // The bar opens the course sequence, the current course's units numbered with their own bars.

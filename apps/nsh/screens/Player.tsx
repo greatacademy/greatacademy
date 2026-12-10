@@ -4,6 +4,7 @@ import {
   type AnsweredPart,
   type AnsweredQuestion,
   type Feedback,
+  ItemFace,
   type ItemView,
   type KnowledgePointIntro,
   type Passage,
@@ -37,11 +38,16 @@ import {
   type ViewRef,
 } from "nsh";
 import { AlertDialog, NavPage } from "nsh/base";
-import lightning from "../assets/icons/lightning.svg";
+import arrowLeft from "../assets/icons/arrow-left.svg";
+import arrowRight from "../assets/icons/arrow-right.svg";
+import checkCircle from "../assets/icons/check-circle-fill.svg";
+import clockIcon from "../assets/icons/clock.svg";
+import lightbulb from "../assets/icons/lightbulb.svg";
+import xCircle from "../assets/icons/x-circle-fill.svg";
 import { HEADER_HEIGHT, headerInset, windowControlsRight } from "../lib/chrome.ts";
 import { errorText, m, tx } from "../lib/i18n.ts";
 import { nav } from "../lib/nav.ts";
-import { isMovedOn, learning, timeZone } from "../lib/rpc.ts";
+import { isMovedOn, learning } from "../lib/rpc.ts";
 import { SubjectMark, usePlace } from "../lib/subject.tsx";
 import { Action, Card, colors, ErrorNote, headerStyle, Icon, Loaded, Muted, Quiet, Ring } from "../lib/ui.tsx";
 import { AnswerInput, AnswerText, Prompt } from "./Answer.tsx";
@@ -172,6 +178,27 @@ function Entering(props: { motion: "fadeInUp" | "popIn" | "headShake"; children:
   return <View style={motion.style}>{props.children}</View>;
 }
 
+/**
+ * stepAt says where in its task the question asked is, as the web's header does: the item and face of a By Heart
+ * asking, the knowledge point of a lesson, or the question's number; nothing for a quiz's sheet.
+ */
+function stepAt(session: Session, q: Question): string | undefined {
+  if (q.sheet) return undefined;
+  if (q.recall) {
+    const face = q.recall.again
+      ? m().byHeartAgain
+      : q.recall.face === ItemFace.RECOGNIZE
+        ? m().faceRecognize
+        : q.recall.face === ItemFace.PRODUCE
+          ? m().faceProduce
+          : m().faceRecall;
+    return `${m().byHeartStep(q.recall.step + 1, q.recall.steps)} · ${face}`;
+  }
+  if (q.lesson) return m().step(q.lesson.knowledgePoint + 1, q.lesson.knowledgePoints);
+  const task = session.task?.kind;
+  return task?.case === "diagnostic" ? m().questionUpTo(q.index + 1, task.value.maxQuestions) : m().question(q.index + 1, q.total);
+}
+
 /** PlayerHeader heads a step under the bar, as on the web: the subject's mark, the kind of task, where in it the learner is, and its title. */
 function PlayerHeader(props: { session: Session; subject: Subject | undefined; at?: string }) {
   const about = () => (props.session.task ? describeTask(props.session.task) : undefined);
@@ -180,7 +207,9 @@ function PlayerHeader(props: { session: Session; subject: Subject | undefined; a
       <View style={{ alignItems: "center", flexDirection: "row", flexWrap: "wrap", gap: 8 }}>
         <If when={props.subject}>{(subject) => <SubjectMark subject={subject()} size={22} />}</If>
         <If when={props.session.task}>{(task) => <TaskKindChip task={task()} label={taskLabel(props.session)} />}</If>
-        <If when={props.at}>{(at) => <Muted>{at()}</Muted>}</If>
+        <If when={props.at}>
+          {(at) => <Text style={{ color: colors().muted, fontSize: 14, fontVariant: ["tabular-nums"] }}>{at()}</Text>}
+        </If>
       </View>
       <If when={about()?.title}>{(title) => <Rich source={title()} inline bold fontSize={24} />}</If>
     </View>
@@ -266,7 +295,7 @@ function IntroCard(props: { intro: KnowledgePointIntro }) {
   return (
     <View style={{ gap: 16 }}>
       <TopicIntro intro={props.intro} />
-      <Card>
+      <Card padding={24} gap={16}>
         <Rich source={tx(props.intro.title)} inline fontSize={18} bold />
         <Rich source={tx(props.intro.explanation)} figures={props.intro.figures} />
         <ReadAloud text={props.intro.explanation} />
@@ -296,18 +325,40 @@ function ExampleCard(props: { intro: KnowledgePointIntro }) {
   return (
     <If when={props.intro.example}>
       {(worked) => (
-        <Card tone="accent">
-          <Text style={{ color: colors().accent, fontSize: 14, fontWeight: "600" }}>{m().workedExample}</Text>
-          <If when={worked().problem?.scenario}>{(scenario) => <Rich source={tx(scenario())} />}</If>
+        <Card tone="accent" padding={24} gap={16}>
+          <View style={{ alignItems: "center", flexDirection: "row", gap: 8 }}>
+            <Icon src={lightbulb} size={18} color={colors().accent} />
+            <Text style={{ color: colors().accent, fontSize: 14, fontWeight: "600" }}>{m().workedExample}</Text>
+          </View>
+          <If when={worked().problem?.scenario}>
+            {(scenario) => (
+              <View
+                style={{
+                  backgroundColor: `${colors().surface.slice(0, 7)}b3`,
+                  borderRadius: 12,
+                  paddingHorizontal: 16,
+                  paddingVertical: 12,
+                }}
+              >
+                <Rich source={tx(scenario())} />
+              </View>
+            )}
+          </If>
           <If when={worked().problem}>{(problem) => <Prompt problem={problem()} apart={!!problem().scenario} />}</If>
-          <View style={{ borderColor: colors().line, borderTopWidth: 1, gap: 8, paddingTop: 12 }}>
-            <Muted>{m().solution}</Muted>
+          <View style={{ borderColor: `${colors().accent.slice(0, 7)}33`, borderTopWidth: 1, gap: 12, paddingTop: 16 }}>
+            <Text style={{ color: colors().muted, fontSize: 14, fontWeight: "600" }}>{m().solution}</Text>
             <Rich source={tx(worked().solution)} figures={worked().solutionFigures} />
             <ReadAloud text={worked().solution} />
             <If when={worked().solutionFigure}>{(figure) => <FigureView figure={figure()} />}</If>
             <Sounds sounds={worked().solutionSounds} />
-            <Muted>{m().answer}</Muted>
-            <If when={worked().problem}>{(problem) => <AnswerText problem={problem()} answer={worked().answer} />}</If>
+            <If when={worked().problem}>
+              {(problem) => (
+                <View style={{ alignItems: "center", flexDirection: "row", flexWrap: "wrap", gap: 8 }}>
+                  <Muted>{`${m().answer}:`}</Muted>
+                  <AnswerText problem={problem()} answer={worked().answer} />
+                </View>
+              )}
+            </If>
           </View>
         </Card>
       )}
@@ -343,21 +394,44 @@ function ScenarioCard(props: { scenario: NonNullable<ProblemView["scenario"]> })
   );
 }
 
-/** Mark is the ✓ or ✗ of a verdict. */
+/** Mark is the ✓ or ✗ of a verdict, the web's filled CheckCircle or XCircle in the verdict's color. */
 function Mark(props: { correct: boolean; size?: number }) {
-  const size = props.size ?? 22;
+  return <Icon src={props.correct ? checkCircle : xCircle} size={props.size ?? 22} color={props.correct ? colors().good : colors().bad} />;
+}
+
+/** VerdictMark is the mark heading a verdict, as on the web: the mark in a soft circle of its color. */
+function VerdictMark(props: { correct: boolean }) {
   return (
     <View
       style={{
         alignItems: "center",
-        backgroundColor: props.correct ? colors().good : colors().bad,
-        borderRadius: size / 2,
-        height: size,
+        backgroundColor: props.correct ? colors()["good-soft"] : colors()["bad-soft"],
+        borderRadius: 20,
+        height: 40,
         justifyContent: "center",
-        width: size,
+        width: 40,
       }}
     >
-      <Text style={{ color: colors().page, fontSize: size * 0.55, fontWeight: "700" }}>{props.correct ? "✓" : "✗"}</Text>
+      <Mark correct={props.correct} size={26} />
+    </View>
+  );
+}
+
+/** Disclosure is the web's `<details>`: a muted row with a triangle that shows or hides what it holds. */
+function Disclosure(props: { label: string; open: boolean; onToggle: () => void; children: JSX.Element }) {
+  return (
+    <View style={{ gap: 8 }}>
+      <View
+        role="button"
+        accessibilityLabel={props.label}
+        accessibilityState={{ expanded: props.open }}
+        onPress={props.onToggle}
+        style={{ alignItems: "center", alignSelf: "flex-start", flexDirection: "row", gap: 6 }}
+      >
+        <Text style={{ color: colors().muted, fontSize: 11 }}>{props.open ? "▼" : "▶"}</Text>
+        <Text style={{ color: colors().muted, fontSize: 14, fontWeight: "500" }}>{props.label}</Text>
+      </View>
+      <If when={props.open}>{props.children}</If>
     </View>
   );
 }
@@ -402,11 +476,11 @@ function VerdictBody(props: { feedback: Feedback; problem?: ProblemView | undefi
   const open = signal(!feedback.correct || judged);
   const solved = !!tx(feedback.solution) || !!feedback.solutionFigure || feedback.solutionSounds.length > 0;
   return (
-    <View style={{ gap: 10 }}>
-      <View role="alert" style={{ alignItems: "center", flexDirection: "row", gap: 10 }}>
-        <If when={props.live} else={<Mark correct={feedback.correct} size={28} />}>
+    <View style={{ gap: 12 }}>
+      <View role="alert" style={{ alignItems: "center", flexDirection: "row", gap: 12 }}>
+        <If when={props.live} else={<VerdictMark correct={feedback.correct} />}>
           <Entering motion={feedback.correct ? "popIn" : "headShake"}>
-            <Mark correct={feedback.correct} size={32} />
+            <VerdictMark correct={feedback.correct} />
           </Entering>
         </If>
         <Text style={{ color: feedback.correct ? colors().good : colors().bad, flex: 1, fontSize: 18, fontWeight: "700" }}>
@@ -426,22 +500,21 @@ function VerdictBody(props: { feedback: Feedback; problem?: ProblemView | undefi
       </If>
       <If when={!feedback.correct && !judged ? props.problem : undefined}>
         {(problem) => (
-          <View style={{ gap: 4 }}>
-            <Muted>{m().correctAnswer}</Muted>
+          <View style={{ alignItems: "center", flexDirection: "row", flexWrap: "wrap", gap: 8 }}>
+            <Muted>{`${m().correctAnswer}:`}</Muted>
             <AnswerText problem={problem()} answer={feedback.answer} />
           </View>
         )}
       </If>
       <If when={solved}>
-        <If when={open()} else={<Quiet label={m().showSolution} onPress={() => open.set(true)} />}>
-          <View style={{ gap: 8 }}>
-            <Muted>{judged ? m().modelAnswer : m().solution}</Muted>
+        <Disclosure label={judged ? m().modelAnswer : m().solution} open={open()} onToggle={() => open.set(!open())}>
+          <View style={{ gap: 12 }}>
             <Rich source={tx(feedback.solution)} figures={feedback.solutionFigures} />
             <ReadAloud text={feedback.solution} />
             <If when={feedback.solutionFigure}>{(figure) => <FigureView figure={figure()} />}</If>
             <Sounds sounds={feedback.solutionSounds} />
           </View>
-        </If>
+        </Disclosure>
       </If>
     </View>
   );
@@ -747,7 +820,7 @@ function StepsFlow(props: {
           style={{ alignSelf: "center", flexGrow: 1, gap: 16, maxWidth: 720, padding: 16, paddingBottom: 48, width: "100%" }}
         >
           {/* The task's title and a reading task's passage head the stream once, as on the web. */}
-          <PlayerHeader session={props.session()} subject={props.subject} />
+          <PlayerHeader session={props.session()} subject={props.subject} at={stepAt(props.session(), props.question())} />
           <If when={props.question().passage}>
             {(passage) => (
               <>
@@ -810,12 +883,17 @@ function StepsFlow(props: {
                     />
                   );
                 return (
-                  <View style={{ gap: 16 }}>
+                  <View style={{ gap: 12 }}>
                     <Entering motion="fadeInUp">
                       {target.kind === "intro" ? <IntroCard intro={shown} /> : <ExampleCard intro={shown} />}
                     </Entering>
-                    <Actions>
-                      <Action label={target.kind === "intro" && shown.example ? m().next : m().gotIt} onPress={advance} />
+                    <Actions end>
+                      <Action
+                        label={target.kind === "intro" && shown.example ? m().next : m().gotIt}
+                        onPress={advance}
+                        after={arrowRight}
+                        paddingHorizontal={24}
+                      />
                     </Actions>
                     <ReportProblem place={stepPlace(props.session(), props.question(), target)} />
                   </View>
@@ -938,11 +1016,13 @@ function QuestionFlow(props: {
         )}
       </If>
       {/* The question's card holds the answer and, once given, its verdict, as on the web. */}
-      <Card tone={toneOf(props.answered()?.feedback)}>
+      <Card tone={toneOf(props.answered()?.feedback)} padding={24} gap={24}>
         <View style={{ alignItems: "flex-start", flexDirection: "row", gap: 12 }}>
           <View style={{ flex: 1, gap: 8 }}>
             <If when={question.lesson}>
-              <Muted>{m().practice}</Muted>
+              <Text style={{ color: colors().muted, fontSize: 12, fontWeight: "500", letterSpacing: 0.6 }}>
+                {m().practice.toUpperCase()}
+              </Text>
             </If>
             <If when={problem}>{(shown) => <Prompt problem={shown()} answering apart={!!scenario} />}</If>
           </View>
@@ -985,15 +1065,20 @@ function QuestionFlow(props: {
         </If>
         <If when={props.answered()}>
           {(shown) => (
-            <View style={{ borderColor: colors().line, borderTopWidth: 1, gap: 12, paddingTop: 12 }}>
+            <View
+              style={{
+                borderColor: `${(shown().feedback.correct ? colors().good : colors().bad).slice(0, 7)}4d`,
+                borderTopWidth: 1,
+                gap: 16,
+                paddingTop: 20,
+              }}
+            >
               <VerdictBody feedback={shown().feedback} problem={problem} live />
               {/* A By Heart asking that this answer ended shows its item whole. */}
               <If when={shown().item}>{(item) => <ItemCard item={item()} />}</If>
-              {/* The way on ends the card, in the flow of its content, as on the web. */}
+              {/* The way on ends the card, in the flow of its content, at its end as on the web. */}
               <Actions end>
-                <View style={{ minWidth: 120 }}>
-                  <Action label={m().next} onPress={props.onContinue} />
-                </View>
+                <Action label={m().next} onPress={props.onContinue} after={arrowRight} paddingHorizontal={24} />
               </Actions>
             </View>
           )}
@@ -1217,50 +1302,92 @@ function QuizFlow(props: {
 
 /** ResultItemCard is a question of a finished task with the answer given; `report` places its report, none for a guardian. */
 function ResultItemCard(props: { item: ResultItem; at: number; report?: ReportPlace | undefined }) {
-  const open = signal(!props.item.correct);
+  // As on the web: the question and the answers always shown, only the solution folded away.
+  const open = signal(false);
+  const pill = (text: string) => (
+    <View style={{ backgroundColor: colors()["warn-soft"], borderRadius: 999, paddingHorizontal: 8, paddingVertical: 2 }}>
+      <Text style={{ color: colors().warn, fontSize: 12, fontWeight: "500" }}>{text}</Text>
+    </View>
+  );
   return (
-    <Card>
-      <View role="button" onPress={() => open.set(!open())} style={{ flexDirection: "row", gap: 8, justifyContent: "space-between" }}>
-        <View style={{ flex: 1 }}>
-          <Muted>{`${props.at + 1}. ${tx(props.item.title)}`}</Muted>
-          <If when={props.item.knowledgePointTitle}>{(kp) => <Muted>{`${props.item.knowledgePoint + 1}. ${tx(kp())}`}</Muted>}</If>
+    <Card padding={24} gap={12}>
+      <View style={{ alignItems: "center", flexDirection: "row", gap: 12, justifyContent: "space-between" }}>
+        <Text
+          style={{ color: colors().muted, flex: 1, fontSize: 14, fontWeight: "500" }}
+        >{`${props.at + 1}. ${tx(props.item.title)}`}</Text>
+        <View style={{ alignItems: "center", flexDirection: "row", flexShrink: 0, gap: 8 }}>
+          <If when={props.item.unanswered}>{pill(m().noAnswer)}</If>
+          <If when={props.item.late}>{pill(m().late)}</If>
+          <If when={props.item.elapsedMs > 0n}>
+            <View style={{ alignItems: "center", flexDirection: "row", gap: 4 }}>
+              <Icon src={clockIcon} size={14} />
+              <Text style={{ color: colors().muted, fontSize: 12, fontVariant: ["tabular-nums"] }}>
+                {m().elapsed(Number(props.item.elapsedMs))}
+              </Text>
+            </View>
+          </If>
+          <Mark correct={props.item.correct} />
         </View>
-        <If when={props.item.unanswered}>
-          <Text style={{ color: colors().warn, fontSize: 13, fontWeight: "600" }}>{m().noAnswer}</Text>
-        </If>
-        <If when={props.item.late}>
-          <Text style={{ color: colors().warn, fontSize: 13, fontWeight: "600" }}>{m().late}</Text>
-        </If>
-        <If when={props.item.elapsedMs > 0n}>
-          <Muted>{m().elapsed(Number(props.item.elapsedMs))}</Muted>
-        </If>
-        <Text style={{ color: props.item.correct ? colors().good : colors().bad, fontWeight: "700" }}>
-          {props.item.correct ? "✓" : "✗"}
-        </Text>
       </View>
-      <If when={open() ? props.item.problem : undefined}>
+      <If when={props.item.problem}>
         {(problem) => (
-          <View style={{ gap: 8 }}>
+          <>
             <Prompt problem={problem()} />
-            <If when={!props.item.unanswered}>
-              <Muted>{m().yourAnswer}</Muted>
-              <AnswerText problem={problem()} answer={props.item.response} />
-            </If>
+            <View style={{ gap: 4 }}>
+              <If when={!props.item.unanswered}>
+                <View style={{ alignItems: "center", flexDirection: "row", flexWrap: "wrap", gap: 8 }}>
+                  <Muted>{`${m().yourAnswer}:`}</Muted>
+                  <AnswerText problem={problem()} answer={props.item.response} />
+                </View>
+              </If>
+              <If when={!props.item.correct}>
+                <View style={{ alignItems: "center", flexDirection: "row", flexWrap: "wrap", gap: 8 }}>
+                  <Muted>{`${m().correctAnswer}:`}</Muted>
+                  <AnswerText problem={problem()} answer={props.item.answer} />
+                </View>
+              </If>
+            </View>
             <If when={!props.item.correct}>
-              <Muted>{m().correctAnswer}</Muted>
-              <AnswerText problem={problem()} answer={props.item.answer} />
-              <Muted>{m().solution}</Muted>
-              <Rich source={tx(props.item.solution)} figures={props.item.solutionFigures} />
-              <ReadAloud text={props.item.solution} />
-              <If when={props.item.solutionFigure}>{(figure) => <FigureView figure={figure()} />}</If>
-              <Sounds sounds={props.item.solutionSounds} />
+              <Disclosure label={m().solution} open={open()} onToggle={() => open.set(!open())}>
+                <View style={{ gap: 12 }}>
+                  <Rich source={tx(props.item.solution)} figures={props.item.solutionFigures} />
+                  <ReadAloud text={props.item.solution} />
+                  <If when={props.item.solutionFigure}>{(figure) => <FigureView figure={figure()} />}</If>
+                  <Sounds sounds={props.item.solutionSounds} />
+                </View>
+              </Disclosure>
             </If>
-          </View>
+          </>
         )}
       </If>
       {/* A question never drawn, left in a quiz handed in before questions were drawn at hand-in, has nothing to report. */}
       <If when={props.item.problem ? props.report : undefined}>{(place) => <ReportProblem place={place()} />}</If>
     </Card>
+  );
+}
+
+/**
+ * ResultItems lists a task's answers in the order asked, as on the web, a knowledge point's title heading its answers
+ * where it changes.
+ */
+function ResultItems(props: { items: readonly ResultItem[]; report: (item: ResultItem) => ReportPlace | undefined }) {
+  return (
+    <Each of={[...props.items.entries()]}>
+      {(entry) => {
+        const [i, item] = entry();
+        const heading = item.knowledgePointTitle && props.items[i - 1]?.knowledgePoint !== item.knowledgePoint;
+        return (
+          <View style={{ gap: 8 }}>
+            <If when={heading}>
+              <View style={{ paddingHorizontal: 4, paddingTop: 8 }}>
+                <Rich source={`${item.knowledgePoint + 1}. ${tx(item.knowledgePointTitle)}`} inline bold fontSize={14} />
+              </View>
+            </If>
+            <ResultItemCard item={item} at={i} report={props.report(item)} />
+          </View>
+        );
+      }}
+    </Each>
   );
 }
 
@@ -1380,8 +1507,8 @@ function countUp(target: number): () => number {
   return shown;
 }
 
-/** ResultTile is one figure of a result, as on the web: a ring or a mark beside a number and what it counts. */
-function ResultTile(props: { lead: JSX.Element; value: string; label: string; color?: string }) {
+/** ResultTile is one figure of a result in its own box, as on the web: the score beside its ring, or the XP earned. */
+function ResultTile(props: { children: JSX.Element }) {
   return (
     <View
       style={{
@@ -1390,20 +1517,25 @@ function ResultTile(props: { lead: JSX.Element; value: string; label: string; co
         borderColor: colors().line,
         borderRadius: 12,
         borderWidth: 1,
-        flexBasis: 150,
+        flexBasis: 0,
         flexDirection: "row",
         flexGrow: 1,
         gap: 12,
-        padding: 12,
+        minWidth: 140,
+        paddingHorizontal: 16,
+        paddingVertical: 12,
       }}
     >
-      {props.lead}
-      <View style={{ flex: 1, gap: 2 }}>
-        <Text style={{ color: props.color ?? colors().ink, fontSize: 22, fontVariant: ["tabular-nums"], fontWeight: "700" }}>
-          {props.value}
-        </Text>
-        <Text style={{ color: colors().muted, fontSize: 13 }}>{props.label}</Text>
-      </View>
+      {props.children}
+    </View>
+  );
+}
+
+/** Note is a short line under a result, centred and kept to a readable width, as on the web. */
+function Note(props: { children: JSX.Element }) {
+  return (
+    <View style={{ alignSelf: "center", maxWidth: 512 }}>
+      <Text style={{ color: colors().muted, fontSize: 14, textAlign: "center" }}>{props.children}</Text>
     </View>
   );
 }
@@ -1426,8 +1558,6 @@ function ResultView(props: {
   const task = props.session.task?.kind;
   // A quiz with misses, not a retake, is followed by their reviews.
   const quizMissed = task?.case === "quiz" && !task.value.retake && result.correct < result.asked + result.unanswered;
-  const busy = signal(false);
-  const error = signal("");
   // A By Heart session is scored by its items, each counted once, not by the returns of a miss.
   const outcome = kind === "recall" ? result.recall : undefined;
   const headline =
@@ -1449,101 +1579,115 @@ function ResultView(props: {
     index: item.question,
     ...(item.part !== undefined && { part: item.part }),
   });
-  // The wrong answers first, open, since they are what is worth a second look.
-  const items = [...result.items.entries()].sort(([, a], [, b]) => Number(a.correct) - Number(b.correct));
-  const next = async () => {
-    busy.set(true);
-    error.set("");
-    try {
-      const courseId = props.session.courseId;
-      const dash = await learning.getDashboard({ courseId, timeZone: timeZone() });
-      if (dash.active) {
-        nav.replace({ name: "session", sessionId: dash.active.id });
-        return;
-      }
-      const task = dash.tasks[0];
-      if (!task) {
-        error.set(m().nothingToDo);
-        return;
-      }
-      const { session } = await learning.startTask({ courseId, task, timeZone: timeZone() });
-      if (session) nav.replace({ name: "session", sessionId: session.id });
-    } catch (e) {
-      error.set(errorText(e));
-    } finally {
-      busy.set(false);
-    }
-  };
-  keymap.bind("enter", () => (props.guardian ? nav.pop() : void next()), { when: "notEditing" });
+  // As on the web, the way on leads back to the subject's learn page, which offers what comes next.
+  const onward = () => nav.pop();
+  keymap.bind("enter", onward, { when: "notEditing" });
   const total = outcome ? outcome.graded : result.asked + result.unanswered;
   const correct = outcome ? outcome.right : result.correct;
-  const passed = kind === "diagnostic" || result.passed;
+  const passed = result.passed;
   const xp = props.fresh ? countUp(result.xp) : () => result.xp;
   return (
     <Body>
       <PlayerHeader session={props.session} subject={props.subject} />
-      <Card tone={kind === "diagnostic" ? undefined : passed ? "good" : "bad"}>
-        <View style={{ alignItems: "center", flexDirection: "row", gap: 14 }}>
-          <If when={props.fresh} else={<Mark correct={passed} size={48} />}>
-            <Entering motion={passed ? "popIn" : "headShake"}>
-              <Mark correct={passed} size={48} />
-            </Entering>
+      {/* The result card, centred as on the web, with the way on at its foot. */}
+      <Card padding={24} gap={20}>
+        <View style={{ alignItems: "center", gap: 20, paddingVertical: 8 }}>
+          <Entering motion={props.fresh ? "popIn" : "fadeInUp"}>
+            <View
+              style={{
+                alignItems: "center",
+                backgroundColor: passed ? colors()["good-soft"] : colors()["warn-soft"],
+                borderRadius: 40,
+                height: 80,
+                justifyContent: "center",
+                width: 80,
+              }}
+            >
+              <Icon src={passed ? checkCircle : lightbulb} size={46} color={passed ? colors().good : colors().warn} />
+            </View>
+          </Entering>
+          <Text style={{ color: colors().ink, fontSize: 24, fontWeight: "600", textAlign: "center" }}>{headline}</Text>
+          <If when={(kind !== "diagnostic" && total > 0) || result.xp !== 0}>
+            <View
+              style={{ alignSelf: "stretch", flexDirection: "row", flexWrap: "wrap", gap: 12, justifyContent: "center", maxWidth: 448 }}
+            >
+              <If when={kind !== "diagnostic" && total > 0}>
+                <ResultTile>
+                  <Ring share={correct / total} size={44} color={colors().accent}>
+                    <Text style={{ color: colors().ink, fontSize: 10, fontVariant: ["tabular-nums"], fontWeight: "600" }}>
+                      {`${Math.round((correct / total) * 100)}%`}
+                    </Text>
+                  </Ring>
+                  <Text style={{ color: colors().ink, flex: 1, fontSize: 14, fontWeight: "500" }}>
+                    {outcome ? m().byHeartScore(correct, total) : m().score(correct, total)}
+                  </Text>
+                </ResultTile>
+              </If>
+              <If when={result.xp !== 0}>
+                <ResultTile>
+                  <View style={{ flex: 1, gap: 2 }}>
+                    <Text
+                      style={{
+                        color: result.xp > 0 ? colors().accent : colors().bad,
+                        fontSize: 24,
+                        fontVariant: ["tabular-nums"],
+                        fontWeight: "600",
+                      }}
+                    >
+                      {result.xp > 0 ? m().earned(xp()) : m().lostXp(xp())}
+                    </Text>
+                    <If when={result.fullXp > 0}>
+                      <Text style={{ color: colors().muted, fontSize: 12 }}>
+                        {result.xp > result.fullXp
+                          ? m().perfectBonus(result.fullXp, result.xp - result.fullXp)
+                          : m().earnedOf(result.xp, result.fullXp)}
+                      </Text>
+                    </If>
+                  </View>
+                </ResultTile>
+              </If>
+            </View>
           </If>
-          <Text style={{ color: colors().ink, flex: 1, fontSize: 22, fontWeight: "700" }}>{headline}</Text>
+          <If when={result.blownOff}>
+            <View
+              role="alert"
+              style={{
+                alignSelf: "stretch",
+                backgroundColor: colors()["warn-soft"],
+                borderColor: `${colors().warn.slice(0, 7)}66`,
+                borderRadius: 12,
+                borderWidth: 1,
+                gap: 4,
+                paddingHorizontal: 16,
+                paddingVertical: 12,
+              }}
+            >
+              <Text style={{ color: colors().ink, fontSize: 14, fontWeight: "500" }}>{m().blownOffTitle}</Text>
+              <Muted>{result.xp < 0 ? m().blownOffLost : m().blownOffWarn}</Muted>
+            </View>
+          </If>
+          <If when={kind === "lesson" && !result.passed && !result.blownOff}>
+            <Note>{m().lessonFailed}</Note>
+          </If>
+          <If when={kind === "review" && !result.passed && !result.blownOff}>
+            <Note>{m().reviewFailed}</Note>
+          </If>
+          <If when={result.unanswered > 0}>
+            <Note>{m().unanswered(result.unanswered)}</Note>
+          </If>
+          <If when={quizMissed}>
+            <Note>{m().quizFollowUps}</Note>
+          </If>
+          <If when={outcome}>{(o) => <RecallNext courseId={props.session.courseId} outcome={o()} guardian={props.guardian} />}</If>
+          <View style={{ paddingTop: 4 }}>
+            <If
+              when={props.guardian}
+              else={<Action label={m().continueLearning} onPress={onward} after={arrowRight} paddingHorizontal={32} />}
+            >
+              <Quiet label={m().backToLearner} onPress={() => nav.pop()} before={arrowLeft} />
+            </If>
+          </View>
         </View>
-        <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 10 }}>
-          <If when={kind !== "diagnostic" && total > 0}>
-            <ResultTile
-              lead={<Ring share={correct / total} size={44} color={correct === total ? colors().good : colors().accent} />}
-              value={`${Math.round((correct / total) * 100)}%`}
-              label={outcome ? m().byHeartScore(correct, total) : m().score(correct, total)}
-            />
-          </If>
-          <If when={result.xp !== 0}>
-            <ResultTile
-              lead={
-                <View
-                  style={{
-                    alignItems: "center",
-                    backgroundColor: result.xp > 0 ? colors()["accent-soft"] : colors()["bad-soft"],
-                    borderRadius: 22,
-                    height: 44,
-                    justifyContent: "center",
-                    width: 44,
-                  }}
-                >
-                  <Icon src={lightning} size={22} color={result.xp > 0 ? colors().accent : colors().bad} />
-                </View>
-              }
-              value={result.xp > 0 ? m().earned(xp()) : m().lostXp(xp())}
-              label={
-                result.fullXp <= 0
-                  ? ""
-                  : result.xp > result.fullXp
-                    ? m().perfectBonus(result.fullXp, result.xp - result.fullXp)
-                    : m().earnedOf(result.xp, result.fullXp)
-              }
-              color={result.xp > 0 ? colors().accent : colors().bad}
-            />
-          </If>
-        </View>
-        <If when={result.blownOff}>
-          <Text style={{ color: colors().warn, fontWeight: "600" }}>{m().blownOffTitle}</Text>
-          <Muted>{result.xp < 0 ? m().blownOffLost : m().blownOffWarn}</Muted>
-        </If>
-        <If when={kind === "lesson" && !result.passed && !result.blownOff}>
-          <Muted>{m().lessonFailed}</Muted>
-        </If>
-        <If when={kind === "review" && !result.passed && !result.blownOff}>
-          <Muted>{m().reviewFailed}</Muted>
-        </If>
-        <If when={result.unanswered > 0}>
-          <Muted>{m().unanswered(result.unanswered)}</Muted>
-        </If>
-        <If when={quizMissed}>
-          <Muted>{m().quizFollowUps}</Muted>
-        </If>
-        <If when={outcome}>{(o) => <RecallNext courseId={props.session.courseId} outcome={o()} guardian={props.guardian} />}</If>
       </Card>
       <If when={outcome}>{(o) => <RecallReviews reviews={o().reviews} />}</If>
       <If when={outcome}>
@@ -1552,7 +1696,7 @@ function ResultView(props: {
         )}
       </If>
       <If when={result.remedial.length > 0}>
-        <Card>
+        <Card tone="warn">
           <Text style={{ color: colors().ink, fontSize: 17, fontWeight: "700" }}>{m().remedialTitle}</Text>
           <Muted>{m().remedialBody}</Muted>
           <TopicLinks links={result.remedial} />
@@ -1579,28 +1723,9 @@ function ResultView(props: {
       </If>
       <If
         when={result.feedback && result.items[0] ? { feedback: result.feedback, item: result.items[0] } : undefined}
-        else={
-          <Each of={items}>
-            {(entry) => <ResultItemCard item={entry()[1]} at={entry()[0]} report={props.guardian ? undefined : itemPlace(entry()[1])} />}
-          </Each>
-        }
+        else={<ResultItems items={result.items} report={(item) => (props.guardian ? undefined : itemPlace(item))} />}
       >
         {(essay) => <EssayVerdict feedback={essay().feedback} item={essay().item} />}
-      </If>
-      <If when={error()}>
-        <ErrorNote message={error()} />
-      </If>
-      <If
-        when={props.guardian}
-        else={
-          <Buttons
-            quiet={{ label: m().backToDashboard, onPress: () => nav.pop() }}
-            main={{ label: m().nextTask, onPress: () => void next() }}
-            disabled={busy()}
-          />
-        }
-      >
-        <Buttons main={{ label: m().back, onPress: () => nav.pop() }} />
       </If>
     </Body>
   );

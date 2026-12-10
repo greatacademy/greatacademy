@@ -185,8 +185,18 @@ export function Title(props: { children: JSX.Element }) {
   return <Text style={{ color: colors().ink, fontSize: 24, fontWeight: "600" }}>{props.children}</Text>;
 }
 
-/** Action is the page's main button. */
-export function Action(props: { label: string; disabled?: boolean; onPress: () => void }) {
+/**
+ * Action is the page's main button; `after` puts an icon after its label and `before` one before it, as the web's
+ * buttons carry an arrow on the way on (`ArrowRight`) or back (`ArrowLeft`).
+ */
+export function Action(props: {
+  label: string;
+  disabled?: boolean;
+  onPress: () => void;
+  after?: ImageAsset;
+  before?: ImageAsset;
+  paddingHorizontal?: number;
+}) {
   return (
     <Button
       disabled={props.disabled}
@@ -195,18 +205,23 @@ export function Action(props: { label: string; disabled?: boolean; onPress: () =
         alignItems: "center",
         backgroundColor: colors().accent,
         borderRadius: 8,
+        flexDirection: "row",
+        gap: 8,
+        justifyContent: "center",
         opacity: props.disabled ? 0.6 : 1,
-        paddingHorizontal: 16,
+        paddingHorizontal: props.paddingHorizontal ?? 16,
         paddingVertical: 12,
       }}
     >
+      <If when={props.before}>{(icon) => <Icon src={icon()} size={16} color={colors()["on-accent"]} />}</If>
       <Text style={{ color: colors()["on-accent"], fontWeight: "600" }}>{props.label}</Text>
+      <If when={props.after}>{(icon) => <Icon src={icon()} size={16} color={colors()["on-accent"]} />}</If>
     </Button>
   );
 }
 
-/** Quiet is a secondary action. */
-export function Quiet(props: { label: string; disabled?: boolean; onPress: () => void }) {
+/** Quiet is a secondary action; `before` and `after` put an icon beside its label, as on Action. */
+export function Quiet(props: { label: string; disabled?: boolean; onPress: () => void; after?: ImageAsset; before?: ImageAsset }) {
   return (
     <Button
       disabled={props.disabled}
@@ -216,27 +231,32 @@ export function Quiet(props: { label: string; disabled?: boolean; onPress: () =>
         borderColor: colors().line,
         borderRadius: 8,
         borderWidth: 1,
+        flexDirection: "row",
+        gap: 8,
+        justifyContent: "center",
         paddingHorizontal: 16,
         paddingVertical: 12,
       }}
     >
+      <If when={props.before}>{(icon) => <Icon src={icon()} size={16} color={colors().ink} />}</If>
       <Text style={{ color: colors().ink, fontWeight: "500" }}>{props.label}</Text>
+      <If when={props.after}>{(icon) => <Icon src={icon()} size={16} color={colors().ink} />}</If>
     </Button>
   );
 }
 
 /** Card is a raised group of content; a tone colors its border, as a verdict or a worked example does. */
-export function Card(props: { children: JSX.Element; tone?: "good" | "bad" | "accent" | "warn" }) {
+export function Card(props: { children: JSX.Element; tone?: "good" | "bad" | "accent" | "warn"; padding?: number; gap?: number }) {
   return (
     <View
       style={{
         // The accent tone is the web's `border-accent/25 bg-accent-soft/40`: a tint of the page, not a block of color.
         backgroundColor: props.tone === "accent" ? `${colors()["accent-soft"].slice(0, 7)}66` : colors().surface,
         borderColor: props.tone === "accent" ? `${colors().accent.slice(0, 7)}40` : props.tone ? colors()[props.tone] : colors().line,
-        borderRadius: 12,
+        borderRadius: 16,
         borderWidth: 1,
-        gap: 10,
-        padding: 16,
+        gap: props.gap ?? 10,
+        padding: props.padding ?? 16,
       }}
     >
       {props.children}

@@ -5,10 +5,11 @@ import type { Sound } from "@ga/proto/learning/v1/learning_pb";
 import { Speaker } from "ga/speech";
 import { AudioPlayer, cleanup, signal, Text, View } from "nsh";
 import { Button } from "nsh/base";
-
+import speaker from "../assets/icons/speaker-high.svg";
+import speakerFill from "../assets/icons/speaker-high-fill.svg";
 import { ax, m, sx, tx } from "../lib/i18n.ts";
 import { SITE_URL } from "../lib/rpc.ts";
-import { colors } from "../lib/ui.tsx";
+import { colors, Icon } from "../lib/ui.tsx";
 
 /** spokenPassage is a passage's body for the device to read aloud, alike in every locale, since it is in the language taught. */
 export function spokenPassage(body: string, speak: string): Localized {
@@ -120,11 +121,12 @@ export function ReadAloud(props: { text: Localized | undefined; compact?: boolea
 }
 
 /**
- * SoundButton plays or stops a sound, its sign showing which. Primary is what a problem asks the learner to hear: large
- * and filled with the accent. Compact shows only the sign, with label for screen readers. Else it is a quiet button.
+ * SoundButton plays or stops a sound, as on the web: a speaker beside the label in a pill. Primary is what a problem asks
+ * the learner to hear, filled with the accent; else an outlined one, tinted while it plays. Compact shows only the
+ * speaker, with label for screen readers. Playing changes only its colors, never its size.
  */
 function SoundButton(props: { label: string; playing: boolean; compact?: boolean; primary?: boolean; onPress: () => void }) {
-  const sign = () => (props.playing ? "■" : "▶");
+  const ink = () => (props.primary ? colors()["on-accent"] : props.playing ? colors().accent : colors().ink);
   return (
     <Button
       accessibilityLabel={props.label}
@@ -132,23 +134,21 @@ function SoundButton(props: { label: string; playing: boolean; compact?: boolean
       onPress={props.onPress}
       style={{
         alignItems: "center",
-        backgroundColor: props.primary ? colors().accent : undefined,
-        borderColor: props.primary || props.playing ? colors().accent : colors().line,
-        borderRadius: props.primary ? 999 : 8,
-        borderWidth: props.primary && props.playing ? 3 : 1,
-        paddingHorizontal: props.primary ? 22 : props.compact ? 12 : 16,
-        paddingVertical: props.primary ? 14 : props.compact ? 8 : 12,
+        backgroundColor: props.primary ? colors().accent : props.playing ? colors()["accent-soft"] : undefined,
+        borderColor: props.primary ? colors().accent : props.playing ? colors().accent : colors().line,
+        borderRadius: 999,
+        borderWidth: 1,
+        flexDirection: "row",
+        gap: props.primary ? 8 : 6,
+        opacity: props.primary && props.playing ? 0.85 : 1,
+        paddingHorizontal: props.primary ? 20 : props.compact ? 8 : 12,
+        paddingVertical: props.primary ? 10 : props.compact ? 8 : 4,
       }}
     >
-      <Text
-        style={{
-          color: props.primary ? colors()["on-accent"] : colors().ink,
-          fontSize: props.primary ? 17 : 15,
-          fontWeight: props.primary ? "700" : "500",
-        }}
-      >
-        {props.compact ? sign() : `${sign()} ${props.label}`}
-      </Text>
+      <Icon src={props.primary || props.playing ? speakerFill : speaker} size={props.primary ? 22 : 16} color={ink()} />
+      <If when={!props.compact}>
+        <Text style={{ color: ink(), fontSize: props.primary ? 16 : 14, fontWeight: props.primary ? "600" : "400" }}>{props.label}</Text>
+      </If>
     </Button>
   );
 }
