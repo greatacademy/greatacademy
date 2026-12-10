@@ -1181,7 +1181,13 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Units and measurement", "单位与测量"),
-            topics: ["si-units-and-prefixes", "converting-speed-units", "significant-figures"],
+            topics: [
+              "si-units-and-prefixes",
+              "converting-speed-units",
+              "significant-figures",
+              "measurement-and-uncertainty",
+              "errors-in-measurement",
+            ],
           },
           {
             title: t("Motion in one dimension", "直线运动"),
@@ -1193,6 +1199,9 @@ export const physicsCourses: readonly CourseDef[] = [
               "equations-of-uniform-acceleration",
               "free-fall",
               "thrown-upwards",
+              "ratios-in-uniform-acceleration",
+              "stopping-distance",
+              "chasing-and-meeting",
             ],
           },
           {
@@ -1215,6 +1224,7 @@ export const physicsCourses: readonly CourseDef[] = [
           {
             title: t("Kinds of force", "各种力"),
             topics: [
+              "composition-and-resolution-of-forces",
               "hookes-law",
               "friction",
               "apparent-weight",
@@ -1274,7 +1284,10 @@ export const physicsCourses: readonly CourseDef[] = [
         title: t("Torque and Rotational Dynamics", "力矩与转动动力学"),
         modules: [
           { title: t("Rotational kinematics", "转动运动学"), topics: ["rotational-kinematics"] },
-          { title: t("Torque and equilibrium", "力矩与平衡"), topics: ["torque", "rotational-equilibrium", "centre-of-mass"] },
+          {
+            title: t("Torque and equilibrium", "力矩与平衡"),
+            topics: ["torque", "rotational-equilibrium", "centre-of-mass", "static-equilibrium-of-extended-bodies"],
+          },
           { title: t("Rotational dynamics", "转动动力学"), topics: ["moment-of-inertia", "newtons-second-law-for-rotation"] },
         ],
       },
@@ -1283,7 +1296,7 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Rotational energy and angular momentum", "转动动能与角动量"),
-            topics: ["rotational-kinetic-energy", "angular-momentum"],
+            topics: ["rotational-kinetic-energy", "angular-momentum", "rolling-without-slipping"],
           },
           { title: t("Orbits", "轨道运动"), topics: ["comparing-orbits", "keplers-laws", "mass-of-a-planet"] },
         ],
@@ -1326,7 +1339,15 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Kinetic theory and gases", "分子动理论与气体"),
-            topics: ["molecular-kinetic-theory", "temperature-and-internal-energy", "gas-pressure-from-molecules", "ideal-gas-law"],
+            topics: [
+              "molecular-kinetic-theory",
+              "temperature-and-internal-energy",
+              "gas-pressure-from-molecules",
+              "boyles-law",
+              "charles-and-gay-lussacs-laws",
+              "ideal-gas-law",
+              "heat-conduction",
+            ],
           },
           {
             title: t("Laws of thermodynamics", "热力学定律"),
@@ -1368,7 +1389,13 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Power and real batteries", "电功率与实际电源"),
-            topics: ["electrical-power", "emf-and-internal-resistance", "measuring-emf-and-internal-resistance"],
+            topics: [
+              "electrical-power",
+              "emf-and-internal-resistance",
+              "measuring-emf-and-internal-resistance",
+              "dynamic-circuit-analysis",
+              "rc-circuits",
+            ],
           },
         ],
       },
@@ -1387,11 +1414,13 @@ export const physicsCourses: readonly CourseDef[] = [
               "lorentz-force",
               "circular-motion-in-a-magnetic-field",
               "mass-spectrometer",
+              "the-motor-effect",
+              "velocity-selector",
             ],
           },
           {
             title: t("Induction", "电磁感应"),
-            topics: ["faradays-law", "lenzs-law", "motional-emf"],
+            topics: ["faradays-law", "lenzs-law", "motional-emf", "rods-on-rails"],
           },
         ],
       },
@@ -1416,15 +1445,24 @@ export const physicsCourses: readonly CourseDef[] = [
             topics: [
               "wave-properties",
               "the-wave-equation",
+              "wave-graphs",
+              "wave-speed-on-a-string",
               "superposition-and-interference",
               "standing-waves",
               "standing-waves-in-pipes",
               "doppler-effect",
+              "intensity-of-a-wave",
             ],
           },
           {
             title: t("Physical optics", "物理光学"),
-            topics: ["refractive-index-and-speed", "double-slit-interference", "thin-film-interference", "diffraction-of-light"],
+            topics: [
+              "refractive-index-and-speed",
+              "double-slit-interference",
+              "thin-film-interference",
+              "diffraction-of-light",
+              "measuring-the-wavelength-of-light",
+            ],
           },
         ],
       },
@@ -1447,7 +1485,15 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Nuclei", "原子核"),
-            topics: ["radioactivity", "nuclear-decay", "half-life", "nuclear-binding-energy", "fission-and-fusion"],
+            topics: [
+              "radioactivity",
+              "nuclear-decay",
+              "half-life",
+              "nuclear-binding-energy",
+              "fission-and-fusion",
+              "radioactive-decay-law",
+              "mass-energy-in-reactions-and-decays",
+            ],
           },
         ],
       },
@@ -1489,7 +1535,15 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Kinds of force", "各种力"),
-            topics: ["hookes-law", "friction", "equilibrium-of-forces", "forces-on-a-slope", "slopes-with-friction", "connected-bodies"],
+            topics: [
+              "hookes-law",
+              "friction",
+              "equilibrium-of-forces",
+              "forces-on-a-slope",
+              "slopes-with-friction",
+              "connected-bodies",
+              "apparent-weight",
+            ],
           },
           {
             title: t("Resistive forces", "阻力"),
@@ -1497,7 +1551,14 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Circular motion", "圆周运动"),
-            topics: ["angular-velocity", "centripetal-acceleration", "centripetal-force", "vertical-circles", "banked-curves"],
+            topics: [
+              "angular-velocity",
+              "centripetal-acceleration",
+              "centripetal-force",
+              "vertical-circles",
+              "banked-curves",
+              "conical-pendulum",
+            ],
           },
         ],
       },
@@ -1546,7 +1607,14 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Torque and centre of mass", "力矩与质心"),
-            topics: ["torque", "dot-and-cross-products", "rotational-equilibrium", "centre-of-mass", "centre-of-mass-by-integration"],
+            topics: [
+              "torque",
+              "dot-and-cross-products",
+              "rotational-equilibrium",
+              "centre-of-mass",
+              "centre-of-mass-by-integration",
+              "static-equilibrium-of-extended-bodies",
+            ],
           },
           {
             title: t("Rotational dynamics", "转动动力学"),
@@ -1567,7 +1635,7 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Orbits", "轨道运动"),
-            topics: ["universal-gravitation", "satellite-orbits", "keplers-laws", "gravitation-with-calculus"],
+            topics: ["universal-gravitation", "satellite-orbits", "keplers-laws", "gravitation-with-calculus", "gravity-at-a-height"],
           },
         ],
       },
