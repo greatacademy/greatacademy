@@ -9,7 +9,7 @@
     "stats": "mise exec -- node src/stats-main.ts",
     "ids": "mise exec -- node src/ids-main.ts",
     "figures": "mise exec -- node src/figures-main.ts",
-    "prices": "mise exec -- node src/prices-main.ts && biome format --write ../../content/math/src/prices.ts ../../content/english/src/prices.ts ../../content/chinese/src/prices.ts",
+    "prices": "mise exec -- node src/prices-main.ts && biome format --write ../../content/math/src/prices.ts ../../content/english/src/prices.ts ../../content/chinese/src/prices.ts ../../content/physics/src/prices.ts",
     "typecheck": "tsc -p tsconfig.json",
     "test": "vitest run",
     "lint": "biome check ."
@@ -21,7 +21,8 @@
     "@ga/content": "workspace:*",
     "@ga/content-chinese": "workspace:*",
     "@ga/content-english": "workspace:*",
-    "@ga/content-math": "workspace:*"
+    "@ga/content-math": "workspace:*",
+    "@ga/content-physics": "workspace:*"
   },
   "devDependencies": {
     "@types/node": "26.6.3",

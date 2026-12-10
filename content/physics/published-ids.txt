@@ -1,0 +1,7 @@
+course physics
+topic acceleration acceleration-from-velocities final-velocity-from-acceleration speeding-up-or-slowing-down
+topic average-speed average-speed-over-two-legs distance-or-time-from-speed speed-from-distance-and-time
+topic average-velocity average-velocity-with-a-turn speed-and-velocity-of-a-round-trip velocity-from-positions
+topic converting-speed-units comparing-speeds-in-different-units kilometres-per-hour-to-metres-per-second metres-per-second-to-kilometres-per-hour
+topic distance-and-displacement displacement-along-a-line displacement-with-a-turn distance-with-a-turn
+topic si-units-and-prefixes base-unit-to-prefix prefix-to-base-unit squared-and-cubed-units

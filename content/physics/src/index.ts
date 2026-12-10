@@ -1,0 +1,32 @@
+import type { SubjectDef } from "@ga/content";
+import { compileSubject, t } from "@ga/content";
+import { physicsCheckers } from "@ga/subject-physics";
+
+import { physicsCourses } from "./courses.ts";
+import { PRICES } from "./prices.ts";
+import { acceleration, averageSpeed, averageVelocity, distanceAndDisplacement } from "./topics/motion-1d.ts";
+import { convertingSpeedUnits, siUnitsAndPrefixes } from "./topics/units.ts";
+
+/** physics is the definition of the physics subject (docs/physics-curriculum.md). */
+export const physics: SubjectDef = {
+  prices: PRICES,
+  id: "physics",
+  title: t("Physics", "物理"),
+  mark: "Φ",
+  hue: 285,
+  topics: [siUnitsAndPrefixes, convertingSpeedUnits, distanceAndDisplacement, averageSpeed, averageVelocity, acceleration],
+  courses: physicsCourses,
+  checkers: physicsCheckers,
+  strands: [
+    { id: "methods", title: t("Methods", "方法") },
+    { id: "mechanics", title: t("Mechanics", "力学") },
+    { id: "thermal", title: t("Thermal physics", "热学") },
+    { id: "waves-and-optics", title: t("Waves and optics", "波与光学") },
+    { id: "electricity-and-magnetism", title: t("Electricity and magnetism", "电磁学") },
+    { id: "modern", title: t("Modern physics", "近代物理") },
+    { id: "experiment", title: t("Experiment", "实验") },
+  ],
+};
+
+/** compilePhysics compiles the physics subject. */
+export const compilePhysics = () => compileSubject(physics);

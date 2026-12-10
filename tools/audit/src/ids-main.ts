@@ -4,6 +4,7 @@ import { formatIds, mergeIds, parseIds, type SubjectDef, subjectIds } from "@ga/
 import { chinese } from "@ga/content-chinese";
 import { english } from "@ga/content-english";
 import { math } from "@ga/content-math";
+import { physics } from "@ga/content-physics";
 
 // `pnpm nx run audit:ids` records in each subject's `published-ids.txt` the ids it defines that are not there yet. It
 // never removes an id: a published id stays, because learner state names it (Content §2).
@@ -11,6 +12,7 @@ const subjects: readonly [SubjectDef, string][] = [
   [math, "content/math"],
   [english, "content/english"],
   [chinese, "content/chinese"],
+  [physics, "content/physics"],
 ];
 for (const [subject, dir] of subjects) {
   const path = new URL(`../../../${dir}/published-ids.txt`, import.meta.url);
