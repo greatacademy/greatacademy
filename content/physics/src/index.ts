@@ -13,6 +13,15 @@ import {
   verticalCircles,
 } from "./topics/circular.ts";
 import {
+  bankedCurves,
+  comparingOrbits,
+  conicalPendulum,
+  cosmicVelocitiesTopic,
+  gravityAtAHeight,
+  keplersLaws,
+  massOfAPlanet,
+} from "./topics/circular-2.ts";
+import {
   conservationOfMechanicalEnergy,
   efficiency,
   elasticPotentialEnergy,
@@ -22,6 +31,16 @@ import {
   workDoneByAForce,
   workEnergyTheorem,
 } from "./topics/energy.ts";
+import {
+  bernoullisEquation,
+  buoyancy,
+  continuityEquation,
+  density,
+  floatingAndSinking,
+  hydraulicSystems,
+  pressure,
+  pressureInALiquid,
+} from "./topics/fluids.ts";
 import { hookesLaw, newtonsFirstLaw, newtonsSecondLaw, resultantForce, weightAndMass } from "./topics/forces.ts";
 import {
   apparentWeight,
@@ -86,8 +105,15 @@ export const physics: SubjectDef = {
     centripetalAcceleration,
     centripetalForce,
     verticalCircles,
+    bankedCurves,
+    conicalPendulum,
     universalGravitation,
+    gravityAtAHeight,
     satelliteOrbits,
+    massOfAPlanet,
+    comparingOrbits,
+    cosmicVelocitiesTopic,
+    keplersLaws,
     workDoneByAForce,
     kineticEnergy,
     gravitationalPotentialEnergy,
@@ -101,6 +127,14 @@ export const physics: SubjectDef = {
     conservationOfMomentum,
     elasticAndInelasticCollisions,
     explosionsAndRecoil,
+    density,
+    pressure,
+    pressureInALiquid,
+    hydraulicSystems,
+    buoyancy,
+    floatingAndSinking,
+    continuityEquation,
+    bernoullisEquation,
   ],
   courses: physicsCourses,
   checkers: physicsCheckers,

@@ -64,9 +64,20 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Circular motion", "圆周运动"),
-            topics: ["angular-velocity", "centripetal-acceleration", "centripetal-force", "vertical-circles"],
+            topics: [
+              "angular-velocity",
+              "centripetal-acceleration",
+              "centripetal-force",
+              "vertical-circles",
+              "banked-curves",
+              "conical-pendulum",
+            ],
           },
-          { title: t("Gravitation", "万有引力"), topics: ["universal-gravitation", "satellite-orbits"] },
+          { title: t("Gravitation", "万有引力"), topics: ["universal-gravitation", "gravity-at-a-height"] },
+          {
+            title: t("Satellites and orbits", "卫星与轨道"),
+            topics: ["satellite-orbits", "mass-of-a-planet", "comparing-orbits", "cosmic-velocities", "keplers-laws"],
+          },
         ],
       },
       {
@@ -91,6 +102,14 @@ export const physicsCourses: readonly CourseDef[] = [
             title: t("Conservation of momentum", "动量守恒"),
             topics: ["conservation-of-momentum", "elastic-and-inelastic-collisions", "explosions-and-recoil"],
           },
+        ],
+      },
+      {
+        title: t("Fluids", "流体"),
+        modules: [
+          { title: t("Density and pressure", "密度与压强"), topics: ["density", "pressure", "pressure-in-a-liquid", "hydraulic-systems"] },
+          { title: t("Buoyancy", "浮力"), topics: ["buoyancy", "floating-and-sinking"] },
+          { title: t("Fluids in motion", "流体的运动"), topics: ["continuity-equation", "bernoullis-equation"] },
         ],
       },
     ],

@@ -83,11 +83,13 @@ Kinds of force, free-body diagrams with the `arrows` input, Newton's three laws,
 
 ### P1.4 Circular Motion and Gravitation (M, begun)
 
-Uniform circular motion, centripetal force, universal gravitation, orbits. Period, frequency and angular velocity, centripetal acceleration and force, vertical circles, the law of gravitation and satellite orbits are done (`circular.ts`).
+Uniform circular motion, centripetal force, universal gravitation, orbits. Period, frequency and angular velocity, centripetal acceleration and force, vertical circles, the law of gravitation and satellite orbits are done (`circular.ts`); so are banked curves, the conical pendulum, gravity at a height, weighing planets, comparing orbits, cosmic velocities and geostationary satellites, and Kepler's laws (`circular-2.ts`).
 
 ### P1.5 Work, Energy and Power; Momentum (L, begun)
 
 Work, kinetic and potential energy, conservation of mechanical energy, power, efficiency; impulse, momentum and its conservation, collisions: the first of them are done (`energy.ts`, `momentum.ts`), with the impulse read as the area under a force–time graph.
+
+The fluids of AP Physics 1 are done as well: density, pressure, pressure in a liquid, hydraulic systems, buoyancy, floating and sinking, the continuity equation and Bernoulli's equation (`fluids.ts`), with hydraulic presses, bodies weighed in a liquid, pipes and floating bodies drawn by `libs/subject-physics/src/fluid-figures.ts`.
 
 ### P1.6 Courses (S)
 
