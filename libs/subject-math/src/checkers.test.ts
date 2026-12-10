@@ -679,6 +679,30 @@ describe("rational expressions in lowest terms", () => {
   });
 });
 
+describe("form feedback that names what is wrong", () => {
+  const says = (expected: Record<string, string | boolean>, response: string) => verdict("expression", expected, response).feedback?.en;
+  it("says a negative exponent must go in every form that forbids it", () => {
+    expect(says({ expr: "\\frac{4x^{5}}{y^{4}}", form: "simplified" }, "4x^{5}y^{-4}")).toContain("negative exponents");
+    expect(says({ expr: "\\frac{\\sqrt{x}}{x}", form: "radical", positive: true }, "x^{-1}\\sqrt{x}")).toContain("negative exponents");
+  });
+  it("names reducing a fraction among what simplifying asks, and cube roots among simplest radicals", () => {
+    expect(says({ expr: "\\frac{4x^{5}}{y^{4}}", form: "simplified" }, "\\frac{8x^{5}}{2y^{4}}")).toContain("cancel every factor");
+    expect(says({ expr: "6x^{2}", form: "radical" }, "\\sqrt[3]{216x^{6}}")).toContain("perfect cube");
+  });
+  it.each([
+    ["12n", "n \\cdot 12", true],
+    ["72\\pi", "\\pi \\times 72", true],
+    ["2x^{2}\\sqrt{21x}", "\\sqrt{21x} \\cdot 2x^{2}", true],
+    ["\\frac{4x^{5}}{y^{4}}", "4x^{5}/y^{4}", true],
+    ["\\frac{3x}{4}", "3x/4", true],
+    ["\\frac{3x}{4}", "6x/8", false],
+    ["2x", "x2", false],
+    ["12n", "3 \\cdot 4n", false],
+  ])("judges %s written %s as %s, the order of the factors and a slash aside", (expr, response, ok) => {
+    expect(accepts("expression", { expr, form: expr.includes("sqrt") ? "radical" : "simplified", positive: true }, response)).toBe(ok);
+  });
+});
+
 describe("fractional exponents", () => {
   it.each([
     ["x^{\\frac{1}{2}}", "x^{\\frac{1}{2}}", false, true],

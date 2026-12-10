@@ -55,10 +55,13 @@ const feedback = {
     "请写成一个最简分式：约去分子与分母的所有公因式。",
   ),
   radicalForm: t(
-    "Write the answer in simplest radical form: no perfect-square factor or squared variable under a square root, no fraction under a root, no root in a denominator, and like terms combined.",
-    "请写成最简根式：平方根内不含完全平方因数或变量的平方，根号内不含分数，分母中不含根号，并合并同类项。",
+    "Write the answer in simplest radical form: no factor under a root that is a perfect power for it (a perfect square under a square root, a perfect cube under a cube root), no fraction under a root, no root in a denominator, and like terms combined.",
+    "请写成最简根式：根号内不含能开尽的因数（平方根内没有完全平方因数，立方根内没有完全立方因数），根号内不含分数，分母中不含根号，并合并同类项。",
   ),
-  simplify: t("Simplify fully: remove parentheses and combine like terms.", "请完全化简：去掉括号并合并同类项。"),
+  simplify: t(
+    "Simplify fully: remove parentheses, combine like terms, and cancel every factor common to the top and bottom of a fraction.",
+    "请完全化简：去掉括号，合并同类项，并约去分数中分子与分母的所有公因数。",
+  ),
   vertexForm: t(
     "Write the answer in vertex form, $a(x - h)^{2} + k$, with a single squared binomial.",
     "请写成顶点式 $a(x - h)^{2} + k$，只含一个完全平方的二项式。",
@@ -249,10 +252,13 @@ export const expressionChecker: Checker = {
     if (isVerdict(parsed)) return parsed;
     if (isRelation(parsed)) return wrong(feedback.expression);
     if (!equivalent(parsed, target, e.positive === true)) return wrong();
-    if (e.form === "simplified" && !isSimplifiedExpression(parsed)) return wrong(feedback.simplify);
-    if (e.form === "radical" && !isSimplifiedRadical(parsed)) return wrong(feedback.radicalForm);
-    if (e.form === "lowest" && !isLowestTerms(parsed))
-      return wrong(hasNegativeExponent(parsed) ? feedback.negativeExponent : feedback.lowestTermsExpression);
+    // Each form wants a negative power moved to the denominator, which its own feedback would not say.
+    const form = (fits: boolean, says: Text) => (fits ? undefined : wrong(hasNegativeExponent(parsed) ? feedback.negativeExponent : says));
+    const unfit =
+      (e.form === "simplified" && form(isSimplifiedExpression(parsed), feedback.simplify)) ||
+      (e.form === "radical" && form(isSimplifiedRadical(parsed), feedback.radicalForm)) ||
+      (e.form === "lowest" && form(isLowestTerms(parsed), feedback.lowestTermsExpression));
+    if (unfit) return unfit;
     if (e.form === "vertex" && !isVertexForm(parsed)) return wrong(feedback.vertexForm);
     return { correct: true };
   },

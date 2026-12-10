@@ -71,6 +71,15 @@ interface Monomial {
   readonly coefficient: Q;
 }
 
+/** numberJoinedImplicitly tells whether a number follows another factor with no sign between them, as in x2, which may mean x^{2}. */
+function numberJoinedImplicitly(node: Node): boolean {
+  if (node.k !== "mul") return false;
+  let first = node.b;
+  while (first.k === "mul") first = first.a;
+  if (node.implicit && numberLiteral(first)) return true;
+  return numberJoinedImplicitly(node.a) || numberJoinedImplicitly(node.b);
+}
+
 function factors(node: Node, out: Node[]): Node[] {
   if (node.k === "mul") {
     factors(node.a, out);
@@ -89,8 +98,9 @@ function factors(node: Node, out: Node[]): Node[] {
  * "\frac{\sqrt{x}}{x}", "4|x|".
  */
 function monomialOf(node: Node, radicals = false, quotients = radicals): Monomial | undefined {
-  const d = node.k === "div" && node.frac ? natural(node.b) : undefined;
-  if (node.k === "div" && node.frac && (node.a.k !== "num" || (quotients && d === undefined))) {
+  // A quotient may be written with a fraction bar or a slash: \frac{3x}{4} or 3x/4.
+  const d = node.k === "div" ? natural(node.b) : undefined;
+  if (node.k === "div" && (node.a.k !== "num" || (quotients && d === undefined))) {
     const top = monomialOf(node.a, radicals);
     if (!top?.coefficient.isInteger() || top.coefficient.isZero()) return undefined;
     if (d !== undefined) {
@@ -104,6 +114,7 @@ function monomialOf(node: Node, radicals = false, quotients = radicals): Monomia
     if (names(top.key).some((v) => /^(?:[a-zA-Z]|\\pi)$/.test(v) && names(bottom.key).includes(v))) return undefined;
     return { key: `${top.key}/${bottom.key}`, coefficient: top.coefficient.div(bottom.coefficient) };
   }
+  if (numberJoinedImplicitly(node)) return undefined;
   const fs = factors(node, []);
   let coefficient = Q.one;
   let explicitCoefficient = false;
@@ -111,7 +122,8 @@ function monomialOf(node: Node, radicals = false, quotients = radicals): Monomia
   for (const [i, f] of fs.entries()) {
     const lit = f.k === "num" || f.k === "div" || f.k === "neg" ? numberLiteral(f) : undefined;
     if (lit) {
-      if (i !== 0 || !lit.reduced || lit.kind === "mixed") return undefined;
+      // The number may stand anywhere among the factors, as in n \cdot 12, but only once.
+      if ((i !== 0 && f.k === "neg") || explicitCoefficient || !lit.reduced || lit.kind === "mixed") return undefined;
       coefficient = lit.value;
       explicitCoefficient = true;
       continue;
