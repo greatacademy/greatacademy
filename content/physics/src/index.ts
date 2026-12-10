@@ -211,6 +211,14 @@ import {
   gaokaoRheostatAndGreatestPower,
 } from "./topics/gaokao-em-3.ts";
 import {
+  gaokaoChargeThroughACoil,
+  gaokaoEffectiveValueOfACurrent,
+  gaokaoFieldOfTwoPointCharges,
+  gaokaoParticleCrossingAFieldStrip,
+  gaokaoRodOnAnIncline,
+  gaokaoThreeChargesInBalance,
+} from "./topics/gaokao-em-4.ts";
+import {
   gaokaoLabDoubleSlit,
   gaokaoLabEmfAndInternalResistance,
   gaokaoLabMechanicalEnergy,
@@ -973,6 +981,12 @@ export const physics: SubjectDef = {
     gaokaoLabTransformer,
     gaokaoLabCapacitorDischarge,
     gaokaoLabAmmeterInsideOrOutside,
+    gaokaoChargeThroughACoil,
+    gaokaoThreeChargesInBalance,
+    gaokaoRodOnAnIncline,
+    gaokaoParticleCrossingAFieldStrip,
+    gaokaoEffectiveValueOfACurrent,
+    gaokaoFieldOfTwoPointCharges,
     linearAndQuadraticDrag,
     rocketsAndVariableMass,
     regimesOfDamping,
