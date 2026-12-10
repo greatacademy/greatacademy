@@ -91,6 +91,8 @@ Work, kinetic and potential energy, conservation of mechanical energy, power, ef
 
 The fluids of AP Physics 1 are done as well: density, pressure, pressure in a liquid, hydraulic systems, buoyancy, floating and sinking, the continuity equation and Bernoulli's equation (`fluids.ts`), with hydraulic presses, bodies weighed in a liquid, pipes and floating bodies drawn by `libs/subject-physics/src/fluid-figures.ts`.
 
+So are rotation and oscillations: torque, rotational equilibrium, centre of mass, moment of inertia, rotational kinematics, Newton's second law for rotation, rotational kinetic energy and angular momentum (`rotation.ts`), with beams and levers drawn by `libs/subject-physics/src/rotation-figures.ts`; simple harmonic motion, a mass on a spring, the simple pendulum, energy in simple harmonic motion, its displacement–time graphs, and damping and resonance (`oscillations.ts`).
+
 ### P1.6 Courses (S)
 
 `physics`, `physics-hs-required` and `ap-physics-1` in `content/physics/src/courses.ts`, each with its units in the order of its standard and its requirements of mathematics ([design §7.2](physics-curriculum.md#72-summary)); the other units of each course are added by later stages.

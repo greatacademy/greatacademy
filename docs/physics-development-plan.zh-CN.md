@@ -91,6 +91,8 @@ P0 核心 ─► PG0 ─► P1 力学 ─► PG1 ─┬─► P2 初中
 
 AP 物理 1 的流体也已完成：密度、压强、液体内部的压强、液压系统、浮力、物体的浮沉、连续性方程和伯努利方程（`fluids.ts`），液压机、在液体中称重的物体、管道和漂浮的物体由 `libs/subject-physics/src/fluid-figures.ts` 绘制。
 
+转动和振动也已完成：力矩、转动平衡、质心、转动惯量、转动的运动学、转动的牛顿第二定律、转动动能和角动量（`rotation.ts`），杠杆和横梁由 `libs/subject-physics/src/rotation-figures.ts` 绘制；简谐运动、弹簧振子、单摆、简谐运动的能量、简谐运动的位移–时间图像、阻尼与共振（`oscillations.ts`）。
+
 ### P1.6 课程（S）
 
 `content/physics/src/courses.ts` 中的 `physics`、`physics-hs-required` 和 `ap-physics-1`，各按其标准的顺序列出单元，并写明对数学的要求（[设计 §7.2](physics-curriculum.zh-CN.md#72-总表)）；各课程的其他单元由后续阶段加入。

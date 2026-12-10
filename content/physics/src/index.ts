@@ -56,6 +56,24 @@ import { conservationOfMomentum, elasticAndInelasticCollisions, explosionsAndRec
 import { acceleration, averageSpeed, averageVelocity, distanceAndDisplacement } from "./topics/motion-1d.ts";
 import { angledLaunch, horizontalLaunch, relativeVelocity } from "./topics/motion-2d.ts";
 import { positionTimeGraphs, velocityTimeGraphs } from "./topics/motion-graphs.ts";
+import {
+  dampingAndResonance,
+  displacementTimeGraphsOfShm,
+  energyInShm,
+  massOnASpring,
+  simpleHarmonicMotion,
+  simplePendulum,
+} from "./topics/oscillations.ts";
+import {
+  angularMomentum,
+  centreOfMass,
+  momentOfInertia,
+  newtonsSecondLawForRotation,
+  rotationalEquilibrium,
+  rotationalKinematics,
+  rotationalKineticEnergy,
+  torque,
+} from "./topics/rotation.ts";
 import { errorsInMeasurement, measurementAndUncertainty } from "./topics/uncertainty.ts";
 import { equationsOfUniformAcceleration, freeFall, stoppingDistance, thrownUpwards } from "./topics/uniform-acceleration.ts";
 import { convertingSpeedUnits, siUnitsAndPrefixes } from "./topics/units.ts";
@@ -127,6 +145,20 @@ export const physics: SubjectDef = {
     conservationOfMomentum,
     elasticAndInelasticCollisions,
     explosionsAndRecoil,
+    torque,
+    rotationalEquilibrium,
+    centreOfMass,
+    momentOfInertia,
+    rotationalKinematics,
+    newtonsSecondLawForRotation,
+    rotationalKineticEnergy,
+    angularMomentum,
+    simpleHarmonicMotion,
+    massOnASpring,
+    simplePendulum,
+    energyInShm,
+    displacementTimeGraphsOfShm,
+    dampingAndResonance,
     density,
     pressure,
     pressureInALiquid,

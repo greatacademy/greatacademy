@@ -87,7 +87,8 @@ export function graph(view: GraphView, marks: readonly GraphMark[]): string {
       numbers += `<text x="${sx(0) - 5}" y="${sy(y) + 3.5}" text-anchor="end">${number(y)}</text>`;
   }
   grid += "</g>";
-  numbers += `<text x="${sx(0) - 5}" y="${sy(y0) + 13}" text-anchor="end">0</text>`;
+  // Below an axis in the middle sit the negative numbers, so there the origin's 0 lines up with them instead.
+  numbers += `<text x="${sx(0) - 5}" y="${sy(y0) + (yMin < 0 ? 3.5 : 13)}" text-anchor="end">0</text>`;
   const [ex, ey] = [sx(xMax) + 14, sy(yMax) - 14];
   numbers += `<text x="${ex + 4}" y="${sy(y0) + 4}" font-size="12" text-anchor="start">${view.xName}</text>`;
   numbers += `<text x="${sx(0) + 8}" y="${ey + 6}" font-size="12" text-anchor="start">${view.yName}</text>`;

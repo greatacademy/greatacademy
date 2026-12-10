@@ -4,3 +4,4 @@ export * from "./graph.ts";
 export * from "./instruments.ts";
 export * from "./kit.ts";
 export * from "./mechanics.ts";
+export * from "./rotation-figures.ts";

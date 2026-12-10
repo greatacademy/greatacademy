@@ -105,6 +105,27 @@ export const physicsCourses: readonly CourseDef[] = [
         ],
       },
       {
+        title: t("Rotation", "转动"),
+        modules: [
+          { title: t("Torque and equilibrium", "力矩与平衡"), topics: ["torque", "rotational-equilibrium", "centre-of-mass"] },
+          {
+            title: t("Rotational dynamics", "转动动力学"),
+            topics: ["moment-of-inertia", "rotational-kinematics", "newtons-second-law-for-rotation"],
+          },
+          { title: t("Energy and angular momentum", "转动动能与角动量"), topics: ["rotational-kinetic-energy", "angular-momentum"] },
+        ],
+      },
+      {
+        title: t("Oscillations", "振动"),
+        modules: [
+          { title: t("Simple harmonic motion", "简谐运动"), topics: ["simple-harmonic-motion", "mass-on-a-spring", "simple-pendulum"] },
+          {
+            title: t("Energy, graphs and resonance", "能量、图像与共振"),
+            topics: ["energy-in-shm", "displacement-time-graphs-of-shm", "damping-and-resonance"],
+          },
+        ],
+      },
+      {
         title: t("Fluids", "流体"),
         modules: [
           { title: t("Density and pressure", "密度与压强"), topics: ["density", "pressure", "pressure-in-a-liquid", "hydraulic-systems"] },

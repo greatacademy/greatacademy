@@ -1,6 +1,7 @@
 course physics
 topic acceleration acceleration-from-velocities final-velocity-from-acceleration speeding-up-or-slowing-down
 topic angled-launch greatest-height-at-an-angle range-on-level-ground time-of-flight-at-an-angle
+topic angular-momentum angular-momentum-of-a-spinning-body conservation-of-angular-momentum discs-that-join-while-turning
 topic angular-velocity angular-velocity-from-period period-and-frequency speed-in-a-circle
 topic apparent-weight acceleration-from-a-scale-reading overweight-and-weightlessness scale-reading-in-a-lift
 topic average-speed average-speed-over-two-legs distance-or-time-from-speed speed-from-distance-and-time
@@ -8,6 +9,7 @@ topic average-velocity average-velocity-with-a-turn speed-and-velocity-of-a-roun
 topic banked-curves angle-of-banking friction-on-a-banked-curve speed-for-a-banked-curve
 topic bernoullis-equation lift-on-a-wing pressure-in-a-narrowing speed-of-efflux
 topic buoyancy density-from-weighing-in-water spring-balance-reading-in-a-liquid upthrust-on-a-submerged-body
+topic centre-of-mass centre-of-mass-of-three-masses centre-of-mass-of-two-masses mass-to-place-the-centre-of-mass
 topic centripetal-acceleration centripetal-acceleration-from-angular-velocity centripetal-acceleration-from-speed direction-of-centripetal-acceleration
 topic centripetal-force centripetal-force-from-speed speed-on-a-flat-bend what-provides-the-centripetal-force
 topic comparing-orbits higher-and-lower-orbits ratio-of-orbital-speeds same-orbit-different-masses
@@ -18,11 +20,14 @@ topic conservation-of-momentum bodies-that-join head-on-collision-of-moving-bodi
 topic continuity-equation speed-in-a-narrower-pipe time-to-fill-a-tank volume-flow-rate
 topic converting-speed-units comparing-speeds-in-different-units kilometres-per-hour-to-metres-per-second metres-per-second-to-kilometres-per-hour
 topic cosmic-velocities cosmic-velocities-and-geostationary-satellites first-cosmic-velocity height-of-a-synchronous-orbit
+topic damping-and-resonance effects-of-damping examples-of-damping-and-resonance resonance
 topic density density-from-mass-and-volume mass-from-density-and-volume volume-from-mass-and-density
+topic displacement-time-graphs-of-shm amplitude-from-a-graph maximum-speed-from-a-graph period-from-a-graph
 topic distance-and-displacement displacement-along-a-line displacement-with-a-turn distance-with-a-turn
 topic efficiency efficiency-from-energies energy-in-from-efficiency useful-energy-from-efficiency
 topic elastic-and-inelastic-collisions elastic-collision-with-a-body-at-rest elastic-or-inelastic kinetic-energy-lost-in-a-collision
 topic elastic-potential-energy compression-from-stored-energy energy-stored-in-a-spring launch-speed-from-a-spring
+topic energy-in-shm maximum-speed-in-shm speed-at-a-displacement total-energy-of-an-oscillator
 topic equations-of-uniform-acceleration displacement-from-acceleration-and-time displacement-from-average-velocity velocity-from-displacement
 topic equilibrium-of-forces balancing-two-perpendicular-forces normal-force-when-pulled-at-an-angle tension-in-two-supporting-strings
 topic errors-in-measurement accuracy-and-precision correcting-a-zero-error systematic-and-random-errors
@@ -40,10 +45,13 @@ topic impulse average-force-from-change-of-momentum impulse-from-a-force-time-gr
 topic keplers-laws keplers-first-and-second-laws period-of-an-elliptical-orbit speeds-at-perihelion-and-aphelion
 topic kinetic-energy kinetic-energy-and-speed kinetic-energy-of-a-moving-body speed-from-kinetic-energy
 topic mass-of-a-planet density-from-a-low-orbit mass-from-an-orbit mass-from-surface-gravity
+topic mass-on-a-spring changing-the-mass-on-a-spring period-of-a-mass-on-a-spring spring-constant-from-the-period
 topic measurement-and-uncertainty mean-of-repeated-readings percentage-uncertainty reading-a-ruler
+topic moment-of-inertia comparing-moments-of-inertia moment-of-inertia-of-point-masses moment-of-inertia-of-standard-shapes
 topic momentum change-of-momentum-on-rebound comparing-momenta momentum-from-mass-and-velocity
 topic newtons-first-law forces-at-constant-velocity inertia resultant-force-and-motion
 topic newtons-second-law acceleration-from-the-resultant-force driving-force-for-an-acceleration force-from-a-change-of-velocity
+topic newtons-second-law-for-rotation angular-acceleration-from-torque rope-pulled-round-a-pulley torque-to-spin-up-a-disc
 topic newtons-third-law accelerations-of-a-pair action-and-reaction-pairs force-of-the-partner
 topic position-time-graphs distance-and-displacement-from-a-position-time-graph reading-a-position-time-graph velocity-from-a-position-time-graph
 topic power power-force-and-speed power-from-work-and-time power-of-lifting
@@ -51,13 +59,19 @@ topic pressure force-from-pressure pressure-from-force-and-area pressure-under-a
 topic pressure-in-a-liquid depth-from-pressure pressure-at-a-depth total-pressure-at-a-depth
 topic relative-velocity crossing-a-river relative-velocity-along-a-line speed-across-a-current
 topic resultant-force force-for-a-given-resultant resultant-along-a-line resultant-of-perpendicular-forces
+topic rotational-equilibrium balancing-a-see-saw force-to-balance-a-lever weight-of-a-uniform-beam
+topic rotational-kinematics angle-turned-while-accelerating angular-acceleration-from-angular-velocities turns-before-stopping
+topic rotational-kinetic-energy kinetic-energy-of-a-rolling-body kinetic-energy-of-a-spinning-body speed-after-rolling-down-a-slope
 topic satellite-orbits keplers-third-law orbital-period orbital-speed
 topic scalars-and-vectors adding-perpendicular-vectors adding-vectors-along-a-line scalar-or-vector
 topic si-units-and-prefixes base-unit-to-prefix prefix-to-base-unit squared-and-cubed-units
 topic significant-figures counting-significant-figures rounding-to-significant-figures significant-figures-in-calculations
+topic simple-harmonic-motion acceleration-in-shm maximum-acceleration-in-shm where-in-the-oscillation
+topic simple-pendulum length-of-a-pendulum-for-a-period measuring-g-with-a-pendulum period-of-a-pendulum
 topic slopes-with-friction acceleration-down-a-rough-slope friction-on-a-body-at-rest-on-a-slope sliding-down-a-slope-at-constant-speed
 topic stopping-distance braking-distance thinking-distance total-stopping-distance
 topic thrown-upwards greatest-height time-to-the-top velocity-of-a-body-thrown-up
+topic torque force-for-a-torque torque-at-an-angle torque-from-force-and-distance
 topic universal-gravitation gravitational-force-between-masses inverse-square-law surface-gravity-from-mass-and-radius
 topic vector-components adding-vectors-by-components components-of-a-vector direction-from-components
 topic velocity-time-graphs acceleration-from-a-velocity-time-graph displacement-from-a-velocity-time-graph reading-a-velocity-time-graph
