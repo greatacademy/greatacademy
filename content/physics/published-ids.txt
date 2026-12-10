@@ -44,12 +44,14 @@ topic coulombs-law changing-the-charges-or-distance distance-for-a-coulomb-force
 topic cyclotron frequency-of-a-cyclotron maximum-energy-from-a-cyclotron turns-in-a-cyclotron
 topic damping-and-resonance effects-of-damping examples-of-damping-and-resonance resonance
 topic density density-from-mass-and-volume mass-from-density-and-volume volume-from-mass-and-density
+topic describing-alternating-current power-with-alternating-current reading-an-ac-graph rms-values
 topic dispersion-and-colour colour-of-an-object-in-coloured-light dispersion-and-primary-colours
 topic displacement-time-graphs-of-shm amplitude-from-a-graph maximum-speed-from-a-graph period-from-a-graph
 topic distance-and-displacement displacement-along-a-line displacement-with-a-turn distance-with-a-turn
 topic doppler-effect doppler-facts frequency-from-a-moving-source frequency-heard-by-a-moving-listener
 topic dynamic-circuit-analysis maximum-output-power meters-when-a-rheostat-changes rules-of-changing-circuits
 topic echoes distance-from-an-echo echo-from-a-moving-car hearing-an-echo-apart
+topic eddy-currents-and-damping eddy-currents electromagnetic-damping electromagnetic-drive
 topic efficiency efficiency-from-energies energy-in-from-efficiency useful-energy-from-efficiency
 topic elastic-and-inelastic-collisions elastic-collision-with-a-body-at-rest elastic-or-inelastic kinetic-energy-lost-in-a-collision
 topic elastic-potential-energy compression-from-stored-energy energy-stored-in-a-spring launch-speed-from-a-spring
@@ -68,6 +70,7 @@ topic equipotential-surfaces equipotential-facts field-from-equipotential-spacin
 topic errors-in-measurement accuracy-and-precision correcting-a-zero-error systematic-and-random-errors
 topic evaporation-and-boiling boiling-and-pressure reading-a-boiling-curve what-speeds-evaporation
 topic explosions-and-recoil a-moving-body-that-splits bodies-pushed-apart recoil-of-a-gun
+topic faradays-law emf-from-a-change-of-flux emf-from-a-changing-field when-a-current-is-induced
 topic floating-and-sinking float-or-sink fraction-submerged load-a-raft-can-carry
 topic floating-and-sinking-middle float-suspend-or-sink floating-body-buoyancy ships-submarines-and-balloons
 topic force-and-its-effects elements-of-a-force forces-are-interactions what-the-force-changes
@@ -78,6 +81,7 @@ topic forces-on-a-slope acceleration-down-a-smooth-slope components-of-weight-on
 topic free-fall distance-fallen-in-a-time speed-after-falling-for-a-time time-to-fall-a-height
 topic friction acceleration-against-friction sliding-friction static-friction
 topic friction-middle friction-from-a-steady-pull increase-or-reduce-friction what-sliding-friction-depends-on
+topic generating-alternating-current instantaneous-emf peak-emf-of-a-rotating-coil the-neutral-plane
 topic graphs-of-uniform-motion distance-from-a-v-t-graph faster-on-an-s-t-graph speed-from-an-s-t-graph
 topic gravitational-potential-energy height-from-potential-energy potential-energy-and-the-path potential-energy-gained-when-lifted
 topic gravity-at-a-height field-strength-at-a-height height-for-a-field-strength weight-at-a-height
@@ -101,6 +105,8 @@ topic keplers-laws keplers-first-and-second-laws period-of-an-elliptical-orbit s
 topic kinetic-and-potential-energy-middle what-kinetic-energy-depends-on what-potential-energy-depends-on which-mechanical-energy
 topic kinetic-energy kinetic-energy-and-speed kinetic-energy-of-a-moving-body speed-from-kinetic-energy
 topic law-of-reflection angle-between-the-rays angle-of-reflection
+topic lc-oscillation-and-electromagnetic-waves lc-oscillation-and-em-waves period-of-an-lc-circuit wavelength-of-electromagnetic-waves
+topic lenzs-law direction-from-lenzs-law induced-currents-oppose-motion loop-beside-a-straight-wire
 topic levers-middle kinds-of-levers lever-balance-condition moment-arm-of-a-force
 topic liquid-pressure-middle connected-vessels features-of-liquid-pressure liquid-pressure-at-a-depth
 topic lorentz-force direction-of-the-lorentz-force size-of-the-lorentz-force the-lorentz-force-does-no-work
@@ -125,6 +131,7 @@ topic moment-of-inertia comparing-moments-of-inertia moment-of-inertia-of-point-
 topic momentum change-of-momentum-on-rebound comparing-momenta momentum-from-mass-and-velocity
 topic motion-and-reference-objects moving-or-at-rest relative-rest which-reference-object
 topic motion-of-charged-particles accelerated-through-a-potential-difference sideways-displacement time-and-acceleration-between-plates
+topic motional-emf current-and-force-on-a-moving-rod emf-of-a-moving-rod right-hand-rule-for-a-moving-rod
 topic newtons-first-law forces-at-constant-velocity inertia resultant-force-and-motion
 topic newtons-first-law-middle explaining-with-inertia if-every-force-vanished the-slope-and-cart-experiment
 topic newtons-second-law acceleration-from-the-resultant-force driving-force-for-an-acceleration force-from-a-change-of-velocity
@@ -139,6 +146,7 @@ topic plane-mirror-images image-distance-in-a-plane-mirror properties-of-a-plane
 topic position-time-graphs distance-and-displacement-from-a-position-time-graph reading-a-position-time-graph velocity-from-a-position-time-graph
 topic power power-force-and-speed power-from-work-and-time power-of-lifting
 topic power-middle power-from-force-and-speed power-from-work-and-time what-power-means
+topic power-transmission power-lost-in-transmission-lines raising-the-transmission-voltage step-up-and-step-down
 topic pressure force-from-pressure pressure-from-force-and-area pressure-under-a-weight
 topic pressure-and-flow-speed flow-speed-and-pressure lift-and-safety where-the-pressure-is-lower
 topic pressure-in-a-liquid depth-from-pressure pressure-at-a-depth total-pressure-at-a-depth
@@ -151,11 +159,14 @@ topic relative-velocity crossing-a-river relative-velocity-along-a-line speed-ac
 topic resistance-and-ohms-law ohms-law reading-characteristic-graphs resistance-from-an-i-u-graph
 topic resistivity resistance-from-resistivity resistivity-from-measurements stretching-a-wire
 topic resultant-force force-for-a-given-resultant resultant-along-a-line resultant-of-perpendicular-forces
+topic rods-on-rails charge-through-a-rod-circuit heat-from-a-moving-rod terminal-speed-of-a-rod
 topic rotational-equilibrium balancing-a-see-saw force-to-balance-a-lever weight-of-a-uniform-beam
 topic rotational-kinematics angle-turned-while-accelerating angular-acceleration-from-angular-velocities turns-before-stopping
 topic rotational-kinetic-energy kinetic-energy-of-a-rolling-body kinetic-energy-of-a-spinning-body speed-after-rolling-down-a-slope
 topic satellite-orbits keplers-third-law orbital-period orbital-speed
 topic scalars-and-vectors adding-perpendicular-vectors adding-vectors-along-a-line scalar-or-vector
+topic self-and-mutual-induction mutual-induction self-induced-emf self-induction-in-circuits
+topic sensors a-sensor-in-a-potential-divider sensing-elements sensors-in-circuits
 topic series-circuits resistors-in-series series-circuit-from-a-reading voltage-divider
 topic si-units-and-prefixes base-unit-to-prefix prefix-to-base-unit squared-and-cubed-units
 topic significant-figures counting-significant-figures rounding-to-significant-figures significant-figures-in-calculations
@@ -180,6 +191,7 @@ topic the-wave-equation speed-from-frequency-and-wavelength wavelength-from-a-co
 topic thrown-upwards greatest-height time-to-the-top velocity-of-a-body-thrown-up
 topic timbre pitch-loudness-or-timbre timbre-from-waveforms
 topic torque force-for-a-torque torque-at-an-angle torque-from-force-and-distance
+topic transformers changing-the-load currents-in-a-transformer voltage-and-turns
 topic uniform-field-and-potential-difference distance-along-the-field field-between-plates potential-difference-in-a-uniform-field
 topic universal-gravitation gravitational-force-between-masses inverse-square-law surface-gravity-from-mass-and-radius
 topic uses-of-density hollow-ball identify-the-substance mass-or-volume-by-density

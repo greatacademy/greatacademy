@@ -395,6 +395,27 @@ export const physicsCourses: readonly CourseDef[] = [
           },
         ],
       },
+      {
+        title: t("Electromagnetic Induction and Alternating Current", "电磁感应与交变电流"),
+        modules: [
+          {
+            title: t("Induction", "电磁感应"),
+            topics: ["faradays-law", "lenzs-law", "motional-emf", "rods-on-rails"],
+          },
+          {
+            title: t("Induction effects", "自感、互感与涡流"),
+            topics: ["self-and-mutual-induction", "eddy-currents-and-damping"],
+          },
+          {
+            title: t("Alternating current", "交变电流"),
+            topics: ["generating-alternating-current", "describing-alternating-current", "transformers", "power-transmission"],
+          },
+          {
+            title: t("Electromagnetic waves and sensors", "电磁波与传感器"),
+            topics: ["lc-oscillation-and-electromagnetic-waves", "sensors"],
+          },
+        ],
+      },
     ],
   },
   {

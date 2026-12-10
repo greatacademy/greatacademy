@@ -3,6 +3,7 @@ export * from "./circuit-figures.ts";
 export * from "./field-figures.ts";
 export * from "./fluid-figures.ts";
 export * from "./graph.ts";
+export * from "./induction-figures.ts";
 export * from "./instruments.ts";
 export * from "./kit.ts";
 export * from "./lab-figures.ts";

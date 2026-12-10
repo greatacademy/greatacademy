@@ -155,14 +155,20 @@ export interface RailsView {
   readonly upperPositive?: boolean;
   /** width labels the distance between the rails, such as "L". */
   readonly width?: string;
+  /** velocity draws the rod's velocity, v, to the left or right. */
+  readonly velocity?: "left" | "right";
 }
 
 /** rails draws two parallel rails joined at the left by a cell or a resistor, a rod ab across them, and the field. */
 export function rails(view: RailsView): string {
   const [top, bottom, left, right, rod] = [50, 150, 50, 320, 210];
-  const parts: string[] = [marks(left + 20, top + 6, right, bottom - 6, view.field === "in", 25, (p) => Math.abs(p[0] - rod) > 12)];
-  parts.push(`<g stroke-width="2.5">${line([left, top], [right, top])}${line([left, bottom], [right, bottom])}</g>`);
   const mid = (top + bottom) / 2;
+  const vx = view.velocity === "left" ? -1 : 1;
+  const clearOfArrow = (p: Point) => !view.velocity || Math.abs(p[1] - mid) > 14 || (p[0] - rod) * vx < 0 || Math.abs(p[0] - rod) > 72;
+  const parts: string[] = [
+    marks(left + 20, top + 6, right, bottom - 6, view.field === "in", 25, (p) => Math.abs(p[0] - rod) > 12 && clearOfArrow(p)),
+  ];
+  parts.push(`<g stroke-width="2.5">${line([left, top], [right, top])}${line([left, bottom], [right, bottom])}</g>`);
   if (view.source === "cell") {
     const plus = view.upperPositive ?? true;
     const [long, short] = plus ? [mid - 5, mid + 5] : [mid + 5, mid - 5];
@@ -174,6 +180,11 @@ export function rails(view: RailsView): string {
   }
   parts.push(`<g class="accent"><rect x="${rod - 4}" y="${top - 10}" width="8" height="${bottom - top + 20}" fill="currentColor"/></g>`);
   parts.push(text([rod + 10, top - 12], "a", "start"), text([rod + 10, bottom + 22], "b", "start"));
+  if (view.velocity)
+    parts.push(
+      `<g class="accent" stroke-width="2">${arrow([rod + vx * 10, mid], [rod + vx * 62, mid], 9)}</g>`,
+      text([rod + vx * 40, mid - 8], "v"),
+    );
   if (view.width) {
     const x = right + 14;
     parts.push(
