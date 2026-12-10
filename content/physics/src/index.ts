@@ -286,6 +286,14 @@ import {
   gaokaoTwoSourceInterference,
 } from "./topics/gaokao-thermal-modern-2.ts";
 import {
+  gaokaoEstimatesOfMolecules,
+  gaokaoGasAtConstantPressureOrVolume,
+  gaokaoHalfLife,
+  gaokaoMatterWaves,
+  gaokaoNuclearEnergy,
+  gaokaoSimplePendulum,
+} from "./topics/gaokao-thermal-modern-3.ts";
+import {
   conservationOfEnergyMiddle,
   engineEfficiencyMiddle,
   heatEnginesMiddle,
@@ -987,6 +995,12 @@ export const physics: SubjectDef = {
     gaokaoParticleCrossingAFieldStrip,
     gaokaoEffectiveValueOfACurrent,
     gaokaoFieldOfTwoPointCharges,
+    gaokaoHalfLife,
+    gaokaoMatterWaves,
+    gaokaoNuclearEnergy,
+    gaokaoGasAtConstantPressureOrVolume,
+    gaokaoEstimatesOfMolecules,
+    gaokaoSimplePendulum,
     linearAndQuadraticDrag,
     rocketsAndVariableMass,
     regimesOfDamping,
