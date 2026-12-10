@@ -4,6 +4,7 @@ course physics-hs-required
 course physics-middle-1
 topic acceleration acceleration-from-velocities final-velocity-from-acceleration speeding-up-or-slowing-down
 topic acceleration-time-graphs change-of-velocity-from-an-acceleration-time-graph motion-from-an-acceleration-time-graph
+topic ammeters-and-voltmeters galvanometer-to-ammeter galvanometer-to-voltmeter how-meters-are-made
 topic angled-launch greatest-height-at-an-angle range-on-level-ground time-of-flight-at-an-angle
 topic angular-momentum angular-momentum-of-a-spinning-body conservation-of-angular-momentum discs-that-join-while-turning
 topic angular-velocity angular-velocity-from-period period-and-frequency speed-in-a-circle
@@ -20,6 +21,7 @@ topic centripetal-acceleration centripetal-acceleration-from-angular-velocity ce
 topic centripetal-force centripetal-force-from-speed speed-on-a-flat-bend what-provides-the-centripetal-force
 topic changes-of-state-in-daily-life absorbs-or-gives-out-heat name-the-change-of-state the-water-cycle
 topic chasing-and-meeting braking-to-avoid-a-collision greatest-separation-before-catching-up time-to-catch-up
+topic combinations-of-resistors current-in-a-combination resistance-of-a-combination voltage-in-a-combination
 topic comparing-orbits higher-and-lower-orbits ratio-of-orbital-speeds same-orbit-different-masses
 topic composition-and-resolution-of-forces range-of-a-resultant resultant-of-two-forces-at-an-angle tension-in-two-ropes-holding-a-load
 topic condensation condensation-in-daily-life which-side-the-mist-forms
@@ -38,14 +40,18 @@ topic dispersion-and-colour colour-of-an-object-in-coloured-light dispersion-and
 topic displacement-time-graphs-of-shm amplitude-from-a-graph maximum-speed-from-a-graph period-from-a-graph
 topic distance-and-displacement displacement-along-a-line displacement-with-a-turn distance-with-a-turn
 topic doppler-effect doppler-facts frequency-from-a-moving-source frequency-heard-by-a-moving-listener
+topic dynamic-circuit-analysis maximum-output-power meters-when-a-rheostat-changes rules-of-changing-circuits
 topic echoes distance-from-an-echo echo-from-a-moving-car hearing-an-echo-apart
 topic efficiency efficiency-from-energies energy-in-from-efficiency useful-energy-from-efficiency
 topic elastic-and-inelastic-collisions elastic-collision-with-a-body-at-rest elastic-or-inelastic kinetic-energy-lost-in-a-collision
 topic elastic-potential-energy compression-from-stored-energy energy-stored-in-a-spring launch-speed-from-a-spring
 topic electric-charge number-of-elementary-charges sharing-charge-on-contact ways-of-charging
+topic electric-current current-from-charge-and-time electrons-through-a-wire the-picture-of-a-current
 topic electric-field-lines field-line-facts force-on-a-charge-in-a-field reading-field-lines
 topic electric-field-strength field-of-a-point-charge field-strength-from-force superposing-fields
 topic electric-potential change-in-potential-energy potential-from-potential-energy work-by-the-field
+topic electrical-power electrical-power-formulas kilowatt-hours rated-and-actual-power
+topic emf-and-internal-resistance current-and-terminal-voltage short-circuit-and-internal-resistance u-i-graph-of-a-source
 topic energy-in-shm maximum-speed-in-shm speed-at-a-displacement total-energy-of-an-oscillator
 topic equations-of-uniform-acceleration displacement-from-acceleration-and-time displacement-from-average-velocity velocity-from-displacement
 topic equilibrium-of-forces balancing-two-perpendicular-forces normal-force-when-pulled-at-an-angle tension-in-two-supporting-strings
@@ -61,6 +67,7 @@ topic friction acceleration-against-friction sliding-friction static-friction
 topic gravitational-potential-energy height-from-potential-energy potential-energy-and-the-path potential-energy-gained-when-lifted
 topic gravity-at-a-height field-strength-at-a-height height-for-a-field-strength weight-at-a-height
 topic hearing-range-ultrasound-and-infrasound audible-ultrasound-or-infrasound hearing-ranges-of-animals
+topic heating-effect-and-motors joule-heating motor-held-still power-of-a-motor
 topic hookes-law length-of-a-loaded-spring spring-constant-from-a-load spring-force-from-extension
 topic horizontal-launch range-of-a-horizontal-launch speed-on-landing time-of-flight-of-a-horizontal-launch
 topic how-sound-is-produced making-small-vibrations-visible the-vibrating-part when-vibration-stops
@@ -79,6 +86,7 @@ topic mass-of-a-planet density-from-a-low-orbit mass-from-an-orbit mass-from-sur
 topic mass-on-a-spring changing-the-mass-on-a-spring period-of-a-mass-on-a-spring spring-constant-from-the-period
 topic measurement-and-uncertainty mean-of-repeated-readings percentage-uncertainty reading-a-ruler
 topic measuring-density density-of-a-liquid density-of-a-solid errors-in-measuring-density
+topic measuring-emf-and-internal-resistance emf-from-a-graph-of-data emf-from-two-readings measuring-emf-method-and-errors
 topic measuring-volume measuring-cylinder-errors reading-a-measuring-cylinder volume-by-displacement
 topic melting-and-solidifying crystal-or-amorphous melting-absorbs-solidifying-releases reading-a-melting-curve
 topic moment-of-inertia comparing-moments-of-inertia moment-of-inertia-of-point-masses moment-of-inertia-of-standard-shapes
@@ -89,6 +97,7 @@ topic newtons-second-law acceleration-from-the-resultant-force driving-force-for
 topic newtons-second-law-for-rotation angular-acceleration-from-torque rope-pulled-round-a-pulley torque-to-spin-up-a-disc
 topic newtons-third-law accelerations-of-a-pair action-and-reaction-pairs force-of-the-partner
 topic noise-and-its-control noise-limits three-ways-to-control-noise
+topic parallel-circuits current-divider parallel-circuit-currents resistors-in-parallel
 topic particles-and-frames-of-reference moments-and-intervals motion-depends-on-the-frame when-a-body-is-a-particle
 topic pitch-and-frequency comparing-pitches frequency-of-a-vibration what-sets-the-pitch
 topic plane-mirror-images image-distance-in-a-plane-mirror properties-of-a-plane-mirror-image walking-towards-a-mirror
@@ -100,12 +109,15 @@ topic ratios-in-uniform-acceleration acceleration-from-successive-intervals dist
 topic reflection-refraction-and-diffraction-of-waves diffraction-through-a-gap wavelength-after-refraction what-changes-at-a-boundary
 topic refraction things-raised-by-refraction which-way-light-bends
 topic relative-velocity crossing-a-river relative-velocity-along-a-line speed-across-a-current
+topic resistance-and-ohms-law ohms-law reading-characteristic-graphs resistance-from-an-i-u-graph
+topic resistivity resistance-from-resistivity resistivity-from-measurements stretching-a-wire
 topic resultant-force force-for-a-given-resultant resultant-along-a-line resultant-of-perpendicular-forces
 topic rotational-equilibrium balancing-a-see-saw force-to-balance-a-lever weight-of-a-uniform-beam
 topic rotational-kinematics angle-turned-while-accelerating angular-acceleration-from-angular-velocities turns-before-stopping
 topic rotational-kinetic-energy kinetic-energy-of-a-rolling-body kinetic-energy-of-a-spinning-body speed-after-rolling-down-a-slope
 topic satellite-orbits keplers-third-law orbital-period orbital-speed
 topic scalars-and-vectors adding-perpendicular-vectors adding-vectors-along-a-line scalar-or-vector
+topic series-circuits resistors-in-series series-circuit-from-a-reading voltage-divider
 topic si-units-and-prefixes base-unit-to-prefix prefix-to-base-unit squared-and-cubed-units
 topic significant-figures counting-significant-figures rounding-to-significant-figures significant-figures-in-calculations
 topic simple-harmonic-motion acceleration-in-shm maximum-acceleration-in-shm where-in-the-oscillation

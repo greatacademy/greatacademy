@@ -262,6 +262,27 @@ export const physicsCourses: readonly CourseDef[] = [
           },
         ],
       },
+      {
+        title: t("Electric Circuits", "电路"),
+        modules: [
+          {
+            title: t("Current and resistance", "电流与电阻"),
+            topics: ["electric-current", "resistance-and-ohms-law", "resistivity"],
+          },
+          {
+            title: t("Series and parallel circuits", "串联和并联电路"),
+            topics: ["series-circuits", "parallel-circuits", "combinations-of-resistors", "ammeters-and-voltmeters"],
+          },
+          {
+            title: t("Electrical energy and power", "电能与电功率"),
+            topics: ["electrical-power", "heating-effect-and-motors"],
+          },
+          {
+            title: t("Closed circuits", "闭合电路"),
+            topics: ["emf-and-internal-resistance", "measuring-emf-and-internal-resistance", "dynamic-circuit-analysis"],
+          },
+        ],
+      },
     ],
   },
   {
@@ -390,6 +411,27 @@ export const physicsCourses: readonly CourseDef[] = [
           {
             title: t("Capacitors and charged particles", "电容器与带电粒子的运动"),
             topics: ["capacitors", "motion-of-charged-particles"],
+          },
+        ],
+      },
+      {
+        title: t("Circuits and Their Applications", "电路及其应用"),
+        modules: [
+          {
+            title: t("Current and resistance", "电流与电阻"),
+            topics: ["electric-current", "resistance-and-ohms-law", "resistivity"],
+          },
+          {
+            title: t("Series and parallel circuits", "串联和并联电路"),
+            topics: ["series-circuits", "parallel-circuits", "combinations-of-resistors", "ammeters-and-voltmeters"],
+          },
+          {
+            title: t("Electrical energy and power", "电能与电功率"),
+            topics: ["electrical-power", "heating-effect-and-motors"],
+          },
+          {
+            title: t("Closed circuits", "闭合电路"),
+            topics: ["emf-and-internal-resistance", "measuring-emf-and-internal-resistance", "dynamic-circuit-analysis"],
           },
         ],
       },

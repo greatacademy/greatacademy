@@ -120,7 +120,7 @@ AP 物理 1 的流体也已完成：密度、压强、液体内部的压强、�
 
 阶段 2 已从八年级课程 `physics-middle-1` 开始：声现象（声音的产生与传播、回声、音调、响度、音色、超声波和次声波、噪声、声的利用；`sound.ts`）和光现象（光的直线传播、光速、光的反射、平面镜成像、光的折射、透镜及其成像、照相机和眼睛、光的色散与颜色、看不见的光；`light.ts`），平面镜、透镜和波形由 `libs/subject-physics/src/optics-figures.ts` 绘制。随后是物态变化（温度计、熔化和沸腾图像、液化、升华；`heat-middle.ts`）和质量与密度（天平、量筒、密度的测量和应用；`mass-and-density.ts`），温度计、天平和量筒由 `libs/subject-physics/src/lab-figures.ts` 绘制。
 
-静电场已为 `physics` 和 `physics-hs-required` 写好：电荷、库仑定律、多个电荷的作用力、电场强度、电场线、电势、匀强电场、等势面、电容器和带电粒子的运动（`electrostatics.ts`），电场线、平行板、带电粒子的偏转和直线上的电荷由 `libs/subject-physics/src/field-figures.ts` 绘制。
+静电场已为 `physics` 和 `physics-hs-required` 写好：电荷、库仑定律、多个电荷的作用力、电场强度、电场线、电势、匀强电场、等势面、电容器和带电粒子的运动（`electrostatics.ts`），电场线、平行板、带电粒子的偏转和直线上的电荷由 `libs/subject-physics/src/field-figures.ts` 绘制。两门课程随后加入直流电路：电流、欧姆定律、电阻率、串联和并联电路及其组合、由电流计改装的电表、电功率和电热、电动机、电动势和内阻及其测量、动态电路（`circuits.ts`），电路图由 `libs/subject-physics/src/circuit-figures.ts` 绘制。
 
 ## 5. 贯穿所有阶段
 
