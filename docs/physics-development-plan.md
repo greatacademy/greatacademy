@@ -63,7 +63,8 @@ The mechanics that Physics, Senior Required Physics and AP Physics 1 share, abou
 | Significant figures (done); measurement and uncertainty | `measurement.ts` |
 | Distance and displacement, average speed, average velocity, acceleration (done) | `motion-1d.ts` |
 | Equations of uniform acceleration, free fall, stopping distance (done) | `uniform-acceleration.ts` |
-| Motion graphs ($x$–$t$, $v$–$t$) with the figure kit of graphs; bodies thrown upwards | `motion-graphs.ts`, `src/figures/` |
+| Position–time and velocity–time graphs with the kit of graphs, `graph` in `libs/subject-physics`, whose two axes have scales of their own (done) | `motion-graphs.ts`, `libs/subject-physics/src/graph.ts` |
+| Bodies thrown upwards (done) | `uniform-acceleration.ts` |
 | Scalars and vectors, vector components (done), the first topics of the unit on vectors and motion in two dimensions | `vectors.ts` |
 
 ### P1.2 Vectors and Motion in Two Dimensions (M)

@@ -26,8 +26,9 @@ export const physicsCourses: readonly CourseDef[] = [
           { title: t("Velocity and acceleration", "速度与加速度"), topics: ["average-velocity", "acceleration"] },
           {
             title: t("Uniform acceleration", "匀变速直线运动"),
-            topics: ["equations-of-uniform-acceleration", "free-fall", "stopping-distance"],
+            topics: ["equations-of-uniform-acceleration", "free-fall", "stopping-distance", "thrown-upwards"],
           },
+          { title: t("Motion graphs", "运动图像"), topics: ["position-time-graphs", "velocity-time-graphs"] },
         ],
       },
       {

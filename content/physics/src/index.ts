@@ -6,7 +6,8 @@ import { physicsCourses } from "./courses.ts";
 import { PRICES } from "./prices.ts";
 import { significantFigures } from "./topics/measurement.ts";
 import { acceleration, averageSpeed, averageVelocity, distanceAndDisplacement } from "./topics/motion-1d.ts";
-import { equationsOfUniformAcceleration, freeFall, stoppingDistance } from "./topics/uniform-acceleration.ts";
+import { positionTimeGraphs, velocityTimeGraphs } from "./topics/motion-graphs.ts";
+import { equationsOfUniformAcceleration, freeFall, stoppingDistance, thrownUpwards } from "./topics/uniform-acceleration.ts";
 import { convertingSpeedUnits, siUnitsAndPrefixes } from "./topics/units.ts";
 import { scalarsAndVectors, vectorComponents } from "./topics/vectors.ts";
 
@@ -30,6 +31,9 @@ export const physics: SubjectDef = {
     equationsOfUniformAcceleration,
     freeFall,
     stoppingDistance,
+    thrownUpwards,
+    positionTimeGraphs,
+    velocityTimeGraphs,
   ],
   courses: physicsCourses,
   checkers: physicsCheckers,

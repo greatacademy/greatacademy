@@ -12,4 +12,7 @@ export const PRICES: Readonly<Record<string, number>> = {
   "equations-of-uniform-acceleration": 11,
   "free-fall": 11,
   "stopping-distance": 12,
+  "thrown-upwards": 12,
+  "position-time-graphs": 11,
+  "velocity-time-graphs": 12,
 };

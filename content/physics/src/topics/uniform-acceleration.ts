@@ -699,3 +699,231 @@ In this lesson we find each part of the stopping distance and add them.`,
   ),
   knowledgePoints: [reactionDistance, brakingDistance, stoppingTotal],
 };
+
+const launches = [
+  { en: "A ball is thrown straight up", zh: "一个球被竖直向上抛出，" },
+  { en: "A stone is thrown vertically upwards", zh: "一块石头被竖直向上抛出，" },
+  { en: "A toy rocket leaves the ground going straight up, its fuel already spent,", zh: "一枚燃料已耗尽的玩具火箭竖直向上离开地面，" },
+] as const;
+
+const upSpeeds = ["4.9", "9.8", "14.7", "19.6", "24.5", "29.4", "10", "12", "15", "20"];
+
+const timeToTop: KnowledgePointDef = {
+  id: "time-to-the-top",
+  title: t("Time to reach the top", "上升到最高点的时间"),
+  explanation: t(
+    `Take upwards as positive. A body thrown up at $v_0$ has the acceleration $-g$, so $v = v_0 - gt$. At the top it stops for an instant, $v = 0$, so
+
+$$t_{\\text{top}} = \\frac{v_0}{g}.$$
+
+A ball thrown up at $19.6\\ \\mathrm{m/s}$ reaches the top after $\\frac{19.6}{9.8} = 2\\ \\mathrm{s}$, and, with no air resistance, lands again after twice that.
+
+> **Watch out.** At the top the velocity is zero but the acceleration is still $g$, downwards: the body does not hover. And $\\frac{2v_0}{g}$ is the time of the whole flight, up and down.`,
+    `取向上为正方向。以 $v_0$ 竖直上抛的物体，加速度为 $-g$，所以 $v = v_0 - gt$。在最高点它的速度瞬间为零，$v = 0$，所以
+
+$$t_{\\text{上}} = \\frac{v_0}{g}.$$
+
+以 $19.6\\ \\mathrm{m/s}$ 竖直上抛的球，经过 $\\frac{19.6}{9.8} = 2\\ \\mathrm{s}$ 到达最高点；不计空气阻力时，再经过同样长的时间落回原处。
+
+> **注意。** 在最高点速度为零，但加速度仍是 $g$，方向向下：物体不会悬停。$\\frac{2v_0}{g}$ 是上升和下落的全部时间。`,
+  ),
+  generate(rng) {
+    const what = rng.pick(launches);
+    const v0 = Q.parse(rng.cycle(upSpeeds));
+    const time = v0.div(g);
+    const flight = rng.cycle([false, true, false]);
+    const answer = flight ? time.mul(Q.of(2)) : time;
+    return quantityProblem({
+      prompt: t(
+        `${what.en} at $${qty(v0, "m/s")}$. Ignoring air resistance and taking $g = ${qty(g, "m/s^2")}$, how long does it take ${flight ? "to come back to where it was thrown from" : "to reach its highest point"}?`,
+        `${what.zh}初速度为 $${qty(v0, "m/s")}$。不计空气阻力，取 $g = ${qty(g, "m/s^2")}$，它${flight ? "经过多长时间落回抛出点" : "经过多长时间到达最高点"}？`,
+      ),
+      answer,
+      unit: "s",
+      mistakes: [
+        flight
+          ? {
+              value: time,
+              why: t("This is the time to the top. Coming down takes as long again.", "这是上升到最高点的时间。下落还要同样长的时间。"),
+            }
+          : {
+              value: time.mul(Q.of(2)),
+              why: t(
+                "This is the time of the whole flight. The top is reached halfway.",
+                "这是上升和下落的全部时间。到达最高点只用了一半。",
+              ),
+            },
+        { value: v0.mul(g), why: t("Divide the speed by $g$: $t = \\frac{v_0}{g}$.", "要用速度除以 $g$：$t = \\frac{v_0}{g}$。") },
+      ],
+      solution: t(
+        `With upwards positive, $v = v_0 - gt$, and at the top $v = 0$:
+
+$$t_{\\text{top}} = \\frac{v_0}{g} = \\frac{${show(v0)}}{${show(g)}} ${approx(time)} ${qty(time, "s")}.$$${flight ? `\n\nThe way down mirrors the way up, so the flight lasts $2 \\times ${show(time)} ${approx(answer)} ${qty(answer, "s")}$.` : ""}
+
+**Check.** Each second the body loses $9.8\\ \\mathrm{m/s}$ of its $${show(v0)}\\ \\mathrm{m/s}$, so it stops after $${show(time)}\\ \\mathrm{s}$. ✓`,
+        `取向上为正方向，$v = v_0 - gt$，在最高点 $v = 0$：
+
+$$t_{\\text{上}} = \\frac{v_0}{g} = \\frac{${show(v0)}}{${show(g)}} ${approx(time)} ${qty(time, "s")}.$$${flight ? `\n\n下落过程与上升过程对称，所以全程用时 $2 \\times ${show(time)} ${approx(answer)} ${qty(answer, "s")}$。` : ""}
+
+**检验。** 物体每秒失去 $9.8\\ \\mathrm{m/s}$ 的速度，$${show(v0)}\\ \\mathrm{m/s}$ 的速度在 $${show(time)}\\ \\mathrm{s}$ 后减为零。✓`,
+      ),
+    });
+  },
+};
+
+const greatestHeight: KnowledgePointDef = {
+  id: "greatest-height",
+  title: t("Greatest height", "上升的最大高度"),
+  explanation: t(
+    `At the top $v = 0$, so $v^{2} = v_0^{2} - 2gh$ gives the greatest height:
+
+$$h_{\\max} = \\frac{v_0^{2}}{2g}.$$
+
+A ball thrown up at $14.7\\ \\mathrm{m/s}$ rises $\\frac{14.7^{2}}{2 \\times 9.8} = 11.025\\ \\mathrm{m}$. Throw it twice as fast and it goes four times as high.
+
+> **Watch out.** Square the speed and divide by $2g$: $\\frac{v_0^{2}}{g}$ is twice the height, and $\\frac{v_0}{g}$ is the time to the top, not a height.`,
+    `在最高点 $v = 0$，由 $v^{2} = v_0^{2} - 2gh$ 得到上升的最大高度：
+
+$$h_{\\max} = \\frac{v_0^{2}}{2g}.$$
+
+以 $14.7\\ \\mathrm{m/s}$ 竖直上抛的球，上升 $\\frac{14.7^{2}}{2 \\times 9.8} = 11.025\\ \\mathrm{m}$。抛出速度加倍，上升高度变为四倍。
+
+> **注意。** 速度要平方，再除以 $2g$：$\\frac{v_0^{2}}{g}$ 是最大高度的两倍，$\\frac{v_0}{g}$ 是上升时间，不是高度。`,
+  ),
+  generate(rng) {
+    const what = rng.pick(launches);
+    const v0 = Q.parse(rng.cycle(upSpeeds));
+    const h = v0.pow(2).div(Q.of(2).mul(g));
+    return quantityProblem({
+      prompt: t(
+        `${what.en} at $${qty(v0, "m/s")}$. Ignoring air resistance and taking $g = ${qty(g, "m/s^2")}$, how high above the point of release does it rise?`,
+        `${what.zh}初速度为 $${qty(v0, "m/s")}$。不计空气阻力，取 $g = ${qty(g, "m/s^2")}$，它能上升到抛出点以上多高？`,
+      ),
+      answer: h,
+      unit: "m",
+      mistakes: [
+        { value: v0.pow(2).div(g), why: t("Divide by $2g$: $h = \\frac{v_0^{2}}{2g}$.", "要除以 $2g$：$h = \\frac{v_0^{2}}{2g}$。") },
+        {
+          value: v0.div(Q.of(2).mul(g)),
+          why: t("Square the speed: $h = \\frac{v_0^{2}}{2g}$.", "速度要平方：$h = \\frac{v_0^{2}}{2g}$。"),
+        },
+        { value: v0.div(g), why: t("This is the time to the top, in seconds, not the height.", "这是上升时间（单位为秒），不是高度。") },
+      ],
+      solution: t(
+        `At the top $v = 0$, so $0 = v_0^{2} - 2gh$:
+
+$$h = \\frac{v_0^{2}}{2g} = \\frac{${show(v0)}^{2}}{2 \\times ${show(g)}} ${approx(v0.pow(2))} \\frac{${show(v0.pow(2))}}{${show(Q.of(2).mul(g))}} ${approx(h)} ${qty(h, "m")}.$$
+
+**Check.** The rise takes $\\frac{v_0}{g} ${approx(v0.div(g))} ${show(v0.div(g))}\\ \\mathrm{s}$ at an average speed of $\\frac{v_0}{2} = ${show(v0.div(Q.of(2)))}\\ \\mathrm{m/s}$, and $${show(v0.div(Q.of(2)))} \\times ${show(v0.div(g))} ${approx(h)} ${show(h)}\\ \\mathrm{m}$. ✓`,
+        `在最高点 $v = 0$，所以 $0 = v_0^{2} - 2gh$：
+
+$$h = \\frac{v_0^{2}}{2g} = \\frac{${show(v0)}^{2}}{2 \\times ${show(g)}} ${approx(v0.pow(2))} \\frac{${show(v0.pow(2))}}{${show(Q.of(2).mul(g))}} ${approx(h)} ${qty(h, "m")}.$$
+
+**检验。** 上升用时 $\\frac{v_0}{g} ${approx(v0.div(g))} ${show(v0.div(g))}\\ \\mathrm{s}$，平均速度为 $\\frac{v_0}{2} = ${show(v0.div(Q.of(2)))}\\ \\mathrm{m/s}$，$${show(v0.div(Q.of(2)))} \\times ${show(v0.div(g))} ${approx(h)} ${show(h)}\\ \\mathrm{m}$。✓`,
+      ),
+    });
+  },
+};
+
+const velocityLater: KnowledgePointDef = {
+  id: "velocity-of-a-body-thrown-up",
+  title: t("Velocity some time after the throw", "抛出一段时间后的速度"),
+  explanation: t(
+    `With upwards positive, $v = v_0 - gt$ holds for the whole flight, up and down. Before the top $v$ is positive: the body is still rising. After the top $v$ is negative: it is falling.
+
+A ball thrown up at $9.8\\ \\mathrm{m/s}$ has, after $3\\ \\mathrm{s}$, $v = 9.8 - 9.8 \\times 3 = -19.6\\ \\mathrm{m/s}$: it is falling at $19.6\\ \\mathrm{m/s}$.
+
+> **Watch out.** Gravity takes speed away on the way up: $v_0 + gt$ is wrong. And keep the sign: $-19.6\\ \\mathrm{m/s}$ and $19.6\\ \\mathrm{m/s}$ are velocities in opposite directions.`,
+    `取向上为正方向，$v = v_0 - gt$ 对上升和下落的全过程都成立。到达最高点之前 $v$ 为正：物体仍在上升；越过最高点后 $v$ 为负：物体在下落。
+
+以 $9.8\\ \\mathrm{m/s}$ 竖直上抛的球，$3\\ \\mathrm{s}$ 后 $v = 9.8 - 9.8 \\times 3 = -19.6\\ \\mathrm{m/s}$：它正以 $19.6\\ \\mathrm{m/s}$ 的速度下落。
+
+> **注意。** 上升时重力使速度减小：$v_0 + gt$ 是错的。还要保留正负号：$-19.6\\ \\mathrm{m/s}$ 和 $19.6\\ \\mathrm{m/s}$ 是方向相反的两个速度。`,
+  ),
+  generate(rng) {
+    const what = rng.pick(launches.slice(0, 2));
+    const v0 = Q.parse(rng.pick(["9.8", "14.7", "19.6", "24.5", "29.4", "20", "15"]));
+    const time = Q.parse(rng.pick(["0.5", "1", "1.5", "2", "2.5", "3", "4"]));
+    const v = v0.sub(g.mul(time));
+    const state = v.sign() > 0 ? t("still rising", "仍在上升") : v.sign() < 0 ? t("falling", "在下落") : t("at the top", "在最高点");
+    return quantityProblem({
+      prompt: t(
+        `${what.en} at $${qty(v0, "m/s")}$. Taking upwards as positive, ignoring air resistance and taking $g = ${qty(g, "m/s^2")}$, what is its velocity $${qty(time, "s")}$ later?`,
+        `${what.zh}初速度为 $${qty(v0, "m/s")}$。取向上为正方向，不计空气阻力，取 $g = ${qty(g, "m/s^2")}$，$${qty(time, "s")}$ 后它的速度是多少？`,
+      ),
+      answer: v,
+      unit: "m/s",
+      mistakes: [
+        {
+          value: v0.add(g.mul(time)),
+          why: t(
+            "Gravity pulls downwards, against the upward velocity: $v = v_0 - gt$.",
+            "重力向下，与向上的速度方向相反：$v = v_0 - gt$。",
+          ),
+        },
+        ...(v.sign() < 0
+          ? [
+              {
+                value: v.neg(),
+                why: t(
+                  "Past the top the body is falling, so with upwards positive its velocity is negative.",
+                  "越过最高点后物体在下落，取向上为正时速度为负。",
+                ),
+              },
+            ]
+          : []),
+        { value: g.mul(time), why: t("Start from the launch velocity: $v = v_0 - gt$.", "要从初速度算起：$v = v_0 - gt$。") },
+      ],
+      solution: t(
+        `With upwards positive the acceleration is $-g$:
+
+$$v = v_0 - gt = ${show(v0)} - ${show(g)} \\times ${show(time)} = ${qty(v, "m/s")}.$$
+
+The body is ${state.en}.
+
+**Check.** It reaches the top after $\\frac{v_0}{g} ${approx(v0.div(g))} ${show(v0.div(g))}\\ \\mathrm{s}$; at $${show(time)}\\ \\mathrm{s}$ it is ${v.sign() > 0 ? "before" : v.sign() < 0 ? "after" : "at"} that moment, as the sign of $v$ says. ✓`,
+        `取向上为正方向，加速度为 $-g$：
+
+$$v = v_0 - gt = ${show(v0)} - ${show(g)} \\times ${show(time)} = ${qty(v, "m/s")}.$$
+
+物体${state["zh-CN"]}。
+
+**检验。** 物体在 $\\frac{v_0}{g} ${approx(v0.div(g))} ${show(v0.div(g))}\\ \\mathrm{s}$ 时到达最高点；$${show(time)}\\ \\mathrm{s}$ ${v.sign() > 0 ? "在这之前" : v.sign() < 0 ? "在这之后" : "正是这一时刻"}，与 $v$ 的正负相符。✓`,
+      ),
+    });
+  },
+};
+
+/** thrownUpwards teaches the motion of a body thrown straight up under gravity alone. */
+export const thrownUpwards: TopicDef = {
+  id: "thrown-upwards",
+  title: t("Bodies Thrown Upwards", "竖直上抛运动"),
+  summary: t(
+    "Find the time to the top, the greatest height and the velocity of a body thrown straight up, ignoring air resistance.",
+    "不计空气阻力，求竖直上抛物体上升到最高点的时间、最大高度和任一时刻的速度。",
+  ),
+  strand: "mechanics",
+  prerequisites: ["free-fall"],
+  encompasses: [{ topic: "free-fall", weight: 0.3 }],
+  intro: t(
+    `Throw a ball straight up and it slows, stops for an instant, and falls back into your hand. All the while, with air resistance ignored, its acceleration is the same: $g = 9.8\\ \\mathrm{m/s^{2}}$, downwards. Going up, that acceleration takes speed away; at the top the velocity is zero; coming down, it adds speed again. The way down mirrors the way up: the fall takes as long as the rise, and the ball comes back at the speed it was thrown.
+
+Take **upwards as positive**. Then $a = -g$ for the whole flight, and the equations of uniform acceleration become
+
+$$v = v_0 - gt, \\qquad x = v_0 t - \\tfrac{1}{2}gt^{2}, \\qquad v^{2} = v_0^{2} - 2gx.$$
+
+A negative $v$ means the body is falling; a negative $x$ means it is below the point of release.
+
+In this lesson we find how long a body takes to reach the top, how high it rises, and its velocity at any moment of its flight.`,
+    `把球竖直向上抛出，它越来越慢，在最高点瞬间停住，然后落回手中。不计空气阻力时，整个过程中它的加速度都相同：$g = 9.8\\ \\mathrm{m/s^{2}}$，方向竖直向下。上升时，这个加速度使速度减小；在最高点速度为零；下落时，速度又逐渐增大。下落过程与上升过程对称：下落用的时间等于上升用的时间，球落回抛出点时的速度大小等于抛出时的速度大小。
+
+取**向上为正方向**。整个过程中 $a = -g$，匀变速直线运动的公式变为
+
+$$v = v_0 - gt, \\qquad x = v_0 t - \\tfrac{1}{2}gt^{2}, \\qquad v^{2} = v_0^{2} - 2gx.$$
+
+$v$ 为负表示物体在下落；$x$ 为负表示物体在抛出点下方。
+
+这节课求物体上升到最高点的时间、上升的最大高度，以及运动中任一时刻的速度。`,
+  ),
+  knowledgePoints: [timeToTop, greatestHeight, velocityLater],
+};
