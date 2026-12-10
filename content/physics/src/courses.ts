@@ -61,11 +61,18 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Temperature, melting and boiling", "温度、熔化与沸腾"),
-            topics: ["temperature-and-thermometers", "melting-and-solidifying", "evaporation-and-boiling"],
+            topics: [
+              "temperature-and-thermometers",
+              "melting-and-solidifying",
+              "evaporation-and-boiling",
+              "inaccurate-thermometers-middle",
+              "melting-experiment-middle",
+              "observing-water-boil-middle",
+            ],
           },
           {
             title: t("Condensation and sublimation", "液化与升华"),
-            topics: ["condensation", "sublimation-and-deposition", "changes-of-state-in-daily-life"],
+            topics: ["condensation", "sublimation-and-deposition", "changes-of-state-in-daily-life", "liquefying-gases-middle"],
           },
         ],
       },
@@ -80,6 +87,9 @@ export const physicsCourses: readonly CourseDef[] = [
               "law-of-reflection",
               "specular-and-diffuse-reflection",
               "plane-mirror-images",
+              "shadows-and-eclipses-middle",
+              "plane-mirror-problems-middle",
+              "steering-light-with-mirrors-middle",
             ],
           },
           {
@@ -93,6 +103,7 @@ export const physicsCourses: readonly CourseDef[] = [
               "images-by-a-convex-lens",
               "cameras-projectors-and-magnifiers",
               "the-eye-and-correcting-sight",
+              "microscopes-and-telescopes-middle",
             ],
           },
         ],
@@ -104,7 +115,18 @@ export const physicsCourses: readonly CourseDef[] = [
             title: t("Mass and volume", "质量与体积"),
             topics: ["mass-and-the-balance", "measuring-volume"],
           },
-          { title: t("Density", "密度"), topics: ["density", "measuring-density", "uses-of-density"] },
+          {
+            title: t("Density", "密度"),
+            topics: [
+              "density",
+              "measuring-density",
+              "uses-of-density",
+              "density-of-mixtures-middle",
+              "density-from-graphs-middle",
+              "density-and-temperature-middle",
+              "density-by-equal-volumes-middle",
+            ],
+          },
         ],
       },
       {
@@ -172,11 +194,24 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Work and mechanical energy", "功和机械能"),
-            topics: ["work-middle", "power-middle", "kinetic-and-potential-energy-middle", "mechanical-energy-middle"],
+            topics: [
+              "work-middle",
+              "power-middle",
+              "kinetic-and-potential-energy-middle",
+              "mechanical-energy-middle",
+              "power-of-people-and-machines-middle",
+            ],
           },
           {
             title: t("Simple machines", "简单机械"),
-            topics: ["levers-middle", "pulleys-middle", "mechanical-efficiency-middle"],
+            topics: [
+              "levers-middle",
+              "pulleys-middle",
+              "mechanical-efficiency-middle",
+              "inclined-planes-middle",
+              "wheel-and-axle-middle",
+              "horizontal-pulley-blocks-middle",
+            ],
           },
         ],
       },
