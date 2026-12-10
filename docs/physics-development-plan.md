@@ -60,7 +60,7 @@ The mechanics that Physics, Senior Required Physics and AP Physics 1 share, abou
 | Work | Files |
 | :--- | :--- |
 | SI units and prefixes, converting speed units (done) | `content/physics/src/topics/units.ts` |
-| Significant figures (done); measurement and uncertainty | `measurement.ts` |
+| Significant figures, measurement and uncertainty, errors in measurement (done), with a ruler drawn by `ruler` in `libs/subject-physics` and percentages read by `quantity` | `measurement.ts`, `uncertainty.ts`, `libs/subject-physics/src/instruments.ts` |
 | Distance and displacement, average speed, average velocity, acceleration (done) | `motion-1d.ts` |
 | Equations of uniform acceleration, free fall, stopping distance (done) | `uniform-acceleration.ts` |
 | Position–time and velocity–time graphs with the kit of graphs, `graph` in `libs/subject-physics`, whose two axes have scales of their own (done) | `motion-graphs.ts`, `libs/subject-physics/src/graph.ts` |

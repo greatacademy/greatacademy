@@ -60,7 +60,7 @@ P0 核心 ─► PG0 ─► P1 力学 ─► PG1 ─┬─► P2 初中
 | 工作 | 文件 |
 | :--- | :--- |
 | 国际单位制单位和词头、速度单位换算（已完成） | `content/physics/src/topics/units.ts` |
-| 有效数字（已完成）；测量与误差 | `measurement.ts` |
+| 有效数字、测量和不确定度、测量误差（已完成），刻度尺由 `libs/subject-physics` 的 `ruler` 绘制，`quantity` 能读百分数 | `measurement.ts`、`uncertainty.ts`、`libs/subject-physics/src/instruments.ts` |
 | 路程和位移、平均速率、平均速度、加速度（已完成） | `motion-1d.ts` |
 | 匀变速直线运动的规律、自由落体、停车距离（已完成） | `uniform-acceleration.ts` |
 | 位置—时间图像和速度—时间图像，以及 `libs/subject-physics` 中的图像绘图工具 `graph`，它的两条坐标轴各有自己的标度（已完成） | `motion-graphs.ts`、`libs/subject-physics/src/graph.ts` |

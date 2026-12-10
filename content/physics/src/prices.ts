@@ -3,6 +3,8 @@ export const PRICES: Readonly<Record<string, number>> = {
   "si-units-and-prefixes": 11,
   "converting-speed-units": 9,
   "significant-figures": 14,
+  "measurement-and-uncertainty": 12,
+  "errors-in-measurement": 10,
   "distance-and-displacement": 14,
   "scalars-and-vectors": 12,
   "vector-components": 12,

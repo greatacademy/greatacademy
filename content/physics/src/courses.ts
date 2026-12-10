@@ -17,7 +17,13 @@ export const physicsCourses: readonly CourseDef[] = [
     units: [
       {
         title: t("Units and Measurement", "单位与测量"),
-        modules: [{ title: t("Units", "单位"), topics: ["si-units-and-prefixes", "converting-speed-units", "significant-figures"] }],
+        modules: [
+          { title: t("Units", "单位"), topics: ["si-units-and-prefixes", "converting-speed-units"] },
+          {
+            title: t("Measurement", "测量"),
+            topics: ["significant-figures", "measurement-and-uncertainty", "errors-in-measurement"],
+          },
+        ],
       },
       {
         title: t("Motion in One Dimension", "直线运动"),

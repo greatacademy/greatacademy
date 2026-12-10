@@ -6,8 +6,10 @@ topic average-velocity average-velocity-with-a-turn speed-and-velocity-of-a-roun
 topic converting-speed-units comparing-speeds-in-different-units kilometres-per-hour-to-metres-per-second metres-per-second-to-kilometres-per-hour
 topic distance-and-displacement displacement-along-a-line displacement-with-a-turn distance-with-a-turn
 topic equations-of-uniform-acceleration displacement-from-acceleration-and-time displacement-from-average-velocity velocity-from-displacement
+topic errors-in-measurement accuracy-and-precision correcting-a-zero-error systematic-and-random-errors
 topic free-fall distance-fallen-in-a-time speed-after-falling-for-a-time time-to-fall-a-height
 topic horizontal-launch range-of-a-horizontal-launch speed-on-landing time-of-flight-of-a-horizontal-launch
+topic measurement-and-uncertainty mean-of-repeated-readings percentage-uncertainty reading-a-ruler
 topic position-time-graphs distance-and-displacement-from-a-position-time-graph reading-a-position-time-graph velocity-from-a-position-time-graph
 topic relative-velocity crossing-a-river relative-velocity-along-a-line speed-across-a-current
 topic scalars-and-vectors adding-perpendicular-vectors adding-vectors-along-a-line scalar-or-vector
