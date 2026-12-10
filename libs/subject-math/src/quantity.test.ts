@@ -96,9 +96,15 @@ describe("quantityChecker", () => {
 describe("formatting", () => {
   it("writes units and quantities as LaTeX the checker reads back", () => {
     expect(unitLatex("m/s^2")).toBe("\\mathrm{m/s^{2}}");
-    for (const u of ["m/s^2", "J/(kg·°C)", "kg/m^3", "Ω", "µF", "°C", "N·m"]) {
+    for (const u of ["m/s^2", "J/(kg·°C)", "kg/m^3", "Ω", "µF", "°C", "N·m", "°"]) {
       expect(check({ value: "4.2", unit: u }, quantityLatex("4.2", u)).correct, u).toBe(true);
     }
+  });
+  it("reads angles in degrees and converts them to radians", () => {
+    expect(check({ value: "37", unit: "°" }, "37^{\\circ}").correct).toBe(true);
+    expect(check({ value: "37", unit: "°" }, "37°").correct).toBe(true);
+    expect(check({ value: "180", unit: "°" }, "3.1416\\ \\mathrm{rad}").correct).toBe(true);
+    expect(check({ value: "37", unit: "°" }, "53^{\\circ}").correct).toBe(false);
   });
   it("rounds to significant figures exactly", () => {
     expect(roundSignificant(Q.parse("9.81"), 2).eq(Q.parse("9.8"))).toBe(true);

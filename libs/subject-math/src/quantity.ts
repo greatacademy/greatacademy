@@ -63,6 +63,7 @@ const symbols: Readonly<Record<string, { readonly factor: Q; readonly dim: Dimen
     bar: u(100_000, D(-1, 1, -2), true),
     cal: u("4.184", J, true),
     rad: u(1, none, false),
+    "°": u("0.017453292519943295", none, false),
     sr: u(1, none, false),
   };
 })();
@@ -287,6 +288,7 @@ const figures = (n: number): Text => t(`Round the answer to ${n} significant fig
 /** unitLatex writes a unit such as "m/s^2" or "J/(kg·°C)" as LaTeX for display. */
 export function unitLatex(unit: string): string {
   if (unit === "°C") return "{}^{\\circ}\\mathrm{C}";
+  if (unit === "°") return "^{\\circ}";
   const body = unit
     .replace(/\^(-?\d+)/g, "^{$1}")
     .replace(/·/g, "\\cdot ")
@@ -309,7 +311,7 @@ export function formatDecimal(v: Q, places: number): string {
 
 /** quantityLatex writes a value and its unit as LaTeX, such as "12.5\ \mathrm{m/s^{2}}", the way a learner may type it. */
 export function quantityLatex(value: string, unit: string): string {
-  return unit === "" ? value : `${value}\\ ${unitLatex(unit)}`;
+  return unit === "" ? value : unit === "°" ? `${value}^{\\circ}` : `${value}\\ ${unitLatex(unit)}`;
 }
 
 function obj(expected: Json): Record<string, Json> {
