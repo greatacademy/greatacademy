@@ -960,6 +960,29 @@ export const physicsCourses: readonly CourseDef[] = [
           },
         ],
       },
+      {
+        title: t("Experiments", "实验"),
+        modules: [
+          {
+            title: t("Experiments of mechanics", "力学实验"),
+            topics: [
+              "gaokao-lab-ticker-tape",
+              "gaokao-lab-newtons-second-law",
+              "gaokao-lab-spring-constant",
+              "gaokao-lab-mechanical-energy",
+              "gaokao-lab-pendulum",
+            ],
+          },
+          {
+            title: t("Experiments of electricity", "电学实验"),
+            topics: ["gaokao-lab-resistivity", "gaokao-lab-emf-and-internal-resistance"],
+          },
+          {
+            title: t("Experiments of optics", "光学实验"),
+            topics: ["gaokao-lab-double-slit"],
+          },
+        ],
+      },
     ],
   },
   {

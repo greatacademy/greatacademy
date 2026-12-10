@@ -144,6 +144,16 @@ import {
   gaokaoSelectorAndSpectrometer,
 } from "./topics/gaokao-em.ts";
 import {
+  gaokaoLabDoubleSlit,
+  gaokaoLabEmfAndInternalResistance,
+  gaokaoLabMechanicalEnergy,
+  gaokaoLabNewtonsSecondLaw,
+  gaokaoLabPendulum,
+  gaokaoLabResistivity,
+  gaokaoLabSpringConstant,
+  gaokaoLabTickerTape,
+} from "./topics/gaokao-experiments.ts";
+import {
   gaokaoBlockOnABoard,
   gaokaoCollisionsWithASpring,
   gaokaoConveyorBelts,
@@ -737,6 +747,14 @@ export const physics: SubjectDef = {
     gaokaoRefractionAndTotalReflection,
     gaokaoPhotoelectricEffect,
     gaokaoEnergyLevelsAndNuclei,
+    gaokaoLabTickerTape,
+    gaokaoLabNewtonsSecondLaw,
+    gaokaoLabSpringConstant,
+    gaokaoLabMechanicalEnergy,
+    gaokaoLabResistivity,
+    gaokaoLabEmfAndInternalResistance,
+    gaokaoLabPendulum,
+    gaokaoLabDoubleSlit,
     linearAndQuadraticDrag,
     rocketsAndVariableMass,
     regimesOfDamping,

@@ -142,6 +142,14 @@ topic gaokao-first-law-with-a-gas exam-question harder-exam-question
 topic gaokao-force-then-removed exam-question harder-exam-question
 topic gaokao-gas-in-a-cylinder exam-question harder-exam-question
 topic gaokao-gravitation-and-orbits exam-question harder-exam-question
+topic gaokao-lab-double-slit exam-question harder-exam-question
+topic gaokao-lab-emf-and-internal-resistance exam-question harder-exam-question
+topic gaokao-lab-mechanical-energy exam-question harder-exam-question
+topic gaokao-lab-newtons-second-law exam-question harder-exam-question
+topic gaokao-lab-pendulum exam-question harder-exam-question
+topic gaokao-lab-resistivity exam-question harder-exam-question
+topic gaokao-lab-spring-constant exam-question harder-exam-question
+topic gaokao-lab-ticker-tape exam-question harder-exam-question
 topic gaokao-mercury-in-a-tube exam-question harder-exam-question
 topic gaokao-particles-in-magnetic-fields exam-question harder-exam-question
 topic gaokao-photoelectric-effect exam-question harder-exam-question
