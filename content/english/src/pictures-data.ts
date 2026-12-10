@@ -4254,6 +4254,23 @@ export const notDrawn: readonly string[] = [
   "gusto",
   "verve",
   "vigor",
+  "eagerness",
+  "anguish",
+  "agony",
+  "torment",
+  "distress",
+  "woe",
+  "heartache",
+  "moan",
+  "groan",
+  "whine",
+  "holler",
+  "grunt",
+  "mutter",
+  "mumble",
+  "stammer",
+  "chatter",
+  "prattle",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
