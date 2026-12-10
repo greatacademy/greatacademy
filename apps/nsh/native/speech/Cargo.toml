@@ -11,7 +11,7 @@ path = "src/lib.rs"
 
 # The commit of Native Shell the app builds with, as native/store's.
 [dependencies]
-nsh-core = { git = "https://github.com/greatacademy/nsh", rev = "47be213dfb046cebbd5ff34b80371cabc0cfd77a" }
+nsh-core = { git = "https://github.com/greatacademy/nsh", rev = "e22113175de3e7bda752f89f15c590b33a3a1a3b" }
 
 [target.'cfg(any(target_os = "ios", target_os = "macos"))'.dependencies]
 libc = "0.2"
@@ -21,7 +21,7 @@ objc2-foundation = { version = "0.3.2", default-features = false, features = ["s
 [target.'cfg(target_os = "android")'.dependencies]
 log = "0.4"
 # Its library is `nsh`; the app's Android host chooses its features.
-nsh = { package = "nsh-platform-android", git = "https://github.com/greatacademy/nsh", rev = "47be213dfb046cebbd5ff34b80371cabc0cfd77a", default-features = false }
+nsh = { package = "nsh-platform-android", git = "https://github.com/greatacademy/nsh", rev = "e22113175de3e7bda752f89f15c590b33a3a1a3b", default-features = false }
 
 # Android 11 and later hide the text-to-speech engines from an app that does
 # not ask for them.

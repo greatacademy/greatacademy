@@ -12,10 +12,10 @@ path = "src/lib.rs"
 # The commit of Native Shell the app builds with: the greatacademy branch of
 # its fork, which is upstream's main and the app's own fixes.
 [dependencies]
-nsh-core = { git = "https://github.com/greatacademy/nsh", rev = "47be213dfb046cebbd5ff34b80371cabc0cfd77a" }
+nsh-core = { git = "https://github.com/greatacademy/nsh", rev = "e22113175de3e7bda752f89f15c590b33a3a1a3b" }
 # The system's share sheet, for a learner's copy of their data, imported in
 # the app as `nsh-extra`.
-nsh-extra = { git = "https://github.com/greatacademy/nsh", rev = "47be213dfb046cebbd5ff34b80371cabc0cfd77a", features = ["share"] }
+nsh-extra = { git = "https://github.com/greatacademy/nsh", rev = "e22113175de3e7bda752f89f15c590b33a3a1a3b", features = ["share"] }
 
 [target.'cfg(target_os = "ios")'.dependencies]
 dispatch2 = "0.3.1"
