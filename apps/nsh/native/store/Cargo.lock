@@ -984,7 +984,7 @@ dependencies = [
 [[package]]
 name = "nsh-base"
 version = "0.9.0"
-source = "git+https://github.com/greatacademy/nsh?rev=e22113175de3e7bda752f89f15c590b33a3a1a3b#e22113175de3e7bda752f89f15c590b33a3a1a3b"
+source = "git+https://github.com/greatacademy/nsh?rev=8bbb41384d78763c00d23d7115ba745816016ae7#8bbb41384d78763c00d23d7115ba745816016ae7"
 dependencies = [
  "chrono",
  "html5ever",
@@ -1003,7 +1003,7 @@ dependencies = [
 [[package]]
 name = "nsh-core"
 version = "0.9.0"
-source = "git+https://github.com/greatacademy/nsh?rev=e22113175de3e7bda752f89f15c590b33a3a1a3b#e22113175de3e7bda752f89f15c590b33a3a1a3b"
+source = "git+https://github.com/greatacademy/nsh?rev=8bbb41384d78763c00d23d7115ba745816016ae7#8bbb41384d78763c00d23d7115ba745816016ae7"
 dependencies = [
  "cap-std",
  "crc32fast",
@@ -1032,7 +1032,7 @@ dependencies = [
 [[package]]
 name = "nsh-engine"
 version = "0.9.0"
-source = "git+https://github.com/greatacademy/nsh?rev=e22113175de3e7bda752f89f15c590b33a3a1a3b#e22113175de3e7bda752f89f15c590b33a3a1a3b"
+source = "git+https://github.com/greatacademy/nsh?rev=8bbb41384d78763c00d23d7115ba745816016ae7#8bbb41384d78763c00d23d7115ba745816016ae7"
 dependencies = [
  "crossbeam-channel",
  "env_filter",
@@ -1050,7 +1050,7 @@ dependencies = [
 [[package]]
 name = "nsh-extra"
 version = "0.9.0"
-source = "git+https://github.com/greatacademy/nsh?rev=e22113175de3e7bda752f89f15c590b33a3a1a3b#e22113175de3e7bda752f89f15c590b33a3a1a3b"
+source = "git+https://github.com/greatacademy/nsh?rev=8bbb41384d78763c00d23d7115ba745816016ae7#8bbb41384d78763c00d23d7115ba745816016ae7"
 dependencies = [
  "block2",
  "dispatch2",
@@ -1075,7 +1075,7 @@ dependencies = [
 [[package]]
 name = "nsh-macros"
 version = "0.9.0"
-source = "git+https://github.com/greatacademy/nsh?rev=e22113175de3e7bda752f89f15c590b33a3a1a3b#e22113175de3e7bda752f89f15c590b33a3a1a3b"
+source = "git+https://github.com/greatacademy/nsh?rev=8bbb41384d78763c00d23d7115ba745816016ae7#8bbb41384d78763c00d23d7115ba745816016ae7"
 dependencies = [
  "imagesize",
  "proc-macro2",
@@ -1088,7 +1088,7 @@ dependencies = [
 [[package]]
 name = "nsh-platform-android"
 version = "0.9.0"
-source = "git+https://github.com/greatacademy/nsh?rev=e22113175de3e7bda752f89f15c590b33a3a1a3b#e22113175de3e7bda752f89f15c590b33a3a1a3b"
+source = "git+https://github.com/greatacademy/nsh?rev=8bbb41384d78763c00d23d7115ba745816016ae7#8bbb41384d78763c00d23d7115ba745816016ae7"
 dependencies = [
  "jni",
  "libc",
@@ -1106,7 +1106,7 @@ dependencies = [
 [[package]]
 name = "nsh-platform-apple"
 version = "0.9.0"
-source = "git+https://github.com/greatacademy/nsh?rev=e22113175de3e7bda752f89f15c590b33a3a1a3b#e22113175de3e7bda752f89f15c590b33a3a1a3b"
+source = "git+https://github.com/greatacademy/nsh?rev=8bbb41384d78763c00d23d7115ba745816016ae7#8bbb41384d78763c00d23d7115ba745816016ae7"
 dependencies = [
  "block2",
  "cc",
@@ -1131,7 +1131,7 @@ dependencies = [
 [[package]]
 name = "nsh-platform-ios"
 version = "0.9.0"
-source = "git+https://github.com/greatacademy/nsh?rev=e22113175de3e7bda752f89f15c590b33a3a1a3b#e22113175de3e7bda752f89f15c590b33a3a1a3b"
+source = "git+https://github.com/greatacademy/nsh?rev=8bbb41384d78763c00d23d7115ba745816016ae7#8bbb41384d78763c00d23d7115ba745816016ae7"
 dependencies = [
  "block2",
  "dispatch2",
@@ -1159,7 +1159,7 @@ dependencies = [
 [[package]]
 name = "nsh-platform-macos"
 version = "0.9.0"
-source = "git+https://github.com/greatacademy/nsh?rev=e22113175de3e7bda752f89f15c590b33a3a1a3b#e22113175de3e7bda752f89f15c590b33a3a1a3b"
+source = "git+https://github.com/greatacademy/nsh?rev=8bbb41384d78763c00d23d7115ba745816016ae7#8bbb41384d78763c00d23d7115ba745816016ae7"
 dependencies = [
  "block2",
  "crossbeam-channel",

@@ -17,7 +17,6 @@ import {
   reduceMotion,
   Scroll,
   type ScrollEvent,
-  Sound,
   safeAreaInsets,
   setTheme,
   signal,
@@ -33,7 +32,6 @@ import check from "../assets/check.svg";
 import eye from "../assets/eye.svg";
 import eyeSlash from "../assets/eye-slash.svg";
 import logo from "../assets/logo.svg";
-import tabWav from "../assets/tab.wav";
 import { b } from "./billing-text.ts";
 import { bareHome } from "./chrome.ts";
 import { monthOfYear, monthName as nameMonth } from "./dates.ts";
@@ -245,13 +243,12 @@ export const feel = {
   warn: () => haptic(() => Haptics.notification("warning")),
 };
 
-let tabClick: Promise<Sound | undefined> | undefined;
-
-/** tabSound plays a soft click as a phone switches tabs, following the settings' switch and the device's silent mode. */
+/**
+ * tabSound plays the system's click as a phone switches tabs: Android's touch sound where the device has it on, iOS's
+ * keyboard click unless the silent switch is on; and nothing where the settings' switch is off.
+ */
 export function tabSound(): void {
-  if (!phone || !haptics()) return;
-  tabClick ??= Sound.load(tabWav).catch(() => undefined);
-  void tabClick.then((sound) => sound?.play({ volume: 0.6 }));
+  haptic(() => Haptics.click());
 }
 
 function haptic(play: () => void): void {
