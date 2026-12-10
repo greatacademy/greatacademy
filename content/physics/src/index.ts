@@ -5,6 +5,16 @@ import { physicsCheckers } from "@ga/subject-physics";
 import { physicsCourses } from "./courses.ts";
 import { PRICES } from "./prices.ts";
 import {
+  calculusKinematics,
+  centreOfMassByIntegration,
+  impulseByIntegration,
+  momentOfInertiaByIntegration,
+  motionWithDrag,
+  potentialEnergyAndForce,
+  stressStrainAndYoungsModulus,
+  workByAVariableForce,
+} from "./topics/calculus-mechanics.ts";
+import {
   ammetersAndVoltmeters,
   combinationsOfResistors,
   dynamicCircuits,
@@ -231,6 +241,15 @@ import {
   simpleHarmonicMotion,
   simplePendulum,
 } from "./topics/oscillations.ts";
+import {
+  energyConversionEfficiency,
+  energyDissipationAndDirection,
+  energySourcesAndSustainability,
+  lengthContraction,
+  limitsOfNewtonianMechanics,
+  postulatesOfSpecialRelativity,
+  timeDilation,
+} from "./topics/relativity-and-energy.ts";
 import {
   angularMomentum,
   centreOfMass,
@@ -549,6 +568,21 @@ export const physics: SubjectDef = {
     halfLife,
     nuclearBindingEnergy,
     fissionAndFusion,
+    postulatesOfSpecialRelativity,
+    timeDilation,
+    lengthContraction,
+    limitsOfNewtonianMechanics,
+    energyConversionEfficiency,
+    energyDissipationAndDirection,
+    energySourcesAndSustainability,
+    calculusKinematics,
+    motionWithDrag,
+    workByAVariableForce,
+    potentialEnergyAndForce,
+    centreOfMassByIntegration,
+    momentOfInertiaByIntegration,
+    stressStrainAndYoungsModulus,
+    impulseByIntegration,
   ],
   courses: physicsCourses,
   checkers: physicsCheckers,

@@ -547,8 +547,8 @@ export const physicsCourses: readonly CourseDef[] = [
     id: "physics-hs-required",
     title: t("Senior Required Physics", "高中物理必修"),
     description: t(
-      "The required modules of Chinese senior high school physics: describing motion, the laws of motion, curvilinear motion and gravitation, and mechanical energy, with electricity to follow.",
-      "中国普通高中物理的必修模块：运动的描述、牛顿运动定律、曲线运动与万有引力、机械能，电学部分随后加入。",
+      "The required modules of Chinese senior high school physics: describing motion, the laws of motion, curvilinear motion and gravitation, mechanical energy, relativity, the electrostatic field, circuits, an introduction to magnetic fields, and energy and sustainable development.",
+      "中国普通高中物理的必修模块：运动的描述、牛顿运动定律、曲线运动与万有引力、机械能、相对论时空观、静电场、电路及其应用、磁场初步、能源与可持续发展。",
     ),
     group: highSchool,
     requires: [
@@ -652,6 +652,15 @@ export const physicsCourses: readonly CourseDef[] = [
         ],
       },
       {
+        title: t("Relativity and the Limits of Newtonian Mechanics", "相对论时空观与牛顿力学的局限性"),
+        modules: [
+          {
+            title: t("Special relativity", "狭义相对论初步"),
+            topics: ["postulates-of-special-relativity", "time-dilation", "length-contraction", "limits-of-newtonian-mechanics"],
+          },
+        ],
+      },
+      {
         title: t("Electrostatic Field", "静电场"),
         modules: [
           {
@@ -699,6 +708,192 @@ export const physicsCourses: readonly CourseDef[] = [
           {
             title: t("Magnetic fields and flux", "磁场与磁通量"),
             topics: ["magnetic-fields-and-field-lines", "magnetic-flux-density-and-flux"],
+          },
+        ],
+      },
+      {
+        title: t("Energy and Sustainable Development", "能源与可持续发展"),
+        modules: [
+          {
+            title: t("Energy, its quality and its sources", "能量的转化、耗散与能源"),
+            topics: ["energy-conversion-efficiency", "energy-dissipation-and-direction", "energy-sources-and-sustainability"],
+          },
+        ],
+      },
+    ],
+  },
+  {
+    id: "physics-hs-selective",
+    title: t("Senior Selective Physics", "高中物理选择性必修"),
+    description: t(
+      "The selective required modules of Chinese senior high school physics: momentum, oscillations and waves, light, magnetic fields and induction, alternating current and electromagnetic waves, thermal physics, and atoms and nuclei.",
+      "中国普通高中物理的选择性必修模块：动量、机械振动与机械波、光、磁场与电磁感应、交变电流与电磁波、热学、原子与原子核。",
+    ),
+    group: highSchool,
+    requires: [{ subject: "math", course: "precalculus" }],
+    units: [
+      {
+        title: t("Momentum and Its Conservation", "动量守恒定律"),
+        modules: [
+          {
+            title: t("Momentum and impulse", "动量与动量定理"),
+            topics: ["momentum", "impulse"],
+          },
+          {
+            title: t("Conservation of momentum", "动量守恒定律及其应用"),
+            topics: ["conservation-of-momentum", "elastic-and-inelastic-collisions", "explosions-and-recoil"],
+          },
+        ],
+      },
+      {
+        title: t("Mechanical Oscillations", "机械振动"),
+        modules: [
+          {
+            title: t("Simple harmonic motion", "简谐运动"),
+            topics: ["simple-harmonic-motion", "mass-on-a-spring", "simple-pendulum"],
+          },
+          {
+            title: t("Energy, graphs and resonance", "能量、图像与共振"),
+            topics: ["energy-in-shm", "displacement-time-graphs-of-shm", "damping-and-resonance"],
+          },
+        ],
+      },
+      {
+        title: t("Mechanical Waves", "机械波"),
+        modules: [
+          {
+            title: t("Describing waves", "波的描述"),
+            topics: ["wave-properties", "the-wave-equation", "wave-graphs", "wave-speed-on-a-string"],
+          },
+          {
+            title: t("Superposition and wave behaviour", "波的叠加与波的现象"),
+            topics: [
+              "superposition-and-interference",
+              "standing-waves",
+              "reflection-refraction-and-diffraction-of-waves",
+              "doppler-effect",
+            ],
+          },
+        ],
+      },
+      {
+        title: t("Light", "光"),
+        modules: [
+          {
+            title: t("Refraction and total internal reflection", "光的折射与全反射"),
+            topics: ["snells-law", "refractive-index-and-speed", "total-internal-reflection", "rays-in-blocks-and-prisms"],
+          },
+          {
+            title: t("Interference, diffraction and polarization", "光的干涉、衍射和偏振"),
+            topics: [
+              "double-slit-interference",
+              "measuring-the-wavelength-of-light",
+              "thin-film-interference",
+              "diffraction-of-light",
+              "polarization-and-lasers",
+            ],
+          },
+        ],
+      },
+      {
+        title: t("Magnetic Fields and Their Forces", "安培力与洛伦兹力"),
+        modules: [
+          {
+            title: t("Forces on currents", "安培力"),
+            topics: ["force-on-a-current-carrying-wire", "forces-between-parallel-currents", "the-motor-effect"],
+          },
+          {
+            title: t("Forces on moving charges", "洛伦兹力"),
+            topics: ["lorentz-force", "circular-motion-in-a-magnetic-field", "particles-in-a-bounded-field"],
+          },
+          {
+            title: t("Applications", "洛伦兹力的应用"),
+            topics: ["velocity-selector", "mass-spectrometer", "cyclotron", "hall-effect"],
+          },
+        ],
+      },
+      {
+        title: t("Electromagnetic Induction and Its Applications", "电磁感应及其应用"),
+        modules: [
+          {
+            title: t("Induction", "电磁感应"),
+            topics: ["faradays-law", "lenzs-law", "motional-emf", "rods-on-rails"],
+          },
+          {
+            title: t("Induction effects", "自感、互感与涡流"),
+            topics: ["self-and-mutual-induction", "eddy-currents-and-damping"],
+          },
+        ],
+      },
+      {
+        title: t("Alternating Current, Electromagnetic Waves and Sensors", "交变电流、电磁波与传感器"),
+        modules: [
+          {
+            title: t("Alternating current", "交变电流"),
+            topics: ["generating-alternating-current", "describing-alternating-current", "transformers", "power-transmission"],
+          },
+          {
+            title: t("Electromagnetic waves and sensors", "电磁振荡、电磁波与传感器"),
+            topics: ["lc-oscillation-and-electromagnetic-waves", "sensors"],
+          },
+        ],
+      },
+      {
+        title: t("Solids, Liquids and Gases", "固体、液体和气体"),
+        modules: [
+          {
+            title: t("Molecular kinetic theory", "分子动理论"),
+            topics: [
+              "molecular-kinetic-theory",
+              "brownian-motion-and-molecular-forces",
+              "temperature-and-internal-energy",
+              "gas-pressure-from-molecules",
+            ],
+          },
+          {
+            title: t("Gas laws", "气体实验定律"),
+            topics: ["boyles-law", "charles-and-gay-lussacs-laws", "ideal-gas-law", "gas-columns-and-pistons"],
+          },
+          {
+            title: t("Solids and liquids", "固体和液体"),
+            topics: ["solids-and-liquids"],
+          },
+        ],
+      },
+      {
+        title: t("The Laws of Thermodynamics", "热力学定律"),
+        modules: [
+          {
+            title: t("The first and second laws", "热力学第一定律和第二定律"),
+            topics: ["first-law-of-thermodynamics", "thermodynamic-processes", "second-law-and-heat-engines"],
+          },
+        ],
+      },
+      {
+        title: t("Wave-Particle Duality", "波粒二象性"),
+        modules: [
+          {
+            title: t("Quanta and photons", "能量子与光子"),
+            topics: [
+              "blackbody-radiation-and-energy-quanta",
+              "photoelectric-effect",
+              "stopping-voltage-and-photoelectric-graphs",
+              "photon-momentum",
+              "matter-waves",
+            ],
+          },
+        ],
+      },
+      {
+        title: t("Atoms and Nuclei", "原子与原子核"),
+        modules: [
+          {
+            title: t("Atoms", "原子结构"),
+            topics: ["models-of-the-atom", "bohr-model"],
+          },
+          {
+            title: t("Nuclei", "原子核"),
+            topics: ["radioactivity", "nuclear-decay", "half-life", "nuclear-binding-energy", "fission-and-fusion"],
           },
         ],
       },
@@ -845,6 +1040,151 @@ export const physicsCourses: readonly CourseDef[] = [
           { title: t("Density and pressure", "密度与压强"), topics: ["density", "pressure", "pressure-in-a-liquid", "hydraulic-systems"] },
           { title: t("Buoyancy", "浮力"), topics: ["buoyancy", "floating-and-sinking"] },
           { title: t("Fluids in motion", "流体的运动"), topics: ["continuity-equation", "bernoullis-equation"] },
+        ],
+      },
+    ],
+  },
+  {
+    id: "ap-physics-2",
+    title: t("AP Physics 2", "AP 物理 2"),
+    description: t(
+      "The second algebra-based AP course in the order of its course and exam description: thermodynamics, electric force, field and potential, circuits, magnetism and electromagnetism, geometric optics, waves and physical optics, and modern physics.",
+      "以代数为基础的第二门 AP 课程，按其课程与考试说明的顺序：热力学，电力、电场与电势，电路，磁与电磁学，几何光学，波、声与物理光学，近代物理。",
+    ),
+    group: t("AP", "AP"),
+    requires: [
+      { subject: "math", course: "algebra-ii" },
+      { subject: "math", course: "precalculus", alongside: true },
+    ],
+    units: [
+      {
+        title: t("Thermodynamics", "热力学"),
+        modules: [
+          {
+            title: t("Kinetic theory and gases", "分子动理论与气体"),
+            topics: ["molecular-kinetic-theory", "temperature-and-internal-energy", "gas-pressure-from-molecules", "ideal-gas-law"],
+          },
+          {
+            title: t("Laws of thermodynamics", "热力学定律"),
+            topics: ["first-law-of-thermodynamics", "thermodynamic-processes", "second-law-and-heat-engines"],
+          },
+        ],
+      },
+      {
+        title: t("Electric Force, Field and Potential", "电力、电场与电势"),
+        modules: [
+          {
+            title: t("Charges and forces", "电荷与库仑定律"),
+            topics: ["electric-charge", "coulombs-law", "forces-from-several-charges"],
+          },
+          {
+            title: t("The electric field", "电场"),
+            topics: ["electric-field-strength", "electric-field-lines"],
+          },
+          {
+            title: t("Potential", "电势"),
+            topics: ["electric-potential", "uniform-field-and-potential-difference", "equipotential-surfaces"],
+          },
+          {
+            title: t("Capacitors and charged particles", "电容器与带电粒子的运动"),
+            topics: ["capacitors", "motion-of-charged-particles"],
+          },
+        ],
+      },
+      {
+        title: t("Electric Circuits", "电路"),
+        modules: [
+          {
+            title: t("Current and resistance", "电流与电阻"),
+            topics: ["electric-current", "resistance-and-ohms-law", "resistivity"],
+          },
+          {
+            title: t("Series and parallel circuits", "串联和并联电路"),
+            topics: ["series-circuits", "parallel-circuits", "combinations-of-resistors", "ammeters-and-voltmeters"],
+          },
+          {
+            title: t("Power and real batteries", "电功率与实际电源"),
+            topics: ["electrical-power", "emf-and-internal-resistance", "measuring-emf-and-internal-resistance"],
+          },
+        ],
+      },
+      {
+        title: t("Magnetism and Electromagnetism", "磁与电磁学"),
+        modules: [
+          {
+            title: t("Magnetic fields", "磁场"),
+            topics: ["magnetic-fields-and-field-lines", "magnetic-flux-density-and-flux"],
+          },
+          {
+            title: t("Magnetic forces", "磁场力"),
+            topics: [
+              "force-on-a-current-carrying-wire",
+              "forces-between-parallel-currents",
+              "lorentz-force",
+              "circular-motion-in-a-magnetic-field",
+              "mass-spectrometer",
+            ],
+          },
+          {
+            title: t("Induction", "电磁感应"),
+            topics: ["faradays-law", "lenzs-law", "motional-emf"],
+          },
+        ],
+      },
+      {
+        title: t("Geometric Optics", "几何光学"),
+        modules: [
+          {
+            title: t("Refraction", "折射"),
+            topics: ["snells-law", "total-internal-reflection", "rays-in-blocks-and-prisms"],
+          },
+          {
+            title: t("Lenses and mirrors", "透镜与面镜"),
+            topics: ["thin-lens-equation", "spherical-mirrors"],
+          },
+        ],
+      },
+      {
+        title: t("Waves, Sound and Physical Optics", "波、声与物理光学"),
+        modules: [
+          {
+            title: t("Waves and sound", "波与声"),
+            topics: [
+              "wave-properties",
+              "the-wave-equation",
+              "superposition-and-interference",
+              "standing-waves",
+              "standing-waves-in-pipes",
+              "doppler-effect",
+            ],
+          },
+          {
+            title: t("Physical optics", "物理光学"),
+            topics: ["refractive-index-and-speed", "double-slit-interference", "thin-film-interference", "diffraction-of-light"],
+          },
+        ],
+      },
+      {
+        title: t("Modern Physics", "近代物理"),
+        modules: [
+          {
+            title: t("Quanta and photons", "能量子与光子"),
+            topics: [
+              "blackbody-radiation-and-energy-quanta",
+              "photoelectric-effect",
+              "stopping-voltage-and-photoelectric-graphs",
+              "photon-momentum",
+              "matter-waves",
+            ],
+          },
+          {
+            title: t("Atoms", "原子"),
+            topics: ["models-of-the-atom", "bohr-model"],
+          },
+          {
+            title: t("Nuclei", "原子核"),
+            topics: ["radioactivity", "nuclear-decay", "half-life", "nuclear-binding-energy", "fission-and-fusion"],
+          },
         ],
       },
     ],

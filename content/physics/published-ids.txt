@@ -1,6 +1,8 @@
 course ap-physics-1
+course ap-physics-2
 course physics
 course physics-hs-required
+course physics-hs-selective
 course physics-middle-1
 course physics-middle-2
 topic acceleration acceleration-from-velocities final-velocity-from-acceleration speeding-up-or-slowing-down
@@ -23,9 +25,11 @@ topic boyles-law boyles-law-calculations isotherms-on-a-p-v-graph p-against-1-ov
 topic brownian-motion-and-molecular-forces brownian-motion force-between-molecules potential-energy-between-molecules
 topic buoyancy density-from-weighing-in-water spring-balance-reading-in-a-liquid upthrust-on-a-submerged-body
 topic buoyancy-by-weighing buoyant-force-by-weighing buoyant-force-from-pressures what-buoyancy-depends-on
+topic calculus-kinematics acceleration-as-a-second-derivative displacement-as-an-integral velocity-as-a-derivative
 topic cameras-projectors-and-magnifiers camera-projector-or-magnifier making-the-image-larger-or-smaller
 topic capacitors capacitance-of-parallel-plates charge-on-a-capacitor energy-in-a-capacitor parallel-plate-changes
 topic centre-of-mass centre-of-mass-of-three-masses centre-of-mass-of-two-masses mass-to-place-the-centre-of-mass
+topic centre-of-mass-by-integration centre-of-mass-of-a-rod-by-integration centre-of-mass-of-a-tapered-rod mass-of-a-rod-of-varying-density
 topic centripetal-acceleration centripetal-acceleration-from-angular-velocity centripetal-acceleration-from-speed direction-of-centripetal-acceleration
 topic centripetal-force centripetal-force-from-speed speed-on-a-flat-bend what-provides-the-centripetal-force
 topic changes-of-state-in-daily-life absorbs-or-gives-out-heat name-the-change-of-state the-water-cycle
@@ -78,7 +82,10 @@ topic electrical-power-middle power-from-voltage-and-current rated-and-actual-po
 topic electromagnetic-induction-middle the-generator when-is-a-current-induced which-electromagnetic-principle
 topic electromagnetic-waves-middle electromagnetic-wave-facts sending-information wavelength-and-frequency
 topic emf-and-internal-resistance current-and-terminal-voltage short-circuit-and-internal-resistance u-i-graph-of-a-source
+topic energy-conversion-efficiency efficiency-of-a-motor-lifting-a-load efficiency-of-an-electric-heater efficiency-of-an-electric-motor
+topic energy-dissipation-and-direction efficiency-of-an-energy-chain energy-dissipated-as-heat energy-is-conserved-but-degraded
 topic energy-in-shm maximum-speed-in-shm speed-at-a-displacement total-energy-of-an-oscillator
+topic energy-sources-and-sustainability energy-and-the-environment pumped-storage solar-panel-output wind-turbine-power
 topic energy-sources-middle nuclear-and-solar-energy primary-or-secondary-source renewable-or-not
 topic engine-efficiency-middle efficiency-of-an-engine efficiency-of-heating-water raising-engine-efficiency
 topic equations-of-uniform-acceleration displacement-from-acceleration-and-time displacement-from-average-velocity velocity-from-displacement
@@ -122,6 +129,7 @@ topic hydraulic-systems distance-moved-by-the-pistons effort-to-lift-a-load forc
 topic ideal-gas-law combined-gas-law ideal-gas-equation number-of-molecules-in-a-gas
 topic images-by-a-convex-lens focal-length-from-an-equal-image nature-of-the-image where-the-real-image-forms
 topic impulse average-force-from-change-of-momentum impulse-from-a-force-time-graph impulse-from-force-and-time
+topic impulse-by-integration impulse-from-a-force-time-graph impulse-of-a-varying-force speed-from-a-varying-force
 topic intensity-of-a-wave intensity-and-amplitude intensity-at-another-distance intensity-from-power-and-distance
 topic internal-energy-middle heat-temperature-and-internal-energy what-internal-energy-is work-or-heat-transfer
 topic invisible-light infrared-or-ultraviolet properties-of-invisible-light
@@ -131,8 +139,10 @@ topic kinetic-and-potential-energy-middle what-kinetic-energy-depends-on what-po
 topic kinetic-energy kinetic-energy-and-speed kinetic-energy-of-a-moving-body speed-from-kinetic-energy
 topic law-of-reflection angle-between-the-rays angle-of-reflection
 topic lc-oscillation-and-electromagnetic-waves lc-oscillation-and-em-waves period-of-an-lc-circuit wavelength-of-electromagnetic-waves
+topic length-contraction length-contraction-calculations relativistic-space-and-time which-lengths-contract
 topic lenzs-law direction-from-lenzs-law induced-currents-oppose-motion loop-beside-a-straight-wire
 topic levers-middle kinds-of-levers lever-balance-condition moment-arm-of-a-force
+topic limits-of-newtonian-mechanics range-of-newtonian-mechanics tiny-relativistic-effects which-theory-applies
 topic liquid-pressure-middle connected-vessels features-of-liquid-pressure liquid-pressure-at-a-depth
 topic lorentz-force direction-of-the-lorentz-force size-of-the-lorentz-force the-lorentz-force-does-no-work
 topic loudness-and-amplitude loudness-in-decibels reading-waveforms what-sets-the-loudness
@@ -160,9 +170,11 @@ topic models-of-the-atom alpha-particle-scattering closest-approach-of-an-alpha-
 topic molecular-kinetic-theory avogadro-number-calculations molecule-size-from-molar-volume oil-film-estimation
 topic molecular-motion-middle diffusion forces-between-molecules molecular-or-visible-motion
 topic moment-of-inertia comparing-moments-of-inertia moment-of-inertia-of-point-masses moment-of-inertia-of-standard-shapes
+topic moment-of-inertia-by-integration moment-of-inertia-of-a-rod-of-varying-density moments-of-inertia-by-integration parallel-axis-theorem
 topic momentum change-of-momentum-on-rebound comparing-momenta momentum-from-mass-and-velocity
 topic motion-and-reference-objects moving-or-at-rest relative-rest which-reference-object
 topic motion-of-charged-particles accelerated-through-a-potential-difference sideways-displacement time-and-acceleration-between-plates
+topic motion-with-drag acceleration-with-linear-drag terminal-speed-with-linear-drag the-shape-of-motion-with-drag
 topic motional-emf current-and-force-on-a-moving-rod emf-of-a-moving-rod right-hand-rule-for-a-moving-rod
 topic newtons-first-law forces-at-constant-velocity inertia resultant-force-and-motion
 topic newtons-first-law-middle explaining-with-inertia if-every-force-vanished the-slope-and-cart-experiment
@@ -183,6 +195,8 @@ topic pitch-and-frequency comparing-pitches frequency-of-a-vibration what-sets-t
 topic plane-mirror-images image-distance-in-a-plane-mirror properties-of-a-plane-mirror-image walking-towards-a-mirror
 topic polarization-and-lasers light-through-polarizers polarization-of-light properties-and-uses-of-lasers
 topic position-time-graphs distance-and-displacement-from-a-position-time-graph reading-a-position-time-graph velocity-from-a-position-time-graph
+topic postulates-of-special-relativity relativity-of-simultaneity speed-of-light-in-every-frame two-postulates
+topic potential-energy-and-force finding-equilibrium-positions force-from-potential-energy stability-from-a-potential-energy-graph
 topic power power-force-and-speed power-from-work-and-time power-of-lifting
 topic power-middle power-from-force-and-speed power-from-work-and-time what-power-means
 topic power-transmission power-lost-in-transmission-lines raising-the-transmission-voltage step-up-and-step-down
@@ -230,6 +244,7 @@ topic standing-waves-in-pipes fundamental-of-a-closed-pipe fundamental-of-an-ope
 topic stopping-distance braking-distance thinking-distance total-stopping-distance
 topic stopping-voltage-and-photoelectric-graphs kinetic-energy-frequency-graph reading-photocurrent-curves stopping-voltage
 topic straight-line-propagation light-sources pinhole-image-size straight-reflection-or-refraction
+topic stress-strain-and-youngs-modulus extension-from-youngs-modulus stress-and-strain youngs-modulus-from-a-graph
 topic sublimation-and-deposition sublimation-or-deposition uses-of-sublimation
 topic superposition-and-interference constructive-or-destructive frequency-for-interference overlapping-pulses
 topic temperature-and-internal-energy internal-energy-of-matter kelvin-and-celsius temperature-and-molecular-motion
@@ -242,6 +257,7 @@ topic thin-film-interference air-wedge-fringes antireflection-coating thin-film-
 topic thin-lens-equation images-in-a-diverging-lens magnification-of-a-lens the-thin-lens-equation
 topic thrown-upwards greatest-height time-to-the-top velocity-of-a-body-thrown-up
 topic timbre pitch-loudness-or-timbre timbre-from-waveforms
+topic time-dilation muons-reaching-the-ground time-dilation-calculations whose-clock-runs-slow
 topic torque force-for-a-torque torque-at-an-angle torque-from-force-and-distance
 topic total-internal-reflection conditions-for-total-internal-reflection critical-angle optical-fibres-and-prisms
 topic transformers changing-the-load currents-in-a-transformer voltage-and-turns
@@ -258,6 +274,7 @@ topic wave-graphs direction-of-particle-motion reading-a-wave-graph speed-from-a
 topic wave-properties transverse-or-longitudinal wavelength-from-a-distance what-a-wave-carries
 topic wave-speed-on-a-string speed-from-mass-and-length-of-a-string speed-from-tension-and-linear-density tension-for-a-wave-speed
 topic weight-and-mass mass-and-weight-elsewhere mass-from-weight weight-from-mass
+topic work-by-a-variable-force work-by-a-power-law-force work-from-a-force-graph work-stretching-a-spring
 topic work-done-by-a-force positive-negative-and-zero-work work-along-the-motion work-at-an-angle
 topic work-energy-theorem braking-distance-from-energy speed-after-a-net-force-acts work-done-against-resistance
 topic work-middle does-the-force-do-work work-against-gravity work-from-force-and-distance
