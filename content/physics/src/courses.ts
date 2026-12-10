@@ -2239,7 +2239,17 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Drag and variable mass", "阻力与变质量"),
-            topics: ["motion-with-drag", "linear-and-quadratic-drag", "impulse-by-integration", "rockets-and-variable-mass"],
+            topics: [
+              "calculus-kinematics",
+              "work-by-a-variable-force",
+              "potential-energy-and-force",
+              "moment-of-inertia-by-integration",
+              "angular-momentum-as-a-vector",
+              "motion-with-drag",
+              "linear-and-quadratic-drag",
+              "impulse-by-integration",
+              "rockets-and-variable-mass",
+            ],
           },
         ],
       },
@@ -2248,7 +2258,14 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Damping and resonance", "阻尼与共振"),
-            topics: ["damped-and-driven-oscillations", "regimes-of-damping", "energy-decay-and-the-q-factor", "driven-oscillations"],
+            topics: [
+              "shm-from-the-differential-equation",
+              "physical-and-torsion-pendulums",
+              "damped-and-driven-oscillations",
+              "regimes-of-damping",
+              "energy-decay-and-the-q-factor",
+              "driven-oscillations",
+            ],
           },
         ],
       },
@@ -2284,7 +2301,13 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Orbits", "轨道"),
-            topics: ["effective-potential", "stability-of-circular-orbits", "kepler-orbits", "hohmann-transfers"],
+            topics: [
+              "gravitation-with-calculus",
+              "effective-potential",
+              "stability-of-circular-orbits",
+              "kepler-orbits",
+              "hohmann-transfers",
+            ],
           },
         ],
       },
@@ -2548,7 +2571,13 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("The Schrödinger equation and its statistics", "薛定谔方程及其统计诠释"),
-            topics: ["time-dependent-schrodinger-equation", "normalization-and-expectation-values", "operators-and-commutators"],
+            topics: [
+              "wave-function-and-probability",
+              "particle-in-an-infinite-well",
+              "time-dependent-schrodinger-equation",
+              "normalization-and-expectation-values",
+              "operators-and-commutators",
+            ],
           },
         ],
       },
@@ -2557,11 +2586,11 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Free particles, wells and steps", "自由粒子、势阱与势阶"),
-            topics: ["free-particle-and-wave-packets", "delta-function-well", "scattering-at-a-step"],
+            topics: ["finite-well-and-tunnelling", "free-particle-and-wave-packets", "delta-function-well", "scattering-at-a-step"],
           },
           {
             title: t("The algebraic oscillator", "代数方法解谐振子"),
-            topics: ["ladder-operators"],
+            topics: ["quantum-harmonic-oscillator", "ladder-operators"],
           },
         ],
       },
@@ -2579,7 +2608,12 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Angular momentum and hydrogen", "角动量与氢原子"),
-            topics: ["schrodinger-equation-in-three-dimensions", "orbital-angular-momentum", "hydrogen-radial-wave-functions"],
+            topics: [
+              "schrodinger-hydrogen-atom",
+              "schrodinger-equation-in-three-dimensions",
+              "orbital-angular-momentum",
+              "hydrogen-radial-wave-functions",
+            ],
           },
           {
             title: t("Spin", "自旋"),
@@ -2592,7 +2626,7 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Exchange and the electron gas", "交换与电子气"),
-            topics: ["identical-particles-and-exchange", "free-electron-gas-and-fermi-energy"],
+            topics: ["pauli-principle-and-x-ray-spectra", "identical-particles-and-exchange", "free-electron-gas-and-fermi-energy"],
           },
         ],
       },
@@ -2628,6 +2662,7 @@ export const physicsCourses: readonly CourseDef[] = [
           {
             title: t("Two-level systems and transitions", "二能级系统与跃迁"),
             topics: [
+              "lasers-and-stimulated-emission",
               "two-level-systems-and-rabi-oscillations",
               "time-dependent-perturbation-theory",
               "emission-absorption-and-selection-rules",
@@ -2677,11 +2712,25 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Heat capacities", "热容"),
-            topics: ["heat-capacities-and-degrees-of-freedom"],
+            topics: [
+              "ideal-gas-law",
+              "first-law-of-thermodynamics",
+              "thermodynamic-processes",
+              "kinetic-theory-and-equipartition",
+              "adiabatic-processes",
+              "heat-capacities-and-degrees-of-freedom",
+            ],
           },
           {
             title: t("Engines and refrigerators", "热机与制冷机"),
-            topics: ["otto-and-diesel-cycles", "rankine-cycle-and-steam-engines", "refrigeration-cycles"],
+            topics: [
+              "second-law-and-heat-engines",
+              "entropy-changes",
+              "carnot-cycles-and-refrigerators",
+              "otto-and-diesel-cycles",
+              "rankine-cycle-and-steam-engines",
+              "refrigeration-cycles",
+            ],
           },
         ],
       },
@@ -2768,7 +2817,7 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Collisions and transport", "碰撞与输运"),
-            topics: ["mean-free-path", "viscosity-and-thermal-conductivity", "diffusion-and-random-walks"],
+            topics: ["heat-conduction", "mean-free-path", "viscosity-and-thermal-conductivity", "diffusion-and-random-walks"],
           },
         ],
       },
