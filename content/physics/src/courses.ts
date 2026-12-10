@@ -1058,6 +1058,8 @@ export const physicsCourses: readonly CourseDef[] = [
               "gaokao-lab-momentum-conservation",
               "gaokao-lab-parallelogram-of-forces",
               "gaokao-lab-centripetal-force",
+              "gaokao-lab-photogates",
+              "gaokao-lab-coefficient-of-friction",
             ],
           },
           {
@@ -1070,6 +1072,10 @@ export const physicsCourses: readonly CourseDef[] = [
               "gaokao-lab-ammeter-inside-or-outside",
               "gaokao-lab-capacitor-discharge",
               "gaokao-lab-transformer",
+              "gaokao-lab-half-deflection",
+              "gaokao-lab-bridge",
+              "gaokao-lab-lamp-characteristic",
+              "gaokao-lab-thermistor-alarm",
             ],
           },
           {

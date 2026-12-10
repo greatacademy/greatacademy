@@ -278,6 +278,14 @@ import {
   gaokaoLabTransformer,
 } from "./topics/gaokao-experiments-3.ts";
 import {
+  gaokaoLabBridge,
+  gaokaoLabCoefficientOfFriction,
+  gaokaoLabHalfDeflection,
+  gaokaoLabLampCharacteristic,
+  gaokaoLabPhotogates,
+  gaokaoLabThermistorAlarm,
+} from "./topics/gaokao-experiments-4.ts";
+import {
   gaokaoBlockOnABoard,
   gaokaoCollisionsWithASpring,
   gaokaoConveyorBelts,
@@ -1077,6 +1085,12 @@ export const physics: SubjectDef = {
     gaokaoLcOscillation,
     gaokaoOilDrop,
     gaokaoPotentialAlongAnAxis,
+    gaokaoLabHalfDeflection,
+    gaokaoLabBridge,
+    gaokaoLabPhotogates,
+    gaokaoLabCoefficientOfFriction,
+    gaokaoLabLampCharacteristic,
+    gaokaoLabThermistorAlarm,
     linearAndQuadraticDrag,
     rocketsAndVariableMass,
     regimesOfDamping,
