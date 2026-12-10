@@ -724,6 +724,7 @@ function StepsFlow(props: {
   let following = false;
   let smoothly = false;
   let liveTop = Number.NaN;
+  let streamHeight = Number.NaN;
   let settle: ReturnType<typeof setTimeout> | undefined;
   const follow = () => {
     clearTimeout(settle);
@@ -737,6 +738,15 @@ function StepsFlow(props: {
     }, SETTLE_MS);
   };
   cleanup(() => clearTimeout(settle));
+  let retries = 0;
+  const settled = async () => {
+    if (!following || retries >= 3) return;
+    const [view, here] = await Promise.all([scroller?.measure(), mark?.measure()]);
+    if (!view || !here || !following) return;
+    if (Math.abs(here.pagePosition.y - view.pagePosition.y) <= 2) return;
+    retries += 1;
+    mark?.reveal({ vertical: "start", animated: smoothly });
+  };
   const scrollTo = (i: number) => {
     following = false;
     clearTimeout(settle);
@@ -763,6 +773,7 @@ function StepsFlow(props: {
       const smooth = underWay;
       underWay = true;
       following = smooth || liveAt() > 0;
+      retries = 0;
       smoothly = smooth && !reduceMotion() && !(platform.os === "android" && webPages() > 0);
       if (following) follow();
     });
@@ -809,6 +820,9 @@ function StepsFlow(props: {
         bounces={platform.os !== "android"}
         onLayout={(e) => viewport.set(e.bounds.size.height)}
         onScroll={() => void place()}
+        // A scroll to a new step that came to rest short of it, the stream not yet grown as far when it was issued,
+        // goes on to it.
+        onScrollEnd={() => void settled()}
         onScrollDragStart={() => {
           following = false;
           clearTimeout(settle);
@@ -817,6 +831,14 @@ function StepsFlow(props: {
       >
         <View
           onPress={blurMathField}
+          // The scroll to a new step stops where the stream ended when it was issued: when the stream grows after,
+          // the new step's room below it laid out, the step is scrolled to again, or it would stop short of the top.
+          onLayout={(e) => {
+            const height = e.bounds.size.height;
+            if (height === streamHeight) return;
+            streamHeight = height;
+            if (following) follow();
+          }}
           style={{ alignSelf: "center", flexGrow: 1, gap: 16, maxWidth: 720, padding: 16, paddingBottom: 48, width: "100%" }}
         >
           {/* The task's title and a reading task's passage head the stream once, as on the web. */}
