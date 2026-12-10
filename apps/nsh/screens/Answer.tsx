@@ -5,7 +5,7 @@ import { effect, keymap, signal, Text, View } from "nsh";
 import { Input } from "nsh/base";
 
 import { m, sx, tx } from "../lib/i18n.ts";
-import { Card, colors, fieldStyle, Muted } from "../lib/ui.tsx";
+import { Card, colors, eased, feel, fieldStyle, Muted, pressed } from "../lib/ui.tsx";
 import { Illustration } from "./Illustration.tsx";
 import { MathField } from "./MathField.tsx";
 import { PlotField } from "./PlotField.tsx";
@@ -110,6 +110,7 @@ function OrderField(props: { items: readonly string[]; onChange: (value: string)
     const next = [...order()];
     [next[at], next[at + by]] = [next[at + by] as number, next[at] as number];
     order.set(next);
+    feel.choose();
   };
   return (
     <View style={{ gap: 8 }}>
@@ -136,7 +137,14 @@ function OrderField(props: { items: readonly string[]; onChange: (value: string)
                   role="button"
                   accessibilityLabel={m().moveUp}
                   onPress={() => at() > 0 && move(at(), -1)}
-                  style={{ color: at() > 0 ? colors().accent : colors().line, fontSize: 18, paddingHorizontal: 12, paddingVertical: 10 }}
+                  {...pressed("link")}
+                  style={{
+                    ...eased,
+                    color: at() > 0 ? colors().accent : colors().line,
+                    fontSize: 18,
+                    paddingHorizontal: 12,
+                    paddingVertical: 10,
+                  }}
                 >
                   ↑
                 </Text>
@@ -144,7 +152,9 @@ function OrderField(props: { items: readonly string[]; onChange: (value: string)
                   role="button"
                   accessibilityLabel={m().moveDown}
                   onPress={() => at() < order().length - 1 && move(at(), 1)}
+                  {...pressed("link")}
                   style={{
+                    ...eased,
                     color: at() < order().length - 1 ? colors().accent : colors().line,
                     fontSize: 18,
                     paddingHorizontal: 12,
@@ -190,7 +200,9 @@ function ChoiceField(props: {
       <Each of={options?.options ?? []}>
         {(option, i) => {
           const press = () => {
-            if (!props.disabled) props.onChange(String(i()));
+            if (props.disabled) return;
+            if (props.value !== String(i())) feel.choose();
+            props.onChange(String(i()));
           };
           const drawn = options?.figures[i()];
           return (
@@ -198,7 +210,9 @@ function ChoiceField(props: {
               role="radio"
               accessibilityState={{ checked: props.value === String(i()) }}
               onPress={press}
+              {...(props.disabled ? {} : pressed("plain"))}
               style={{
+                ...eased,
                 alignItems: "center",
                 borderColor: border(i()),
                 borderRadius: 12,
@@ -208,9 +222,7 @@ function ChoiceField(props: {
                 padding: 12,
               }}
             >
-              <Text onPress={press} style={{ color: colors().muted, fontWeight: "600" }}>
-                {String.fromCharCode(65 + i())}
-              </Text>
+              <Text style={{ color: colors().muted, fontWeight: "600" }}>{String.fromCharCode(65 + i())}</Text>
               <View style={{ flex: 1 }}>
                 <If when={drawn} else={<Rich source={tx(option())} inline onPress={press} />}>
                   {(figure) => <FigureView figure={figure()} onPress={press} />}

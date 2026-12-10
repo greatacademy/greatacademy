@@ -13,11 +13,13 @@ import {
   ConfirmField,
   colors,
   ErrorNote,
+  eased,
   Field,
   headerStyle,
   Loaded,
   Muted,
   PullScroll,
+  pressed,
   Quiet,
   Row,
   Section,
@@ -48,7 +50,9 @@ function SubjectChips(props: { place: Place; onPick: (id: string) => void }) {
               role="button"
               accessibilityState={{ selected: on() }}
               onPress={() => props.onPick(subject().id)}
+              {...pressed("plain", { shrink: true })}
               style={{
+                ...eased,
                 alignItems: "center",
                 backgroundColor: on() ? tint(subject()).soft : "transparent",
                 borderColor: on() ? tint(subject()).strong : colors().line,

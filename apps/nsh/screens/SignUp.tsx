@@ -10,7 +10,7 @@ import { type AgeAnswer, signUp } from "../lib/auth.ts";
 import { errorText, m } from "../lib/i18n.ts";
 import { afterSignUp, nav } from "../lib/nav.ts";
 import { privacy, SITE_URL } from "../lib/rpc.ts";
-import { Action, ConfirmField, colors, ErrorNote, Field, FormPage, headerStyle, Muted, Quiet, Title } from "../lib/ui.tsx";
+import { Action, ConfirmField, colors, ErrorNote, eased, Field, FormPage, headerStyle, Muted, pressed, Quiet, Title } from "../lib/ui.tsx";
 import { AgeForm } from "./AgeForm.tsx";
 import { Header } from "./Header.tsx";
 import { createTurnstile } from "./Turnstile.tsx";
@@ -85,7 +85,12 @@ function WhoQuestion(props: { onChoose: (who: Who) => void }) {
       </View>
       <View style={{ alignItems: "center", flexDirection: "row", gap: 6, justifyContent: "center" }}>
         <Muted>{m().haveAccount}</Muted>
-        <Text role="button" onPress={() => nav.replace({ name: "sign-in" })} style={{ color: colors().accent, fontSize: 14 }}>
+        <Text
+          role="button"
+          onPress={() => nav.replace({ name: "sign-in" })}
+          {...pressed("link")}
+          style={{ ...eased, color: colors().accent, fontSize: 14 }}
+        >
           {m().signIn}
         </Text>
       </View>
@@ -95,7 +100,12 @@ function WhoQuestion(props: { onChoose: (who: Who) => void }) {
 
 function BackLink(props: { onPress: () => void }) {
   return (
-    <Text role="button" onPress={props.onPress} style={{ alignSelf: "flex-start", color: colors().accent, fontSize: 15 }}>
+    <Text
+      role="button"
+      onPress={props.onPress}
+      {...pressed("link")}
+      style={{ ...eased, alignSelf: "flex-start", color: colors().accent, fontSize: 15 }}
+    >
       {`‹ ${m().back}`}
     </Text>
   );
@@ -163,7 +173,7 @@ function AccountForm(props: { age: AgeAnswer; parent: boolean; onBack: () => voi
       <Action label={m().signUp} disabled={busy() || !complete() || !check.ready()} onPress={submit} />
       <View style={{ alignItems: "center", flexDirection: "row", flexWrap: "wrap", gap: 6, justifyContent: "center" }}>
         <Muted>{m().signUpNotice}</Muted>
-        <Link href={`${SITE_URL}/legal/privacy`}>
+        <Link href={`${SITE_URL}/legal/privacy`} {...pressed("link")} style={eased}>
           <Text style={{ color: colors().accent, fontSize: 14 }}>{m().legalPrivacy}</Text>
         </Link>
       </View>

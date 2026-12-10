@@ -11,7 +11,7 @@ import { appearance, chooseAppearance, chooseLanguage, type LanguageChoice, lang
 import { dateOf, p } from "../lib/privacy-text.ts";
 import { account, SITE_URL } from "../lib/rpc.ts";
 import { canBuy } from "../lib/store.ts";
-import { barSpace, colors, ErrorNote, followScroll, Muted, Quiet, Row, Section, Segmented, topSpace } from "../lib/ui.tsx";
+import { barSpace, colors, ErrorNote, eased, followScroll, Muted, pressed, Quiet, Row, Section, Segmented, topSpace } from "../lib/ui.tsx";
 import { LeagueSettings, openAccountPage, settingsQuery } from "./Account.tsx";
 import { SpeakingSettings } from "./Speech.tsx";
 
@@ -23,7 +23,8 @@ function Swatch(props: { palette: Palette; scheme: ColorScheme; chosen: boolean;
       accessibilityLabel={m().palettes[props.palette]}
       accessibilityState={{ checked: props.chosen }}
       onPress={props.onPress}
-      style={{ alignItems: "center", gap: 4, width: 64 }}
+      {...pressed("plain", { shrink: true })}
+      style={{ ...eased, alignItems: "center", gap: 4, width: 64 }}
     >
       <View
         style={{
@@ -232,7 +233,8 @@ export function SettingsBody(props: {
                   <Text
                     role="button"
                     onPress={() => props.onRemoveGuardian(guardian())}
-                    style={{ color: colors().bad, fontSize: 15, paddingVertical: 8 }}
+                    {...pressed("link")}
+                    style={{ ...eased, color: colors().bad, fontSize: 15, paddingVertical: 8 }}
                   >
                     {m().remove}
                   </Text>

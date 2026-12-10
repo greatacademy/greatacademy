@@ -4,7 +4,7 @@ import { NavPage } from "nsh/base";
 import { requestPasswordReset } from "../lib/auth.ts";
 import { errorText, m } from "../lib/i18n.ts";
 import { nav } from "../lib/nav.ts";
-import { Action, Card, colors, ErrorNote, Field, FormPage, headerStyle, Muted, Title } from "../lib/ui.tsx";
+import { Action, Card, colors, ErrorNote, eased, Field, FormPage, headerStyle, Muted, pressed, Title } from "../lib/ui.tsx";
 import { Header } from "./Header.tsx";
 import { createTurnstile } from "./Turnstile.tsx";
 
@@ -52,7 +52,12 @@ export function ForgotPassword() {
             <Text style={{ color: colors().ink, fontSize: 15 }}>{m().linkSent}</Text>
           </Card>
         </If>
-        <Text role="button" onPress={() => nav.pop()} style={{ color: colors().accent, fontSize: 15, textAlign: "center" }}>
+        <Text
+          role="button"
+          onPress={() => nav.pop()}
+          {...pressed("link")}
+          style={{ ...eased, color: colors().accent, fontSize: 15, textAlign: "center" }}
+        >
           {m().backToSignIn}
         </Text>
       </FormPage>

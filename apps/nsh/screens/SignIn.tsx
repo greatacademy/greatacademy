@@ -4,7 +4,7 @@ import { NavPage } from "nsh/base";
 import { sendSignInCode, signIn, signInWithCode } from "../lib/auth.ts";
 import { errorText, m } from "../lib/i18n.ts";
 import { nav } from "../lib/nav.ts";
-import { Action, colors, ErrorNote, Field, FormPage, headerStyle, Muted } from "../lib/ui.tsx";
+import { Action, colors, ErrorNote, eased, Field, FormPage, headerStyle, Muted, pressed } from "../lib/ui.tsx";
 import { Header } from "./Header.tsx";
 import { createTurnstile } from "./Turnstile.tsx";
 
@@ -72,7 +72,12 @@ export function SignIn() {
                 autoComplete="username"
               />
               <Field label={m().password} value={password()} onChange={(v) => password.set(v)} masked autoComplete="current-password" />
-              <Text role="button" onPress={() => nav.push({ name: "forgot-password" })} style={{ color: colors().accent, fontSize: 14 }}>
+              <Text
+                role="button"
+                onPress={() => nav.push({ name: "forgot-password" })}
+                {...pressed("link")}
+                style={{ ...eased, color: colors().accent, fontSize: 14 }}
+              >
                 {m().forgotPassword}
               </Text>
               <check.Box />
@@ -103,22 +108,42 @@ export function SignIn() {
             </If>
             <Action label={m().signIn} disabled={busy() || code().replace(/\s+/g, "").length !== 6} onPress={enter} />
             <View style={{ flexDirection: "row", justifyContent: "space-between" }}>
-              <Text role="button" onPress={() => sent.set(false)} style={{ color: colors().accent, fontSize: 14 }}>
+              <Text
+                role="button"
+                onPress={() => sent.set(false)}
+                {...pressed("link")}
+                style={{ ...eased, color: colors().accent, fontSize: 14 }}
+              >
                 {m().otherAddress}
               </Text>
-              <Text role="button" onPress={() => !busy() && check.ready() && void send()} style={{ color: colors().accent, fontSize: 14 }}>
+              <Text
+                role="button"
+                onPress={() => !busy() && check.ready() && void send()}
+                {...pressed("link")}
+                style={{ ...eased, color: colors().accent, fontSize: 14 }}
+              >
                 {m().codeResend}
               </Text>
             </View>
             <check.Box />
           </If>
         </If>
-        <Text role="button" onPress={() => switchTo(!byCode())} style={{ color: colors().accent, fontSize: 14, textAlign: "center" }}>
+        <Text
+          role="button"
+          onPress={() => switchTo(!byCode())}
+          {...pressed("link")}
+          style={{ ...eased, color: colors().accent, fontSize: 14, textAlign: "center" }}
+        >
           {byCode() ? m().signInWithPassword : m().signInWithCode}
         </Text>
         <View style={{ alignItems: "center", flexDirection: "row", gap: 6, justifyContent: "center" }}>
           <Muted>{m().noAccount}</Muted>
-          <Text role="button" onPress={() => nav.replace({ name: "sign-up" })} style={{ color: colors().accent, fontSize: 14 }}>
+          <Text
+            role="button"
+            onPress={() => nav.replace({ name: "sign-up" })}
+            {...pressed("link")}
+            style={{ ...eased, color: colors().accent, fontSize: 14 }}
+          >
             {m().signUp}
           </Text>
         </View>

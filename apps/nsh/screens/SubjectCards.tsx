@@ -13,7 +13,7 @@ import { nav } from "../lib/nav.ts";
 import { markMoved, query } from "../lib/query.ts";
 import { account, learning, timeZone } from "../lib/rpc.ts";
 import { type Place, tint } from "../lib/subject.tsx";
-import { Card, colors, ErrorNote, Icon, MonthField, Muted, Quiet, Ring } from "../lib/ui.tsx";
+import { Card, colors, ErrorNote, eased, Icon, MonthField, Muted, pressed, Quiet, Ring } from "../lib/ui.tsx";
 
 const DAY = 86_400_000;
 
@@ -72,7 +72,8 @@ export function CardTitle(props: {
           accessibilityLabel={props.hint?.label ?? ""}
           accessibilityState={{ expanded: props.hint?.open ?? false }}
           onPress={() => props.hint?.onToggle()}
-          style={{ padding: 2 }}
+          {...pressed("link")}
+          style={{ ...eased, padding: 2 }}
         >
           <Icon src={info} size={16} color={props.hint?.open ? colors().accent : colors().muted} />
         </View>
@@ -82,7 +83,12 @@ export function CardTitle(props: {
         <Text style={{ color: colors().muted, fontSize: 12 }}>{props.note ?? ""}</Text>
       </If>
       <If when={props.action && props.onAction}>
-        <Text role="button" onPress={() => props.onAction?.()} style={{ color: colors().accent, fontSize: 14 }}>
+        <Text
+          role="button"
+          onPress={() => props.onAction?.()}
+          {...pressed("link")}
+          style={{ ...eased, color: colors().accent, fontSize: 14 }}
+        >
           {props.action ?? ""}
         </Text>
       </If>
@@ -255,7 +261,8 @@ function ComparePaces(props: { remaining: number; goalPace: number }) {
         role="button"
         accessibilityState={{ expanded: open() }}
         onPress={() => open.set(!open())}
-        style={{ alignItems: "center", alignSelf: "flex-start", flexDirection: "row", gap: 4 }}
+        {...pressed("link")}
+        style={{ ...eased, alignItems: "center", alignSelf: "flex-start", flexDirection: "row", gap: 4 }}
       >
         <Icon src={open() ? caretDown : caretRight} size={12} color={colors().accent} />
         <Text style={{ color: colors().accent, fontSize: 14 }}>{m().forecastCompare}</Text>
@@ -417,7 +424,12 @@ export function LeagueCard(props: { visible: () => boolean }) {
                 </View>
               </If>
             </If>
-            <Text role="button" onPress={() => nav.push({ name: "standings" })} style={{ color: colors().accent, fontSize: 14 }}>
+            <Text
+              role="button"
+              onPress={() => nav.push({ name: "standings" })}
+              {...pressed("link")}
+              style={{ ...eased, color: colors().accent, fontSize: 14 }}
+            >
               {l().enabled ? m().leagueSeeAll : m().leagueLearnMore}
             </Text>
           </Card>

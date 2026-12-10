@@ -11,7 +11,7 @@ import listBullets from "../assets/icons/list-bullets.svg";
 import magnifyingGlass from "../assets/icons/magnifying-glass.svg";
 import microphone from "../assets/icons/microphone.svg";
 import { m, tx } from "../lib/i18n.ts";
-import { Action, colors, Icon, Muted, Quiet } from "../lib/ui.tsx";
+import { Action, colors, eased, Icon, Muted, pressed, Quiet } from "../lib/ui.tsx";
 import { Rich } from "./Rich.tsx";
 
 /** TaskKind is the kind of a task, as its proto names it. */
@@ -141,7 +141,8 @@ function Prerequisites(props: { task: Task }) {
           role="button"
           accessibilityState={{ expanded: open() }}
           onPress={() => open.set(!open())}
-          style={{ alignItems: "center", alignSelf: "flex-start", flexDirection: "row", gap: 4, paddingVertical: 2 }}
+          {...pressed("link")}
+          style={{ ...eased, alignItems: "center", alignSelf: "flex-start", flexDirection: "row", gap: 4, paddingVertical: 2 }}
         >
           <Icon src={open() ? caretDown : caretRight} size={12} color={colors().muted} />
           <Text style={{ color: colors().muted, fontSize: 13, fontWeight: "500" }}>{m().buildsOn}</Text>

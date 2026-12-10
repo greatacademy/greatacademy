@@ -13,10 +13,12 @@ import {
   ConfirmField,
   colors,
   ErrorNote,
+  eased,
   Field,
   FormPage,
   headerStyle,
   Muted,
+  pressed,
   Saved,
   Skeleton,
   Title,
@@ -58,7 +60,9 @@ function Step(props: { glyph: string; label: string; disabled: boolean; onPress:
       role="button"
       accessibilityLabel={props.label}
       onPress={() => !props.disabled && props.onPress()}
+      {...(props.disabled ? {} : pressed("plain", { shrink: true, tint: colors().accent }))}
       style={{
+        ...eased,
         backgroundColor: colors()["accent-soft"],
         borderRadius: 18,
         color: colors().accent,
@@ -268,7 +272,8 @@ export function Profile() {
                       <Text
                         role="button"
                         onPress={() => void verify(person().email)}
-                        style={{ color: colors().accent, fontSize: 15, fontWeight: "600", paddingVertical: 6 }}
+                        {...pressed("link")}
+                        style={{ ...eased, color: colors().accent, fontSize: 15, fontWeight: "600", paddingVertical: 6 }}
                       >
                         {m().resendVerification}
                       </Text>

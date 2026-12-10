@@ -7,7 +7,7 @@ import { dateOf, p } from "../lib/privacy-text.ts";
 import { query } from "../lib/query.ts";
 import { account, catalog, timeZone } from "../lib/rpc.ts";
 import { courseTitle, SubjectMark, subjectsOf, tint } from "../lib/subject.tsx";
-import { Action, Card, colors, ErrorNote, Field, headerStyle, Loaded, Muted, PullScroll, Skeleton } from "../lib/ui.tsx";
+import { Action, Card, colors, ErrorNote, eased, Field, headerStyle, Loaded, Muted, PullScroll, pressed, Skeleton } from "../lib/ui.tsx";
 import { GuardianTools } from "./GuardianTools.tsx";
 import { Header } from "./Header.tsx";
 import { Bar } from "./SubjectCards.tsx";
@@ -58,7 +58,9 @@ export function Learners() {
                       <View
                         role="button"
                         onPress={() => nav.push({ name: "learner", learnerId: learner().learnerId })}
+                        {...pressed("plain")}
                         style={{
+                          ...eased,
                           backgroundColor: colors().surface,
                           borderColor: colors().line,
                           borderRadius: 12,

@@ -26,6 +26,7 @@ import {
   type ViewStyle,
 } from "nsh";
 import { Button, Input, Popover, Select, Sheet, Switch } from "nsh/base";
+import { Haptics } from "nsh/mobile";
 
 import caretDown from "../assets/caret-down.svg";
 import check from "../assets/check.svg";
@@ -186,6 +187,66 @@ export function Title(props: { children: JSX.Element }) {
 }
 
 /**
+ * PressKind is how a pressable thing answers a finger: `solid`, a button filled with a color, and `plain`, anything
+ * else drawn as a surface (a quiet button, a row, a card, an option), take Android's ripple, white over a solid one
+ * and ink (or `tint`) over a plain one, and on iOS dim, a plain one more, whatever color it is filled with; a solid
+ * one shrinks a little, and `shrink` makes a plain one shrink as a button does. A `link`, a text, fades.
+ */
+export type PressKind = "solid" | "plain" | "link";
+
+/** phone is true on iOS and Android, where a finger presses and the system's own feedback is followed. */
+const phone = platform.os === "ios" || platform.os === "android";
+
+/**
+ * pressed gives the props of a thing pressed, as each phone answers a press (see `PressKind`): Android draws its own
+ * ripple over it, iOS dims it under the finger, and a button shrinks a little on both. The look comes back as soon as the finger
+ * lifts or moves off, a scroll included. On the desktops nothing changes: their pointers have hover.
+ */
+export function pressed(
+  kind: PressKind,
+  options?: { shrink?: boolean; tint?: string },
+): { activeStyle?: ViewStyle; android?: { ripple: { color: string; borderless: boolean; foreground: boolean } } } {
+  if (!phone) return {};
+  const c = colors();
+  if (kind === "link") return { activeStyle: { opacity: 0.5 } };
+  const shrink = kind === "solid" || options?.shrink ? { scale: 0.97 } : {};
+  const android = platform.os === "android";
+  const ripple = kind === "solid" ? `${c["on-accent"].slice(0, 7)}40` : `${(options?.tint ?? c.ink).slice(0, 7)}1f`;
+  const dim = { opacity: kind === "solid" ? 0.85 : 0.6 };
+  return {
+    activeStyle: android ? shrink : { ...dim, ...shrink },
+    ...(android ? { android: { ripple: { borderless: false, color: ripple, foreground: true } } } : {}),
+  };
+}
+
+/**
+ * eased makes the look of a press go back smoothly when the finger lifts: added to the style of what `pressed`
+ * styles, as a press shows at once and fades out, as the phones' own buttons do.
+ */
+export const eased: ViewStyle = phone ? { transitionDuration: 150, transitionProperty: "opacity, transform, colors" } : {};
+
+/**
+ * feel plays the phone's haptics, only where they mean something: a choice made (`choose`), an answer judged right
+ * (`right`) or not (`wrong`, a light tap rather than the system's error, which would sound like a punishment to a
+ * child). Buttons that only go somewhere play none, as the systems' own do not. A phone whose haptics are turned
+ * off in its settings plays nothing; the desktops have none.
+ */
+export const feel = {
+  choose: () => haptic(() => Haptics.selection()),
+  right: () => haptic(() => Haptics.notification("success")),
+  wrong: () => haptic(() => Haptics.impact("light")),
+};
+
+function haptic(play: () => void): void {
+  if (!phone) return;
+  try {
+    play();
+  } catch {
+    // A phone without a vibrator, or one that refuses: the press still counts.
+  }
+}
+
+/**
  * Action is the page's main button; `after` puts an icon after its label and `before` one before it, as the web's
  * buttons carry an arrow on the way on (`ArrowRight`) or back (`ArrowLeft`).
  */
@@ -201,7 +262,9 @@ export function Action(props: {
     <Button
       disabled={props.disabled}
       onPress={props.onPress}
+      {...pressed("solid")}
       style={{
+        ...eased,
         alignItems: "center",
         backgroundColor: colors().accent,
         borderRadius: 8,
@@ -226,7 +289,9 @@ export function Quiet(props: { label: string; disabled?: boolean; onPress: () =>
     <Button
       disabled={props.disabled}
       onPress={props.onPress}
+      {...pressed("plain", { shrink: true })}
       style={{
+        ...eased,
         alignItems: "center",
         borderColor: colors().line,
         borderRadius: 8,
@@ -317,8 +382,10 @@ export function Field(props: {
             accessibilityLabel={shown() ? m().hidePassword : m().showPassword}
             tooltip={shown() ? m().hidePassword : m().showPassword}
             onPress={() => shown.set(!shown())}
+            {...pressed("plain", { shrink: true })}
             hoverStyle={{ backgroundColor: colors()["accent-soft"] }}
             style={{
+              ...eased,
               alignItems: "center",
               borderRadius: 6,
               bottom: 5,
@@ -481,8 +548,9 @@ export function MonthField(props: {
       accessibilityLabel={props.label}
       accessibilityValue={{ text: title() ?? m().choose }}
       onPress={onPress}
+      {...pressed("plain")}
       onLayout={({ bounds }) => width.set(Math.max(MONTH_POPUP_WIDTH, bounds.size.width))}
-      style={pickerStyle()}
+      style={{ ...eased, ...pickerStyle() }}
     >
       <Text style={{ color: title() ? colors().ink : colors().muted, flexShrink: 1, fontSize: 16 }}>{title() ?? m().choose}</Text>
       <Chevron />
@@ -493,7 +561,12 @@ export function MonthField(props: {
       <View style={{ alignItems: "center", flexDirection: "row", gap: 12, minHeight: platform.desktop ? 24 : 32 }}>
         <If when={year()}>
           {(picked) => (
-            <Text role="button" onPress={() => year.set(null)} style={{ color: colors().accent, fontSize: platform.desktop ? 14 : 16 }}>
+            <Text
+              role="button"
+              onPress={() => year.set(null)}
+              {...pressed("link")}
+              style={{ color: colors().accent, fontSize: platform.desktop ? 14 : 16 }}
+            >
               {`‹ ${picked()}`}
             </Text>
           )}
@@ -614,8 +687,13 @@ export function Segmented<T extends string>(props: {
             <View
               role="radio"
               accessibilityState={{ checked: item().value === props.value }}
-              onPress={() => props.onChange(item().value)}
+              onPress={() => {
+                if (item().value !== props.value) feel.choose();
+                props.onChange(item().value);
+              }}
+              {...pressed("plain", { shrink: true })}
               style={{
+                ...eased,
                 alignItems: "center",
                 backgroundColor: item().value === props.value ? colors().surface : "transparent",
                 borderRadius: 8,
@@ -643,7 +721,10 @@ export function Toggle(props: { label: string; checked: boolean; disabled?: bool
         accessibilityLabel={props.label}
         checked={props.checked}
         disabled={props.disabled}
-        onChange={({ checked }) => props.onChange(checked)}
+        onChange={({ checked }) => {
+          feel.choose();
+          props.onChange(checked);
+        }}
         style={{ opacity: props.disabled ? 0.5 : 1 }}
         trackStyle={{
           backgroundColor: props.checked ? colors().accent : colors().line,
@@ -681,7 +762,8 @@ export function Row(props: { title: string; detail?: string; tone?: "bad"; onPre
     <View
       role="button"
       onPress={props.onPress}
-      style={{ alignItems: "center", flexDirection: "row", gap: 12, minHeight: 44, paddingVertical: 10 }}
+      {...pressed("plain")}
+      style={{ ...eased, alignItems: "center", flexDirection: "row", gap: 12, minHeight: 44, paddingVertical: 10 }}
     >
       <View style={{ flex: 1, gap: 2 }}>
         <Text style={{ color: props.tone === "bad" ? colors().bad : colors().ink, fontSize: 16 }}>{props.title}</Text>

@@ -2,7 +2,7 @@ import { type Mark, type Step, type StepGroup, type StepTarget, sameTarget } fro
 import { computed, effect, platform, Scroll, type ScrollRef, signal, untracked, View, type WheelEvent } from "nsh";
 
 import { m } from "../lib/i18n.ts";
-import { colors } from "../lib/ui.tsx";
+import { colors, eased, pressed } from "../lib/ui.tsx";
 
 const tone = (mark: Mark): { color: string; opacity: number } => {
   switch (mark) {
@@ -46,8 +46,10 @@ export function StepArrow(props: { back?: boolean; label: string; onPress?: () =
       accessibilityLabel={props.label}
       accessibilityState={{ disabled: !props.onPress }}
       onPress={() => props.onPress?.()}
+      {...(props.onPress ? pressed("plain", { shrink: true }) : {})}
       hoverStyle={{ backgroundColor: colors().line }}
       style={{
+        ...eased,
         alignItems: "center",
         borderRadius: 16,
         height: 32,
@@ -198,7 +200,8 @@ export function StepsBar(props: {
                             onLayout={({ bounds }) =>
                               stepAt.set({ ...untracked(stepAt), [`${gi}:${si}`]: { x: bounds.origin.x, width: bounds.size.width } })
                             }
-                            style={{ flexBasis: 0, flexGrow: 1, height: 24, justifyContent: "center", minWidth: SEGMENT }}
+                            {...(open ? pressed("link") : {})}
+                            style={{ ...eased, flexBasis: 0, flexGrow: 1, height: 24, justifyContent: "center", minWidth: SEGMENT }}
                           >
                             <View
                               style={{

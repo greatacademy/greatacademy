@@ -4,7 +4,7 @@ import { m } from "../lib/i18n.ts";
 import { nav } from "../lib/nav.ts";
 import { markChanged, query } from "../lib/query.ts";
 import { courseTitle, type Place, type PlaceSource, usePlace } from "../lib/subject.tsx";
-import { colors, Loaded, Muted, PullScroll, Quiet, Skeleton } from "../lib/ui.tsx";
+import { colors, eased, Loaded, Muted, PullScroll, pressed, Quiet, Skeleton } from "../lib/ui.tsx";
 import { CourseSequence, loadMap, MapBody, mapKey, useCourseSequence } from "./CourseMap.tsx";
 import { SubjectStart } from "./CourseTab.tsx";
 import { ForecastCard, useDashboard, WeeklyGoals } from "./SubjectCards.tsx";
@@ -77,7 +77,8 @@ export function Progress(props: { visible: () => boolean; source?: PlaceSource }
                           <Text
                             role="button"
                             onPress={() => nav.push({ name: "history", courseId: d().courseId, ...also })}
-                            style={{ color: colors().accent, fontSize: 15 }}
+                            {...pressed("link")}
+                            style={{ ...eased, color: colors().accent, fontSize: 15 }}
                           >
                             {m().history}
                           </Text>

@@ -8,7 +8,7 @@ import minus from "../assets/icons/minus.svg";
 import plus from "../assets/icons/plus.svg";
 import { m, tx } from "../lib/i18n.ts";
 import { query } from "../lib/query.ts";
-import { colors, headerStyle, Icon, Loaded, Muted, Skeleton } from "../lib/ui.tsx";
+import { colors, eased, headerStyle, Icon, Loaded, Muted, pressed, Skeleton } from "../lib/ui.tsx";
 import { edgeColor, loadMap, type MapData, mapKey, type StatusKey, shadeOf, statusKeys } from "./CourseMap.tsx";
 import { Header } from "./Header.tsx";
 
@@ -274,7 +274,9 @@ function TopicNode(props: {
       onPress={platform.desktop ? undefined : () => props.onLight(!props.lit)}
       onMouseEnter={() => props.onLight(true)}
       onMouseLeave={() => props.onLight(false)}
+      {...pressed("plain", { shrink: true })}
       style={{
+        ...eased,
         alignItems: "center",
         backgroundColor: fill(),
         borderColor: border(),
@@ -329,8 +331,10 @@ function ZoomButton(props: { label: string; icon: ImageAsset; onPress: () => voi
       accessibilityLabel={props.label}
       tooltip={props.label}
       onPress={props.onPress}
+      {...pressed("plain")}
       hoverStyle={{ backgroundColor: colors().page }}
       style={{
+        ...eased,
         alignItems: "center",
         borderBottomWidth: props.last ? 0 : 1,
         borderColor: colors().line,

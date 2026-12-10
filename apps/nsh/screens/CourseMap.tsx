@@ -13,7 +13,7 @@ import { m, tx } from "../lib/i18n.ts";
 import { nav } from "../lib/nav.ts";
 import { query } from "../lib/query.ts";
 import { catalog, learning } from "../lib/rpc.ts";
-import { Card, colors, headerStyle, Loaded, Muted, PullScroll, Quiet, Skeleton } from "../lib/ui.tsx";
+import { Card, colors, eased, headerStyle, Loaded, Muted, PullScroll, pressed, Quiet, Skeleton } from "../lib/ui.tsx";
 import { Header } from "./Header.tsx";
 
 /** StatusKey names a topic's status in the messages and the map's colors. */
@@ -301,8 +301,10 @@ export function TopicLegend(props: { counts: LegendCounts }) {
               accessibilityHint={noteOf(key())}
               tooltip={noteOf(key())}
               onPress={() => explained.set(note() === key() ? undefined : key())}
+              {...pressed("plain", { shrink: true })}
               hoverStyle={{ backgroundColor: colors().page }}
               style={{
+                ...eased,
                 alignItems: "center",
                 backgroundColor: note() === key() ? colors().page : undefined,
                 borderRadius: 8,
@@ -379,7 +381,9 @@ export function CourseSequence(props: {
               accessibilityHint={m().sequence.note}
               tooltip={m().sequence.note}
               onPress={() => props.onSelect(c().courseId)}
+              {...pressed("plain", { shrink: true })}
               style={{
+                ...eased,
                 backgroundColor: c().courseId === props.selected ? colors()["accent-soft"] : colors().surface,
                 borderColor: c().courseId === props.selected ? colors().accent : colors().line,
                 borderRadius: 12,
@@ -465,8 +469,10 @@ export function CourseBar(props: { stats: CourseStats | undefined; courseId: str
       accessibilityHint={summary()}
       tooltip={summary()}
       onPress={platform.desktop ? undefined : () => open.set(true)}
+      {...pressed("plain")}
       hoverStyle={{ backgroundColor: colors().page }}
       style={{
+        ...eased,
         alignItems: "center",
         borderRadius: 8,
         flexDirection: "row",

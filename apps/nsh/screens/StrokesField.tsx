@@ -4,7 +4,7 @@ import { computed, signal, untracked, View, WebView, type WebViewRef } from "nsh
 import { pageHtml, scriptValue } from "../lib/content.ts";
 import { m } from "../lib/i18n.ts";
 import { SITE_URL } from "../lib/rpc.ts";
-import { colors, Muted } from "../lib/ui.tsx";
+import { colors, eased, Muted, pressed } from "../lib/ui.tsx";
 
 type Point = readonly [number, number];
 type Stroke = readonly Point[];
@@ -101,13 +101,19 @@ export function StrokesField(props: {
         </Muted>
         <View style={{ flex: 1 }} />
         <If when={!props.disabled && strokes().length > 0}>
-          <View role="button" onPress={() => view?.injectJavaScript("undoStroke()")} style={{ paddingHorizontal: 10, paddingVertical: 12 }}>
+          <View
+            role="button"
+            onPress={() => view?.injectJavaScript("undoStroke()")}
+            {...pressed("link")}
+            style={{ ...eased, paddingHorizontal: 10, paddingVertical: 12 }}
+          >
             <Muted>{m().strokesUndo}</Muted>
           </View>
           <View
             role="button"
             onPress={() => view?.injectJavaScript("clearStrokes()")}
-            style={{ paddingHorizontal: 10, paddingVertical: 12 }}
+            {...pressed("link")}
+            style={{ ...eased, paddingHorizontal: 10, paddingVertical: 12 }}
           >
             <Muted>{m().plotClear}</Muted>
           </View>

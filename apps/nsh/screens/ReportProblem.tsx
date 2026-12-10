@@ -9,7 +9,7 @@ import { errorText, m, tx } from "../lib/i18n.ts";
 import { failureOf } from "../lib/net.ts";
 import { query } from "../lib/query.ts";
 import { learning } from "../lib/rpc.ts";
-import { Action, colors, ErrorNote, fieldStyle, Icon, Muted, Quiet, Segmented } from "../lib/ui.tsx";
+import { Action, colors, ErrorNote, eased, fieldStyle, Icon, Muted, pressed, Quiet, Segmented } from "../lib/ui.tsx";
 
 /** ReportStep is the kind of step a report names. */
 export type ReportStep = "explanation" | "example" | "question" | "passage" | "conversation";
@@ -48,8 +48,9 @@ export function ReportProblem(props: {
       accessibilityLabel={m().report.button}
       tooltip={props.compact ? m().report.button : undefined}
       onPress={platform.desktop ? undefined : () => open.set(true)}
+      {...pressed("plain", { shrink: true })}
       hoverStyle={{ backgroundColor: colors()["accent-soft"] }}
-      style={{ alignItems: "center", borderRadius: 8, flexDirection: "row", gap: 6, paddingHorizontal: 8, paddingVertical: 4 }}
+      style={{ ...eased, alignItems: "center", borderRadius: 8, flexDirection: "row", gap: 6, paddingHorizontal: 8, paddingVertical: 4 }}
     >
       <Icon src={flag} size={14} color={colors().muted} />
       <If when={!props.compact}>
@@ -173,8 +174,10 @@ function ReportForm(props: { places: readonly ReportPlace[]; onClose: () => void
                   accessibilityLabel={m().report.kinds[k()]}
                   accessibilityState={{ checked: kind() === k() }}
                   onPress={() => kind.set(k())}
+                  {...pressed("plain")}
                   hoverStyle={{ backgroundColor: colors().surface }}
                   style={{
+                    ...eased,
                     alignItems: "center",
                     borderRadius: 8,
                     flexDirection: "row",
@@ -303,8 +306,9 @@ export function FixedReports(props: { visible: () => boolean }) {
           tooltip={m().report.dismiss}
           accessibilityState={{ disabled: busy() }}
           onPress={() => void dismiss()}
+          {...pressed("plain", { shrink: true })}
           hoverStyle={{ backgroundColor: colors().surface }}
-          style={{ alignItems: "center", borderRadius: 8, height: 28, justifyContent: "center", width: 28 }}
+          style={{ ...eased, alignItems: "center", borderRadius: 8, height: 28, justifyContent: "center", width: 28 }}
         >
           <Text style={{ color: colors().muted, fontSize: 16 }}>✕</Text>
         </View>

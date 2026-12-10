@@ -9,7 +9,7 @@ import speaker from "../assets/icons/speaker-high.svg";
 import speakerFill from "../assets/icons/speaker-high-fill.svg";
 import { ax, m, sx, tx } from "../lib/i18n.ts";
 import { SITE_URL } from "../lib/rpc.ts";
-import { colors, Icon } from "../lib/ui.tsx";
+import { colors, eased, Icon, pressed } from "../lib/ui.tsx";
 
 /** spokenPassage is a passage's body for the device to read aloud, alike in every locale, since it is in the language taught. */
 export function spokenPassage(body: string, speak: string): Localized {
@@ -132,7 +132,9 @@ function SoundButton(props: { label: string; playing: boolean; compact?: boolean
       accessibilityLabel={props.label}
       selected={props.playing}
       onPress={props.onPress}
+      {...(props.primary ? pressed("solid") : pressed("plain", { shrink: true, tint: props.playing ? colors().accent : undefined }))}
       style={{
+        ...eased,
         alignItems: "center",
         backgroundColor: props.primary ? colors().accent : props.playing ? colors()["accent-soft"] : undefined,
         borderColor: props.primary ? colors().accent : props.playing ? colors().accent : colors().line,

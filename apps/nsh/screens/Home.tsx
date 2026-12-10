@@ -34,7 +34,7 @@ import { p } from "../lib/privacy-text.ts";
 import { query } from "../lib/query.ts";
 import { account, timeZone } from "../lib/rpc.ts";
 import { SubjectSwitcher, tint, usePlace } from "../lib/subject.tsx";
-import { barStyle, colors, glass, headerStyle, isDark, TopBar } from "../lib/ui.tsx";
+import { barStyle, colors, eased, glass, headerStyle, isDark, pressed, TopBar } from "../lib/ui.tsx";
 import { CourseTab } from "./CourseTab.tsx";
 import { Header } from "./Header.tsx";
 import { LearnTab } from "./LearnTab.tsx";
@@ -264,8 +264,9 @@ function MenuItem(props: { label: string; onPress: () => void }) {
     <Text
       role="menuitem"
       onPress={props.onPress}
+      {...pressed("plain")}
       hoverStyle={{ backgroundColor: colors().line }}
-      style={{ borderRadius: 8, color: colors().ink, fontSize: 14, paddingHorizontal: 12, paddingVertical: 8 }}
+      style={{ ...eased, borderRadius: 8, color: colors().ink, fontSize: 14, paddingHorizontal: 12, paddingVertical: 8 }}
     >
       {props.label}
     </Text>
@@ -307,7 +308,8 @@ function ThemeButtons() {
               accessibilityState={{ checked: chosen() }}
               tooltip={m().themes[theme()]}
               onPress={() => chooseAppearance({ ...appearance(), theme: theme() })}
-              style={{ backgroundColor: chosen() ? colors().surface : "transparent", borderRadius: 6, padding: 6 }}
+              {...pressed("plain", { shrink: true })}
+              style={{ ...eased, backgroundColor: chosen() ? colors().surface : "transparent", borderRadius: 6, padding: 6 }}
             >
               <Image src={THEME_ICONS[theme()]} style={{ height: 16, tintColor: chosen() ? colors().ink : colors().muted, width: 16 }} />
             </View>
@@ -425,8 +427,10 @@ function SidebarItem(props: {
       onPress={props.onPress}
       onMouseEnter={() => props.onHover?.(true)}
       onMouseLeave={() => props.onHover?.(false)}
+      {...pressed("plain")}
       hoverStyle={{ backgroundColor: props.chosen ? props.tone.bg : colors().line }}
       style={{
+        ...eased,
         alignItems: "center",
         backgroundColor: props.chosen ? props.tone.bg : "transparent",
         borderRadius: 8,

@@ -14,7 +14,7 @@ import { nav } from "./nav.ts";
 import { appearance, chooseSubject, subjectChoice } from "./prefs.ts";
 import { query } from "./query.ts";
 import { account, catalog, learning, timeZone } from "./rpc.ts";
-import { colors } from "./ui.tsx";
+import { colors, eased, pressed } from "./ui.tsx";
 
 /** PlaceData is what the subject pages read: the learner's profile and the catalog. */
 export interface PlaceData {
@@ -192,8 +192,10 @@ function SubjectChoices(props: { place: Place; onChosen: () => void }) {
                 chooseSubject(subject().id);
                 props.onChosen();
               }}
+              {...pressed("plain")}
               hoverStyle={{ backgroundColor: colors().line }}
               style={{
+                ...eased,
                 alignItems: "center",
                 backgroundColor: chosen() ? tint(subject()).soft : "transparent",
                 borderRadius: 10,
@@ -230,8 +232,17 @@ function SubjectChoices(props: { place: Place; onChosen: () => void }) {
                 props.onChosen();
                 if (props.place.canDecide) nav.push({ name: "choose", subjectId: subject().id });
               }}
+              {...pressed("plain")}
               hoverStyle={{ backgroundColor: colors().line }}
-              style={{ alignItems: "center", borderRadius: 10, flexDirection: "row", gap: 12, minHeight: 44, paddingHorizontal: 8 }}
+              style={{
+                ...eased,
+                alignItems: "center",
+                borderRadius: 10,
+                flexDirection: "row",
+                gap: 12,
+                minHeight: 44,
+                paddingHorizontal: 8,
+              }}
             >
               <SubjectMark subject={subject()} size={24} />
               <Text style={{ color: colors().ink, fontSize: 15, fontWeight: "600" }}>{tx(subject().title)}</Text>
@@ -248,8 +259,9 @@ function SubjectChoices(props: { place: Place; onChosen: () => void }) {
           props.onChosen();
           nav.push({ name: "courses" });
         }}
+        {...pressed("plain")}
         hoverStyle={{ backgroundColor: colors().line }}
-        style={{ alignItems: "center", borderRadius: 10, flexDirection: "row", gap: 12, minHeight: 44, paddingHorizontal: 8 }}
+        style={{ ...eased, alignItems: "center", borderRadius: 10, flexDirection: "row", gap: 12, minHeight: 44, paddingHorizontal: 8 }}
       >
         <View style={{ alignItems: "center", height: 32, justifyContent: "center", width: 32 }}>
           <Image src={books} style={{ height: 20, tintColor: colors().muted, width: 20 }} />
@@ -274,11 +286,13 @@ export function SubjectSwitcher(props: { place: Place | undefined; size: number;
       role="button"
       accessibilityLabel={m().subjectSwitch(title())}
       onPress={platform.desktop ? undefined : () => open.set(true)}
+      {...pressed("plain", { shrink: !props.wide })}
       hoverStyle={props.wide ? { borderColor: colors().accent } : { backgroundColor: colors().line }}
       style={
         props.wide
           ? {
               // A card across the sidebar, as the web's: the mark, the name, and the arrows of a list that opens.
+              ...eased,
               alignItems: "center",
               backgroundColor: colors().surface,
               borderColor: colors().line,
@@ -291,6 +305,7 @@ export function SubjectSwitcher(props: { place: Place | undefined; size: number;
               width: "100%",
             }
           : {
+              ...eased,
               alignItems: "center",
               alignSelf: "flex-start",
               borderRadius: 10,

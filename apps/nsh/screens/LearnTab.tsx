@@ -13,7 +13,7 @@ import { markChanged, query } from "../lib/query.ts";
 import { learning, timeZone } from "../lib/rpc.ts";
 import { canBuy } from "../lib/store.ts";
 import { courseTitle, type Place, type PlaceSource, usePlace } from "../lib/subject.tsx";
-import { Action, colors, ErrorNote, Icon, Loaded, Muted, PullScroll, Quiet, Ring, Skeleton } from "../lib/ui.tsx";
+import { Action, colors, ErrorNote, eased, Icon, Loaded, Muted, PullScroll, pressed, Quiet, Ring, Skeleton } from "../lib/ui.tsx";
 import { CourseBar } from "./CourseMap.tsx";
 import { SubjectStart } from "./CourseTab.tsx";
 import { openFinished, sessionKey } from "./History.tsx";
@@ -51,7 +51,9 @@ function CourseHead(props: { place: Place; dash: GetDashboardResponse; ring: boo
         <Text
           role={props.place.learnerId ? undefined : "button"}
           onPress={props.place.learnerId ? undefined : () => openTab("progress")}
+          {...(props.place.learnerId ? {} : pressed("link"))}
           style={{
+            ...eased,
             color: colors().ink,
             flexShrink: 1,
             fontSize: platform.desktop ? 30 : 24,
@@ -194,7 +196,8 @@ function RecentSteps(props: { courseId: string; learnerId: string; visible: () =
                   onPress={() =>
                     nav.push({ name: "history", courseId: props.courseId, ...(props.learnerId && { learnerId: props.learnerId }) })
                   }
-                  style={{ color: colors().accent, fontSize: 13 }}
+                  {...pressed("link")}
+                  style={{ ...eased, color: colors().accent, fontSize: 13 }}
                 >
                   {m().seeAll}
                 </Text>
@@ -208,7 +211,12 @@ function RecentSteps(props: { courseId: string; learnerId: string; visible: () =
             {(session) => {
               const about = () => (session().task ? describeTask(session().task as Task) : undefined);
               return (
-                <View role={open(session()) ? "button" : undefined} onPress={open(session())}>
+                <View
+                  role={open(session()) ? "button" : undefined}
+                  onPress={open(session())}
+                  {...(open(session()) ? pressed("plain") : {})}
+                  style={eased}
+                >
                   <PathRow node={<PathNode state="done" passed={session().passed} />}>
                     <View style={{ alignItems: "center", flexDirection: "row", gap: 8, paddingHorizontal: 4 }}>
                       <Text style={{ color: colors().ink, flex: 1, fontSize: 14, numberOfLines: 1 }}>{about()?.title ?? ""}</Text>
@@ -322,8 +330,10 @@ function EssayLine(props: { essay: Essay; first: boolean }) {
     <View
       role="button"
       onPress={() => nav.push({ name: "session", sessionId: e().sessionId })}
+      {...pressed("plain")}
       hoverStyle={{ backgroundColor: colors().page }}
       style={{
+        ...eased,
         alignItems: "center",
         borderColor: colors().line,
         borderTopWidth: props.first ? 0 : 1,

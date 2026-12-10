@@ -7,7 +7,7 @@ import { errorText, type ItemKindName, language, m, tx } from "../lib/i18n.ts";
 import { nav } from "../lib/nav.ts";
 import { query } from "../lib/query.ts";
 import { isMovedOn, learning, timeZone } from "../lib/rpc.ts";
-import { Action, Card, colors, fieldStyle, headerStyle, Loaded, Muted, PullScroll, Quiet, Skeleton } from "../lib/ui.tsx";
+import { Action, Card, colors, eased, fieldStyle, headerStyle, Loaded, Muted, PullScroll, pressed, Quiet, Skeleton } from "../lib/ui.tsx";
 import { Header } from "./Header.tsx";
 import { ItemCard } from "./ItemCard.tsx";
 
@@ -228,7 +228,9 @@ export function ByHeart(props: { courseId: string }) {
                                 kind.set(k());
                                 limit.set(PAGE);
                               }}
+                              {...pressed("plain", { shrink: true })}
                               style={{
+                                ...eased,
                                 backgroundColor: k() === shown() ? colors()["accent-soft"] : colors().surface,
                                 borderRadius: 14,
                                 paddingHorizontal: 12,
@@ -325,7 +327,8 @@ export function ByHeart(props: { courseId: string }) {
                           <View
                             role="button"
                             onPress={() => nav.push({ name: "session", sessionId: h().id })}
-                            style={{ borderColor: colors().line, borderTopWidth: 1, gap: 2, paddingVertical: 8 }}
+                            {...pressed("plain")}
+                            style={{ ...eased, borderColor: colors().line, borderTopWidth: 1, gap: 2, paddingVertical: 8 }}
                           >
                             <View style={{ flexDirection: "row", gap: 10 }}>
                               <Text style={{ color: colors().muted, flex: 1, fontSize: 13 }}>
@@ -366,7 +369,9 @@ export function ItemChip(props: { item: ItemEntry; onOpen: () => void }) {
       role="button"
       accessibilityLabel={props.item.due ? `${props.item.text} · ${m().byHeartDueMark}` : props.item.text}
       onPress={props.onOpen}
+      {...pressed("plain", { shrink: true })}
       style={{
+        ...eased,
         alignItems: "center",
         backgroundColor: tone().bg,
         borderColor: props.item.due ? colors().warn : tone().border,
@@ -397,7 +402,9 @@ function FilterChip(props: { label: string; filter: Filter; active: boolean; onP
       accessibilityLabel={props.label}
       accessibilityState={{ selected: props.active }}
       onPress={props.onPress}
+      {...pressed("plain", { shrink: true })}
       style={{
+        ...eased,
         alignItems: "center",
         backgroundColor: props.active ? colors()["accent-soft"] : colors().surface,
         borderColor: props.active ? colors().accent : colors().line,

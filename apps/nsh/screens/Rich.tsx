@@ -6,7 +6,7 @@ import { contentHtml, isPlain, pageHtml } from "../lib/content.ts";
 import { contentDocument, texDocument, type WholeTextRow } from "../lib/document.ts";
 import { tx } from "../lib/i18n.ts";
 import { SITE_URL } from "../lib/rpc.ts";
-import { colors } from "../lib/ui.tsx";
+import { colors, eased, pressed } from "../lib/ui.tsx";
 import { saySound, stopSaying } from "./Sounds.tsx";
 
 /**
@@ -104,7 +104,13 @@ function SayButton(props: { audio: string; label: string; fontSize: number }) {
           if (saying() === path) saying.set(undefined);
         });
       }}
-      style={{ paddingHorizontal: props.fontSize * 0.25, transform: [{ translateY: -props.fontSize * 0.1 }], verticalAlign: "middle" }}
+      {...pressed("link")}
+      style={{
+        ...eased,
+        paddingHorizontal: props.fontSize * 0.25,
+        transform: [{ translateY: -props.fontSize * 0.1 }],
+        verticalAlign: "middle",
+      }}
     >
       <View
         style={{
@@ -273,14 +279,7 @@ function WholeText(props: {
   );
 }
 
-function Document(props: {
-  label: string;
-  document: TextViewDocument;
-  figures?: readonly Figure[];
-  fontSize?: number;
-  bold?: boolean;
-  onPress?: () => void;
-}) {
+function Document(props: { label: string; document: TextViewDocument; figures?: readonly Figure[]; fontSize?: number; bold?: boolean }) {
   const size = props.fontSize ?? 16;
   const custom = (node: TextViewCustomNode): JSX.Element => {
     const at = node.attributes ?? {};
@@ -303,7 +302,7 @@ function Document(props: {
     return <Picture src={at.src ?? ""} alt={at.alt ?? ""} kind={at.kind ?? "word"} fontSize={size} />;
   };
   return (
-    <View accessibilityLabel={props.label} onPress={props.onPress} style={{ alignSelf: "stretch" }}>
+    <View accessibilityLabel={props.label} style={{ alignSelf: "stretch" }}>
       <TextView document={props.document} renderCustom={custom} styles={styles(size, props.bold)} />
     </View>
   );
@@ -311,7 +310,8 @@ function Document(props: {
 
 /**
  * Rich shows a content text: as a native text where it is plain, which is cheap, as a native document where a native
- * text view can show it, typesetting its math and drawing its figures, and otherwise in a web view.
+ * text view can show it, typesetting its math and drawing its figures, and otherwise in a web view. `onPress` is
+ * for a web view, which keeps the touches on it: a native text leaves a press to what it is in, which shows the press.
  */
 export function Rich(props: {
   source: string;
@@ -341,21 +341,11 @@ export function Rich(props: {
             />
           }
         >
-          {(doc) => (
-            <Document
-              label={props.source}
-              document={doc()}
-              figures={props.figures}
-              fontSize={props.fontSize}
-              bold={props.bold}
-              onPress={props.onPress}
-            />
-          )}
+          {(doc) => <Document label={props.source} document={doc()} figures={props.figures} fontSize={props.fontSize} bold={props.bold} />}
         </If>
       }
     >
       <Text
-        onPress={props.onPress}
         style={{
           color: colors().ink,
           fontSize: props.fontSize ?? 16,

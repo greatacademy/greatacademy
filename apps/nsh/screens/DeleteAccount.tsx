@@ -3,7 +3,7 @@ import { AlertDialog, NavPage } from "nsh/base";
 
 import { deleteAccount, hasPassword } from "../lib/auth.ts";
 import { errorText, m } from "../lib/i18n.ts";
-import { colors, ErrorNote, Field, FormPage, headerStyle, Muted, Title } from "../lib/ui.tsx";
+import { colors, ErrorNote, eased, Field, FormPage, headerStyle, Muted, pressed, Title } from "../lib/ui.tsx";
 import { Header } from "./Header.tsx";
 
 /**
@@ -51,7 +51,9 @@ export function DeleteAccount() {
         <Text
           role="button"
           onPress={() => !busy() && (password() || !needed()) && void submit()}
+          {...(busy() || (needed() && !password()) ? {} : pressed("plain", { shrink: true, tint: colors().bad }))}
           style={{
+            ...eased,
             borderColor: colors().bad,
             borderRadius: 8,
             borderWidth: 1,

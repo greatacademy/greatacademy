@@ -5,7 +5,7 @@ import { m } from "../lib/i18n.ts";
 import { nav } from "../lib/nav.ts";
 import { query } from "../lib/query.ts";
 import { learning } from "../lib/rpc.ts";
-import { Card, colors, headerStyle, Loaded, Muted, PullScroll, Skeleton } from "../lib/ui.tsx";
+import { Card, colors, eased, headerStyle, Loaded, Muted, PullScroll, pressed, Skeleton } from "../lib/ui.tsx";
 import { Header } from "./Header.tsx";
 import { describeTask } from "./TaskCard.tsx";
 
@@ -67,7 +67,16 @@ export function HistoryLine(props: { courseId: string; session: FinishedSession;
     <View
       role={open() ? "button" : undefined}
       onPress={open()}
-      style={{ alignItems: "center", borderColor: colors().line, borderTopWidth: 1, flexDirection: "row", gap: 12, paddingVertical: 10 }}
+      {...(open() ? pressed("plain") : {})}
+      style={{
+        ...eased,
+        alignItems: "center",
+        borderColor: colors().line,
+        borderTopWidth: 1,
+        flexDirection: "row",
+        gap: 12,
+        paddingVertical: 10,
+      }}
     >
       <View style={{ backgroundColor: tone(), borderRadius: 4, height: 32, width: 4 }} />
       <View style={{ flex: 1, gap: 2 }}>

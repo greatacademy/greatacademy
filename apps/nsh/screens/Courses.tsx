@@ -11,14 +11,33 @@ import { query } from "../lib/query.ts";
 import { catalog, learning, timeZone } from "../lib/rpc.ts";
 import { token } from "../lib/session.ts";
 import { subjectsOf, tint } from "../lib/subject.tsx";
-import { Action, cellStyle, colors, ErrorNote, fieldStyle, Grid, headerStyle, Loaded, Muted, PullScroll, Segmented } from "../lib/ui.tsx";
+import {
+  Action,
+  cellStyle,
+  colors,
+  ErrorNote,
+  eased,
+  fieldStyle,
+  Grid,
+  headerStyle,
+  Loaded,
+  Muted,
+  PullScroll,
+  pressed,
+  Segmented,
+} from "../lib/ui.tsx";
 import { CourseRoadmap } from "./CourseRoadmap.tsx";
 import { Header } from "./Header.tsx";
 import { finishAt } from "./SubjectCards.tsx";
 
 function SignInButton() {
   return (
-    <Text role="button" onPress={() => nav.push({ name: "sign-in" })} style={{ color: colors().accent, fontSize: 15 }}>
+    <Text
+      role="button"
+      onPress={() => nav.push({ name: "sign-in" })}
+      {...pressed("link")}
+      style={{ ...eased, color: colors().accent, fontSize: 15 }}
+    >
       {m().signIn}
     </Text>
   );
@@ -78,7 +97,9 @@ function Chip(props: { label: string; active: boolean; onPress: () => void }) {
       role="button"
       accessibilityState={{ selected: props.active }}
       onPress={props.onPress}
+      {...pressed("plain", { shrink: true })}
       style={{
+        ...eased,
         backgroundColor: props.active ? colors()["accent-soft"] : colors().surface,
         borderColor: props.active ? colors().accent : colors().line,
         borderRadius: 999,
@@ -238,7 +259,8 @@ export function CourseList(props: { visible: () => boolean; choose?: Choosing; i
                               <View
                                 role={props.choose ? undefined : "button"}
                                 onPress={props.choose ? undefined : () => open(course().id)}
-                                style={{ ...cardStyle(), ...cellStyle }}
+                                {...(props.choose ? {} : pressed("plain"))}
+                                style={{ ...eased, ...cardStyle(), ...cellStyle }}
                               >
                                 <View style={{ alignItems: "flex-start", flexDirection: "row", gap: 12 }}>
                                   <Text style={{ color: colors().ink, flex: 1, fontSize: 17, fontWeight: "600" }}>
@@ -288,7 +310,8 @@ export function CourseList(props: { visible: () => boolean; choose?: Choosing; i
                                       <Text
                                         role="button"
                                         onPress={() => open(course().id)}
-                                        style={{ color: colors().accent, fontSize: 15 }}
+                                        {...pressed("link")}
+                                        style={{ ...eased, color: colors().accent, fontSize: 15 }}
                                       >
                                         {m().aboutCourse}
                                       </Text>

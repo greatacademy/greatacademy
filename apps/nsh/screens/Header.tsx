@@ -9,7 +9,7 @@ import { bareHome, HEADER_HEIGHT, headerInset, sidebarShown, windowControlsRight
 import { language, m } from "../lib/i18n.ts";
 import { nav } from "../lib/nav.ts";
 import { chooseLanguage, type LanguageChoice, languageChoice } from "../lib/prefs.ts";
-import { colors } from "../lib/ui.tsx";
+import { colors, eased, pressed } from "../lib/ui.tsx";
 
 /** LANGUAGE_ROOM is the room a page's header leaves at its right end for the language over it, in points. */
 const LANGUAGE_ROOM = 112;
@@ -67,8 +67,17 @@ export function LanguageMenu() {
               shown.set(false);
               chooseLanguage(c().value);
             }}
+            {...pressed("plain")}
             hoverStyle={{ backgroundColor: colors().line }}
-            style={{ alignItems: "center", borderRadius: 8, flexDirection: "row", gap: 8, paddingHorizontal: 10, paddingVertical: 8 }}
+            style={{
+              ...eased,
+              alignItems: "center",
+              borderRadius: 8,
+              flexDirection: "row",
+              gap: 8,
+              paddingHorizontal: 10,
+              paddingVertical: 8,
+            }}
           >
             <Text style={{ color: colors().ink, flex: 1, fontSize: 14 }}>{c().title}</Text>
             <If when={languageChoice() === c().value}>
@@ -112,8 +121,9 @@ export function Header(props: { title: string; right?: JSX.Element }) {
           accessibilityLabel={m().back}
           tooltip={m().back}
           onPress={() => nav.pop()}
+          {...pressed("plain", { shrink: true })}
           hoverStyle={{ backgroundColor: colors()["accent-soft"] }}
-          style={{ alignItems: "center", borderRadius: 8, height: 32, justifyContent: "center", marginLeft: -6, width: 32 }}
+          style={{ ...eased, alignItems: "center", borderRadius: 8, height: 32, justifyContent: "center", marginLeft: -6, width: 32 }}
         >
           <Image src={back} style={{ height: 18, tintColor: colors().accent, width: 18 }} />
         </View>

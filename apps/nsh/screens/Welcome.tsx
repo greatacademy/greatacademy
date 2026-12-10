@@ -4,7 +4,7 @@ import { NavPage } from "nsh/base";
 import logo from "../assets/logo.svg";
 import { m } from "../lib/i18n.ts";
 import { nav } from "../lib/nav.ts";
-import { Action, colors, headerStyle, Quiet } from "../lib/ui.tsx";
+import { Action, colors, eased, headerStyle, pressed, Quiet } from "../lib/ui.tsx";
 
 /** Welcome is the first page of someone signed out: what the app is, and the ways in. */
 export function Welcome() {
@@ -35,7 +35,8 @@ export function Welcome() {
           <Text
             role="button"
             onPress={() => nav.push({ name: "courses" })}
-            style={{ color: colors().accent, fontSize: 15, paddingVertical: 8, textAlign: "center" }}
+            {...pressed("link")}
+            style={{ ...eased, color: colors().accent, fontSize: 15, paddingVertical: 8, textAlign: "center" }}
           >
             {m().browseCourses}
           </Text>

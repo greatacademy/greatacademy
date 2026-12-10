@@ -5,7 +5,7 @@ import { Input } from "nsh/base";
 import { pageHtml, scriptValue } from "../lib/content.ts";
 import { m } from "../lib/i18n.ts";
 import { SITE_URL } from "../lib/rpc.ts";
-import { colors, fieldStyle, Muted } from "../lib/ui.tsx";
+import { colors, eased, fieldStyle, Muted, pressed } from "../lib/ui.tsx";
 import { connectMathKeyboard, KEYBOARD_STAND_IN } from "./MathKeyboard.tsx";
 
 // MathLive's own fonts and sounds are off: KaTeX's stylesheet already provides the fonts. Without MathLive, which the
@@ -107,7 +107,7 @@ export function MathField(props: {
       <If when={!props.disabled}>
         <View style={{ flexDirection: "row", flexWrap: "wrap", justifyContent: "space-between", gap: 8 }}>
           <Muted>{m().mathHint}</Muted>
-          <View role="button" onPress={() => asText.set(!asText())}>
+          <View role="button" onPress={() => asText.set(!asText())} {...pressed("link")} style={eased}>
             <Muted>{asText() ? m().mathAsField : m().mathAsText}</Muted>
           </View>
         </View>

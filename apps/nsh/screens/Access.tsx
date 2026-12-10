@@ -5,7 +5,7 @@ import { Link, NavPage } from "nsh/base";
 import { access, sendVerification, sessionUser, signOut } from "../lib/auth.ts";
 import { errorText, m } from "../lib/i18n.ts";
 import { SITE_URL } from "../lib/rpc.ts";
-import { Action, colors, FormPage, headerStyle, Muted, Title } from "../lib/ui.tsx";
+import { Action, colors, eased, FormPage, headerStyle, Muted, pressed, Title } from "../lib/ui.tsx";
 import { Header } from "./Header.tsx";
 import { InviteGuardian } from "./Settings.tsx";
 
@@ -30,7 +30,7 @@ function Refused() {
         <If when={!closed()}>
           <InviteGuardian />
         </If>
-        <Link href={`${SITE_URL}/settings`}>
+        <Link href={`${SITE_URL}/settings`} {...pressed("link")} style={eased}>
           <Text style={{ color: colors().accent }}>{m().settingsOnWeb}</Text>
         </Link>
         <Action label={m().signOut} onPress={signOut} />
@@ -74,11 +74,17 @@ function Verify() {
         <Text
           role="button"
           onPress={() => void resend()}
-          style={{ color: colors().accent, fontSize: 15, fontWeight: "600", paddingVertical: 6 }}
+          {...pressed("link")}
+          style={{ ...eased, color: colors().accent, fontSize: 15, fontWeight: "600", paddingVertical: 6 }}
         >
           {m().inboxResend}
         </Text>
-        <Text role="button" onPress={() => void signOut()} style={{ color: colors().muted, fontSize: 15, paddingVertical: 6 }}>
+        <Text
+          role="button"
+          onPress={() => void signOut()}
+          {...pressed("link")}
+          style={{ ...eased, color: colors().muted, fontSize: 15, paddingVertical: 6 }}
+        >
           {m().signOut}
         </Text>
       </FormPage>

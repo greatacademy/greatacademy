@@ -49,7 +49,7 @@ import { errorText, m, tx } from "../lib/i18n.ts";
 import { nav } from "../lib/nav.ts";
 import { isMovedOn, learning } from "../lib/rpc.ts";
 import { SubjectMark, usePlace } from "../lib/subject.tsx";
-import { Action, Card, colors, ErrorNote, headerStyle, Icon, Loaded, Muted, Quiet, Ring } from "../lib/ui.tsx";
+import { Action, Card, colors, ErrorNote, eased, feel, headerStyle, Icon, Loaded, Muted, pressed, Quiet, Ring } from "../lib/ui.tsx";
 import { AnswerInput, AnswerText, Prompt } from "./Answer.tsx";
 import { RecallMissed, RecallNext, RecallReviews } from "./ByHeart.tsx";
 import { Illustration } from "./Illustration.tsx";
@@ -147,8 +147,9 @@ function CloseButton(props: { size: number; onPress: () => void }) {
       role="button"
       accessibilityLabel={m().close}
       onPress={props.onPress}
+      {...pressed("plain", { shrink: true })}
       hoverStyle={{ backgroundColor: colors().line }}
-      style={{ alignItems: "center", borderRadius: 8, height: props.size, justifyContent: "center", width: props.size }}
+      style={{ ...eased, alignItems: "center", borderRadius: 8, height: props.size, justifyContent: "center", width: props.size }}
     >
       <Text style={{ color: colors().muted, fontSize: 22 }}>✕</Text>
     </View>
@@ -379,7 +380,8 @@ function ScenarioCard(props: { scenario: NonNullable<ProblemView["scenario"]> })
           accessibilityLabel={m().scenario}
           accessibilityState={{ expanded: open() }}
           onPress={() => open.set(!open())}
-          style={{ alignItems: "center", flexDirection: "row", justifyContent: "space-between" }}
+          {...pressed("plain")}
+          style={{ ...eased, alignItems: "center", flexDirection: "row", justifyContent: "space-between" }}
         >
           <Text style={{ color: colors().muted, fontSize: 13, fontWeight: "600" }}>{m().scenario}</Text>
           <Text style={{ color: colors().muted, fontSize: 14 }}>{open() ? "▾" : "▸"}</Text>
@@ -426,7 +428,8 @@ function Disclosure(props: { label: string; open: boolean; onToggle: () => void;
         accessibilityLabel={props.label}
         accessibilityState={{ expanded: props.open }}
         onPress={props.onToggle}
-        style={{ alignItems: "center", alignSelf: "flex-start", flexDirection: "row", gap: 6 }}
+        {...pressed("link")}
+        style={{ ...eased, alignItems: "center", alignSelf: "flex-start", flexDirection: "row", gap: 6 }}
       >
         <Text style={{ color: colors().muted, fontSize: 11 }}>{props.open ? "▼" : "▶"}</Text>
         <Text style={{ color: colors().muted, fontSize: 14, fontWeight: "500" }}>{props.label}</Text>
@@ -948,8 +951,10 @@ function ReferenceAsk(props: { asking: boolean; onToggle: () => void }) {
       accessibilityLabel={m().reference}
       accessibilityState={{ expanded: props.asking }}
       onPress={props.onToggle}
+      {...pressed("plain", { shrink: true })}
       hoverStyle={{ borderColor: colors().warn }}
       style={{
+        ...eased,
         alignItems: "center",
         borderColor: props.asking ? colors().warn : colors().line,
         borderRadius: 16,
@@ -1015,6 +1020,7 @@ function QuestionFlow(props: {
         response: skip ? "" : response(),
         skip,
       });
+      if (result.session && result.feedback && !skip) (result.feedback.correct ? feel.right : feel.wrong)();
       if (result.session) answered(result.feedback, result.session, skip ? "" : response(), result.item);
     } catch (e) {
       // The question was answered, or the session ended, on another device: what the session is now is shown instead.
@@ -1269,7 +1275,9 @@ function QuizFlow(props: {
                     accessibilityLabel={m().quizSlot(i + 1, done())}
                     accessibilityState={{ current: current ? "step" : false, disabled: busy() }}
                     onPress={() => !current && void go(i)}
+                    {...(current ? {} : pressed("plain", { shrink: true }))}
                     style={{
+                      ...eased,
                       alignItems: "center",
                       backgroundColor: current ? colors().accent : done() ? colors()["accent-soft"] : colors().surface,
                       borderColor: current || done() ? colors().accent : colors().line,

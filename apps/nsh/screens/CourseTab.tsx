@@ -11,7 +11,7 @@ import { nav } from "../lib/nav.ts";
 import { markChanged } from "../lib/query.ts";
 import { learning } from "../lib/rpc.ts";
 import { courseTitle, type Place, type PlaceSource, SubjectMark, tint, usePlace } from "../lib/subject.tsx";
-import { Action, Card, colors, ErrorNote, Icon, Loaded, Muted, PullScroll, Quiet, Skeleton } from "../lib/ui.tsx";
+import { Action, Card, colors, ErrorNote, eased, Icon, Loaded, Muted, PullScroll, pressed, Quiet, Skeleton } from "../lib/ui.tsx";
 import { CourseBar } from "./CourseMap.tsx";
 import { CardTitle, useDashboard } from "./SubjectCards.tsx";
 
@@ -141,7 +141,8 @@ function StartOver(props: { dash: GetDashboardResponse; learnerId: string; onDon
         role="button"
         accessibilityState={{ expanded: open() }}
         onPress={() => open.set(!open())}
-        style={{ alignItems: "center", flexDirection: "row", gap: 8 }}
+        {...pressed("plain")}
+        style={{ ...eased, alignItems: "center", flexDirection: "row", gap: 8 }}
       >
         <View style={{ flex: 1 }}>
           <CardTitle icon={arrowCounterClockwise} title={m().startOver} />

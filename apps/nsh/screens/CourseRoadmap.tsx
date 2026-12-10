@@ -3,7 +3,7 @@ import type { Course, Subject } from "@ga/proto/catalog/v1/catalog_pb";
 import { Canvas, computed, Path2D, platform, Scroll, signal, Text, View } from "nsh";
 import { m, tx } from "../lib/i18n.ts";
 import { tint } from "../lib/subject.tsx";
-import { colors } from "../lib/ui.tsx";
+import { colors, eased, pressed } from "../lib/ui.tsx";
 
 /** CanvasRenderingContext is the context a canvas draws with. */
 type CanvasRenderingContext = Parameters<Parameters<typeof Canvas>[0]["draw"]>[0];
@@ -89,7 +89,9 @@ export function CourseRoadmap(props: {
                         onPress={() => press(b().id)}
                         onMouseEnter={() => lit.set(b().id)}
                         onMouseLeave={() => lit.set(undefined)}
+                        {...pressed("plain", { shrink: true })}
                         style={{
+                          ...eased,
                           alignItems: "center",
                           backgroundColor: yours() ? shade().strong : shade().soft,
                           borderColor: yours() ? shade().strong : colors().line,

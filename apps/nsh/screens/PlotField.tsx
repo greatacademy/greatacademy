@@ -5,7 +5,7 @@ import { computed, signal, untracked, View, WebView, type WebViewRef } from "nsh
 import { pageHtml, scriptValue } from "../lib/content.ts";
 import { m } from "../lib/i18n.ts";
 import { SITE_URL } from "../lib/rpc.ts";
-import { colors, Muted } from "../lib/ui.tsx";
+import { colors, eased, Muted, pressed } from "../lib/ui.tsx";
 
 type Mark = readonly [number, number];
 
@@ -76,7 +76,7 @@ export function PlotField(props: {
           {m().plotMarked}: {marks().length} / {props.input.points}
         </Muted>
         <If when={!props.disabled && marks().length > 0}>
-          <View role="button" onPress={() => view?.injectJavaScript("clearMarks()")}>
+          <View role="button" onPress={() => view?.injectJavaScript("clearMarks()")} {...pressed("link")} style={eased}>
             <Muted>{m().plotClear}</Muted>
           </View>
         </If>

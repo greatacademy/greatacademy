@@ -17,9 +17,11 @@ import {
   Choice,
   colors,
   ErrorNote,
+  eased,
   FormPage,
   headerStyle,
   Muted,
+  pressed,
   Quiet,
   Segmented,
   Skeleton,
@@ -43,7 +45,9 @@ function PlanCard(props: { plan: Plan; price?: string; per: string; chosen: bool
       accessibilityLabel={tx(props.plan.title)}
       accessibilityState={{ checked: props.chosen, disabled: props.owned }}
       onPress={() => !props.owned && props.onPress()}
+      {...(props.owned ? {} : pressed("plain"))}
       style={{
+        ...eased,
         backgroundColor: colors().surface,
         borderColor: props.chosen ? colors().accent : colors().line,
         borderRadius: 12,
@@ -245,10 +249,20 @@ export function Plans() {
                 <Action label={b().subscribe} disabled={!ready()} onPress={() => void buy()} />
                 <Quiet label={b().restore} disabled={busy()} onPress={() => void restore()} />
                 <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 16, justifyContent: "center" }}>
-                  <Text role="link" onPress={() => void openWeb("/legal/terms")} style={{ color: colors().accent, fontSize: 14 }}>
+                  <Text
+                    role="link"
+                    onPress={() => void openWeb("/legal/terms")}
+                    {...pressed("link")}
+                    style={{ ...eased, color: colors().accent, fontSize: 14 }}
+                  >
                     {b().terms}
                   </Text>
-                  <Text role="link" onPress={() => void openWeb("/legal/privacy")} style={{ color: colors().accent, fontSize: 14 }}>
+                  <Text
+                    role="link"
+                    onPress={() => void openWeb("/legal/privacy")}
+                    {...pressed("link")}
+                    style={{ ...eased, color: colors().accent, fontSize: 14 }}
+                  >
                     {b().privacy}
                   </Text>
                 </View>

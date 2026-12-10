@@ -5,7 +5,7 @@ import { errorText, m, tx } from "../lib/i18n.ts";
 import { nav } from "../lib/nav.ts";
 import { markChanged, query } from "../lib/query.ts";
 import { learning, timeZone } from "../lib/rpc.ts";
-import { Action, Card, colors, ErrorNote, Muted, Quiet, Skeleton, Toggle } from "../lib/ui.tsx";
+import { Action, Card, colors, ErrorNote, feel, Muted, Quiet, Skeleton, Toggle } from "../lib/ui.tsx";
 import { isDenied, pcmOf, VoiceSession, voiceAvailable, wavOf } from "../lib/voice.ts";
 import { Bar } from "./SubjectCards.tsx";
 
@@ -182,6 +182,7 @@ export function SpeechFlow(props: {
         return "again";
       }
       if (!res.session) return "again";
+      if (res.feedback) (res.feedback.correct ? feel.right : feel.wrong)();
       props.onAnswered(res.feedback, res.session, res.feedback?.heard ?? "");
       return "done";
     } catch (e) {
