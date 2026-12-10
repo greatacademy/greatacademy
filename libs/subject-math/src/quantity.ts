@@ -65,6 +65,7 @@ const symbols: Readonly<Record<string, { readonly factor: Q; readonly dim: Dimen
     rad: u(1, none, false),
     "°": u("0.017453292519943295", none, false),
     sr: u(1, none, false),
+    "%": u("0.01", none, false),
   };
 })();
 
@@ -116,6 +117,7 @@ export function normalizeUnitText(text: string): string {
       .replace(/\^\s*\{([^{}]*)\}/g, "^$1");
   s = s
     .replace(/\{\}\^\{?\\circ\}?|\^\{?\\circ\}?|\\degree|\\textdegree/g, "°")
+    .replace(/\\%/g, "%")
     .replace(/\\Omega|Ω/g, "Ω")
     .replace(/\\mu\s*|μ/g, "µ")
     .replace(/\\(?:cdot|times|bullet|centerdot)|[·⋅×*•]/g, "·")
@@ -152,7 +154,7 @@ export function parseUnit(text: string): Unit {
       i++;
       return u;
     }
-    const m = /^(?:°C|[A-Za-zΩµ°]+)/.exec(s.slice(i));
+    const m = /^(?:°C|%|[A-Za-zΩµ°]+)/.exec(s.slice(i));
     if (!m) throw new UnitParseError(`unexpected ${s.slice(i)}`);
     i += m[0].length;
     const u = symbol(m[0]);
@@ -289,6 +291,7 @@ const figures = (n: number): Text => t(`Round the answer to ${n} significant fig
 export function unitLatex(unit: string): string {
   if (unit === "°C") return "{}^{\\circ}\\mathrm{C}";
   if (unit === "°") return "^{\\circ}";
+  if (unit === "%") return "\\%";
   const body = unit
     .replace(/\^(-?\d+)/g, "^{$1}")
     .replace(/·/g, "\\cdot ")
@@ -311,7 +314,7 @@ export function formatDecimal(v: Q, places: number): string {
 
 /** quantityLatex writes a value and its unit as LaTeX, such as "12.5\ \mathrm{m/s^{2}}", the way a learner may type it. */
 export function quantityLatex(value: string, unit: string): string {
-  return unit === "" ? value : unit === "°" ? `${value}^{\\circ}` : `${value}\\ ${unitLatex(unit)}`;
+  return unit === "" ? value : unit === "°" ? `${value}^{\\circ}` : unit === "%" ? `${value}\\%` : `${value}\\ ${unitLatex(unit)}`;
 }
 
 function obj(expected: Json): Record<string, Json> {

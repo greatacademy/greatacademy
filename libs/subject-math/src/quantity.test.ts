@@ -103,6 +103,9 @@ describe("formatting", () => {
   it("reads angles in degrees and converts them to radians", () => {
     expect(check({ value: "37", unit: "°" }, "37^{\\circ}").correct).toBe(true);
     expect(check({ value: "37", unit: "°" }, "37°").correct).toBe(true);
+    expect(check({ value: "2.5", unit: "%" }, "2.5\\%").correct).toBe(true);
+    expect(check({ value: "2.5", unit: "%" }, "2.5%").correct).toBe(true);
+    expect(check({ value: "2.5", unit: "%" }, "25%").correct).toBe(false);
     expect(check({ value: "180", unit: "°" }, "3.1416\\ \\mathrm{rad}").correct).toBe(true);
     expect(check({ value: "37", unit: "°" }, "53^{\\circ}").correct).toBe(false);
   });
