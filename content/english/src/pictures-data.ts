@@ -4271,6 +4271,23 @@ export const notDrawn: readonly string[] = [
   "stammer",
   "chatter",
   "prattle",
+  "babble",
+  "jabber",
+  "blab",
+  "banter",
+  "quip",
+  "retort",
+  "abide",
+  "heed",
+  "waive",
+  "summon",
+  "truant",
+  "freshman",
+  "sophomore",
+  "dropout",
+  "alumni",
+  "shoplift",
+  "vandal",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
