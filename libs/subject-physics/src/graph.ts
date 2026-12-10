@@ -42,7 +42,7 @@ const width = 250;
 const height = 170;
 const left = 34;
 const top = 24;
-const right = 44;
+const right = 50;
 const bottom = 22;
 
 const round = (x: number) => Math.round(x * 100) / 100;
@@ -61,7 +61,7 @@ const offsets: Record<Compass, Point> = {
 
 const anchors: Record<Compass, string> = { n: "middle", s: "middle", e: "start", ne: "start", se: "start", w: "end", nw: "end", sw: "end" };
 
-/** graph draws a graph of one quantity against another as a self-contained SVG in `currentColor`. */
+/** graph draws a graph of one quantity against another as a self-contained SVG in `currentColor`, its axes ending in arrowheads. */
 export function graph(view: GraphView, marks: readonly GraphMark[]): string {
   const { xMax, xStep, yMin, yMax, yStep } = view;
   const sx = (x: number) => round(left + (x / xMax) * width);
@@ -88,10 +88,15 @@ export function graph(view: GraphView, marks: readonly GraphMark[]): string {
   }
   grid += "</g>";
   numbers += `<text x="${sx(0) - 5}" y="${sy(y0) + 13}" text-anchor="end">0</text>`;
-  numbers += `<text x="${sx(xMax) + 8}" y="${sy(y0) + 4}" font-size="12" text-anchor="start">${view.xName}</text>`;
-  numbers += `<text x="${sx(0)}" y="${sy(yMax) - 9}" font-size="12">${view.yName}</text>`;
+  const [ex, ey] = [sx(xMax) + 14, sy(yMax) - 14];
+  numbers += `<text x="${ex + 4}" y="${sy(y0) + 4}" font-size="12" text-anchor="start">${view.xName}</text>`;
+  numbers += `<text x="${sx(0) + 8}" y="${ey + 6}" font-size="12" text-anchor="start">${view.yName}</text>`;
   numbers += "</g>";
-  const axes = `<line x1="${sx(0)}" y1="${sy(y0)}" x2="${sx(xMax) + 4}" y2="${sy(y0)}"/><line x1="${sx(0)}" y1="${sy(yMin)}" x2="${sx(0)}" y2="${sy(yMax) - 4}"/>`;
+  // Both axes end in an arrowhead that points the way their quantity grows.
+  const axes =
+    `<line x1="${sx(0)}" y1="${sy(y0)}" x2="${ex - 2}" y2="${sy(y0)}"/><line x1="${sx(0)}" y1="${sy(yMin)}" x2="${sx(0)}" y2="${ey + 2}"/>` +
+    `<polygon points="${ex},${sy(y0)} ${ex - 8},${sy(y0) - 3.5} ${ex - 8},${sy(y0) + 3.5}" fill="currentColor" stroke="none"/>` +
+    `<polygon points="${sx(0)},${ey} ${sx(0) - 3.5},${ey + 8} ${sx(0) + 3.5},${ey + 8}" fill="currentColor" stroke="none"/>`;
 
   let areas = "";
   let body = "";

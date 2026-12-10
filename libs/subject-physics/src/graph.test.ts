@@ -32,6 +32,7 @@ describe("graph", () => {
     expect(figureIssue({ svg, alt: t("A graph", "图像") })).toBeUndefined();
     expect(svg).toContain(">t/s<");
     expect(svg).toContain(">−10<");
+    expect(svg.match(/<polygon/g)).toHaveLength(3);
   });
 
   it("scales each axis on its own", () => {
