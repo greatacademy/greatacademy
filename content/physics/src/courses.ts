@@ -2053,4 +2053,110 @@ export const physicsCourses: readonly CourseDef[] = [
       },
     ],
   },
+  {
+    id: "classical-mechanics",
+    title: t("Classical Mechanics", "理论力学"),
+    description: t(
+      "The upper-division course in mechanics: drag and variable mass, damped and driven oscillations, the calculus of variations, Lagrangian and Hamiltonian mechanics, orbits, rotating frames, rigid bodies and normal modes.",
+      "大学高年级的力学课程：阻力与变质量、阻尼与受迫振动、变分法、拉格朗日力学与哈密顿力学、轨道、转动参考系、刚体和简正模式。",
+    ),
+    group: t("University", "大学"),
+    requires: [
+      { subject: "math", course: "multivariable-calculus" },
+      { subject: "math", course: "differential-equations" },
+      { subject: "math", course: "linear-algebra", alongside: true },
+    ],
+    units: [
+      {
+        title: t("Newtonian Mechanics Revisited", "再论牛顿力学"),
+        modules: [
+          {
+            title: t("Drag and variable mass", "阻力与变质量"),
+            topics: ["motion-with-drag", "linear-and-quadratic-drag", "impulse-by-integration", "rockets-and-variable-mass"],
+          },
+        ],
+      },
+      {
+        title: t("Damped and Driven Oscillations", "阻尼振动与受迫振动"),
+        modules: [
+          {
+            title: t("Damping and resonance", "阻尼与共振"),
+            topics: ["damped-and-driven-oscillations", "regimes-of-damping", "energy-decay-and-the-q-factor", "driven-oscillations"],
+          },
+        ],
+      },
+      {
+        title: t("The Calculus of Variations", "变分法"),
+        modules: [
+          {
+            title: t("Functionals and the Euler–Lagrange equation", "泛函与欧拉–拉格朗日方程"),
+            topics: ["calculus-of-variations"],
+          },
+        ],
+      },
+      {
+        title: t("Lagrangian Mechanics", "拉格朗日力学"),
+        modules: [
+          {
+            title: t("Lagrangians", "拉格朗日量"),
+            topics: ["generalized-coordinates", "writing-lagrangians", "lagrangian-equations-of-motion"],
+          },
+          {
+            title: t("Symmetry and conservation", "对称性与守恒量"),
+            topics: ["cyclic-coordinates-and-conserved-momenta"],
+          },
+        ],
+      },
+      {
+        title: t("Central Forces and Orbits", "有心力与轨道"),
+        modules: [
+          {
+            title: t("Orbits", "轨道"),
+            topics: ["effective-potential", "stability-of-circular-orbits", "kepler-orbits", "hohmann-transfers"],
+          },
+        ],
+      },
+      {
+        title: t("Non-inertial Frames", "非惯性系"),
+        modules: [
+          {
+            title: t("Rotating frames", "转动参考系"),
+            topics: ["centrifugal-and-coriolis-forces", "foucault-pendulum-and-falling-bodies"],
+          },
+        ],
+      },
+      {
+        title: t("Rigid Bodies", "刚体"),
+        modules: [
+          {
+            title: t("Rotation in three dimensions", "三维转动"),
+            topics: ["the-inertia-tensor", "eulers-equations", "free-symmetric-top", "heavy-symmetric-top"],
+          },
+        ],
+      },
+      {
+        title: t("Coupled Oscillations and Normal Modes", "耦合振动与简正模式"),
+        modules: [
+          {
+            title: t("Normal modes", "简正模式"),
+            topics: ["coupled-oscillators", "normal-modes-and-beats", "small-oscillations-about-equilibrium", "chain-of-masses"],
+          },
+        ],
+      },
+      {
+        title: t("Hamiltonian Mechanics", "哈密顿力学"),
+        modules: [
+          {
+            title: t("Hamilton's formulation", "哈密顿表述"),
+            topics: [
+              "legendre-transform-and-the-hamiltonian",
+              "hamiltons-equations",
+              "poisson-brackets",
+              "phase-space-and-liouvilles-theorem",
+            ],
+          },
+        ],
+      },
+    ],
+  },
 ];
