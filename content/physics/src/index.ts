@@ -229,6 +229,14 @@ import {
   gaokaoLabRefractiveIndexOfGlass,
 } from "./topics/gaokao-experiments-2.ts";
 import {
+  gaokaoLabAmmeterInsideOrOutside,
+  gaokaoLabBoylesLaw,
+  gaokaoLabCapacitorDischarge,
+  gaokaoLabCentripetalForce,
+  gaokaoLabParallelogramOfForces,
+  gaokaoLabTransformer,
+} from "./topics/gaokao-experiments-3.ts";
+import {
   gaokaoBlockOnABoard,
   gaokaoCollisionsWithASpring,
   gaokaoConveyorBelts,
@@ -923,6 +931,12 @@ export const physics: SubjectDef = {
     gaokaoCarOnABankedBend,
     gaokaoBlockOnAMovableArc,
     gaokaoLoadOnARope,
+    gaokaoLabParallelogramOfForces,
+    gaokaoLabCentripetalForce,
+    gaokaoLabBoylesLaw,
+    gaokaoLabTransformer,
+    gaokaoLabCapacitorDischarge,
+    gaokaoLabAmmeterInsideOrOutside,
     linearAndQuadraticDrag,
     rocketsAndVariableMass,
     regimesOfDamping,

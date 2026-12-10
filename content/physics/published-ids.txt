@@ -189,6 +189,10 @@ topic gaokao-hall-effect exam-question harder-exam-question
 topic gaokao-hydrogen-lines-and-metals exam-question harder-exam-question
 topic gaokao-ideal-transformer exam-question harder-exam-question
 topic gaokao-inflating-and-pumping-out exam-question harder-exam-question
+topic gaokao-lab-ammeter-inside-or-outside exam-question harder-exam-question
+topic gaokao-lab-boyles-law exam-question harder-exam-question
+topic gaokao-lab-capacitor-discharge exam-question harder-exam-question
+topic gaokao-lab-centripetal-force exam-question harder-exam-question
 topic gaokao-lab-converting-a-galvanometer exam-question harder-exam-question
 topic gaokao-lab-double-slit exam-question harder-exam-question
 topic gaokao-lab-emf-and-internal-resistance exam-question harder-exam-question
@@ -197,12 +201,14 @@ topic gaokao-lab-momentum-conservation exam-question harder-exam-question
 topic gaokao-lab-newtons-second-law exam-question harder-exam-question
 topic gaokao-lab-ohmmeter exam-question harder-exam-question
 topic gaokao-lab-oil-film exam-question harder-exam-question
+topic gaokao-lab-parallelogram-of-forces exam-question harder-exam-question
 topic gaokao-lab-pendulum exam-question harder-exam-question
 topic gaokao-lab-projectile-motion exam-question harder-exam-question
 topic gaokao-lab-refractive-index-of-glass exam-question harder-exam-question
 topic gaokao-lab-resistivity exam-question harder-exam-question
 topic gaokao-lab-spring-constant exam-question harder-exam-question
 topic gaokao-lab-ticker-tape exam-question harder-exam-question
+topic gaokao-lab-transformer exam-question harder-exam-question
 topic gaokao-light-in-a-semicircular-block exam-question harder-exam-question
 topic gaokao-load-on-a-rope exam-question harder-exam-question
 topic gaokao-mercury-in-a-tube exam-question harder-exam-question

@@ -1019,6 +1019,8 @@ export const physicsCourses: readonly CourseDef[] = [
               "gaokao-lab-pendulum",
               "gaokao-lab-projectile-motion",
               "gaokao-lab-momentum-conservation",
+              "gaokao-lab-parallelogram-of-forces",
+              "gaokao-lab-centripetal-force",
             ],
           },
           {
@@ -1028,11 +1030,14 @@ export const physicsCourses: readonly CourseDef[] = [
               "gaokao-lab-emf-and-internal-resistance",
               "gaokao-lab-converting-a-galvanometer",
               "gaokao-lab-ohmmeter",
+              "gaokao-lab-ammeter-inside-or-outside",
+              "gaokao-lab-capacitor-discharge",
+              "gaokao-lab-transformer",
             ],
           },
           {
             title: t("Experiments of heat", "热学实验"),
-            topics: ["gaokao-lab-oil-film"],
+            topics: ["gaokao-lab-oil-film", "gaokao-lab-boyles-law"],
           },
           {
             title: t("Experiments of optics", "光学实验"),
