@@ -2546,4 +2546,119 @@ export const physicsCourses: readonly CourseDef[] = [
       },
     ],
   },
+  {
+    id: "thermal-and-statistical-physics",
+    title: t("Thermal and Statistical Physics", "热学与统计物理"),
+    description: t(
+      "The upper-division course in thermal physics: heat engines, entropy and the second law from counting states, Boltzmann statistics, free energy and phase transitions, chemical equilibrium, quantum statistics, the Ising model and transport.",
+      "大学高年级的热学与统计物理课程：热机、由计数微观状态得到的熵与热力学第二定律、玻尔兹曼统计、自由能与相变、化学平衡、量子统计、伊辛模型和输运过程。",
+    ),
+    group: t("University", "大学"),
+    requires: [
+      { subject: "math", course: "multivariable-calculus" },
+      { subject: "math", course: "probability-and-statistics" },
+    ],
+    units: [
+      {
+        title: t("Energy and Heat Engines", "能量与热机"),
+        modules: [
+          {
+            title: t("Heat capacities", "热容"),
+            topics: ["heat-capacities-and-degrees-of-freedom"],
+          },
+          {
+            title: t("Engines and refrigerators", "热机与制冷机"),
+            topics: ["otto-and-diesel-cycles", "rankine-cycle-and-steam-engines", "refrigeration-cycles"],
+          },
+        ],
+      },
+      {
+        title: t("The Second Law", "热力学第二定律"),
+        modules: [
+          {
+            title: t("Multiplicity", "微观状态数"),
+            topics: ["two-state-systems-and-multiplicity", "einstein-solid", "interacting-systems-and-equilibrium"],
+          },
+          {
+            title: t("Entropy", "熵"),
+            topics: ["entropy-as-k-ln-omega"],
+          },
+        ],
+      },
+      {
+        title: t("Interactions and Implications", "相互作用及其推论"),
+        modules: [
+          {
+            title: t("Temperature and pressure from entropy", "由熵得到温度和压强"),
+            topics: ["temperature-from-entropy", "entropy-of-an-ideal-gas", "pressure-and-chemical-potential"],
+          },
+          {
+            title: t("Paramagnetism", "顺磁性"),
+            topics: ["paramagnetism-from-statistics"],
+          },
+        ],
+      },
+      {
+        title: t("Boltzmann Statistics", "玻尔兹曼统计"),
+        modules: [
+          {
+            title: t("The partition function", "配分函数"),
+            topics: ["boltzmann-factor-and-partition-function", "average-energy-and-equipartition", "thermal-fluctuations"],
+          },
+          {
+            title: t("Speeds of molecules", "分子的速率"),
+            topics: ["maxwell-speed-distribution"],
+          },
+        ],
+      },
+      {
+        title: t("Free Energy and Chemical Thermodynamics", "自由能与化学热力学"),
+        modules: [
+          {
+            title: t("Free energy and phases", "自由能与相"),
+            topics: ["helmholtz-and-gibbs-free-energies", "phase-stability-and-free-energy", "clausius-clapeyron-and-phase-diagrams"],
+          },
+          {
+            title: t("Real gases", "实际气体"),
+            topics: ["van-der-waals-gas", "maxwell-construction"],
+          },
+          {
+            title: t("Mixtures and reactions", "混合物与化学反应"),
+            topics: ["dilute-solutions-and-osmotic-pressure", "chemical-equilibrium-and-equilibrium-constant"],
+          },
+        ],
+      },
+      {
+        title: t("Quantum Statistics", "量子统计"),
+        modules: [
+          {
+            title: t("Bosons and fermions", "玻色子与费米子"),
+            topics: ["quantum-statistics", "degenerate-fermi-gas", "bose-einstein-condensation"],
+          },
+          {
+            title: t("Photons and phonons", "光子与声子"),
+            topics: ["blackbody-radiation-from-statistics", "debye-theory-of-solids"],
+          },
+        ],
+      },
+      {
+        title: t("Interacting Particles", "相互作用的粒子"),
+        modules: [
+          {
+            title: t("The Ising model", "伊辛模型"),
+            topics: ["ising-model-mean-field"],
+          },
+        ],
+      },
+      {
+        title: t("Transport", "输运过程"),
+        modules: [
+          {
+            title: t("Collisions and transport", "碰撞与输运"),
+            topics: ["mean-free-path", "viscosity-and-thermal-conductivity", "diffusion-and-random-walks"],
+          },
+        ],
+      },
+    ],
+  },
 ];

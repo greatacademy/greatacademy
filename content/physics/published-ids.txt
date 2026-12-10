@@ -12,6 +12,7 @@ course physics-hs-selective
 course physics-middle-1
 course physics-middle-2
 course quantum-mechanics
+course thermal-and-statistical-physics
 course university-physics-1
 course university-physics-2
 topic acceleration acceleration-from-velocities final-velocity-from-acceleration speeding-up-or-slowing-down
@@ -44,6 +45,7 @@ topic blackbody-radiation-and-energy-quanta blackbody-radiation energy-of-a-quan
 topic blackbody-radiation-from-statistics number-of-photons-in-blackbody-radiation peak-of-the-planck-spectrum stefan-boltzmann-law-derived
 topic bohr-model counting-spectral-lines energy-levels-of-hydrogen photons-from-transitions
 topic boltzmann-factor-and-partition-function boltzmann-factor-with-degeneracy partition-function-and-probabilities rotational-level-populations
+topic bose-einstein-condensation condensate-fraction condensation-temperature density-for-condensation
 topic boundary-conditions-in-electrodynamics field-across-a-dielectric-boundary surface-charge-from-a-jump-in-e surface-current-from-a-jump-in-b
 topic boyles-law boyles-law-calculations isotherms-on-a-p-v-graph p-against-1-over-v
 topic brownian-motion-and-molecular-forces brownian-motion force-between-molecules potential-energy-between-molecules
@@ -64,7 +66,9 @@ topic chain-of-masses frequency-of-a-wave-on-a-chain highest-frequency-of-a-chai
 topic changes-of-state-in-daily-life absorbs-or-gives-out-heat name-the-change-of-state the-water-cycle
 topic charles-and-gay-lussacs-laws constant-pressure-gas constant-volume-gas v-t-and-p-t-graphs
 topic chasing-and-meeting braking-to-avoid-a-collision greatest-separation-before-catching-up time-to-catch-up
+topic chemical-equilibrium-and-equilibrium-constant degree-of-dissociation equilibrium-constant-from-gibbs-free-energy van-t-hoff-equation
 topic circular-motion-in-a-magnetic-field how-radius-and-period-change period-of-the-circle radius-of-the-circle
+topic clausius-clapeyron-and-phase-diagrams boiling-point-at-another-pressure slope-of-a-phase-boundary vapor-pressure-and-temperature
 topic collisions-in-the-centre-of-mass-frame energy-available-in-a-collision from-cm-to-lab-angles largest-deflection-of-a-heavy-projectile
 topic combinations-of-resistors current-in-a-combination resistance-of-a-combination voltage-in-a-combination
 topic comparing-orbits higher-and-lower-orbits ratio-of-orbital-speeds same-orbit-different-masses
@@ -90,6 +94,7 @@ topic cyclic-coordinates-and-conserved-momenta angular-speed-from-a-conserved-mo
 topic cyclotron frequency-of-a-cyclotron maximum-energy-from-a-cyclotron turns-in-a-cyclotron
 topic damped-and-driven-oscillations amplitude-decay-with-damping damping-constant-from-a-graph resonance-and-the-q-factor
 topic damping-and-resonance effects-of-damping examples-of-damping-and-resonance resonance
+topic debye-theory-of-solids debye-t-cubed-law debye-temperature heat-to-warm-a-cold-solid
 topic degenerate-fermi-gas degeneracy-pressure fermi-energy-of-a-metal fermi-temperature
 topic degenerate-perturbation-theory good-states linear-stark-effect splitting-of-a-degenerate-level
 topic delta-function-well bound-state-of-a-delta-well size-of-a-delta-bound-state transmission-past-a-delta-well
@@ -97,6 +102,8 @@ topic density density-from-mass-and-volume mass-from-density-and-volume volume-f
 topic describing-alternating-current power-with-alternating-current reading-an-ac-graph rms-values
 topic dielectrics capacitance-with-a-dielectric how-dielectrics-work partly-filled-capacitor
 topic diffraction-of-light interference-or-diffraction-pattern single-slit-diffraction-pattern when-light-diffracts
+topic diffusion-and-random-walks diffusion-coefficient-of-a-gas ficks-law random-walk-spreading
+topic dilute-solutions-and-osmotic-pressure boiling-and-freezing-point-shifts osmotic-pressure vapor-pressure-of-a-solution
 topic dirac-notation-and-hilbert-space normalizing-a-state-vector probability-from-an-inner-product rules-of-dirac-notation
 topic dispersion-and-colour colour-of-an-object-in-coloured-light dispersion-and-primary-colours
 topic dispersion-and-the-plasma-frequency electron-density-from-reflection phase-and-group-velocity-in-a-plasma plasma-frequency
@@ -309,6 +316,7 @@ topic intensity-of-a-wave intensity-and-amplitude intensity-at-another-distance 
 topic interacting-systems-and-equilibrium most-probable-energy-split multiplicity-of-two-solids probability-of-an-energy-split
 topic internal-energy-middle heat-temperature-and-internal-energy what-internal-energy-is work-or-heat-transfer
 topic invisible-light infrared-or-ultraviolet properties-of-invisible-light
+topic ising-model-mean-field energy-of-an-ising-chain mean-field-critical-temperature mean-field-magnetization
 topic joules-law-middle heat-from-joules-law heater-settings the-heating-effect-of-current
 topic kepler-orbits eccentricity-of-an-orbit semimajor-axis-from-a-speed speeds-at-periapsis-and-apoapsis
 topic keplers-laws keplers-first-and-second-laws period-of-an-elliptical-orbit speeds-at-perihelion-and-aphelion
@@ -344,8 +352,10 @@ topic mass-of-a-planet density-from-a-low-orbit mass-from-an-orbit mass-from-sur
 topic mass-on-a-spring changing-the-mass-on-a-spring period-of-a-mass-on-a-spring spring-constant-from-the-period
 topic mass-spectrometer isotopes-side-by-side mass-from-a-landing-point radius-in-a-mass-spectrometer
 topic matter-waves de-broglie-wavelength wave-particle-duality wavelength-of-accelerated-electrons
+topic maxwell-construction lever-rule-on-a-flat-isotherm reduced-van-der-waals-equation vapor-pressure-from-equal-areas
 topic maxwell-speed-distribution fraction-of-molecules-in-a-speed-range most-probable-speed three-characteristic-speeds
 topic maxwells-equations displacement-current magnetic-field-between-charging-plates maxwells-four-equations
+topic mean-free-path mean-free-path-of-a-gas-molecule pressure-for-a-given-mean-free-path time-between-collisions
 topic measurement-and-uncertainty mean-of-repeated-readings percentage-uncertainty reading-a-ruler
 topic measuring-average-speed average-speed-down-a-ramp average-speed-from-a-timetable average-speed-with-a-stop
 topic measuring-density density-of-a-liquid density-of-a-solid errors-in-measuring-density
@@ -390,6 +400,7 @@ topic ohms-law-in-circuits-middle meters-when-the-slider-moves parallel-circuit-
 topic ohms-law-middle meaning-of-ohms-law resistance-from-an-i-u-graph using-ohms-law
 topic operators-and-commutators commutators-of-position-and-momentum hermitian-operators kinetic-energy-of-a-gaussian-packet
 topic orbital-angular-momentum algebra-of-angular-momentum angle-of-the-angular-momentum-vector spread-of-a-transverse-component
+topic otto-and-diesel-cycles diesel-cycle-efficiency otto-cycle-efficiency temperatures-in-an-otto-cycle
 topic parallel-circuits current-divider parallel-circuit-currents resistors-in-parallel
 topic paramagnetism-from-statistics curies-law fraction-of-dipoles-aligned magnetization-of-a-two-state-paramagnet
 topic partial-waves-and-the-born-approximation born-approximation-for-a-yukawa-potential s-wave-scattering-from-a-hard-sphere the-optical-theorem
@@ -401,6 +412,7 @@ topic pauli-principle-and-x-ray-spectra cutoff-wavelength-of-x-rays electron-con
 topic period-doubling-and-bifurcation-diagrams feigenbaums-constant period-of-an-attractor repeat-time-of-a-periodic-attractor
 topic phase-portraits-and-poincare-sections amplitude-from-the-speed-at-the-bottom motion-on-the-separatrix reading-a-poincare-section
 topic phase-space-and-liouvilles-theorem energy-after-a-slow-change liouvilles-theorem phase-space-area-of-an-oscillator
+topic phase-stability-and-free-energy gibbs-free-energy-and-pressure graphite-and-diamond temperature-where-two-phases-swap
 topic photoelectric-effect cutoff-frequency einsteins-photoelectric-equation laws-of-the-photoelectric-effect
 topic photon-momentum compton-effect force-of-light momentum-of-a-photon
 topic physical-and-torsion-pendulums period-of-a-physical-pendulum period-of-a-torsion-pendulum torsion-constant-from-a-period
@@ -433,6 +445,7 @@ topic quantum-statistics bose-einstein-distribution fermi-dirac-distribution pho
 topic quarks-and-the-standard-model charges-of-quark-combinations quarks-leptons-and-force-carriers range-of-a-force-from-its-carrier
 topic radioactive-decay-law activity decay-constant-and-mean-life radioactive-dating
 topic radioactivity alpha-beta-and-gamma-rays composition-of-a-nucleus rays-in-fields
+topic rankine-cycle-and-steam-engines efficiency-of-a-rankine-cycle enthalpy-and-heat-at-constant-pressure power-of-a-steam-turbine
 topic ratios-in-series-and-parallel-middle dividing-current-in-parallel dividing-voltage-in-series ratios-from-the-resistances
 topic ratios-in-uniform-acceleration acceleration-from-successive-intervals distance-in-the-nth-second distances-in-successive-intervals
 topic rays-in-blocks-and-prisms refraction-through-a-prism semicircular-glass-block total-reflection-in-a-prism
@@ -441,6 +454,7 @@ topic rectangular-waveguides cutoff-frequency-of-a-waveguide-mode group-velocity
 topic reflection-refraction-and-diffraction-of-waves diffraction-through-a-gap wavelength-after-refraction what-changes-at-a-boundary
 topic refraction things-raised-by-refraction which-way-light-bends
 topic refractive-index-and-speed speed-of-light-in-a-medium wavelength-in-a-medium what-changes-on-refraction
+topic refrigeration-cycles cop-from-enthalpies real-and-ideal-heat-pumps throttling-keeps-enthalpy
 topic regimes-of-damping classifying-damping critical-damping-constant frequency-of-a-damped-oscillator
 topic relative-velocity crossing-a-river relative-velocity-along-a-line speed-across-a-current
 topic relativistic-doppler-effect doppler-shifted-wavelength speed-from-a-doppler-shift transverse-and-low-speed-doppler
@@ -511,6 +525,7 @@ topic the-motor-effect force-on-a-side-of-a-coil moving-coil-meter turning-of-a-
 topic the-stress-tensor maximum-shear-stress normal-stress-on-a-tilted-plane principal-stresses
 topic the-wave-equation speed-from-frequency-and-wavelength wavelength-from-a-count-of-oscillations wavelength-from-speed-and-frequency
 topic thermal-expansion linear-thermal-expansion overflow-from-a-heated-container volume-thermal-expansion
+topic thermal-fluctuations energy-fluctuations number-fluctuations thermal-motion-of-a-spring
 topic thermodynamic-processes first-law-on-a-p-v-graph naming-gas-processes work-from-a-p-v-graph
 topic thin-film-interference air-wedge-fringes antireflection-coating thin-film-colours
 topic thin-lens-equation images-in-a-diverging-lens magnification-of-a-lens the-thin-lens-equation
@@ -530,6 +545,7 @@ topic uniform-field-and-potential-difference distance-along-the-field field-betw
 topic universal-gravitation gravitational-force-between-masses inverse-square-law surface-gravity-from-mass-and-radius
 topic uses-of-density hollow-ball identify-the-substance mass-or-volume-by-density
 topic uses-of-sound echolocation-of-a-bat information-or-energy sonar-depth
+topic van-der-waals-gas critical-point-of-a-van-der-waals-gas van-der-waals-constants-from-the-critical-point van-der-waals-pressure
 topic variational-principle gaussian-trial-for-a-delta-well polynomial-trial-in-a-box variational-upper-bound
 topic vector-calculus-for-fields curl-of-a-field divergence-and-stokes-theorems divergence-of-a-field
 topic vector-components adding-vectors-by-components components-of-a-vector direction-from-components
@@ -537,6 +553,7 @@ topic vector-potential b-from-a-vector-potential flux-from-the-vector-potential 
 topic velocity-selector speed-a-selector-passes what-a-selector-selects which-way-a-particle-bends
 topic velocity-time-graphs acceleration-from-a-velocity-time-graph displacement-from-a-velocity-time-graph reading-a-velocity-time-graph
 topic vertical-circles over-a-hump slowest-speed-at-the-top tension-at-the-bottom
+topic viscosity-and-thermal-conductivity thermal-conductivity-of-a-gas viscosity-at-another-temperature viscosity-of-a-gas
 topic voltage-middle reading-a-voltmeter using-a-voltmeter voltage-in-series-and-parallel
 topic wave-function-and-probability meaning-of-the-wave-function normalizing-a-wave-function probability-in-a-region
 topic wave-graphs direction-of-particle-motion reading-a-wave-graph speed-from-a-wave-graph
