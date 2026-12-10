@@ -56,6 +56,12 @@ export const approx = (v: Num, digits = 4): string => {
   return Q.parse(String(Number(q.toNumber().toPrecision(digits)))).eq(q) ? "=" : "\\approx";
 };
 
+/** decimal reads a floating-point result, such as a square root or a sine, as an exact Q to eight decimal places. */
+export const decimal = (x: number): Q => Q.parse(x.toFixed(8));
+
+/** paren writes a value for a formula, in parentheses when it is negative, so that "5 - (-3)" reads right. */
+export const paren = (v: Num, digits = 4): string => (toQ(v).sign() < 0 ? `(${show(v, digits)})` : show(v, digits));
+
 /** qty writes a value with its unit as LaTeX for a prompt or a solution, such as "12.5\ \mathrm{m/s}". */
 export const qty = (v: Num, unit: string, digits = 4): string => quantityLatex(show(v, digits), unit);
 
@@ -66,6 +72,8 @@ export const u = (unit: string): string => unitLatex(unit);
 export interface QuantityMistake {
   readonly value: Num;
   readonly unit?: string;
+  /** figures writes the mistake with this many significant figures instead of the problem's, for a mistake in rounding. */
+  readonly figures?: number;
   readonly why: Text;
 }
 
@@ -101,14 +109,14 @@ export function quantityProblem(p: QuantityProblem): Problem {
     ...(p.shown && { shown: true }),
   });
   const digits = p.sigFigs ?? 4;
-  const write = (v: Q, unit: string) => {
-    const n = p.sigFigs !== undefined ? fixed(roundSignificant(v, p.sigFigs), p.sigFigs) : show(v, digits);
+  const write = (v: Q, unit: string, figures = p.sigFigs) => {
+    const n = figures !== undefined ? fixed(roundSignificant(v, figures), figures) : show(v, digits);
     return p.shown && unit === p.unit ? n : quantityLatex(n, unit);
   };
   const canonical = write(value, p.unit);
   const seen = new Set<string>();
   const mistakes = (p.mistakes ?? []).flatMap((m) => {
-    const response = write(toQ(m.value), m.unit ?? p.unit);
+    const response = write(toQ(m.value), m.unit ?? p.unit, m.figures ?? p.sigFigs);
     if (seen.has(response) || quantityChecker.check(expected, response).correct) return [];
     seen.add(response);
     return [{ response, feedback: m.why }];
@@ -124,7 +132,7 @@ export function quantityProblem(p: QuantityProblem): Problem {
 }
 
 /** fixed writes v with exactly n significant figures, keeping trailing zeros: 9.80 for three. */
-function fixed(v: Q, n: number): string {
+export function fixed(v: Q, n: number): string {
   if (v.isZero()) return n > 1 ? `0.${"0".repeat(n - 1)}` : "0";
   let e = 0;
   const a = v.abs();
