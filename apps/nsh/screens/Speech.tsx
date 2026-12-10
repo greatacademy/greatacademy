@@ -54,6 +54,7 @@ export function Recorder(props: { max: number; disabled?: () => boolean; send: (
   };
 
   const stop = () => {
+    if (recording) feel.stopped();
     recording = false;
     const pcm = pcmOf(frames);
     frames = [];
@@ -147,7 +148,7 @@ export function Recorder(props: { max: number; disabled?: () => boolean; send: (
         <View style={{ gap: 8 }}>
           <Text style={{ color: colors().bad, fontSize: 15 }}>{m().recordingNow(seconds(), max)}</Text>
           <Bar share={level()} color={colors().accent} />
-          <Action label={m().stopRecording} onPress={stop} />
+          <Action label={m().stopRecording} silent onPress={stop} />
         </View>
       </If>
       <If when={problem()}>

@@ -1595,6 +1595,7 @@ function ResultView(props: {
   learnerId?: string;
 }) {
   const { result } = props;
+  if (props.fresh) feel.done();
   const kind = props.session.task?.kind.case;
   const task = props.session.task?.kind;
   // A quiz with misses, not a retake, is followed by their reviews.

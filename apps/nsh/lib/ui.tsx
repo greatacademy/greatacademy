@@ -39,7 +39,7 @@ import { monthOfYear, monthName as nameMonth } from "./dates.ts";
 import { language, m } from "./i18n.ts";
 import { nav, WELCOME } from "./nav.ts";
 import { comeBack, failureOf, online } from "./net.ts";
-import { appearance } from "./prefs.ts";
+import { appearance, haptics } from "./prefs.ts";
 import { setToken } from "./session.ts";
 import { canBuy } from "./store.ts";
 
@@ -226,19 +226,24 @@ export function pressed(
 export const eased: ViewStyle = phone ? { transitionDuration: 150, transitionProperty: "opacity, transform, colors" } : {};
 
 /**
- * feel plays the phone's haptics, only where they mean something: a choice made (`choose`), an answer judged right
- * (`right`) or not (`wrong`, a light tap rather than the system's error, which would sound like a punishment to a
- * child). Buttons that only go somewhere play none, as the systems' own do not. A phone whose haptics are turned
- * off in its settings plays nothing; the desktops have none.
+ * feel plays the phone's haptics: a press of a button, a key or a stroke (`tap`), a choice made (`choose`), an answer
+ * judged right (`right`) or not (`wrong`, a firmer tap rather than the system's error, which would sound like a
+ * punishment to a child), a recording stopped (`stopped`), a task finished (`done`) and a step that cannot be undone
+ * (`warn`). Nothing plays before an answer is judged that could tell it. Links and plain rows play none. A learner who
+ * turned haptics off in the settings, or a phone that has them off, plays nothing; the desktops have none.
  */
 export const feel = {
+  tap: () => haptic(() => Haptics.impact("light")),
   choose: () => haptic(() => Haptics.selection()),
   right: () => haptic(() => Haptics.notification("success")),
-  wrong: () => haptic(() => Haptics.impact("light")),
+  wrong: () => haptic(() => Haptics.impact("medium")),
+  stopped: () => haptic(() => Haptics.impact("medium")),
+  done: () => haptic(() => Haptics.notification("success")),
+  warn: () => haptic(() => Haptics.notification("warning")),
 };
 
 function haptic(play: () => void): void {
-  if (!phone) return;
+  if (!phone || !haptics()) return;
   try {
     play();
   } catch {
@@ -257,11 +262,16 @@ export function Action(props: {
   after?: ImageAsset;
   before?: ImageAsset;
   paddingHorizontal?: number;
+  /** silent leaves the haptic to what the press does, as stopping a recording plays its own. */
+  silent?: boolean;
 }) {
   return (
     <Button
       disabled={props.disabled}
-      onPress={props.onPress}
+      onPress={() => {
+        if (!props.silent) feel.tap();
+        props.onPress();
+      }}
       {...pressed("solid")}
       style={{
         ...eased,
@@ -288,7 +298,10 @@ export function Quiet(props: { label: string; disabled?: boolean; onPress: () =>
   return (
     <Button
       disabled={props.disabled}
-      onPress={props.onPress}
+      onPress={() => {
+        feel.tap();
+        props.onPress();
+      }}
       {...pressed("plain", { shrink: true })}
       style={{
         ...eased,
@@ -722,8 +735,9 @@ export function Toggle(props: { label: string; checked: boolean; disabled?: bool
         checked={props.checked}
         disabled={props.disabled}
         onChange={({ checked }) => {
-          feel.choose();
+          // After the change, so that turning the haptics on is felt and turning them off is not.
           props.onChange(checked);
+          feel.choose();
         }}
         style={{ opacity: props.disabled ? 0.5 : 1 }}
         trackStyle={{

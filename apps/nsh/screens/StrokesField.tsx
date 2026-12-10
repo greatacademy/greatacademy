@@ -4,7 +4,7 @@ import { computed, signal, untracked, View, WebView, type WebViewRef } from "nsh
 import { pageHtml, scriptValue } from "../lib/content.ts";
 import { m } from "../lib/i18n.ts";
 import { SITE_URL } from "../lib/rpc.ts";
-import { colors, eased, Muted, pressed } from "../lib/ui.tsx";
+import { colors, eased, feel, Muted, pressed } from "../lib/ui.tsx";
 
 type Point = readonly [number, number];
 type Stroke = readonly Point[];
@@ -90,6 +90,8 @@ export function StrokesField(props: {
           const message = JSON.parse(data) as { height?: number; strokes?: Stroke[] };
           if (message.height) height.set(message.height);
           if (message.strokes) {
+            // Every stroke plays the same tap, drawn well or not: a different one would give the answer away.
+            if (message.strokes.length > strokes().length) feel.tap();
             strokes.set(message.strokes);
             props.onChange(message.strokes.length === props.input.strokes ? writeStrokes(message.strokes) : "");
           }
@@ -103,7 +105,10 @@ export function StrokesField(props: {
         <If when={!props.disabled && strokes().length > 0}>
           <View
             role="button"
-            onPress={() => view?.injectJavaScript("undoStroke()")}
+            onPress={() => {
+              feel.tap();
+              view?.injectJavaScript("undoStroke()");
+            }}
             {...pressed("link")}
             style={{ ...eased, paddingHorizontal: 10, paddingVertical: 12 }}
           >
@@ -111,7 +116,10 @@ export function StrokesField(props: {
           </View>
           <View
             role="button"
-            onPress={() => view?.injectJavaScript("clearStrokes()")}
+            onPress={() => {
+              feel.tap();
+              view?.injectJavaScript("clearStrokes()");
+            }}
             {...pressed("link")}
             style={{ ...eased, paddingHorizontal: 10, paddingVertical: 12 }}
           >

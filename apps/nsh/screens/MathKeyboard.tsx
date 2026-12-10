@@ -3,7 +3,7 @@ import { Clipboard, computed, safeAreaInsets, signal, View, WebView, type WebVie
 
 import { pageHtml } from "../lib/content.ts";
 import { SITE_URL } from "../lib/rpc.ts";
-import { colors } from "../lib/ui.tsx";
+import { colors, feel } from "../lib/ui.tsx";
 
 // MathLive's keyboard and its fields talk in messages of this type, as they do across frames on the web.
 const MESSAGE = "mathlive#virtual-keyboard-message";
@@ -239,7 +239,10 @@ export function MathKeyboard() {
         style={{ backgroundColor: "transparent", flex: 1 }}
         onMessage={({ data }) => {
           const message = JSON.parse(data) as { kb?: unknown; keypad?: number; open?: boolean };
-          if (message.kb) fieldView?.postMessage(JSON.stringify(message.kb));
+          if (message.kb) {
+            if ((message.kb as { action?: string }).action === "execute-command") feel.tap();
+            fieldView?.postMessage(JSON.stringify(message.kb));
+          }
           if (message.open !== undefined) setOpen(message.open);
           if (message.keypad !== undefined) {
             if (message.keypad > 0) tall.set(message.keypad);

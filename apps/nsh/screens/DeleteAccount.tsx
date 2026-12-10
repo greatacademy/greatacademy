@@ -3,7 +3,7 @@ import { AlertDialog, NavPage } from "nsh/base";
 
 import { deleteAccount, hasPassword } from "../lib/auth.ts";
 import { errorText, m } from "../lib/i18n.ts";
-import { colors, ErrorNote, eased, Field, FormPage, headerStyle, Muted, pressed, Title } from "../lib/ui.tsx";
+import { colors, ErrorNote, eased, Field, FormPage, feel, headerStyle, Muted, pressed, Title } from "../lib/ui.tsx";
 import { Header } from "./Header.tsx";
 
 /**
@@ -17,6 +17,7 @@ export function DeleteAccount() {
   const error = signal("");
 
   async function submit() {
+    feel.warn();
     const { action } = await AlertDialog.show({
       title: m().deleteConfirmTitle,
       description: m().deleteConfirmBody,

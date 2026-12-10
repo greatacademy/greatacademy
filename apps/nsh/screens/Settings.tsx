@@ -1,17 +1,31 @@
 import { type Appearance, CONTRASTS, type ColorScheme, PALETTES, type Palette, resolveColors, THEMES } from "@ga/design";
 import type { Guardian } from "@ga/proto/account/v1/account_pb";
 import { Band } from "@ga/proto/privacy/v1/privacy_pb";
-import { Clipboard, colorScheme, openUrl, Scroll, signal, Text, View } from "nsh";
+import { Clipboard, colorScheme, openUrl, platform, Scroll, signal, Text, View } from "nsh";
 import { AlertDialog } from "nsh/base";
 import { access, sessionUser, signOut } from "../lib/auth.ts";
 import { b } from "../lib/billing-text.ts";
 import { errorText, m } from "../lib/i18n.ts";
 import { nav } from "../lib/nav.ts";
-import { appearance, chooseAppearance, chooseLanguage, type LanguageChoice, languageChoice } from "../lib/prefs.ts";
+import { appearance, chooseAppearance, chooseHaptics, chooseLanguage, haptics, type LanguageChoice, languageChoice } from "../lib/prefs.ts";
 import { dateOf, p } from "../lib/privacy-text.ts";
 import { account, SITE_URL } from "../lib/rpc.ts";
 import { canBuy } from "../lib/store.ts";
-import { barSpace, colors, ErrorNote, eased, followScroll, Muted, pressed, Quiet, Row, Section, Segmented, topSpace } from "../lib/ui.tsx";
+import {
+  barSpace,
+  colors,
+  ErrorNote,
+  eased,
+  followScroll,
+  Muted,
+  pressed,
+  Quiet,
+  Row,
+  Section,
+  Segmented,
+  Toggle,
+  topSpace,
+} from "../lib/ui.tsx";
 import { LeagueSettings, openAccountPage, settingsQuery } from "./Account.tsx";
 import { SpeakingSettings } from "./Speech.tsx";
 
@@ -213,6 +227,9 @@ export function SettingsBody(props: {
           value={appearance().contrast}
           onChange={(contrast) => props.onAppearance({ contrast })}
         />
+        <If when={platform.os === "ios" || platform.os === "android"}>
+          <Toggle label={m().haptics} checked={haptics()} onChange={chooseHaptics} />
+        </If>
       </Section>
       <Section title={m().more}>
         <Row title={m().privacy} detail={m().privacyDetail} onPress={() => nav.push({ name: "privacy" })} />
