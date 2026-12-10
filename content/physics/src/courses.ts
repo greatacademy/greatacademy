@@ -2337,4 +2337,133 @@ export const physicsCourses: readonly CourseDef[] = [
       },
     ],
   },
+  {
+    id: "quantum-mechanics",
+    title: t("Quantum Mechanics", "量子力学"),
+    description: t(
+      "The upper-division course in quantum mechanics: the wave function, potentials in one dimension, Hilbert space, angular momentum, spin and hydrogen, identical particles, perturbation theory, the variational principle and WKB, transitions, scattering and entanglement.",
+      "大学高年级的量子力学课程：波函数、一维势、希尔伯特空间、角动量、自旋与氢原子、全同粒子、微扰论、变分原理与 WKB 近似、跃迁、散射和纠缠。",
+    ),
+    group: t("University", "大学"),
+    requires: [
+      { subject: "math", course: "linear-algebra" },
+      { subject: "math", course: "differential-equations" },
+    ],
+    units: [
+      {
+        title: t("The Wave Function", "波函数"),
+        modules: [
+          {
+            title: t("The Schrödinger equation and its statistics", "薛定谔方程及其统计诠释"),
+            topics: ["time-dependent-schrodinger-equation", "normalization-and-expectation-values", "operators-and-commutators"],
+          },
+        ],
+      },
+      {
+        title: t("Potentials in One Dimension", "一维势"),
+        modules: [
+          {
+            title: t("Free particles, wells and steps", "自由粒子、势阱与势阶"),
+            topics: ["free-particle-and-wave-packets", "delta-function-well", "scattering-at-a-step"],
+          },
+          {
+            title: t("The algebraic oscillator", "代数方法解谐振子"),
+            topics: ["ladder-operators"],
+          },
+        ],
+      },
+      {
+        title: t("Formalism", "形式理论"),
+        modules: [
+          {
+            title: t("Hilbert space and measurement", "希尔伯特空间与测量"),
+            topics: ["dirac-notation-and-hilbert-space", "quantum-measurement-and-generalized-uncertainty"],
+          },
+        ],
+      },
+      {
+        title: t("Quantum Mechanics in Three Dimensions", "三维量子力学"),
+        modules: [
+          {
+            title: t("Angular momentum and hydrogen", "角动量与氢原子"),
+            topics: ["schrodinger-equation-in-three-dimensions", "orbital-angular-momentum", "hydrogen-radial-wave-functions"],
+          },
+          {
+            title: t("Spin", "自旋"),
+            topics: ["spin-one-half-and-pauli-matrices", "spin-precession-in-a-magnetic-field", "addition-of-angular-momenta"],
+          },
+        ],
+      },
+      {
+        title: t("Identical Particles", "全同粒子"),
+        modules: [
+          {
+            title: t("Exchange and the electron gas", "交换与电子气"),
+            topics: ["identical-particles-and-exchange", "free-electron-gas-and-fermi-energy"],
+          },
+        ],
+      },
+      {
+        title: t("Time-Independent Perturbation Theory", "定态微扰论"),
+        modules: [
+          {
+            title: t("Perturbation theory", "微扰论"),
+            topics: ["nondegenerate-perturbation-theory", "degenerate-perturbation-theory"],
+          },
+          {
+            title: t("Fine structure and the Zeeman effect", "精细结构与塞曼效应"),
+            topics: ["fine-structure-of-hydrogen", "zeeman-effect-in-hydrogen"],
+          },
+        ],
+      },
+      {
+        title: t("Approximation Methods", "近似方法"),
+        modules: [
+          {
+            title: t("The variational principle", "变分原理"),
+            topics: ["variational-principle", "helium-and-two-electron-atoms"],
+          },
+          {
+            title: t("The WKB approximation", "WKB 近似"),
+            topics: ["wkb-approximation"],
+          },
+        ],
+      },
+      {
+        title: t("Quantum Dynamics", "量子动力学"),
+        modules: [
+          {
+            title: t("Two-level systems and transitions", "二能级系统与跃迁"),
+            topics: [
+              "two-level-systems-and-rabi-oscillations",
+              "time-dependent-perturbation-theory",
+              "emission-absorption-and-selection-rules",
+            ],
+          },
+          {
+            title: t("Slow changes", "缓慢的变化"),
+            topics: ["adiabatic-approximation-and-berrys-phase"],
+          },
+        ],
+      },
+      {
+        title: t("Scattering", "散射"),
+        modules: [
+          {
+            title: t("Partial waves and the Born approximation", "分波法与玻恩近似"),
+            topics: ["partial-waves-and-the-born-approximation"],
+          },
+        ],
+      },
+      {
+        title: t("Entanglement", "纠缠"),
+        modules: [
+          {
+            title: t("Bell's inequality", "贝尔不等式"),
+            topics: ["entanglement-and-bells-inequality"],
+          },
+        ],
+      },
+    ],
+  },
 ];

@@ -11,11 +11,13 @@ course physics-hs-required
 course physics-hs-selective
 course physics-middle-1
 course physics-middle-2
+course quantum-mechanics
 course university-physics-1
 course university-physics-2
 topic acceleration acceleration-from-velocities final-velocity-from-acceleration speeding-up-or-slowing-down
 topic acceleration-time-graphs change-of-velocity-from-an-acceleration-time-graph motion-from-an-acceleration-time-graph
 topic addition-of-angular-momenta allowed-total-angular-momenta dot-product-of-two-angular-momenta spin-probability-in-a-coupled-state
+topic adiabatic-approximation-and-berrys-phase adiabatic-or-sudden berry-phase-of-a-spin slowly-expanding-well
 topic adiabatic-processes pressure-after-an-adiabatic-change temperature-after-an-adiabatic-change work-in-an-adiabatic-process
 topic ammeters-and-voltmeters galvanometer-to-ammeter galvanometer-to-voltmeter how-meters-are-made
 topic amperes-law field-in-a-coaxial-cable field-inside-and-outside-a-long-wire field-of-a-solenoid-and-a-toroid
@@ -87,6 +89,7 @@ topic cyclotron frequency-of-a-cyclotron maximum-energy-from-a-cyclotron turns-i
 topic damped-and-driven-oscillations amplitude-decay-with-damping damping-constant-from-a-graph resonance-and-the-q-factor
 topic damping-and-resonance effects-of-damping examples-of-damping-and-resonance resonance
 topic degenerate-fermi-gas degeneracy-pressure fermi-energy-of-a-metal fermi-temperature
+topic degenerate-perturbation-theory good-states linear-stark-effect splitting-of-a-degenerate-level
 topic delta-function-well bound-state-of-a-delta-well size-of-a-delta-bound-state transmission-past-a-delta-well
 topic density density-from-mass-and-volume mass-from-density-and-volume volume-from-mass-and-density
 topic describing-alternating-current power-with-alternating-current reading-an-ac-graph rms-values
@@ -128,6 +131,7 @@ topic electrical-power-middle power-from-voltage-and-current rated-and-actual-po
 topic electromagnetic-induction-middle the-generator when-is-a-current-induced which-electromagnetic-principle
 topic electromagnetic-waves-middle electromagnetic-wave-facts sending-information wavelength-and-frequency
 topic emf-and-internal-resistance current-and-terminal-voltage short-circuit-and-internal-resistance u-i-graph-of-a-source
+topic emission-absorption-and-selection-rules electric-dipole-selection-rules lifetime-of-an-excited-state spontaneous-and-stimulated-emission
 topic energetics-of-fission-and-fusion coulomb-barrier-for-fusion energy-from-fission energy-from-fusion
 topic energy-and-momentum-of-em-waves intensity-of-an-em-wave momentum-and-energy-density-of-em-waves radiation-pressure
 topic energy-and-power-of-a-wave-on-a-string amplitude-for-a-wave-power how-wave-power-scales power-of-a-wave-on-a-string
@@ -139,6 +143,7 @@ topic energy-in-shm maximum-speed-in-shm speed-at-a-displacement total-energy-of
 topic energy-sources-and-sustainability energy-and-the-environment pumped-storage solar-panel-output wind-turbine-power
 topic energy-sources-middle nuclear-and-solar-energy primary-or-secondary-source renewable-or-not
 topic engine-efficiency-middle efficiency-of-an-engine efficiency-of-heating-water raising-engine-efficiency
+topic entanglement-and-bells-inequality correlations-of-the-singlet entangled-or-product the-chsh-inequality
 topic entropy-as-k-ln-omega entropy-from-multiplicity entropy-of-a-large-einstein-solid stirlings-approximation
 topic entropy-changes entropy-change-of-an-expanding-gas entropy-change-on-heating entropy-change-when-heat-flows
 topic entropy-of-an-ideal-gas entropy-of-mixing quantum-length-of-a-gas sackur-tetrode-equation
@@ -152,6 +157,7 @@ topic explosions-and-recoil a-moving-body-that-splits bodies-pushed-apart recoil
 topic faradays-law emf-from-a-change-of-flux emf-from-a-changing-field when-a-current-is-induced
 topic faradays-law-in-differential-form induced-electric-field-of-a-changing-field the-betatron the-faraday-disc
 topic faradays-law-with-calculus emf-from-a-changing-flux-by-calculus emf-of-a-rotating-coil-by-calculus induced-electric-fields
+topic fine-structure-of-hydrogen fine-structure-shift fine-structure-splitting levels-that-stay-degenerate
 topic finite-well-and-tunnelling finite-wells-and-tunnelling-facts penetration-depth tunnelling-probability
 topic first-law-of-thermodynamics energy-conservation-and-perpetual-motion first-law-calculations predicting-internal-energy-changes
 topic fission-and-fusion energy-released-in-a-nuclear-reaction identifying-the-particle-in-a-reaction reactors-and-fusion
@@ -163,6 +169,7 @@ topic forces-between-parallel-currents field-of-one-wire-at-the-other forces-bet
 topic forces-from-several-charges direction-of-the-net-force net-force-from-two-charges where-the-forces-balance
 topic forces-on-a-slope acceleration-down-a-smooth-slope components-of-weight-on-a-slope force-to-hold-a-body-on-a-smooth-slope
 topic foucault-pendulum-and-falling-bodies deflection-of-a-horizontal-projectile eastward-deflection-of-a-falling-body foucault-precession-period
+topic free-electron-gas-and-fermi-energy energy-and-pressure-of-an-electron-gas fermi-energy-of-a-metal fermi-velocity-and-fermi-temperature
 topic free-fall distance-fallen-in-a-time speed-after-falling-for-a-time time-to-fall-a-height
 topic free-particle-and-wave-packets phase-and-group-velocity spreading-of-a-gaussian-packet time-for-a-packet-to-double
 topic free-symmetric-top period-of-a-free-wobble precession-rate-in-space precession-rate-in-the-body
@@ -261,6 +268,7 @@ topic heat-value-middle fuel-needed-for-heat heat-from-burning-fuel meaning-of-h
 topic heating-effect-and-motors joule-heating motor-held-still power-of-a-motor
 topic heavy-symmetric-top precession-period-of-a-gyroscope slow-precession-of-a-heavy-top spin-for-a-sleeping-top
 topic heisenberg-uncertainty-principle confinement-energy-estimate energy-time-uncertainty position-momentum-uncertainty
+topic helium-and-two-electron-atoms first-order-electron-repulsion two-electron-energy-without-repulsion variational-estimate-for-helium
 topic helmholtz-and-gibbs-free-energies free-energy-from-the-partition-function gibbs-free-energy-of-a-reaction helmholtz-free-energy-and-work
 topic hohmann-transfers duration-of-a-hohmann-transfer first-burn-of-a-hohmann-transfer second-burn-of-a-hohmann-transfer
 topic hookes-law length-of-a-loaded-spring spring-constant-from-a-load spring-force-from-extension
@@ -271,7 +279,9 @@ topic how-sound-travels sound-needs-a-medium time-for-sound-to-travel two-sounds
 topic hubbles-law-and-the-expanding-universe age-of-the-universe hubbles-law redshift-and-recession-speed
 topic hydraulic-systems distance-moved-by-the-pistons effort-to-lift-a-load force-on-the-large-piston
 topic hydrogen-quantum-numbers allowed-quantum-numbers counting-states-and-angular-momentum selection-rules
+topic hydrogen-radial-wave-functions mean-radius-of-a-hydrogen-state potential-and-kinetic-energy-in-hydrogen radial-nodes-of-hydrogen-states
 topic ideal-gas-law combined-gas-law ideal-gas-equation number-of-molecules-in-a-gas
+topic identical-particles-and-exchange exchange-force-in-a-box identical-particles-in-a-box symmetry-under-exchange
 topic images-by-a-convex-lens focal-length-from-an-equal-image nature-of-the-image where-the-real-image-forms
 topic impulse average-force-from-change-of-momentum impulse-from-a-force-time-graph impulse-from-force-and-time
 topic impulse-by-integration impulse-from-a-force-time-graph impulse-of-a-varying-force speed-from-a-varying-force
@@ -347,6 +357,7 @@ topic newtons-second-law acceleration-from-the-resultant-force driving-force-for
 topic newtons-second-law-for-rotation angular-acceleration-from-torque rope-pulled-round-a-pulley torque-to-spin-up-a-disc
 topic newtons-third-law accelerations-of-a-pair action-and-reaction-pairs force-of-the-partner
 topic noise-and-its-control noise-limits three-ways-to-control-noise
+topic nondegenerate-perturbation-theory first-order-energy-shift second-order-energy-shift when-the-first-order-shift-vanishes
 topic normal-modes-and-beats amplitude-during-beats beat-period-of-coupled-pendulums time-for-energy-to-pass-between-pendulums
 topic normalization-and-expectation-values energy-of-a-superposition probability-from-a-wave-function spread-in-position
 topic nuclear-binding-energy binding-energy-per-nucleon-curve mass-defect-and-binding-energy mass-energy-equivalence
@@ -359,6 +370,7 @@ topic operators-and-commutators commutators-of-position-and-momentum hermitian-o
 topic orbital-angular-momentum algebra-of-angular-momentum angle-of-the-angular-momentum-vector spread-of-a-transverse-component
 topic parallel-circuits current-divider parallel-circuit-currents resistors-in-parallel
 topic paramagnetism-from-statistics curies-law fraction-of-dipoles-aligned magnetization-of-a-two-state-paramagnet
+topic partial-waves-and-the-born-approximation born-approximation-for-a-yukawa-potential s-wave-scattering-from-a-hard-sphere the-optical-theorem
 topic particle-in-an-infinite-well energy-levels-in-a-box photons-from-a-box probability-in-a-box
 topic particles-and-conservation-laws conservation-of-baryon-and-lepton-number families-of-particles strangeness-and-the-weak-force
 topic particles-and-frames-of-reference moments-and-intervals motion-depends-on-the-frame when-a-body-is-a-particle
@@ -473,16 +485,19 @@ topic thin-film-interference air-wedge-fringes antireflection-coating thin-film-
 topic thin-lens-equation images-in-a-diverging-lens magnification-of-a-lens the-thin-lens-equation
 topic thrown-upwards greatest-height time-to-the-top velocity-of-a-body-thrown-up
 topic timbre pitch-loudness-or-timbre timbre-from-waveforms
+topic time-dependent-perturbation-theory absorption-or-stimulated-emission first-order-transition-probability golden-rule-lifetime
 topic time-dependent-schrodinger-equation oscillation-of-a-superposition period-of-a-stationary-state what-stays-constant-in-a-stationary-state
 topic time-dilation muons-reaching-the-ground time-dilation-calculations whose-clock-runs-slow
 topic torque force-for-a-torque torque-at-an-angle torque-from-force-and-distance
 topic total-internal-reflection conditions-for-total-internal-reflection critical-angle optical-fibres-and-prisms
 topic transformers changing-the-load currents-in-a-transformer voltage-and-turns
+topic two-level-systems-and-rabi-oscillations pi-pulses-and-detuning rabi-oscillation-on-resonance tunnelling-in-a-double-well
 topic two-state-systems-and-multiplicity multiplicity-of-a-two-state-system probability-of-a-macrostate width-of-the-multiplicity-peak
 topic uniform-field-and-potential-difference distance-along-the-field field-between-plates potential-difference-in-a-uniform-field
 topic universal-gravitation gravitational-force-between-masses inverse-square-law surface-gravity-from-mass-and-radius
 topic uses-of-density hollow-ball identify-the-substance mass-or-volume-by-density
 topic uses-of-sound echolocation-of-a-bat information-or-energy sonar-depth
+topic variational-principle gaussian-trial-for-a-delta-well polynomial-trial-in-a-box variational-upper-bound
 topic vector-calculus-for-fields curl-of-a-field divergence-and-stokes-theorems divergence-of-a-field
 topic vector-components adding-vectors-by-components components-of-a-vector direction-from-components
 topic vector-potential b-from-a-vector-potential flux-from-the-vector-potential vector-potential-of-a-solenoid
@@ -497,8 +512,10 @@ topic wave-speed-on-a-string speed-from-mass-and-length-of-a-string speed-from-t
 topic waves-in-conductors-and-skin-depth attenuation-in-a-conductor skin-depth wave-speed-in-a-conductor
 topic waves-in-linear-media-and-normal-incidence reflectance-at-normal-incidence reflected-and-transmitted-amplitudes speed-in-a-linear-medium
 topic weight-and-mass mass-and-weight-elsewhere mass-from-weight weight-from-mass
+topic wkb-approximation field-emission-through-a-triangular-barrier wkb-energies-of-a-v-shaped-well wkb-quantization-with-hard-walls
 topic work-by-a-variable-force work-by-a-power-law-force work-from-a-force-graph work-stretching-a-spring
 topic work-done-by-a-force positive-negative-and-zero-work work-along-the-motion work-at-an-angle
 topic work-energy-theorem braking-distance-from-energy speed-after-a-net-force-acts work-done-against-resistance
 topic work-middle does-the-force-do-work work-against-gravity work-from-force-and-distance
 topic writing-lagrangians kinetic-energy-in-generalized-coordinates the-lagrangian-of-a-system value-of-a-lagrangian
+topic zeeman-effect-in-hydrogen strong-field-zeeman-shift weak-field-zeeman-shift weak-or-strong-magnetic-field
