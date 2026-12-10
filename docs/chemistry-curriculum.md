@@ -8,7 +8,7 @@ This document specifies the design of the chemistry subject: its sources, its au
 
 ## 1. Principles
 
-1. **Chemistry is a subject of its own.** Schools in China teach it from grade 9, American high schools as a course of a year, and universities as a sequence of courses. Its graph hardly meets physics', and its checkers, formulas, equations, names and structures, are its own ([Physics Curriculum §1](physics-curriculum.md#1-principles)).
+1. **Chemistry is a subject of its own.** Chinese textbooks teach it in grade 9, American high schools as a course of a year, and universities as a sequence of courses. Its graph hardly meets physics', and its checkers, formulas, equations, names and structures, are its own ([Physics Curriculum §1](physics-curriculum.md#1-principles)).
 2. **One subject, one graph.** Chinese, American and university learners share one knowledge graph; courses are views over it ([Content §6](content.md#6-courses)).
 3. **Follow the school standards.** Each course teaches what an official standard asks of its level and invents no content: the Ministry of Education's curriculum standards for China, NGSS for American middle and high school, the College Board's course and exam description for AP Chemistry (§2). University courses follow the foundation areas of the American Chemical Society's guidelines for a chemistry degree (§7.6).
 4. **The language of chemistry is checked by rules.** Formulas, equations, electron configurations, names and structures have exact rules, so checkers judge them exactly and say what is wrong: an unbalanced element, a charge left off, an isomer instead of the molecule asked for (§9).
@@ -20,16 +20,16 @@ This document specifies the design of the chemistry subject: its sources, its au
 
 | Document | Issued by | What the subject takes from it |
 | :--- | :--- | :--- |
-| *Compulsory Education Chemistry Curriculum Standard (2022)* (义务教育化学课程标准（2022年版）) | Ministry of Education, April 2022 | Grade 9: the themes scientific inquiry and chemical experiments, properties and uses of substances, composition and structure of substances, chemical change, and chemistry and society with interdisciplinary practice; the content requirements under each; the experiments every student must do |
-| *Senior Secondary Chemistry Curriculum Standard (2017 edition, revised 2020)* (普通高中化学课程标准（2017年版2020年修订）) | Ministry of Education, June 2020 | Grades 10 to 12: the required course (4 credits) and three selective required modules (6 credits): principles of chemical reactions, structure and properties of matter, and basic organic chemistry; their experiments and levels of academic quality |
+| *Compulsory Education Chemistry Curriculum Standard (2022)* (义务教育化学课程标准（2022年版）) | Ministry of Education, April 2022 | Grade 9: the themes scientific inquiry and chemical experiments, properties and uses of substances, composition and structure of substances, chemical change, and chemistry and society with interdisciplinary practice; the content requirements under each; the 8 experiments every student must do, such as preparing oxygen and carbon dioxide and making a sodium chloride solution of a given concentration; interdisciplinary practice of at least 10% of the subject's time |
+| *Senior Secondary Chemistry Curriculum Standard (2017 edition, revised 2020)* (普通高中化学课程标准（2017年版2020年修订）) | Ministry of Education; the 2017 edition published January 2018, the revision announced in June 2020, which changed only the preface | Grades 10 to 12: the required course in five themes (4 credits) and three selective required modules of 2 credits each: principles of chemical reactions, structure and properties of matter, and basic organic chemistry; their experiments and levels of academic quality |
 | *A Framework for K-12 Science Education* (2012) and NGSS (2013) | National Research Council; Achieve and the states | American middle and high school: MS-PS1 and HS-PS1, matter and its interactions, and the parts of MS-PS3 and HS-PS3 on energy in chemical processes |
-| *AP Chemistry* course and exam description | College Board | AP Chemistry: its nine units, learning objectives, science practices, the periodic table and equation sheet of the exam |
-| *ACS Guidelines and Evaluation Procedures for Bachelor's Degree Programs* (2023) | American Chemical Society | University courses: the foundation areas analytical, biochemistry, inorganic, organic and physical chemistry, and what each covers |
+| *AP Chemistry* course and exam description, effective fall 2024 | College Board | AP Chemistry: its nine units, learning objectives, science practices, the periodic table and equation sheet of the exam, and at least 16 hands-on laboratory investigations, 6 of them guided inquiry |
+| *ACS Guidelines and Evaluation Procedures for Bachelor's Degree Programs* (2023, updated 2025) | American Chemical Society | University courses: the foundation areas analytical, biochemistry, inorganic, organic and physical chemistry, and what each covers |
 | IUPAC *Nomenclature of Inorganic Chemistry* (2005), *Nomenclature of Organic Chemistry* (2013) and *Quantities, Units and Symbols in Physical Chemistry* (2007) | International Union of Pure and Applied Chemistry | English names, symbols and how quantities are written; what the name checker accepts |
 | *Principles of Nomenclature of Organic Compounds 2017* (有机化合物命名原则 2017) and the Chinese names of the elements | Chinese Chemical Society; China National Committee for Terms in Sciences and Technologies | Chinese names of compounds and elements |
 | Standard atomic weights | IUPAC Commission on Isotopic Abundances and Atomic Weights | The periodic tables of the subject, rounded as each level's textbooks and exams round them (Cl as 35.5 in Chinese school, 35.45 on the AP table) |
 
-The Gaokao follows the senior secondary standard, as in physics ([Physics Curriculum §2](physics-curriculum.md#2-sources)). Statements of this document about the standards and the AP description are checked against the published texts before content is written (§14).
+The Gaokao follows the senior secondary standard, as in physics ([Physics Curriculum §2](physics-curriculum.md#2-sources)). Statements of this document about the standards and the AP description were checked on 2026-12-10 against the Ministry's PDFs of the compulsory standard, the senior standard's text and the College Board's course page and course and exam description.
 
 ## 3. Audiences
 
@@ -95,7 +95,7 @@ Sequences ([Content §6](content.md#6-courses)):
 - **American:** Middle School Chemistry, Chemistry, AP Chemistry.
 - **University:** General Chemistry I and II, Organic Chemistry I and II, then Analytical Chemistry, Physical Chemistry I and II, Inorganic Chemistry and Biochemistry.
 
-AP Chemistry is described by the College Board as equivalent to the two semesters of general chemistry, so a learner who finishes it goes on to Organic Chemistry I or to General Chemistry II for the topics AP leaves out, as foundations.
+AP Chemistry is described by the College Board as equivalent to a one-year introductory college course in general chemistry, so a learner who finishes it goes on to Organic Chemistry I or to General Chemistry II for the topics AP leaves out, as foundations.
 
 ### 7.2 Summary
 
@@ -139,7 +139,7 @@ American middle school teaches the structure of matter with few formulas and no 
 
 ### 7.5 AP and the Gaokao
 
-**AP Chemistry** (`ap-chemistry`, 222 topics) follows the nine units of its course and exam description: atomic structure and properties (24), molecular and ionic compound structure and properties (24), intermolecular forces and properties (30), chemical reactions (24), kinetics (22), thermodynamics (20), equilibrium (26), acids and bases (28), applications of thermodynamics (24). Most of its topics are topics of Chemistry and the senior selective course seen in the AP order; it adds the exam's questions on experimental design, particulate diagrams and the justification of claims with data.
+**AP Chemistry** (`ap-chemistry`, 222 topics) follows the nine units of its course and exam description: atomic structure and properties (24), compound structure and properties (24), properties of substances and mixtures (30), chemical reactions (24), kinetics (22), thermochemistry (20), equilibrium (26), acids and bases (28), thermodynamics and electrochemistry (24). Most of its topics are topics of Chemistry and the senior selective course seen in the AP order; it adds the exam's questions on experimental design, particulate diagrams and the justification of claims with data.
 
 **Gaokao Chemistry** (`gaokao-chemistry`, 120 topics) is an exam course of practice-only exam topics in the style of the papers, each listing the senior topics it draws on: basic concepts and inorganic chemistry (30), principles of reactions (30), structure (16), organic chemistry (24), experiments (20). Provinces offer chemistry as one of the subjects chosen second in "3+1+2" or one of three in "3+3"; the content asked is the standard's.
 
@@ -163,7 +163,7 @@ Biochemistry is the ACS foundation course; a full biology subject would take mol
 
 ## 8. Experiments
 
-Both standards require experiments, as in physics ([Physics Curriculum §8](physics-curriculum.md#8-experiments)), and the AP description gives the laboratory a quarter of the course's time. Chemistry's experiments are what exams ask most about: the Gaokao's experiment questions and AP's free-response questions on procedures and data.
+Both standards require experiments, as in physics ([Physics Curriculum §8](physics-curriculum.md#8-experiments)): eight in grade 9, among them removing insoluble impurities from crude salt and exploring the conditions of burning; and the AP description requires a quarter of instructional time in hands-on laboratory work, with at least 16 investigations. Chemistry's experiments are what exams ask most about: the Gaokao's experiment questions and AP's free-response questions on procedures and data.
 
 | In the app | How it is checked |
 | :--- | :--- |
@@ -212,7 +212,7 @@ The subject is `chemistry`, marked `Fe` with hue 150.
 ## 12. Sources of Content and Rights
 
 - **Standards** are cited and summarized, never reproduced.
-- **Textbooks** are read for order and coverage only. OpenStax *Chemistry 2e* is licensed CC BY 4.0 and may be credited where it shaped an outline; OpenStax *Organic Chemistry* is licensed CC BY-NC-SA 4.0, which forbids commercial use, so nothing of it is taken.
+- **Textbooks** are read for order and coverage only. OpenStax *Chemistry 2e* and *Organic Chemistry* are licensed CC BY-NC-SA 4.0, which forbids commercial use, so nothing of them is taken.
 - **Names and structures** are facts and follow published rules; the data set of molecules is written for the subject, and RDKit is used as a tool, not shipped.
 - **Exam papers.** Released AP questions and Gaokao papers are not copied; exam topics are written in their style.
 
@@ -242,7 +242,7 @@ Courses share topics: Chemistry, the senior required course and General Chemistr
 
 ## 14. Order of Work
 
-1. **Decisions first:** check §2 and §7 against the published standards and the AP description; a reviewer who teaches chemistry in a Chinese school and one who teaches AP Chemistry, who also review experiments for safety (§8); the core changes, shared with physics.
+1. **Decisions first:** a reviewer who teaches chemistry in a Chinese school and one who teaches AP Chemistry, who also review experiments for safety (§8); the core changes, shared with physics.
 2. **First slice: the foundations.** What Middle School Chemistry, Chemistry, the senior required course and AP Chemistry's first units share: atoms and the periodic table, formulas and names, the mole, equations and stoichiometry, about 150 topics. It tests `formula`, `equation`, `name`, `quantity` and the chemistry keyboard where every later course depends on them.
 3. **Middle school**, with apparatus drawings and the experiment topics of §8.
 4. **The rest of high school and AP:** elements and compounds, reaction principles, structure, and the AP questions.
@@ -260,10 +260,10 @@ Courses share topics: Chemistry, the senior required course and General Chemistr
 ## 16. References
 
 - Ministry of Education. *Compulsory Education Chemistry Curriculum Standard (2022 edition)*. Beijing Normal University Press, 2022.
-- Ministry of Education. *Senior Secondary Chemistry Curriculum Standard (2017 edition, revised 2020)*. People's Education Press, 2020.
+- Ministry of Education. *Senior Secondary Chemistry Curriculum Standard (2017 edition, revised 2020)*. People's Education Press; 2017 edition 2018.
 - National Research Council. *A Framework for K-12 Science Education*. National Academies Press, 2012; NGSS Lead States. *Next Generation Science Standards*. National Academies Press, 2013.
-- College Board. *AP Chemistry Course and Exam Description*.
-- American Chemical Society. *ACS Guidelines and Evaluation Procedures for Bachelor's Degree Programs*, 2023.
+- College Board. *AP Chemistry Course and Exam Description*, effective fall 2024.
+- American Chemical Society. *ACS Guidelines and Evaluation Procedures for Bachelor's Degree Programs*, 2023, updated 2025.
 - IUPAC. *Nomenclature of Inorganic Chemistry: IUPAC Recommendations 2005*; *Nomenclature of Organic Chemistry: IUPAC Recommendations and Preferred Names 2013*; *Quantities, Units and Symbols in Physical Chemistry*, 3rd edition, 2007.
 - Chinese Chemical Society. *Principles of Nomenclature of Organic Compounds 2017* (有机化合物命名原则 2017). Science Press, 2018.
 - Flowers, P., et al. *Chemistry 2e*. OpenStax, 2019.

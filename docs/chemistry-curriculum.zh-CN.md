@@ -8,7 +8,7 @@
 
 ## 1. 原则
 
-1. **化学自成一个学科。** 中国学校从九年级起教化学，美国高中把它作为一年的课程，大学把它作为一系列课程。它的图谱和物理几乎不相交，判定器自成一套：化学式、方程式、名称和结构（[物理课程体系 §1](physics-curriculum.zh-CN.md#1-原则)）。
+1. **化学自成一个学科。** 中国教材在九年级教化学，美国高中把它作为一年的课程，大学把它作为一系列课程。它的图谱和物理几乎不相交，判定器自成一套：化学式、方程式、名称和结构（[物理课程体系 §1](physics-curriculum.zh-CN.md#1-原则)）。
 2. **一个学科，一张图谱。** 中国、美国和大学的学习者共用一张知识图谱，课程是图谱上的视图（[内容 §6](content.zh-CN.md#6-课程)）。
 3. **遵循学校标准。** 每门课程只教官方标准对该阶段的要求，不自创内容：
    - 中国用教育部的课程标准；
@@ -31,16 +31,16 @@
 
 | 文件 | 发布者 | 本学科从中取用的内容 |
 | :--- | :--- | :--- |
-| 《义务教育化学课程标准（2022年版）》 | 教育部，2022 年 4 月 | 九年级的五个主题：<br>• 科学探究与化学实验<br>• 物质的性质与应用<br>• 物质的组成与结构<br>• 物质的化学变化<br>• 化学与社会·跨学科实践<br>以及各主题下的内容要求和学生必做实验 |
-| 《普通高中化学课程标准（2017年版2020年修订）》 | 教育部，2020 年 6 月 | 十至十二年级：<br>• 必修课程（4 学分）<br>• 三个选择性必修模块（6 学分）：化学反应原理、物质结构与性质、有机化学基础<br>以及它们的实验和学业质量水平 |
+| 《义务教育化学课程标准（2022年版）》 | 教育部，2022 年 4 月 | 九年级的五个主题：<br>• 科学探究与化学实验<br>• 物质的性质与应用<br>• 物质的组成与结构<br>• 物质的化学变化<br>• 化学与社会·跨学科实践<br>以及各主题下的内容要求；8 个学生必做实验，比如氧气和二氧化碳的实验室制取、配制一定溶质质量分数的氯化钠溶液；跨学科实践活动不少于本学科课时的 10% |
+| 《普通高中化学课程标准（2017年版2020年修订）》 | 教育部；2017 年版于 2018 年 1 月出版，2020 年 6 月公布修订，只改了前言 | 十至十二年级：<br>• 必修课程，五个主题（4 学分）<br>• 三个选择性必修模块，每个 2 学分：化学反应原理、物质结构与性质、有机化学基础<br>以及它们的实验和学业质量水平 |
 | *A Framework for K-12 Science Education*（2012）与 NGSS（2013） | 美国国家研究理事会；Achieve 及各州 | 美国初中和高中：<br>• MS-PS1 和 HS-PS1（物质及其相互作用）<br>• MS-PS3 和 HS-PS3 中关于化学过程中能量的部分 |
-| *AP Chemistry* 课程与考试说明 | College Board | AP Chemistry：九个单元、学习目标、科学实践、考试用的元素周期表和公式表 |
-| *ACS Guidelines and Evaluation Procedures for Bachelor's Degree Programs*（2023） | 美国化学会 | 大学课程：分析化学、生物化学、无机化学、有机化学和物理化学五个基础领域，以及各自涵盖的内容 |
+| *AP Chemistry* 课程与考试说明（2024 年秋季起施行） | College Board | AP Chemistry：九个单元、学习目标、科学实践、考试用的元素周期表和公式表，以及至少 16 个动手实验，其中 6 个是引导式探究 |
+| *ACS Guidelines and Evaluation Procedures for Bachelor's Degree Programs*（2023，2025 年更新） | 美国化学会 | 大学课程：分析化学、生物化学、无机化学、有机化学和物理化学五个基础领域，以及各自涵盖的内容 |
 | IUPAC 的《无机化学命名法》（2005）、《有机化学命名法》（2013）和《物理化学中的量、单位和符号》（2007） | 国际纯粹与应用化学联合会 | 英文名称、符号和量的写法；名称判定器接受什么 |
 | 《有机化合物命名原则 2017》及元素的中文名称 | 中国化学会；全国科学技术名词审定委员会 | 化合物和元素的中文名称 |
 | 标准原子量 | IUPAC 同位素丰度与原子量委员会 | 本学科的元素周期表，按各阶段教材和考试的取法取近似值（中国中学 Cl 取 35.5，AP 周期表取 35.45） |
 
-和物理一样，高考依据高中课程标准（[物理课程体系 §2](physics-curriculum.zh-CN.md#2-依据)）。本文关于课标和 AP 说明的陈述，在编写内容前要逐一对照已发布的原文核对（§14）。
+和物理一样，高考依据高中课程标准（[物理课程体系 §2](physics-curriculum.zh-CN.md#2-依据)）。本文关于课标和 AP 说明的陈述，已于 2026-12-10 对照以下原文核对：教育部发布的义务教育课程标准 PDF、高中课程标准原文，以及 College Board 的课程页面和课程与考试说明。
 
 ## 3. 学习对象
 
@@ -110,7 +110,7 @@ flowchart LR
 - **美国**：九年级化学、Chemistry、AP Chemistry。
 - **大学**：普通化学 I 和 II、有机化学 I 和 II，然后是分析化学、物理化学 I 和 II、无机化学和生物化学。
 
-College Board 说明 AP Chemistry 相当于两个学期的普通化学。所以学完它的学习者可以直接学有机化学 I，也可以去学普通化学 II，把 AP 没有覆盖的主题作为基础补上。
+College Board 说明 AP Chemistry 相当于大学一年的普通化学入门课。所以学完它的学习者可以直接学有机化学 I，也可以去学普通化学 II，把 AP 没有覆盖的主题作为基础补上。
 
 ### 7.2 总表
 
@@ -203,14 +203,14 @@ College Board 说明 AP Chemistry 相当于两个学期的普通化学。所以�
 
 **AP Chemistry**（`ap-chemistry`，222 个主题）按其课程与考试说明的九个单元组织：
 - 原子结构与性质（24）
-- 分子与离子化合物的结构与性质（24）
-- 分子间作用力与性质（30）
+- 化合物的结构与性质（24）
+- 物质与混合物的性质（30）
 - 化学反应（24）
 - 动力学（22）
-- 热力学（20）
+- 热化学（20）
 - 平衡（26）
 - 酸和碱（28）
-- 热力学的应用（24）
+- 热力学与电化学（24）
 
 它的主题大多是 Chemistry 和高中化学选择性必修里的主题，只是按 AP 的顺序排列。它另外加上本门考试特有的题型：实验设计、微粒示意图，以及用数据论证结论。
 
@@ -243,7 +243,7 @@ College Board 说明 AP Chemistry 相当于两个学期的普通化学。所以�
 
 ## 8. 实验
 
-和物理一样，两边的标准都要求实验（[物理课程体系 §8](physics-curriculum.zh-CN.md#8-实验)），AP 说明也把课程四分之一的时间给了实验室。实验是考试考得最多的部分：高考有实验题，AP 的自由作答题会问操作步骤和数据。
+和物理一样，两边的标准都要求实验（[物理课程体系 §8](physics-curriculum.zh-CN.md#8-实验)）：九年级有 8 个学生必做实验，比如粗盐中难溶性杂质的去除、燃烧条件的探究；AP 说明要求四分之一的教学时间用于动手的实验，至少做 16 个实验。实验是考试考得最多的部分：高考有实验题，AP 的自由作答题会问操作步骤和数据。
 
 | 在应用里 | 怎样判定 |
 | :--- | :--- |
@@ -317,8 +317,7 @@ College Board 说明 AP Chemistry 相当于两个学期的普通化学。所以�
 - **课标**：只引用和概括，从不复制。
 - **教材**：
   - 只用来参考顺序和覆盖面。
-  - OpenStax 的 *Chemistry 2e* 采用 CC BY 4.0 许可，影响了课程大纲的地方可以注明。
-  - OpenStax 的 *Organic Chemistry* 采用 CC BY-NC-SA 4.0 许可，禁止商用，所以不取用其中任何内容。
+  - OpenStax 的 *Chemistry 2e* 和 *Organic Chemistry* 采用 CC BY-NC-SA 4.0 许可，禁止商用，所以不取用其中任何内容。
 - **名称与结构**：它们是事实，遵循已发布的规则。分子数据集为本学科编写。RDKit 只作为工具使用，不随产品分发。
 - **试卷**：不复制公开的 AP 试题和高考真题，考试主题仿照它们的风格编写。
 
@@ -359,8 +358,7 @@ College Board 说明 AP Chemistry 相当于两个学期的普通化学。所以�
 ## 14. 工作顺序
 
 1. **先做决定**：
-   - 对照已发布的课标和 AP 说明核对 §2 和 §7；
-   - 找一位在中国学校教化学的审阅者和一位教 AP Chemistry 的审阅者，他们也负责审查实验的安全性（§8）；
+    - 找一位在中国学校教化学的审阅者和一位教 AP Chemistry 的审阅者，他们也负责审查实验的安全性（§8）；
    - 完成与物理共用的核心改动。
 2. **首个切片：基础。**
    - 内容是九年级化学、Chemistry、高中化学必修和 AP Chemistry 前几个单元共有的部分：原子与元素周期表、化学式与命名、物质的量、方程式与化学计算，约 150 个主题。
@@ -381,10 +379,10 @@ College Board 说明 AP Chemistry 相当于两个学期的普通化学。所以�
 ## 16. 参考文献
 
 - 教育部.《义务教育化学课程标准（2022年版）》. 北京师范大学出版社, 2022.
-- 教育部.《普通高中化学课程标准（2017年版2020年修订）》. 人民教育出版社, 2020.
+- 教育部.《普通高中化学课程标准（2017年版2020年修订）》. 人民教育出版社；2017 年版, 2018.
 - National Research Council. *A Framework for K-12 Science Education*. National Academies Press, 2012; NGSS Lead States. *Next Generation Science Standards*. National Academies Press, 2013.
-- College Board. *AP Chemistry Course and Exam Description*.
-- American Chemical Society. *ACS Guidelines and Evaluation Procedures for Bachelor's Degree Programs*, 2023.
+- College Board. *AP Chemistry Course and Exam Description*, effective fall 2024.
+- American Chemical Society. *ACS Guidelines and Evaluation Procedures for Bachelor's Degree Programs*, 2023, updated 2025.
 - IUPAC. *Nomenclature of Inorganic Chemistry: IUPAC Recommendations 2005*; *Nomenclature of Organic Chemistry: IUPAC Recommendations and Preferred Names 2013*; *Quantities, Units and Symbols in Physical Chemistry*, 3rd edition, 2007.
 - 中国化学会.《有机化合物命名原则 2017》. 科学出版社, 2018.
 - Flowers, P., et al. *Chemistry 2e*. OpenStax, 2019.

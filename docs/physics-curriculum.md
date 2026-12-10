@@ -8,7 +8,7 @@ This document specifies the design of the physics subject: its sources, its audi
 
 ## 1. Principles
 
-1. **Physics is a subject of its own.** Schools in China teach it as a separate subject from grade 8, American high schools as a course of a year, and universities as a sequence of courses; learners look for physics, not for "science". Its graph hardly meets chemistry's, its checkers are its own, and its progress is shown apart. Integrated science for primary school and for the lower grades of middle school is a possible subject of its own later (§15).
+1. **Physics is a subject of its own.** Most schools in China teach it as a subject of its own in grades 8 and 9, American high schools as a course of a year, and universities as a sequence of courses; learners look for physics, not for "science". Its graph hardly meets chemistry's, its checkers are its own, and its progress is shown apart. Integrated science for primary school and for the lower grades of middle school is a possible subject of its own later (§15).
 2. **One subject, one graph.** Chinese, American and university learners share one knowledge graph. Courses are views over it, each with its own foundations and mastery floor ([Content §6](content.md#6-courses)), as Algebra I and Integrated Math I are in mathematics.
 3. **Follow the school standards.** A learner may leave for a school at any point, so each course teaches what an official standard asks of its level and invents no content: the Ministry of Education's curriculum standards for China, NGSS for American middle and high school, and the College Board's course and exam descriptions for AP (§2). University courses follow the common order of the field, measured against the Physics GRE's outline (§7.6).
 4. **Physics is applied mathematics with meaning.** Most of the subject is solving problems with numbers and units, which rules judge exactly, as in mathematics. Conceptual questions are asked as choices with reasons, and arguments in words are judged by a model only where the standards ask for them (§10).
@@ -20,16 +20,16 @@ This document specifies the design of the physics subject: its sources, its audi
 
 | Document | Issued by | What the subject takes from it |
 | :--- | :--- | :--- |
-| *Compulsory Education Physics Curriculum Standard (2022)* (义务教育物理课程标准（2022年版）) | Ministry of Education, April 2022 | Grades 8 and 9: the themes matter, motion and interaction, energy, experimental inquiry and interdisciplinary practice; the content requirements under each; the experiments every student must do |
-| *Compulsory Education Curriculum Plan (2022)* (义务教育课程方案（2022年版）) | Ministry of Education, April 2022 | Where physics starts: integrated science in grades 1 to 6, physics as a subject in grades 8 and 9 |
-| *Senior Secondary Physics Curriculum Standard (2017 edition, revised 2020)* (普通高中物理课程标准（2017年版2020年修订）) | Ministry of Education, June 2020 | Grades 10 to 12: three required modules (6 credits) and three selective required modules (6 credits), their content requirements and experiments, and the levels of academic quality, of which level 2 is the graduation examination and level 4 the university entrance examination |
+| *Compulsory Education Physics Curriculum Standard (2022)* (义务教育物理课程标准（2022年版）) | Ministry of Education, April 2022 | Grades 8 and 9: the themes matter, motion and interaction, energy, experimental inquiry and interdisciplinary practice; the content requirements under each; the 21 experiments every student must do, 9 of measurement and 12 of inquiry |
+| *Compulsory Education Curriculum Plan (2022)* (义务教育课程方案（2022年版）) | Ministry of Education, April 2022 | Where physics starts: science runs from grade 1 to grade 9, and in grades 7 to 9 a school may teach physics, chemistry and biology as subjects instead; textbooks teach physics in grades 8 and 9 |
+| *Senior Secondary Physics Curriculum Standard (2017 edition, revised 2020)* (普通高中物理课程标准（2017年版2020年修订）) | Ministry of Education; the 2017 edition published January 2018, the revision announced in June 2020, which changed only the preface | Grades 10 to 12: three required modules and three selective required modules of 2 credits each, their content requirements, the 12 required and 9 selective experiments every student must do, and the levels of academic quality, of which level 2 is the graduation examination and level 4 the university entrance examination |
 | *A Framework for K-12 Science Education* (2012) and the *Next Generation Science Standards* (NGSS, 2013) | National Research Council; Achieve and the states that wrote NGSS | American middle and high school: the physical science performance expectations MS-PS2 to MS-PS4 and HS-PS2 to HS-PS4, each joining a practice, a disciplinary core idea and a crosscutting concept |
-| *AP Physics 1: Algebra-Based*, *AP Physics 2: Algebra-Based*, *AP Physics C: Mechanics* and *AP Physics C: Electricity and Magnetism*, course and exam descriptions | College Board, revised for the 2024–25 school year | The four AP courses: units, learning objectives, the science practices, the equation sheets and the kinds of exam question |
-| *The International System of Units* (SI Brochure, 9th edition, 2019) and GB 3100–3102 | BIPM; China's standardization authorities | Units, prefixes, symbols and how quantities are written; what the quantity checker accepts (§9) |
-| CODATA recommended values of the fundamental physical constants | NIST, for CODATA | The constants problems use, rounded as each level's standard rounds them |
+| *AP Physics 1: Algebra-Based*, *AP Physics 2: Algebra-Based*, *AP Physics C: Mechanics* and *AP Physics C: Electricity and Magnetism*, course and exam descriptions | College Board, revised for the 2024–25 school year | The four AP courses: units, learning objectives, the science practices, the equation sheets, and the four kinds of free-response question: mathematical routines, translation between representations, experimental design and analysis, and qualitative/quantitative translation |
+| *The International System of Units* (SI Brochure, 9th edition, 2019, revised since) and GB/T 3100–3102 | BIPM; China's standardization authorities, which are revising GB/T 3102 to follow ISO 80000 | Units, prefixes, symbols and how quantities are written; what the quantity checker accepts (§9) |
+| CODATA recommended values of the fundamental physical constants, 2022 | NIST, for CODATA | The constants problems use, rounded as each level's standard rounds them |
 | *GRE Physics Test* content outline | ETS | A yardstick for the university courses: what a physics graduate is expected to know at the end of the third year |
 
-The *Gaokao* follows the senior secondary standard: since 2020 the Ministry no longer publishes a separate examination syllabus, and the papers are set against the standard and the *China Gaokao Evaluation System* (中国高考评价体系, 2019). Statements of this document about the standards and the AP descriptions are checked against the published texts before content is written, as Chinese's were (§14). Standards are cited and summarized, never copied (§12).
+The *Gaokao* follows the senior secondary standard: since the State Council's guidance of 2019 on reforming senior secondary education, provinces that teach the new curriculum set no separate examination syllabus, and the papers are set against the standard and the *China Gaokao Evaluation System* (中国高考评价体系, 2019, released January 2020). Statements of this document about the standards and the AP descriptions were checked on 2026-12-10 against the Ministry's PDFs of the compulsory standards and the curriculum plan, the senior standard's text, and the College Board's course pages and course and exam descriptions. Standards are cited and summarized, never copied (§12).
 
 ## 3. Audiences
 
@@ -124,12 +124,12 @@ Topic counts are planning estimates from the standards, not counts of written co
 | 1 | Middle School Physics I (八年级物理) | `physics-middle-1` | Middle school | — | `6th-grade-math` | 11 | 164 |
 | 2 | Middle School Physics II (九年级物理) | `physics-middle-2` | Middle school | 1 | `7th-grade-math` | 8 | 110 |
 | 3 | Physics | `physics` | High school | 2 | `algebra-i` | 15 | 210 |
-| 4 | Senior Required Physics (高中物理必修) | `physics-hs-required` | High school | 2 | `8th-grade-math`; `precalculus` alongside | 8 | 180 |
+| 4 | Senior Required Physics (高中物理必修) | `physics-hs-required` | High school | 2 | `8th-grade-math`; `precalculus` alongside | 9 | 180 |
 | 5 | Senior Selective Physics (高中物理选择性必修) | `physics-hs-selective` | High school | 4 | `precalculus` | 10 | 182 |
 | 6 | AP Physics 1 | `ap-physics-1` | AP | 2 | `geometry`; `algebra-ii` alongside | 8 | 150 |
 | 7 | AP Physics 2 | `ap-physics-2` | AP | 6 | `algebra-ii`; `precalculus` alongside | 7 | 142 |
 | 8 | AP Physics C: Mechanics | `ap-physics-c-mechanics` | AP | 6 | `ap-calculus-ab` or `calculus-i` alongside | 7 | 132 |
-| 9 | AP Physics C: Electricity and Magnetism | `ap-physics-c-em` | AP | 8 | `ap-calculus-bc` or `calculus-ii` alongside | 6 | 114 |
+| 9 | AP Physics C: Electricity and Magnetism | `ap-physics-c-em` | AP | 8 or 6 | `ap-calculus-bc` or `calculus-ii` alongside | 6 | 114 |
 | 10 | Gaokao Physics (高考物理) | `gaokao-physics` | Exams | 5 | as 5 | 4 | 110 |
 | 11 | University Physics I | `university-physics-1` | University | 3, 4 or 6 | `calculus-i` | 12 | 180 |
 | 12 | University Physics II | `university-physics-2` | University | 11 or 8 | `calculus-ii`; `multivariable-calculus` alongside | 12 | 168 |
@@ -139,7 +139,7 @@ Topic counts are planning estimates from the standards, not counts of written co
 | 16 | Quantum Mechanics | `quantum-mechanics` | University | 13 | `linear-algebra`, `differential-equations` | 10 | 152 |
 | 17 | Thermal and Statistical Physics | `thermal-and-statistical-physics` | University | 13 | `multivariable-calculus`, `probability-and-statistics` | 8 | 112 |
 
-Totals: 17 courses · 154 units · 2,550 topic slots, about 1,950 distinct topics (§13).
+Totals: 17 courses · 155 units · 2,550 topic slots, about 1,950 distinct topics (§13).
 
 Course titles are given in both locales; the Chinese title of a Chinese school course is the one its learners know, so the English "Middle School Physics I" is "八年级物理" in Chinese.
 
@@ -155,7 +155,7 @@ The two courses go further than American middle school, which teaches physical s
 
 **Physics** (`physics`, 210 topics) is the American high school year, algebra-based, covering HS-PS2 to HS-PS4 and the topics states add to them. Units: units, measurement and vectors (14), motion in one dimension (18), motion in two dimensions and projectiles (12), forces and Newton's laws (24), circular motion and gravitation (14), work and energy (16), momentum (12), rotation (10), oscillations and waves (14), sound and light (14), thermal physics (12), electrostatics (12), circuits (16), magnetism and induction (12), modern physics (10).
 
-**Senior Required Physics** (`physics-hs-required`, 180 topics) covers the three required modules. Units: describing motion and physical models (26), interaction and the laws of motion (34), curvilinear motion and universal gravitation (28), mechanical energy and its conservation (22), the electrostatic field (26), circuits and their applications (26), electromagnetic fields and waves, an introduction (12), energy and sustainable development (6).
+**Senior Required Physics** (`physics-hs-required`, 180 topics) covers the three required modules. Units: describing motion and physical models (26), interaction and the laws of motion (34), curvilinear motion and universal gravitation (24), mechanical energy and its conservation (22), the limits of Newtonian mechanics and relativity, an introduction (4), the electrostatic field (26), circuits and their applications (26), electromagnetic fields and waves, an introduction (12), energy and sustainable development (6).
 
 **Senior Selective Physics** (`physics-hs-selective`, 182 topics) covers the three selective required modules. Units: momentum and its conservation (18), mechanical oscillations and waves (26), light (20), magnetic fields and the forces they exert (22), electromagnetic induction and its applications (28), electromagnetic waves (8), solids, liquids and gases (16), the laws of thermodynamics (12), wave-particle duality (12), atoms and nuclei (20).
 
@@ -176,7 +176,7 @@ Most AP topics are topics of Physics and the senior courses seen in the AP order
 
 ### 7.6 University
 
-University courses have no national standard. They follow the order common to the field and to the openly licensed OpenStax *University Physics*, and their coverage is measured against the Physics GRE outline.
+University courses have no national standard. They follow the order common to the field, as in OpenStax *University Physics*, and their coverage is measured against the Physics GRE outline.
 
 | Course | Units (topics) |
 | :--- | :--- |
@@ -188,11 +188,11 @@ University courses have no national standard. They follow the order common to th
 | Quantum Mechanics | The wave function (12), the time-independent Schrödinger equation (24), the formalism (18), three dimensions and angular momentum (24), spin (12), identical particles (12), time-independent perturbation theory (14), the variational principle and WKB (12), time-dependent perturbation theory (14), scattering (10) |
 | Thermal and Statistical Physics | Energy and the first law (14), entropy and the second law (16), engines and refrigerators (8), free energy and chemical thermodynamics (14), Boltzmann statistics (16), quantum statistics (20), interacting systems and phase transitions (14), kinetic theory and transport (10) |
 
-An algebra-based college physics course is AP Physics 1 and 2, which the College Board describes as equivalent to its two semesters, so it has no course of its own. Mathematics' *Mathematical Methods for the Physical Sciences I* and *II* stay in mathematics, where the upper-division courses name them among the mathematics they assume.
+An algebra-based college physics course is AP Physics 1 and 2, which the College Board describes as equivalent to the first and second courses of that sequence, so it has no course of its own. Mathematics' *Mathematical Methods for the Physical Sciences I* and *II* stay in mathematics, where the upper-division courses name them among the mathematics they assume.
 
 ## 8. Experiments
 
-Both standards require experiments: the Chinese standards list the experiments every student must do, NGSS makes planning and carrying out investigations a practice of every performance expectation, and the AP descriptions give a quarter of the course's time to the laboratory. The subject splits each experiment into what a screen can teach and what it cannot.
+Both standards require experiments: the Chinese standards list the experiments every student must do, 21 in grades 8 and 9, 12 in the required modules and 9 in the selective ones; NGSS makes planning and carrying out investigations a practice; and the AP descriptions require that a quarter of instructional time be spent in hands-on laboratory work. The subject splits each experiment into what a screen can teach and what it cannot.
 
 | In the app | How it is checked |
 | :--- | :--- |
@@ -242,8 +242,8 @@ The subject is `physics`, marked `Φ` with hue 285.
 
 ## 12. Sources of Content and Rights
 
-- **Standards** are cited and summarized, never reproduced. NGSS is copyright of Achieve; the AP descriptions are copyright of the College Board.
-- **Textbooks** are read for order and coverage only. OpenStax *College Physics* and *University Physics* are licensed CC BY 4.0, which allows commercial use with attribution; they are still not copied, so that the subject's wording is its own, and are credited in `content/physics/SOURCES.md` where they shaped an outline.
+- **Standards** are cited and summarized, never reproduced. NGSS is copyright of the National Academies Press and its name a trademark of Achieve, so the subject cites it but does not claim it; the AP descriptions are copyright of the College Board.
+- **Textbooks** are read for order and coverage only. OpenStax *College Physics 2e* and *University Physics* are licensed CC BY-NC-SA 4.0, which forbids commercial use, so nothing of them is taken: no text, figure or problem.
 - **Exam papers.** Released AP questions and Gaokao papers are not copied; exam topics are written in their style, as mathematics' SAT and ACT topics are.
 - **Constants** are facts; CODATA values are used with their source named.
 
@@ -275,7 +275,7 @@ Courses share topics, as in mathematics: Physics, the senior required course and
 
 ## 14. Order of Work
 
-1. **Decisions first:** check §2 and §7 against the published standards and AP descriptions; a reviewer who teaches physics in a Chinese school and one who teaches AP Physics; the core changes of §11.
+1. **Decisions first:** a reviewer who teaches physics in a Chinese school and one who teaches AP Physics; the core changes of §11.
 2. **First slice: mechanics.** The mechanics that Physics, the senior required course and AP Physics 1 share: kinematics, forces and Newton's laws, circular motion, energy and momentum, about 150 topics. It serves three courses at once and tests `quantity`, `vector`, `forces`, multistep problems and the figure kits on the largest part of the subject.
 3. **Middle school**, both courses, with the instrument drawings and the experiment topics of §8.
 4. **The rest of high school and AP:** electricity and magnetism, waves and optics, thermal and modern physics, the AP exam questions and the judged topics of §10.
@@ -293,11 +293,13 @@ Courses share topics, as in mathematics: Physics, the senior required course and
 ## 16. References
 
 - Ministry of Education. *Compulsory Education Physics Curriculum Standard (2022 edition)* and *Compulsory Education Curriculum Plan (2022 edition)*. Beijing Normal University Press, 2022.
-- Ministry of Education. *Senior Secondary Physics Curriculum Standard (2017 edition, revised 2020)*. People's Education Press, 2020.
+- Ministry of Education. *Senior Secondary Physics Curriculum Standard (2017 edition, revised 2020)*. People's Education Press; 2017 edition 2018.
+- General Office of the State Council. *Guiding Opinions on Advancing the Reform of the Way Senior Secondary Schools Educate in the New Era* (关于新时代推进普通高中育人方式改革的指导意见), 2019.
+- National Education Examinations Authority. *China Gaokao Evaluation System* (中国高考评价体系). People's Education Press, 2019.
 - National Research Council. *A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas*. National Academies Press, 2012.
 - NGSS Lead States. *Next Generation Science Standards: For States, By States*. National Academies Press, 2013.
 - College Board. *AP Physics 1: Algebra-Based*, *AP Physics 2: Algebra-Based*, *AP Physics C: Mechanics* and *AP Physics C: Electricity and Magnetism*, Course and Exam Descriptions, 2024.
 - Bureau International des Poids et Mesures. *The International System of Units (SI)*, 9th edition, 2019.
-- Tiesinga, E., et al. CODATA recommended values of the fundamental physical constants: 2018. *Reviews of Modern Physics*, 93, 025010 (2021).
+- Mohr, P. J., Newell, D. B., Taylor, B. N., and Tiesinga, E. CODATA recommended values of the fundamental physical constants: 2022. *Reviews of Modern Physics*, 97, 025002 (2025).
 - Ling, S. J., Sanny, J., and Moebs, W. *University Physics*, volumes 1 to 3. OpenStax, 2016.
 - Educational Testing Service. *GRE Physics Test Practice Book*, content outline.

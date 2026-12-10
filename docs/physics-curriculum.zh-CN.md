@@ -16,7 +16,7 @@
 ## 1. 原则
 
 1. **物理自成一个学科。**
-   - 中国学校从八年级起把物理作为单独学科来教，美国高中把它作为一年的课程，大学把它作为一系列课程。学习者要找的是物理，不是笼统的"科学"。
+   - 中国大多数学校在八、九年级把物理作为单独学科来教，美国高中把它作为一年的课程，大学把它作为一系列课程。学习者要找的是物理，不是笼统的"科学"。
    - 它的图谱和化学几乎不相交，判定器自成一套，进度也分开显示。
    - 小学和初中低年级的综合科学以后可能另成一个学科（§15）。
 2. **一个学科，一张图谱。** 中国、美国和大学的学习者共用一张知识图谱。课程是图谱上的视图，各有自己的基础与掌握下限（[内容 §6](content.zh-CN.md#6-课程)），就像数学里的 Algebra I 和 Integrated Math I。
@@ -41,16 +41,16 @@
 
 | 文件 | 发布者 | 本学科从中取用的内容 |
 | :--- | :--- | :--- |
-| 《义务教育物理课程标准（2022年版）》 | 教育部，2022 年 4 月 | 八、九年级：物质、运动和相互作用、能量、实验探究、跨学科实践五个主题，各主题下的内容要求，学生必做实验 |
-| 《义务教育课程方案（2022年版）》 | 教育部，2022 年 4 月 | 物理从哪里开始：一至六年级是综合的科学课，八、九年级物理单独设科 |
-| 《普通高中物理课程标准（2017年版2020年修订）》 | 教育部，2020 年 6 月 | 十至十二年级：三个必修模块（6 学分）和三个选择性必修模块（6 学分），它们的内容要求和实验；学业质量水平，其中水平 2 对应学业水平考试，水平 4 对应高考 |
+| 《义务教育物理课程标准（2022年版）》 | 教育部，2022 年 4 月 | 八、九年级：物质、运动和相互作用、能量、实验探究、跨学科实践五个主题，各主题下的内容要求，21 个学生必做实验（测量类 9 个，探究类 12 个） |
+| 《义务教育课程方案（2022年版）》 | 教育部，2022 年 4 月 | 物理从哪里开始：科学在一至九年级开设，初中阶段可以改为分科开设物理、化学、生物学；教材在八、九年级教物理 |
+| 《普通高中物理课程标准（2017年版2020年修订）》 | 教育部；2017 年版于 2018 年 1 月出版，2020 年 6 月公布修订，只改了前言 | 十至十二年级：三个必修模块和三个选择性必修模块，每个 2 学分，它们的内容要求，必修 12 个、选择性必修 9 个学生必做实验；学业质量水平，其中水平 2 对应学业水平考试，水平 4 对应高考 |
 | *A Framework for K-12 Science Education*（2012）与《新一代科学标准》（NGSS，2013） | 美国国家研究理事会；Achieve 及参与编写 NGSS 的各州 | 美国初中和高中：物质科学的表现期望 MS-PS2 至 MS-PS4、HS-PS2 至 HS-PS4，每条都把一项实践、一个学科核心概念和一个跨学科概念结合在一起 |
-| *AP Physics 1: Algebra-Based*、*AP Physics 2: Algebra-Based*、*AP Physics C: Mechanics*、*AP Physics C: Electricity and Magnetism* 课程与考试说明 | College Board，2024–25 学年修订 | 四门 AP 课程：单元、学习目标、科学实践、公式表和考题类型 |
-| 《国际单位制》（SI 手册第 9 版，2019）与 GB 3100–3102 | 国际计量局；中国标准化主管部门 | 单位、词头、符号和量的写法；物理量判定器接受什么（§9） |
-| CODATA 基本物理常数推荐值 | NIST，代表 CODATA | 题目使用的常数，按各阶段课标的取法取近似值 |
+| *AP Physics 1: Algebra-Based*、*AP Physics 2: Algebra-Based*、*AP Physics C: Mechanics*、*AP Physics C: Electricity and Magnetism* 课程与考试说明 | College Board，2024–25 学年修订 | 四门 AP 课程：单元、学习目标、科学实践、公式表，以及四类自由作答题：数学运算、表征之间的转换、实验设计与分析、定性与定量互译 |
+| 《国际单位制》（SI 手册第 9 版，2019，此后有修订）与 GB/T 3100–3102 | 国际计量局；中国标准化主管部门，正在按 ISO 80000 修订 GB/T 3102 | 单位、词头、符号和量的写法；物理量判定器接受什么（§9） |
+| CODATA 基本物理常数推荐值（2022） | NIST，代表 CODATA | 题目使用的常数，按各阶段课标的取法取近似值 |
 | *GRE Physics Test* 内容大纲 | ETS | 大学课程的衡量尺度：物理专业学生在第三年末应掌握的内容 |
 
-高考依据高中课程标准。教育部自 2020 年起不再另行发布考试大纲，试题依据课程标准和《中国高考评价体系》（2019）命制。本文关于课标和 AP 说明的陈述，在编写内容前要逐一对照已发布的原文核对，中文学科也是这样做的（§14）。课标只引用和概括，从不复制（§12）。
+高考依据高中课程标准。按 2019 年国务院办公厅关于普通高中育人方式改革的指导意见，实施新课程的省份不再制订考试大纲，试题依据课程标准和《中国高考评价体系》（2019，2020 年 1 月发布）命制。本文关于课标和 AP 说明的陈述，已于 2026-12-10 对照以下原文核对：教育部发布的义务教育课程标准和课程方案的 PDF、高中课程标准原文，以及 College Board 的课程页面和课程与考试说明。课标只引用和概括，从不复制（§12）。
 
 ## 3. 学习对象
 
@@ -152,12 +152,12 @@ Physics 和 AP Physics 1 二选一：美国高中一年的物理就是其中之�
 | 1 | 八年级物理（Middle School Physics I） | `physics-middle-1` | 初中 | — | `6th-grade-math` | 11 | 164 |
 | 2 | 九年级物理（Middle School Physics II） | `physics-middle-2` | 初中 | 1 | `7th-grade-math` | 8 | 110 |
 | 3 | Physics | `physics` | 高中 | 2 | `algebra-i` | 15 | 210 |
-| 4 | 高中物理必修 | `physics-hs-required` | 高中 | 2 | `8th-grade-math`；同时学 `precalculus` | 8 | 180 |
+| 4 | 高中物理必修 | `physics-hs-required` | 高中 | 2 | `8th-grade-math`；同时学 `precalculus` | 9 | 180 |
 | 5 | 高中物理选择性必修 | `physics-hs-selective` | 高中 | 4 | `precalculus` | 10 | 182 |
 | 6 | AP Physics 1 | `ap-physics-1` | AP | 2 | `geometry`；同时学 `algebra-ii` | 8 | 150 |
 | 7 | AP Physics 2 | `ap-physics-2` | AP | 6 | `algebra-ii`；同时学 `precalculus` | 7 | 142 |
 | 8 | AP Physics C: Mechanics | `ap-physics-c-mechanics` | AP | 6 | 同时学 `ap-calculus-ab` 或 `calculus-i` | 7 | 132 |
-| 9 | AP Physics C: Electricity and Magnetism | `ap-physics-c-em` | AP | 8 | 同时学 `ap-calculus-bc` 或 `calculus-ii` | 6 | 114 |
+| 9 | AP Physics C: Electricity and Magnetism | `ap-physics-c-em` | AP | 8 或 6 | 同时学 `ap-calculus-bc` 或 `calculus-ii` | 6 | 114 |
 | 10 | 高考物理 | `gaokao-physics` | 考试 | 5 | 同 5 | 4 | 110 |
 | 11 | 大学物理 I | `university-physics-1` | 大学 | 3、4 或 6 | `calculus-i` | 12 | 180 |
 | 12 | 大学物理 II | `university-physics-2` | 大学 | 11 或 8 | `calculus-ii`；同时学 `multivariable-calculus` | 12 | 168 |
@@ -167,7 +167,7 @@ Physics 和 AP Physics 1 二选一：美国高中一年的物理就是其中之�
 | 16 | 量子力学 | `quantum-mechanics` | 大学 | 13 | `linear-algebra`、`differential-equations` | 10 | 152 |
 | 17 | 热力学与统计物理 | `thermal-and-statistical-physics` | 大学 | 13 | `multivariable-calculus`、`probability-and-statistics` | 8 | 112 |
 
-合计：17 门课程，154 个单元，2,550 个主题位置，约 1,950 个不同主题（§13）。
+合计：17 门课程，155 个单元，2,550 个主题位置，约 1,950 个不同主题（§13）。
 
 课程名两种语言都有。中国学校课程的中文名用学习者熟悉的叫法，所以英文的 "Middle School Physics I" 在中文里叫"八年级物理"。
 
@@ -220,8 +220,9 @@ Physics 和 AP Physics 1 二选一：美国高中一年的物理就是其中之�
 **高中物理必修**（`physics-hs-required`，180 个主题）覆盖三个必修模块。单元如下：
 - 运动的描述与物理模型（26）
 - 相互作用与运动定律（34）
-- 曲线运动与万有引力定律（28）
+- 曲线运动与万有引力定律（24）
 - 机械能及其守恒定律（22）
+- 牛顿力学的局限性与相对论初步（4）
 - 静电场（26）
 - 电路及其应用（26）
 - 电磁场与电磁波初步（12）
@@ -261,7 +262,7 @@ AP 主题大多是 Physics 和高中课程里的主题，只是按 AP 的顺序�
 
 ### 7.6 大学
 
-大学课程没有全国统一的标准。它们按本领域通行的顺序，以及开放许可的 OpenStax *University Physics* 的顺序组织，覆盖面以 Physics GRE 大纲衡量。
+大学课程没有全国统一的标准。它们按本领域通行的顺序组织，比如 OpenStax *University Physics* 的顺序，覆盖面以 Physics GRE 大纲衡量。
 
 | 课程 | 单元（主题数） |
 | :--- | :--- |
@@ -273,14 +274,14 @@ AP 主题大多是 Physics 和高中课程里的主题，只是按 AP 的顺序�
 | 量子力学 | 波函数（12）、定态薛定谔方程（24）、形式理论（18）、三维问题与角动量（24）、自旋（12）、全同粒子（12）、定态微扰论（14）、变分原理与 WKB（12）、含时微扰论（14）、散射（10） |
 | 热力学与统计物理 | 能量与第一定律（14）、熵与第二定律（16）、热机与制冷机（8）、自由能与化学热力学（14）、玻尔兹曼统计（16）、量子统计（20）、相互作用系统与相变（14）、分子动理论与输运（10） |
 
-基于代数的大学物理就是 AP Physics 1 和 2，College Board 说明它们相当于这门课的两个学期，所以不单独设课。数学学科的 *Mathematical Methods for the Physical Sciences I* 和 *II* 留在数学里，由高年级课程列为默认学过的数学。
+基于代数的大学物理就是 AP Physics 1 和 2，College Board 说明它们相当于这一系列课程的第一门和第二门，所以不单独设课。数学学科的 *Mathematical Methods for the Physical Sciences I* 和 *II* 留在数学里，由高年级课程列为默认学过的数学。
 
 ## 8. 实验
 
 两边的标准都要求实验：
-- 中国课标列出了学生必做实验；
-- NGSS 把计划和实施探究作为每条表现期望的一项实践；
-- AP 说明把课程四分之一的时间给了实验室。
+- 中国课标列出了学生必做实验：八、九年级 21 个，高中必修 12 个，选择性必修 9 个；
+- NGSS 把计划和实施探究作为一项实践；
+- AP 说明要求四分之一的教学时间用于动手的实验。
 
 本学科把每个实验分成两部分：屏幕上能教的，和屏幕上教不了的。
 
@@ -359,11 +360,10 @@ AP 主题大多是 Physics 和高中课程里的主题，只是按 AP 的顺序�
 
 ## 12. 内容来源与权利
 
-- **课标**：只引用和概括，从不复制。NGSS 的版权属于 Achieve，AP 说明的版权属于 College Board。
+- **课标**：只引用和概括，从不复制。NGSS 的版权属于美国国家科学院出版社，名称是 Achieve 的商标，所以本学科只引用它、不以它自称；AP 说明的版权属于 College Board。
 - **教材**：
   - 只用来参考顺序和覆盖面。
-  - OpenStax 的 *College Physics* 和 *University Physics* 采用 CC BY 4.0 许可，允许署名后商用。但为了让本学科的措辞是自己的，仍然不复制。
-  - 凡是影响了课程大纲的，都在 `content/physics/SOURCES.md` 中注明。
+  - OpenStax 的 *College Physics 2e* 和 *University Physics* 采用 CC BY-NC-SA 4.0 许可，禁止商用，所以不取用其中的任何文字、图和题目。
 - **试卷**：不复制公开的 AP 试题和高考真题。考试主题仿照它们的风格编写，就像数学的 SAT 和 ACT 主题。
 - **常数**：常数是事实。使用 CODATA 的数值时注明来源。
 
@@ -408,8 +408,7 @@ AP 主题大多是 Physics 和高中课程里的主题，只是按 AP 的顺序�
 ## 14. 工作顺序
 
 1. **先做决定**：
-   - 对照已发布的课标和 AP 说明核对 §2 和 §7；
-   - 找一位在中国学校教物理的审阅者和一位教 AP Physics 的审阅者；
+    - 找一位在中国学校教物理的审阅者和一位教 AP Physics 的审阅者；
    - 完成 §11 的核心改动。
 2. **首个切片：力学。**
    - 内容是 Physics、高中物理必修和 AP Physics 1 共有的力学：运动学、力与牛顿定律、圆周运动、能量和动量，约 150 个主题。
@@ -430,11 +429,13 @@ AP 主题大多是 Physics 和高中课程里的主题，只是按 AP 的顺序�
 ## 16. 参考文献
 
 - 教育部.《义务教育物理课程标准（2022年版）》《义务教育课程方案（2022年版）》. 北京师范大学出版社, 2022.
-- 教育部.《普通高中物理课程标准（2017年版2020年修订）》. 人民教育出版社, 2020.
+- 教育部.《普通高中物理课程标准（2017年版2020年修订）》. 人民教育出版社；2017 年版, 2018.
+- 国务院办公厅.《关于新时代推进普通高中育人方式改革的指导意见》, 2019.
+- 教育部考试中心.《中国高考评价体系》. 人民教育出版社, 2019.
 - National Research Council. *A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas*. National Academies Press, 2012.
 - NGSS Lead States. *Next Generation Science Standards: For States, By States*. National Academies Press, 2013.
 - College Board. *AP Physics 1: Algebra-Based*, *AP Physics 2: Algebra-Based*, *AP Physics C: Mechanics* and *AP Physics C: Electricity and Magnetism*, Course and Exam Descriptions, 2024.
 - 国际计量局.《国际单位制（SI）》第 9 版, 2019.
-- Tiesinga, E., et al. CODATA recommended values of the fundamental physical constants: 2018. *Reviews of Modern Physics*, 93, 025010 (2021).
+- Mohr, P. J., Newell, D. B., Taylor, B. N., and Tiesinga, E. CODATA recommended values of the fundamental physical constants: 2022. *Reviews of Modern Physics*, 97, 025002 (2025).
 - Ling, S. J., Sanny, J., and Moebs, W. *University Physics*, volumes 1 to 3. OpenStax, 2016.
 - Educational Testing Service. *GRE Physics Test Practice Book*, content outline.
