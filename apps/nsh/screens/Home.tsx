@@ -34,7 +34,7 @@ import { p } from "../lib/privacy-text.ts";
 import { query } from "../lib/query.ts";
 import { account, timeZone } from "../lib/rpc.ts";
 import { SubjectSwitcher, tint, usePlace } from "../lib/subject.tsx";
-import { barStyle, colors, eased, feel, glass, headerStyle, isDark, pressed, TopBar } from "../lib/ui.tsx";
+import { barStyle, colors, eased, glass, headerStyle, isDark, pressed, TopBar, tabSound } from "../lib/ui.tsx";
 import { CourseTab } from "./CourseTab.tsx";
 import { Header } from "./Header.tsx";
 import { LearnTab } from "./LearnTab.tsx";
@@ -155,7 +155,7 @@ function GlassTabs() {
                 accessibilityState={{ selected: chosen() }}
                 android={{ ripple: { borderless: false, color: `${colors().accent.slice(0, 7)}33` } }}
                 onPress={() => {
-                  if (!chosen()) feel.choose();
+                  if (!chosen()) tabSound();
                   openTab(id());
                 }}
                 style={{

@@ -26,7 +26,7 @@ export const sidebarSpan = signal(SIDEBAR_WIDTHS.min);
  */
 export const subjectChoice = signal("");
 
-/** haptics is whether a phone vibrates at presses, choices and verdicts, on unless the learner turned it off on this device. */
+/** haptics is whether a phone vibrates at choices and verdicts and sounds at tabs, on unless the learner turned it off on this device. */
 export const haptics = signal(true);
 
 /** restorePrefs reads the choices kept on the device, when the app starts. */
@@ -67,7 +67,7 @@ export function resizeSidebar(width?: number): void {
   void (next === SIDEBAR_WIDTHS.min ? Storage.removeItem(SIDEBAR_WIDTH_KEY) : Storage.setItem(SIDEBAR_WIDTH_KEY, String(next)));
 }
 
-/** chooseHaptics turns a phone's vibrations on or off and keeps the choice. */
+/** chooseHaptics turns a phone's vibrations and sounds on or off and keeps the choice. */
 export function chooseHaptics(on: boolean): void {
   haptics.set(on);
   void (on ? Storage.removeItem(HAPTICS_KEY) : Storage.setItem(HAPTICS_KEY, "off"));

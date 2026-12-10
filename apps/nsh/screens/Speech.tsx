@@ -99,6 +99,7 @@ export function Recorder(props: { max: number; disabled?: () => boolean; send: (
       if (gone) return voice.close();
       frames = [];
       recording = true;
+      feel.tap();
       phase.set({ kind: "recording", started: Date.now() });
     } catch (err) {
       problem.set(isDenied(err) ? m().micDenied : m().micFailed);
@@ -148,7 +149,7 @@ export function Recorder(props: { max: number; disabled?: () => boolean; send: (
         <View style={{ gap: 8 }}>
           <Text style={{ color: colors().bad, fontSize: 15 }}>{m().recordingNow(seconds(), max)}</Text>
           <Bar share={level()} color={colors().accent} />
-          <Action label={m().stopRecording} silent onPress={stop} />
+          <Action label={m().stopRecording} onPress={stop} />
         </View>
       </If>
       <If when={problem()}>

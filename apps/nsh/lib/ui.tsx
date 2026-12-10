@@ -17,6 +17,7 @@ import {
   reduceMotion,
   Scroll,
   type ScrollEvent,
+  Sound,
   safeAreaInsets,
   setTheme,
   signal,
@@ -27,12 +28,12 @@ import {
 } from "nsh";
 import { Button, Input, Popover, Select, Sheet, Switch } from "nsh/base";
 import { Haptics } from "nsh/mobile";
-
 import caretDown from "../assets/caret-down.svg";
 import check from "../assets/check.svg";
 import eye from "../assets/eye.svg";
 import eyeSlash from "../assets/eye-slash.svg";
 import logo from "../assets/logo.svg";
+import tabWav from "../assets/tab.wav";
 import { b } from "./billing-text.ts";
 import { bareHome } from "./chrome.ts";
 import { monthOfYear, monthName as nameMonth } from "./dates.ts";
@@ -226,11 +227,13 @@ export function pressed(
 export const eased: ViewStyle = phone ? { transitionDuration: 150, transitionProperty: "opacity, transform, colors" } : {};
 
 /**
- * feel plays the phone's haptics: a press of a button, a key or a stroke (`tap`), a choice made (`choose`), an answer
+ * feel plays the phone's haptics: a key, a stroke or a recording started (`tap`), a choice made (`choose`), an answer
  * judged right (`right`) or not (`wrong`, a firmer tap rather than the system's error, which would sound like a
  * punishment to a child), a recording stopped (`stopped`), a task finished (`done`) and a step that cannot be undone
- * (`warn`). Nothing plays before an answer is judged that could tell it. Links and plain rows play none. A learner who
- * turned haptics off in the settings, or a phone that has them off, plays nothing; the desktops have none.
+ * (`warn`). Nothing plays before an answer is judged that could tell it. Buttons that go on, such as Continue, Start,
+ * Check or I don't know, and links and rows play none: felt at every press they would drown out the ones that mean
+ * something. Switching tabs sounds instead (`tabSound`). A learner who turned them off in the settings, or a phone that
+ * has them off, plays nothing; the desktops have none.
  */
 export const feel = {
   tap: () => haptic(() => Haptics.impact("light")),
@@ -241,6 +244,15 @@ export const feel = {
   done: () => haptic(() => Haptics.notification("success")),
   warn: () => haptic(() => Haptics.notification("warning")),
 };
+
+let tabClick: Promise<Sound | undefined> | undefined;
+
+/** tabSound plays a soft click as a phone switches tabs, following the settings' switch and the device's silent mode. */
+export function tabSound(): void {
+  if (!phone || !haptics()) return;
+  tabClick ??= Sound.load(tabWav).catch(() => undefined);
+  void tabClick.then((sound) => sound?.play({ volume: 0.6 }));
+}
 
 function haptic(play: () => void): void {
   if (!phone || !haptics()) return;
@@ -262,16 +274,11 @@ export function Action(props: {
   after?: ImageAsset;
   before?: ImageAsset;
   paddingHorizontal?: number;
-  /** silent leaves the haptic to what the press does, as stopping a recording plays its own. */
-  silent?: boolean;
 }) {
   return (
     <Button
       disabled={props.disabled}
-      onPress={() => {
-        if (!props.silent) feel.tap();
-        props.onPress();
-      }}
+      onPress={props.onPress}
       {...pressed("solid")}
       style={{
         ...eased,
@@ -298,10 +305,7 @@ export function Quiet(props: { label: string; disabled?: boolean; onPress: () =>
   return (
     <Button
       disabled={props.disabled}
-      onPress={() => {
-        feel.tap();
-        props.onPress();
-      }}
+      onPress={props.onPress}
       {...pressed("plain", { shrink: true })}
       style={{
         ...eased,
