@@ -361,6 +361,30 @@ export interface CourseDef {
    * read, think and answer slower. A topic is priced at the pace of the first course of the subject that has it.
    */
   readonly pace?: number;
+  /**
+   * requires lists courses of other subjects the course assumes, such as the mathematics a physics course uses; the
+   * course page and the course picker list them, linked to their subject.
+   */
+  readonly requires?: readonly CourseRequirement[];
+  /** references lists the ids of the subject's references the course offers beside its problems, in order. */
+  readonly references?: readonly string[];
+}
+
+/** CourseRequirement is a course of another subject that a course assumes. */
+export interface CourseRequirement {
+  readonly subject: string;
+  readonly course: string;
+  /** alongside marks a course that may be taken at the same time rather than before. */
+  readonly alongside?: boolean;
+}
+
+/** ReferenceDef is a page a learner may open beside a problem, such as a table of constants or an equation sheet. */
+export interface ReferenceDef {
+  /** id is unique within its subject, in kebab case. */
+  readonly id: string;
+  readonly title: Text;
+  /** body is the page, in Markdown. */
+  readonly body: Text;
 }
 
 /** PassageQuestionDef is one comprehension question of a passage. */
@@ -619,6 +643,8 @@ export interface SubjectDef {
    * one their courses lie on, and moves on along it on finishing a course.
    */
   readonly sequences?: readonly SequenceDef[];
+  /** references are the pages its courses may offer beside a problem (ReferenceDef). */
+  readonly references?: readonly ReferenceDef[];
 }
 
 /**

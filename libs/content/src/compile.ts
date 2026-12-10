@@ -165,6 +165,17 @@ export function compileSubject(def: SubjectDef): CompiledSubject {
     error(`subject ${def.id}`, (e as Error).message);
   }
 
+  // References.
+  const referenceIds = new Set<string>();
+  for (const ref of def.references ?? []) {
+    const path = `reference ${ref.id}`;
+    if (!idPattern.test(ref.id)) error(path, "id must be kebab case");
+    if (referenceIds.has(ref.id)) error(path, "duplicate reference id");
+    referenceIds.add(ref.id);
+    text(`${path} › title`, ref.title);
+    text(`${path} › body`, ref.body);
+  }
+
   // Strands.
   const strands = new Set<string>();
   for (const strand of def.strands ?? []) {
@@ -504,6 +515,14 @@ export function compileSubject(def: SubjectDef): CompiledSubject {
       for (const t of [...p.topics.map((e) => e.topic), ...Object.keys(p.wordsByTopic)])
         for (const a of [t, ...(ancestors.get(t) ?? [])]) found(a);
     }
+    for (const r of course.requires ?? []) {
+      if (r.subject === def.id) error(path, `requires ${r.course} of its own subject: use buildsOn`);
+      else if (!idPattern.test(r.subject) || !idPattern.test(r.course)) error(path, `requires ${r.subject}/${r.course}, not kebab case`);
+    }
+    if (new Set((course.requires ?? []).map((r) => `${r.subject}/${r.course}`)).size !== (course.requires ?? []).length)
+      error(path, "requires a course twice");
+    for (const ref of course.references ?? []) if (!referenceIds.has(ref)) error(path, `unknown reference ${ref}`);
+    if (new Set(course.references ?? []).size !== (course.references ?? []).length) error(path, "lists a reference twice");
     for (const before of course.buildsOn ?? []) {
       if (before === course.id) error(path, "a course cannot build on itself");
       else if (!def.courses.some((c) => c.id === before)) error(path, `builds on unknown course ${before}`);
@@ -649,6 +668,25 @@ export function compileSubject(def: SubjectDef): CompiledSubject {
     items,
     itemsOf,
   };
+}
+
+/**
+ * requirementIssues checks that the courses of other subjects each course requires exist among the given subjects,
+ * which are all the subjects served together; a course of one subject cannot be checked by compileSubject alone.
+ */
+export function requirementIssues(subjects: readonly CompiledSubject[]): Issue[] {
+  const issues: Issue[] = [];
+  const byId = new Map(subjects.map((s) => [s.def.id, s]));
+  for (const subject of subjects)
+    for (const course of subject.def.courses)
+      for (const r of course.requires ?? []) {
+        const other = byId.get(r.subject);
+        if (!other)
+          issues.push({ severity: "error", path: `course ${course.id}`, message: `requires a course of unknown subject ${r.subject}` });
+        else if (!other.courses.has(r.course))
+          issues.push({ severity: "error", path: `course ${course.id}`, message: `requires unknown course ${r.subject}/${r.course}` });
+      }
+  return issues;
 }
 
 /** courseCycle finds courses that build on each other in a circle, through buildsOn. */

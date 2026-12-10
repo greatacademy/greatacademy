@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { CompileError, compileSubject } from "./compile.ts";
+import { CompileError, compileSubject, requirementIssues } from "./compile.ts";
 import { explanationParts, type Figure, figureIssue, plottedPoints } from "./figure.ts";
 import { readManifest, subjectListing, subjectManifest } from "./manifest.ts";
 import { generateProblem, itemProblems, MAX_TALK_SECONDS, sampleGenerators, viewOf } from "./problems.ts";
@@ -54,6 +54,31 @@ function errors(def: SubjectDef): string[] {
     return e.issues.filter((i) => i.severity === "error").map((i) => `${i.path}: ${i.message}`);
   }
 }
+
+describe("requirementIssues", () => {
+  it("finds required courses among the subjects served together", () => {
+    const physics = compileSubject({
+      ...subject(
+        [topic("a")],
+        [
+          course(["a"], {
+            requires: [
+              { subject: "math", course: "c", alongside: true },
+              { subject: "math", course: "z" },
+            ],
+          }),
+        ],
+      ),
+      id: "physics",
+    });
+    const math = compileSubject({ ...subject([topic("a")], [course(["a"])]), id: "math" });
+    expect(requirementIssues([physics, math]).map((i) => i.message)).toEqual(["requires unknown course math/z"]);
+    expect(requirementIssues([physics]).map((i) => i.message)).toEqual([
+      "requires a course of unknown subject math",
+      "requires a course of unknown subject math",
+    ]);
+  });
+});
 
 describe("compileSubject", () => {
   it("needs a mark of one or two characters and a hue below 360", () => {
@@ -124,6 +149,21 @@ describe("compileSubject", () => {
     ["floor topics inside the course", subject([topic("a")], [course(["a"], { masteryFloor: ["a"] })]), "is in the course"],
     ["courses built on unknown courses", subject([topic("a")], [course(["a"], { buildsOn: ["z"] })]), "builds on unknown course z"],
     ["courses built on themselves", subject([topic("a")], [course(["a"], { buildsOn: ["c"] })]), "cannot build on itself"],
+    [
+      "requirements of the course's own subject",
+      subject([topic("a")], [course(["a"], { requires: [{ subject: "test", course: "c" }] })]),
+      "of its own subject",
+    ],
+    [
+      "unknown references",
+      { ...subject([topic("a")], [course(["a"], { references: ["z"] })]), references: [{ id: "r", title: same("R"), body: same("x") }] },
+      "unknown reference z",
+    ],
+    [
+      "references without a body",
+      { ...subject([topic("a")]), references: [{ id: "r", title: same("R"), body: same("") }] },
+      "reference r › body",
+    ],
     [
       "courses built on each other",
       subject([topic("a")], [course(["a"], { buildsOn: ["d"] }), course(["a"], { id: "d", buildsOn: ["c"] })]),

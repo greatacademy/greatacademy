@@ -75,7 +75,11 @@ async function compileSubjects() {
     import("@ga/content-english"),
     import("@ga/content-chinese"),
   ]);
-  return [math.compileMath(), english.compileEnglish(), chinese.compileChinese()];
+  const subjects = [math.compileMath(), english.compileEnglish(), chinese.compileChinese()];
+  const { CompileError, requirementIssues } = await import("@ga/content");
+  const issues = requirementIssues(subjects);
+  if (issues.length > 0) throw new CompileError(issues);
+  return subjects;
 }
 
 const config = readConfig(process.env);
