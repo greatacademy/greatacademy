@@ -1743,6 +1743,172 @@ export const physicsCourses: readonly CourseDef[] = [
     ],
   },
   {
+    id: "university-physics-2",
+    title: t("University Physics II", "大学物理 II"),
+    description: t(
+      "The second calculus-based university course: electricity and magnetism, circuits, induction, Maxwell's equations and electromagnetic waves, and optics.",
+      "以微积分为基础的第二门大学物理课程：电磁学、电路、电磁感应、麦克斯韦方程组与电磁波，以及光学。",
+    ),
+    group: t("University", "大学"),
+    requires: [
+      { subject: "math", course: "calculus-ii" },
+      { subject: "math", course: "multivariable-calculus", alongside: true },
+    ],
+    units: [
+      {
+        title: t("Electric Charge and Field", "电荷与电场"),
+        modules: [
+          {
+            title: t("Charges and forces", "电荷与库仑力"),
+            topics: ["electric-charge", "coulombs-law", "forces-from-several-charges"],
+          },
+          {
+            title: t("Electric fields", "电场"),
+            topics: ["electric-field-strength", "electric-field-lines", "electric-field-of-continuous-charge-distributions"],
+          },
+        ],
+      },
+      {
+        title: t("Gauss's Law", "高斯定理"),
+        modules: [
+          {
+            title: t("Flux and Gauss's law", "电通量与高斯定理"),
+            topics: ["gausss-law", "conductors-in-electrostatic-equilibrium"],
+          },
+        ],
+      },
+      {
+        title: t("Electric Potential", "电势"),
+        modules: [
+          {
+            title: t("Potential", "电势"),
+            topics: ["electric-potential", "uniform-field-and-potential-difference", "equipotential-surfaces"],
+          },
+          {
+            title: t("Potential with calculus", "用微积分求电势"),
+            topics: ["potential-by-integration", "motion-of-charged-particles"],
+          },
+        ],
+      },
+      {
+        title: t("Capacitance and Dielectrics", "电容与电介质"),
+        modules: [
+          {
+            title: t("Capacitors", "电容器"),
+            topics: ["capacitors", "capacitance-of-capacitors", "dielectrics"],
+          },
+        ],
+      },
+      {
+        title: t("Current and Circuits", "电流与电路"),
+        modules: [
+          {
+            title: t("Current and resistance", "电流与电阻"),
+            topics: ["electric-current", "resistance-and-ohms-law", "resistivity"],
+          },
+          {
+            title: t("Resistor networks", "电阻网络"),
+            topics: ["series-circuits", "parallel-circuits", "combinations-of-resistors", "ammeters-and-voltmeters"],
+          },
+          {
+            title: t("Power, sources and RC circuits", "功率、电源与 RC 电路"),
+            topics: ["electrical-power", "emf-and-internal-resistance", "dynamic-circuit-analysis", "rc-circuits"],
+          },
+        ],
+      },
+      {
+        title: t("Magnetic Fields and Forces", "磁场与磁场力"),
+        modules: [
+          {
+            title: t("Forces on currents and charges", "电流和电荷所受的力"),
+            topics: [
+              "magnetic-fields-and-field-lines",
+              "magnetic-flux-density-and-flux",
+              "force-on-a-current-carrying-wire",
+              "the-motor-effect",
+              "lorentz-force",
+              "circular-motion-in-a-magnetic-field",
+            ],
+          },
+          {
+            title: t("Instruments of charged particles", "带电粒子的仪器"),
+            topics: ["velocity-selector", "mass-spectrometer", "cyclotron", "hall-effect"],
+          },
+        ],
+      },
+      {
+        title: t("Sources of Magnetic Field", "磁场的来源"),
+        modules: [
+          {
+            title: t("Fields of currents", "电流的磁场"),
+            topics: ["biot-savart-law", "amperes-law", "forces-between-parallel-currents"],
+          },
+        ],
+      },
+      {
+        title: t("Electromagnetic Induction", "电磁感应"),
+        modules: [
+          {
+            title: t("Faraday's and Lenz's laws", "法拉第定律与楞次定律"),
+            topics: ["faradays-law", "lenzs-law", "motional-emf", "eddy-currents-and-damping"],
+          },
+          {
+            title: t("Alternating current", "交变电流"),
+            topics: ["generating-alternating-current", "describing-alternating-current"],
+          },
+        ],
+      },
+      {
+        title: t("Inductance and AC Circuits", "电感与交流电路"),
+        modules: [
+          {
+            title: t("Induction with calculus", "用微积分表述电磁感应"),
+            topics: ["faradays-law-with-calculus", "self-and-mutual-induction", "inductance-and-rl-circuits", "transformers"],
+          },
+          {
+            title: t("Oscillating circuits", "振荡电路"),
+            topics: ["lc-oscillation-and-electromagnetic-waves", "lc-and-rlc-circuits"],
+          },
+        ],
+      },
+      {
+        title: t("Maxwell's Equations and Electromagnetic Waves", "麦克斯韦方程组与电磁波"),
+        modules: [
+          {
+            title: t("Electromagnetic waves", "电磁波"),
+            topics: ["maxwells-equations", "energy-and-momentum-of-em-waves"],
+          },
+        ],
+      },
+      {
+        title: t("Geometric Optics", "几何光学"),
+        modules: [
+          {
+            title: t("Reflection and refraction", "反射与折射"),
+            topics: ["snells-law", "refractive-index-and-speed", "total-internal-reflection", "rays-in-blocks-and-prisms"],
+          },
+          {
+            title: t("Mirrors and lenses", "面镜与透镜"),
+            topics: ["thin-lens-equation", "spherical-mirrors"],
+          },
+        ],
+      },
+      {
+        title: t("Interference and Diffraction", "干涉与衍射"),
+        modules: [
+          {
+            title: t("Interference", "干涉"),
+            topics: ["double-slit-interference", "measuring-the-wavelength-of-light", "thin-film-interference"],
+          },
+          {
+            title: t("Diffraction and polarization", "衍射与偏振"),
+            topics: ["diffraction-of-light", "polarization-and-lasers"],
+          },
+        ],
+      },
+    ],
+  },
+  {
     id: "modern-physics",
     title: t("Modern Physics", "近代物理"),
     description: t(
