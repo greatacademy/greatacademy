@@ -282,6 +282,8 @@ Courses share topics, as in mathematics: Physics, the senior required course and
 5. **Gaokao Physics**, then the calculus-based courses: AP Physics C and University Physics I and II.
 6. **Modern Physics and the upper division.**
 
+[Physics Development Plan](physics-development-plan.md) breaks this list down into milestones, files and gates.
+
 ## 15. Risks and Questions
 
 - **Tolerance and rounding.** A learner who rounds an intermediate result may miss a 1% tolerance; the pilot measures how often right methods are rejected, and the tolerance is set from it.

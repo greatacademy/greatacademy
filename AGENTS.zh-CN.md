@@ -20,7 +20,8 @@
 | [docs/chinese-curriculum.zh-CN.md](docs/chinese-curriculum.zh-CN.md) | 中文学科的设计：依据、母语华裔和外语课程、汉字与背诵、按主题知识点和题目计的规模；第一切片母语三至六年级已建成 |
 | [docs/chinese-development-plan.zh-CN.md](docs/chinese-development-plan.zh-CN.md) | 构建中文的里程碑、文件、验收标准和闸门 |
 | [docs/chinese-illustrations.zh-CN.md](docs/chinese-illustrations.zh-CN.md) | 给绘制语文插图的智能体的说明：HSK 5 每个故事的四幅图，以及每篇背诵诗文、每个具体词和每个阅读单元的插图；风格、提示词、审核与文件 |
-| [docs/physics-curriculum.zh-CN.md](docs/physics-curriculum.zh-CN.md) | 物理学科的设计：依据，从初中、AP、高考到大学的十七门课程，各课程默认的数学，实验，物理量及其判定器，规模；尚未建成 |
+| [docs/physics-curriculum.zh-CN.md](docs/physics-curriculum.zh-CN.md) | 物理学科的设计：依据，从初中、AP、高考到大学的十七门课程，各课程默认的数学，实验，物理量及其判定器，规模；首批力学已开始 |
+| [docs/physics-development-plan.zh-CN.md](docs/physics-development-plan.zh-CN.md) | 构建物理的里程碑、文件、验收标准和闸门 |
 | [docs/chemistry-curriculum.zh-CN.md](docs/chemistry-curriculum.zh-CN.md) | 化学学科的设计：依据，从初中、AP、高考到大学的十五门课程，化学式、方程式、名称和结构及其判定器，安全的实验，规模；尚未建成 |
 | [docs/minors-data.zh-CN.md](docs/minors-data.zh-CN.md) | 如何处理未成年人的文本和录音：首批市场、年龄段、同意、保存期限、供应商；等待法律审阅 |
 | [docs/impact-assessment.zh-CN.md](docs/impact-assessment.zh-CN.md) | 针对未成年人的数据保护影响评估，含市场附件；待批准的草稿 |
@@ -50,6 +51,7 @@ libs/engine/         学习引擎（纯函数，与学科无关）
 libs/subject-math/   数学判定器和生成器辅助函数
 libs/subject-english/ 英语判定器和内容工具
 libs/subject-chinese/ 语文判定器、拼音、分词和内容工具
+libs/subject-physics/ 物理判定器和内容工具
 libs/judge/          写作的 AI 判定：提示词、respond 工具、经过检查的判定结果、基于 pi-ai 的供应商
 libs/proto/          Protobuf 契约与生成的 TypeScript
 libs/api/            Connect 服务和会话运行器
@@ -58,6 +60,7 @@ libs/design/         颜色 token、配色、外观模型、课程图和知识�
 content/math/        数学内容
 content/english/     英语内容
 content/chinese/     语文内容
+content/physics/     物理内容，尚未面向学习者
 tools/simulate/      模拟学生
 tools/audit/         内容审计
 tools/pilot/         根据真实作答生成试点报告
@@ -86,7 +89,7 @@ pnpm format                                # 用 Biome 格式化并修复
 - 库直接导出源码（`"exports": { ".": "./src/index.ts" }`），库没有构建步骤。
 - 依赖版本精确固定（`savePrefix: ''`）。
 - 每个导出的标识符都有以其名称开头的文档注释。
-- `libs/content`、`libs/engine`、`libs/subject-math`、`libs/subject-english`、`libs/subject-chinese`、`libs/design` 是纯的：不做 I/O，不调用 `Date.now()`，不调用 `Math.random()`。时间和种子都作为参数传入。
+- `libs/content`、`libs/engine`、`libs/subject-math`、`libs/subject-english`、`libs/subject-chinese`、`libs/subject-physics`、`libs/design` 是纯的：不做 I/O，不调用 `Date.now()`，不调用 `Math.random()`。时间和种子都作为参数传入。
 - 核心代码从不提及具体学科。学科专属逻辑放在 `libs/subject-<id>` 和 `content/<id>` 中。
 - 用 Biome（`biome.json`）格式化和 lint，不要引入 Prettier 或 ESLint。
 - 不要把函数命名为 `fit`、`fdescribe` 之类：Biome 的 `noFocusedTests` 会把对它的调用当作聚焦测试报错。

@@ -1,0 +1,106 @@
+# Physics Development Plan
+
+> English | [简体中文](physics-development-plan.zh-CN.md)
+
+This document turns the design in [Physics Curriculum](physics-curriculum.md) into milestones: what to build, in which files, how each is checked, and which results let the next stage begin. The design says what physics is; this says in what order it is built. It follows [Chinese Development Plan](chinese-development-plan.md) in form, and reuses what mathematics, English and Chinese built.
+
+---
+
+## 1. How the Work Is Organized
+
+| Stage | Delivers | Needs from outside | Ends at |
+| :--- | :--- | :--- | :--- |
+| 0 Core | The `quantity` checker, courses that require courses of other subjects, references, a calculator, a unit keyboard and an arrows input ([design §11](physics-curriculum.md#11-content-model-and-core-changes)) | — | Gate PG0 |
+| 1 First slice: mechanics | The mechanics that Physics, Senior Required Physics and AP Physics 1 share, about 150 topics, and the three courses wired to it | Reviewers, pilot learners | Gate PG1 |
+| 2 Middle school | Middle School Physics I and II, the instrument drawings and the experiment topics | — | Each course meets its criteria |
+| 3 The rest of high school and AP | Electricity and magnetism, waves and optics, thermal and modern physics, the AP exam questions and the judged topics | Teachers scoring explanations | Each course meets its criteria |
+| 4 Gaokao and calculus-based courses | Gaokao Physics, AP Physics C, University Physics I and II | — | Each course meets its criteria |
+| 5 Modern Physics and the upper division | Modern Physics, Classical Mechanics, Electromagnetism, Quantum Mechanics, Thermal and Statistical Physics | — | Each course meets its criteria |
+
+```text
+P0 core ─► PG0 ─► P1 mechanics ─► PG1 ─┬─► P2 middle school
+                                       ├─► P3 rest of high school and AP ─► P4 Gaokao, calculus-based ─► P5 upper division
+                                       └─► (P2 and P3 in either order)
+```
+
+**Rules for every milestone.**
+
+- Each stage leaves mathematics, English and Chinese untouched: their tests, their content and their learners' state behave as before.
+- The core stays subject-agnostic. What only physics needs lives in `libs/subject-physics` and `content/physics`; what chemistry will share, such as `quantity`, lives in `libs/subject-math`.
+- Content is written for the subject. Textbooks are read for order and coverage only, and nothing of OpenStax, released AP questions or Gaokao papers is taken ([design §12](physics-curriculum.md#12-sources-of-content-and-rights)).
+- Every topic meets the teaching standard of mathematics: an introduction, a callout in each explanation, solutions in steps that check their answer. `content/physics/src/content.test.ts` holds it.
+- **Learners see physics only when the first slice can teach.** Until Gate PG1 the subject is compiled and tested but not registered in the API server or in the site's list of subjects (`apps/web/src/lib/catalog-figures.ts`), so no learner meets a near-empty subject.
+- **Work that needs people does not hold up work that does not.** Reviews and pilots follow when people are available; nothing reaches learners before the review its stage requires.
+- Work is sized rather than dated: **S** is a few commits in one package, **M** spans several packages, and **L** is a large body of content or a new input.
+- Each milestone updates the documents it changes, in both languages. A finished stage updates [Roadmap](roadmap.md).
+
+## 2. Stage 0: Core
+
+| Id | Work | Size | Done when |
+| :--- | :--- | :--- | :--- |
+| P0.1 | The `quantity` checker in `libs/subject-math`: SI units with prefixes and the units physics uses beside them, values compared within a tolerance, units of the same dimension converted, significant figures when a problem asks, feedback for a missing or wrong unit, a power of ten and a sign (done) | M | Its tests pass, and `content/physics` uses it |
+| P0.2 | `CourseDef.requires` and `references`, `SubjectDef.references`, and `requirementIssues`, which the API server runs over every subject it compiles (done) | S | The compiler rejects a requirement of the course's own subject; the server refuses to start on an unknown course of another subject |
+| P0.3 | `libs/subject-physics` with the checkers of physics and the kit for quantity and choice problems; `content/physics` with `compilePhysics()`, its prices, its published ids and its tests; the audit's `ids` and `prices` cover it (done) | M | `pnpm nx run-many -t typecheck test lint -p subject-physics content-physics audit` passes |
+| P0.4 | The course page and the course picker list a course's requirements, linked to their subject | S | A course with requirements shows them on the web and in the apps |
+| P0.5 | References open beside a problem, on the web and in the apps | M | A session of a course that offers a reference opens it without leaving the problem |
+| P0.6 | `SubjectDef.calculator`, a scientific calculator beside a problem | M | The calculator opens from a physics session and stays closed in mathematics where its rules forbid it |
+| P0.7 | The unit keyboard of the math field: units with prefixes typed as `m/s^2` or chosen from a pad | M | A unit typed on the web and on a phone is read by `quantity` |
+| P0.8 | The `arrows` input and the `forces` checker | M | A free-body diagram is drawn on the web and on a phone, and judged as a set of named forces |
+
+**Gate PG0.** P0.1 to P0.3 and P0.7 are done; P0.8 is done before the first topic of forces, P0.4 to P0.6 before registration.
+
+## 3. Stage 1: First Slice, Mechanics
+
+### P1. Goal
+
+The mechanics that Physics, Senior Required Physics and AP Physics 1 share, about 150 topics, so that three courses open at once and `quantity`, `vector`, `forces`, multistep problems and the figure kits are tested on the largest part of the subject.
+
+### P1.1 Units and Motion in One Dimension (M, begun)
+
+| Work | Files |
+| :--- | :--- |
+| SI units and prefixes, converting speed units (done) | `content/physics/src/topics/units.ts` |
+| Distance and displacement, average speed, average velocity, acceleration (done) | `content/physics/src/topics/motion-1d.ts` |
+| Significant figures, measurement and uncertainty, scalars and vectors | `units.ts`, `vectors.ts` |
+| Uniformly accelerated motion: its equations, free fall, stopping distances, motion graphs ($x$–$t$, $v$–$t$) with the figure kit of graphs | `motion-1d.ts`, `src/figures/` |
+
+### P1.2 Vectors and Motion in Two Dimensions (M)
+
+Vector addition and components, relative velocity, projectiles; the `vector` checker.
+
+### P1.3 Forces and Newton's Laws (L)
+
+Kinds of force, free-body diagrams with the `arrows` input, Newton's three laws, friction, slopes, connected bodies, pulleys and springs, with the figure kits of bodies on slopes, pulleys and springs.
+
+### P1.4 Circular Motion and Gravitation (M)
+
+Uniform circular motion, centripetal force, universal gravitation, orbits.
+
+### P1.5 Work, Energy and Power; Momentum (L)
+
+Work, kinetic and potential energy, conservation of mechanical energy, power, efficiency; impulse, momentum and its conservation, collisions.
+
+### P1.6 Courses (S)
+
+`physics`, `physics-hs-required` and `ap-physics-1` in `content/physics/src/courses.ts`, each with its units in the order of its standard and its requirements of mathematics ([design §7.2](physics-curriculum.md#72-summary)); the other units of each course are added by later stages.
+
+### P1.7 Simulation, Review and Pilot (M, waiting for people)
+
+| Work | Done when |
+| :--- | :--- |
+| Simulated students run over the three courses (`tools/simulate`) | Every topic is reached, and no task repeats a knowledge point too often |
+| A reviewer who teaches physics in a Chinese school and one who teaches AP Physics read the slice | Their findings are fixed or recorded |
+| Physics is registered in the API server and in `catalog-figures.ts` (`pnpm nx run audit:figures`) | A test account completes a lesson of each course |
+| A pilot | The tolerance of `quantity` is set from how often right methods were rejected ([design §15](physics-curriculum.md#15-risks-and-questions)) |
+
+**Gate PG1.** The three courses teach their mechanics, the slice is registered, and the pilot's rejection of right methods is under 2%.
+
+## 4. Later Stages
+
+Stages 2 to 5 follow [design §14](physics-curriculum.md#14-order-of-work). Each course is done when every topic of its outline is written to the teaching standard, its generators pass their samples, the audit finds no gap against its outline, and its figures are drawn.
+
+## 5. Across All Stages
+
+- **Testing.** Each content package's tests compile the subject without warnings, check that every course it requires exists (`requirementIssues` with mathematics), sample every generator, keep the prices current and hold the teaching standard. Generated problems are read at a few seeds before each commit.
+- **Prices and ids.** After a change to texts or problems, `pnpm nx run audit:prices`; after new topics, `pnpm nx run audit:ids`.
+- **What stops the plan.** A checker that rejects right answers too often, drawing on a phone that does not work, or a reviewer who finds that the slice does not teach.

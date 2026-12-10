@@ -75,12 +75,14 @@ libs/content/         Content model: topic/course definitions, compiler and vali
 libs/subject-math/    The mathematics subject: math answer checkers and helpers for math problem generators
 libs/subject-english/ The English subject: sentence and word checkers and the kit for item banks
 libs/subject-chinese/ The Chinese subject: character and pinyin checkers, pinyin conversion, word segmentation and the kit for item banks
+libs/subject-physics/ The physics subject: its checkers, with the quantity checker of libs/subject-math, and the kit for quantity and choice problems
 libs/judge/           AI judgment of writing: the prompt, the respond tool, verdicts whose quotations are checked against the text, providers through pi-ai
 libs/db/              Drizzle schema, migrations and repositories (PostgreSQL)
 libs/design/          Color tokens, palettes and the appearance model (§8), with their generated forms for web and native, the layout of course and topic graphs, the Markdown emphasis rule both renderers share, and the layers of the on-screen math keyboard with what its space bar types
 content/math/         Authored mathematics content: topics, courses
 content/english/      Authored English content: topics, courses
 content/chinese/      Authored Chinese content: topics, courses
+content/physics/      Authored physics content: topics, courses, not yet served to learners
 tools/simulate/       Simulated students for tuning and checking the engine
 tools/audit/          Content audit: outline coverage and heuristic quality checks
 tools/pilot/          Pilot report: where real learners fail, from the answer and event logs
@@ -98,12 +100,14 @@ apps/server ──► libs/api ──► libs/db ──► libs/engine ──►
    │              ├──► libs/judge ──► libs/content         │
    │              └──► libs/proto                         │
    │                                               libs/subject-math ◄── content/math
+   │                                                      ▲
+   │                                               libs/subject-physics ◄── content/physics
    └──► content/math, content/english, content/chinese
 apps/web ──► libs/proto, libs/design
 apps/web ╌╌► apps/server over HTTP (no package dependency)
 apps/nsh ──► libs/proto, libs/design
 tools/simulate ──► libs/engine, content/math, content/english
-tools/audit ──► libs/content, content/math, content/english, content/chinese
+tools/audit ──► libs/content, content/math, content/english, content/chinese, content/physics
 tools/pilot ──► libs/db, libs/engine, content/math, content/english
 tools/calibrate ──► libs/judge, libs/db, libs/api, libs/subject-english, libs/subject-chinese
 tools/audio ──► libs/content, content/english, content/chinese
@@ -113,7 +117,7 @@ apps/admin-cli ──► libs/proto; ╌╌► apps/server over HTTP
 
 - `libs/content` depends on nothing in the repository. It defines the types every subject implements.
 - `libs/engine` depends only on `libs/content`'s types. It has no I/O, no clock (time is a parameter) and no randomness (seeds are parameters).
-- `libs/subject-math`, `libs/subject-english` and `libs/subject-chinese` depend only on `libs/content`.
+- `libs/subject-math`, `libs/subject-english` and `libs/subject-chinese` depend only on `libs/content`. `libs/subject-physics` depends on `libs/content` and on `libs/subject-math`, for its exact arithmetic and the `quantity` checker, which chemistry will share.
 - `libs/design` depends on nothing in the repository and has no I/O, so web and native share it.
 - `content/<subject>` depends on `libs/content` and its subject library.
 - `libs/api` implements the services against `libs/db` and the engine, but knows no host: the request's user and database client arrive as Connect context values, and the clock and seeds are injected. Its tests run the services end to end over PGlite.

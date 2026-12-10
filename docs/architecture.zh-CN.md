@@ -75,12 +75,14 @@ libs/content/         内容模型：知识点/课程定义、编译器与校验
 libs/subject-math/    数学学科：数学答案判定器、数学题目生成器的辅助函数
 libs/subject-english/ 英语学科：句子和单词判定器、题库工具
 libs/subject-chinese/ 语文学科：汉字和拼音判定器、拼音转换、分词、题库工具
+libs/subject-physics/ 物理学科：判定器（含 libs/subject-math 的物理量判定器）、物理量题和选择题的工具
 libs/judge/           写作的 AI 判定：提示词、respond 工具、引用经过原文核对的判定结果、经 pi-ai 连接的供应商
 libs/db/              Drizzle schema、迁移和仓储（PostgreSQL）
 libs/design/          颜色 token、配色和外观模型（§8），以及为 Web 和原生应用生成的形式，还有课程图和知识点图的布局，两个渲染器共用的 Markdown 强调规则，以及屏幕数学键盘的各层和空格键输入的内容
 content/math/         编写的数学内容：知识点、课程
 content/english/      编写的英语内容：知识点、课程
 content/chinese/      编写的语文内容：知识点、课程
+content/physics/      编写的物理内容：知识点、课程，尚未面向学习者
 tools/simulate/       模拟学生，用于调参和检验引擎
 tools/audit/          内容审计：大纲覆盖和启发式质量检查
 tools/pilot/          试点报告：根据作答和事件日志，找出真实学习者卡住的地方
@@ -98,12 +100,14 @@ apps/server ──► libs/api ──► libs/db ──► libs/engine ──►
    │              ├──► libs/judge ──► libs/content         │
    │              └──► libs/proto                         │
    │                                               libs/subject-math ◄── content/math
+   │                                                      ▲
+   │                                               libs/subject-physics ◄── content/physics
    └──► content/math, content/english, content/chinese
 apps/web ──► libs/proto, libs/design
 apps/web ╌╌► apps/server，经 HTTP（没有包依赖）
 apps/nsh ──► libs/proto, libs/design
 tools/simulate ──► libs/engine, content/math, content/english
-tools/audit ──► libs/content, content/math, content/english, content/chinese
+tools/audit ──► libs/content, content/math, content/english, content/chinese, content/physics
 tools/pilot ──► libs/db, libs/engine, content/math, content/english
 tools/calibrate ──► libs/judge, libs/db, libs/api, libs/subject-english, libs/subject-chinese
 tools/audio ──► libs/content, content/english, content/chinese
@@ -113,7 +117,7 @@ apps/admin-cli ──► libs/proto；╌╌► apps/server，经 HTTP
 
 - `libs/content` 不依赖仓库内任何库，它定义所有学科都要实现的类型。
 - `libs/engine` 只依赖 `libs/content` 的类型。它没有 I/O、没有时钟（时间作为参数传入），也没有随机性（种子作为参数传入）。
-- `libs/subject-math`、`libs/subject-english` 和 `libs/subject-chinese` 只依赖 `libs/content`。
+- `libs/subject-math`、`libs/subject-english` 和 `libs/subject-chinese` 只依赖 `libs/content`。`libs/subject-physics` 依赖 `libs/content` 和 `libs/subject-math`，用它的精确运算和 `quantity` 判定器，化学也会共用后者。
 - `libs/design` 不依赖仓库内任何库，也没有 I/O，因此 Web 和原生应用可以共用。
 - `content/<subject>` 依赖 `libs/content` 和对应的学科库。
 - `libs/api` 基于 `libs/db` 和引擎实现服务，但不知道宿主：请求的用户和数据库客户端以 Connect context value 传入，时钟和种子通过注入提供。它的测试在 PGlite 上端到端地运行服务。

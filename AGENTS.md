@@ -20,7 +20,8 @@ This is the working guide for AI coding agents and contributors. It summarizes t
 | [docs/chinese-curriculum.md](docs/chinese-curriculum.md) | Design of the Chinese subject: sources, native, heritage and foreign-language courses, characters and recitation, sizes in topics, knowledge points and problems; the first slice, native grades 3 to 6, is built |
 | [docs/chinese-development-plan.md](docs/chinese-development-plan.md) | Milestones, files, acceptance criteria and gates for building Chinese |
 | [docs/chinese-illustrations.md](docs/chinese-illustrations.md) | Instructions for the agent that draws the pictures of Chinese: the four of each HSK 5 story, and one for each recited text, concrete word and reading unit; the style, the prompts, the review and the files |
-| [docs/physics-curriculum.md](docs/physics-curriculum.md) | Design of the physics subject: sources, seventeen courses from middle school through AP, the Gaokao and university, mathematics assumed by course, experiments, quantities and their checkers, sizes; not yet built |
+| [docs/physics-curriculum.md](docs/physics-curriculum.md) | Design of the physics subject: sources, seventeen courses from middle school through AP, the Gaokao and university, mathematics assumed by course, experiments, quantities and their checkers, sizes; the first slice, mechanics, is begun |
+| [docs/physics-development-plan.md](docs/physics-development-plan.md) | Milestones, files, acceptance criteria and gates for building physics |
 | [docs/chemistry-curriculum.md](docs/chemistry-curriculum.md) | Design of the chemistry subject: sources, fifteen courses from middle school through AP, the Gaokao and university, formulas, equations, names and structures and their checkers, safe experiments, sizes; not yet built |
 | [docs/minors-data.md](docs/minors-data.md) | How minors' text and recordings are handled: first markets, age bands, consent, retention, vendors; awaiting legal review |
 | [docs/impact-assessment.md](docs/impact-assessment.md) | The data protection impact assessment for minors, with market annexes; a draft awaiting approval |
@@ -50,6 +51,7 @@ libs/engine/         Learning engine (pure, subject-agnostic)
 libs/subject-math/   Mathematics checkers and generator helpers
 libs/subject-english/ English checkers and the content kit
 libs/subject-chinese/ Chinese checkers, pinyin, segmentation and the content kit
+libs/subject-physics/ Physics checkers and the content kit
 libs/judge/          AI judgment of writing: prompts, the respond tool, checked verdicts, providers on pi-ai
 libs/proto/          Protobuf contracts and generated TypeScript
 libs/api/            Connect services and the session runner
@@ -58,6 +60,7 @@ libs/design/         Color tokens, palettes, the appearance model, the layout of
 content/math/        Mathematics content
 content/english/     English content
 content/chinese/     Chinese content
+content/physics/     Physics content, not yet served to learners
 tools/simulate/      Simulated students
 tools/audit/         Content audit
 tools/pilot/         Pilot report from real answers
@@ -86,7 +89,7 @@ Every package declares its targets as `package.json` scripts (`typecheck`, `test
 - Libraries export their source (`"exports": { ".": "./src/index.ts" }`); there is no library build step.
 - Pin exact dependency versions (`savePrefix: ''`).
 - Every exported identifier has a doc comment that starts with its name.
-- `libs/content`, `libs/engine`, `libs/subject-math`, `libs/subject-english`, `libs/subject-chinese` and `libs/design` are pure: no I/O, no `Date.now()`, no `Math.random()`. Time and seeds are parameters.
+- `libs/content`, `libs/engine`, `libs/subject-math`, `libs/subject-english`, `libs/subject-chinese`, `libs/subject-physics` and `libs/design` are pure: no I/O, no `Date.now()`, no `Math.random()`. Time and seeds are parameters.
 - The core never mentions a subject. Subject-specific logic lives in `libs/subject-<id>` and `content/<id>`.
 - Format and lint with Biome (`biome.json`); do not add Prettier or ESLint.
 - Do not name a function `fit`, `fdescribe` or the like: Biome's `noFocusedTests` reports any call to it as a focused test.
