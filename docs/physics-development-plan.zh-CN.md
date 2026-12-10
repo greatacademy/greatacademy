@@ -60,9 +60,11 @@ P0 核心 ─► PG0 ─► P1 力学 ─► PG1 ─┬─► P2 初中
 | 工作 | 文件 |
 | :--- | :--- |
 | 国际单位制单位和词头、速度单位换算（已完成） | `content/physics/src/topics/units.ts` |
-| 路程和位移、平均速率、平均速度、加速度（已完成） | `content/physics/src/topics/motion-1d.ts` |
-| 有效数字、测量与误差、标量和矢量 | `units.ts`、`vectors.ts` |
-| 匀变速直线运动：公式、自由落体、刹车距离、运动图像（$x$–$t$、$v$–$t$）及图像绘图工具 | `motion-1d.ts`、`src/figures/` |
+| 有效数字（已完成）；测量与误差 | `measurement.ts` |
+| 路程和位移、平均速率、平均速度、加速度（已完成） | `motion-1d.ts` |
+| 匀变速直线运动的规律、自由落体、停车距离（已完成） | `uniform-acceleration.ts` |
+| 运动图像（$x$–$t$、$v$–$t$）及图像绘图工具；竖直上抛 | `motion-graphs.ts`、`src/figures/` |
+| 标量和矢量、矢量的分解（已完成），即"矢量与平面运动"单元的头两个主题 | `vectors.ts` |
 
 ### P1.2 矢量和平面运动（M）
 

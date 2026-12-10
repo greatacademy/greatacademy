@@ -4,8 +4,11 @@ import { physicsCheckers } from "@ga/subject-physics";
 
 import { physicsCourses } from "./courses.ts";
 import { PRICES } from "./prices.ts";
+import { significantFigures } from "./topics/measurement.ts";
 import { acceleration, averageSpeed, averageVelocity, distanceAndDisplacement } from "./topics/motion-1d.ts";
+import { equationsOfUniformAcceleration, freeFall, stoppingDistance } from "./topics/uniform-acceleration.ts";
 import { convertingSpeedUnits, siUnitsAndPrefixes } from "./topics/units.ts";
+import { scalarsAndVectors, vectorComponents } from "./topics/vectors.ts";
 
 /** physics is the definition of the physics subject (docs/physics-curriculum.md). */
 export const physics: SubjectDef = {
@@ -14,7 +17,20 @@ export const physics: SubjectDef = {
   title: t("Physics", "物理"),
   mark: "Φ",
   hue: 285,
-  topics: [siUnitsAndPrefixes, convertingSpeedUnits, distanceAndDisplacement, averageSpeed, averageVelocity, acceleration],
+  topics: [
+    siUnitsAndPrefixes,
+    convertingSpeedUnits,
+    significantFigures,
+    distanceAndDisplacement,
+    scalarsAndVectors,
+    vectorComponents,
+    averageSpeed,
+    averageVelocity,
+    acceleration,
+    equationsOfUniformAcceleration,
+    freeFall,
+    stoppingDistance,
+  ],
   courses: physicsCourses,
   checkers: physicsCheckers,
   strands: [

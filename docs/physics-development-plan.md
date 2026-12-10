@@ -60,9 +60,11 @@ The mechanics that Physics, Senior Required Physics and AP Physics 1 share, abou
 | Work | Files |
 | :--- | :--- |
 | SI units and prefixes, converting speed units (done) | `content/physics/src/topics/units.ts` |
-| Distance and displacement, average speed, average velocity, acceleration (done) | `content/physics/src/topics/motion-1d.ts` |
-| Significant figures, measurement and uncertainty, scalars and vectors | `units.ts`, `vectors.ts` |
-| Uniformly accelerated motion: its equations, free fall, stopping distances, motion graphs ($x$–$t$, $v$–$t$) with the figure kit of graphs | `motion-1d.ts`, `src/figures/` |
+| Significant figures (done); measurement and uncertainty | `measurement.ts` |
+| Distance and displacement, average speed, average velocity, acceleration (done) | `motion-1d.ts` |
+| Equations of uniform acceleration, free fall, stopping distance (done) | `uniform-acceleration.ts` |
+| Motion graphs ($x$–$t$, $v$–$t$) with the figure kit of graphs; bodies thrown upwards | `motion-graphs.ts`, `src/figures/` |
+| Scalars and vectors, vector components (done), the first topics of the unit on vectors and motion in two dimensions | `vectors.ts` |
 
 ### P1.2 Vectors and Motion in Two Dimensions (M)
 

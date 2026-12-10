@@ -16,15 +16,23 @@ export const physicsCourses: readonly CourseDef[] = [
     requires: [{ subject: "math", course: "algebra-i" }],
     units: [
       {
-        title: t("Units, Measurement and Vectors", "单位、测量与矢量"),
-        modules: [{ title: t("Units", "单位"), topics: ["si-units-and-prefixes", "converting-speed-units"] }],
+        title: t("Units and Measurement", "单位与测量"),
+        modules: [{ title: t("Units", "单位"), topics: ["si-units-and-prefixes", "converting-speed-units", "significant-figures"] }],
       },
       {
         title: t("Motion in One Dimension", "直线运动"),
         modules: [
           { title: t("Position and speed", "位置与速率"), topics: ["distance-and-displacement", "average-speed"] },
           { title: t("Velocity and acceleration", "速度与加速度"), topics: ["average-velocity", "acceleration"] },
+          {
+            title: t("Uniform acceleration", "匀变速直线运动"),
+            topics: ["equations-of-uniform-acceleration", "free-fall", "stopping-distance"],
+          },
         ],
+      },
+      {
+        title: t("Vectors and Motion in Two Dimensions", "矢量与平面运动"),
+        modules: [{ title: t("Vectors", "矢量"), topics: ["scalars-and-vectors", "vector-components"] }],
       },
     ],
   },

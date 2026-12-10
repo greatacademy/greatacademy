@@ -4,4 +4,10 @@ topic average-speed average-speed-over-two-legs distance-or-time-from-speed spee
 topic average-velocity average-velocity-with-a-turn speed-and-velocity-of-a-round-trip velocity-from-positions
 topic converting-speed-units comparing-speeds-in-different-units kilometres-per-hour-to-metres-per-second metres-per-second-to-kilometres-per-hour
 topic distance-and-displacement displacement-along-a-line displacement-with-a-turn distance-with-a-turn
+topic equations-of-uniform-acceleration displacement-from-acceleration-and-time displacement-from-average-velocity velocity-from-displacement
+topic free-fall distance-fallen-in-a-time speed-after-falling-for-a-time time-to-fall-a-height
+topic scalars-and-vectors adding-perpendicular-vectors adding-vectors-along-a-line scalar-or-vector
 topic si-units-and-prefixes base-unit-to-prefix prefix-to-base-unit squared-and-cubed-units
+topic significant-figures counting-significant-figures rounding-to-significant-figures significant-figures-in-calculations
+topic stopping-distance braking-distance thinking-distance total-stopping-distance
+topic vector-components adding-vectors-by-components components-of-a-vector direction-from-components

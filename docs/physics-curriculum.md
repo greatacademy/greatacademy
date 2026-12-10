@@ -153,7 +153,7 @@ Their sizes follow the hours the subject has, two or three lessons a week in gra
 
 ### 7.4 High School
 
-**Physics** (`physics`, 210 topics) is the American high school year, algebra-based, covering HS-PS2 to HS-PS4 and the topics states add to them. Units: units, measurement and vectors (14), motion in one dimension (18), motion in two dimensions and projectiles (12), forces and Newton's laws (24), circular motion and gravitation (14), work and energy (16), momentum (12), rotation (10), oscillations and waves (14), sound and light (14), thermal physics (12), electrostatics (12), circuits (16), magnetism and induction (12), modern physics (10).
+**Physics** (`physics`, 210 topics) is the American high school year, algebra-based, covering HS-PS2 to HS-PS4 and the topics states add to them. Units: units and measurement (8), motion in one dimension (18), vectors and motion in two dimensions (18), since vectors build on displacement, forces and Newton's laws (24), circular motion and gravitation (14), work and energy (16), momentum (12), rotation (10), oscillations and waves (14), sound and light (14), thermal physics (12), electrostatics (12), circuits (16), magnetism and induction (12), modern physics (10).
 
 **Senior Required Physics** (`physics-hs-required`, 180 topics) covers the three required modules. Units: describing motion and physical models (26), interaction and the laws of motion (34), curvilinear motion and universal gravitation (24), mechanical energy and its conservation (22), the limits of Newtonian mechanics and relativity, an introduction (4), the electrostatic field (26), circuits and their applications (26), electromagnetic fields and waves, an introduction (12), energy and sustainable development (6).
 
