@@ -14,6 +14,7 @@ course university-physics-1
 course university-physics-2
 topic acceleration acceleration-from-velocities final-velocity-from-acceleration speeding-up-or-slowing-down
 topic acceleration-time-graphs change-of-velocity-from-an-acceleration-time-graph motion-from-an-acceleration-time-graph
+topic addition-of-angular-momenta allowed-total-angular-momenta dot-product-of-two-angular-momenta spin-probability-in-a-coupled-state
 topic adiabatic-processes pressure-after-an-adiabatic-change temperature-after-an-adiabatic-change work-in-an-adiabatic-process
 topic ammeters-and-voltmeters galvanometer-to-ammeter galvanometer-to-voltmeter how-meters-are-made
 topic amperes-law field-in-a-coaxial-cable field-inside-and-outside-a-long-wire field-of-a-solenoid-and-a-toroid
@@ -79,10 +80,12 @@ topic cyclic-coordinates-and-conserved-momenta angular-speed-from-a-conserved-mo
 topic cyclotron frequency-of-a-cyclotron maximum-energy-from-a-cyclotron turns-in-a-cyclotron
 topic damped-and-driven-oscillations amplitude-decay-with-damping damping-constant-from-a-graph resonance-and-the-q-factor
 topic damping-and-resonance effects-of-damping examples-of-damping-and-resonance resonance
+topic delta-function-well bound-state-of-a-delta-well size-of-a-delta-bound-state transmission-past-a-delta-well
 topic density density-from-mass-and-volume mass-from-density-and-volume volume-from-mass-and-density
 topic describing-alternating-current power-with-alternating-current reading-an-ac-graph rms-values
 topic dielectrics capacitance-with-a-dielectric how-dielectrics-work partly-filled-capacitor
 topic diffraction-of-light interference-or-diffraction-pattern single-slit-diffraction-pattern when-light-diffracts
+topic dirac-notation-and-hilbert-space normalizing-a-state-vector probability-from-an-inner-product rules-of-dirac-notation
 topic dispersion-and-colour colour-of-an-object-in-coloured-light dispersion-and-primary-colours
 topic displacement-field-and-linear-dielectrics boundary-conditions-for-d-and-e linear-dielectrics the-displacement-field
 topic displacement-time-graphs-of-shm amplitude-from-a-graph maximum-speed-from-a-graph period-from-a-graph
@@ -148,6 +151,7 @@ topic forces-from-several-charges direction-of-the-net-force net-force-from-two-
 topic forces-on-a-slope acceleration-down-a-smooth-slope components-of-weight-on-a-slope force-to-hold-a-body-on-a-smooth-slope
 topic foucault-pendulum-and-falling-bodies deflection-of-a-horizontal-projectile eastward-deflection-of-a-falling-body foucault-precession-period
 topic free-fall distance-fallen-in-a-time speed-after-falling-for-a-time time-to-fall-a-height
+topic free-particle-and-wave-packets phase-and-group-velocity spreading-of-a-gaussian-packet time-for-a-packet-to-double
 topic free-symmetric-top period-of-a-free-wobble precession-rate-in-space precession-rate-in-the-body
 topic friction acceleration-against-friction sliding-friction static-friction
 topic friction-middle friction-from-a-steady-pull increase-or-reduce-friction what-sliding-friction-depends-on
@@ -247,6 +251,7 @@ topic keplers-laws keplers-first-and-second-laws period-of-an-elliptical-orbit s
 topic kinetic-and-potential-energy-middle what-kinetic-energy-depends-on what-potential-energy-depends-on which-mechanical-energy
 topic kinetic-energy kinetic-energy-and-speed kinetic-energy-of-a-moving-body speed-from-kinetic-energy
 topic kinetic-theory-and-equipartition average-kinetic-energy-of-a-molecule molar-heat-capacities-of-gases rms-speed-of-gas-molecules
+topic ladder-operators ladder-operator-algebra spread-of-an-oscillator-state swing-of-an-oscillator-superposition
 topic lagrangian-equations-of-motion atwood-machine-with-a-heavy-pulley bead-on-a-rotating-hoop equation-of-motion-from-a-lagrangian
 topic lasers-and-stimulated-emission laser-photons-and-power populations-in-thermal-equilibrium stimulated-emission-and-population-inversion
 topic law-of-reflection angle-between-the-rays angle-of-reflection
@@ -306,12 +311,15 @@ topic newtons-second-law-for-rotation angular-acceleration-from-torque rope-pull
 topic newtons-third-law accelerations-of-a-pair action-and-reaction-pairs force-of-the-partner
 topic noise-and-its-control noise-limits three-ways-to-control-noise
 topic normal-modes-and-beats amplitude-during-beats beat-period-of-coupled-pendulums time-for-energy-to-pass-between-pendulums
+topic normalization-and-expectation-values energy-of-a-superposition probability-from-a-wave-function spread-in-position
 topic nuclear-binding-energy binding-energy-per-nucleon-curve mass-defect-and-binding-energy mass-energy-equivalence
 topic nuclear-decay counting-alpha-and-beta-decays decay-equations decay-in-a-magnetic-field
 topic nuclear-radius-and-density nuclear-density nuclear-force-and-stability nuclear-radius
 topic nuclear-reactions-and-q-values conservation-in-nuclear-reactions q-value-from-masses threshold-of-an-endothermic-reaction
 topic ohms-law-in-circuits-middle meters-when-the-slider-moves parallel-circuit-calculations series-circuit-calculations
 topic ohms-law-middle meaning-of-ohms-law resistance-from-an-i-u-graph using-ohms-law
+topic operators-and-commutators commutators-of-position-and-momentum hermitian-operators kinetic-energy-of-a-gaussian-packet
+topic orbital-angular-momentum algebra-of-angular-momentum angle-of-the-angular-momentum-vector spread-of-a-transverse-component
 topic parallel-circuits current-divider parallel-circuit-currents resistors-in-parallel
 topic particle-in-an-infinite-well energy-levels-in-a-box photons-from-a-box probability-in-a-box
 topic particles-and-conservation-laws conservation-of-baryon-and-lepton-number families-of-particles strangeness-and-the-weak-force
@@ -341,6 +349,7 @@ topic pressure-in-a-liquid depth-from-pressure pressure-at-a-depth total-pressur
 topic pressure-of-solids increase-or-reduce-pressure pressure-from-force-and-area-middle pressure-of-a-brick
 topic pulleys-middle fixed-and-movable-pulleys pull-on-a-pulley-block rope-and-load-distance
 topic quantum-harmonic-oscillator oscillator-energy-levels oscillator-from-its-spectrum photons-from-an-oscillator
+topic quantum-measurement-and-generalized-uncertainty ehrenfests-theorem generalized-uncertainty-bound probability-of-an-energy-measurement
 topic quarks-and-the-standard-model charges-of-quark-combinations quarks-leptons-and-force-carriers range-of-a-force-from-its-carrier
 topic radioactive-decay-law activity decay-constant-and-mean-life radioactive-dating
 topic radioactivity alpha-beta-and-gamma-rays composition-of-a-nucleus rays-in-fields
@@ -367,6 +376,8 @@ topic rotational-kinematics angle-turned-while-accelerating angular-acceleration
 topic rotational-kinetic-energy kinetic-energy-of-a-rolling-body kinetic-energy-of-a-spinning-body speed-after-rolling-down-a-slope
 topic satellite-orbits keplers-third-law orbital-period orbital-speed
 topic scalars-and-vectors adding-perpendicular-vectors adding-vectors-along-a-line scalar-or-vector
+topic scattering-at-a-step reflection-at-a-step-up transmission-at-a-step-down when-a-step-reflects-everything
+topic schrodinger-equation-in-three-dimensions degeneracy-in-a-cubical-box energy-in-a-rectangular-box energy-in-a-spherical-well
 topic schrodinger-hydrogen-atom most-probable-radius probability-beyond-a-radius radial-probability-density
 topic second-law-and-heat-engines entropy-and-irreversibility heat-engine-efficiency second-law-statements
 topic self-and-mutual-induction mutual-induction self-induced-emf self-induction-in-circuits
@@ -389,6 +400,8 @@ topic speed-and-uniform-motion comparing-how-fast train-crossing-a-bridge unifor
 topic speed-of-light laser-ranging the-light-year time-for-light-to-travel
 topic spherical-mirrors focal-length-of-a-spherical-mirror the-mirror-equation uses-of-curved-mirrors
 topic spin-and-the-zeeman-effect normal-zeeman-effect spin-and-stern-gerlach spin-flip-energy
+topic spin-one-half-and-pauli-matrices expectation-value-of-spin pauli-matrices spin-measured-along-a-tilted-axis
+topic spin-precession-in-a-magnetic-field larmor-frequency probability-during-precession time-to-reverse-a-spin
 topic spring-balance-and-elastic-force reading-a-spring-balance stretch-of-a-spring-middle using-a-spring-balance
 topic stability-of-circular-orbits apsidal-angle-of-a-nearly-circular-orbit radius-of-a-circular-orbit stability-of-a-circular-orbit
 topic standing-waves frequency-of-a-harmonic nodes-and-antinodes wavelength-of-a-harmonic
@@ -412,6 +425,7 @@ topic thin-film-interference air-wedge-fringes antireflection-coating thin-film-
 topic thin-lens-equation images-in-a-diverging-lens magnification-of-a-lens the-thin-lens-equation
 topic thrown-upwards greatest-height time-to-the-top velocity-of-a-body-thrown-up
 topic timbre pitch-loudness-or-timbre timbre-from-waveforms
+topic time-dependent-schrodinger-equation oscillation-of-a-superposition period-of-a-stationary-state what-stays-constant-in-a-stationary-state
 topic time-dilation muons-reaching-the-ground time-dilation-calculations whose-clock-runs-slow
 topic torque force-for-a-torque torque-at-an-angle torque-from-force-and-distance
 topic total-internal-reflection conditions-for-total-internal-reflection critical-angle optical-fibres-and-prisms
