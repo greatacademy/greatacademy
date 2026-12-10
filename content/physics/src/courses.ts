@@ -518,6 +518,29 @@ export const physicsCourses: readonly CourseDef[] = [
           },
         ],
       },
+      {
+        title: t("Modern Physics", "近代物理"),
+        modules: [
+          {
+            title: t("Quanta and photons", "能量子与光子"),
+            topics: [
+              "blackbody-radiation-and-energy-quanta",
+              "photoelectric-effect",
+              "stopping-voltage-and-photoelectric-graphs",
+              "photon-momentum",
+              "matter-waves",
+            ],
+          },
+          {
+            title: t("Atoms", "原子结构"),
+            topics: ["models-of-the-atom", "bohr-model"],
+          },
+          {
+            title: t("Nuclei", "原子核"),
+            topics: ["radioactivity", "nuclear-decay", "half-life", "nuclear-binding-energy", "fission-and-fusion"],
+          },
+        ],
+      },
     ],
   },
   {

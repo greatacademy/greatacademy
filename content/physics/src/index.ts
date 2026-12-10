@@ -192,6 +192,20 @@ import {
   springBalanceTopic,
   uniformMotionGraphs,
 } from "./topics/mechanics-middle.ts";
+import {
+  blackbodyRadiation,
+  bohrModel,
+  fissionAndFusion,
+  halfLife,
+  matterWaves,
+  modelsOfTheAtom,
+  nuclearBindingEnergy,
+  nuclearDecay,
+  photoelectricEffect,
+  photoelectricGraphs,
+  photonMomentumTopic,
+  radioactivity,
+} from "./topics/modern.ts";
 import { conservationOfMomentum, elasticAndInelasticCollisions, explosionsAndRecoil, impulse, momentum } from "./topics/momentum.ts";
 import { acceleration, averageSpeed, averageVelocity, distanceAndDisplacement } from "./topics/motion-1d.ts";
 import { angledLaunch, horizontalLaunch, relativeVelocity } from "./topics/motion-2d.ts";
@@ -523,6 +537,18 @@ export const physics: SubjectDef = {
     thinFilmInterference,
     diffractionOfLight,
     polarizationAndLasers,
+    blackbodyRadiation,
+    photoelectricEffect,
+    photoelectricGraphs,
+    photonMomentumTopic,
+    matterWaves,
+    modelsOfTheAtom,
+    bohrModel,
+    radioactivity,
+    nuclearDecay,
+    halfLife,
+    nuclearBindingEnergy,
+    fissionAndFusion,
   ],
   courses: physicsCourses,
   checkers: physicsCheckers,

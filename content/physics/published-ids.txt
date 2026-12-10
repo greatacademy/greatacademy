@@ -17,6 +17,8 @@ topic average-velocity average-velocity-with-a-turn speed-and-velocity-of-a-roun
 topic balanced-forces-middle balanced-pair-or-interaction-pair conditions-for-balance force-from-balance
 topic banked-curves angle-of-banking friction-on-a-banked-curve speed-for-a-banked-curve
 topic bernoullis-equation lift-on-a-wing pressure-in-a-narrowing speed-of-efflux
+topic blackbody-radiation-and-energy-quanta blackbody-radiation energy-of-a-quantum quanta-given-out-per-second
+topic bohr-model counting-spectral-lines energy-levels-of-hydrogen photons-from-transitions
 topic boyles-law boyles-law-calculations isotherms-on-a-p-v-graph p-against-1-over-v
 topic brownian-motion-and-molecular-forces brownian-motion force-between-molecules potential-energy-between-molecules
 topic buoyancy density-from-weighing-in-water spring-balance-reading-in-a-liquid upthrust-on-a-submerged-body
@@ -87,6 +89,7 @@ topic evaporation-and-boiling boiling-and-pressure reading-a-boiling-curve what-
 topic explosions-and-recoil a-moving-body-that-splits bodies-pushed-apart recoil-of-a-gun
 topic faradays-law emf-from-a-change-of-flux emf-from-a-changing-field when-a-current-is-induced
 topic first-law-of-thermodynamics energy-conservation-and-perpetual-motion first-law-calculations predicting-internal-energy-changes
+topic fission-and-fusion energy-released-in-a-nuclear-reaction identifying-the-particle-in-a-reaction reactors-and-fusion
 topic floating-and-sinking float-or-sink fraction-submerged load-a-raft-can-carry
 topic floating-and-sinking-middle float-suspend-or-sink floating-body-buoyancy ships-submarines-and-balloons
 topic force-and-its-effects elements-of-a-force forces-are-interactions what-the-force-changes
@@ -104,6 +107,7 @@ topic graphs-of-uniform-motion distance-from-a-v-t-graph faster-on-an-s-t-graph 
 topic gravitational-potential-energy height-from-potential-energy potential-energy-and-the-path potential-energy-gained-when-lifted
 topic gravity-at-a-height field-strength-at-a-height height-for-a-field-strength weight-at-a-height
 topic gravity-middle direction-and-centre-of-gravity mass-from-weight-middle weight-from-mass-middle
+topic half-life half-life-and-dating mass-left-after-decay nature-of-half-life
 topic hall-effect flowmeters-and-hall-sensors hall-voltage which-face-is-at-higher-potential
 topic hearing-range-ultrasound-and-infrasound audible-ultrasound-or-infrasound hearing-ranges-of-animals
 topic heat-engines-middle energy-in-the-strokes strokes-and-flywheel-turns which-stroke
@@ -139,6 +143,7 @@ topic mass-and-the-balance mass-as-a-property reading-a-balance using-a-balance
 topic mass-of-a-planet density-from-a-low-orbit mass-from-an-orbit mass-from-surface-gravity
 topic mass-on-a-spring changing-the-mass-on-a-spring period-of-a-mass-on-a-spring spring-constant-from-the-period
 topic mass-spectrometer isotopes-side-by-side mass-from-a-landing-point radius-in-a-mass-spectrometer
+topic matter-waves de-broglie-wavelength wave-particle-duality wavelength-of-accelerated-electrons
 topic measurement-and-uncertainty mean-of-repeated-readings percentage-uncertainty reading-a-ruler
 topic measuring-average-speed average-speed-down-a-ramp average-speed-from-a-timetable average-speed-with-a-stop
 topic measuring-density density-of-a-liquid density-of-a-solid errors-in-measuring-density
@@ -151,6 +156,7 @@ topic measuring-volume measuring-cylinder-errors reading-a-measuring-cylinder vo
 topic mechanical-efficiency-middle efficiency-of-a-pulley-block efficiency-of-a-slope raising-mechanical-efficiency
 topic mechanical-energy-middle energy-change-in-motion pendulums-and-roller-coasters satellites-and-mechanical-energy
 topic melting-and-solidifying crystal-or-amorphous melting-absorbs-solidifying-releases reading-a-melting-curve
+topic models-of-the-atom alpha-particle-scattering closest-approach-of-an-alpha-particle discovery-of-the-electron
 topic molecular-kinetic-theory avogadro-number-calculations molecule-size-from-molar-volume oil-film-estimation
 topic molecular-motion-middle diffusion forces-between-molecules molecular-or-visible-motion
 topic moment-of-inertia comparing-moments-of-inertia moment-of-inertia-of-point-masses moment-of-inertia-of-standard-shapes
@@ -164,11 +170,15 @@ topic newtons-second-law acceleration-from-the-resultant-force driving-force-for
 topic newtons-second-law-for-rotation angular-acceleration-from-torque rope-pulled-round-a-pulley torque-to-spin-up-a-disc
 topic newtons-third-law accelerations-of-a-pair action-and-reaction-pairs force-of-the-partner
 topic noise-and-its-control noise-limits three-ways-to-control-noise
+topic nuclear-binding-energy binding-energy-per-nucleon-curve mass-defect-and-binding-energy mass-energy-equivalence
+topic nuclear-decay counting-alpha-and-beta-decays decay-equations decay-in-a-magnetic-field
 topic ohms-law-in-circuits-middle meters-when-the-slider-moves parallel-circuit-calculations series-circuit-calculations
 topic ohms-law-middle meaning-of-ohms-law resistance-from-an-i-u-graph using-ohms-law
 topic parallel-circuits current-divider parallel-circuit-currents resistors-in-parallel
 topic particles-and-frames-of-reference moments-and-intervals motion-depends-on-the-frame when-a-body-is-a-particle
 topic particles-in-a-bounded-field aimed-at-a-circular-field crossing-a-strip leaving-a-straight-boundary
+topic photoelectric-effect cutoff-frequency einsteins-photoelectric-equation laws-of-the-photoelectric-effect
+topic photon-momentum compton-effect force-of-light momentum-of-a-photon
 topic pitch-and-frequency comparing-pitches frequency-of-a-vibration what-sets-the-pitch
 topic plane-mirror-images image-distance-in-a-plane-mirror properties-of-a-plane-mirror-image walking-towards-a-mirror
 topic polarization-and-lasers light-through-polarizers polarization-of-light properties-and-uses-of-lasers
@@ -181,6 +191,7 @@ topic pressure-and-flow-speed flow-speed-and-pressure lift-and-safety where-the-
 topic pressure-in-a-liquid depth-from-pressure pressure-at-a-depth total-pressure-at-a-depth
 topic pressure-of-solids increase-or-reduce-pressure pressure-from-force-and-area-middle pressure-of-a-brick
 topic pulleys-middle fixed-and-movable-pulleys pull-on-a-pulley-block rope-and-load-distance
+topic radioactivity alpha-beta-and-gamma-rays composition-of-a-nucleus rays-in-fields
 topic ratios-in-uniform-acceleration acceleration-from-successive-intervals distance-in-the-nth-second distances-in-successive-intervals
 topic rays-in-blocks-and-prisms refraction-through-a-prism semicircular-glass-block total-reflection-in-a-prism
 topic reflection-refraction-and-diffraction-of-waves diffraction-through-a-gap wavelength-after-refraction what-changes-at-a-boundary
@@ -217,6 +228,7 @@ topic spring-balance-and-elastic-force reading-a-spring-balance stretch-of-a-spr
 topic standing-waves frequency-of-a-harmonic nodes-and-antinodes wavelength-of-a-harmonic
 topic standing-waves-in-pipes fundamental-of-a-closed-pipe fundamental-of-an-open-pipe harmonics-of-pipes
 topic stopping-distance braking-distance thinking-distance total-stopping-distance
+topic stopping-voltage-and-photoelectric-graphs kinetic-energy-frequency-graph reading-photocurrent-curves stopping-voltage
 topic straight-line-propagation light-sources pinhole-image-size straight-reflection-or-refraction
 topic sublimation-and-deposition sublimation-or-deposition uses-of-sublimation
 topic superposition-and-interference constructive-or-destructive frequency-for-interference overlapping-pulses
