@@ -943,6 +943,23 @@ export const physicsCourses: readonly CourseDef[] = [
           },
         ],
       },
+      {
+        title: t("Thermal Physics, Optics and Modern Physics", "热学、光学与近代物理"),
+        modules: [
+          {
+            title: t("Gases and the first law", "气体与热力学第一定律"),
+            topics: ["gaokao-gas-in-a-cylinder", "gaokao-mercury-in-a-tube", "gaokao-first-law-with-a-gas"],
+          },
+          {
+            title: t("Geometric optics", "几何光学"),
+            topics: ["gaokao-refraction-and-total-reflection"],
+          },
+          {
+            title: t("Atoms and nuclei", "原子与原子核"),
+            topics: ["gaokao-photoelectric-effect", "gaokao-energy-levels-and-nuclei"],
+          },
+        ],
+      },
     ],
   },
   {

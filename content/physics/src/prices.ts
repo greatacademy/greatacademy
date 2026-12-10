@@ -329,4 +329,10 @@ export const PRICES: Readonly<Record<string, number>> = {
   "gaokao-selector-and-spectrometer": 12,
   "gaokao-power-in-a-circuit": 11,
   "gaokao-power-transmission": 14,
+  "gaokao-gas-in-a-cylinder": 12,
+  "gaokao-mercury-in-a-tube": 12,
+  "gaokao-first-law-with-a-gas": 12,
+  "gaokao-refraction-and-total-reflection": 11,
+  "gaokao-photoelectric-effect": 11,
+  "gaokao-energy-levels-and-nuclei": 11,
 };

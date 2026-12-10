@@ -137,6 +137,14 @@ import {
   gaokaoVerticalLoop,
 } from "./topics/gaokao-mechanics.ts";
 import {
+  gaokaoEnergyLevelsAndNuclei,
+  gaokaoFirstLawWithAGas,
+  gaokaoGasInACylinder,
+  gaokaoMercuryInATube,
+  gaokaoPhotoelectricEffect,
+  gaokaoRefractionAndTotalReflection,
+} from "./topics/gaokao-thermal-modern.ts";
+import {
   conservationOfEnergyMiddle,
   engineEfficiencyMiddle,
   heatEnginesMiddle,
@@ -707,6 +715,12 @@ export const physics: SubjectDef = {
     gaokaoSelectorAndSpectrometer,
     gaokaoPowerInACircuit,
     gaokaoPowerTransmission,
+    gaokaoGasInACylinder,
+    gaokaoMercuryInATube,
+    gaokaoFirstLawWithAGas,
+    gaokaoRefractionAndTotalReflection,
+    gaokaoPhotoelectricEffect,
+    gaokaoEnergyLevelsAndNuclei,
   ],
   courses: physicsCourses,
   checkers: physicsCheckers,
