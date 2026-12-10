@@ -924,6 +924,17 @@ export const physicsCourses: readonly CourseDef[] = [
             title: t("Momentum and energy", "动量与能量"),
             topics: ["gaokao-block-on-a-board", "gaokao-collisions-with-a-spring"],
           },
+          {
+            title: t("More exam models of mechanics and waves", "更多力学与波的高考模型"),
+            topics: [
+              "gaokao-connected-bodies",
+              "gaokao-up-and-back-down-a-slope",
+              "gaokao-chasing-and-meeting",
+              "gaokao-power-of-a-vehicle",
+              "gaokao-bullet-into-a-block",
+              "gaokao-wave-graphs",
+            ],
+          },
         ],
       },
       {

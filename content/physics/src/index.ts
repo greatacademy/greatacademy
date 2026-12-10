@@ -163,6 +163,14 @@ import {
   gaokaoVerticalLoop,
 } from "./topics/gaokao-mechanics.ts";
 import {
+  gaokaoBulletIntoABlock,
+  gaokaoChasingAndMeeting,
+  gaokaoConnectedBodies,
+  gaokaoPowerOfAVehicle,
+  gaokaoUpAndBackDownASlope,
+  gaokaoWaveGraphs,
+} from "./topics/gaokao-mechanics-2.ts";
+import {
   gaokaoEnergyLevelsAndNuclei,
   gaokaoFirstLawWithAGas,
   gaokaoGasInACylinder,
@@ -772,6 +780,12 @@ export const physics: SubjectDef = {
     gaokaoLabEmfAndInternalResistance,
     gaokaoLabPendulum,
     gaokaoLabDoubleSlit,
+    gaokaoConnectedBodies,
+    gaokaoUpAndBackDownASlope,
+    gaokaoChasingAndMeeting,
+    gaokaoPowerOfAVehicle,
+    gaokaoBulletIntoABlock,
+    gaokaoWaveGraphs,
     linearAndQuadraticDrag,
     rocketsAndVariableMass,
     regimesOfDamping,
