@@ -17,7 +17,7 @@ import { sessionMessage } from "./convert.ts";
 import { learningService } from "./learning.ts";
 import { STRENGTHS, strengthOf } from "./progress.ts";
 import { localGateway, Registry } from "./registry.ts";
-import { type RunState, startRun } from "./runner.ts";
+import { answerRun, finishQuiz, openQuizQuestion, type RunState, startRun } from "./runner.ts";
 import { appendTo } from "./sessions.ts";
 
 const compiled = compileMath();
@@ -477,6 +477,34 @@ describe("LearningService", () => {
     expect(reset.xp?.total).toBe(xp);
     expect((await learning.listSessions({ courseId: COURSE })).sessions.length).toBeGreaterThan(0);
     await expectCode(learning.resetKnowledge({ subjectId: "english" }), Code.NotFound);
+  });
+
+  it("lists every question of a quiz handed in, those left unanswered with their problems and solutions", async () => {
+    const c = (await registry.course(COURSE))!;
+    const state = c.course.topics
+      .slice(0, 12)
+      .reduce(
+        (s, topic, i) => applyEvent(c.ctx, s, { type: "lesson", at: now - (30 - i) * DAY, topic, passed: true, asked: 5, correct: 5 }),
+        initialState,
+      );
+    const rng = createRng(1);
+    const run = startRun(c, { kind: "quiz" }, state, now, rng);
+    expect(run.kind === "quiz" && run.topics.length).toBeGreaterThan(2);
+    if (run.kind !== "quiz") return;
+    // The first question is answered, the third opened and left, the rest never opened.
+    const first = await answerRun(c, run, state, "", false, now + 10_000, rng);
+    const opened = openQuizQuestion(c, first.run as never, 2, now + 20_000, rng);
+    const done = finishQuiz(c, opened as never, state, now + 30_000, rng).run;
+    const step = (await sessionMessage(c, "s", done, state)).step;
+    expect(step?.case).toBe("result");
+    if (step?.case !== "result") return;
+    const items = step.value.items!;
+    expect(new Set(items.map((i) => i.question)).size).toBe(run.topics.length);
+    expect(step.value.unanswered).toBe(run.topics.length - 1);
+    const left = items.filter((i) => i.unanswered);
+    expect(new Set(left.map((i) => i.question))).toEqual(new Set(run.topics.map((_, i) => i).filter((i) => i !== 0)));
+    expect(left.every((i) => !i.correct && i.response === "" && i.problem && i.answer !== undefined)).toBe(true);
+    expect(items.find((i) => i.question === 0)?.unanswered).toBe(false);
   });
 
   it("starts a practice-only lesson with practice, unless the learner failed it", async () => {

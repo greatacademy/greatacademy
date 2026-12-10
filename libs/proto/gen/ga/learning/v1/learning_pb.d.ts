@@ -3836,7 +3836,8 @@ export declare type Result = Message<"ga.learning.v1.Result"> & {
   xp: number;
 
   /**
-   * items are the questions with their outcomes, for lessons, quizzes and reviews.
+   * items are the questions with their outcomes, for lessons, quizzes and reviews; a quiz's in its order, the
+   * questions left unanswered included.
    *
    * @generated from field: repeated ga.learning.v1.ResultItem items = 5;
    */
@@ -3878,7 +3879,7 @@ export declare type Result = Message<"ga.learning.v1.Result"> & {
   feedback?: Feedback | undefined;
 
   /**
-   * unanswered counts the quiz questions left when the time ran out, counted wrong.
+   * unanswered counts the quiz questions left without an answer, counted wrong; items list them among the others.
    *
    * @generated from field: int32 unanswered = 11;
    */
@@ -4069,6 +4070,13 @@ export declare type ResultItem = Message<"ga.learning.v1.ResultItem"> & {
    * @generated from field: optional int32 part = 16;
    */
   part?: number | undefined;
+
+  /**
+   * unanswered marks a quiz question left without an answer, counted wrong; problem is missing for one never drawn.
+   *
+   * @generated from field: bool unanswered = 17;
+   */
+  unanswered: boolean;
 };
 
 /**

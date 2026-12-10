@@ -605,6 +605,29 @@ function standing(c: CourseEntry, state: LearnerState, id: string): TopicStatus 
   return t?.failedAt !== undefined ? TopicStatus.FAILED : TopicStatus.LOCKED;
 }
 
+/** ResultRow is a line of a result: a question, or a part of a multistep one; ref is missing for a question never drawn. */
+interface ResultRow {
+  readonly ref?: ProblemRef;
+  readonly topic: string;
+  readonly kp: number;
+  readonly question: number;
+  readonly part?: number;
+  readonly response: string;
+  readonly correct: boolean;
+  readonly elapsedMs: number;
+  readonly late?: boolean;
+  readonly unanswered?: boolean;
+}
+
+/** answerRows lists an answered question, a multistep problem part by part. */
+function answerRows(a: Omit<Asked, "skipped">, question: number): ResultRow[] {
+  const { topic, kp, seed, difficulty } = a;
+  const base = { ref: { topic, kp, seed, ...(difficulty && { difficulty }) }, topic, kp, question, ...(a.late && { late: true }) };
+  return a.parts
+    ? a.parts.map((p, part) => ({ ...base, part, response: p.response, correct: p.correct, elapsedMs: p.elapsedMs }))
+    : [{ ...base, response: a.response, correct: a.correct, elapsedMs: a.elapsedMs }];
+}
+
 async function result(
   c: CourseEntry,
   run: RunState,
@@ -625,65 +648,56 @@ async function result(
   // The diagnostic, which measures rather than teaches, lists its questions to a guardian only: to the learner, mostly
   // wrong answers on topics not taught yet would only discourage.
   const listed = run.kind !== "diagnostic" || guardian;
-  // A multistep problem is listed part by part.
-  const rows = listed
-    ? run.asked.flatMap((a, question) =>
-        a.parts
-          ? a.parts.map((p, part) => ({
-              a,
-              question,
-              part: part as number | undefined,
-              response: p.response,
-              correct: p.correct,
-              elapsedMs: p.elapsedMs,
-            }))
-          : [
-              {
-                a,
-                question,
-                part: undefined as number | undefined,
-                response: a.response,
-                correct: a.correct,
-                elapsedMs: a.elapsedMs,
-              },
-            ],
+  // A multistep problem is listed part by part; a quiz lists its questions in order, those left unanswered among them.
+  const rows: ResultRow[] = !listed
+    ? []
+    : run.kind === "quiz" && run.slots
+      ? run.slots.flatMap((s, question) => {
+          const topic = run.topics[question]!;
+          if (!s.answer)
+            return [
+              { ref: s.ref, topic, kp: s.ref?.kp ?? 0, question, response: "", correct: false, elapsedMs: s.spentMs, unanswered: true },
+            ];
+          return answerRows({ ...s.ref!, ...s.answer, elapsedMs: s.spentMs }, question);
+        })
+      : run.asked.flatMap((a, question) => answerRows(a, question));
+  const drawn = rows.filter((r) => r.ref);
+  const problems = new Map(
+    (
+      await c.source.problems(
+        drawn.map(({ ref, part }) => {
+          const { topic, kp, seed, difficulty } = ref!;
+          return { topic, kp, seed, ...(difficulty && { difficulty }), ...(part !== undefined && { part }) };
+        }),
       )
-    : [];
-  const problems = await c.source.problems(
-    rows.map(({ a: { topic, kp, seed, difficulty }, part }) => ({
-      topic,
-      kp,
-      seed,
-      ...(difficulty && { difficulty }),
-      ...(part !== undefined && { part }),
-    })),
+    ).map((p, i) => [drawn[i]!, p] as const),
   );
   // A lesson's questions are grouped by knowledge point, under its title.
   const topic = run.kind === "lesson" ? run.topic : undefined;
   const kps = topic ? [...new Set(run.asked.map((a) => a.kp))] : [];
   const kpTitles = new Map(await Promise.all(kps.map(async (kp) => [kp, text((await c.source.lesson(topic!, kp)).title)] as const)));
   const unanswered = run.kind === "quiz" ? Math.max(0, run.topics.length - run.asked.length) : 0;
-  const items = rows.map(({ a, question, part, response, correct, elapsedMs }, i) => {
-    const p = problems[i]!;
+  const items = rows.map((row) => {
+    const { question, part, response, correct, elapsedMs, kp } = row;
+    const p = problems.get(row);
     // A part that practices another topic is listed under that topic.
-    const topicId = p.part?.topic && c.subject.topics.has(p.part.topic) ? p.part.topic : a.topic;
+    const topicId = p?.part?.topic && c.subject.topics.has(p.part.topic) ? p.part.topic : row.topic;
     return {
       topicId,
       title: text((c.subject.topics.get(topicId) ?? c.subject.passages.get(topicId)!).title),
       correct,
-      problem: problemView(p),
-      solution: text(p.solution),
-      answer: p.canonical,
+      ...(p && { problem: problemView(p), solution: text(p.solution), answer: p.canonical }),
       response,
-      ...(p.solutionFigure && { solutionFigure: figure(p.solutionFigure) }),
-      solutionFigures: (p.solutionFigures ?? []).map(figure),
-      solutionSounds: sounds(p.solutionSounds),
+      ...(p?.solutionFigure && { solutionFigure: figure(p.solutionFigure) }),
+      solutionFigures: (p?.solutionFigures ?? []).map(figure),
+      solutionSounds: sounds(p?.solutionSounds),
       elapsedMs: BigInt(Math.max(0, Math.round(elapsedMs))),
-      late: a.late === true,
-      knowledgePoint: a.kp,
-      ...(kpTitles.has(a.kp) && { knowledgePointTitle: kpTitles.get(a.kp) }),
+      late: row.late === true,
+      knowledgePoint: kp,
+      ...(kpTitles.has(kp) && { knowledgePointTitle: kpTitles.get(kp) }),
       question,
       ...(part !== undefined && { part }),
+      unanswered: row.unanswered === true,
     };
   });
   const passage = run.kind === "reading" ? await c.source.passage(run.passage) : undefined;

@@ -190,7 +190,7 @@ describe("a quiz run", () => {
     expect(slots(back)[2]).toMatchObject({ spentMs: 5_000 });
     const changed = await answerRun(judged, back, state, "right", false, 26_000, rng);
     expect(slots(changed.run)[0]).toMatchObject({ spentMs: 21_000, answer: { response: "right", correct: true } });
-    const { run, event } = finishQuiz(judged, changed.run as never, state, 30_000);
+    const { run, event } = finishQuiz(judged, changed.run as never, state, 30_000, rng);
     expect(event).toMatchObject({
       type: "quiz",
       results: [
@@ -203,6 +203,9 @@ describe("a quiz run", () => {
     expect(run.asked).toHaveLength(1);
     expect(run.asked[0]).toMatchObject({ response: "right", correct: true, elapsedMs: 25_000 });
     expect(run.result).toMatchObject({ correct: 1, asked: 1, passed: false });
+    // The question never opened is drawn when the quiz is handed in, so that the result can show it.
+    expect(slots(run).every((s) => s.ref)).toBe(true);
+    expect(slots(run)[1]?.answer).toBeUndefined();
   });
 
   it("ends when an answer comes after the time is up, counting it and the questions left wrong and late", async () => {

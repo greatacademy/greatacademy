@@ -187,7 +187,8 @@ async function locate(db: Db, learnerId: string, req: ReportContentRequest): Pro
   }
   if (req.step !== "question") throw missing("step");
   const part = req.part;
-  const slot = run.kind === "quiz" && run.slots && !run.result ? run.slots[req.index] : undefined;
+  // A quiz's questions are its slots, before and after it is handed in.
+  const slot = run.kind === "quiz" && run.slots ? run.slots[req.index] : undefined;
   const asked = slot ? undefined : run.asked[req.index];
   const base = slot?.ref ?? asked ?? (req.index === run.asked.length ? run.current : undefined);
   if (!base) throw missing("question");

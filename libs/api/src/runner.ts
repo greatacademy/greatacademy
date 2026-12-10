@@ -475,7 +475,7 @@ async function advance(
   // A part of a multistep problem before its last is kept, and the next part asked; the problem is one question.
   const answer: PartAnswer = { response: skipped ? "" : response, correct: verdict.correct && !late, elapsedMs: elapsed };
   const part = problem.part;
-  if (run.kind === "quiz") return saveToQuiz(c, quizRun(run), state, problem, verdict, answer, given, late, timeUp, now);
+  if (run.kind === "quiz") return saveToQuiz(c, quizRun(run), state, problem, verdict, answer, given, late, timeUp, now, rng);
   if (part && part.index + 1 < part.count && !skipped && !timeUp) {
     const current = { ...ref, part: part.index + 1 };
     return { run: { ...run, partial: [...(run.partial ?? []), answer], servedAt: now, current }, problem, verdict, skipped };
@@ -805,6 +805,7 @@ function saveToQuiz(
   late: boolean,
   timeUp: boolean,
   now: number,
+  rng: Rng,
 ): Answered {
   const slot = run.slots[run.at]!;
   if (slot.answer?.locked) throw new Error("that answer is final");
@@ -832,22 +833,27 @@ function saveToQuiz(
   const next: Record<string, unknown> = { ...run, slots, servedAt: now, current: run.slots[run.at]!.ref };
   delete next.partial;
   // Once the time is up the quiz ends with what was saved.
-  if (timeUp) return { ...done, ...finishQuiz(c, next as unknown as QuizRun, state, now) };
+  if (timeUp) return { ...done, ...finishQuiz(c, next as unknown as QuizRun, state, now, rng) };
   return { ...done, run: next as unknown as RunState };
 }
 
 /**
  * finishQuiz hands a quiz in: the answers saved become its asked questions, in order, and the questions without one
- * count wrong, marked late when the time ran out.
+ * count wrong, marked late when the time ran out. A question never opened is drawn then, at the tier the answers saved
+ * steer to, so that the result can show it with its solution.
  */
 export function finishQuiz(
   c: CourseEntry,
   quiz: Extract<RunState, { kind: "quiz" }>,
   state: LearnerState,
   now: number,
+  rng: Rng,
 ): { readonly run: RunState; readonly event: TaskEvent } {
   const run = quizRun(quiz);
-  const slots = leaveSlot(run, now);
+  const left = leaveSlot(run, now);
+  const saved = left.filter((s) => s.answer);
+  const difficulty = quizDifficulty(c.ctx.params, saved.filter((s) => s.answer!.correct).length, saved.length);
+  const slots = left.map((s, i) => (s.ref ? s : { ...s, ref: { ...diagnosticRef(c, run.topics[i]!, rng), difficulty } }));
   const timeUp = quizTimeUp(run, now);
   // A quiz begun before its questions were slots keeps the answers recorded then first, in the same order.
   const asked: Asked[] = slots.flatMap((s) =>

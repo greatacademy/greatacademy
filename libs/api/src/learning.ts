@@ -334,7 +334,7 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
   ) => {
     const { state: before } = await state(tx, learnerId, c, true);
     const { pending: _, ...rest } = run;
-    return settle(tx, learnerId, c, row, finishQuiz(c, rest, before, now), now);
+    return settle(tx, learnerId, c, row, finishQuiz(c, rest, before, now, rng()), now);
   };
 
   /** view describes a session; an essay shows as submitted until it is judged, then its result carries the verdict. */

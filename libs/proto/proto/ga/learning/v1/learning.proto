@@ -1170,7 +1170,8 @@ message Result {
   int32 correct = 2;
   int32 asked = 3;
   int32 xp = 4;
-  // items are the questions with their outcomes, for lessons, quizzes and reviews.
+  // items are the questions with their outcomes, for lessons, quizzes and reviews; a quiz's in its order, the
+  // questions left unanswered included.
   repeated ResultItem items = 5;
   // placed counts the topics the diagnostic placed as known.
   int32 placed = 6;
@@ -1182,7 +1183,7 @@ message Result {
   optional Passage passage = 9;
   // feedback is a model's verdict on the essay of an essay's lesson.
   optional Feedback feedback = 10;
-  // unanswered counts the quiz questions left when the time ran out, counted wrong.
+  // unanswered counts the quiz questions left without an answer, counted wrong; items list them among the others.
   int32 unanswered = 11;
   // prerequisites are the direct prerequisites of a lesson's topic, with the learner's standing on each.
   repeated TopicLink prerequisites = 12;
@@ -1234,6 +1235,8 @@ message ResultItem {
   // it is reported (ReportContent).
   int32 question = 15;
   optional int32 part = 16;
+  // unanswered marks a quiz question left without an answer, counted wrong; problem is missing for one never drawn.
+  bool unanswered = 17;
 }
 
 message SetSpeakingRequest {

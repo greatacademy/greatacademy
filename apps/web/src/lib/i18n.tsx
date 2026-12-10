@@ -332,6 +332,7 @@ const messages = {
     backToDashboard: "Back to dashboard",
     yourAnswer: "Your answer",
     skipped: "skipped",
+    noAnswer: "no answer",
     status: {
       locked: "Locked",
       available: "Available",
@@ -1096,6 +1097,7 @@ const messages = {
     backToDashboard: "返回学习主页",
     yourAnswer: "你的答案",
     skipped: "已跳过",
+    noAnswer: "未作答",
     status: {
       locked: "未解锁",
       available: "可学习",

@@ -1515,6 +1515,9 @@ function ResultView({ session, result, learner, fresh }: { session: Session; res
                   )}
                 </div>
                 <div className="flex shrink-0 items-center gap-2">
+                  {item.unanswered && (
+                    <span className="rounded-full bg-warn-soft px-2 py-0.5 text-xs font-medium text-warn">{m.noAnswer}</span>
+                  )}
                   {item.late && <span className="rounded-full bg-warn-soft px-2 py-0.5 text-xs font-medium text-warn">{m.late}</span>}
                   {item.elapsedMs > 0n && (
                     <span className="flex items-center gap-1 text-xs text-muted tabular-nums">
@@ -1528,20 +1531,22 @@ function ResultView({ session, result, learner, fresh }: { session: Session; res
                   )}
                 </div>
               </div>
-              <ProblemPrompt problem={item.problem} />
+              {item.problem && <ProblemPrompt problem={item.problem} />}
               <div className="grid gap-1 text-sm sm:grid-cols-2">
-                <div>
-                  <span className="mr-2 text-muted">{m.yourAnswer}:</span>
-                  <AnswerText problem={item.problem} answer={item.response} />
-                </div>
-                {!item.correct && (
+                {!item.unanswered && (
+                  <div>
+                    <span className="mr-2 text-muted">{m.yourAnswer}:</span>
+                    <AnswerText problem={item.problem} answer={item.response} />
+                  </div>
+                )}
+                {!item.correct && item.problem && (
                   <div>
                     <span className="mr-2 text-muted">{m.correctAnswer}:</span>
                     <AnswerText problem={item.problem} answer={item.answer} />
                   </div>
                 )}
               </div>
-              {!item.correct && (
+              {!item.correct && item.problem && (
                 <details>
                   <summary className="cursor-pointer text-sm font-medium text-muted select-none">{m.solution}</summary>
                   <div className="mt-2 space-y-3">
@@ -1552,7 +1557,7 @@ function ResultView({ session, result, learner, fresh }: { session: Session; res
                   <Sounds sounds={item.solutionSounds} className="mt-3" />
                 </details>
               )}
-              {!learner && (
+              {!learner && item.problem && (
                 <div className="flex justify-end">
                   <ReportProblem
                     place={{

@@ -1225,6 +1225,9 @@ function ResultItemCard(props: { item: ResultItem; at: number; report?: ReportPl
           <Muted>{`${props.at + 1}. ${tx(props.item.title)}`}</Muted>
           <If when={props.item.knowledgePointTitle}>{(kp) => <Muted>{`${props.item.knowledgePoint + 1}. ${tx(kp())}`}</Muted>}</If>
         </View>
+        <If when={props.item.unanswered}>
+          <Text style={{ color: colors().warn, fontSize: 13, fontWeight: "600" }}>{m().noAnswer}</Text>
+        </If>
         <If when={props.item.late}>
           <Text style={{ color: colors().warn, fontSize: 13, fontWeight: "600" }}>{m().late}</Text>
         </If>
@@ -1239,8 +1242,10 @@ function ResultItemCard(props: { item: ResultItem; at: number; report?: ReportPl
         {(problem) => (
           <View style={{ gap: 8 }}>
             <Prompt problem={problem()} />
-            <Muted>{m().yourAnswer}</Muted>
-            <AnswerText problem={problem()} answer={props.item.response} />
+            <If when={!props.item.unanswered}>
+              <Muted>{m().yourAnswer}</Muted>
+              <AnswerText problem={problem()} answer={props.item.response} />
+            </If>
             <If when={!props.item.correct}>
               <Muted>{m().correctAnswer}</Muted>
               <AnswerText problem={problem()} answer={props.item.answer} />
@@ -1253,7 +1258,8 @@ function ResultItemCard(props: { item: ResultItem; at: number; report?: ReportPl
           </View>
         )}
       </If>
-      <If when={props.report}>{(place) => <ReportProblem place={place()} />}</If>
+      {/* A question never drawn, left in a quiz handed in before questions were drawn at hand-in, has nothing to report. */}
+      <If when={props.item.problem ? props.report : undefined}>{(place) => <ReportProblem place={place()} />}</If>
     </Card>
   );
 }
