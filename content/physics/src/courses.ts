@@ -2662,11 +2662,17 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Free particles, wells and steps", "自由粒子、势阱与势阶"),
-            topics: ["finite-well-and-tunnelling", "free-particle-and-wave-packets", "delta-function-well", "scattering-at-a-step"],
+            topics: [
+              "finite-well-and-tunnelling",
+              "free-particle-and-wave-packets",
+              "delta-function-well",
+              "scattering-at-a-step",
+              "rectangular-barrier",
+            ],
           },
           {
             title: t("The algebraic oscillator", "代数方法解谐振子"),
-            topics: ["quantum-harmonic-oscillator", "ladder-operators"],
+            topics: ["quantum-harmonic-oscillator", "ladder-operators", "landau-levels", "coherent-states"],
           },
         ],
       },
@@ -2689,11 +2695,17 @@ export const physicsCourses: readonly CourseDef[] = [
               "schrodinger-equation-in-three-dimensions",
               "orbital-angular-momentum",
               "hydrogen-radial-wave-functions",
+              "three-dimensional-oscillator",
             ],
           },
           {
             title: t("Spin", "自旋"),
-            topics: ["spin-one-half-and-pauli-matrices", "spin-precession-in-a-magnetic-field", "addition-of-angular-momenta"],
+            topics: [
+              "spin-one-half-and-pauli-matrices",
+              "sequential-stern-gerlach-experiments",
+              "spin-precession-in-a-magnetic-field",
+              "addition-of-angular-momenta",
+            ],
           },
         ],
       },
@@ -2764,7 +2776,7 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Bell's inequality", "贝尔不等式"),
-            topics: ["entanglement-and-bells-inequality"],
+            topics: ["density-matrices-and-mixed-states", "entanglement-and-bells-inequality"],
           },
         ],
       },

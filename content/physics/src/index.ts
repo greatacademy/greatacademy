@@ -566,6 +566,14 @@ import {
   zeemanEffectInHydrogen,
 } from "./topics/quantum-mechanics-2.ts";
 import {
+  coherentStates,
+  densityMatrices,
+  landauLevels,
+  rectangularBarrier,
+  sternGerlachSequences,
+  threeDimensionalOscillator,
+} from "./topics/quantum-mechanics-3.ts";
+import {
   energyConversionEfficiency,
   energyDissipationAndDirection,
   energySourcesAndSustainability,
@@ -1241,6 +1249,12 @@ export const physics: SubjectDef = {
     dielectricSphereInField,
     magneticDipolesInFields,
     spinningCharges,
+    rectangularBarrier,
+    sternGerlachSequences,
+    densityMatrices,
+    landauLevels,
+    coherentStates,
+    threeDimensionalOscillator,
     heatCapacities,
     twoStateSystems,
     einsteinSolid,

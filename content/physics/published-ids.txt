@@ -72,6 +72,7 @@ topic chasing-and-meeting braking-to-avoid-a-collision greatest-separation-befor
 topic chemical-equilibrium-and-equilibrium-constant degree-of-dissociation equilibrium-constant-from-gibbs-free-energy van-t-hoff-equation
 topic circular-motion-in-a-magnetic-field how-radius-and-period-change period-of-the-circle radius-of-the-circle
 topic clausius-clapeyron-and-phase-diagrams boiling-point-at-another-pressure slope-of-a-phase-boundary vapor-pressure-and-temperature
+topic coherent-states energy-of-a-coherent-state number-distribution-of-a-coherent-state swing-of-a-coherent-state
 topic collisions-in-the-centre-of-mass-frame energy-available-in-a-collision from-cm-to-lab-angles largest-deflection-of-a-heavy-projectile
 topic combinations-of-resistors current-in-a-combination resistance-of-a-combination voltage-in-a-combination
 topic comparing-orbits higher-and-lower-orbits ratio-of-orbital-speeds same-orbit-different-masses
@@ -108,6 +109,7 @@ topic density-and-temperature-middle gas-cylinder-density-middle how-density-cha
 topic density-by-equal-volumes-middle density-by-overflow-middle density-of-a-regular-solid-middle density-with-a-bottle-middle
 topic density-by-weighing-in-liquids-middle density-of-a-solid-by-weighing reading-of-a-partly-immersed-body volume-from-a-weighing
 topic density-from-graphs-middle comparing-densities-on-a-graph-middle container-and-liquid-graph-middle density-from-an-m-v-graph-middle
+topic density-matrices-and-mixed-states expectation-value-from-a-density-matrix length-of-the-bloch-vector purity-of-a-mixed-state
 topic density-of-mixtures-middle density-of-an-alloy-middle equal-volumes-or-equal-masses-middle mass-of-each-metal-middle
 topic describing-alternating-current power-with-alternating-current reading-an-ac-graph rms-values
 topic dielectric-sphere-in-a-uniform-field bound-charge-on-a-dielectric-sphere field-inside-a-dielectric-sphere polarization-of-a-dielectric-sphere
@@ -369,6 +371,7 @@ topic kinetic-theory-and-equipartition average-kinetic-energy-of-a-molecule mola
 topic ladder-operators ladder-operator-algebra spread-of-an-oscillator-state swing-of-an-oscillator-superposition
 topic lagrange-multipliers-and-constraint-forces leaving-a-smooth-hemisphere tension-from-a-multiplier tension-in-an-atwood-machine
 topic lagrangian-equations-of-motion atwood-machine-with-a-heavy-pulley bead-on-a-rotating-hoop equation-of-motion-from-a-lagrangian
+topic landau-levels energy-of-a-landau-level filling-factor-of-landau-levels spacing-of-landau-levels
 topic lasers-and-stimulated-emission laser-photons-and-power populations-in-thermal-equilibrium stimulated-emission-and-population-inversion
 topic law-of-reflection angle-between-the-rays angle-of-reflection
 topic lc-and-rlc-circuits angular-frequency-of-an-lc-circuit energy-in-an-lc-circuit resonance-of-an-rlc-circuit
@@ -502,6 +505,7 @@ topic ratios-in-series-and-parallel-middle dividing-current-in-parallel dividing
 topic ratios-in-uniform-acceleration acceleration-from-successive-intervals distance-in-the-nth-second distances-in-successive-intervals
 topic rays-in-blocks-and-prisms refraction-through-a-prism semicircular-glass-block total-reflection-in-a-prism
 topic rc-circuits charging-a-capacitor discharging-a-capacitor time-constant-of-an-rc-circuit
+topic rectangular-barrier resonant-transmission-over-a-barrier transmission-through-a-rectangular-barrier tunnelling-through-a-thick-barrier
 topic rectangular-waveguides cutoff-frequency-of-a-waveguide-mode group-velocity-and-guide-wavelength single-mode-operation-of-a-waveguide
 topic reflection-refraction-and-diffraction-of-waves diffraction-through-a-gap wavelength-after-refraction what-changes-at-a-boundary
 topic refraction things-raised-by-refraction which-way-light-bends
@@ -539,6 +543,7 @@ topic sensitivity-and-lyapunov-exponents growth-of-a-small-separation lyapunov-e
 topic sensor-circuits-middle meter-reading-with-a-sensor sensor-resistance-from-a-meter
 topic sensors a-sensor-in-a-potential-divider sensing-elements sensors-in-circuits
 topic separation-of-variables fourier-series-for-the-boundary how-far-a-mode-reaches separable-solutions-in-a-slot
+topic sequential-stern-gerlach-experiments a-spin-sent-through-a-tilted-magnet an-unpolarized-beam-through-two-magnets three-magnets-in-a-row
 topic series-circuits resistors-in-series series-circuit-from-a-reading voltage-divider
 topic shadows-and-eclipses-middle how-a-shadow-changes-middle shadow-length-from-a-lamp-middle solar-or-lunar-eclipse-middle
 topic ship-locks-and-connected-vessels-middle how-a-ship-lock-works pressure-difference-on-a-lock-gate two-liquids-in-a-u-tube
@@ -589,6 +594,7 @@ topic thermal-fluctuations energy-fluctuations number-fluctuations thermal-motio
 topic thermodynamic-processes first-law-on-a-p-v-graph naming-gas-processes work-from-a-p-v-graph
 topic thin-film-interference air-wedge-fringes antireflection-coating thin-film-colours
 topic thin-lens-equation images-in-a-diverging-lens magnification-of-a-lens the-thin-lens-equation
+topic three-dimensional-oscillator angular-momenta-in-an-oscillator-level degeneracy-of-the-isotropic-oscillator energy-of-a-three-dimensional-oscillator
 topic thrown-upwards greatest-height time-to-the-top velocity-of-a-body-thrown-up
 topic tidal-forces comparing-two-tides roche-limit tidal-acceleration
 topic timbre pitch-loudness-or-timbre timbre-from-waveforms
