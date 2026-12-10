@@ -2398,6 +2398,17 @@ export const physicsCourses: readonly CourseDef[] = [
         title: t("Vector Calculus for Fields", "场的矢量分析"),
         modules: [
           {
+            title: t("The integral laws of electrostatics", "积分形式的静电学定律"),
+            topics: [
+              "forces-from-several-charges",
+              "electric-field-of-continuous-charge-distributions",
+              "gausss-law",
+              "potential-by-integration",
+              "conductors-in-electrostatic-equilibrium",
+              "capacitance-of-capacitors",
+            ],
+          },
+          {
             title: t("Divergence and curl", "散度与旋度"),
             topics: ["vector-calculus-for-fields"],
           },
@@ -2435,7 +2446,15 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Currents and their fields", "电流及其磁场"),
-            topics: ["lorentz-force-and-current-density", "amperes-law-in-differential-form", "vector-potential"],
+            topics: [
+              "lorentz-force",
+              "biot-savart-law",
+              "amperes-law",
+              "forces-between-parallel-currents",
+              "lorentz-force-and-current-density",
+              "amperes-law-in-differential-form",
+              "vector-potential",
+            ],
           },
         ],
       },
@@ -2454,6 +2473,9 @@ export const physicsCourses: readonly CourseDef[] = [
           {
             title: t("Induction and the displacement current", "感应与位移电流"),
             topics: [
+              "faradays-law-with-calculus",
+              "self-and-mutual-induction",
+              "inductance-and-rl-circuits",
               "faradays-law-in-differential-form",
               "displacement-current-and-maxwells-equations",
               "boundary-conditions-in-electrodynamics",
