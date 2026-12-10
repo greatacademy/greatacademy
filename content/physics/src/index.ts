@@ -319,6 +319,13 @@ import {
   gaokaoThrownUpFromAHeight,
 } from "./topics/gaokao-mechanics-4.ts";
 import {
+  gaokaoBallsOnALightRod,
+  gaokaoBinaryStars,
+  gaokaoForceOfAJet,
+  gaokaoGasInTwoChambers,
+  gaokaoSelfInduction,
+} from "./topics/gaokao-mixed.ts";
+import {
   gaokaoEnergyLevelsAndNuclei,
   gaokaoFirstLawWithAGas,
   gaokaoGasInACylinder,
@@ -1109,6 +1116,11 @@ export const physics: SubjectDef = {
     gaokaoLabCoefficientOfFriction,
     gaokaoLabLampCharacteristic,
     gaokaoLabThermistorAlarm,
+    gaokaoBinaryStars,
+    gaokaoForceOfAJet,
+    gaokaoBallsOnALightRod,
+    gaokaoGasInTwoChambers,
+    gaokaoSelfInduction,
     linearAndQuadraticDrag,
     rocketsAndVariableMass,
     regimesOfDamping,

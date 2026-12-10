@@ -201,6 +201,8 @@ topic gaokao-ac-generator exam-question harder-exam-question
 topic gaokao-accelerate-then-deflect exam-question harder-exam-question
 topic gaokao-ball-bouncing-off-the-floor exam-question harder-exam-question
 topic gaokao-ball-on-a-string-in-a-field exam-question harder-exam-question
+topic gaokao-balls-on-a-light-rod exam-question harder-exam-question
+topic gaokao-binary-stars exam-question harder-exam-question
 topic gaokao-block-on-a-board exam-question harder-exam-question
 topic gaokao-block-on-a-movable-arc exam-question harder-exam-question
 topic gaokao-block-on-a-rough-incline exam-question harder-exam-question
@@ -227,9 +229,11 @@ topic gaokao-estimates-of-molecules exam-question harder-exam-question
 topic gaokao-explosions exam-question harder-exam-question
 topic gaokao-field-of-two-point-charges exam-question harder-exam-question
 topic gaokao-first-law-with-a-gas exam-question harder-exam-question
+topic gaokao-force-of-a-jet exam-question harder-exam-question
 topic gaokao-force-then-removed exam-question harder-exam-question
 topic gaokao-gas-at-constant-pressure-or-volume exam-question harder-exam-question
 topic gaokao-gas-in-a-cylinder exam-question harder-exam-question
+topic gaokao-gas-in-two-chambers exam-question harder-exam-question
 topic gaokao-gravitation-and-orbits exam-question harder-exam-question
 topic gaokao-half-life exam-question harder-exam-question
 topic gaokao-hall-effect exam-question harder-exam-question
@@ -287,6 +291,7 @@ topic gaokao-rods-on-rails exam-question harder-exam-question
 topic gaokao-rotating-rod-and-disc exam-question harder-exam-question
 topic gaokao-satellite-changing-orbit exam-question harder-exam-question
 topic gaokao-selector-and-spectrometer exam-question harder-exam-question
+topic gaokao-self-induction exam-question harder-exam-question
 topic gaokao-simple-pendulum exam-question harder-exam-question
 topic gaokao-spring-oscillator exam-question harder-exam-question
 topic gaokao-three-charges-in-balance exam-question harder-exam-question
