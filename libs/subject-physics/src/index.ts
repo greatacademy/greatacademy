@@ -13,3 +13,4 @@ export * from "./magnet-figures.ts";
 export * from "./mechanics.ts";
 export * from "./optics-figures.ts";
 export * from "./rotation-figures.ts";
+export * from "./thermal-figures.ts";

@@ -409,6 +409,32 @@ export const physicsCourses: readonly CourseDef[] = [
         ],
       },
       {
+        title: t("Thermal Physics", "热学"),
+        modules: [
+          {
+            title: t("Molecules and temperature", "分子动理论与温度"),
+            topics: [
+              "molecular-kinetic-theory",
+              "brownian-motion-and-molecular-forces",
+              "temperature-and-internal-energy",
+              "gas-pressure-from-molecules",
+            ],
+          },
+          {
+            title: t("Gas laws", "气体实验定律"),
+            topics: ["boyles-law", "charles-and-gay-lussacs-laws", "ideal-gas-law", "gas-columns-and-pistons"],
+          },
+          {
+            title: t("Solids and liquids", "固体和液体"),
+            topics: ["solids-and-liquids"],
+          },
+          {
+            title: t("Laws of thermodynamics", "热力学定律"),
+            topics: ["first-law-of-thermodynamics", "thermodynamic-processes", "second-law-and-heat-engines"],
+          },
+        ],
+      },
+      {
         title: t("Electric Fields", "静电场"),
         modules: [
           {

@@ -238,6 +238,20 @@ import {
   timbre,
   usesOfSound,
 } from "./topics/sound.ts";
+import {
+  boylesLaw,
+  brownianMotionAndForces,
+  charlesAndGayLussacsLaws,
+  firstLawOfThermodynamics,
+  gasColumnsAndPistons,
+  gasPressureFromMolecules,
+  idealGasLaw,
+  molecularKineticTheory,
+  secondLawAndHeatEngines,
+  solidsAndLiquids,
+  temperatureAndInternalEnergy,
+  thermodynamicProcesses,
+} from "./topics/thermal.ts";
 import { errorsInMeasurement, measurementAndUncertainty } from "./topics/uncertainty.ts";
 import { equationsOfUniformAcceleration, freeFall, stoppingDistance, thrownUpwards } from "./topics/uniform-acceleration.ts";
 import { convertingSpeedUnits, siUnitsAndPrefixes } from "./topics/units.ts";
@@ -450,6 +464,18 @@ export const physics: SubjectDef = {
     electromagneticInductionMiddle,
     electromagneticWavesMiddle,
     energySourcesMiddle,
+    molecularKineticTheory,
+    brownianMotionAndForces,
+    temperatureAndInternalEnergy,
+    gasPressureFromMolecules,
+    boylesLaw,
+    charlesAndGayLussacsLaws,
+    idealGasLaw,
+    gasColumnsAndPistons,
+    solidsAndLiquids,
+    firstLawOfThermodynamics,
+    thermodynamicProcesses,
+    secondLawAndHeatEngines,
     electricCurrent,
     ohmsLaw,
     resistivity,
