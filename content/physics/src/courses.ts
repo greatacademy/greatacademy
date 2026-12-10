@@ -1742,4 +1742,138 @@ export const physicsCourses: readonly CourseDef[] = [
       },
     ],
   },
+  {
+    id: "modern-physics",
+    title: t("Modern Physics", "近代物理"),
+    description: t(
+      "The physics of the twentieth century at university: special relativity, photons and matter waves, the Schrödinger equation, atoms, molecules and solids, nuclei, particles and cosmology.",
+      "大学的二十世纪物理：狭义相对论、光子与物质波、薛定谔方程、原子、分子与固体、原子核、粒子与宇宙学。",
+    ),
+    group: t("University", "大学"),
+    requires: [{ subject: "math", course: "calculus-ii" }],
+    units: [
+      {
+        title: t("Special Relativity", "狭义相对论"),
+        modules: [
+          {
+            title: t("Postulates, time and length", "基本假设、时间与长度"),
+            topics: ["postulates-of-special-relativity", "time-dilation", "length-contraction", "limits-of-newtonian-mechanics"],
+          },
+          {
+            title: t("Spacetime", "时空"),
+            topics: [
+              "lorentz-transformations",
+              "relativistic-velocity-addition",
+              "spacetime-interval-and-proper-time",
+              "relativistic-doppler-effect",
+            ],
+          },
+          {
+            title: t("Relativistic dynamics", "相对论动力学"),
+            topics: ["relativistic-momentum-and-energy"],
+          },
+        ],
+      },
+      {
+        title: t("Photons and Matter Waves", "光子与物质波"),
+        modules: [
+          {
+            title: t("Light as particles", "光的粒子性"),
+            topics: [
+              "blackbody-radiation-and-energy-quanta",
+              "photoelectric-effect",
+              "stopping-voltage-and-photoelectric-graphs",
+              "photon-momentum",
+              "compton-scattering",
+            ],
+          },
+          {
+            title: t("Matter as waves", "实物粒子的波动性"),
+            topics: ["matter-waves", "heisenberg-uncertainty-principle", "models-of-the-atom", "bohr-model"],
+          },
+        ],
+      },
+      {
+        title: t("The Schrödinger Equation in One Dimension", "一维薛定谔方程"),
+        modules: [
+          {
+            title: t("Wave functions and wells", "波函数与势阱"),
+            topics: [
+              "wave-function-and-probability",
+              "particle-in-an-infinite-well",
+              "finite-well-and-tunnelling",
+              "quantum-harmonic-oscillator",
+            ],
+          },
+        ],
+      },
+      {
+        title: t("Atoms", "原子"),
+        modules: [
+          {
+            title: t("Hydrogen and many electrons", "氢原子与多电子原子"),
+            topics: [
+              "hydrogen-quantum-numbers",
+              "schrodinger-hydrogen-atom",
+              "spin-and-the-zeeman-effect",
+              "pauli-principle-and-x-ray-spectra",
+              "lasers-and-stimulated-emission",
+            ],
+          },
+        ],
+      },
+      {
+        title: t("Molecules and Solids", "分子与固体"),
+        modules: [
+          {
+            title: t("Molecules", "分子"),
+            topics: ["molecular-bonds-and-rotational-spectra"],
+          },
+          {
+            title: t("Solids", "固体"),
+            topics: ["band-theory-of-solids", "doped-semiconductors-and-the-p-n-junction"],
+          },
+        ],
+      },
+      {
+        title: t("Nuclear Physics", "原子核物理"),
+        modules: [
+          {
+            title: t("Nuclei and decay", "原子核与衰变"),
+            topics: [
+              "radioactivity",
+              "nuclear-decay",
+              "half-life",
+              "nuclear-binding-energy",
+              "nuclear-radius-and-density",
+              "radioactive-decay-law",
+            ],
+          },
+          {
+            title: t("Nuclear energy", "核能"),
+            topics: [
+              "binding-energy-and-the-liquid-drop-model",
+              "mass-energy-in-reactions-and-decays",
+              "nuclear-reactions-and-q-values",
+              "fission-and-fusion",
+              "energetics-of-fission-and-fusion",
+            ],
+          },
+        ],
+      },
+      {
+        title: t("Particles and Cosmology", "粒子与宇宙学"),
+        modules: [
+          {
+            title: t("Particles", "粒子"),
+            topics: ["particles-and-conservation-laws", "quarks-and-the-standard-model"],
+          },
+          {
+            title: t("Cosmology", "宇宙学"),
+            topics: ["hubbles-law-and-the-expanding-universe", "cosmic-microwave-background"],
+          },
+        ],
+      },
+    ],
+  },
 ];
