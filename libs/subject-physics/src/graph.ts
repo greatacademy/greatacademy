@@ -73,10 +73,12 @@ export function graph(view: GraphView, marks: readonly GraphMark[]): string {
   let numbers = `<g stroke="none" fill="currentColor" font-size="10">`;
   const y0 = Math.min(Math.max(0, yMin), yMax);
   const xs = Math.round(xMax / xStep);
+  // An axis in the middle is crossed by the curves right at its ticks, so its numbers go along the bottom of the grid.
+  const xNumbersAt = (yMin < 0 ? sy(yMin) : sy(y0)) + 13;
   for (let i = 1; i <= xs; i++) {
     const x = i * xStep;
     grid += `<line x1="${sx(x)}" y1="${sy(yMin)}" x2="${sx(x)}" y2="${sy(yMax)}"/>`;
-    if (i % (view.xLabelEvery ?? 1) === 0) numbers += `<text x="${sx(x)}" y="${sy(y0) + 13}">${number(x)}</text>`;
+    if (i % (view.xLabelEvery ?? 1) === 0) numbers += `<text x="${sx(x)}" y="${xNumbersAt}">${number(x)}</text>`;
   }
   const first = Math.ceil(yMin / yStep - 1e-9);
   const last = Math.floor(yMax / yStep + 1e-9);

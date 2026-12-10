@@ -80,6 +80,7 @@ Kinds of force, free-body diagrams with the `arrows` input, Newton's three laws,
 | Work | Files |
 | :--- | :--- |
 | Weight and mass, Hooke's law, resultant force, Newton's three laws, apparent weight, friction, equilibrium of forces, slopes with and without friction, connected bodies (done), with force diagrams, slopes, pulleys and springs drawn by the kit | `forces.ts`, `forces-2.ts`, `libs/subject-physics/src/mechanics.ts` |
+| Composition and resolution of forces: the range of a resultant, two forces at any angle, two ropes holding a load (done) | `forces-3.ts` |
 | Free-body diagrams drawn with the `arrows` input | waits for P0.8 |
 
 ### P1.4 Circular Motion and Gravitation (M, begun)
@@ -93,6 +94,8 @@ Work, kinetic and potential energy, conservation of mechanical energy, power, ef
 The fluids of AP Physics 1 are done as well: density, pressure, pressure in a liquid, hydraulic systems, buoyancy, floating and sinking, the continuity equation and Bernoulli's equation (`fluids.ts`), with hydraulic presses, bodies weighed in a liquid, pipes and floating bodies drawn by `libs/subject-physics/src/fluid-figures.ts`.
 
 So are rotation and oscillations: torque, rotational equilibrium, centre of mass, moment of inertia, rotational kinematics, Newton's second law for rotation, rotational kinetic energy and angular momentum (`rotation.ts`), with beams and levers drawn by `libs/subject-physics/src/rotation-figures.ts`; simple harmonic motion, a mass on a spring, the simple pendulum, energy in simple harmonic motion, its displacement–time graphs, and damping and resonance (`oscillations.ts`).
+
+The waves unit of `physics` follows: wave properties, the wave equation, wave graphs, wave speed on a string, superposition and interference, standing waves on strings and in pipes, reflection, refraction and diffraction, the Doppler effect and intensity (`waves.ts`). Where an axis of a graph runs through the middle, its numbers go along the bottom of the grid, clear of the curves that cross it.
 
 ### P1.6 Courses (S, done for mechanics)
 

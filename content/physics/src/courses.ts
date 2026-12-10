@@ -109,7 +109,10 @@ export const physicsCourses: readonly CourseDef[] = [
       {
         title: t("Forces and Newton's Laws", "力与牛顿运动定律"),
         modules: [
-          { title: t("Forces", "力"), topics: ["weight-and-mass", "hookes-law", "resultant-force"] },
+          {
+            title: t("Forces", "力"),
+            topics: ["weight-and-mass", "hookes-law", "resultant-force", "composition-and-resolution-of-forces"],
+          },
           {
             title: t("Newton's laws", "牛顿运动定律"),
             topics: ["newtons-first-law", "newtons-second-law", "newtons-third-law", "apparent-weight"],
@@ -188,6 +191,23 @@ export const physicsCourses: readonly CourseDef[] = [
         ],
       },
       {
+        title: t("Waves", "机械波"),
+        modules: [
+          {
+            title: t("Describing waves", "波的描述"),
+            topics: ["wave-properties", "the-wave-equation", "wave-graphs", "wave-speed-on-a-string"],
+          },
+          {
+            title: t("Superposition and standing waves", "波的叠加与驻波"),
+            topics: ["superposition-and-interference", "standing-waves", "standing-waves-in-pipes"],
+          },
+          {
+            title: t("Wave behaviour", "波的现象"),
+            topics: ["reflection-refraction-and-diffraction-of-waves", "doppler-effect", "intensity-of-a-wave"],
+          },
+        ],
+      },
+      {
         title: t("Fluids", "流体"),
         modules: [
           { title: t("Density and pressure", "密度与压强"), topics: ["density", "pressure", "pressure-in-a-liquid", "hydraulic-systems"] },
@@ -247,7 +267,14 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Interaction", "相互作用"),
-            topics: ["scalars-and-vectors", "vector-components", "weight-and-mass", "hookes-law", "resultant-force"],
+            topics: [
+              "scalars-and-vectors",
+              "vector-components",
+              "weight-and-mass",
+              "hookes-law",
+              "resultant-force",
+              "composition-and-resolution-of-forces",
+            ],
           },
           {
             title: t("Newton's laws of motion", "牛顿运动定律"),

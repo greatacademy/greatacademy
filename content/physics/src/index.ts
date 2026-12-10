@@ -51,6 +51,7 @@ import {
   newtonsThirdLaw,
   slopesWithFriction,
 } from "./topics/forces-2.ts";
+import { compositionOfForces } from "./topics/forces-3.ts";
 import { accelerationTimeGraphs, chasingAndMeeting, framesOfReference, ratiosInUniformAcceleration } from "./topics/kinematics-2.ts";
 import {
   convexAndConcaveLenses,
@@ -104,6 +105,18 @@ import { errorsInMeasurement, measurementAndUncertainty } from "./topics/uncerta
 import { equationsOfUniformAcceleration, freeFall, stoppingDistance, thrownUpwards } from "./topics/uniform-acceleration.ts";
 import { convertingSpeedUnits, siUnitsAndPrefixes } from "./topics/units.ts";
 import { scalarsAndVectors, vectorComponents } from "./topics/vectors.ts";
+import {
+  dopplerEffect,
+  intensityOfAWave,
+  reflectionRefractionAndDiffraction,
+  standingWaves,
+  standingWavesInPipes,
+  superpositionAndInterference,
+  waveEquation,
+  waveGraphs,
+  waveProperties,
+  waveSpeedOnAString,
+} from "./topics/waves.ts";
 
 /** physics is the definition of the physics subject (docs/physics-curriculum.md). */
 export const physics: SubjectDef = {
@@ -139,6 +152,7 @@ export const physics: SubjectDef = {
     chasingAndMeeting,
     weightAndMass,
     resultantForce,
+    compositionOfForces,
     newtonsFirstLaw,
     hookesLaw,
     newtonsSecondLaw,
@@ -218,6 +232,16 @@ export const physics: SubjectDef = {
     eyeAndSight,
     dispersionAndColour,
     invisibleLight,
+    waveProperties,
+    waveEquation,
+    waveGraphs,
+    waveSpeedOnAString,
+    superpositionAndInterference,
+    standingWaves,
+    standingWavesInPipes,
+    reflectionRefractionAndDiffraction,
+    dopplerEffect,
+    intensityOfAWave,
   ],
   courses: physicsCourses,
   checkers: physicsCheckers,
