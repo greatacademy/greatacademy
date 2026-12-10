@@ -161,12 +161,15 @@ topic gaokao-coil-entering-a-field exam-question harder-exam-question
 topic gaokao-collisions-with-a-spring exam-question harder-exam-question
 topic gaokao-connected-bodies exam-question harder-exam-question
 topic gaokao-conveyor-belts exam-question harder-exam-question
+topic gaokao-decay-in-a-magnetic-field exam-question harder-exam-question
 topic gaokao-energy-levels-and-nuclei exam-question harder-exam-question
 topic gaokao-first-law-with-a-gas exam-question harder-exam-question
 topic gaokao-force-then-removed exam-question harder-exam-question
 topic gaokao-gas-in-a-cylinder exam-question harder-exam-question
 topic gaokao-gravitation-and-orbits exam-question harder-exam-question
+topic gaokao-hydrogen-lines-and-metals exam-question harder-exam-question
 topic gaokao-ideal-transformer exam-question harder-exam-question
+topic gaokao-inflating-and-pumping-out exam-question harder-exam-question
 topic gaokao-lab-converting-a-galvanometer exam-question harder-exam-question
 topic gaokao-lab-double-slit exam-question harder-exam-question
 topic gaokao-lab-emf-and-internal-resistance exam-question harder-exam-question
@@ -181,6 +184,7 @@ topic gaokao-lab-refractive-index-of-glass exam-question harder-exam-question
 topic gaokao-lab-resistivity exam-question harder-exam-question
 topic gaokao-lab-spring-constant exam-question harder-exam-question
 topic gaokao-lab-ticker-tape exam-question harder-exam-question
+topic gaokao-light-in-a-semicircular-block exam-question harder-exam-question
 topic gaokao-mercury-in-a-tube exam-question harder-exam-question
 topic gaokao-particles-in-magnetic-fields exam-question harder-exam-question
 topic gaokao-photoelectric-effect exam-question harder-exam-question
@@ -192,6 +196,8 @@ topic gaokao-refraction-and-total-reflection exam-question harder-exam-question
 topic gaokao-rod-falling-on-rails exam-question harder-exam-question
 topic gaokao-rods-on-rails exam-question harder-exam-question
 topic gaokao-selector-and-spectrometer exam-question harder-exam-question
+topic gaokao-spring-oscillator exam-question harder-exam-question
+topic gaokao-two-source-interference exam-question harder-exam-question
 topic gaokao-up-and-back-down-a-slope exam-question harder-exam-question
 topic gaokao-vertical-loop exam-question harder-exam-question
 topic gaokao-wave-graphs exam-question harder-exam-question

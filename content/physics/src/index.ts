@@ -228,6 +228,14 @@ import {
   gaokaoRefractionAndTotalReflection,
 } from "./topics/gaokao-thermal-modern.ts";
 import {
+  gaokaoDecayInAMagneticField,
+  gaokaoHydrogenLinesAndMetals,
+  gaokaoInflatingAndPumpingOut,
+  gaokaoLightInASemicircularBlock,
+  gaokaoSpringOscillator,
+  gaokaoTwoSourceInterference,
+} from "./topics/gaokao-thermal-modern-2.ts";
+import {
   conservationOfEnergyMiddle,
   engineEfficiencyMiddle,
   heatEnginesMiddle,
@@ -847,6 +855,12 @@ export const physics: SubjectDef = {
     gaokaoLabOhmmeter,
     gaokaoLabOilFilm,
     gaokaoLabRefractiveIndexOfGlass,
+    gaokaoInflatingAndPumpingOut,
+    gaokaoLightInASemicircularBlock,
+    gaokaoSpringOscillator,
+    gaokaoTwoSourceInterference,
+    gaokaoDecayInAMagneticField,
+    gaokaoHydrogenLinesAndMetals,
     linearAndQuadraticDrag,
     rocketsAndVariableMass,
     regimesOfDamping,

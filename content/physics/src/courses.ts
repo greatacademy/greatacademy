@@ -933,6 +933,8 @@ export const physicsCourses: readonly CourseDef[] = [
               "gaokao-power-of-a-vehicle",
               "gaokao-bullet-into-a-block",
               "gaokao-wave-graphs",
+              "gaokao-spring-oscillator",
+              "gaokao-two-source-interference",
             ],
           },
         ],
@@ -970,15 +972,25 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Gases and the first law", "气体与热力学第一定律"),
-            topics: ["gaokao-gas-in-a-cylinder", "gaokao-mercury-in-a-tube", "gaokao-first-law-with-a-gas"],
+            topics: [
+              "gaokao-gas-in-a-cylinder",
+              "gaokao-mercury-in-a-tube",
+              "gaokao-first-law-with-a-gas",
+              "gaokao-inflating-and-pumping-out",
+            ],
           },
           {
             title: t("Geometric optics", "几何光学"),
-            topics: ["gaokao-refraction-and-total-reflection"],
+            topics: ["gaokao-refraction-and-total-reflection", "gaokao-light-in-a-semicircular-block"],
           },
           {
             title: t("Atoms and nuclei", "原子与原子核"),
-            topics: ["gaokao-photoelectric-effect", "gaokao-energy-levels-and-nuclei"],
+            topics: [
+              "gaokao-photoelectric-effect",
+              "gaokao-energy-levels-and-nuclei",
+              "gaokao-decay-in-a-magnetic-field",
+              "gaokao-hydrogen-lines-and-metals",
+            ],
           },
         ],
       },
