@@ -1654,7 +1654,6 @@ export const PRICES: Readonly<Record<string, number>> = {
   perimeter: 12,
   "area-of-rectangles-and-squares": 12,
   "area-of-parallelograms": 12,
-  "area-of-triangles": 7,
   "area-of-trapezoids": 12,
   "composite-shapes": 18,
   "linear-equations-with-unknown-coefficients": 16,

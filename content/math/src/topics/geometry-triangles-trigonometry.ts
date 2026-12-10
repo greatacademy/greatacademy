@@ -2248,10 +2248,10 @@ export const areaOfIsoscelesRightTriangles: TopicDef = {
     "Find the area of an isosceles right triangle from a leg or the hypotenuse, and a side from the area.",
     "由直角边或斜边求等腰直角三角形的面积，以及由面积求边长。",
   ),
-  prerequisites: ["isosceles-right-triangles", "area-of-triangles"],
+  prerequisites: ["isosceles-right-triangles", "areas-of-triangles"],
   encompasses: [
     { topic: "isosceles-right-triangles", weight: 0.5 },
-    { topic: "area-of-triangles", weight: 0.3 },
+    { topic: "areas-of-triangles", weight: 0.3 },
   ],
   standards: ["CCSS.HSG.SRT.C.8"],
   intro: t(
@@ -2553,10 +2553,10 @@ export const areaOfThirtySixtyNinetyTriangles: TopicDef = {
   id: "area-of-thirty-sixty-ninety-triangles",
   title: t("The Area of a 30-60-90 Triangle", "30°-60°-90° 三角形的面积"),
   summary: t("Find the exact area of a 30°-60°-90° triangle from any one side.", "由任意一边求 30°-60°-90° 三角形面积的精确值。"),
-  prerequisites: ["thirty-sixty-ninety-triangles", "area-of-triangles"],
+  prerequisites: ["thirty-sixty-ninety-triangles", "areas-of-triangles"],
   encompasses: [
     { topic: "thirty-sixty-ninety-triangles", weight: 0.5 },
-    { topic: "area-of-triangles", weight: 0.3 },
+    { topic: "areas-of-triangles", weight: 0.3 },
   ],
   standards: ["CCSS.HSG.SRT.C.8"],
   intro: t(
@@ -2867,10 +2867,10 @@ export const areaOfEquilateralTriangles: TopicDef = {
     "Find the height and the exact area of an equilateral triangle, and its side from the area.",
     "求等边三角形的高和面积的精确值，以及由面积求边长。",
   ),
-  prerequisites: ["thirty-sixty-ninety-triangles", "area-of-triangles"],
+  prerequisites: ["thirty-sixty-ninety-triangles", "areas-of-triangles"],
   encompasses: [
     { topic: "thirty-sixty-ninety-triangles", weight: 0.3 },
-    { topic: "area-of-triangles", weight: 0.3 },
+    { topic: "areas-of-triangles", weight: 0.3 },
   ],
   standards: ["CCSS.HSG.SRT.C.8"],
   intro: t(
@@ -4608,7 +4608,7 @@ export const proofsInvolvingMediansAndCentroids: TopicDef = {
     "Derive the centroid as the point two thirds of the way along a median, prove facts about medians, and use medians to split areas.",
     "推出重心是中线上三分之二处的点，证明有关中线的结论，并用中线分割面积。",
   ),
-  prerequisites: ["medians-and-centroids", "proofs-involving-isosceles-triangles", "area-of-triangles"],
+  prerequisites: ["medians-and-centroids", "proofs-involving-isosceles-triangles", "areas-of-triangles"],
   encompasses: [{ topic: "medians-and-centroids", weight: 0.4 }],
   standards: ["CCSS.HSG.CO.C.10", "CCSS.HSG.GPE.B.6"],
   intro: t(
@@ -4783,7 +4783,7 @@ The three medians split the triangle into six small triangles. The same argument
 
 > **注意。** 面积相等并不说明两半全等；除了特殊的三角形，中线既不平分角，也不垂直于它所到的边。另外以重心为顶点的三角形，如 $\\triangle GBC$，占整体的三分之一，不是一半。`,
       ),
-      keyPrerequisites: ["area-of-triangles"],
+      keyPrerequisites: ["areas-of-triangles"],
       generate(rng) {
         const pts = scalene(rng);
         const fig = figure(

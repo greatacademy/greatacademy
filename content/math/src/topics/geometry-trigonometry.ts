@@ -5511,10 +5511,10 @@ export const calculatingAreasOfRightTrianglesUsingTrigonometry: TopicDef = {
     "Find the legs of a right triangle with trigonometry to compute its area, and the area of a triangle from two sides and the included angle.",
     "用三角比求直角三角形的直角边并计算面积，以及由两边及其夹角求三角形的面积。",
   ),
-  prerequisites: ["calculating-side-lengths-of-right-triangles-using-trigonometry", "area-of-triangles"],
+  prerequisites: ["calculating-side-lengths-of-right-triangles-using-trigonometry", "areas-of-triangles"],
   encompasses: [
     { topic: "calculating-side-lengths-of-right-triangles-using-trigonometry", weight: 0.5 },
-    { topic: "area-of-triangles", weight: 0.3 },
+    { topic: "areas-of-triangles", weight: 0.3 },
   ],
   standards: ["CCSS.HSG.SRT.C.8", "CCSS.HSG.SRT.D.9"],
   intro: t(

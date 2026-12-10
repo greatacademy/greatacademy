@@ -415,7 +415,6 @@ export const prealgebra: CourseDef = {
             "area-of-rectangles-and-squares",
             "area-of-parallelograms",
             "areas-of-triangles",
-            "area-of-triangles",
             "area-of-trapezoids",
             "composite-shapes",
             "finding-areas-between-shapes",
@@ -8287,7 +8286,6 @@ export const mathematicalFoundationsI: CourseDef = {
           topics: [
             "areas-of-triangles",
             "area-of-parallelograms",
-            "area-of-triangles",
             "area-of-trapezoids",
             "distance-from-speed-time-graphs",
             "composite-shapes",
@@ -13383,7 +13381,6 @@ export const seventhGradeMath: CourseDef = {
             "area-of-rectangles-and-squares",
             "area-of-parallelograms",
             "areas-of-triangles",
-            "area-of-triangles",
             "area-of-trapezoids",
             "composite-shapes",
             "finding-areas-between-shapes",
@@ -13987,6 +13984,7 @@ export const satMathFundamentals: CourseDef = {
             "further-modeling-with-two-variable-equations",
             "distance-time-graphs",
             "speed-time-graphs",
+            "areas-of-triangles",
             "area-of-trapezoids",
             "distance-from-speed-time-graphs",
           ],
@@ -14216,13 +14214,7 @@ export const satMathFundamentals: CourseDef = {
       modules: [
         {
           title: t("Perimeter & Area of Plane Figures", "平面图形面积与周长"),
-          topics: [
-            "area-of-parallelograms",
-            "areas-of-triangles",
-            "finding-surface-areas-using-nets",
-            "composite-shapes",
-            "finding-areas-between-shapes",
-          ],
+          topics: ["area-of-parallelograms", "finding-surface-areas-using-nets", "composite-shapes", "finding-areas-between-shapes"],
         },
         {
           title: t("Coordinate Geometry", "坐标几何"),
@@ -16363,6 +16355,7 @@ export const actMathFundamentals: CourseDef = {
             "side-angle-relationships-in-triangles",
             "heights-of-triangles",
             "medians-and-centroids",
+            "areas-of-triangles",
           ],
         },
         {
@@ -16441,7 +16434,6 @@ export const actMathFundamentals: CourseDef = {
             "diagonals-of-squares",
             "modeling-with-rectangles",
             "area-of-parallelograms",
-            "areas-of-triangles",
             "finding-surface-areas-using-nets",
             "finding-altitudes-using-the-pythagorean-theorem",
             "area-of-trapezoids",

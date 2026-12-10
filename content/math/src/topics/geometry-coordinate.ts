@@ -3180,8 +3180,8 @@ export const calculatingAreasOfTrianglesAndQuadrilateralsInThePlane: TopicDef = 
     "Find the area of a triangle or a quadrilateral from the coordinates of its vertices, with a horizontal or vertical base or by subtracting from the rectangle around it.",
     "由顶点坐标求三角形或四边形的面积：利用水平或竖直的底，或从外接矩形中减去多余部分。",
   ),
-  prerequisites: ["calculating-areas-of-rectangles-in-the-plane", "area-of-triangles"],
-  encompasses: [{ topic: "area-of-triangles", weight: 0.6 }],
+  prerequisites: ["calculating-areas-of-rectangles-in-the-plane", "areas-of-triangles"],
+  encompasses: [{ topic: "areas-of-triangles", weight: 0.6 }],
   standards: ["CCSS.HSG.GPE.B.7"],
   intro: t(
     `The area of a triangle is half its base times its height, $A = \\frac{1}{2}bh$, where the height is measured at a right angle to the base. On the grid that is easy when the base is horizontal: its length is a difference of $x$-coordinates, and the height is a difference of $y$-coordinates.

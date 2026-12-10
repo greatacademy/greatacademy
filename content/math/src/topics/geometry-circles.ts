@@ -3719,7 +3719,7 @@ export const squaresInscribedInCircles: TopicDef = {
     "Relate a circle to the square inscribed in it: the diagonals of the square are diameters.",
     "理解圆与它的内接正方形的关系：正方形的对角线是圆的直径。",
   ),
-  prerequisites: ["circles-inscribed-in-squares", "simplifying-square-roots", "area-of-triangles"],
+  prerequisites: ["circles-inscribed-in-squares", "simplifying-square-roots", "areas-of-triangles"],
   encompasses: [{ topic: "areas-of-circles", weight: 0.3 }],
   standards: ["CCSS.HSG.C.A.3"],
   intro: t(

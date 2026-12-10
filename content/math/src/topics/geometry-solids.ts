@@ -4441,7 +4441,7 @@ export const volumesOfPyramids: TopicDef = {
     "Find the volume of a pyramid, one third of base area times height, and a missing height or base edge.",
     "求棱锥的体积（底面积乘高的三分之一），以及未知的高或底边长。",
   ),
-  prerequisites: ["volumes-of-rectangular-solids", "area-of-triangles"],
+  prerequisites: ["volumes-of-rectangular-solids", "area-of-rectangles-and-squares", "areas-of-triangles"],
   encompasses: [{ topic: "area-of-rectangles-and-squares", weight: 0.2 }],
   standards: ["CCSS.HSG.GMD.A.3"],
   intro: t(
@@ -4665,7 +4665,7 @@ export const surfaceAreasOfPyramids: TopicDef = {
   prerequisites: ["finding-surface-areas-using-nets", "volumes-of-pyramids", "the-pythagorean-theorem"],
   encompasses: [
     { topic: "finding-surface-areas-using-nets", weight: 0.5 },
-    { topic: "area-of-triangles", weight: 0.3 },
+    { topic: "areas-of-triangles", weight: 0.3 },
   ],
   intro: t(
     `A tent shaped like a square pyramid has a floor $6$ m on each side, and each of its four walls is a triangle that rises $5$ m from the middle of its bottom edge to the top. How much canvas is in the tent, floor included?

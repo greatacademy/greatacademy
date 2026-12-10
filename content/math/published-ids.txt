@@ -542,7 +542,6 @@ topic area-of-parallelograms base-times-height missing-base-or-height two-height
 topic area-of-rectangles-and-squares area-of-a-rectangle missing-side-from-area the-area-after-percent-changes-to-the-sides
 topic area-of-thirty-sixty-ninety-triangles area-from-the-hypotenuse area-from-the-longer-leg area-from-the-shorter-leg
 topic area-of-trapezoids a-missing-base-or-height the-missing-base-of-a-trapezoid the-trapezoid-formula
-topic area-of-triangles half-base-times-height missing-base-or-height-of-a-triangle
 topic area-scale-factors-of-linear-transformations a-matrix-entry-from-an-area-scale-factor area-scaling-by-absolute-determinant orientation-and-sign-of-determinant the-area-of-a-parallelogram-from-a-determinant
 topic area-with-unit-squares counting-square-units half-squares-in-an-area rows-of-unit-squares
 topic area-word-problems comparing-two-areas covering-a-floor finding-a-missing-side-from-area

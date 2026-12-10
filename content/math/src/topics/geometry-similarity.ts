@@ -942,7 +942,7 @@ export const areasOfSimilarPolygons: TopicDef = {
     "Use that perimeters scale by the scale factor k and areas by k² to compare similar polygons.",
     "利用周长按相似比 k 缩放、面积按 k² 缩放来比较相似多边形。",
   ),
-  prerequisites: ["side-lengths-and-angle-measures-of-similar-polygons", "area-of-triangles"],
+  prerequisites: ["side-lengths-and-angle-measures-of-similar-polygons", "areas-of-triangles"],
   encompasses: [{ topic: "similarity-and-similar-polygons", weight: 0.3 }],
   standards: ["CCSS.HSG.SRT.A.2", "CCSS.7.G.A.1"],
   intro: t(

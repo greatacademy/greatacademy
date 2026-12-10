@@ -758,202 +758,6 @@ export const twoHeightsOfOneParallelogram = lesson(
   drawn(gradeDrawings4["area-of-parallelograms#two-heights-of-one-parallelogram"]),
 );
 
-/** areaOfTriangles finds the area of a triangle from its base and height, and a missing base or height. */
-export const areaOfTriangles: TopicDef = withIntro(
-  {
-    id: "area-of-triangles",
-    title: t("Area of Triangles", "三角形的面积"),
-    summary: t("Find the area of a triangle from its base and height.", "由底和高求三角形的面积。"),
-    prerequisites: ["area-of-parallelograms"],
-    encompasses: [],
-    standards: ["CCSS.6.G.A.1"],
-    knowledgePoints: [
-      lesson(
-        "half-base-times-height",
-        ["Half base times height", "底乘高除以二"],
-        [
-          [
-            "Two copies of a triangle fit together into a parallelogram with the same base and height, so the triangle has half its area: $A = \\tfrac{1}{2} b h$. The height is measured at a right angle to the base, from the opposite vertex; in a right triangle the two legs are a base and its height. A triangle with base $10$ cm and height $7$ cm has area $\\tfrac{1}{2} \\cdot 10 \\cdot 7 = 35\\text{ cm}^2$.",
-            "两个完全一样的三角形可以拼成一个底和高都相同的平行四边形，所以三角形的面积是它的一半：$A = \\tfrac{1}{2} b h$。高是从对顶点垂直于底量出的；直角三角形的两条直角边就是一组底和高。底 $10$ 厘米、高 $7$ 厘米的三角形面积是 $\\tfrac{1}{2} \\cdot 10 \\cdot 7 = 35\\text{ cm}^2$。",
-          ],
-          ["Halve the base first: $5 \\cdot 7 = 35$, the same.", "先把底取一半：$5 \\cdot 7 = 35$，结果相同。"],
-          [
-            "Do not forget the $\\tfrac{1}{2}$: $10 \\cdot 7 = 70$ is the parallelogram made of two triangles.",
-            "不要忘了 $\\tfrac{1}{2}$：$10 \\cdot 7 = 70$ 是两个三角形拼成的平行四边形。",
-          ],
-        ],
-        (rng) => {
-          const u = pickUnit(rng);
-          let b = rng.int(3, 20);
-          const h = rng.int(2, 16);
-          if ((b * h) % 2 === 1) b += 1;
-          const a = (b * h) / 2;
-          const halfFirst: Pair =
-            b % 2 === 0
-              ? [`Halve the base first: $${b / 2} \\cdot ${h} = ${a}$.`, `先把底取一半：$${b / 2} \\cdot ${h} = ${a}$。`]
-              : [`Halve the height first: $${b} \\cdot ${h / 2} = ${a}$.`, `先把高取一半：$${b} \\cdot ${h / 2} = ${a}$。`];
-          const walk = (first: Pair): Walk[] => [
-            [["Find the base and height", "找出底和高"], first],
-            [
-              ["Halve the product", "乘积取一半"],
-              ["Half the base times the height:", "底乘高再除以二："],
-              [`A = \\tfrac{1}{2} \\cdot ${b} \\cdot ${h} = ${tex(a, u, 2)}`],
-            ],
-          ];
-          const common = [
-            [
-              b * h,
-              "That forgets the $\\tfrac{1}{2}$: it is the parallelogram made of two triangles.",
-              "这是忘了 $\\tfrac{1}{2}$：这是两个三角形拼成的平行四边形。",
-            ],
-            [b + h, "That adds the base and the height instead of multiplying them.", "这是把底和高相加了，应该相乘。"],
-          ] as const;
-          if (rng.bool(0.35)) {
-            const points: Point[] = [
-              [0, 0],
-              [b, 0],
-              [0, h],
-            ];
-            return valued(
-              ["Find the area of the right triangle.", "求这个直角三角形的面积。"],
-              a,
-              walk([
-                `The two legs meet at a right angle, so they are a base, $${b}$, and its height, $${h}$.`,
-                `两条直角边互相垂直，所以它们是一组底 $${b}$ 和高 $${h}$。`,
-              ]),
-              halfFirst,
-              [...common, ...(a % 2 === 0 ? [[a / 2, "That halves twice.", "这是取了两次一半。"] as const] : [])],
-              {
-                unit: `${u}^2`,
-                figure: figure(
-                  [
-                    { kind: "polygon", points },
-                    { kind: "right", vertex: [0, 0], from: [b, 0], to: [0, h] },
-                    ...sides(points, [len(b, u), null, len(h, u)]),
-                  ],
-                  `A right triangle with legs ${b} ${u} and ${h} ${u}.`,
-                  `一个直角三角形，两条直角边为 ${b} ${u} 和 ${h} ${u}。`,
-                ),
-              },
-            );
-          }
-          const [o, hh, c] = rng.pick(triples);
-          const scale = h / hh;
-          const apex: Point = [Math.min(o * scale, b - 1), h];
-          const slant = Math.abs(apex[0] - o * scale) < 1e-9 ? c * scale : null;
-          const shown = slant !== null && Number.isInteger(slant) ? slant : null;
-          const points: Point[] = [[0, 0], [b, 0], apex];
-          return valued(
-            ["Find the area of the triangle.", "求这个三角形的面积。"],
-            a,
-            walk([
-              `The base is $${b}$, and the dashed height at a right angle to it is $${h}$.`,
-              `底是 $${b}$，与它垂直的虚线高是 $${h}$。`,
-            ]),
-            halfFirst,
-            [
-              ...common,
-              ...(shown !== null
-                ? [[Q.of(b * shown, 2), "That uses the slanted side instead of the height.", "这是用斜边代替了高。"] as const]
-                : []),
-            ],
-            {
-              unit: `${u}^2`,
-              figure: figure(
-                [
-                  { kind: "polygon", points },
-                  ...sides(points, [len(b, u), null, shown !== null ? len(shown, u) : null]),
-                  ...height(apex, [apex[0], 0], [b, 0], len(h, u)),
-                ],
-                `A triangle with base ${b} ${u} and height ${h} ${u}.`,
-                `一个三角形，底 ${b} ${u}，高 ${h} ${u}。`,
-              ),
-            },
-          );
-        },
-        drawn(remainingDrawings4["area-of-triangles#half-base-times-height"]),
-      ),
-      lesson(
-        "missing-base-or-height-of-a-triangle",
-        ["A missing base or height", "求底或高"],
-        [
-          [
-            "Since $A = \\tfrac{1}{2} b h$, doubling the area gives $b h$; then divide by the known length. A triangle with area $30\\text{ cm}^2$ and base $12$ cm has $12h = 2 \\cdot 30 = 60$, so its height is $60 \\div 12 = 5$ cm.",
-            "由于 $A = \\tfrac{1}{2} b h$，把面积乘以 $2$ 得 $b h$，再除以已知的长度。面积 $30\\text{ cm}^2$、底 $12$ 厘米的三角形满足 $12h = 2 \\cdot 30 = 60$，所以高是 $60 \\div 12 = 5$ 厘米。",
-          ],
-          ["Put it back: $\\tfrac{1}{2} \\cdot 12 \\cdot 5 = 30$.", "代回去：$\\tfrac{1}{2} \\cdot 12 \\cdot 5 = 30$。"],
-          [
-            "Double the area first: $30 \\div 12$ forgets that the triangle is half of $b h$.",
-            "要先把面积乘 $2$：$30 \\div 12$ 忘了三角形只是 $b h$ 的一半。",
-          ],
-        ],
-        (rng) => {
-          const u = pickUnit(rng);
-          let b = rng.int(3, 20);
-          const h = rng.int(2, 16);
-          if ((b * h) % 2 === 1) b += 1;
-          const a = (b * h) / 2;
-          const askHeight = rng.bool();
-          const [known, asked] = askHeight ? [b, h] : [h, b];
-          const [knownName, askedName]: [Pair, Pair] = askHeight
-            ? [
-                ["base", "底"],
-                ["height", "高"],
-              ]
-            : [
-                ["height", "高"],
-                ["base", "底"],
-              ];
-          const letter = askHeight ? "h" : "b";
-          return valued(
-            [
-              `A triangle has an area of $${tex(a, u, 2)}$ and a ${knownName[0]} of $${tex(known, u)}$. What is its ${askedName[0]}?`,
-              `一个三角形的面积是 $${tex(a, u, 2)}$，${knownName[1]}是 $${tex(known, u)}$。它的${askedName[1]}是多少？`,
-            ],
-            asked,
-            [
-              [
-                ["Double the area", "把面积乘 2"],
-                ["Doubling undoes the $\\tfrac{1}{2}$ and gives base times height:", "乘 $2$ 消去 $\\tfrac{1}{2}$，得到底乘高："],
-                [`${known} \\cdot ${letter} = 2 \\cdot ${a} = ${2 * a}`],
-              ],
-              [
-                ["Divide", "相除"],
-                [`Divide by the ${knownName[0]}:`, `除以${knownName[1]}：`],
-                [`${letter} = ${2 * a} \\div ${known} = ${tex(asked, u)}`],
-              ],
-            ],
-            [`Put it back: $\\tfrac{1}{2} \\cdot ${b} \\cdot ${h} = ${a}$.`, `代回去：$\\tfrac{1}{2} \\cdot ${b} \\cdot ${h} = ${a}$。`],
-            [
-              [Q.of(a, known), "That divides without doubling the area first.", "这是没有先把面积乘 $2$ 就除了。"],
-              [Q.of(4 * a, known), "That doubles the area twice.", "这是把面积乘了两次 $2$。"],
-              [
-                2 * a - known,
-                `That subtracts the ${knownName[0]} instead of dividing by it.`,
-                `这是减去${knownName[1]}，应该除以${knownName[1]}。`,
-              ],
-            ],
-            { unit: u },
-          );
-        },
-        drawn(remainingDrawings4["area-of-triangles#missing-base-or-height-of-a-triangle"]),
-      ),
-    ],
-  },
-  [
-    "Cut a square sandwich corner to corner and you get two triangles of the same size. Each triangle is half of the sandwich.",
-    "把一块正方形三明治沿对角切开，就得到两个一样大的三角形。每个三角形是三明治的一半。",
-  ],
-  [
-    "A $10$ cm sandwich has area $100\\text{ cm}^2$, and each triangle is $\\tfrac{1}{2} \\cdot 10 \\cdot 10 = 50\\text{ cm}^2$.",
-    "边长 $10$ 厘米的三明治面积是 $100\\text{ cm}^2$，每个三角形是 $\\tfrac{1}{2} \\cdot 10 \\cdot 10 = 50\\text{ cm}^2$。",
-  ],
-  [
-    "find the area of a triangle as half of base times height, and find a missing base or height from the area.",
-    "学习用底乘高的一半求三角形的面积，并由面积求未知的底或高。",
-  ],
-);
-
 /** half writes half of a whole number: "22.5". */
 const half = (n: number) => `${n / 2}`;
 
@@ -963,7 +767,7 @@ export const areaOfTrapezoids: TopicDef = withIntro(
     id: "area-of-trapezoids",
     title: t("Areas of Trapezoids", "梯形的面积"),
     summary: t("Find the area of a trapezoid from its two bases and its height.", "由上下底和高求梯形的面积。"),
-    prerequisites: ["area-of-triangles"],
+    prerequisites: ["areas-of-triangles"],
     encompasses: [],
     standards: ["CCSS.6.G.A.1"],
     knowledgePoints: [
@@ -1220,7 +1024,7 @@ export const compositeShapes: TopicDef = withIntro(
     id: "composite-shapes",
     title: t("Areas and Perimeters of Composite Shapes", "组合图形的面积和周长"),
     summary: t("Find the area and perimeter of shapes made of rectangles and triangles.", "求由长方形和三角形组成的图形的面积和周长。"),
-    prerequisites: ["area-of-triangles"],
+    prerequisites: ["area-of-rectangles-and-squares", "areas-of-triangles"],
     encompasses: [{ topic: "area-of-rectangles-and-squares", weight: 0.6 }],
     standards: ["CCSS.6.G.A.1", "CCSS.7.G.B.6"],
     knowledgePoints: [
@@ -1587,7 +1391,6 @@ export const areaTopics: readonly TopicDef[] = [
   perimeter,
   areaOfRectanglesAndSquares,
   areaOfParallelograms,
-  areaOfTriangles,
   areaOfTrapezoids,
   compositeShapes,
 ];

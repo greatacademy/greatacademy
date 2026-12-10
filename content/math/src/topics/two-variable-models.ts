@@ -2357,7 +2357,7 @@ export const distanceFromSpeedTimeGraphs: TopicDef = {
   encompasses: [
     { topic: "speed-time-graphs", weight: 0.3 },
     { topic: "area-of-trapezoids", weight: 0.5 },
-    { topic: "area-of-triangles", weight: 0.3 },
+    { topic: "areas-of-triangles", weight: 0.3 },
   ],
   standards: ["CCSS.HSN.Q.A.1", "CCSS.7.G.B.6"],
   intro: t(

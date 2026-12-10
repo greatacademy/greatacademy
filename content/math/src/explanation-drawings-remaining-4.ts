@@ -193,33 +193,4 @@ export const remainingDrawings4: Readonly<Record<string, Figure>> = {
     "For example, −3 and 4. Across zero the distance is the sum of their sizes, 3 + 4 = 7, in color.",
     "例如，−3 和 4。跨过零时，距离是它们大小之和，3 + 4 = 7，如彩色所示。",
   ),
-  "area-of-triangles#half-base-times-height": drawing(
-    [
-      seg(base, baseEnd),
-      seg(baseEnd, apex),
-      seg(apex, base),
-      seg([3, 0], apex, "action", true),
-      square([3, 0], baseEnd, apex),
-      seg(apex, [13, 7], undefined, true),
-      seg([13, 7], baseEnd, undefined, true),
-      note([6.5, 0], "10", "s"),
-      note([3, 3], "7", "e"),
-    ],
-    "The triangle with base 10 and height 7, and a second copy, dashed, that completes a parallelogram with the same base and height. The triangle has half its area, 35.",
-    "底为 10、高为 7 的三角形，以及一个虚线的副本，它们拼成底和高都相同的平行四边形。三角形的面积是它的一半，为 35。",
-  ),
-  "area-of-triangles#missing-base-or-height-of-a-triangle": drawing(
-    [
-      seg([0, 0], [12, 0]),
-      seg([12, 0], [4, 5]),
-      seg([4, 5], [0, 0]),
-      seg([4, 0], [4, 5], "result", true),
-      square([4, 0], [12, 0], [4, 5]),
-      note([6, 0], "12", "s"),
-      note([4, 2.5], "5", "w"),
-      note([6.7, 1.4], "30", "n"),
-    ],
-    "A triangle with area 30 and base 12. The colored height is 5, since 12h = 60.",
-    "面积为 30、底为 12 的三角形。标色的高是 5，因为 12h = 60。",
-  ),
 };
