@@ -21,11 +21,24 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Measuring and describing motion", "测量与运动的描述"),
-            topics: ["si-units-and-prefixes", "measuring-length-and-time", "motion-and-reference-objects"],
+            topics: [
+              "si-units-and-prefixes",
+              "measuring-length-and-time",
+              "motion-and-reference-objects",
+              "errors-and-estimates-in-measuring-middle",
+            ],
           },
           {
             title: t("Speed", "运动的快慢"),
-            topics: ["speed-and-uniform-motion", "graphs-of-uniform-motion", "measuring-average-speed"],
+            topics: [
+              "speed-and-uniform-motion",
+              "graphs-of-uniform-motion",
+              "measuring-average-speed",
+              "relative-motion-middle",
+              "average-speed-over-stages-middle",
+              "meeting-and-catching-up-middle",
+              "comparing-s-t-and-v-t-graphs-middle",
+            ],
           },
         ],
       },
@@ -108,7 +121,15 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Inertia and balanced forces", "惯性与二力平衡"),
-            topics: ["newtons-first-law-middle", "balanced-forces-middle"],
+            topics: [
+              "newtons-first-law-middle",
+              "balanced-forces-middle",
+              "analysing-forces-on-a-body-middle",
+              "the-sliding-friction-experiment-middle",
+              "resultant-of-forces-on-a-line-middle",
+              "inertia-in-daily-life-middle",
+              "forces-and-changes-of-motion-middle",
+            ],
           },
         ],
       },
@@ -117,11 +138,16 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Pressure of solids and liquids", "固体和液体的压强"),
-            topics: ["pressure-of-solids", "liquid-pressure-middle"],
+            topics: [
+              "pressure-of-solids",
+              "liquid-pressure-middle",
+              "liquid-pressure-in-containers-middle",
+              "ship-locks-and-connected-vessels-middle",
+            ],
           },
           {
             title: t("Air pressure and flow", "大气压强与流体压强"),
-            topics: ["atmospheric-pressure-middle", "pressure-and-flow-speed"],
+            topics: ["atmospheric-pressure-middle", "pressure-and-flow-speed", "air-pressure-and-altitude-middle"],
           },
         ],
       },
@@ -130,7 +156,14 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Buoyancy and floating", "浮力与物体的浮沉"),
-            topics: ["buoyancy-by-weighing", "archimedes-principle-middle", "floating-and-sinking-middle"],
+            topics: [
+              "buoyancy-by-weighing",
+              "archimedes-principle-middle",
+              "floating-and-sinking-middle",
+              "density-by-weighing-in-liquids-middle",
+              "the-hydrometer-middle",
+              "ships-and-balloons-by-numbers-middle",
+            ],
           },
         ],
       },
