@@ -77,7 +77,24 @@ function solutionWritesDecimal(v: Q, solution: Text): boolean {
   return new RegExp(`(?<![\\d.])${decimal}(?!\\d)`).test(solution.en);
 }
 
-/** numberProblem builds a problem checked by the "number" checker. Without a required form, the answer shown after a wrong attempt is written the way the solution writes it. */
+/** improperEn and improperZh ask for a mixed number, said in every problem that requires one and does not say so itself. */
+const improperEn = "Write an improper fraction as a mixed number.";
+const improperZh = "假分数要化成带分数。";
+
+/** sayMixed adds to a prompt that a mixed number is required, unless it says so already; a prompt ending in displayed math gets it as a paragraph of its own. */
+function sayMixed(prompt: Text): Text {
+  const add = (text: string, says: boolean, sentence: string) =>
+    says ? text : `${text}${text.trimEnd().endsWith("$$") ? "\n\n" : " "}${sentence}`;
+  return t(
+    add(prompt.en, /mixed number/i.test(prompt.en), improperEn),
+    add(prompt["zh-CN"], prompt["zh-CN"].includes("带分数"), improperZh),
+  );
+}
+
+/**
+ * numberProblem builds a problem checked by the "number" checker. Without a required form, the answer shown after a
+ * wrong attempt is written the way the solution writes it. A mixed number, when required, is asked for in the prompt.
+ */
 export function numberProblem(p: NumberProblem): Problem {
   const answer = toQ(p.answer);
   const written = (w: Q): string => (p.form === "decimal" && isTerminating(w) ? dec(w) : w.toLatex());
@@ -93,7 +110,7 @@ export function numberProblem(p: NumberProblem): Problem {
     .filter((m) => !toQ(m.value).eq(answer))
     .map((m) => ({ response: written(toQ(m.value)), feedback: m.why }));
   return {
-    prompt: p.prompt,
+    prompt: p.form === "mixed" ? sayMixed(p.prompt) : p.prompt,
     answer: {
       checker: "number",
       expected: {
