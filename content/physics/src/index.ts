@@ -36,6 +36,21 @@ import {
   massOfAPlanet,
 } from "./topics/circular-2.ts";
 import {
+  currentAndAmmeterMiddle,
+  electricalEnergyMiddle,
+  electricalPowerMiddle,
+  electricChargeMiddle,
+  electricCircuitsMiddle,
+  householdElectricityMiddle,
+  joulesLawMiddle,
+  measuringLampPowerMiddle,
+  measuringResistanceMiddle,
+  ohmsLawCircuitsMiddle,
+  ohmsLawMiddle,
+  resistanceMiddle,
+  voltageMiddle,
+} from "./topics/electricity-middle.ts";
+import {
   capacitors,
   coulombsLaw,
   electricCharge,
@@ -147,6 +162,14 @@ import {
   parallelCurrents,
   velocitySelectors,
 } from "./topics/magnetism.ts";
+import {
+  currentMagnetismMiddle,
+  electricMotorsMiddle,
+  electromagneticInductionMiddle,
+  electromagneticWavesMiddle,
+  energySourcesMiddle,
+  magnetsMiddle,
+} from "./topics/magnetism-middle.ts";
 import { massAndBalance, measuringDensity, measuringVolume, usesOfDensity } from "./topics/mass-and-density.ts";
 import { significantFigures } from "./topics/measurement.ts";
 import {
@@ -395,6 +418,25 @@ export const physics: SubjectDef = {
     heatValueMiddle,
     engineEfficiencyMiddle,
     conservationOfEnergyMiddle,
+    electricChargeMiddle,
+    electricCircuitsMiddle,
+    currentAndAmmeterMiddle,
+    voltageMiddle,
+    resistanceMiddle,
+    ohmsLawMiddle,
+    ohmsLawCircuitsMiddle,
+    measuringResistanceMiddle,
+    electricalEnergyMiddle,
+    electricalPowerMiddle,
+    measuringLampPowerMiddle,
+    joulesLawMiddle,
+    householdElectricityMiddle,
+    magnetsMiddle,
+    currentMagnetismMiddle,
+    electricMotorsMiddle,
+    electromagneticInductionMiddle,
+    electromagneticWavesMiddle,
+    energySourcesMiddle,
     electricCurrent,
     ohmsLaw,
     resistivity,

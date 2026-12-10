@@ -41,6 +41,8 @@ topic converting-speed-units comparing-speeds-in-different-units kilometres-per-
 topic convex-and-concave-lenses converging-or-diverging focal-length-from-the-sun three-special-rays
 topic cosmic-velocities cosmic-velocities-and-geostationary-satellites first-cosmic-velocity height-of-a-synchronous-orbit
 topic coulombs-law changing-the-charges-or-distance distance-for-a-coulomb-force force-between-two-charges
+topic current-and-ammeter-middle current-in-series-and-parallel reading-an-ammeter using-an-ammeter
+topic current-and-magnetism-middle electromagnets-and-relays oersted-experiment poles-of-a-solenoid
 topic cyclotron frequency-of-a-cyclotron maximum-energy-from-a-cyclotron turns-in-a-cyclotron
 topic damping-and-resonance effects-of-damping examples-of-damping-and-resonance resonance
 topic density density-from-mass-and-volume mass-from-density-and-volume volume-from-mass-and-density
@@ -56,13 +58,21 @@ topic efficiency efficiency-from-energies energy-in-from-efficiency useful-energ
 topic elastic-and-inelastic-collisions elastic-collision-with-a-body-at-rest elastic-or-inelastic kinetic-energy-lost-in-a-collision
 topic elastic-potential-energy compression-from-stored-energy energy-stored-in-a-spring launch-speed-from-a-spring
 topic electric-charge number-of-elementary-charges sharing-charge-on-contact ways-of-charging
+topic electric-charge-middle conductor-or-insulator how-an-electroscope-works like-and-unlike-charges
+topic electric-circuits-middle open-short-or-closed parts-of-a-circuit series-or-parallel
 topic electric-current current-from-charge-and-time electrons-through-a-wire the-picture-of-a-current
 topic electric-field-lines field-line-facts force-on-a-charge-in-a-field reading-field-lines
 topic electric-field-strength field-of-a-point-charge field-strength-from-force superposing-fields
+topic electric-motors-middle force-on-a-current-in-a-field how-a-motor-works power-of-a-motor
 topic electric-potential change-in-potential-energy potential-from-potential-energy work-by-the-field
+topic electrical-energy-middle electrical-work power-from-meter-flashes reading-an-electricity-meter
 topic electrical-power electrical-power-formulas kilowatt-hours rated-and-actual-power
+topic electrical-power-middle power-from-voltage-and-current rated-and-actual-power-middle which-lamp-is-brighter
+topic electromagnetic-induction-middle the-generator when-is-a-current-induced which-electromagnetic-principle
+topic electromagnetic-waves-middle electromagnetic-wave-facts sending-information wavelength-and-frequency
 topic emf-and-internal-resistance current-and-terminal-voltage short-circuit-and-internal-resistance u-i-graph-of-a-source
 topic energy-in-shm maximum-speed-in-shm speed-at-a-displacement total-energy-of-an-oscillator
+topic energy-sources-middle nuclear-and-solar-energy primary-or-secondary-source renewable-or-not
 topic engine-efficiency-middle efficiency-of-an-engine efficiency-of-heating-water raising-engine-efficiency
 topic equations-of-uniform-acceleration displacement-from-acceleration-and-time displacement-from-average-velocity velocity-from-displacement
 topic equilibrium-of-forces balancing-two-perpendicular-forces normal-force-when-pulled-at-an-angle tension-in-two-supporting-strings
@@ -93,6 +103,7 @@ topic heat-value-middle fuel-needed-for-heat heat-from-burning-fuel meaning-of-h
 topic heating-effect-and-motors joule-heating motor-held-still power-of-a-motor
 topic hookes-law length-of-a-loaded-spring spring-constant-from-a-load spring-force-from-extension
 topic horizontal-launch range-of-a-horizontal-launch speed-on-landing time-of-flight-of-a-horizontal-launch
+topic household-electricity-middle home-wiring safe-use-of-electricity total-current-of-appliances
 topic how-sound-is-produced making-small-vibrations-visible the-vibrating-part when-vibration-stops
 topic how-sound-travels sound-needs-a-medium time-for-sound-to-travel two-sounds-through-a-pipe
 topic hydraulic-systems distance-moved-by-the-pistons effort-to-lift-a-load force-on-the-large-piston
@@ -101,6 +112,7 @@ topic impulse average-force-from-change-of-momentum impulse-from-a-force-time-gr
 topic intensity-of-a-wave intensity-and-amplitude intensity-at-another-distance intensity-from-power-and-distance
 topic internal-energy-middle heat-temperature-and-internal-energy what-internal-energy-is work-or-heat-transfer
 topic invisible-light infrared-or-ultraviolet properties-of-invisible-light
+topic joules-law-middle heat-from-joules-law heater-settings the-heating-effect-of-current
 topic keplers-laws keplers-first-and-second-laws period-of-an-elliptical-orbit speeds-at-perihelion-and-aphelion
 topic kinetic-and-potential-energy-middle what-kinetic-energy-depends-on what-potential-energy-depends-on which-mechanical-energy
 topic kinetic-energy kinetic-energy-and-speed kinetic-energy-of-a-moving-body speed-from-kinetic-energy
@@ -113,6 +125,7 @@ topic lorentz-force direction-of-the-lorentz-force size-of-the-lorentz-force the
 topic loudness-and-amplitude loudness-in-decibels reading-waveforms what-sets-the-loudness
 topic magnetic-fields-and-field-lines field-of-a-loop-and-a-solenoid field-of-a-straight-wire magnetic-field-lines
 topic magnetic-flux-density-and-flux change-in-flux flux-density-from-force magnetic-flux
+topic magnets-middle earths-magnetic-field field-lines-of-magnets magnetic-poles
 topic mass-and-the-balance mass-as-a-property reading-a-balance using-a-balance
 topic mass-of-a-planet density-from-a-low-orbit mass-from-an-orbit mass-from-surface-gravity
 topic mass-on-a-spring changing-the-mass-on-a-spring period-of-a-mass-on-a-spring spring-constant-from-the-period
@@ -121,7 +134,9 @@ topic measurement-and-uncertainty mean-of-repeated-readings percentage-uncertain
 topic measuring-average-speed average-speed-down-a-ramp average-speed-from-a-timetable average-speed-with-a-stop
 topic measuring-density density-of-a-liquid density-of-a-solid errors-in-measuring-density
 topic measuring-emf-and-internal-resistance emf-from-a-graph-of-data emf-from-two-readings measuring-emf-method-and-errors
+topic measuring-lamp-power-middle lamp-power-from-an-i-u-curve lamp-power-from-meter-readings the-lamp-power-experiment
 topic measuring-length-and-time measuring-by-accumulation reading-a-stopwatch units-and-errors-of-measurement
+topic measuring-resistance-middle faults-in-a-measuring-circuit resistance-from-meter-readings the-voltmeter-ammeter-method
 topic measuring-volume measuring-cylinder-errors reading-a-measuring-cylinder volume-by-displacement
 topic mechanical-efficiency-middle efficiency-of-a-pulley-block efficiency-of-a-slope raising-mechanical-efficiency
 topic mechanical-energy-middle energy-change-in-motion pendulums-and-roller-coasters satellites-and-mechanical-energy
@@ -138,6 +153,8 @@ topic newtons-second-law acceleration-from-the-resultant-force driving-force-for
 topic newtons-second-law-for-rotation angular-acceleration-from-torque rope-pulled-round-a-pulley torque-to-spin-up-a-disc
 topic newtons-third-law accelerations-of-a-pair action-and-reaction-pairs force-of-the-partner
 topic noise-and-its-control noise-limits three-ways-to-control-noise
+topic ohms-law-in-circuits-middle meters-when-the-slider-moves parallel-circuit-calculations series-circuit-calculations
+topic ohms-law-middle meaning-of-ohms-law resistance-from-an-i-u-graph using-ohms-law
 topic parallel-circuits current-divider parallel-circuit-currents resistors-in-parallel
 topic particles-and-frames-of-reference moments-and-intervals motion-depends-on-the-frame when-a-body-is-a-particle
 topic particles-in-a-bounded-field aimed-at-a-circular-field crossing-a-strip leaving-a-straight-boundary
@@ -157,6 +174,7 @@ topic reflection-refraction-and-diffraction-of-waves diffraction-through-a-gap w
 topic refraction things-raised-by-refraction which-way-light-bends
 topic relative-velocity crossing-a-river relative-velocity-along-a-line speed-across-a-current
 topic resistance-and-ohms-law ohms-law reading-characteristic-graphs resistance-from-an-i-u-graph
+topic resistance-middle rheostat-connections units-of-resistance what-resistance-depends-on
 topic resistivity resistance-from-resistivity resistivity-from-measurements stretching-a-wire
 topic resultant-force force-for-a-given-resultant resultant-along-a-line resultant-of-perpendicular-forces
 topic rods-on-rails charge-through-a-rod-circuit heat-from-a-moving-rod terminal-speed-of-a-rod
@@ -200,6 +218,7 @@ topic vector-components adding-vectors-by-components components-of-a-vector dire
 topic velocity-selector speed-a-selector-passes what-a-selector-selects which-way-a-particle-bends
 topic velocity-time-graphs acceleration-from-a-velocity-time-graph displacement-from-a-velocity-time-graph reading-a-velocity-time-graph
 topic vertical-circles over-a-hump slowest-speed-at-the-top tension-at-the-bottom
+topic voltage-middle reading-a-voltmeter using-a-voltmeter voltage-in-series-and-parallel
 topic wave-graphs direction-of-particle-motion reading-a-wave-graph speed-from-a-wave-graph
 topic wave-properties transverse-or-longitudinal wavelength-from-a-distance what-a-wave-carries
 topic wave-speed-on-a-string speed-from-mass-and-length-of-a-string speed-from-tension-and-linear-density tension-for-a-wave-speed

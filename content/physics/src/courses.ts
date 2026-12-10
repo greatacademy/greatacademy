@@ -153,8 +153,8 @@ export const physicsCourses: readonly CourseDef[] = [
     id: "physics-middle-2",
     title: t("Middle School Physics II", "初中物理（二）"),
     description: t(
-      "The second year of middle school physics, grade 9: internal energy and heat engines, electricity and magnetism.",
-      "初中物理第二年（九年级）：内能与热机、电学和磁学。",
+      "The second year of middle school physics, grade 9: internal energy and heat engines, current and circuits, Ohm's law, electric power, electricity and magnetism, information and energy sources.",
+      "初中物理第二年（九年级）：内能与热机、电流和电路、欧姆定律、电功率、电与磁、信息的传递与能源。",
     ),
     group: middleSchool,
     requires: [{ subject: "math", course: "7th-grade-math" }],
@@ -169,6 +169,59 @@ export const physicsCourses: readonly CourseDef[] = [
           {
             title: t("Heat engines and energy", "热机与能量"),
             topics: ["heat-engines-middle", "heat-value-middle", "engine-efficiency-middle", "conservation-of-energy-middle"],
+          },
+        ],
+      },
+      {
+        title: t("Current and Circuits", "电流和电路"),
+        modules: [
+          {
+            title: t("Charge and circuits", "电荷与电路"),
+            topics: ["electric-charge-middle", "electric-circuits-middle"],
+          },
+          {
+            title: t("Current and voltage", "电流与电压"),
+            topics: ["current-and-ammeter-middle", "voltage-middle", "resistance-middle"],
+          },
+        ],
+      },
+      {
+        title: t("Ohm's Law", "欧姆定律"),
+        modules: [
+          {
+            title: t("Ohm's law and its uses", "欧姆定律及其应用"),
+            topics: ["ohms-law-middle", "ohms-law-in-circuits-middle", "measuring-resistance-middle"],
+          },
+        ],
+      },
+      {
+        title: t("Electric Power", "电功率"),
+        modules: [
+          {
+            title: t("Electrical energy and power", "电能与电功率"),
+            topics: ["electrical-energy-middle", "electrical-power-middle", "measuring-lamp-power-middle", "joules-law-middle"],
+          },
+          {
+            title: t("Electricity at home", "生活用电"),
+            topics: ["household-electricity-middle"],
+          },
+        ],
+      },
+      {
+        title: t("Electricity and Magnetism", "电与磁"),
+        modules: [
+          {
+            title: t("Magnetism and electromagnetism", "磁现象与电生磁"),
+            topics: ["magnets-middle", "current-and-magnetism-middle", "electric-motors-middle", "electromagnetic-induction-middle"],
+          },
+        ],
+      },
+      {
+        title: t("Information and Energy", "信息的传递与能源"),
+        modules: [
+          {
+            title: t("Electromagnetic waves and energy sources", "电磁波与能源"),
+            topics: ["electromagnetic-waves-middle", "energy-sources-middle"],
           },
         ],
       },
