@@ -1,6 +1,7 @@
 export * from "./checkers.ts";
 export * from "./circuit-figures.ts";
 export * from "./electric-figures.ts";
+export * from "./em-figures.ts";
 export * from "./field-figures.ts";
 export * from "./fluid-figures.ts";
 export * from "./graph.ts";

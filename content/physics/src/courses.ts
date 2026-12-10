@@ -1189,4 +1189,112 @@ export const physicsCourses: readonly CourseDef[] = [
       },
     ],
   },
+  {
+    id: "ap-physics-c-em",
+    title: t("AP Physics C: Electricity and Magnetism", "AP 物理 C：电磁学"),
+    description: t(
+      "The calculus-based AP course of electricity and magnetism in the order of its course and exam description: charges, fields and Gauss's law, potential, conductors and capacitors, circuits, magnetic fields and induction.",
+      "以微积分为基础的 AP 电磁学课程，按其课程与考试说明的顺序：电荷、电场与高斯定理，电势，导体与电容器，电路，磁场，电磁感应。",
+    ),
+    group: t("AP", "AP"),
+    requires: [
+      { subject: "math", course: "ap-calculus-ab" },
+      { subject: "math", course: "ap-calculus-bc", alongside: true },
+    ],
+    units: [
+      {
+        title: t("Electric Charges, Fields and Gauss's Law", "电荷、电场与高斯定理"),
+        modules: [
+          {
+            title: t("Charges and forces", "电荷与库仑定律"),
+            topics: ["electric-charge", "coulombs-law", "forces-from-several-charges"],
+          },
+          {
+            title: t("Electric fields", "电场"),
+            topics: ["electric-field-strength", "electric-field-lines", "electric-field-of-continuous-charge-distributions"],
+          },
+          {
+            title: t("Gauss's law", "高斯定理"),
+            topics: ["gausss-law"],
+          },
+        ],
+      },
+      {
+        title: t("Electric Potential", "电势"),
+        modules: [
+          {
+            title: t("Potential", "电势与电势差"),
+            topics: ["electric-potential", "uniform-field-and-potential-difference", "equipotential-surfaces"],
+          },
+          {
+            title: t("Potential with calculus", "用积分求电势"),
+            topics: ["potential-by-integration", "motion-of-charged-particles"],
+          },
+        ],
+      },
+      {
+        title: t("Conductors and Capacitors", "导体与电容器"),
+        modules: [
+          {
+            title: t("Conductors", "静电平衡的导体"),
+            topics: ["conductors-in-electrostatic-equilibrium"],
+          },
+          {
+            title: t("Capacitors", "电容器"),
+            topics: ["capacitors", "capacitance-of-capacitors", "dielectrics"],
+          },
+        ],
+      },
+      {
+        title: t("Electric Circuits", "电路"),
+        modules: [
+          {
+            title: t("Current and resistance", "电流与电阻"),
+            topics: ["electric-current", "resistance-and-ohms-law", "resistivity"],
+          },
+          {
+            title: t("Resistor networks", "电阻网络"),
+            topics: ["series-circuits", "parallel-circuits", "combinations-of-resistors", "ammeters-and-voltmeters"],
+          },
+          {
+            title: t("Power, batteries and RC circuits", "电功率、电源与 RC 电路"),
+            topics: ["electrical-power", "emf-and-internal-resistance", "rc-circuits"],
+          },
+        ],
+      },
+      {
+        title: t("Magnetic Fields and Electromagnetism", "磁场与电磁学"),
+        modules: [
+          {
+            title: t("Magnetic forces", "磁场力"),
+            topics: [
+              "magnetic-fields-and-field-lines",
+              "magnetic-flux-density-and-flux",
+              "force-on-a-current-carrying-wire",
+              "forces-between-parallel-currents",
+              "lorentz-force",
+              "circular-motion-in-a-magnetic-field",
+            ],
+          },
+          {
+            title: t("Sources of magnetic field", "磁场的来源"),
+            topics: ["biot-savart-law", "amperes-law"],
+          },
+        ],
+      },
+      {
+        title: t("Electromagnetic Induction", "电磁感应"),
+        modules: [
+          {
+            title: t("Faraday's and Lenz's laws", "法拉第定律与楞次定律"),
+            topics: ["faradays-law", "lenzs-law", "motional-emf", "faradays-law-with-calculus"],
+          },
+          {
+            title: t("Inductance", "电感"),
+            topics: ["self-and-mutual-induction", "inductance-and-rl-circuits", "lc-and-rlc-circuits"],
+          },
+        ],
+      },
+    ],
+  },
 ];
