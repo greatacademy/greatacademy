@@ -323,4 +323,10 @@ export const PRICES: Readonly<Record<string, number>> = {
   "gaokao-conveyor-belts": 15,
   "gaokao-force-then-removed": 14,
   "gaokao-gravitation-and-orbits": 11,
+  "gaokao-accelerate-then-deflect": 13,
+  "gaokao-particles-in-magnetic-fields": 12,
+  "gaokao-rods-on-rails": 14,
+  "gaokao-selector-and-spectrometer": 12,
+  "gaokao-power-in-a-circuit": 11,
+  "gaokao-power-transmission": 14,
 };

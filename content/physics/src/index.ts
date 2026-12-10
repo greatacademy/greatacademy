@@ -120,6 +120,14 @@ import {
 } from "./topics/forces-2.ts";
 import { compositionOfForces } from "./topics/forces-3.ts";
 import {
+  gaokaoAccelerateThenDeflect,
+  gaokaoParticlesInMagneticFields,
+  gaokaoPowerInACircuit,
+  gaokaoPowerTransmission,
+  gaokaoRodsOnRails,
+  gaokaoSelectorAndSpectrometer,
+} from "./topics/gaokao-em.ts";
+import {
   gaokaoBlockOnABoard,
   gaokaoCollisionsWithASpring,
   gaokaoConveyorBelts,
@@ -693,6 +701,12 @@ export const physics: SubjectDef = {
     gaokaoConveyorBelts,
     gaokaoForceThenRemoved,
     gaokaoGravitationAndOrbits,
+    gaokaoAccelerateThenDeflect,
+    gaokaoParticlesInMagneticFields,
+    gaokaoRodsOnRails,
+    gaokaoSelectorAndSpectrometer,
+    gaokaoPowerInACircuit,
+    gaokaoPowerTransmission,
   ],
   courses: physicsCourses,
   checkers: physicsCheckers,

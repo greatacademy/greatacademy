@@ -128,12 +128,18 @@ topic forces-on-a-slope acceleration-down-a-smooth-slope components-of-weight-on
 topic free-fall distance-fallen-in-a-time speed-after-falling-for-a-time time-to-fall-a-height
 topic friction acceleration-against-friction sliding-friction static-friction
 topic friction-middle friction-from-a-steady-pull increase-or-reduce-friction what-sliding-friction-depends-on
+topic gaokao-accelerate-then-deflect exam-question harder-exam-question
 topic gaokao-block-on-a-board exam-question harder-exam-question
 topic gaokao-collisions-with-a-spring exam-question harder-exam-question
 topic gaokao-conveyor-belts exam-question harder-exam-question
 topic gaokao-force-then-removed exam-question harder-exam-question
 topic gaokao-gravitation-and-orbits exam-question harder-exam-question
+topic gaokao-particles-in-magnetic-fields exam-question harder-exam-question
+topic gaokao-power-in-a-circuit exam-question harder-exam-question
+topic gaokao-power-transmission exam-question harder-exam-question
 topic gaokao-projectile-onto-a-slope exam-question harder-exam-question
+topic gaokao-rods-on-rails exam-question harder-exam-question
+topic gaokao-selector-and-spectrometer exam-question harder-exam-question
 topic gaokao-vertical-loop exam-question harder-exam-question
 topic gas-columns-and-pistons gas-in-a-piston-cylinder pressure-of-trapped-gas turning-a-tube-of-mercury
 topic gas-pressure-from-molecules molecular-speed-distribution what-gas-pressure-depends-on why-gases-exert-pressure

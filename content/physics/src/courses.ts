@@ -926,6 +926,23 @@ export const physicsCourses: readonly CourseDef[] = [
           },
         ],
       },
+      {
+        title: t("Electricity and Magnetism", "电磁学"),
+        modules: [
+          {
+            title: t("Circuits", "电路"),
+            topics: ["gaokao-power-in-a-circuit"],
+          },
+          {
+            title: t("Charged particles in fields", "带电粒子在场中的运动"),
+            topics: ["gaokao-accelerate-then-deflect", "gaokao-particles-in-magnetic-fields", "gaokao-selector-and-spectrometer"],
+          },
+          {
+            title: t("Electromagnetic induction and alternating current", "电磁感应与交变电流"),
+            topics: ["gaokao-rods-on-rails", "gaokao-power-transmission"],
+          },
+        ],
+      },
     ],
   },
   {
