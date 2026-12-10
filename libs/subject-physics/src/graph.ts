@@ -42,7 +42,6 @@ const width = 250;
 const height = 170;
 const left = 34;
 const top = 24;
-const right = 50;
 const bottom = 22;
 
 const round = (x: number) => Math.round(x * 100) / 100;
@@ -131,5 +130,7 @@ export function graph(view: GraphView, marks: readonly GraphMark[]): string {
     return `<text x="${round(sx(at[0]) + ox * 10)}" y="${round(sy(at[1]) + oy * 10 + 4)}" stroke="none" fill="currentColor" text-anchor="${anchors[dir]}">${text}</text>`;
   }
 
+  // The name of the x axis follows its arrow, so the margin on the right grows with the name.
+  const right = Math.max(50, Math.ceil(22 + 6.5 * [...view.xName].length));
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${left + width + right} ${top + height + bottom}" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" font-size="12" text-anchor="middle">${grid}${areas}${axes}${numbers}${body}${dots}</svg>`;
 }
