@@ -72,17 +72,22 @@ The mechanics that Physics, Senior Required Physics and AP Physics 1 share, abou
 
 Vector addition and components, relative velocity, projectiles; the `vector` checker.
 
-### P1.3 Forces and Newton's Laws (L)
+### P1.3 Forces and Newton's Laws (L, begun)
 
 Kinds of force, free-body diagrams with the `arrows` input, Newton's three laws, friction, slopes, connected bodies, pulleys and springs, with the figure kits of bodies on slopes, pulleys and springs.
 
-### P1.4 Circular Motion and Gravitation (M)
+| Work | Files |
+| :--- | :--- |
+| Weight and mass, Hooke's law, resultant force, Newton's three laws, apparent weight, friction, equilibrium of forces, slopes with and without friction, connected bodies (done), with force diagrams, slopes, pulleys and springs drawn by the kit | `forces.ts`, `forces-2.ts`, `libs/subject-physics/src/mechanics.ts` |
+| Free-body diagrams drawn with the `arrows` input | waits for P0.8 |
 
-Uniform circular motion, centripetal force, universal gravitation, orbits.
+### P1.4 Circular Motion and Gravitation (M, begun)
 
-### P1.5 Work, Energy and Power; Momentum (L)
+Uniform circular motion, centripetal force, universal gravitation, orbits. Period, frequency and angular velocity, centripetal acceleration and force, vertical circles, the law of gravitation and satellite orbits are done (`circular.ts`).
 
-Work, kinetic and potential energy, conservation of mechanical energy, power, efficiency; impulse, momentum and its conservation, collisions.
+### P1.5 Work, Energy and Power; Momentum (L, begun)
+
+Work, kinetic and potential energy, conservation of mechanical energy, power, efficiency; impulse, momentum and its conservation, collisions: the first of them are done (`energy.ts`, `momentum.ts`), with the impulse read as the area under a force–time graph.
 
 ### P1.6 Courses (S)
 

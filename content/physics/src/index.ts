@@ -4,7 +4,36 @@ import { physicsCheckers } from "@ga/subject-physics";
 
 import { physicsCourses } from "./courses.ts";
 import { PRICES } from "./prices.ts";
+import {
+  angularVelocityTopic,
+  centripetalAcceleration,
+  centripetalForce,
+  satelliteOrbits,
+  universalGravitation,
+  verticalCircles,
+} from "./topics/circular.ts";
+import {
+  conservationOfMechanicalEnergy,
+  efficiency,
+  elasticPotentialEnergy,
+  gravitationalPotentialEnergy,
+  kineticEnergy,
+  power,
+  workDoneByAForce,
+  workEnergyTheorem,
+} from "./topics/energy.ts";
+import { hookesLaw, newtonsFirstLaw, newtonsSecondLaw, resultantForce, weightAndMass } from "./topics/forces.ts";
+import {
+  apparentWeight,
+  connectedBodies,
+  equilibriumOfForces,
+  forcesOnASlope,
+  friction,
+  newtonsThirdLaw,
+  slopesWithFriction,
+} from "./topics/forces-2.ts";
 import { significantFigures } from "./topics/measurement.ts";
+import { conservationOfMomentum, elasticAndInelasticCollisions, explosionsAndRecoil, impulse, momentum } from "./topics/momentum.ts";
 import { acceleration, averageSpeed, averageVelocity, distanceAndDisplacement } from "./topics/motion-1d.ts";
 import { angledLaunch, horizontalLaunch, relativeVelocity } from "./topics/motion-2d.ts";
 import { positionTimeGraphs, velocityTimeGraphs } from "./topics/motion-graphs.ts";
@@ -41,6 +70,37 @@ export const physics: SubjectDef = {
     thrownUpwards,
     positionTimeGraphs,
     velocityTimeGraphs,
+    weightAndMass,
+    resultantForce,
+    newtonsFirstLaw,
+    hookesLaw,
+    newtonsSecondLaw,
+    newtonsThirdLaw,
+    friction,
+    apparentWeight,
+    equilibriumOfForces,
+    forcesOnASlope,
+    slopesWithFriction,
+    connectedBodies,
+    angularVelocityTopic,
+    centripetalAcceleration,
+    centripetalForce,
+    verticalCircles,
+    universalGravitation,
+    satelliteOrbits,
+    workDoneByAForce,
+    kineticEnergy,
+    gravitationalPotentialEnergy,
+    workEnergyTheorem,
+    conservationOfMechanicalEnergy,
+    power,
+    efficiency,
+    elasticPotentialEnergy,
+    momentum,
+    impulse,
+    conservationOfMomentum,
+    elasticAndInelasticCollisions,
+    explosionsAndRecoil,
   ],
   courses: physicsCourses,
   checkers: physicsCheckers,

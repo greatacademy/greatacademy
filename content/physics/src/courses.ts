@@ -44,6 +44,55 @@ export const physicsCourses: readonly CourseDef[] = [
           { title: t("Projectiles", "抛体运动"), topics: ["horizontal-launch", "angled-launch"] },
         ],
       },
+      {
+        title: t("Forces and Newton's Laws", "力与牛顿运动定律"),
+        modules: [
+          { title: t("Forces", "力"), topics: ["weight-and-mass", "hookes-law", "resultant-force"] },
+          {
+            title: t("Newton's laws", "牛顿运动定律"),
+            topics: ["newtons-first-law", "newtons-second-law", "newtons-third-law", "apparent-weight"],
+          },
+          { title: t("Friction and equilibrium", "摩擦力与共点力平衡"), topics: ["friction", "equilibrium-of-forces"] },
+          {
+            title: t("Applying Newton's laws", "牛顿运动定律的应用"),
+            topics: ["forces-on-a-slope", "slopes-with-friction", "connected-bodies"],
+          },
+        ],
+      },
+      {
+        title: t("Circular Motion and Gravitation", "圆周运动与万有引力"),
+        modules: [
+          {
+            title: t("Circular motion", "圆周运动"),
+            topics: ["angular-velocity", "centripetal-acceleration", "centripetal-force", "vertical-circles"],
+          },
+          { title: t("Gravitation", "万有引力"), topics: ["universal-gravitation", "satellite-orbits"] },
+        ],
+      },
+      {
+        title: t("Work and Energy", "功和能"),
+        modules: [
+          {
+            title: t("Work and energy", "功和能量"),
+            topics: ["work-done-by-a-force", "kinetic-energy", "gravitational-potential-energy", "elastic-potential-energy"],
+          },
+          {
+            title: t("Conservation of energy", "能量守恒"),
+            topics: ["work-energy-theorem", "conservation-of-mechanical-energy"],
+          },
+          { title: t("Power and efficiency", "功率与效率"), topics: ["power", "efficiency"] },
+        ],
+      },
+      {
+        title: t("Momentum", "动量"),
+        modules: [
+          { title: t("Momentum and impulse", "动量与冲量"), topics: ["momentum", "impulse"] },
+          {
+            title: t("Conservation of momentum", "动量守恒"),
+            topics: ["conservation-of-momentum", "elastic-and-inelastic-collisions", "explosions-and-recoil"],
+          },
+        ],
+      },
     ],
   },
 ];
