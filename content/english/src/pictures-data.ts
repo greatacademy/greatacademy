@@ -4318,6 +4318,20 @@ export const notDrawn: readonly string[] = [
   "ruse",
   "gimmick",
   "tactic",
+  "brutal",
+  "savage",
+  "vicious",
+  "ferocious",
+  "heartless",
+  "merciless",
+  "sadistic",
+  "inflict",
+  "obnoxious",
+  "untidy",
+  "sloppy",
+  "unkempt",
+  "grubby",
+  "sordid",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
