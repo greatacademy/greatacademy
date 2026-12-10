@@ -9,5 +9,6 @@ export * from "./latex.ts";
 export * from "./numbers.ts";
 export * from "./numeric.ts";
 export * from "./plane.ts";
+export * from "./quantity.ts";
 export * from "./rational.ts";
 export * from "./surds.ts";
