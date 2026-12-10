@@ -197,6 +197,19 @@ import { acceleration, averageSpeed, averageVelocity, distanceAndDisplacement } 
 import { angledLaunch, horizontalLaunch, relativeVelocity } from "./topics/motion-2d.ts";
 import { positionTimeGraphs, velocityTimeGraphs } from "./topics/motion-graphs.ts";
 import {
+  diffractionOfLight,
+  doubleSlitInterference,
+  measuringWavelength,
+  polarizationAndLasers,
+  raysInBlocksAndPrisms,
+  refractiveIndexAndSpeed,
+  snellsLaw,
+  sphericalMirrors,
+  thinFilmInterference,
+  thinLensEquation,
+  totalInternalReflection,
+} from "./topics/optics.ts";
+import {
   dampingAndResonance,
   displacementTimeGraphsOfShm,
   energyInShm,
@@ -473,6 +486,17 @@ export const physics: SubjectDef = {
     powerTransmission,
     lcAndElectromagneticWaves,
     sensors,
+    snellsLaw,
+    refractiveIndexAndSpeed,
+    totalInternalReflection,
+    raysInBlocksAndPrisms,
+    thinLensEquation,
+    sphericalMirrors,
+    doubleSlitInterference,
+    measuringWavelength,
+    thinFilmInterference,
+    diffractionOfLight,
+    polarizationAndLasers,
   ],
   courses: physicsCourses,
   checkers: physicsCheckers,

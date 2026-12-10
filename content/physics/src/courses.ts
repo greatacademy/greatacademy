@@ -378,6 +378,29 @@ export const physicsCourses: readonly CourseDef[] = [
         ],
       },
       {
+        title: t("Light", "光"),
+        modules: [
+          {
+            title: t("Refraction", "光的折射"),
+            topics: ["snells-law", "refractive-index-and-speed", "total-internal-reflection", "rays-in-blocks-and-prisms"],
+          },
+          {
+            title: t("Lenses and mirrors", "透镜与球面镜"),
+            topics: ["thin-lens-equation", "spherical-mirrors"],
+          },
+          {
+            title: t("Wave optics", "光的波动性"),
+            topics: [
+              "double-slit-interference",
+              "measuring-the-wavelength-of-light",
+              "thin-film-interference",
+              "diffraction-of-light",
+              "polarization-and-lasers",
+            ],
+          },
+        ],
+      },
+      {
         title: t("Fluids", "流体"),
         modules: [
           { title: t("Density and pressure", "密度与压强"), topics: ["density", "pressure", "pressure-in-a-liquid", "hydraulic-systems"] },

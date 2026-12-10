@@ -47,10 +47,12 @@ topic cyclotron frequency-of-a-cyclotron maximum-energy-from-a-cyclotron turns-i
 topic damping-and-resonance effects-of-damping examples-of-damping-and-resonance resonance
 topic density density-from-mass-and-volume mass-from-density-and-volume volume-from-mass-and-density
 topic describing-alternating-current power-with-alternating-current reading-an-ac-graph rms-values
+topic diffraction-of-light interference-or-diffraction-pattern single-slit-diffraction-pattern when-light-diffracts
 topic dispersion-and-colour colour-of-an-object-in-coloured-light dispersion-and-primary-colours
 topic displacement-time-graphs-of-shm amplitude-from-a-graph maximum-speed-from-a-graph period-from-a-graph
 topic distance-and-displacement displacement-along-a-line displacement-with-a-turn distance-with-a-turn
 topic doppler-effect doppler-facts frequency-from-a-moving-source frequency-heard-by-a-moving-listener
+topic double-slit-interference bright-or-dark-fringe changing-the-fringes fringe-spacing
 topic dynamic-circuit-analysis maximum-output-power meters-when-a-rheostat-changes rules-of-changing-circuits
 topic echoes distance-from-an-echo echo-from-a-moving-car hearing-an-echo-apart
 topic eddy-currents-and-damping eddy-currents electromagnetic-damping electromagnetic-drive
@@ -137,6 +139,7 @@ topic measuring-emf-and-internal-resistance emf-from-a-graph-of-data emf-from-tw
 topic measuring-lamp-power-middle lamp-power-from-an-i-u-curve lamp-power-from-meter-readings the-lamp-power-experiment
 topic measuring-length-and-time measuring-by-accumulation reading-a-stopwatch units-and-errors-of-measurement
 topic measuring-resistance-middle faults-in-a-measuring-circuit resistance-from-meter-readings the-voltmeter-ammeter-method
+topic measuring-the-wavelength-of-light fringe-spacing-from-readings the-double-slit-apparatus wavelength-from-fringe-readings
 topic measuring-volume measuring-cylinder-errors reading-a-measuring-cylinder volume-by-displacement
 topic mechanical-efficiency-middle efficiency-of-a-pulley-block efficiency-of-a-slope raising-mechanical-efficiency
 topic mechanical-energy-middle energy-change-in-motion pendulums-and-roller-coasters satellites-and-mechanical-energy
@@ -160,6 +163,7 @@ topic particles-and-frames-of-reference moments-and-intervals motion-depends-on-
 topic particles-in-a-bounded-field aimed-at-a-circular-field crossing-a-strip leaving-a-straight-boundary
 topic pitch-and-frequency comparing-pitches frequency-of-a-vibration what-sets-the-pitch
 topic plane-mirror-images image-distance-in-a-plane-mirror properties-of-a-plane-mirror-image walking-towards-a-mirror
+topic polarization-and-lasers light-through-polarizers polarization-of-light properties-and-uses-of-lasers
 topic position-time-graphs distance-and-displacement-from-a-position-time-graph reading-a-position-time-graph velocity-from-a-position-time-graph
 topic power power-force-and-speed power-from-work-and-time power-of-lifting
 topic power-middle power-from-force-and-speed power-from-work-and-time what-power-means
@@ -170,8 +174,10 @@ topic pressure-in-a-liquid depth-from-pressure pressure-at-a-depth total-pressur
 topic pressure-of-solids increase-or-reduce-pressure pressure-from-force-and-area-middle pressure-of-a-brick
 topic pulleys-middle fixed-and-movable-pulleys pull-on-a-pulley-block rope-and-load-distance
 topic ratios-in-uniform-acceleration acceleration-from-successive-intervals distance-in-the-nth-second distances-in-successive-intervals
+topic rays-in-blocks-and-prisms refraction-through-a-prism semicircular-glass-block total-reflection-in-a-prism
 topic reflection-refraction-and-diffraction-of-waves diffraction-through-a-gap wavelength-after-refraction what-changes-at-a-boundary
 topic refraction things-raised-by-refraction which-way-light-bends
+topic refractive-index-and-speed speed-of-light-in-a-medium wavelength-in-a-medium what-changes-on-refraction
 topic relative-velocity crossing-a-river relative-velocity-along-a-line speed-across-a-current
 topic resistance-and-ohms-law ohms-law reading-characteristic-graphs resistance-from-an-i-u-graph
 topic resistance-middle rheostat-connections units-of-resistance what-resistance-depends-on
@@ -191,10 +197,12 @@ topic significant-figures counting-significant-figures rounding-to-significant-f
 topic simple-harmonic-motion acceleration-in-shm maximum-acceleration-in-shm where-in-the-oscillation
 topic simple-pendulum length-of-a-pendulum-for-a-period measuring-g-with-a-pendulum period-of-a-pendulum
 topic slopes-with-friction acceleration-down-a-rough-slope friction-on-a-body-at-rest-on-a-slope sliding-down-a-slope-at-constant-speed
+topic snells-law angle-of-refraction refractive-index-from-angles towards-or-away-from-the-normal
 topic specific-heat-middle comparing-heating-curves heat-from-specific-heat uses-of-specific-heat
 topic specular-and-diffuse-reflection seeing-by-reflected-light specular-or-diffuse
 topic speed-and-uniform-motion comparing-how-fast train-crossing-a-bridge uniform-or-variable
 topic speed-of-light laser-ranging the-light-year time-for-light-to-travel
+topic spherical-mirrors focal-length-of-a-spherical-mirror the-mirror-equation uses-of-curved-mirrors
 topic spring-balance-and-elastic-force reading-a-spring-balance stretch-of-a-spring-middle using-a-spring-balance
 topic standing-waves frequency-of-a-harmonic nodes-and-antinodes wavelength-of-a-harmonic
 topic standing-waves-in-pipes fundamental-of-a-closed-pipe fundamental-of-an-open-pipe harmonics-of-pipes
@@ -206,9 +214,12 @@ topic temperature-and-thermometers clinical-thermometer reading-a-thermometer us
 topic the-eye-and-correcting-sight short-and-long-sight the-eye-as-a-camera
 topic the-motor-effect force-on-a-side-of-a-coil moving-coil-meter turning-of-a-coil
 topic the-wave-equation speed-from-frequency-and-wavelength wavelength-from-a-count-of-oscillations wavelength-from-speed-and-frequency
+topic thin-film-interference air-wedge-fringes antireflection-coating thin-film-colours
+topic thin-lens-equation images-in-a-diverging-lens magnification-of-a-lens the-thin-lens-equation
 topic thrown-upwards greatest-height time-to-the-top velocity-of-a-body-thrown-up
 topic timbre pitch-loudness-or-timbre timbre-from-waveforms
 topic torque force-for-a-torque torque-at-an-angle torque-from-force-and-distance
+topic total-internal-reflection conditions-for-total-internal-reflection critical-angle optical-fibres-and-prisms
 topic transformers changing-the-load currents-in-a-transformer voltage-and-turns
 topic uniform-field-and-potential-difference distance-along-the-field field-between-plates potential-difference-in-a-uniform-field
 topic universal-gravitation gravitational-force-between-masses inverse-square-law surface-gravity-from-mass-and-radius
