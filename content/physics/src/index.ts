@@ -79,6 +79,15 @@ import {
 } from "./topics/forces-2.ts";
 import { compositionOfForces } from "./topics/forces-3.ts";
 import {
+  conservationOfEnergyMiddle,
+  engineEfficiencyMiddle,
+  heatEnginesMiddle,
+  heatValueMiddle,
+  internalEnergyMiddle,
+  molecularMotionMiddle,
+  specificHeatMiddle,
+} from "./topics/heat-energy-middle.ts";
+import {
   changesOfStateAround,
   condensation,
   evaporationAndBoiling,
@@ -101,6 +110,29 @@ import {
   speedOfLight,
   straightLinePropagation,
 } from "./topics/light.ts";
+import {
+  kineticPotentialMiddle,
+  leversMiddle,
+  mechanicalEfficiencyMiddle,
+  mechanicalEnergyMiddle,
+  powerMiddle,
+  pulleysMiddle,
+  workMiddle,
+} from "./topics/machines-middle.ts";
+import {
+  boundedFields,
+  circularMotionInAField,
+  cyclotrons,
+  fluxDensityAndFlux,
+  forceOnAWire,
+  hallEffect,
+  lorentzForce,
+  magneticFields,
+  massSpectrometers,
+  motorEffect,
+  parallelCurrents,
+  velocitySelectors,
+} from "./topics/magnetism.ts";
 import { massAndBalance, measuringDensity, measuringVolume, usesOfDensity } from "./topics/mass-and-density.ts";
 import { significantFigures } from "./topics/measurement.ts";
 import {
@@ -335,6 +367,20 @@ export const physics: SubjectDef = {
     buoyancyByWeighing,
     archimedesMiddle,
     floatingSinkingMiddle,
+    workMiddle,
+    powerMiddle,
+    kineticPotentialMiddle,
+    mechanicalEnergyMiddle,
+    leversMiddle,
+    pulleysMiddle,
+    mechanicalEfficiencyMiddle,
+    molecularMotionMiddle,
+    internalEnergyMiddle,
+    specificHeatMiddle,
+    heatEnginesMiddle,
+    heatValueMiddle,
+    engineEfficiencyMiddle,
+    conservationOfEnergyMiddle,
     electricCurrent,
     ohmsLaw,
     resistivity,
@@ -347,6 +393,18 @@ export const physics: SubjectDef = {
     dynamicCircuits,
     ammetersAndVoltmeters,
     measuringEmf,
+    magneticFields,
+    fluxDensityAndFlux,
+    forceOnAWire,
+    parallelCurrents,
+    motorEffect,
+    lorentzForce,
+    circularMotionInAField,
+    boundedFields,
+    velocitySelectors,
+    massSpectrometers,
+    cyclotrons,
+    hallEffect,
   ],
   courses: physicsCourses,
   checkers: physicsCheckers,

@@ -6,6 +6,8 @@ export * from "./graph.ts";
 export * from "./instruments.ts";
 export * from "./kit.ts";
 export * from "./lab-figures.ts";
+export * from "./machine-figures.ts";
+export * from "./magnet-figures.ts";
 export * from "./mechanics.ts";
 export * from "./optics-figures.ts";
 export * from "./rotation-figures.ts";

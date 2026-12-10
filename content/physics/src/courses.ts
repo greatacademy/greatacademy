@@ -10,8 +10,8 @@ export const physicsCourses: readonly CourseDef[] = [
     id: "physics-middle-1",
     title: t("Middle School Physics I", "初中物理（一）"),
     description: t(
-      "The first year of middle school physics, grade 8: motion, sound, changes of state, light, mass and density, force, pressure and buoyancy.",
-      "初中物理第一年（八年级）：机械运动、声现象、物态变化、光现象、质量与密度、力、压强和浮力。",
+      "The first year of middle school physics, grade 8: motion, sound, changes of state, light, mass and density, force, pressure, buoyancy, and work and simple machines.",
+      "初中物理第一年（八年级）：机械运动、声现象、物态变化、光现象、质量与密度、力、压强、浮力、功和简单机械。",
     ),
     group: middleSchool,
     requires: [{ subject: "math", course: "6th-grade-math" }],
@@ -131,6 +131,44 @@ export const physicsCourses: readonly CourseDef[] = [
           {
             title: t("Buoyancy and floating", "浮力与物体的浮沉"),
             topics: ["buoyancy-by-weighing", "archimedes-principle-middle", "floating-and-sinking-middle"],
+          },
+        ],
+      },
+      {
+        title: t("Work, Energy and Simple Machines", "功和机械能、简单机械"),
+        modules: [
+          {
+            title: t("Work and mechanical energy", "功和机械能"),
+            topics: ["work-middle", "power-middle", "kinetic-and-potential-energy-middle", "mechanical-energy-middle"],
+          },
+          {
+            title: t("Simple machines", "简单机械"),
+            topics: ["levers-middle", "pulleys-middle", "mechanical-efficiency-middle"],
+          },
+        ],
+      },
+    ],
+  },
+  {
+    id: "physics-middle-2",
+    title: t("Middle School Physics II", "初中物理（二）"),
+    description: t(
+      "The second year of middle school physics, grade 9: internal energy and heat engines, electricity and magnetism.",
+      "初中物理第二年（九年级）：内能与热机、电学和磁学。",
+    ),
+    group: middleSchool,
+    requires: [{ subject: "math", course: "7th-grade-math" }],
+    units: [
+      {
+        title: t("Internal Energy and Its Uses", "内能及其利用"),
+        modules: [
+          {
+            title: t("Internal energy", "内能"),
+            topics: ["molecular-motion-middle", "internal-energy-middle", "specific-heat-middle"],
+          },
+          {
+            title: t("Heat engines and energy", "热机与能量"),
+            topics: ["heat-engines-middle", "heat-value-middle", "engine-efficiency-middle", "conservation-of-energy-middle"],
           },
         ],
       },
@@ -336,6 +374,27 @@ export const physicsCourses: readonly CourseDef[] = [
           },
         ],
       },
+      {
+        title: t("Magnetic Fields", "磁场"),
+        modules: [
+          {
+            title: t("Magnetic fields", "磁场"),
+            topics: ["magnetic-fields-and-field-lines", "magnetic-flux-density-and-flux"],
+          },
+          {
+            title: t("Forces on currents", "安培力"),
+            topics: ["force-on-a-current-carrying-wire", "forces-between-parallel-currents", "the-motor-effect"],
+          },
+          {
+            title: t("Forces on moving charges", "洛伦兹力"),
+            topics: ["lorentz-force", "circular-motion-in-a-magnetic-field", "particles-in-a-bounded-field"],
+          },
+          {
+            title: t("Applications", "洛伦兹力的应用"),
+            topics: ["velocity-selector", "mass-spectrometer", "cyclotron", "hall-effect"],
+          },
+        ],
+      },
     ],
   },
   {
@@ -485,6 +544,15 @@ export const physicsCourses: readonly CourseDef[] = [
           {
             title: t("Closed circuits", "闭合电路"),
             topics: ["emf-and-internal-resistance", "measuring-emf-and-internal-resistance", "dynamic-circuit-analysis"],
+          },
+        ],
+      },
+      {
+        title: t("Electromagnetism and Electromagnetic Waves", "电磁感应与电磁波初步"),
+        modules: [
+          {
+            title: t("Magnetic fields and flux", "磁场与磁通量"),
+            topics: ["magnetic-fields-and-field-lines", "magnetic-flux-density-and-flux"],
           },
         ],
       },
