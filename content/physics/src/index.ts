@@ -185,6 +185,14 @@ import {
   gaokaoWorkAndPotential,
 } from "./topics/gaokao-em-2.ts";
 import {
+  gaokaoCapacitorPlatesMoved,
+  gaokaoCircularFieldRegion,
+  gaokaoCyclotron,
+  gaokaoHallEffect,
+  gaokaoMotorInACircuit,
+  gaokaoRheostatAndGreatestPower,
+} from "./topics/gaokao-em-3.ts";
+import {
   gaokaoLabDoubleSlit,
   gaokaoLabEmfAndInternalResistance,
   gaokaoLabMechanicalEnergy,
@@ -877,6 +885,12 @@ export const physics: SubjectDef = {
     gaokaoTwoSourceInterference,
     gaokaoDecayInAMagneticField,
     gaokaoHydrogenLinesAndMetals,
+    gaokaoCapacitorPlatesMoved,
+    gaokaoMotorInACircuit,
+    gaokaoRheostatAndGreatestPower,
+    gaokaoCyclotron,
+    gaokaoCircularFieldRegion,
+    gaokaoHallEffect,
     linearAndQuadraticDrag,
     rocketsAndVariableMass,
     regimesOfDamping,
