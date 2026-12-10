@@ -725,6 +725,13 @@ function StepsFlow(props: {
   let smoothly = false;
   let liveTop = Number.NaN;
   let streamHeight = Number.NaN;
+  // The height an explanation or worked example shown now will have among the steps gone through, its card and report
+  // without its button: the list takes it for the step that leaves until it is measured there, its texts and pictures
+  // drawn again. Guessed shorter, the steps above the new one would be shorter for a moment, and the new step would
+  // jump up past the top of the stream before it is scrolled to.
+  let shownHeight = 0;
+  let buttonHeight = 0;
+  const guess = signal(STEP_GUESS);
   let settle: ReturnType<typeof setTimeout> | undefined;
   const follow = () => {
     clearTimeout(settle);
@@ -774,6 +781,8 @@ function StepsFlow(props: {
       underWay = true;
       following = smooth || liveAt() > 0;
       retries = 0;
+      guess.set(shownHeight > 0 ? Math.max(STEP_GUESS, shownHeight - buttonHeight - 12) : STEP_GUESS);
+      shownHeight = 0;
       smoothly = smooth && !reduceMotion() && !(platform.os === "android" && webPages() > 0);
       if (following) follow();
     });
@@ -861,7 +870,7 @@ function StepsFlow(props: {
             viewport="parent"
             each={past()}
             keyExtractor={(t) => stepId(t, props.question().index)}
-            estimatedItemSize={STEP_GUESS}
+            estimatedItemSize={guess()}
             contentStyle={{ gap: 16 }}
           >
             {/* A row's cell is reused for other steps: what it shows is drawn afresh for each. */}
@@ -905,18 +914,20 @@ function StepsFlow(props: {
                     />
                   );
                 return (
-                  <View style={{ gap: 12 }}>
+                  <View style={{ gap: 12 }} onLayout={(e) => (shownHeight = e.bounds.size.height)}>
                     <Entering motion="fadeInUp">
                       {target.kind === "intro" ? <IntroCard intro={shown} /> : <ExampleCard intro={shown} />}
                     </Entering>
-                    <Actions end>
-                      <Action
-                        label={target.kind === "intro" && shown.example ? m().next : m().gotIt}
-                        onPress={advance}
-                        after={arrowRight}
-                        paddingHorizontal={24}
-                      />
-                    </Actions>
+                    <View onLayout={(e) => (buttonHeight = e.bounds.size.height)}>
+                      <Actions end>
+                        <Action
+                          label={target.kind === "intro" && shown.example ? m().next : m().gotIt}
+                          onPress={advance}
+                          after={arrowRight}
+                          paddingHorizontal={24}
+                        />
+                      </Actions>
+                    </View>
                     <ReportProblem place={stepPlace(props.session(), props.question(), target)} />
                   </View>
                 );
