@@ -34,6 +34,7 @@ topic antennas-and-magnetic-dipole-radiation magnetic-dipole-radiation power-rad
 topic apparent-weight acceleration-from-a-scale-reading overweight-and-weightlessness scale-reading-in-a-lift
 topic archimedes-principle-middle buoyancy-in-two-liquids buoyant-force-from-displaced-volume displaced-water-and-buoyancy
 topic atmospheric-pressure-middle air-pressure-around-us force-of-the-air torricelli-experiment
+topic attenuation-of-gamma-rays gamma-rays-through-a-shield half-value-thickness-from-counts thickness-of-a-shield
 topic average-energy-and-equipartition average-energy-of-a-quantum-oscillator average-energy-of-a-two-level-system heat-capacity-of-an-einstein-solid
 topic average-speed average-speed-over-two-legs distance-or-time-from-speed speed-from-distance-and-time
 topic average-speed-over-stages-middle average-speed-over-equal-distances average-speed-over-equal-times speed-needed-for-the-second-half
@@ -161,6 +162,7 @@ topic electricity-costs-middle cost-of-running-appliances energy-saved-by-led st
 topic electromagnet-strength-middle more-or-fewer-paper-clips the-paper-clip-experiment which-electromagnet-is-stronger
 topic electromagnetic-induction-middle the-generator when-is-a-current-induced which-electromagnetic-principle
 topic electromagnetic-waves-middle electromagnetic-wave-facts sending-information wavelength-and-frequency
+topic electron-diffraction rings-of-electron-diffraction the-davisson-germer-experiment wavelength-of-fast-electrons
 topic electrostatic-energy-of-charges energy-of-a-charged-sphere-or-shell energy-of-point-charges work-to-bring-in-a-charge
 topic electrostatic-induction-and-shielding charges-induced-on-a-conductor conductors-in-equilibrium-and-their-uses field-of-induced-charges-inside
 topic emf-and-internal-resistance current-and-terminal-voltage short-circuit-and-internal-resistance u-i-graph-of-a-source
@@ -476,6 +478,7 @@ topic parallel-circuits current-divider parallel-circuit-currents resistors-in-p
 topic paramagnetism-from-statistics curies-law fraction-of-dipoles-aligned magnetization-of-a-two-state-paramagnet
 topic partial-waves-and-the-born-approximation born-approximation-for-a-yukawa-potential s-wave-scattering-from-a-hard-sphere the-optical-theorem
 topic particle-in-an-infinite-well energy-levels-in-a-box photons-from-a-box probability-in-a-box
+topic particle-tracks kinetic-energy-from-a-track momentum-from-a-track radius-of-a-fast-particle-s-track
 topic particles-and-conservation-laws conservation-of-baryon-and-lepton-number families-of-particles strangeness-and-the-weak-force
 topic particles-and-frames-of-reference moments-and-intervals motion-depends-on-the-frame when-a-body-is-a-particle
 topic particles-in-a-bounded-field aimed-at-a-circular-field crossing-a-strip leaving-a-straight-boundary
@@ -534,6 +537,7 @@ topic refrigeration-cycles cop-from-enthalpies real-and-ideal-heat-pumps throttl
 topic regimes-of-damping classifying-damping critical-damping-constant frequency-of-a-damped-oscillator
 topic relative-motion-middle motion-seen-from-a-moving-body speed-relative-to-another-body walking-on-a-moving-walkway
 topic relative-velocity crossing-a-river relative-velocity-along-a-line speed-across-a-current
+topic relativistic-collisions-and-decays invariant-mass-of-two-photons threshold-energy-of-a-reaction two-body-decay-at-rest
 topic relativistic-doppler-effect doppler-shifted-wavelength speed-from-a-doppler-shift transverse-and-low-speed-doppler
 topic relativistic-momentum-and-energy energy-momentum-relation relativistic-momentum total-and-kinetic-energy
 topic relativistic-transformation-of-fields electric-field-seen-from-a-moving-frame invariants-of-the-electromagnetic-field magnetic-field-seen-from-a-moving-frame
@@ -597,6 +601,7 @@ topic spring-balance-and-elastic-force reading-a-spring-balance stretch-of-a-spr
 topic stability-of-circular-orbits apsidal-angle-of-a-nearly-circular-orbit radius-of-a-circular-orbit stability-of-a-circular-orbit
 topic standing-waves frequency-of-a-harmonic nodes-and-antinodes wavelength-of-a-harmonic
 topic standing-waves-in-pipes fundamental-of-a-closed-pipe fundamental-of-an-open-pipe harmonics-of-pipes
+topic stars-as-black-bodies brightness-of-a-distant-star luminosity-of-a-star radius-of-a-star
 topic starting-a-vehicle acceleration-at-constant-power greatest-speed-at-rated-power starting-with-steady-acceleration
 topic static-equilibrium-of-extended-bodies beam-hinged-to-a-wall ladder-against-a-smooth-wall plank-on-two-supports
 topic steering-light-with-mirrors-middle images-in-two-mirrors-middle light-between-two-mirrors-middle placing-a-mirror-to-steer-light-middle
@@ -667,4 +672,5 @@ topic work-done-by-a-force positive-negative-and-zero-work work-along-the-motion
 topic work-energy-theorem braking-distance-from-energy speed-after-a-net-force-acts work-done-against-resistance
 topic work-middle does-the-force-do-work work-against-gravity work-from-force-and-distance
 topic writing-lagrangians kinetic-energy-in-generalized-coordinates the-lagrangian-of-a-system value-of-a-lagrangian
+topic x-ray-diffraction highest-order-of-bragg-reflection plane-spacing-from-bragg-reflection the-bragg-angle
 topic zeeman-effect-in-hydrogen strong-field-zeeman-shift weak-field-zeeman-shift weak-or-strong-magnetic-field

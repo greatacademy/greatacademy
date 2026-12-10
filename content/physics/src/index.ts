@@ -542,6 +542,14 @@ import {
   photonMomentumTopic,
   radioactivity,
 } from "./topics/modern.ts";
+import {
+  electronDiffraction,
+  gammaAttenuation,
+  particleTracks,
+  relativisticCollisions,
+  starsAsBlackBodies,
+  xRayDiffraction,
+} from "./topics/modern-physics-extra.ts";
 import { conservationOfMomentum, elasticAndInelasticCollisions, explosionsAndRecoil, impulse, momentum } from "./topics/momentum.ts";
 import { acceleration, averageSpeed, averageVelocity, distanceAndDisplacement } from "./topics/motion-1d.ts";
 import { angledLaunch, horizontalLaunch, relativeVelocity } from "./topics/motion-2d.ts";
@@ -1291,6 +1299,12 @@ export const physics: SubjectDef = {
     landauLevels,
     coherentStates,
     threeDimensionalOscillator,
+    relativisticCollisions,
+    electronDiffraction,
+    xRayDiffraction,
+    gammaAttenuation,
+    starsAsBlackBodies,
+    particleTracks,
     heatCapacities,
     twoStateSystems,
     einsteinSolid,

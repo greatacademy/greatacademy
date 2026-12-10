@@ -1767,7 +1767,7 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Potential with calculus", "用积分求电势"),
-            topics: ["potential-by-integration", "motion-of-charged-particles"],
+            topics: ["potential-by-integration", "motion-of-charged-particles", "electrostatic-energy-of-charges"],
           },
         ],
       },
@@ -1776,7 +1776,7 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Conductors", "静电平衡的导体"),
-            topics: ["conductors-in-electrostatic-equilibrium"],
+            topics: ["conductors-in-electrostatic-equilibrium", "electrostatic-induction-and-shielding"],
           },
           {
             title: t("Capacitors", "电容器"),
@@ -1797,7 +1797,13 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Power, batteries and RC circuits", "电功率、电源与 RC 电路"),
-            topics: ["electrical-power", "emf-and-internal-resistance", "rc-circuits"],
+            topics: [
+              "electrical-power",
+              "emf-and-internal-resistance",
+              "rc-circuits",
+              "measuring-emf-and-internal-resistance",
+              "dynamic-circuit-analysis",
+            ],
           },
         ],
       },
@@ -2251,7 +2257,7 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Relativistic dynamics", "相对论动力学"),
-            topics: ["relativistic-momentum-and-energy"],
+            topics: ["relativistic-momentum-and-energy", "relativistic-collisions-and-decays"],
           },
         ],
       },
@@ -2270,7 +2276,7 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Matter as waves", "实物粒子的波动性"),
-            topics: ["matter-waves", "heisenberg-uncertainty-principle", "models-of-the-atom", "bohr-model"],
+            topics: ["matter-waves", "heisenberg-uncertainty-principle", "models-of-the-atom", "bohr-model", "electron-diffraction"],
           },
         ],
       },
@@ -2299,6 +2305,7 @@ export const physicsCourses: readonly CourseDef[] = [
               "spin-and-the-zeeman-effect",
               "pauli-principle-and-x-ray-spectra",
               "lasers-and-stimulated-emission",
+              "x-ray-diffraction",
             ],
           },
         ],
@@ -2328,6 +2335,7 @@ export const physicsCourses: readonly CourseDef[] = [
               "nuclear-binding-energy",
               "nuclear-radius-and-density",
               "radioactive-decay-law",
+              "attenuation-of-gamma-rays",
             ],
           },
           {
@@ -2347,11 +2355,11 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Particles", "粒子"),
-            topics: ["particles-and-conservation-laws", "quarks-and-the-standard-model"],
+            topics: ["particles-and-conservation-laws", "quarks-and-the-standard-model", "particle-tracks"],
           },
           {
             title: t("Cosmology", "宇宙学"),
-            topics: ["hubbles-law-and-the-expanding-universe", "cosmic-microwave-background"],
+            topics: ["hubbles-law-and-the-expanding-universe", "cosmic-microwave-background", "stars-as-black-bodies"],
           },
         ],
       },
