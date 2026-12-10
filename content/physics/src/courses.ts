@@ -665,6 +665,8 @@ export const physicsCourses: readonly CourseDef[] = [
               "thrown-upwards",
               "stopping-distance",
               "chasing-and-meeting",
+              "interpreting-motion-graphs",
+              "measuring-free-fall",
             ],
           },
         ],
@@ -677,6 +679,7 @@ export const physicsCourses: readonly CourseDef[] = [
             topics: [
               "scalars-and-vectors",
               "vector-components",
+              "displacement-on-a-plane",
               "weight-and-mass",
               "hookes-law",
               "resultant-force",
@@ -685,18 +688,42 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Newton's laws of motion", "牛顿运动定律"),
-            topics: ["newtons-first-law", "newtons-second-law", "newtons-third-law", "friction"],
+            topics: [
+              "newtons-first-law",
+              "newtons-second-law",
+              "newtons-third-law",
+              "friction",
+              "friction-as-the-pull-grows",
+              "units-in-mechanics",
+            ],
           },
           {
             title: t("Applying the laws of motion", "牛顿运动定律的应用"),
-            topics: ["equilibrium-of-forces", "forces-on-a-slope", "apparent-weight", "slopes-with-friction", "connected-bodies"],
+            topics: [
+              "equilibrium-of-forces",
+              "forces-on-a-slope",
+              "apparent-weight",
+              "slopes-with-friction",
+              "connected-bodies",
+              "dynamic-equilibrium",
+              "instantaneous-acceleration",
+            ],
           },
         ],
       },
       {
         title: t("Curvilinear Motion and Universal Gravitation", "曲线运动与万有引力"),
         modules: [
-          { title: t("Projectile motion", "抛体运动"), topics: ["relative-velocity", "horizontal-launch", "angled-launch"] },
+          {
+            title: t("Projectile motion", "抛体运动"),
+            topics: [
+              "relative-velocity",
+              "horizontal-launch",
+              "angled-launch",
+              "velocities-at-the-ends-of-a-rope",
+              "projectiles-onto-a-slope",
+            ],
+          },
           {
             title: t("Circular motion", "圆周运动"),
             topics: [
@@ -706,6 +733,8 @@ export const physicsCourses: readonly CourseDef[] = [
               "vertical-circles",
               "banked-curves",
               "conical-pendulum",
+              "belts-and-gears",
+              "centrifugal-motion",
             ],
           },
           {
@@ -728,8 +757,11 @@ export const physicsCourses: readonly CourseDef[] = [
               "work-energy-theorem",
             ],
           },
-          { title: t("Conservation of mechanical energy", "机械能守恒定律"), topics: ["conservation-of-mechanical-energy"] },
-          { title: t("Power and efficiency", "功率与效率"), topics: ["power", "efficiency"] },
+          {
+            title: t("Conservation of mechanical energy", "机械能守恒定律"),
+            topics: ["conservation-of-mechanical-energy", "energy-of-connected-bodies"],
+          },
+          { title: t("Power and efficiency", "功率与效率"), topics: ["power", "efficiency", "starting-a-vehicle"] },
         ],
       },
       {
@@ -750,7 +782,7 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("The electric field", "电场"),
-            topics: ["electric-field-strength", "electric-field-lines"],
+            topics: ["electric-field-strength", "electric-field-lines", "electrostatic-induction-and-shielding"],
           },
           {
             title: t("Potential and potential difference", "电势与电势差"),
@@ -771,7 +803,13 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Series and parallel circuits", "串联和并联电路"),
-            topics: ["series-circuits", "parallel-circuits", "combinations-of-resistors", "ammeters-and-voltmeters"],
+            topics: [
+              "series-circuits",
+              "parallel-circuits",
+              "combinations-of-resistors",
+              "ammeters-and-voltmeters",
+              "rheostat-as-limiter-or-divider",
+            ],
           },
           {
             title: t("Electrical energy and power", "电能与电功率"),
@@ -779,7 +817,7 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Closed circuits", "闭合电路"),
-            topics: ["emf-and-internal-resistance", "measuring-emf-and-internal-resistance", "dynamic-circuit-analysis"],
+            topics: ["emf-and-internal-resistance", "measuring-emf-and-internal-resistance", "dynamic-circuit-analysis", "the-multimeter"],
           },
         ],
       },
