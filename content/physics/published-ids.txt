@@ -72,6 +72,7 @@ topic changes-of-state-in-daily-life absorbs-or-gives-out-heat name-the-change-o
 topic charles-and-gay-lussacs-laws constant-pressure-gas constant-volume-gas v-t-and-p-t-graphs
 topic chasing-and-meeting braking-to-avoid-a-collision greatest-separation-before-catching-up time-to-catch-up
 topic chemical-equilibrium-and-equilibrium-constant degree-of-dissociation equilibrium-constant-from-gibbs-free-energy van-t-hoff-equation
+topic circuit-faults-middle faults-of-two-lamps-in-parallel faults-of-two-lamps-in-series finding-a-break-with-a-voltmeter
 topic circular-motion-in-a-magnetic-field how-radius-and-period-change period-of-the-circle radius-of-the-circle
 topic clausius-clapeyron-and-phase-diagrams boiling-point-at-another-pressure slope-of-a-phase-boundary vapor-pressure-and-temperature
 topic coherent-states energy-of-a-coherent-state number-distribution-of-a-coherent-state swing-of-a-coherent-state
@@ -156,6 +157,8 @@ topic electric-potential change-in-potential-energy potential-from-potential-ene
 topic electrical-energy-middle electrical-work power-from-meter-flashes reading-an-electricity-meter
 topic electrical-power electrical-power-formulas kilowatt-hours rated-and-actual-power
 topic electrical-power-middle power-from-voltage-and-current rated-and-actual-power-middle which-lamp-is-brighter
+topic electricity-costs-middle cost-of-running-appliances energy-saved-by-led standby-energy
+topic electromagnet-strength-middle more-or-fewer-paper-clips the-paper-clip-experiment which-electromagnet-is-stronger
 topic electromagnetic-induction-middle the-generator when-is-a-current-induced which-electromagnetic-principle
 topic electromagnetic-waves-middle electromagnetic-wave-facts sending-information wavelength-and-frequency
 topic electrostatic-energy-of-charges energy-of-a-charged-sphere-or-shell energy-of-point-charges work-to-bring-in-a-charge
@@ -174,6 +177,7 @@ topic energy-of-connected-bodies block-on-a-table-pulled-by-a-hanging-mass chain
 topic energy-sources-and-sustainability energy-and-the-environment pumped-storage solar-panel-output wind-turbine-power
 topic energy-sources-middle nuclear-and-solar-energy primary-or-secondary-source renewable-or-not
 topic engine-efficiency-middle efficiency-of-an-engine efficiency-of-heating-water raising-engine-efficiency
+topic engine-power-middle fuel-used-on-a-trip power-from-the-flywheel-speed work-in-a-power-stroke
 topic entanglement-and-bells-inequality correlations-of-the-singlet entangled-or-product the-chsh-inequality
 topic entropy-as-k-ln-omega entropy-from-multiplicity entropy-of-a-large-einstein-solid stirlings-approximation
 topic entropy-changes entropy-change-of-an-expanding-gas entropy-change-on-heating entropy-change-when-heat-flows
@@ -337,7 +341,9 @@ topic hearing-range-ultrasound-and-infrasound audible-ultrasound-or-infrasound h
 topic heat-capacities-and-degrees-of-freedom degrees-of-freedom-and-gamma dulong-petit-law heating-a-gas-at-constant-pressure
 topic heat-conduction conduction-through-layers rate-of-heat-conduction temperature-at-an-interface
 topic heat-engines-middle energy-in-the-strokes strokes-and-flywheel-turns which-stroke
+topic heat-exchange-middle final-temperature-of-mixed-water ratio-of-temperature-changes specific-heat-by-mixing
 topic heat-value-middle fuel-needed-for-heat heat-from-burning-fuel meaning-of-heat-value
+topic heater-calculations-middle energy-used-on-two-settings power-of-a-parallel-heater resistance-from-the-settings
 topic heating-effect-and-motors joule-heating motor-held-still power-of-a-motor
 topic heavy-symmetric-top precession-period-of-a-gyroscope slow-precession-of-a-heavy-top spin-for-a-sleeping-top
 topic heisenberg-uncertainty-principle confinement-energy-estimate energy-time-uncertainty position-momentum-uncertainty
@@ -348,6 +354,7 @@ topic hookes-law length-of-a-loaded-spring spring-constant-from-a-load spring-fo
 topic horizontal-launch range-of-a-horizontal-launch speed-on-landing time-of-flight-of-a-horizontal-launch
 topic horizontal-pulley-blocks-middle efficiency-of-a-horizontal-pull-middle pulling-along-the-ground-middle rope-speed-and-power-middle
 topic household-electricity-middle home-wiring safe-use-of-electricity total-current-of-appliances
+topic household-faults-middle faults-found-with-a-test-pen when-the-fuse-blows where-a-test-pen-glows
 topic how-sound-is-produced making-small-vibrations-visible the-vibrating-part when-vibration-stops
 topic how-sound-travels sound-needs-a-medium time-for-sound-to-travel two-sounds-through-a-pipe
 topic hubbles-law-and-the-expanding-universe age-of-the-universe hubbles-law redshift-and-recession-speed
@@ -370,6 +377,7 @@ topic internal-energy-middle heat-temperature-and-internal-energy what-internal-
 topic interpreting-motion-graphs direction-and-speeding-on-a-velocity-time-graph meeting-on-a-position-time-graph turning-back-on-a-velocity-time-graph
 topic invisible-light infrared-or-ultraviolet properties-of-invisible-light
 topic ising-model-mean-field energy-of-an-ising-chain mean-field-critical-temperature mean-field-magnetization
+topic joules-law-experiment-middle ratio-of-heats-in-the-experiment setting-up-the-joule-experiment which-container-heats-more
 topic joules-law-middle heat-from-joules-law heater-settings the-heating-effect-of-current
 topic kepler-orbits eccentricity-of-an-orbit semimajor-axis-from-a-speed speeds-at-periapsis-and-apoapsis
 topic keplers-laws keplers-first-and-second-laws period-of-an-elliptical-orbit speeds-at-perihelion-and-aphelion
@@ -516,6 +524,7 @@ topic ratios-in-series-and-parallel-middle dividing-current-in-parallel dividing
 topic ratios-in-uniform-acceleration acceleration-from-successive-intervals distance-in-the-nth-second distances-in-successive-intervals
 topic rays-in-blocks-and-prisms refraction-through-a-prism semicircular-glass-block total-reflection-in-a-prism
 topic rc-circuits charging-a-capacitor discharging-a-capacitor time-constant-of-an-rc-circuit
+topic reading-circuit-diagrams-middle switches-for-series-or-parallel what-a-voltmeter-measures what-an-ammeter-measures
 topic rectangular-barrier resonant-transmission-over-a-barrier transmission-through-a-rectangular-barrier tunnelling-through-a-thick-barrier
 topic rectangular-waveguides cutoff-frequency-of-a-waveguide-mode group-velocity-and-guide-wavelength single-mode-operation-of-a-waveguide
 topic reflection-refraction-and-diffraction-of-waves diffraction-through-a-gap wavelength-after-refraction what-changes-at-a-boundary
@@ -529,13 +538,16 @@ topic relativistic-doppler-effect doppler-shifted-wavelength speed-from-a-dopple
 topic relativistic-momentum-and-energy energy-momentum-relation relativistic-momentum total-and-kinetic-energy
 topic relativistic-transformation-of-fields electric-field-seen-from-a-moving-frame invariants-of-the-electromagnetic-field magnetic-field-seen-from-a-moving-frame
 topic relativistic-velocity-addition adding-relativistic-velocities relative-velocity-of-two-spacecraft velocity-in-the-moving-frame
+topic relay-circuits-middle moving-the-switching-point switching-resistance-of-a-thermistor which-device-works
 topic resistance-and-ohms-law ohms-law reading-characteristic-graphs resistance-from-an-i-u-graph
+topic resistance-experiment-middle choosing-wires-to-compare conclusions-from-the-wire-data stretched-and-folded-wires
 topic resistance-middle rheostat-connections units-of-resistance what-resistance-depends-on
 topic resistivity resistance-from-resistivity resistivity-from-measurements stretching-a-wire
 topic resultant-force force-for-a-given-resultant resultant-along-a-line resultant-of-perpendicular-forces
 topic resultant-of-forces-on-a-line-middle direction-of-the-resultant resultant-of-two-forces-on-a-line resultant-on-a-rising-or-falling-body
 topic retarded-potentials lienard-wiechert-potentials potential-of-a-changing-charge retarded-time
 topic rheostat-as-limiter-or-divider choosing-limiter-or-divider loaded-potential-divider voltage-range-with-a-current-limiter
+topic rheostat-range-middle least-resistance-of-the-rheostat most-resistance-with-a-voltmeter-across-it range-of-current-over-the-slider
 topic rockets-and-variable-mass fuel-for-a-speed-change the-rocket-equation thrust-and-launch-acceleration
 topic rods-on-rails charge-through-a-rod-circuit heat-from-a-moving-rod terminal-speed-of-a-rod
 topic rolling-without-slipping acceleration-of-a-rolling-body energy-of-a-rolling-body friction-on-a-rolling-body which-rolls-down-first
@@ -562,14 +574,17 @@ topic ship-locks-and-connected-vessels-middle how-a-ship-lock-works pressure-dif
 topic ships-and-balloons-by-numbers-middle buoyancy-from-the-displacement displaced-volume-in-river-and-sea load-a-balloon-can-lift
 topic shm-from-the-differential-equation amplitude-and-phase-from-initial-conditions period-from-the-equation-of-motion velocity-and-acceleration-at-a-time
 topic si-units-and-prefixes base-unit-to-prefix prefix-to-base-unit squared-and-cubed-units
+topic signal-timing-middle delay-of-a-signal distance-from-a-radar-echo lightning-and-thunder
 topic significant-figures counting-significant-figures rounding-to-significant-figures significant-figures-in-calculations
 topic simple-harmonic-motion acceleration-in-shm maximum-acceleration-in-shm where-in-the-oscillation
 topic simple-pendulum length-of-a-pendulum-for-a-period measuring-g-with-a-pendulum period-of-a-pendulum
 topic slopes-with-friction acceleration-down-a-rough-slope friction-on-a-body-at-rest-on-a-slope sliding-down-a-slope-at-constant-speed
 topic small-oscillations-about-equilibrium frequency-of-small-oscillations kinds-of-equilibrium-in-two-dimensions normal-frequencies-from-a-hessian
 topic snells-law angle-of-refraction refractive-index-from-angles towards-or-away-from-the-normal
+topic solar-energy-middle fuel-saved-by-solar-heating output-of-a-solar-panel solar-water-heater
 topic solids-and-liquids crystals-and-amorphous-solids surface-tension wetting-capillarity-and-liquid-crystals
 topic spacetime-interval-and-proper-time proper-time-from-the-interval spacetime-diagrams spacetime-interval
+topic specific-heat-experiment-middle setting-up-the-heating-experiment specific-heat-from-a-heater specific-heat-from-heating-times
 topic specific-heat-middle comparing-heating-curves heat-from-specific-heat uses-of-specific-heat
 topic specular-and-diffuse-reflection seeing-by-reflected-light specular-or-diffuse
 topic speed-and-uniform-motion comparing-how-fast train-crossing-a-bridge uniform-or-variable
@@ -591,6 +606,7 @@ topic straight-line-propagation light-sources pinhole-image-size straight-reflec
 topic stress-strain-and-youngs-modulus extension-from-youngs-modulus stress-and-strain youngs-modulus-from-a-graph
 topic sublimation-and-deposition sublimation-or-deposition uses-of-sublimation
 topic superposition-and-interference constructive-or-destructive frequency-for-interference overlapping-pulses
+topic switches-in-circuits-middle adding-a-parallel-branch meters-when-a-switch-closes shorting-a-resistor-with-a-switch
 topic temperature-and-internal-energy internal-energy-of-matter kelvin-and-celsius temperature-and-molecular-motion
 topic temperature-and-thermometers clinical-thermometer reading-a-thermometer using-a-thermometer
 topic temperature-from-entropy temperature-as-a-slope-of-entropy temperature-of-an-einstein-solid why-heat-flows-from-hot-to-cold

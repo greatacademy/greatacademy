@@ -232,11 +232,23 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Internal energy", "内能"),
-            topics: ["molecular-motion-middle", "internal-energy-middle", "specific-heat-middle"],
+            topics: [
+              "molecular-motion-middle",
+              "internal-energy-middle",
+              "specific-heat-middle",
+              "heat-exchange-middle",
+              "specific-heat-experiment-middle",
+            ],
           },
           {
             title: t("Heat engines and energy", "热机与能量"),
-            topics: ["heat-engines-middle", "heat-value-middle", "engine-efficiency-middle", "conservation-of-energy-middle"],
+            topics: [
+              "heat-engines-middle",
+              "heat-value-middle",
+              "engine-efficiency-middle",
+              "conservation-of-energy-middle",
+              "engine-power-middle",
+            ],
           },
         ],
       },
@@ -249,7 +261,14 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Current and voltage", "电流与电压"),
-            topics: ["current-and-ammeter-middle", "voltage-middle", "resistance-middle"],
+            topics: [
+              "current-and-ammeter-middle",
+              "voltage-middle",
+              "resistance-middle",
+              "reading-circuit-diagrams-middle",
+              "circuit-faults-middle",
+              "resistance-experiment-middle",
+            ],
           },
         ],
       },
@@ -264,6 +283,8 @@ export const physicsCourses: readonly CourseDef[] = [
               "measuring-resistance-middle",
               "ratios-in-series-and-parallel-middle",
               "sensor-circuits-middle",
+              "switches-in-circuits-middle",
+              "rheostat-range-middle",
             ],
           },
         ],
@@ -280,11 +301,14 @@ export const physicsCourses: readonly CourseDef[] = [
               "joules-law-middle",
               "actual-power-middle",
               "kettle-efficiency-middle",
+              "heater-calculations-middle",
+              "joules-law-experiment-middle",
+              "electricity-costs-middle",
             ],
           },
           {
             title: t("Electricity at home", "生活用电"),
-            topics: ["household-electricity-middle", "fuses-and-overload-middle"],
+            topics: ["household-electricity-middle", "fuses-and-overload-middle", "household-faults-middle"],
           },
         ],
       },
@@ -293,7 +317,14 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Magnetism and electromagnetism", "磁现象与电生磁"),
-            topics: ["magnets-middle", "current-and-magnetism-middle", "electric-motors-middle", "electromagnetic-induction-middle"],
+            topics: [
+              "magnets-middle",
+              "current-and-magnetism-middle",
+              "electric-motors-middle",
+              "electromagnetic-induction-middle",
+              "electromagnet-strength-middle",
+              "relay-circuits-middle",
+            ],
           },
         ],
       },
@@ -302,7 +333,7 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Electromagnetic waves and energy sources", "电磁波与能源"),
-            topics: ["electromagnetic-waves-middle", "energy-sources-middle"],
+            topics: ["electromagnetic-waves-middle", "energy-sources-middle", "signal-timing-middle", "solar-energy-middle"],
           },
         ],
       },
