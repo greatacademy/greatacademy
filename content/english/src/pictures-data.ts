@@ -4212,6 +4212,19 @@ export const notDrawn: readonly string[] = [
   "menace",
   "plight",
   "endanger",
+  "risky",
+  "unsafe",
+  "deluge",
+  "engulf",
+  "drown",
+  "quake",
+  "demolish",
+  "eradicate",
+  "wreckage",
+  "remnant",
+  "salvage",
+  "blunder",
+  "bungle",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
