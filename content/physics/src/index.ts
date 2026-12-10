@@ -244,6 +244,14 @@ import {
   gaokaoThreeChargesInBalance,
 } from "./topics/gaokao-em-4.ts";
 import {
+  gaokaoCapacitorInACircuit,
+  gaokaoCoilInAChangingField,
+  gaokaoLcOscillation,
+  gaokaoOilDrop,
+  gaokaoPotentialAlongAnAxis,
+  gaokaoRotatingRodAndDisc,
+} from "./topics/gaokao-em-5.ts";
+import {
   gaokaoLabDoubleSlit,
   gaokaoLabEmfAndInternalResistance,
   gaokaoLabMechanicalEnergy,
@@ -1063,6 +1071,12 @@ export const physics: SubjectDef = {
     gaokaoThrownUpFromAHeight,
     gaokaoCarOverABridge,
     gaokaoBlockOnARoughIncline,
+    gaokaoRotatingRodAndDisc,
+    gaokaoCoilInAChangingField,
+    gaokaoCapacitorInACircuit,
+    gaokaoLcOscillation,
+    gaokaoOilDrop,
+    gaokaoPotentialAlongAnAxis,
     linearAndQuadraticDrag,
     rocketsAndVariableMass,
     regimesOfDamping,
