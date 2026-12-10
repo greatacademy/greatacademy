@@ -246,6 +246,14 @@ import {
   gaokaoWaveGraphs,
 } from "./topics/gaokao-mechanics-2.ts";
 import {
+  gaokaoBallBouncingOffTheFloor,
+  gaokaoBlockOnAMovableArc,
+  gaokaoCarOnABankedBend,
+  gaokaoCrossingARiver,
+  gaokaoLoadOnARope,
+  gaokaoSatelliteChangingOrbit,
+} from "./topics/gaokao-mechanics-3.ts";
+import {
   gaokaoEnergyLevelsAndNuclei,
   gaokaoFirstLawWithAGas,
   gaokaoGasInACylinder,
@@ -909,6 +917,12 @@ export const physics: SubjectDef = {
     gaokaoCyclotron,
     gaokaoCircularFieldRegion,
     gaokaoHallEffect,
+    gaokaoCrossingARiver,
+    gaokaoBallBouncingOffTheFloor,
+    gaokaoSatelliteChangingOrbit,
+    gaokaoCarOnABankedBend,
+    gaokaoBlockOnAMovableArc,
+    gaokaoLoadOnARope,
     linearAndQuadraticDrag,
     rocketsAndVariableMass,
     regimesOfDamping,

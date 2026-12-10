@@ -164,16 +164,20 @@ topic friction acceleration-against-friction sliding-friction static-friction
 topic friction-middle friction-from-a-steady-pull increase-or-reduce-friction what-sliding-friction-depends-on
 topic gaokao-ac-generator exam-question harder-exam-question
 topic gaokao-accelerate-then-deflect exam-question harder-exam-question
+topic gaokao-ball-bouncing-off-the-floor exam-question harder-exam-question
 topic gaokao-ball-on-a-string-in-a-field exam-question harder-exam-question
 topic gaokao-block-on-a-board exam-question harder-exam-question
+topic gaokao-block-on-a-movable-arc exam-question harder-exam-question
 topic gaokao-bullet-into-a-block exam-question harder-exam-question
 topic gaokao-capacitor-plates-moved exam-question harder-exam-question
+topic gaokao-car-on-a-banked-bend exam-question harder-exam-question
 topic gaokao-chasing-and-meeting exam-question harder-exam-question
 topic gaokao-circular-field-region exam-question harder-exam-question
 topic gaokao-coil-entering-a-field exam-question harder-exam-question
 topic gaokao-collisions-with-a-spring exam-question harder-exam-question
 topic gaokao-connected-bodies exam-question harder-exam-question
 topic gaokao-conveyor-belts exam-question harder-exam-question
+topic gaokao-crossing-a-river exam-question harder-exam-question
 topic gaokao-cyclotron exam-question harder-exam-question
 topic gaokao-decay-in-a-magnetic-field exam-question harder-exam-question
 topic gaokao-energy-levels-and-nuclei exam-question harder-exam-question
@@ -200,6 +204,7 @@ topic gaokao-lab-resistivity exam-question harder-exam-question
 topic gaokao-lab-spring-constant exam-question harder-exam-question
 topic gaokao-lab-ticker-tape exam-question harder-exam-question
 topic gaokao-light-in-a-semicircular-block exam-question harder-exam-question
+topic gaokao-load-on-a-rope exam-question harder-exam-question
 topic gaokao-mercury-in-a-tube exam-question harder-exam-question
 topic gaokao-motor-in-a-circuit exam-question harder-exam-question
 topic gaokao-particles-in-magnetic-fields exam-question harder-exam-question
@@ -212,6 +217,7 @@ topic gaokao-refraction-and-total-reflection exam-question harder-exam-question
 topic gaokao-rheostat-and-greatest-power exam-question harder-exam-question
 topic gaokao-rod-falling-on-rails exam-question harder-exam-question
 topic gaokao-rods-on-rails exam-question harder-exam-question
+topic gaokao-satellite-changing-orbit exam-question harder-exam-question
 topic gaokao-selector-and-spectrometer exam-question harder-exam-question
 topic gaokao-spring-oscillator exam-question harder-exam-question
 topic gaokao-two-source-interference exam-question harder-exam-question
