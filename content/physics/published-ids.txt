@@ -34,6 +34,7 @@ topic brownian-motion-and-molecular-forces brownian-motion force-between-molecul
 topic buoyancy density-from-weighing-in-water spring-balance-reading-in-a-liquid upthrust-on-a-submerged-body
 topic buoyancy-by-weighing buoyant-force-by-weighing buoyant-force-from-pressures what-buoyancy-depends-on
 topic calculus-kinematics acceleration-as-a-second-derivative displacement-as-an-integral velocity-as-a-derivative
+topic calculus-of-variations shortest-path-on-a-cylinder the-euler-lagrange-equation time-down-a-brachistochrone
 topic cameras-projectors-and-magnifiers camera-projector-or-magnifier making-the-image-larger-or-smaller
 topic capacitance-of-capacitors capacitance-of-parallel-plates-from-gauss energy-density-of-an-electric-field spherical-and-cylindrical-capacitors
 topic capacitors capacitance-of-parallel-plates charge-on-a-capacitor energy-in-a-capacitor parallel-plate-changes
@@ -64,6 +65,7 @@ topic cosmic-velocities cosmic-velocities-and-geostationary-satellites first-cos
 topic coulombs-law changing-the-charges-or-distance distance-for-a-coulomb-force force-between-two-charges
 topic current-and-ammeter-middle current-in-series-and-parallel reading-an-ammeter using-an-ammeter
 topic current-and-magnetism-middle electromagnets-and-relays oersted-experiment poles-of-a-solenoid
+topic cyclic-coordinates-and-conserved-momenta angular-speed-from-a-conserved-momentum bead-on-a-freely-turning-rod finding-cyclic-coordinates
 topic cyclotron frequency-of-a-cyclotron maximum-energy-from-a-cyclotron turns-in-a-cyclotron
 topic damped-and-driven-oscillations amplitude-decay-with-damping damping-constant-from-a-graph resonance-and-the-q-factor
 topic damping-and-resonance effects-of-damping examples-of-damping-and-resonance resonance
@@ -77,9 +79,11 @@ topic distance-and-displacement displacement-along-a-line displacement-with-a-tu
 topic doppler-effect doppler-facts frequency-from-a-moving-source frequency-heard-by-a-moving-listener
 topic dot-and-cross-products angle-between-vectors cross-product-and-torque dot-product-and-work
 topic double-slit-interference bright-or-dark-fringe changing-the-fringes fringe-spacing
+topic driven-oscillations amplitude-of-a-driven-oscillator phase-lag-of-a-driven-oscillator width-of-a-resonance
 topic dynamic-circuit-analysis maximum-output-power meters-when-a-rheostat-changes rules-of-changing-circuits
 topic echoes distance-from-an-echo echo-from-a-moving-car hearing-an-echo-apart
 topic eddy-currents-and-damping eddy-currents electromagnetic-damping electromagnetic-drive
+topic effective-potential reading-an-effective-potential turning-points-of-an-orbit value-of-the-effective-potential
 topic efficiency efficiency-from-energies energy-in-from-efficiency useful-energy-from-efficiency
 topic elastic-and-inelastic-collisions elastic-collision-with-a-body-at-rest elastic-or-inelastic kinetic-energy-lost-in-a-collision
 topic elastic-potential-energy compression-from-stored-energy energy-stored-in-a-spring launch-speed-from-a-spring
@@ -101,6 +105,7 @@ topic emf-and-internal-resistance current-and-terminal-voltage short-circuit-and
 topic energy-and-momentum-of-em-waves intensity-of-an-em-wave momentum-and-energy-density-of-em-waves radiation-pressure
 topic energy-and-power-of-a-wave-on-a-string amplitude-for-a-wave-power how-wave-power-scales power-of-a-wave-on-a-string
 topic energy-conversion-efficiency efficiency-of-a-motor-lifting-a-load efficiency-of-an-electric-heater efficiency-of-an-electric-motor
+topic energy-decay-and-the-q-factor energy-decay-of-a-damped-oscillator energy-lost-per-cycle q-factor-of-an-oscillator
 topic energy-dissipation-and-direction efficiency-of-an-energy-chain energy-dissipated-as-heat energy-is-conserved-but-degraded
 topic energy-in-shm maximum-speed-in-shm speed-at-a-displacement total-energy-of-an-oscillator
 topic energy-sources-and-sustainability energy-and-the-environment pumped-storage solar-panel-output wind-turbine-power
@@ -150,6 +155,7 @@ topic gaokao-vertical-loop exam-question harder-exam-question
 topic gas-columns-and-pistons gas-in-a-piston-cylinder pressure-of-trapped-gas turning-a-tube-of-mercury
 topic gas-pressure-from-molecules molecular-speed-distribution what-gas-pressure-depends-on why-gases-exert-pressure
 topic gausss-law electric-flux-and-gausss-law field-of-a-charged-sphere field-of-a-line-and-a-plane
+topic generalized-coordinates choosing-generalized-coordinates counting-degrees-of-freedom holonomic-and-nonholonomic-constraints
 topic generating-alternating-current instantaneous-emf peak-emf-of-a-rotating-coil the-neutral-plane
 topic graphs-of-uniform-motion distance-from-a-v-t-graph faster-on-an-s-t-graph speed-from-an-s-t-graph
 topic gravitation-with-calculus energy-of-an-orbit escape-speed field-inside-a-uniform-sphere
@@ -164,6 +170,7 @@ topic heat-engines-middle energy-in-the-strokes strokes-and-flywheel-turns which
 topic heat-value-middle fuel-needed-for-heat heat-from-burning-fuel meaning-of-heat-value
 topic heating-effect-and-motors joule-heating motor-held-still power-of-a-motor
 topic heisenberg-uncertainty-principle confinement-energy-estimate energy-time-uncertainty position-momentum-uncertainty
+topic hohmann-transfers duration-of-a-hohmann-transfer first-burn-of-a-hohmann-transfer second-burn-of-a-hohmann-transfer
 topic hookes-law length-of-a-loaded-spring spring-constant-from-a-load spring-force-from-extension
 topic horizontal-launch range-of-a-horizontal-launch speed-on-landing time-of-flight-of-a-horizontal-launch
 topic household-electricity-middle home-wiring safe-use-of-electricity total-current-of-appliances
@@ -180,10 +187,12 @@ topic intensity-of-a-wave intensity-and-amplitude intensity-at-another-distance 
 topic internal-energy-middle heat-temperature-and-internal-energy what-internal-energy-is work-or-heat-transfer
 topic invisible-light infrared-or-ultraviolet properties-of-invisible-light
 topic joules-law-middle heat-from-joules-law heater-settings the-heating-effect-of-current
+topic kepler-orbits eccentricity-of-an-orbit semimajor-axis-from-a-speed speeds-at-periapsis-and-apoapsis
 topic keplers-laws keplers-first-and-second-laws period-of-an-elliptical-orbit speeds-at-perihelion-and-aphelion
 topic kinetic-and-potential-energy-middle what-kinetic-energy-depends-on what-potential-energy-depends-on which-mechanical-energy
 topic kinetic-energy kinetic-energy-and-speed kinetic-energy-of-a-moving-body speed-from-kinetic-energy
 topic kinetic-theory-and-equipartition average-kinetic-energy-of-a-molecule molar-heat-capacities-of-gases rms-speed-of-gas-molecules
+topic lagrangian-equations-of-motion atwood-machine-with-a-heavy-pulley bead-on-a-rotating-hoop equation-of-motion-from-a-lagrangian
 topic law-of-reflection angle-between-the-rays angle-of-reflection
 topic lc-and-rlc-circuits angular-frequency-of-an-lc-circuit energy-in-an-lc-circuit resonance-of-an-rlc-circuit
 topic lc-oscillation-and-electromagnetic-waves lc-oscillation-and-em-waves period-of-an-lc-circuit wavelength-of-electromagnetic-waves
@@ -191,6 +200,7 @@ topic length-contraction length-contraction-calculations relativistic-space-and-
 topic lenzs-law direction-from-lenzs-law induced-currents-oppose-motion loop-beside-a-straight-wire
 topic levers-middle kinds-of-levers lever-balance-condition moment-arm-of-a-force
 topic limits-of-newtonian-mechanics range-of-newtonian-mechanics tiny-relativistic-effects which-theory-applies
+topic linear-and-quadratic-drag drag-on-a-projectile speed-at-a-time-with-linear-drag terminal-speed-with-quadratic-drag
 topic liquid-pressure-middle connected-vessels features-of-liquid-pressure liquid-pressure-at-a-depth
 topic lorentz-force direction-of-the-lorentz-force size-of-the-lorentz-force the-lorentz-force-does-no-work
 topic lorentz-transformations lorentz-factor lorentz-transformation-of-an-event simultaneity-by-lorentz-transformation
@@ -268,6 +278,7 @@ topic rc-circuits charging-a-capacitor discharging-a-capacitor time-constant-of-
 topic reflection-refraction-and-diffraction-of-waves diffraction-through-a-gap wavelength-after-refraction what-changes-at-a-boundary
 topic refraction things-raised-by-refraction which-way-light-bends
 topic refractive-index-and-speed speed-of-light-in-a-medium wavelength-in-a-medium what-changes-on-refraction
+topic regimes-of-damping classifying-damping critical-damping-constant frequency-of-a-damped-oscillator
 topic relative-velocity crossing-a-river relative-velocity-along-a-line speed-across-a-current
 topic relativistic-doppler-effect doppler-shifted-wavelength speed-from-a-doppler-shift transverse-and-low-speed-doppler
 topic relativistic-momentum-and-energy energy-momentum-relation relativistic-momentum total-and-kinetic-energy
@@ -276,6 +287,7 @@ topic resistance-and-ohms-law ohms-law reading-characteristic-graphs resistance-
 topic resistance-middle rheostat-connections units-of-resistance what-resistance-depends-on
 topic resistivity resistance-from-resistivity resistivity-from-measurements stretching-a-wire
 topic resultant-force force-for-a-given-resultant resultant-along-a-line resultant-of-perpendicular-forces
+topic rockets-and-variable-mass fuel-for-a-speed-change the-rocket-equation thrust-and-launch-acceleration
 topic rods-on-rails charge-through-a-rod-circuit heat-from-a-moving-rod terminal-speed-of-a-rod
 topic rolling-without-slipping acceleration-of-a-rolling-body energy-of-a-rolling-body friction-on-a-rolling-body which-rolls-down-first
 topic rotational-equilibrium balancing-a-see-saw force-to-balance-a-lever weight-of-a-uniform-beam
@@ -302,6 +314,7 @@ topic speed-and-uniform-motion comparing-how-fast train-crossing-a-bridge unifor
 topic speed-of-light laser-ranging the-light-year time-for-light-to-travel
 topic spherical-mirrors focal-length-of-a-spherical-mirror the-mirror-equation uses-of-curved-mirrors
 topic spring-balance-and-elastic-force reading-a-spring-balance stretch-of-a-spring-middle using-a-spring-balance
+topic stability-of-circular-orbits apsidal-angle-of-a-nearly-circular-orbit radius-of-a-circular-orbit stability-of-a-circular-orbit
 topic standing-waves frequency-of-a-harmonic nodes-and-antinodes wavelength-of-a-harmonic
 topic standing-waves-in-pipes fundamental-of-a-closed-pipe fundamental-of-an-open-pipe harmonics-of-pipes
 topic static-equilibrium-of-extended-bodies beam-hinged-to-a-wall ladder-against-a-smooth-wall plank-on-two-supports
@@ -344,3 +357,4 @@ topic work-by-a-variable-force work-by-a-power-law-force work-from-a-force-graph
 topic work-done-by-a-force positive-negative-and-zero-work work-along-the-motion work-at-an-angle
 topic work-energy-theorem braking-distance-from-energy speed-after-a-net-force-acts work-done-against-resistance
 topic work-middle does-the-force-do-work work-against-gravity work-from-force-and-distance
+topic writing-lagrangians kinetic-energy-in-generalized-coordinates the-lagrangian-of-a-system value-of-a-lagrangian
