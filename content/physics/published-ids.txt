@@ -17,6 +17,7 @@ topic acceleration-time-graphs change-of-velocity-from-an-acceleration-time-grap
 topic adiabatic-processes pressure-after-an-adiabatic-change temperature-after-an-adiabatic-change work-in-an-adiabatic-process
 topic ammeters-and-voltmeters galvanometer-to-ammeter galvanometer-to-voltmeter how-meters-are-made
 topic amperes-law field-in-a-coaxial-cable field-inside-and-outside-a-long-wire field-of-a-solenoid-and-a-toroid
+topic amperes-law-in-differential-form current-density-from-the-curl-of-b field-inside-a-thick-wire field-of-a-current-sheet
 topic angled-launch greatest-height-at-an-angle range-on-level-ground time-of-flight-at-an-angle
 topic angular-momentum angular-momentum-of-a-spinning-body conservation-of-angular-momentum discs-that-join-while-turning
 topic angular-momentum-as-a-vector angular-momentum-of-a-particle bullet-into-a-rod child-on-a-turntable
@@ -83,6 +84,7 @@ topic describing-alternating-current power-with-alternating-current reading-an-a
 topic dielectrics capacitance-with-a-dielectric how-dielectrics-work partly-filled-capacitor
 topic diffraction-of-light interference-or-diffraction-pattern single-slit-diffraction-pattern when-light-diffracts
 topic dispersion-and-colour colour-of-an-object-in-coloured-light dispersion-and-primary-colours
+topic displacement-field-and-linear-dielectrics boundary-conditions-for-d-and-e linear-dielectrics the-displacement-field
 topic displacement-time-graphs-of-shm amplitude-from-a-graph maximum-speed-from-a-graph period-from-a-graph
 topic distance-and-displacement displacement-along-a-line displacement-with-a-turn distance-with-a-turn
 topic doped-semiconductors-and-the-p-n-junction diode-current n-type-and-p-type p-n-junction-devices
@@ -118,6 +120,7 @@ topic energy-and-power-of-a-wave-on-a-string amplitude-for-a-wave-power how-wave
 topic energy-conversion-efficiency efficiency-of-a-motor-lifting-a-load efficiency-of-an-electric-heater efficiency-of-an-electric-motor
 topic energy-decay-and-the-q-factor energy-decay-of-a-damped-oscillator energy-lost-per-cycle q-factor-of-an-oscillator
 topic energy-dissipation-and-direction efficiency-of-an-energy-chain energy-dissipated-as-heat energy-is-conserved-but-degraded
+topic energy-in-electromagnetic-fields energy-density-of-electric-and-magnetic-fields energy-of-a-charged-sphere magnetic-energy-of-a-solenoid
 topic energy-in-shm maximum-speed-in-shm speed-at-a-displacement total-energy-of-an-oscillator
 topic energy-sources-and-sustainability energy-and-the-environment pumped-storage solar-panel-output wind-turbine-power
 topic energy-sources-middle nuclear-and-solar-energy primary-or-secondary-source renewable-or-not
@@ -131,6 +134,7 @@ topic eulers-equations angular-acceleration-from-eulers-equations eulers-equatio
 topic evaporation-and-boiling boiling-and-pressure reading-a-boiling-curve what-speeds-evaporation
 topic explosions-and-recoil a-moving-body-that-splits bodies-pushed-apart recoil-of-a-gun
 topic faradays-law emf-from-a-change-of-flux emf-from-a-changing-field when-a-current-is-induced
+topic faradays-law-in-differential-form induced-electric-field-of-a-changing-field the-betatron the-faraday-disc
 topic faradays-law-with-calculus emf-from-a-changing-flux-by-calculus emf-of-a-rotating-coil-by-calculus induced-electric-fields
 topic finite-well-and-tunnelling finite-wells-and-tunnelling-facts penetration-depth tunnelling-probability
 topic first-law-of-thermodynamics energy-conservation-and-perpetual-motion first-law-calculations predicting-internal-energy-changes
@@ -195,6 +199,7 @@ topic gaokao-work-and-potential exam-question harder-exam-question
 topic gas-columns-and-pistons gas-in-a-piston-cylinder pressure-of-trapped-gas turning-a-tube-of-mercury
 topic gas-pressure-from-molecules molecular-speed-distribution what-gas-pressure-depends-on why-gases-exert-pressure
 topic gausss-law electric-flux-and-gausss-law field-of-a-charged-sphere field-of-a-line-and-a-plane
+topic gausss-law-in-differential-form charge-density-from-a-field field-inside-a-uniformly-charged-ball field-of-a-charged-slab
 topic generalized-coordinates choosing-generalized-coordinates counting-degrees-of-freedom holonomic-and-nonholonomic-constraints
 topic generating-alternating-current instantaneous-emf peak-emf-of-a-rotating-coil the-neutral-plane
 topic graphs-of-uniform-motion distance-from-a-v-t-graph faster-on-an-s-t-graph speed-from-an-s-t-graph
@@ -202,6 +207,7 @@ topic gravitation-with-calculus energy-of-an-orbit escape-speed field-inside-a-u
 topic gravitational-potential-energy height-from-potential-energy potential-energy-and-the-path potential-energy-gained-when-lifted
 topic gravity-at-a-height field-strength-at-a-height height-for-a-field-strength weight-at-a-height
 topic gravity-middle direction-and-centre-of-gravity mass-from-weight-middle weight-from-mass-middle
+topic h-field-and-linear-magnetic-materials boundary-conditions-for-b-and-h magnetic-susceptibility the-h-field
 topic half-life half-life-and-dating mass-left-after-decay nature-of-half-life
 topic hall-effect flowmeters-and-hall-sensors hall-voltage which-face-is-at-higher-potential
 topic hamiltons-equations hamiltons-equations-of-a-system phase-space-orbit-of-an-oscillator rate-of-change-of-a-momentum
@@ -248,10 +254,12 @@ topic limits-of-newtonian-mechanics range-of-newtonian-mechanics tiny-relativist
 topic linear-and-quadratic-drag drag-on-a-projectile speed-at-a-time-with-linear-drag terminal-speed-with-quadratic-drag
 topic liquid-pressure-middle connected-vessels features-of-liquid-pressure liquid-pressure-at-a-depth
 topic lorentz-force direction-of-the-lorentz-force size-of-the-lorentz-force the-lorentz-force-does-no-work
+topic lorentz-force-and-current-density crossed-electric-and-magnetic-fields current-density the-continuity-equation
 topic lorentz-transformations lorentz-factor lorentz-transformation-of-an-event simultaneity-by-lorentz-transformation
 topic loudness-and-amplitude loudness-in-decibels reading-waveforms what-sets-the-loudness
 topic magnetic-fields-and-field-lines field-of-a-loop-and-a-solenoid field-of-a-straight-wire magnetic-field-lines
 topic magnetic-flux-density-and-flux change-in-flux flux-density-from-force magnetic-flux
+topic magnetization-and-bound-currents bound-currents field-of-a-uniformly-magnetized-rod magnetic-dipole-moment
 topic magnets-middle earths-magnetic-field field-lines-of-magnets magnetic-poles
 topic mass-and-the-balance mass-as-a-property reading-a-balance using-a-balance
 topic mass-energy-in-reactions-and-decays energy-released-in-a-particle-decay threshold-energy two-body-decay-at-rest
@@ -272,6 +280,7 @@ topic measuring-volume measuring-cylinder-errors reading-a-measuring-cylinder vo
 topic mechanical-efficiency-middle efficiency-of-a-pulley-block efficiency-of-a-slope raising-mechanical-efficiency
 topic mechanical-energy-middle energy-change-in-motion pendulums-and-roller-coasters satellites-and-mechanical-energy
 topic melting-and-solidifying crystal-or-amorphous melting-absorbs-solidifying-releases reading-a-melting-curve
+topic method-of-images a-charge-near-a-grounded-plane charge-induced-on-a-grounded-plane image-in-a-grounded-sphere
 topic models-of-the-atom alpha-particle-scattering closest-approach-of-an-alpha-particle discovery-of-the-electron
 topic molecular-bonds-and-rotational-spectra bond-length-from-rotational-lines kinds-of-molecular-bond rotational-energy-levels
 topic molecular-kinetic-theory avogadro-number-calculations molecule-size-from-molar-volume oil-film-estimation
@@ -283,6 +292,7 @@ topic motion-and-reference-objects moving-or-at-rest relative-rest which-referen
 topic motion-of-charged-particles accelerated-through-a-potential-difference sideways-displacement time-and-acceleration-between-plates
 topic motion-with-drag acceleration-with-linear-drag terminal-speed-with-linear-drag the-shape-of-motion-with-drag
 topic motional-emf current-and-force-on-a-moving-rod emf-of-a-moving-rod right-hand-rule-for-a-moving-rod
+topic multipole-expansion field-of-a-dipole potential-of-a-dipole the-dipole-moment
 topic newtons-first-law forces-at-constant-velocity inertia resultant-force-and-motion
 topic newtons-first-law-middle explaining-with-inertia if-every-force-vanished the-slope-and-cart-experiment
 topic newtons-second-law acceleration-from-the-resultant-force driving-force-for-an-acceleration force-from-a-change-of-velocity
@@ -309,6 +319,8 @@ topic physical-and-torsion-pendulums period-of-a-physical-pendulum period-of-a-t
 topic pitch-and-frequency comparing-pitches frequency-of-a-vibration what-sets-the-pitch
 topic plane-mirror-images image-distance-in-a-plane-mirror properties-of-a-plane-mirror-image walking-towards-a-mirror
 topic poisson-brackets conserved-quantities-from-poisson-brackets rules-of-poisson-brackets value-of-a-poisson-bracket
+topic poissons-and-laplaces-equations potential-from-poissons-equation properties-of-laplaces-equation the-uniqueness-theorem
+topic polarization-and-bound-charges bound-surface-charge bound-volume-charge polarization
 topic polarization-and-lasers light-through-polarizers polarization-of-light properties-and-uses-of-lasers
 topic position-time-graphs distance-and-displacement-from-a-position-time-graph reading-a-position-time-graph velocity-from-a-position-time-graph
 topic postulates-of-special-relativity relativity-of-simultaneity speed-of-light-in-every-frame two-postulates
@@ -353,6 +365,7 @@ topic schrodinger-hydrogen-atom most-probable-radius probability-beyond-a-radius
 topic second-law-and-heat-engines entropy-and-irreversibility heat-engine-efficiency second-law-statements
 topic self-and-mutual-induction mutual-induction self-induced-emf self-induction-in-circuits
 topic sensors a-sensor-in-a-potential-divider sensing-elements sensors-in-circuits
+topic separation-of-variables fourier-series-for-the-boundary how-far-a-mode-reaches separable-solutions-in-a-slot
 topic series-circuits resistors-in-series series-circuit-from-a-reading voltage-divider
 topic shm-from-the-differential-equation amplitude-and-phase-from-initial-conditions period-from-the-equation-of-motion velocity-and-acceleration-at-a-time
 topic si-units-and-prefixes base-unit-to-prefix prefix-to-base-unit squared-and-cubed-units
@@ -401,7 +414,9 @@ topic uniform-field-and-potential-difference distance-along-the-field field-betw
 topic universal-gravitation gravitational-force-between-masses inverse-square-law surface-gravity-from-mass-and-radius
 topic uses-of-density hollow-ball identify-the-substance mass-or-volume-by-density
 topic uses-of-sound echolocation-of-a-bat information-or-energy sonar-depth
+topic vector-calculus-for-fields curl-of-a-field divergence-and-stokes-theorems divergence-of-a-field
 topic vector-components adding-vectors-by-components components-of-a-vector direction-from-components
+topic vector-potential b-from-a-vector-potential flux-from-the-vector-potential vector-potential-of-a-solenoid
 topic velocity-selector speed-a-selector-passes what-a-selector-selects which-way-a-particle-bends
 topic velocity-time-graphs acceleration-from-a-velocity-time-graph displacement-from-a-velocity-time-graph reading-a-velocity-time-graph
 topic vertical-circles over-a-hump slowest-speed-at-the-top tension-at-the-bottom
