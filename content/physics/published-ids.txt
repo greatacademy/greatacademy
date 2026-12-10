@@ -1,17 +1,21 @@
 course ap-physics-1
 course ap-physics-2
 course ap-physics-c-em
+course ap-physics-c-mechanics
 course physics
 course physics-hs-required
 course physics-hs-selective
 course physics-middle-1
 course physics-middle-2
+course university-physics-1
 topic acceleration acceleration-from-velocities final-velocity-from-acceleration speeding-up-or-slowing-down
 topic acceleration-time-graphs change-of-velocity-from-an-acceleration-time-graph motion-from-an-acceleration-time-graph
+topic adiabatic-processes pressure-after-an-adiabatic-change temperature-after-an-adiabatic-change work-in-an-adiabatic-process
 topic ammeters-and-voltmeters galvanometer-to-ammeter galvanometer-to-voltmeter how-meters-are-made
 topic amperes-law field-in-a-coaxial-cable field-inside-and-outside-a-long-wire field-of-a-solenoid-and-a-toroid
 topic angled-launch greatest-height-at-an-angle range-on-level-ground time-of-flight-at-an-angle
 topic angular-momentum angular-momentum-of-a-spinning-body conservation-of-angular-momentum discs-that-join-while-turning
+topic angular-momentum-as-a-vector angular-momentum-of-a-particle bullet-into-a-rod child-on-a-turntable
 topic angular-velocity angular-velocity-from-period period-and-frequency speed-in-a-circle
 topic apparent-weight acceleration-from-a-scale-reading overweight-and-weightlessness scale-reading-in-a-lift
 topic archimedes-principle-middle buoyancy-in-two-liquids buoyant-force-from-displaced-volume displaced-water-and-buoyancy
@@ -32,6 +36,7 @@ topic calculus-kinematics acceleration-as-a-second-derivative displacement-as-an
 topic cameras-projectors-and-magnifiers camera-projector-or-magnifier making-the-image-larger-or-smaller
 topic capacitance-of-capacitors capacitance-of-parallel-plates-from-gauss energy-density-of-an-electric-field spherical-and-cylindrical-capacitors
 topic capacitors capacitance-of-parallel-plates charge-on-a-capacitor energy-in-a-capacitor parallel-plate-changes
+topic carnot-cycles-and-refrigerators carnot-cycle-on-a-p-v-graph refrigerators-and-heat-pumps work-of-a-carnot-engine
 topic centre-of-mass centre-of-mass-of-three-masses centre-of-mass-of-two-masses mass-to-place-the-centre-of-mass
 topic centre-of-mass-by-integration centre-of-mass-of-a-rod-by-integration centre-of-mass-of-a-tapered-rod mass-of-a-rod-of-varying-density
 topic centripetal-acceleration centripetal-acceleration-from-angular-velocity centripetal-acceleration-from-speed direction-of-centripetal-acceleration
@@ -58,6 +63,7 @@ topic coulombs-law changing-the-charges-or-distance distance-for-a-coulomb-force
 topic current-and-ammeter-middle current-in-series-and-parallel reading-an-ammeter using-an-ammeter
 topic current-and-magnetism-middle electromagnets-and-relays oersted-experiment poles-of-a-solenoid
 topic cyclotron frequency-of-a-cyclotron maximum-energy-from-a-cyclotron turns-in-a-cyclotron
+topic damped-and-driven-oscillations amplitude-decay-with-damping damping-constant-from-a-graph resonance-and-the-q-factor
 topic damping-and-resonance effects-of-damping examples-of-damping-and-resonance resonance
 topic density density-from-mass-and-volume mass-from-density-and-volume volume-from-mass-and-density
 topic describing-alternating-current power-with-alternating-current reading-an-ac-graph rms-values
@@ -67,6 +73,7 @@ topic dispersion-and-colour colour-of-an-object-in-coloured-light dispersion-and
 topic displacement-time-graphs-of-shm amplitude-from-a-graph maximum-speed-from-a-graph period-from-a-graph
 topic distance-and-displacement displacement-along-a-line displacement-with-a-turn distance-with-a-turn
 topic doppler-effect doppler-facts frequency-from-a-moving-source frequency-heard-by-a-moving-listener
+topic dot-and-cross-products angle-between-vectors cross-product-and-torque dot-product-and-work
 topic double-slit-interference bright-or-dark-fringe changing-the-fringes fringe-spacing
 topic dynamic-circuit-analysis maximum-output-power meters-when-a-rheostat-changes rules-of-changing-circuits
 topic echoes distance-from-an-echo echo-from-a-moving-car hearing-an-echo-apart
@@ -90,12 +97,14 @@ topic electromagnetic-induction-middle the-generator when-is-a-current-induced w
 topic electromagnetic-waves-middle electromagnetic-wave-facts sending-information wavelength-and-frequency
 topic emf-and-internal-resistance current-and-terminal-voltage short-circuit-and-internal-resistance u-i-graph-of-a-source
 topic energy-and-momentum-of-em-waves intensity-of-an-em-wave momentum-and-energy-density-of-em-waves radiation-pressure
+topic energy-and-power-of-a-wave-on-a-string amplitude-for-a-wave-power how-wave-power-scales power-of-a-wave-on-a-string
 topic energy-conversion-efficiency efficiency-of-a-motor-lifting-a-load efficiency-of-an-electric-heater efficiency-of-an-electric-motor
 topic energy-dissipation-and-direction efficiency-of-an-energy-chain energy-dissipated-as-heat energy-is-conserved-but-degraded
 topic energy-in-shm maximum-speed-in-shm speed-at-a-displacement total-energy-of-an-oscillator
 topic energy-sources-and-sustainability energy-and-the-environment pumped-storage solar-panel-output wind-turbine-power
 topic energy-sources-middle nuclear-and-solar-energy primary-or-secondary-source renewable-or-not
 topic engine-efficiency-middle efficiency-of-an-engine efficiency-of-heating-water raising-engine-efficiency
+topic entropy-changes entropy-change-of-an-expanding-gas entropy-change-on-heating entropy-change-when-heat-flows
 topic equations-of-uniform-acceleration displacement-from-acceleration-and-time displacement-from-average-velocity velocity-from-displacement
 topic equilibrium-of-forces balancing-two-perpendicular-forces normal-force-when-pulled-at-an-angle tension-in-two-supporting-strings
 topic equipotential-surfaces equipotential-facts field-from-equipotential-spacing work-between-equipotentials
@@ -121,12 +130,14 @@ topic gas-pressure-from-molecules molecular-speed-distribution what-gas-pressure
 topic gausss-law electric-flux-and-gausss-law field-of-a-charged-sphere field-of-a-line-and-a-plane
 topic generating-alternating-current instantaneous-emf peak-emf-of-a-rotating-coil the-neutral-plane
 topic graphs-of-uniform-motion distance-from-a-v-t-graph faster-on-an-s-t-graph speed-from-an-s-t-graph
+topic gravitation-with-calculus energy-of-an-orbit escape-speed field-inside-a-uniform-sphere
 topic gravitational-potential-energy height-from-potential-energy potential-energy-and-the-path potential-energy-gained-when-lifted
 topic gravity-at-a-height field-strength-at-a-height height-for-a-field-strength weight-at-a-height
 topic gravity-middle direction-and-centre-of-gravity mass-from-weight-middle weight-from-mass-middle
 topic half-life half-life-and-dating mass-left-after-decay nature-of-half-life
 topic hall-effect flowmeters-and-hall-sensors hall-voltage which-face-is-at-higher-potential
 topic hearing-range-ultrasound-and-infrasound audible-ultrasound-or-infrasound hearing-ranges-of-animals
+topic heat-conduction conduction-through-layers rate-of-heat-conduction temperature-at-an-interface
 topic heat-engines-middle energy-in-the-strokes strokes-and-flywheel-turns which-stroke
 topic heat-value-middle fuel-needed-for-heat heat-from-burning-fuel meaning-of-heat-value
 topic heating-effect-and-motors joule-heating motor-held-still power-of-a-motor
@@ -148,6 +159,7 @@ topic joules-law-middle heat-from-joules-law heater-settings the-heating-effect-
 topic keplers-laws keplers-first-and-second-laws period-of-an-elliptical-orbit speeds-at-perihelion-and-aphelion
 topic kinetic-and-potential-energy-middle what-kinetic-energy-depends-on what-potential-energy-depends-on which-mechanical-energy
 topic kinetic-energy kinetic-energy-and-speed kinetic-energy-of-a-moving-body speed-from-kinetic-energy
+topic kinetic-theory-and-equipartition average-kinetic-energy-of-a-molecule molar-heat-capacities-of-gases rms-speed-of-gas-molecules
 topic law-of-reflection angle-between-the-rays angle-of-reflection
 topic lc-and-rlc-circuits angular-frequency-of-an-lc-circuit energy-in-an-lc-circuit resonance-of-an-rlc-circuit
 topic lc-oscillation-and-electromagnetic-waves lc-oscillation-and-em-waves period-of-an-lc-circuit wavelength-of-electromagnetic-waves
@@ -204,6 +216,7 @@ topic particles-and-frames-of-reference moments-and-intervals motion-depends-on-
 topic particles-in-a-bounded-field aimed-at-a-circular-field crossing-a-strip leaving-a-straight-boundary
 topic photoelectric-effect cutoff-frequency einsteins-photoelectric-equation laws-of-the-photoelectric-effect
 topic photon-momentum compton-effect force-of-light momentum-of-a-photon
+topic physical-and-torsion-pendulums period-of-a-physical-pendulum period-of-a-torsion-pendulum torsion-constant-from-a-period
 topic pitch-and-frequency comparing-pitches frequency-of-a-vibration what-sets-the-pitch
 topic plane-mirror-images image-distance-in-a-plane-mirror properties-of-a-plane-mirror-image walking-towards-a-mirror
 topic polarization-and-lasers light-through-polarizers polarization-of-light properties-and-uses-of-lasers
@@ -232,6 +245,7 @@ topic resistance-middle rheostat-connections units-of-resistance what-resistance
 topic resistivity resistance-from-resistivity resistivity-from-measurements stretching-a-wire
 topic resultant-force force-for-a-given-resultant resultant-along-a-line resultant-of-perpendicular-forces
 topic rods-on-rails charge-through-a-rod-circuit heat-from-a-moving-rod terminal-speed-of-a-rod
+topic rolling-without-slipping acceleration-of-a-rolling-body energy-of-a-rolling-body friction-on-a-rolling-body which-rolls-down-first
 topic rotational-equilibrium balancing-a-see-saw force-to-balance-a-lever weight-of-a-uniform-beam
 topic rotational-kinematics angle-turned-while-accelerating angular-acceleration-from-angular-velocities turns-before-stopping
 topic rotational-kinetic-energy kinetic-energy-of-a-rolling-body kinetic-energy-of-a-spinning-body speed-after-rolling-down-a-slope
@@ -241,6 +255,7 @@ topic second-law-and-heat-engines entropy-and-irreversibility heat-engine-effici
 topic self-and-mutual-induction mutual-induction self-induced-emf self-induction-in-circuits
 topic sensors a-sensor-in-a-potential-divider sensing-elements sensors-in-circuits
 topic series-circuits resistors-in-series series-circuit-from-a-reading voltage-divider
+topic shm-from-the-differential-equation amplitude-and-phase-from-initial-conditions period-from-the-equation-of-motion velocity-and-acceleration-at-a-time
 topic si-units-and-prefixes base-unit-to-prefix prefix-to-base-unit squared-and-cubed-units
 topic significant-figures counting-significant-figures rounding-to-significant-figures significant-figures-in-calculations
 topic simple-harmonic-motion acceleration-in-shm maximum-acceleration-in-shm where-in-the-oscillation
@@ -256,6 +271,7 @@ topic spherical-mirrors focal-length-of-a-spherical-mirror the-mirror-equation u
 topic spring-balance-and-elastic-force reading-a-spring-balance stretch-of-a-spring-middle using-a-spring-balance
 topic standing-waves frequency-of-a-harmonic nodes-and-antinodes wavelength-of-a-harmonic
 topic standing-waves-in-pipes fundamental-of-a-closed-pipe fundamental-of-an-open-pipe harmonics-of-pipes
+topic static-equilibrium-of-extended-bodies beam-hinged-to-a-wall ladder-against-a-smooth-wall plank-on-two-supports
 topic stopping-distance braking-distance thinking-distance total-stopping-distance
 topic stopping-voltage-and-photoelectric-graphs kinetic-energy-frequency-graph reading-photocurrent-curves stopping-voltage
 topic straight-line-propagation light-sources pinhole-image-size straight-reflection-or-refraction
@@ -267,6 +283,7 @@ topic temperature-and-thermometers clinical-thermometer reading-a-thermometer us
 topic the-eye-and-correcting-sight short-and-long-sight the-eye-as-a-camera
 topic the-motor-effect force-on-a-side-of-a-coil moving-coil-meter turning-of-a-coil
 topic the-wave-equation speed-from-frequency-and-wavelength wavelength-from-a-count-of-oscillations wavelength-from-speed-and-frequency
+topic thermal-expansion linear-thermal-expansion overflow-from-a-heated-container volume-thermal-expansion
 topic thermodynamic-processes first-law-on-a-p-v-graph naming-gas-processes work-from-a-p-v-graph
 topic thin-film-interference air-wedge-fringes antireflection-coating thin-film-colours
 topic thin-lens-equation images-in-a-diverging-lens magnification-of-a-lens the-thin-lens-equation

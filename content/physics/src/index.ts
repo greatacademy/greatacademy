@@ -304,6 +304,25 @@ import {
 import { errorsInMeasurement, measurementAndUncertainty } from "./topics/uncertainty.ts";
 import { equationsOfUniformAcceleration, freeFall, stoppingDistance, thrownUpwards } from "./topics/uniform-acceleration.ts";
 import { convertingSpeedUnits, siUnitsAndPrefixes } from "./topics/units.ts";
+import {
+  angularMomentumAsAVector,
+  dampedAndDrivenOscillations,
+  dotAndCrossProducts,
+  energyAndPowerOfAWaveOnAString,
+  gravitationWithCalculus,
+  physicalAndTorsionPendulums,
+  rollingWithoutSlipping,
+  shmFromTheDifferentialEquation,
+  staticEquilibriumOfExtendedBodies,
+} from "./topics/university-mechanics.ts";
+import {
+  adiabaticProcesses,
+  carnotCyclesAndRefrigerators,
+  entropyChanges,
+  heatConduction,
+  kineticTheoryAndEquipartition,
+  thermalExpansion,
+} from "./topics/university-thermal.ts";
 import { scalarsAndVectors, vectorComponents } from "./topics/vectors.ts";
 import {
   dopplerEffect,
@@ -613,6 +632,21 @@ export const physics: SubjectDef = {
     lcCircuits,
     maxwellsEquations,
     emWaveEnergy,
+    dotAndCrossProducts,
+    rollingWithoutSlipping,
+    angularMomentumAsAVector,
+    shmFromTheDifferentialEquation,
+    physicalAndTorsionPendulums,
+    dampedAndDrivenOscillations,
+    gravitationWithCalculus,
+    staticEquilibriumOfExtendedBodies,
+    energyAndPowerOfAWaveOnAString,
+    thermalExpansion,
+    heatConduction,
+    kineticTheoryAndEquipartition,
+    adiabaticProcesses,
+    entropyChanges,
+    carnotCyclesAndRefrigerators,
   ],
   courses: physicsCourses,
   checkers: physicsCheckers,

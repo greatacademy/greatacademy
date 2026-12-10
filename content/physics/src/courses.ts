@@ -1190,6 +1190,144 @@ export const physicsCourses: readonly CourseDef[] = [
     ],
   },
   {
+    id: "ap-physics-c-mechanics",
+    title: t("AP Physics C: Mechanics", "AP 物理 C：力学"),
+    description: t(
+      "The calculus-based AP course of mechanics in the order of its course and exam description: kinematics, dynamics, energy, momentum, rotation and oscillations.",
+      "以微积分为基础的 AP 力学课程，按其课程与考试说明的顺序：运动学、动力学、能量、动量、转动和振动。",
+    ),
+    group: t("AP", "AP"),
+    requires: [{ subject: "math", course: "ap-calculus-ab", alongside: true }],
+    units: [
+      {
+        title: t("Kinematics", "运动学"),
+        modules: [
+          {
+            title: t("Motion in one dimension", "直线运动"),
+            topics: ["distance-and-displacement", "average-velocity", "acceleration", "equations-of-uniform-acceleration", "free-fall"],
+          },
+          {
+            title: t("Graphs and calculus", "图像与微积分"),
+            topics: ["position-time-graphs", "velocity-time-graphs", "acceleration-time-graphs", "calculus-kinematics"],
+          },
+          {
+            title: t("Motion in two dimensions", "平面运动"),
+            topics: ["vector-components", "relative-velocity", "horizontal-launch", "angled-launch"],
+          },
+        ],
+      },
+      {
+        title: t("Force and Translational Dynamics", "力与平动动力学"),
+        modules: [
+          {
+            title: t("Newton's laws", "牛顿运动定律"),
+            topics: ["newtons-first-law", "newtons-second-law", "newtons-third-law"],
+          },
+          {
+            title: t("Kinds of force", "各种力"),
+            topics: ["hookes-law", "friction", "equilibrium-of-forces", "forces-on-a-slope", "slopes-with-friction", "connected-bodies"],
+          },
+          {
+            title: t("Resistive forces", "阻力"),
+            topics: ["motion-with-drag"],
+          },
+          {
+            title: t("Circular motion", "圆周运动"),
+            topics: ["angular-velocity", "centripetal-acceleration", "centripetal-force", "vertical-circles", "banked-curves"],
+          },
+        ],
+      },
+      {
+        title: t("Work, Energy and Power", "功、能与功率"),
+        modules: [
+          {
+            title: t("Work and energy", "功和能"),
+            topics: [
+              "work-done-by-a-force",
+              "kinetic-energy",
+              "work-energy-theorem",
+              "gravitational-potential-energy",
+              "elastic-potential-energy",
+            ],
+          },
+          {
+            title: t("Variable forces and potential energy", "变力与势能"),
+            topics: ["work-by-a-variable-force", "potential-energy-and-force"],
+          },
+          {
+            title: t("Conservation of energy and power", "能量守恒与功率"),
+            topics: ["conservation-of-mechanical-energy", "power"],
+          },
+        ],
+      },
+      {
+        title: t("Linear Momentum", "动量"),
+        modules: [
+          {
+            title: t("Momentum and impulse", "动量与冲量"),
+            topics: ["momentum", "impulse", "impulse-by-integration"],
+          },
+          {
+            title: t("Conservation of momentum", "动量守恒"),
+            topics: ["conservation-of-momentum", "elastic-and-inelastic-collisions", "explosions-and-recoil"],
+          },
+        ],
+      },
+      {
+        title: t("Torque and Rotational Dynamics", "力矩与转动动力学"),
+        modules: [
+          {
+            title: t("Rotational kinematics", "转动运动学"),
+            topics: ["rotational-kinematics"],
+          },
+          {
+            title: t("Torque and centre of mass", "力矩与质心"),
+            topics: ["torque", "dot-and-cross-products", "rotational-equilibrium", "centre-of-mass", "centre-of-mass-by-integration"],
+          },
+          {
+            title: t("Rotational dynamics", "转动动力学"),
+            topics: ["moment-of-inertia", "moment-of-inertia-by-integration", "newtons-second-law-for-rotation"],
+          },
+        ],
+      },
+      {
+        title: t("Energy and Momentum of Rotating Systems", "转动系统的能量与动量"),
+        modules: [
+          {
+            title: t("Rotational energy and rolling", "转动动能与滚动"),
+            topics: ["rotational-kinetic-energy", "rolling-without-slipping"],
+          },
+          {
+            title: t("Angular momentum", "角动量"),
+            topics: ["angular-momentum", "angular-momentum-as-a-vector"],
+          },
+          {
+            title: t("Orbits", "轨道运动"),
+            topics: ["universal-gravitation", "satellite-orbits", "keplers-laws", "gravitation-with-calculus"],
+          },
+        ],
+      },
+      {
+        title: t("Oscillations", "振动"),
+        modules: [
+          {
+            title: t("Simple harmonic motion", "简谐运动"),
+            topics: ["simple-harmonic-motion", "mass-on-a-spring", "simple-pendulum", "energy-in-shm"],
+          },
+          {
+            title: t("Oscillators with calculus", "用微积分描述振动"),
+            topics: [
+              "shm-from-the-differential-equation",
+              "physical-and-torsion-pendulums",
+              "damping-and-resonance",
+              "damped-and-driven-oscillations",
+            ],
+          },
+        ],
+      },
+    ],
+  },
+  {
     id: "ap-physics-c-em",
     title: t("AP Physics C: Electricity and Magnetism", "AP 物理 C：电磁学"),
     description: t(
@@ -1292,6 +1430,227 @@ export const physicsCourses: readonly CourseDef[] = [
           {
             title: t("Inductance", "电感"),
             topics: ["self-and-mutual-induction", "inductance-and-rl-circuits", "lc-and-rlc-circuits"],
+          },
+        ],
+      },
+    ],
+  },
+  {
+    id: "university-physics-1",
+    title: t("University Physics I", "大学物理 I"),
+    description: t(
+      "The first calculus-based university course: mechanics, gravitation, fluids, oscillations and waves, and heat and thermodynamics.",
+      "以微积分为基础的第一门大学物理课程：力学、万有引力、流体、振动和波、热学与热力学。",
+    ),
+    group: t("University", "大学"),
+    requires: [{ subject: "math", course: "calculus-i" }],
+    units: [
+      {
+        title: t("Vectors and Kinematics", "矢量与运动学"),
+        modules: [
+          {
+            title: t("Motion in one dimension", "直线运动"),
+            topics: ["distance-and-displacement", "average-velocity", "acceleration", "equations-of-uniform-acceleration", "free-fall"],
+          },
+          {
+            title: t("Graphs and calculus", "图像与微积分"),
+            topics: ["position-time-graphs", "velocity-time-graphs", "acceleration-time-graphs", "calculus-kinematics"],
+          },
+          {
+            title: t("Motion in two dimensions", "平面运动"),
+            topics: ["vector-components", "relative-velocity", "horizontal-launch", "angled-launch"],
+          },
+        ],
+      },
+      {
+        title: t("Force and Translational Dynamics", "力与平动动力学"),
+        modules: [
+          {
+            title: t("Newton's laws", "牛顿运动定律"),
+            topics: ["newtons-first-law", "newtons-second-law", "newtons-third-law"],
+          },
+          {
+            title: t("Kinds of force", "各种力"),
+            topics: ["hookes-law", "friction", "equilibrium-of-forces", "forces-on-a-slope", "slopes-with-friction", "connected-bodies"],
+          },
+          {
+            title: t("Resistive forces", "阻力"),
+            topics: ["motion-with-drag"],
+          },
+          {
+            title: t("Circular motion", "圆周运动"),
+            topics: ["angular-velocity", "centripetal-acceleration", "centripetal-force", "vertical-circles", "banked-curves"],
+          },
+        ],
+      },
+      {
+        title: t("Work, Energy and Power", "功、能与功率"),
+        modules: [
+          {
+            title: t("Work and energy", "功和能"),
+            topics: [
+              "work-done-by-a-force",
+              "kinetic-energy",
+              "work-energy-theorem",
+              "gravitational-potential-energy",
+              "elastic-potential-energy",
+            ],
+          },
+          {
+            title: t("Variable forces and potential energy", "变力与势能"),
+            topics: ["work-by-a-variable-force", "potential-energy-and-force"],
+          },
+          {
+            title: t("Conservation of energy and power", "能量守恒与功率"),
+            topics: ["conservation-of-mechanical-energy", "power"],
+          },
+        ],
+      },
+      {
+        title: t("Linear Momentum", "动量"),
+        modules: [
+          {
+            title: t("Momentum and impulse", "动量与冲量"),
+            topics: ["momentum", "impulse", "impulse-by-integration"],
+          },
+          {
+            title: t("Conservation of momentum", "动量守恒"),
+            topics: ["conservation-of-momentum", "elastic-and-inelastic-collisions", "explosions-and-recoil"],
+          },
+        ],
+      },
+      {
+        title: t("Rotation and Angular Momentum", "转动与角动量"),
+        modules: [
+          {
+            title: t("Rotational kinematics", "转动运动学"),
+            topics: ["rotational-kinematics"],
+          },
+          {
+            title: t("Torque and centre of mass", "力矩与质心"),
+            topics: ["torque", "dot-and-cross-products", "rotational-equilibrium", "centre-of-mass", "centre-of-mass-by-integration"],
+          },
+          {
+            title: t("Rotational dynamics", "转动动力学"),
+            topics: ["moment-of-inertia", "moment-of-inertia-by-integration", "newtons-second-law-for-rotation"],
+          },
+          {
+            title: t("Rotational energy and rolling", "转动动能与滚动"),
+            topics: ["rotational-kinetic-energy", "rolling-without-slipping"],
+          },
+          {
+            title: t("Angular momentum", "角动量"),
+            topics: ["angular-momentum", "angular-momentum-as-a-vector"],
+          },
+        ],
+      },
+      {
+        title: t("Equilibrium and Elasticity", "平衡与弹性"),
+        modules: [
+          {
+            title: t("Static equilibrium", "静力平衡"),
+            topics: ["static-equilibrium-of-extended-bodies"],
+          },
+          {
+            title: t("Elasticity", "弹性"),
+            topics: ["stress-strain-and-youngs-modulus"],
+          },
+        ],
+      },
+      {
+        title: t("Gravitation", "万有引力"),
+        modules: [
+          {
+            title: t("Gravitation and orbits", "万有引力与轨道"),
+            topics: ["universal-gravitation", "gravity-at-a-height", "satellite-orbits", "keplers-laws", "gravitation-with-calculus"],
+          },
+        ],
+      },
+      {
+        title: t("Fluid Mechanics", "流体力学"),
+        modules: [
+          {
+            title: t("Fluid statics", "流体静力学"),
+            topics: ["density", "pressure", "pressure-in-a-liquid", "buoyancy"],
+          },
+          {
+            title: t("Fluid dynamics", "流体动力学"),
+            topics: ["continuity-equation", "bernoullis-equation"],
+          },
+        ],
+      },
+      {
+        title: t("Oscillations", "振动"),
+        modules: [
+          {
+            title: t("Simple harmonic motion", "简谐运动"),
+            topics: ["simple-harmonic-motion", "mass-on-a-spring", "simple-pendulum", "energy-in-shm"],
+          },
+          {
+            title: t("Oscillators with calculus", "用微积分描述振动"),
+            topics: [
+              "shm-from-the-differential-equation",
+              "physical-and-torsion-pendulums",
+              "damping-and-resonance",
+              "damped-and-driven-oscillations",
+            ],
+          },
+        ],
+      },
+      {
+        title: t("Waves and Sound", "波与声"),
+        modules: [
+          {
+            title: t("Waves on strings", "弦上的波"),
+            topics: [
+              "wave-properties",
+              "the-wave-equation",
+              "wave-graphs",
+              "wave-speed-on-a-string",
+              "energy-and-power-of-a-wave-on-a-string",
+            ],
+          },
+          {
+            title: t("Superposition and sound", "叠加与声波"),
+            topics: [
+              "superposition-and-interference",
+              "standing-waves",
+              "standing-waves-in-pipes",
+              "doppler-effect",
+              "intensity-of-a-wave",
+            ],
+          },
+        ],
+      },
+      {
+        title: t("Temperature, Heat and Kinetic Theory", "温度、热量与分子动理论"),
+        modules: [
+          {
+            title: t("Temperature and heat", "温度与热量"),
+            topics: [
+              "molecular-kinetic-theory",
+              "brownian-motion-and-molecular-forces",
+              "temperature-and-internal-energy",
+              "thermal-expansion",
+              "heat-conduction",
+            ],
+          },
+          {
+            title: t("Ideal gases", "理想气体"),
+            topics: ["gas-pressure-from-molecules", "ideal-gas-law"],
+          },
+        ],
+      },
+      {
+        title: t("Thermodynamics", "热力学"),
+        modules: [
+          {
+            title: t("The first law", "热力学第一定律"),
+            topics: ["first-law-of-thermodynamics", "thermodynamic-processes", "kinetic-theory-and-equipartition", "adiabatic-processes"],
+          },
+          {
+            title: t("The second law", "热力学第二定律"),
+            topics: ["second-law-and-heat-engines", "entropy-changes", "carnot-cycles-and-refrigerators"],
           },
         ],
       },
