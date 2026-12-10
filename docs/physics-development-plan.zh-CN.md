@@ -93,9 +93,11 @@ AP 物理 1 的流体也已完成：密度、压强、液体内部的压强、�
 
 转动和振动也已完成：力矩、转动平衡、质心、转动惯量、转动的运动学、转动的牛顿第二定律、转动动能和角动量（`rotation.ts`），杠杆和横梁由 `libs/subject-physics/src/rotation-figures.ts` 绘制；简谐运动、弹簧振子、单摆、简谐运动的能量、简谐运动的位移–时间图像、阻尼与共振（`oscillations.ts`）。
 
-### P1.6 课程（S）
+### P1.6 课程（S，力学部分已完成）
 
 `content/physics/src/courses.ts` 中的 `physics`、`physics-hs-required` 和 `ap-physics-1`，各按其标准的顺序列出单元，并写明对数学的要求（[设计 §7.2](physics-curriculum.zh-CN.md#72-总表)）；各课程的其他单元由后续阶段加入。
+
+三门课程已按目前完成的力学内容写好：`physics-hs-required` 按必修模块的顺序，`ap-physics-1` 按其课程与考试说明的顺序，从运动学到流体。
 
 ### P1.7 模拟、审阅和试点（M，等待人员）
 

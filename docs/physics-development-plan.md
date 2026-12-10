@@ -93,9 +93,11 @@ The fluids of AP Physics 1 are done as well: density, pressure, pressure in a li
 
 So are rotation and oscillations: torque, rotational equilibrium, centre of mass, moment of inertia, rotational kinematics, Newton's second law for rotation, rotational kinetic energy and angular momentum (`rotation.ts`), with beams and levers drawn by `libs/subject-physics/src/rotation-figures.ts`; simple harmonic motion, a mass on a spring, the simple pendulum, energy in simple harmonic motion, its displacement–time graphs, and damping and resonance (`oscillations.ts`).
 
-### P1.6 Courses (S)
+### P1.6 Courses (S, done for mechanics)
 
 `physics`, `physics-hs-required` and `ap-physics-1` in `content/physics/src/courses.ts`, each with its units in the order of its standard and its requirements of mathematics ([design §7.2](physics-curriculum.md#72-summary)); the other units of each course are added by later stages.
+
+The three courses are written with the mechanics done so far: `physics-hs-required` in the order of the required modules, `ap-physics-1` in the order of its course and exam description, from kinematics to fluids.
 
 ### P1.7 Simulation, Review and Pilot (M, waiting for people)
 
