@@ -670,6 +670,13 @@ describe("rational expressions in lowest terms", () => {
   ])("judges %s as %s", (expr, response, lowest) => {
     expect(accepts("expression", { expr, form: "lowest" }, response)).toBe(lowest);
   });
+
+  it("says an equal answer with a negative exponent must lose it, and other answers not in lowest terms must be reduced", () => {
+    const feedback = (response: string) => verdict("expression", { expr: "\\frac{36x^{2}}{y}", form: "lowest" }, response).feedback?.en;
+    expect(feedback("36x^2y^{-1}")).toContain("negative exponents");
+    expect(feedback("36x^{2}y^{(-1)}")).toContain("negative exponents");
+    expect(feedback("\\frac{36x^{3}}{xy}")).toContain("lowest terms");
+  });
 });
 
 describe("fractional exponents", () => {

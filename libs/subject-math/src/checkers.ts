@@ -46,6 +46,10 @@ const feedback = {
   ),
   expression: t("Write an expression, not an equation.", "请写出表达式，而不是等式。"),
   constant: t("Add the constant of integration, $+ C$.", "请加上积分常数 $+ C$。"),
+  negativeExponent: t(
+    "Write the answer without negative exponents: $x^{-k} = \\frac{1}{x^{k}}$, so move each such power to the denominator.",
+    "请不要用负指数表示结果：$x^{-k} = \\frac{1}{x^{k}}$，把这样的幂移到分母。",
+  ),
   lowestTermsExpression: t(
     "Write the answer as one fraction in lowest terms: cancel every common factor of the numerator and the denominator.",
     "请写成一个最简分式：约去分子与分母的所有公因式。",
@@ -247,7 +251,8 @@ export const expressionChecker: Checker = {
     if (!equivalent(parsed, target, e.positive === true)) return wrong();
     if (e.form === "simplified" && !isSimplifiedExpression(parsed)) return wrong(feedback.simplify);
     if (e.form === "radical" && !isSimplifiedRadical(parsed)) return wrong(feedback.radicalForm);
-    if (e.form === "lowest" && !isLowestTerms(parsed)) return wrong(feedback.lowestTermsExpression);
+    if (e.form === "lowest" && !isLowestTerms(parsed))
+      return wrong(hasNegativeExponent(parsed) ? feedback.negativeExponent : feedback.lowestTermsExpression);
     if (e.form === "vertex" && !isVertexForm(parsed)) return wrong(feedback.vertexForm);
     return { correct: true };
   },
@@ -256,6 +261,15 @@ export const expressionChecker: Checker = {
     return !isRelation(parsed) && equivalent(parsed, parseExpression(mistake), obj(expected).positive === true);
   },
 };
+
+/** hasNegativeExponent tells whether node raises something to a negative number, as in y^{-1}. */
+function hasNegativeExponent(node: Node): boolean {
+  if (node.k === "pow") {
+    const b = unwrap(node.b);
+    if (b.k === "neg" || (b.k === "num" && b.v.sign() < 0)) return true;
+  }
+  return Object.values(node).some((v) => typeof v === "object" && v !== null && "k" in v && hasNegativeExponent(v as Node));
+}
 
 /**
  * functionChecker accepts an expression equal, as a function, to expected.expr
