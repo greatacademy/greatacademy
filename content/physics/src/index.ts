@@ -52,6 +52,14 @@ import {
   slopesWithFriction,
 } from "./topics/forces-2.ts";
 import { compositionOfForces } from "./topics/forces-3.ts";
+import {
+  changesOfStateAround,
+  condensation,
+  evaporationAndBoiling,
+  meltingAndSolidifying,
+  sublimationAndDeposition,
+  temperatureAndThermometers,
+} from "./topics/heat-middle.ts";
 import { accelerationTimeGraphs, chasingAndMeeting, framesOfReference, ratiosInUniformAcceleration } from "./topics/kinematics-2.ts";
 import {
   convexAndConcaveLenses,
@@ -67,6 +75,7 @@ import {
   speedOfLight,
   straightLinePropagation,
 } from "./topics/light.ts";
+import { massAndBalance, measuringDensity, measuringVolume, usesOfDensity } from "./topics/mass-and-density.ts";
 import { significantFigures } from "./topics/measurement.ts";
 import { conservationOfMomentum, elasticAndInelasticCollisions, explosionsAndRecoil, impulse, momentum } from "./topics/momentum.ts";
 import { acceleration, averageSpeed, averageVelocity, distanceAndDisplacement } from "./topics/motion-1d.ts";
@@ -242,6 +251,16 @@ export const physics: SubjectDef = {
     reflectionRefractionAndDiffraction,
     dopplerEffect,
     intensityOfAWave,
+    temperatureAndThermometers,
+    meltingAndSolidifying,
+    evaporationAndBoiling,
+    condensation,
+    sublimationAndDeposition,
+    changesOfStateAround,
+    massAndBalance,
+    measuringVolume,
+    measuringDensity,
+    usesOfDensity,
   ],
   courses: physicsCourses,
   checkers: physicsCheckers,

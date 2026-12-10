@@ -9,7 +9,10 @@ export const physicsCourses: readonly CourseDef[] = [
   {
     id: "physics-middle-1",
     title: t("Middle School Physics I", "初中物理（一）"),
-    description: t("The first year of middle school physics, grade 8: sound and light.", "初中物理第一年（八年级）：声现象和光现象。"),
+    description: t(
+      "The first year of middle school physics, grade 8: sound, changes of state, light, and mass and density.",
+      "初中物理第一年（八年级）：声现象、物态变化、光现象、质量与密度。",
+    ),
     group: middleSchool,
     requires: [{ subject: "math", course: "6th-grade-math" }],
     units: [
@@ -25,6 +28,19 @@ export const physicsCourses: readonly CourseDef[] = [
             topics: ["pitch-and-frequency", "loudness-and-amplitude", "timbre", "hearing-range-ultrasound-and-infrasound"],
           },
           { title: t("Noise and uses of sound", "噪声与声的利用"), topics: ["noise-and-its-control", "uses-of-sound"] },
+        ],
+      },
+      {
+        title: t("Changes of State", "物态变化"),
+        modules: [
+          {
+            title: t("Temperature, melting and boiling", "温度、熔化与沸腾"),
+            topics: ["temperature-and-thermometers", "melting-and-solidifying", "evaporation-and-boiling"],
+          },
+          {
+            title: t("Condensation and sublimation", "液化与升华"),
+            topics: ["condensation", "sublimation-and-deposition", "changes-of-state-in-daily-life"],
+          },
         ],
       },
       {
@@ -53,6 +69,16 @@ export const physicsCourses: readonly CourseDef[] = [
               "the-eye-and-correcting-sight",
             ],
           },
+        ],
+      },
+      {
+        title: t("Mass and Density", "质量与密度"),
+        modules: [
+          {
+            title: t("Mass and volume", "质量与体积"),
+            topics: ["si-units-and-prefixes", "mass-and-the-balance", "measuring-volume"],
+          },
+          { title: t("Density", "密度"), topics: ["density", "measuring-density", "uses-of-density"] },
         ],
       },
     ],

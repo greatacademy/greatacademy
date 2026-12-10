@@ -118,7 +118,7 @@ The three courses are written with the mechanics done so far: `physics-hs-requir
 
 Stages 2 to 5 follow [design §14](physics-curriculum.md#14-order-of-work). Each course is done when every topic of its outline is written to the teaching standard, its generators pass their samples, the audit finds no gap against its outline, and its figures are drawn.
 
-Stage 2 is begun with `physics-middle-1`, the grade 8 course: sound (how sound is produced and travels, echoes, pitch, loudness, timbre, ultrasound and infrasound, noise, uses of sound; `sound.ts`) and light (straight-line propagation, the speed of light, reflection, plane mirrors, refraction, lenses and their images, cameras and the eye, dispersion and colour, invisible light; `light.ts`), with mirrors, lenses and waveforms drawn by `libs/subject-physics/src/optics-figures.ts`.
+Stage 2 is begun with `physics-middle-1`, the grade 8 course: sound (how sound is produced and travels, echoes, pitch, loudness, timbre, ultrasound and infrasound, noise, uses of sound; `sound.ts`) and light (straight-line propagation, the speed of light, reflection, plane mirrors, refraction, lenses and their images, cameras and the eye, dispersion and colour, invisible light; `light.ts`), with mirrors, lenses and waveforms drawn by `libs/subject-physics/src/optics-figures.ts`. Changes of state (thermometers, melting and boiling curves, condensation, sublimation; `heat-middle.ts`) and mass and density (the balance, the measuring cylinder, measuring and using density; `mass-and-density.ts`) follow, with thermometers, balances and measuring cylinders drawn by `libs/subject-physics/src/lab-figures.ts`.
 
 ## 5. Across All Stages
 
