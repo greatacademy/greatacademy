@@ -2510,7 +2510,7 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Gauss's law in differential form", "微分形式的高斯定理"),
-            topics: ["gausss-law-in-differential-form"],
+            topics: ["gausss-law-in-differential-form", "electrostatic-energy-of-charges", "forces-on-conductor-surfaces"],
           },
         ],
       },
@@ -2519,7 +2519,13 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Poisson's equation and its solutions", "泊松方程及其解法"),
-            topics: ["poissons-and-laplaces-equations", "method-of-images", "separation-of-variables", "multipole-expansion"],
+            topics: [
+              "poissons-and-laplaces-equations",
+              "method-of-images",
+              "separation-of-variables",
+              "multipole-expansion",
+              "conducting-sphere-in-a-uniform-field",
+            ],
           },
         ],
       },
@@ -2528,7 +2534,7 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Dielectrics", "电介质"),
-            topics: ["polarization-and-bound-charges", "displacement-field-and-linear-dielectrics"],
+            topics: ["polarization-and-bound-charges", "displacement-field-and-linear-dielectrics", "dielectric-sphere-in-a-uniform-field"],
           },
         ],
       },
@@ -2545,6 +2551,8 @@ export const physicsCourses: readonly CourseDef[] = [
               "lorentz-force-and-current-density",
               "amperes-law-in-differential-form",
               "vector-potential",
+              "magnetic-dipoles-in-fields",
+              "magnetic-moment-of-spinning-charges",
             ],
           },
         ],

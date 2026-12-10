@@ -79,6 +79,7 @@ topic comparing-s-t-and-v-t-graphs-middle average-speed-from-a-v-t-graph motion-
 topic composition-and-resolution-of-forces range-of-a-resultant resultant-of-two-forces-at-an-angle tension-in-two-ropes-holding-a-load
 topic compton-scattering compton-shift energy-of-a-compton-scattered-photon scattering-angle-from-the-compton-shift
 topic condensation condensation-in-daily-life which-side-the-mist-forms
+topic conducting-sphere-in-a-uniform-field dipole-moment-of-a-sphere-in-a-field field-at-the-surface-of-the-sphere induced-charge-on-a-sphere-in-a-field
 topic conductors-in-electrostatic-equilibrium charges-on-conducting-shells field-around-a-conducting-shell properties-of-conductors
 topic conical-pendulum period-of-a-conical-pendulum speed-of-a-conical-pendulum tension-in-a-conical-pendulum
 topic connected-bodies acceleration-of-a-pulley-system force-between-connected-bodies tension-in-a-pulley-string
@@ -109,6 +110,7 @@ topic density-by-weighing-in-liquids-middle density-of-a-solid-by-weighing readi
 topic density-from-graphs-middle comparing-densities-on-a-graph-middle container-and-liquid-graph-middle density-from-an-m-v-graph-middle
 topic density-of-mixtures-middle density-of-an-alloy-middle equal-volumes-or-equal-masses-middle mass-of-each-metal-middle
 topic describing-alternating-current power-with-alternating-current reading-an-ac-graph rms-values
+topic dielectric-sphere-in-a-uniform-field bound-charge-on-a-dielectric-sphere field-inside-a-dielectric-sphere polarization-of-a-dielectric-sphere
 topic dielectrics capacitance-with-a-dielectric how-dielectrics-work partly-filled-capacitor
 topic diffraction-of-light interference-or-diffraction-pattern single-slit-diffraction-pattern when-light-diffracts
 topic diffusion-and-random-walks diffusion-coefficient-of-a-gas ficks-law random-walk-spreading
@@ -150,6 +152,7 @@ topic electrical-power electrical-power-formulas kilowatt-hours rated-and-actual
 topic electrical-power-middle power-from-voltage-and-current rated-and-actual-power-middle which-lamp-is-brighter
 topic electromagnetic-induction-middle the-generator when-is-a-current-induced which-electromagnetic-principle
 topic electromagnetic-waves-middle electromagnetic-wave-facts sending-information wavelength-and-frequency
+topic electrostatic-energy-of-charges energy-of-a-charged-sphere-or-shell energy-of-point-charges work-to-bring-in-a-charge
 topic emf-and-internal-resistance current-and-terminal-voltage short-circuit-and-internal-resistance u-i-graph-of-a-source
 topic emission-absorption-and-selection-rules electric-dipole-selection-rules lifetime-of-an-excited-state spontaneous-and-stimulated-emission
 topic energetics-of-fission-and-fusion coulomb-barrier-for-fusion energy-from-fission energy-from-fusion
@@ -191,6 +194,7 @@ topic forces-and-changes-of-motion-middle balanced-or-unbalanced-forces how-the-
 topic forces-between-parallel-currents field-of-one-wire-at-the-other forces-between-currents-are-equal parallel-currents-attract
 topic forces-from-several-charges direction-of-the-net-force net-force-from-two-charges where-the-forces-balance
 topic forces-on-a-slope acceleration-down-a-smooth-slope components-of-weight-on-a-slope force-to-hold-a-body-on-a-smooth-slope
+topic forces-on-conductor-surfaces electrostatic-pressure field-just-outside-a-conductor force-between-capacitor-plates
 topic foucault-pendulum-and-falling-bodies deflection-of-a-horizontal-projectile eastward-deflection-of-a-falling-body foucault-precession-period
 topic four-vectors-and-invariant-mass energy-in-the-centre-of-mass-frame invariant-mass-of-a-system invariant-mass-of-two-photons
 topic free-electron-gas-and-fermi-energy energy-and-pressure-of-an-electron-gas fermi-energy-of-a-metal fermi-velocity-and-fermi-temperature
@@ -382,8 +386,10 @@ topic lorentz-force direction-of-the-lorentz-force size-of-the-lorentz-force the
 topic lorentz-force-and-current-density crossed-electric-and-magnetic-fields current-density the-continuity-equation
 topic lorentz-transformations lorentz-factor lorentz-transformation-of-an-event simultaneity-by-lorentz-transformation
 topic loudness-and-amplitude loudness-in-decibels reading-waveforms what-sets-the-loudness
+topic magnetic-dipoles-in-fields energy-of-a-magnetic-dipole force-on-a-dipole-in-a-gradient torque-on-a-current-loop
 topic magnetic-fields-and-field-lines field-of-a-loop-and-a-solenoid field-of-a-straight-wire magnetic-field-lines
 topic magnetic-flux-density-and-flux change-in-flux flux-density-from-force magnetic-flux
+topic magnetic-moment-of-spinning-charges current-of-a-spinning-charge gyromagnetic-ratio moment-of-spinning-charge
 topic magnetization-and-bound-currents bound-currents field-of-a-uniformly-magnetized-rod magnetic-dipole-moment
 topic magnets-middle earths-magnetic-field field-lines-of-magnets magnetic-poles
 topic mass-and-the-balance mass-as-a-property reading-a-balance using-a-balance

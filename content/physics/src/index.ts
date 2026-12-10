@@ -169,6 +169,14 @@ import {
   wavePolarization,
 } from "./topics/electrodynamics-2.ts";
 import {
+  conductingSphereInField,
+  conductorForces,
+  dielectricSphereInField,
+  electrostaticEnergy,
+  magneticDipolesInFields,
+  spinningCharges,
+} from "./topics/electrodynamics-3.ts";
+import {
   capacitors,
   coulombsLaw,
   electricCharge,
@@ -1227,6 +1235,12 @@ export const physics: SubjectDef = {
     dipoleRadiation,
     antennas,
     fieldTransformation,
+    electrostaticEnergy,
+    conductorForces,
+    conductingSphereInField,
+    dielectricSphereInField,
+    magneticDipolesInFields,
+    spinningCharges,
     heatCapacities,
     twoStateSystems,
     einsteinSolid,
