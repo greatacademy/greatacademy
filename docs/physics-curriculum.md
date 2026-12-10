@@ -202,7 +202,7 @@ Both standards require experiments: the Chinese standards list the experiments e
 | Errors and uncertainty: systematic and random errors, the effect of a mistake on the result | Choice with reasons; quantities |
 | Designing an investigation: variables, controls, what to measure | Choice and order; in AP, a short written plan judged by a model (§10) |
 
-**Outside the app:** handling the apparatus. Each required experiment has a practice-only topic that sets the experiment as it is done in a laboratory and asks about its data, so a learner who did it with a school or at home is ready for its exam questions, and one who did not still learns its method. Interactive simulations, apparatus a learner moves on screen, may come later as an input of their own (§15).
+**Outside the app:** handling the apparatus. Each required experiment has a practice-only topic that sets the experiment as it is done in a laboratory and asks about its data, so a learner who did it with a school or at home is ready for its exam questions, and one who did not still learns its method. Interactive simulations, apparatus a learner moves on screen, built from parts shared by every course, such as resistors, lenses, springs and meters, are designed in [Simulations](simulations.md); until they are built, no problem requires one.
 
 ## 9. Inputs, Checkers and Figures
 

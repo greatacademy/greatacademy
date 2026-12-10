@@ -173,6 +173,8 @@ Both standards require experiments, as in physics ([Physics Curriculum §8](phys
 | Observations and conclusions: colours, precipitates, gases; identifying ions and substances from what is seen | Choice; the observation of a reaction typed or chosen; flow charts of identification as order |
 | Data: titrations, yields, rates and equilibrium from generated measurements | Quantities within a stated tolerance |
 
+**Simulations:** titration, equilibrium, rates, cells and particle diagrams may be explored and asked about on screen, as designed in [Simulations](simulations.md); they teach the relations an experiment shows, not the handling.
+
 **Outside the app:** handling chemicals, which is done in a school laboratory under a teacher. Each required experiment has a practice-only topic that sets it as it is done in a laboratory and asks about its procedure, observations and data. **Safety is a rule of the content**: no problem, explanation or experiment topic asks or encourages a learner to do an experiment at home beyond the harmless ones the standards themselves suggest, such as dissolving salt or sugar; the hazards of reactions are taught as safety, and the review of a course checks it (§14).
 
 ## 9. Inputs, Checkers and Figures

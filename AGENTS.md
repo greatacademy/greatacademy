@@ -28,6 +28,7 @@ This is the working guide for AI coding agents and contributors. It summarizes t
 | [docs/billing.md](docs/billing.md) | Plans and prices, who pays, the Stripe account, refunds, access and guardian verification by payment |
 | [docs/admin.md](docs/admin.md) | The admin console at `/admin`: who gets in, its pages, markets, AI services, the vendor register and notices, content reports, and the admin command line |
 | [docs/the-math-academy-way.md](docs/the-math-academy-way.md), [docs/math-academy-website.md](docs/math-academy-website.md) | Research notes the design is based on |
+| [docs/simulations.md](docs/simulations.md) | Design of interactive simulations for every subject: pure models, parts shared by every course in kits, scenes, their uses in explanations and problems, checking on the server; not yet built |
 | [docs/by-heart.md](docs/by-heart.md) | Design of By Heart: characters, words and recited texts kept one by one after their lessons, with items, a memory of their own and short sessions; built but for its resources and fitting |
 | [docs/by-heart-development-plan.md](docs/by-heart-development-plan.md) | Milestones, files, acceptance criteria and gates for building By Heart |
 | [docs/fsrs.md](docs/fsrs.md) | Research notes on the FSRS memory model: how it differs from the engine's, and what to take from it when the parameters are fitted |

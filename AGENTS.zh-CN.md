@@ -28,6 +28,7 @@
 | [docs/billing.zh-CN.md](docs/billing.zh-CN.md) | 方案与价格、谁来付款、Stripe 账户、退款、访问，以及通过付款验证监护人 |
 | [docs/admin.zh-CN.md](docs/admin.zh-CN.md) | `/admin` 管理后台：谁能进入、各页面、市场、AI 服务、供应商登记表和通知、内容报告，以及管理命令行 |
 | [docs/the-math-academy-way.zh-CN.md](docs/the-math-academy-way.zh-CN.md)、[docs/math-academy-website.zh-CN.md](docs/math-academy-website.zh-CN.md) | 设计所依据的研究笔记 |
+| [docs/simulations.zh-CN.md](docs/simulations.zh-CN.md) | 各学科交互式仿真的设计：纯的模型，按套件组织、所有课程共享的零件，场景，在讲解和题目中的用法，服务器判定；尚未建成 |
 | [docs/by-heart.zh-CN.md](docs/by-heart.zh-CN.md) | 积累的设计：字、词和背诵篇目在课程之后逐个留住，包括条目、各自的记忆和简短的积累过程；除资源和拟合外已实现 |
 | [docs/by-heart-development-plan.zh-CN.md](docs/by-heart-development-plan.zh-CN.md) | 实现积累的里程碑、文件、验收标准和关口 |
 | [docs/fsrs.zh-CN.md](docs/fsrs.zh-CN.md) | FSRS 记忆模型的研究笔记：与引擎现有模型的差别，以及拟合参数时可借鉴之处 |
