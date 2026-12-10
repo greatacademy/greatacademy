@@ -103,7 +103,7 @@ Topic counts are planning estimates from the standards, not counts of written co
 
 | # | Course | Id | Shelf | Builds on | Mathematics assumed | Units | Topics |
 | ---: | :--- | :--- | :--- | :--- | :--- | ---: | ---: |
-| 1 | Middle School Chemistry (九年级化学) | `chemistry-middle` | Middle school | — | `6th-grade-math` | 13 | 182 |
+| 1 | Middle School Chemistry (九年级化学) | `chemistry-middle` | Middle school | — | `6th-grade-math` | 13 | 130 |
 | 2 | Chemistry | `chemistry` | High school | 1 | `algebra-i` | 17 | 224 |
 | 3 | Senior Required Chemistry (高中化学必修) | `chemistry-hs-required` | High school | 1 | `8th-grade-math` | 14 | 198 |
 | 4 | Senior Selective Chemistry (高中化学选择性必修) | `chemistry-hs-selective` | High school | 3 | `precalculus` alongside | 13 | 224 |
@@ -119,13 +119,13 @@ Topic counts are planning estimates from the standards, not counts of written co
 | 14 | Inorganic Chemistry | `inorganic-chemistry` | University | 8, 13 | `linear-algebra` | 11 | 150 |
 | 15 | Biochemistry | `biochemistry` | University | 10 | — | 12 | 152 |
 
-Totals: 15 courses · 160 units · 2,442 topic slots, about 1,900 distinct topics (§13).
+Totals: 15 courses · 160 units · 2,390 topic slots, about 1,850 distinct topics (§13).
 
 Physical Chemistry I and II also name `physics` courses they assume: University Physics I, and for II, Modern Physics alongside. `CourseDef.requires` takes courses of any subject.
 
 ### 7.3 Middle School
 
-**Middle School Chemistry** (`chemistry-middle`, 182 topics) covers the grade 9 requirements of the compulsory standard and NGSS MS-PS1. Units: matter and its changes (12), the laboratory and its safety (14), air and oxygen (14), water (10), atoms, molecules and elements (18), formulas and valence (16), equations and the conservation of mass (16), carbon and its oxides (12), fuels and energy (8), metals (16), solutions (14), acids, bases and salts (24), chemistry and life (8).
+**Middle School Chemistry** (`chemistry-middle`, 130 topics) covers the grade 9 requirements of the compulsory standard and NGSS MS-PS1. Units: matter and its changes (8), the laboratory and its safety (10), air and oxygen (10), water (8), atoms, molecules and elements (13), formulas and valence (12), equations and the conservation of mass (12), carbon and its oxides (8), fuels and energy (5), metals (11), solutions (10), acids, bases and salts (18), chemistry and life (5). Its size follows the hours of grade 9 chemistry, two or three lessons a week for one year, so it is smaller than the mathematics of grade 8 (139 topics).
 
 American middle school teaches the structure of matter with few formulas and no equations to balance; an American learner takes this course for it and reaches Chemistry ready for it.
 
@@ -220,27 +220,27 @@ The subject is `chemistry`, marked `Fe` with hue 150.
 
 ## 13. Size
 
-As in physics: knowledge points at 2.8 a topic (two for an exam topic), and at least 30 distinct problems for each one checked by rules ([Physics Curriculum §13](physics-curriculum.md#13-size)).
+As in physics: knowledge points at 3.1 a topic (two for an exam topic), and at least 30 distinct problems for each one checked by rules ([Physics Curriculum §13](physics-curriculum.md#13-size)).
 
 | Course | Topics | Knowledge points | Problems, at least |
 | :--- | ---: | ---: | ---: |
-| Middle School Chemistry | 182 | 510 | 15,300 |
-| Chemistry | 224 | 627 | 18,800 |
-| Senior Required Chemistry | 198 | 554 | 16,600 |
-| Senior Selective Chemistry | 224 | 627 | 18,800 |
-| AP Chemistry | 222 | 622 | 18,700 |
+| Middle School Chemistry | 130 | 403 | 12,100 |
+| Chemistry | 224 | 694 | 20,800 |
+| Senior Required Chemistry | 198 | 614 | 18,400 |
+| Senior Selective Chemistry | 224 | 694 | 20,800 |
+| AP Chemistry | 222 | 688 | 20,600 |
 | Gaokao Chemistry | 120 | 240 | 7,200 |
-| General Chemistry I | 142 | 398 | 11,900 |
-| General Chemistry II | 138 | 386 | 11,600 |
-| Organic Chemistry I | 160 | 448 | 13,400 |
-| Organic Chemistry II | 150 | 420 | 12,600 |
-| Analytical Chemistry | 110 | 308 | 9,200 |
-| Physical Chemistry I | 130 | 364 | 10,900 |
-| Physical Chemistry II | 140 | 392 | 11,800 |
-| Inorganic Chemistry | 150 | 420 | 12,600 |
-| Biochemistry | 152 | 426 | 12,800 |
+| General Chemistry I | 142 | 440 | 13,200 |
+| General Chemistry II | 138 | 428 | 12,800 |
+| Organic Chemistry I | 160 | 496 | 14,900 |
+| Organic Chemistry II | 150 | 465 | 14,000 |
+| Analytical Chemistry | 110 | 341 | 10,200 |
+| Physical Chemistry I | 130 | 403 | 12,100 |
+| Physical Chemistry II | 140 | 434 | 13,000 |
+| Inorganic Chemistry | 150 | 465 | 14,000 |
+| Biochemistry | 152 | 471 | 14,100 |
 
-Courses share topics: Chemistry, the senior required course and General Chemistry I teach the same foundations, and AP Chemistry is mostly the senior selective course's principles and structure with General Chemistry II. **For the whole subject**, about **1,900 distinct topics and 5,200 knowledge points, with at least 155,000 distinct problems**: middle school 182 topics, the high school and AP layer about 600, the Gaokao 120, general chemistry about 80 beyond them, organic chemistry about 260, and the other four university courses about 640. That is about the size of physics (1,950) and of English (1,969).
+Courses share topics: Chemistry, the senior required course and General Chemistry I teach the same foundations, and AP Chemistry is mostly the senior selective course's principles and structure with General Chemistry II. **For the whole subject**, about **1,850 distinct topics and 5,600 knowledge points, with at least 165,000 distinct problems**: middle school 130 topics, the high school and AP layer about 600, the Gaokao 120, general chemistry about 80 beyond them, organic chemistry about 260, and the other four university courses about 640. That is about the size of physics (1,900) and three quarters of English (2,503).
 
 ## 14. Order of Work
 

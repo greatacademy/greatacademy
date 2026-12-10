@@ -121,8 +121,8 @@ Topic counts are planning estimates from the standards, not counts of written co
 
 | # | Course | Id | Shelf | Builds on | Mathematics assumed | Units | Topics |
 | ---: | :--- | :--- | :--- | :--- | :--- | ---: | ---: |
-| 1 | Middle School Physics I (八年级物理) | `physics-middle-1` | Middle school | — | `6th-grade-math` | 11 | 164 |
-| 2 | Middle School Physics II (九年级物理) | `physics-middle-2` | Middle school | 1 | `7th-grade-math` | 8 | 110 |
+| 1 | Middle School Physics I (八年级物理) | `physics-middle-1` | Middle school | — | `6th-grade-math` | 11 | 130 |
+| 2 | Middle School Physics II (九年级物理) | `physics-middle-2` | Middle school | 1 | `7th-grade-math` | 8 | 95 |
 | 3 | Physics | `physics` | High school | 2 | `algebra-i` | 15 | 210 |
 | 4 | Senior Required Physics (高中物理必修) | `physics-hs-required` | High school | 2 | `8th-grade-math`; `precalculus` alongside | 9 | 180 |
 | 5 | Senior Selective Physics (高中物理选择性必修) | `physics-hs-selective` | High school | 4 | `precalculus` | 10 | 182 |
@@ -139,17 +139,17 @@ Topic counts are planning estimates from the standards, not counts of written co
 | 16 | Quantum Mechanics | `quantum-mechanics` | University | 13 | `linear-algebra`, `differential-equations` | 10 | 152 |
 | 17 | Thermal and Statistical Physics | `thermal-and-statistical-physics` | University | 13 | `multivariable-calculus`, `probability-and-statistics` | 8 | 112 |
 
-Totals: 17 courses · 155 units · 2,550 topic slots, about 1,950 distinct topics (§13).
+Totals: 17 courses · 155 units · 2,501 topic slots, about 1,900 distinct topics (§13).
 
 Course titles are given in both locales; the Chinese title of a Chinese school course is the one its learners know, so the English "Middle School Physics I" is "八年级物理" in Chinese.
 
 ### 7.3 Middle School
 
-**Middle School Physics I** (`physics-middle-1`, 164 topics) covers the grade 8 requirements of the compulsory standard and the physics of NGSS MS-PS2 to MS-PS4. Units: measurement and motion (22), sound (12), light (20), heat and changes of state (14), mass and density (14), force (14), force and motion (14), pressure (16), buoyancy (12), work and mechanical energy (12), simple machines (14).
+**Middle School Physics I** (`physics-middle-1`, 130 topics) covers the grade 8 requirements of the compulsory standard and the physics of NGSS MS-PS2 to MS-PS4. Units: measurement and motion (18), sound (9), light (16), heat and changes of state (11), mass and density (11), force (11), force and motion (11), pressure (13), buoyancy (10), work and mechanical energy (10), simple machines (10).
 
-**Middle School Physics II** (`physics-middle-2`, 110 topics) covers grade 9. Units: internal energy and heat engines (16), charge and circuits (16), voltage and resistance (14), Ohm's law (14), electric power (16), household electricity and safety (8), magnetism and electromagnetism (18), communication and energy resources (8).
+**Middle School Physics II** (`physics-middle-2`, 95 topics) covers grade 9. Units: internal energy and heat engines (14), charge and circuits (14), voltage and resistance (12), Ohm's law (12), electric power (13), household electricity and safety (7), magnetism and electromagnetism (16), communication and energy resources (7).
 
-The two courses go further than American middle school, which teaches physical science with little calculation; an American learner takes them for the physics of grades 6 to 8 and reaches Physics or AP Physics 1 ready for it. MS-PS1, the structure of matter, belongs to chemistry.
+Their sizes follow the hours the subject has, two or three lessons a week in grades 8 and 9, against four or five for mathematics, so each course is smaller than the mathematics of its grade. The two courses go further than American middle school, which teaches physical science with little calculation; an American learner takes them for the physics of grades 6 to 8 and reaches Physics or AP Physics 1 ready for it. MS-PS1, the structure of matter, belongs to chemistry.
 
 ### 7.4 High School
 
@@ -249,29 +249,29 @@ The subject is `physics`, marked `Φ` with hue 285.
 
 ## 13. Size
 
-The estimates below count topics in each course, their knowledge points at 2.8 a topic (two for an exam topic), and the fewest distinct problems the statistics require: 30 per knowledge point checked by rules ([Chinese curriculum §14](chinese-curriculum.md#14-size)).
+The estimates below count topics in each course, their knowledge points at 3.1 a topic (two for an exam topic), as in mathematics (3.0 overall, 3.1 to 3.2 in its high school courses) and Chinese (3.15), since most problems of physics take several steps, and the fewest distinct problems the statistics require: 30 per knowledge point checked by rules ([Chinese curriculum §14](chinese-curriculum.md#14-size)).
 
 | Course | Topics | Knowledge points | Problems, at least |
 | :--- | ---: | ---: | ---: |
-| Middle School Physics I | 164 | 459 | 13,800 |
-| Middle School Physics II | 110 | 308 | 9,200 |
-| Physics | 210 | 588 | 17,600 |
-| Senior Required Physics | 180 | 504 | 15,100 |
-| Senior Selective Physics | 182 | 510 | 15,300 |
-| AP Physics 1 | 150 | 420 | 12,600 |
-| AP Physics 2 | 142 | 398 | 11,900 |
-| AP Physics C: Mechanics | 132 | 370 | 11,100 |
-| AP Physics C: Electricity and Magnetism | 114 | 319 | 9,600 |
+| Middle School Physics I | 130 | 403 | 12,100 |
+| Middle School Physics II | 95 | 294 | 8,800 |
+| Physics | 210 | 651 | 19,500 |
+| Senior Required Physics | 180 | 558 | 16,700 |
+| Senior Selective Physics | 182 | 564 | 16,900 |
+| AP Physics 1 | 150 | 465 | 14,000 |
+| AP Physics 2 | 142 | 440 | 13,200 |
+| AP Physics C: Mechanics | 132 | 409 | 12,300 |
+| AP Physics C: Electricity and Magnetism | 114 | 353 | 10,600 |
 | Gaokao Physics | 110 | 220 | 6,600 |
-| University Physics I | 180 | 504 | 15,100 |
-| University Physics II | 168 | 470 | 14,100 |
-| Modern Physics | 128 | 358 | 10,700 |
-| Classical Mechanics | 146 | 409 | 12,300 |
-| Electromagnetism | 170 | 476 | 14,300 |
-| Quantum Mechanics | 152 | 426 | 12,800 |
-| Thermal and Statistical Physics | 112 | 314 | 9,400 |
+| University Physics I | 180 | 558 | 16,700 |
+| University Physics II | 168 | 521 | 15,600 |
+| Modern Physics | 128 | 397 | 11,900 |
+| Classical Mechanics | 146 | 453 | 13,600 |
+| Electromagnetism | 170 | 527 | 15,800 |
+| Quantum Mechanics | 152 | 471 | 14,100 |
+| Thermal and Statistical Physics | 112 | 347 | 10,400 |
 
-Courses share topics, as in mathematics: Physics, the senior required course and AP Physics 1 teach mostly the same mechanics, and University Physics I is AP Physics C: Mechanics with more. **For the whole subject**, about **1,950 distinct topics and 5,400 knowledge points, with at least 160,000 distinct problems**: the middle school courses 274 topics, the high school and AP layer about 730, the Gaokao 110, University Physics and Modern Physics about 260 beyond them, and the upper division about 580. That is about half of mathematics (4,100 topics) and the size of English (1,969).
+Courses share topics, as in mathematics: Physics, the senior required course and AP Physics 1 teach mostly the same mechanics, and University Physics I is AP Physics C: Mechanics with more. **For the whole subject**, about **1,900 distinct topics and 5,800 knowledge points, with at least 170,000 distinct problems**: the middle school courses 225 topics, the high school and AP layer about 730, the Gaokao 110, University Physics and Modern Physics about 260 beyond them, and the upper division about 580. That is under half of mathematics (4,100 topics) and about three quarters of English (2,503).
 
 ## 14. Order of Work
 
