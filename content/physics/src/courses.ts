@@ -887,11 +887,17 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Momentum and impulse", "动量与动量定理"),
-            topics: ["momentum", "impulse"],
+            topics: ["momentum", "impulse", "applying-the-momentum-theorem"],
           },
           {
             title: t("Conservation of momentum", "动量守恒定律及其应用"),
-            topics: ["conservation-of-momentum", "elastic-and-inelastic-collisions", "explosions-and-recoil"],
+            topics: [
+              "conservation-of-momentum",
+              "elastic-and-inelastic-collisions",
+              "explosions-and-recoil",
+              "person-and-boat",
+              "judging-collisions",
+            ],
           },
         ],
       },
@@ -900,11 +906,17 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Simple harmonic motion", "简谐运动"),
-            topics: ["simple-harmonic-motion", "mass-on-a-spring", "simple-pendulum"],
+            topics: [
+              "simple-harmonic-motion",
+              "mass-on-a-spring",
+              "simple-pendulum",
+              "vertical-spring-oscillator",
+              "pendulums-in-other-conditions",
+            ],
           },
           {
             title: t("Energy, graphs and resonance", "能量、图像与共振"),
-            topics: ["energy-in-shm", "displacement-time-graphs-of-shm", "damping-and-resonance"],
+            topics: ["energy-in-shm", "displacement-time-graphs-of-shm", "damping-and-resonance", "equation-of-simple-harmonic-motion"],
           },
         ],
       },
@@ -913,7 +925,7 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Describing waves", "波的描述"),
-            topics: ["wave-properties", "the-wave-equation", "wave-graphs", "wave-speed-on-a-string"],
+            topics: ["wave-properties", "the-wave-equation", "wave-graphs", "wave-speed-on-a-string", "multiple-solutions-of-waves"],
           },
           {
             title: t("Superposition and wave behaviour", "波的叠加与波的现象"),
@@ -941,6 +953,7 @@ export const physicsCourses: readonly CourseDef[] = [
               "thin-film-interference",
               "diffraction-of-light",
               "polarization-and-lasers",
+              "colour-and-refractive-index",
             ],
           },
         ],
@@ -950,7 +963,12 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Forces on currents", "安培力"),
-            topics: ["force-on-a-current-carrying-wire", "forces-between-parallel-currents", "the-motor-effect"],
+            topics: [
+              "force-on-a-current-carrying-wire",
+              "forces-between-parallel-currents",
+              "the-motor-effect",
+              "ampere-force-in-practice",
+            ],
           },
           {
             title: t("Forces on moving charges", "洛伦兹力"),
@@ -967,7 +985,7 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Induction", "电磁感应"),
-            topics: ["faradays-law", "lenzs-law", "motional-emf", "rods-on-rails"],
+            topics: ["faradays-law", "lenzs-law", "motional-emf", "rods-on-rails", "rotating-rod-emf", "voltages-in-induction-circuits"],
           },
           {
             title: t("Induction effects", "自感、互感与涡流"),
@@ -980,7 +998,13 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Alternating current", "交变电流"),
-            topics: ["generating-alternating-current", "describing-alternating-current", "transformers", "power-transmission"],
+            topics: [
+              "generating-alternating-current",
+              "describing-alternating-current",
+              "transformers",
+              "power-transmission",
+              "transformers-with-several-coils",
+            ],
           },
           {
             title: t("Electromagnetic waves and sensors", "电磁振荡、电磁波与传感器"),
@@ -1002,11 +1026,11 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Gas laws", "气体实验定律"),
-            topics: ["boyles-law", "charles-and-gay-lussacs-laws", "ideal-gas-law", "gas-columns-and-pistons"],
+            topics: ["boyles-law", "charles-and-gay-lussacs-laws", "ideal-gas-law", "gas-columns-and-pistons", "gases-of-changing-mass"],
           },
           {
             title: t("Solids and liquids", "固体和液体"),
-            topics: ["solids-and-liquids"],
+            topics: ["solids-and-liquids", "saturated-vapour-and-humidity"],
           },
         ],
       },
@@ -1039,7 +1063,7 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Atoms", "原子结构"),
-            topics: ["models-of-the-atom", "bohr-model"],
+            topics: ["models-of-the-atom", "bohr-model", "hydrogen-spectrum-and-the-balmer-series", "excitation-and-ionization"],
           },
           {
             title: t("Nuclei", "原子核"),

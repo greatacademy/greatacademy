@@ -23,6 +23,7 @@ topic adiabatic-approximation-and-berrys-phase adiabatic-or-sudden berry-phase-o
 topic adiabatic-processes pressure-after-an-adiabatic-change temperature-after-an-adiabatic-change work-in-an-adiabatic-process
 topic air-pressure-and-altitude-middle height-from-a-pressure-drop height-of-a-column-of-other-liquid mountain-height-from-mercury-columns
 topic ammeters-and-voltmeters galvanometer-to-ammeter galvanometer-to-voltmeter how-meters-are-made
+topic ampere-force-in-practice effective-length-of-a-bent-wire measuring-b-with-a-current-balance rod-hanging-in-a-field
 topic amperes-law field-in-a-coaxial-cable field-inside-and-outside-a-long-wire field-of-a-solenoid-and-a-toroid
 topic amperes-law-in-differential-form current-density-from-the-curl-of-b field-inside-a-thick-wire field-of-a-current-sheet
 topic analysing-forces-on-a-body-middle direction-of-friction forces-on-a-body length-of-a-force-arrow
@@ -32,6 +33,7 @@ topic angular-momentum-as-a-vector angular-momentum-of-a-particle bullet-into-a-
 topic angular-velocity angular-velocity-from-period period-and-frequency speed-in-a-circle
 topic antennas-and-magnetic-dipole-radiation magnetic-dipole-radiation power-radiated-by-a-short-antenna radiation-resistance
 topic apparent-weight acceleration-from-a-scale-reading overweight-and-weightlessness scale-reading-in-a-lift
+topic applying-the-momentum-theorem average-force-on-landing cushioning-and-impact-time force-of-a-stream
 topic archimedes-principle-middle buoyancy-in-two-liquids buoyant-force-from-displaced-volume displaced-water-and-buoyancy
 topic atmospheric-pressure-middle air-pressure-around-us force-of-the-air torricelli-experiment
 topic attenuation-of-gamma-rays gamma-rays-through-a-shield half-value-thickness-from-counts thickness-of-a-shield
@@ -78,6 +80,7 @@ topic circular-motion-in-a-magnetic-field how-radius-and-period-change period-of
 topic clausius-clapeyron-and-phase-diagrams boiling-point-at-another-pressure slope-of-a-phase-boundary vapor-pressure-and-temperature
 topic coherent-states energy-of-a-coherent-state number-distribution-of-a-coherent-state swing-of-a-coherent-state
 topic collisions-in-the-centre-of-mass-frame energy-available-in-a-collision from-cm-to-lab-angles largest-deflection-of-a-heavy-projectile
+topic colour-and-refractive-index angle-between-red-and-violet-rays critical-angle-and-speed-of-each-colour red-or-violet
 topic combinations-of-resistors current-in-a-combination resistance-of-a-combination voltage-in-a-combination
 topic comparing-orbits higher-and-lower-orbits ratio-of-orbital-speeds same-orbit-different-masses
 topic comparing-s-t-and-v-t-graphs-middle average-speed-from-a-v-t-graph motion-from-the-shape-of-a-graph speed-of-a-stage-from-an-s-t-graph
@@ -184,6 +187,7 @@ topic entanglement-and-bells-inequality correlations-of-the-singlet entangled-or
 topic entropy-as-k-ln-omega entropy-from-multiplicity entropy-of-a-large-einstein-solid stirlings-approximation
 topic entropy-changes entropy-change-of-an-expanding-gas entropy-change-on-heating entropy-change-when-heat-flows
 topic entropy-of-an-ideal-gas entropy-of-mixing quantum-length-of-a-gas sackur-tetrode-equation
+topic equation-of-simple-harmonic-motion displacement-at-a-time initial-phase-from-a-graph reading-the-shm-equation
 topic equations-of-uniform-acceleration displacement-from-acceleration-and-time displacement-from-average-velocity velocity-from-displacement
 topic equilibrium-of-forces balancing-two-perpendicular-forces normal-force-when-pulled-at-an-angle tension-in-two-supporting-strings
 topic equipotential-surfaces equipotential-facts field-from-equipotential-spacing work-between-equipotentials
@@ -191,6 +195,7 @@ topic errors-and-estimates-in-measuring-middle estimating-everyday-quantities me
 topic errors-in-measurement accuracy-and-precision correcting-a-zero-error systematic-and-random-errors
 topic eulers-equations angular-acceleration-from-eulers-equations eulers-equations-of-a-rigid-body stability-of-rotation-about-principal-axes
 topic evaporation-and-boiling boiling-and-pressure reading-a-boiling-curve what-speeds-evaporation
+topic excitation-and-ionization electron-left-after-exciting-an-atom excitation-by-photons-and-electrons kinetic-energy-after-ionization
 topic explosions-and-recoil a-moving-body-that-splits bodies-pushed-apart recoil-of-a-gun
 topic faradays-law emf-from-a-change-of-flux emf-from-a-changing-field when-a-current-is-induced
 topic faradays-law-in-differential-form induced-electric-field-of-a-changing-field the-betatron the-faraday-disc
@@ -326,6 +331,7 @@ topic gaokao-wave-graphs exam-question harder-exam-question
 topic gaokao-work-and-potential exam-question harder-exam-question
 topic gas-columns-and-pistons gas-in-a-piston-cylinder pressure-of-trapped-gas turning-a-tube-of-mercury
 topic gas-pressure-from-molecules molecular-speed-distribution what-gas-pressure-depends-on why-gases-exert-pressure
+topic gases-of-changing-mass filling-bottles-from-a-cylinder fraction-of-gas-that-escapes pumping-air-into-a-tank
 topic gausss-law electric-flux-and-gausss-law field-of-a-charged-sphere field-of-a-line-and-a-plane
 topic gausss-law-in-differential-form charge-density-from-a-field field-inside-a-uniformly-charged-ball field-of-a-charged-slab
 topic generalized-coordinates choosing-generalized-coordinates counting-degrees-of-freedom holonomic-and-nonholonomic-constraints
@@ -363,6 +369,7 @@ topic hubbles-law-and-the-expanding-universe age-of-the-universe hubbles-law red
 topic hydraulic-systems distance-moved-by-the-pistons effort-to-lift-a-load force-on-the-large-piston
 topic hydrogen-quantum-numbers allowed-quantum-numbers counting-states-and-angular-momentum selection-rules
 topic hydrogen-radial-wave-functions mean-radius-of-a-hydrogen-state potential-and-kinetic-energy-in-hydrogen radial-nodes-of-hydrogen-states
+topic hydrogen-spectrum-and-the-balmer-series kinds-of-spectra lines-of-other-series the-balmer-formula
 topic ideal-gas-law combined-gas-law ideal-gas-equation number-of-molecules-in-a-gas
 topic identical-particles-and-exchange exchange-force-in-a-box identical-particles-in-a-box symmetry-under-exchange
 topic images-by-a-convex-lens focal-length-from-an-equal-image nature-of-the-image where-the-real-image-forms
@@ -381,6 +388,7 @@ topic invisible-light infrared-or-ultraviolet properties-of-invisible-light
 topic ising-model-mean-field energy-of-an-ising-chain mean-field-critical-temperature mean-field-magnetization
 topic joules-law-experiment-middle ratio-of-heats-in-the-experiment setting-up-the-joule-experiment which-container-heats-more
 topic joules-law-middle heat-from-joules-law heater-settings the-heating-effect-of-current
+topic judging-collisions equal-masses-exchange-velocities possible-or-impossible-collision range-of-speeds-after-a-collision
 topic kepler-orbits eccentricity-of-an-orbit semimajor-axis-from-a-speed speeds-at-periapsis-and-apoapsis
 topic keplers-laws keplers-first-and-second-laws period-of-an-elliptical-orbit speeds-at-perihelion-and-aphelion
 topic kettle-efficiency-middle efficiency-of-a-kettle time-to-heat-water
@@ -453,6 +461,7 @@ topic motion-and-reference-objects moving-or-at-rest relative-rest which-referen
 topic motion-of-charged-particles accelerated-through-a-potential-difference sideways-displacement time-and-acceleration-between-plates
 topic motion-with-drag acceleration-with-linear-drag terminal-speed-with-linear-drag the-shape-of-motion-with-drag
 topic motional-emf current-and-force-on-a-moving-rod emf-of-a-moving-rod right-hand-rule-for-a-moving-rod
+topic multiple-solutions-of-waves direction-from-the-wave-speed wave-speed-from-two-snapshots wavelength-from-two-points
 topic multipole-expansion field-of-a-dipole potential-of-a-dipole the-dipole-moment
 topic newtons-first-law forces-at-constant-velocity inertia resultant-force-and-motion
 topic newtons-first-law-middle explaining-with-inertia if-every-force-vanished the-slope-and-cart-experiment
@@ -483,7 +492,9 @@ topic particles-and-conservation-laws conservation-of-baryon-and-lepton-number f
 topic particles-and-frames-of-reference moments-and-intervals motion-depends-on-the-frame when-a-body-is-a-particle
 topic particles-in-a-bounded-field aimed-at-a-circular-field crossing-a-strip leaving-a-straight-boundary
 topic pauli-principle-and-x-ray-spectra cutoff-wavelength-of-x-rays electron-configurations moseleys-law
+topic pendulums-in-other-conditions pendulum-clock-fast-or-slow pendulum-in-an-accelerating-lift pendulum-on-another-planet
 topic period-doubling-and-bifurcation-diagrams feigenbaums-constant period-of-an-attractor repeat-time-of-a-periodic-attractor
+topic person-and-boat block-sliding-down-a-free-wedge boat-moved-by-a-walker climbing-a-rope-ladder-from-a-balloon
 topic phase-portraits-and-poincare-sections amplitude-from-the-speed-at-the-bottom motion-on-the-separatrix reading-a-poincare-section
 topic phase-space-and-liouvilles-theorem energy-after-a-slow-change liouvilles-theorem phase-space-area-of-an-oscillator
 topic phase-stability-and-free-energy gibbs-free-energy-and-pressure graphite-and-diamond temperature-where-two-phases-swap
@@ -555,11 +566,13 @@ topic rheostat-range-middle least-resistance-of-the-rheostat most-resistance-wit
 topic rockets-and-variable-mass fuel-for-a-speed-change the-rocket-equation thrust-and-launch-acceleration
 topic rods-on-rails charge-through-a-rod-circuit heat-from-a-moving-rod terminal-speed-of-a-rod
 topic rolling-without-slipping acceleration-of-a-rolling-body energy-of-a-rolling-body friction-on-a-rolling-body which-rolls-down-first
+topic rotating-rod-emf current-from-a-faraday-disc emf-of-a-rod-turning-about-one-end which-end-of-a-turning-rod-is-higher
 topic rotational-equilibrium balancing-a-see-saw force-to-balance-a-lever weight-of-a-uniform-beam
 topic rotational-kinematics angle-turned-while-accelerating angular-acceleration-from-angular-velocities turns-before-stopping
 topic rotational-kinetic-energy kinetic-energy-of-a-rolling-body kinetic-energy-of-a-spinning-body speed-after-rolling-down-a-slope
 topic rutherford-scattering closest-approach-to-a-nucleus counts-at-two-angles impact-parameter-for-a-deflection
 topic satellite-orbits keplers-third-law orbital-period orbital-speed
+topic saturated-vapour-and-humidity humidity-when-the-air-cools relative-humidity saturated-vapour-pressure
 topic scalars-and-vectors adding-perpendicular-vectors adding-vectors-along-a-line scalar-or-vector
 topic scattering-at-a-step reflection-at-a-step-up transmission-at-a-step-down when-a-step-reflects-everything
 topic scattering-cross-sections fraction-of-a-beam-scattered hard-sphere-cross-section mean-free-path-from-a-cross-section
@@ -639,6 +652,7 @@ topic time-dilation muons-reaching-the-ground time-dilation-calculations whose-c
 topic torque force-for-a-torque torque-at-an-angle torque-from-force-and-distance
 topic total-internal-reflection conditions-for-total-internal-reflection critical-angle optical-fibres-and-prisms
 topic transformers changing-the-load currents-in-a-transformer voltage-and-turns
+topic transformers-with-several-coils primary-current-with-two-secondaries turns-from-the-volts-per-turn voltage-and-current-transformers
 topic two-body-problem-and-reduced-mass orbits-about-the-centre-of-mass period-of-a-binary-star reduced-mass
 topic two-level-systems-and-rabi-oscillations pi-pulses-and-detuning rabi-oscillation-on-resonance tunnelling-in-a-double-well
 topic two-state-systems-and-multiplicity multiplicity-of-a-two-state-system probability-of-a-macrostate width-of-the-multiplicity-peak
@@ -656,8 +670,10 @@ topic velocities-at-the-ends-of-a-rope boat-pulled-in-by-a-rope load-raised-by-a
 topic velocity-selector speed-a-selector-passes what-a-selector-selects which-way-a-particle-bends
 topic velocity-time-graphs acceleration-from-a-velocity-time-graph displacement-from-a-velocity-time-graph reading-a-velocity-time-graph
 topic vertical-circles over-a-hump slowest-speed-at-the-top tension-at-the-bottom
+topic vertical-spring-oscillator block-on-an-oscillating-platform is-it-simple-harmonic spring-force-at-the-ends
 topic viscosity-and-thermal-conductivity thermal-conductivity-of-a-gas viscosity-at-another-temperature viscosity-of-a-gas
 topic voltage-middle reading-a-voltmeter using-a-voltmeter voltage-in-series-and-parallel
+topic voltages-in-induction-circuits voltage-across-a-moving-rod voltage-across-a-side-of-a-loop which-end-of-a-moving-conductor-is-higher
 topic wave-function-and-probability meaning-of-the-wave-function normalizing-a-wave-function probability-in-a-region
 topic wave-graphs direction-of-particle-motion reading-a-wave-graph speed-from-a-wave-graph
 topic wave-properties transverse-or-longitudinal wavelength-from-a-distance what-a-wave-carries
