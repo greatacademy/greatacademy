@@ -98,15 +98,15 @@ spec:
                 - secretRef:
                     name: api
               env:
-                # Judging essays compiles every subject, as the API server does, which outgrows V8's default heap.
+                # Judging essays reads the subjects from their pods, as the API server does.
                 - name: NODE_OPTIONS
-                  value: --max-old-space-size=1536
+                  value: --max-old-space-size=640
               resources:
                 requests:
                   cpu: 100m
-                  memory: 1280Mi
+                  memory: 512Mi
                 limits:
-                  memory: 2Gi
+                  memory: 1Gi
               securityContext:
                 allowPrivilegeEscalation: false
                 readOnlyRootFilesystem: true

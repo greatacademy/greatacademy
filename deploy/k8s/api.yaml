@@ -1,5 +1,5 @@
-# The API server (apps/server): better-auth, the Connect services and every subject, compiled in each pod before it
-# listens. Stateless; the database is the shared pg-cluster in cnpg-system. The site's pages and the apps reach it under
+# The API server (apps/server): better-auth and the Connect services, reaching each subject in its own pod
+# (subjects.yaml). Stateless; the database is the shared pg-cluster in cnpg-system. The site's pages and the apps reach it under
 # greatacademy.dev/api, which the web Worker forwards to api.greatacademy.dev (ingress.yaml), and the voice service
 # directly.
 apiVersion: apps/v1
@@ -75,17 +75,17 @@ spec:
             - secretRef:
                 name: api
           env:
-            # The content's heap is about 600 MB; the rest is for requests.
+            # The content lives in the subjects' pods; the heap holds the manifests and the requests.
             - name: NODE_OPTIONS
-              value: --max-old-space-size=1536
-          # Every subject is compiled before the server listens, about two seconds.
+              value: --max-old-space-size=640
+          # The server listens once every subject's pod runs its commit and its manifest is read.
           startupProbe:
             httpGet:
               path: /healthz
               port: http
             initialDelaySeconds: 3
             periodSeconds: 2
-            failureThreshold: 60
+            failureThreshold: 160
           readinessProbe:
             httpGet:
               path: /healthz
@@ -107,9 +107,9 @@ spec:
           resources:
             requests:
               cpu: 250m
-              memory: 1280Mi
+              memory: 512Mi
             limits:
-              memory: 2Gi
+              memory: 1Gi
           securityContext:
             allowPrivilegeEscalation: false
             readOnlyRootFilesystem: true

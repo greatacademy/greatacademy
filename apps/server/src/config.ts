@@ -50,6 +50,23 @@ export interface Config {
   readonly voice: VoiceConfig | undefined;
   /** version is the commit the server's image was built from, GA_VERSION, recorded with learners' reports. */
   readonly version: string | undefined;
+  /**
+   * subjectUrls are the processes that serve the subjects, by id, from SUBJECT_URLS ("math=http://subject-math:8080,…").
+   * Empty, the server compiles every subject itself, as in development.
+   */
+  readonly subjectUrls: ReadonlyMap<string, string>;
+}
+
+/** subjectUrls reads SUBJECT_URLS, comma-separated pairs of a subject's id and the URL of the process serving it. */
+export function subjectUrls(list: string | undefined): ReadonlyMap<string, string> {
+  const urls = new Map<string, string>();
+  for (const pair of (list ?? "").split(",")) {
+    if (!pair.trim()) continue;
+    const at = pair.indexOf("=");
+    if (at < 1) throw new Error(`SUBJECT_URLS: ${pair} is not id=url`);
+    urls.set(pair.slice(0, at).trim(), new URL(pair.slice(at + 1).trim()).href);
+  }
+  return urls;
 }
 
 /** Env is an environment of strings, as process.env is. */
@@ -98,6 +115,7 @@ export function readConfig(env: Env): Config {
   const voiceCredential = value("VOICE_SERVICE_CREDENTIAL");
   return {
     port: Number(value("PORT") ?? "8080"),
+    subjectUrls: subjectUrls(value("SUBJECT_URLS")),
     siteUrl: new URL(required("SITE_URL")).origin,
     otherOrigins: [
       ...loopbackTwin(required("SITE_URL")),

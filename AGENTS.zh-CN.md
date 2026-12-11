@@ -42,7 +42,7 @@ Great Academy 是面向多学科的自适应学习平台，从数学开始。全
 
 ```text
 apps/web/            TanStack Start on Cloudflare Workers：页面、静态文件、录音；文档和博客（fumadocs）
-apps/server/         Node 上的 API 服务器：Connect API、better-auth、webhook，在进程内承载所有学科
+apps/server/         Node 上的 API 服务器：Connect API、better-auth、webhook；每个学科的进程
 apps/nsh/            Native Shell 的 TSX 应用：iOS、Android、macOS、Windows、Linux
 apps/voice/          英语的语音服务：基于 Pipecat 的 Python，由 uv 管理
 apps/admin-cli/      管理命令行 `pnpm ga-admin`：在终端中调用 AdminService，用设备验证码登录

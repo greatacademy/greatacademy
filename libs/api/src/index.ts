@@ -10,6 +10,7 @@ export * from "./conversation.ts";
 export * from "./convert.ts";
 export * from "./costs.ts";
 export * from "./essays.ts";
+export * from "./gateway-http.ts";
 export * from "./judging.ts";
 export * from "./league.ts";
 export * from "./learning.ts";

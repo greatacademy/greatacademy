@@ -42,7 +42,7 @@ Great Academy is an adaptive learning platform for many subjects, starting with 
 
 ```text
 apps/web/            TanStack Start on Cloudflare Workers: pages, static files, recordings; docs and blog (fumadocs)
-apps/server/         The API server on Node: Connect API, better-auth, webhooks, every subject in-process
+apps/server/         The API server on Node: Connect API, better-auth, webhooks; each subject's process
 apps/nsh/            Native Shell app in TSX: iOS, Android, macOS, Windows, Linux
 apps/voice/          The voice service of English: Python on Pipecat, managed by uv
 apps/admin-cli/      The admin command line, `pnpm ga-admin`: AdminService from a terminal, signed in by device code

@@ -11,6 +11,7 @@ const SITE = "http://localhost:4700";
 
 const config: Config = {
   port: 0,
+  subjectUrls: new Map(),
   siteUrl: SITE,
   otherOrigins: [],
   databaseUrl: "",

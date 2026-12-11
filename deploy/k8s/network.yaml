@@ -1,5 +1,5 @@
 # What may talk to what in the namespace. Nothing reaches a pod but what is listed: ingress-nginx reaches the API and
-# the voice service, the voice service the API, Prometheus the metrics. Egress is DNS, the PostgreSQL primary for the
+# the voice service, the voice service the API, the API and its jobs the subjects, Prometheus the metrics. Egress is DNS, the PostgreSQL primary for the
 # API and its jobs, and HTTPS on the public internet (the speech services, the AI vendors, Stripe,
 # Apple, Cloudflare's APIs and the site's recordings), nothing else inside the cluster or the private network.
 apiVersion: networking.k8s.io/v1
@@ -56,11 +56,38 @@ spec:
       ports:
         - port: 5432
     - to:
+        - podSelector:
+            matchLabels:
+              app.kubernetes.io/component: subject
+      ports:
+        - port: 8080
+    - to:
         - ipBlock:
             cidr: 0.0.0.0/0
             except: [10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16, 169.254.0.0/16, 100.64.0.0/10]
       ports:
         - port: 443
+---
+# The subjects answer the API servers and their jobs, and reach nothing.
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: subjects
+spec:
+  podSelector:
+    matchLabels:
+      app.kubernetes.io/component: subject
+  policyTypes: [Ingress]
+  ingress:
+    - from:
+        - podSelector:
+            matchLabels:
+              app.kubernetes.io/name: api
+        - podSelector:
+            matchLabels:
+              app.kubernetes.io/component: job
+      ports:
+        - port: 8080
 ---
 # The scheduled jobs and the migrations run the API's image with the same needs, minus ingress.
 apiVersion: networking.k8s.io/v1
@@ -82,6 +109,12 @@ spec:
               cnpg.io/cluster: pg-cluster
       ports:
         - port: 5432
+    - to:
+        - podSelector:
+            matchLabels:
+              app.kubernetes.io/component: subject
+      ports:
+        - port: 8080
     - to:
         - ipBlock:
             cidr: 0.0.0.0/0

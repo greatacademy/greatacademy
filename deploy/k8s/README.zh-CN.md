@@ -2,17 +2,18 @@
 
 > [English](README.md) | 简体中文
 
-Great Academy 在 Hetzner Cloud 希尔斯伯勒区域 Talos 集群上运行的全部内容的清单，都在一个命名空间 `greatacademy` 里：API 服务器（`apps/server`），在进程内提供 Connect API、better-auth 和所有学科；它的迁移和定时任务；以及英语的语音服务（`apps/voice`，[英语课程 §13.3](../../docs/english-curriculum.zh-CN.md#133-语音服务)）。站点本身仍是 Cloudflare Worker（`apps/web`），渲染页面，并把 `https://greatacademy.dev/api/` 下的每个请求转发到 API 服务器的源站主机 `https://api.greatacademy.dev`（[架构 §6](../../docs/architecture.zh-CN.md)）。
+Great Academy 在 Hetzner Cloud 希尔斯伯勒区域 Talos 集群上运行的全部内容的清单，都在一个命名空间 `greatacademy` 里：API 服务器（`apps/server`），提供 Connect API 和 better-auth；它的迁移和定时任务；每个学科各自的 Pod；以及英语的语音服务（`apps/voice`，[英语课程 §13.3](../../docs/english-curriculum.zh-CN.md#133-语音服务)）。站点本身仍是 Cloudflare Worker（`apps/web`），渲染页面，并把 `https://greatacademy.dev/api/` 下的每个请求转发到 API 服务器的源站主机 `https://api.greatacademy.dev`（[架构 §6](../../docs/architecture.zh-CN.md)）。
 
 | 文件 | 内容 |
 | :--- | :--- |
 | `namespace.yaml` | 命名空间，采用 restricted Pod 安全标准 |
 | `api.yaml` | API 服务器的 Deployment、Service 和 PodDisruptionBudget：迁移作为 init 容器运行，`/healthz` 探针，以用户 10001 运行的只读文件系统 |
+| `subjects.yaml` | 每个学科一个 Deployment 和 Service `subject-<id>`，一个副本，以 `subject <id>` 运行 API 镜像，内存按学科确定（[架构 §6.1](../../docs/architecture.zh-CN.md#61-各自进程中的学科)） |
 | `jobs.yaml` | 运行 API 镜像的 CronJob：引擎定时工作 `daily` 和 `quarter` |
 | `voice.yaml` | 语音服务的 Deployment 和 Service：`/readyz` 与 `/healthz` 探针，排空用的 25 分钟宽限期 |
 | `scaling.yaml` | 语音服务 `/metrics` 上的 PodMonitor、按 `voice_sessions_active` 之和伸缩的 KEDA ScaledObject、它的 PodDisruptionBudget，以及 API 按 CPU 在二到六个 Pod 之间伸缩的 HorizontalPodAutoscaler |
 | `ingress.yaml` | 经 ingress-nginx 的 `api.greatacademy.dev/api/`（只有 Web Worker 使用的 API 服务器源站主机）和 `voice.greatacademy.dev/v1/conversation`，证书来自 cert-manager |
-| `network.yaml` | NetworkPolicy：ingress-nginx 可达 API 和语音服务，语音服务可达 API，Prometheus 可达指标；出站只有 DNS、PostgreSQL 和公网 HTTPS |
+| `network.yaml` | NetworkPolicy：ingress-nginx 可达 API 和语音服务，语音服务可达 API，API 和它的任务可达各学科，Prometheus 可达指标；出站只有 DNS、PostgreSQL 和公网 HTTPS |
 | `api.env`、`voice.env` | 非机密的设置，生成为 ConfigMap |
 | `keys.py` | 生成 Secret `api`、`voice` 和 `ghcr`，不打印任何值 |
 | `push.sh`、`check.sh` | 由 `mise run k8s:push` 和 `mise run k8s:check` 运行 |

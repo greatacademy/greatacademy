@@ -48,7 +48,7 @@ Great Academy 是一个自适应学习平台，基于 [The Math Academy Way](the
 | 测试 | **Vitest** | 每个库都有单元测试；集成测试使用 PGlite |
 | 契约 / RPC | **Protobuf + buf + Connect**（`protobuf-es` v2、`connect-es` v2）、`protovalidate` | Web 与原生应用共用一份契约；原生应用走 JSON 传输 |
 | Web 应用 | **TanStack Start**（Router、Query、Form），运行于 **Cloudflare Workers**；**React 19** | 用 Cloudflare 的 **`cf`** 命令行构建、运行和部署，不用 wrangler；它渲染页面、提供静态文件和录音，不持有 secret；文档和博客是由 **fumadocs**（fumadocs-mdx、fumadocs-ui）编译的 MDX |
-| API 服务器 | **Node.js 26**、`node:http`，由 **rolldown** 打包成一个文件；镜像 `ghcr.io/greatacademy/api` | 提供 Connect API、better-auth、Stripe 和 Apple 的通知以及语音服务的调用，所有学科都在进程内编译（§6.1） |
+| API 服务器 | **Node.js 26**、`node:http`，由 **rolldown** 打包成一个文件；镜像 `ghcr.io/greatacademy/api` | 提供 Connect API、better-auth、Stripe 和 Apple 的通知以及语音服务的调用，每个学科在自己的 Pod 中编译（§6.1） |
 | UI | **Base UI**、**Tailwind CSS v4**、Phosphor 图标 | 设计 token 来自 `libs/design` |
 | 数学渲染 / 输入 | **KaTeX**（渲染）、**MathLive**（输入）、**Compute Engine**（解析学生答案） | 组件在 `apps/web`；原生应用由应用自身渲染，再显示在 Native Shell 的 `WebView` 中，样式表、字体和 MathLive 从 Web Worker 的 `/embed` 加载 |
 | 账户 | **better-auth**（邮箱或用户名加密码、通行密钥、邮箱验证码、Google 和 Apple），运行在 API 服务器中，地址为 `https://greatacademy.dev/api/auth`，以网站（`SITE_URL`）为基础 URL | Web（`greatacademy.dev` 的仅限主机的 cookie，Web Worker 也能看到）与原生应用（bearer token）共享会话 |
@@ -64,7 +64,7 @@ Great Academy 是一个自适应学习平台，基于 [The Math Academy Way](the
 
 ```text
 apps/web/             TanStack Start on Workers：页面、静态文件和录音；调用 API 服务器
-apps/server/          Node 上的 API 服务器：libs/api、better-auth、通知，所有学科在进程内编译（§6.1）
+apps/server/          Node 上的 API 服务器：libs/api、better-auth、通知；以及每个学科的进程（§6.1）
 apps/nsh/             Native Shell 的 TSX 应用（iOS、Android、macOS、Windows、Linux）
 apps/voice/           英语的语音服务，用 Python 基于 Pipecat 编写：轮流说话、打断、票据、排空
 apps/admin-cli/       管理命令行：在终端中调用 AdminService，供管理员和智能体使用，用设备验证码登录
@@ -158,7 +158,7 @@ apps/admin-cli ──► libs/proto；╌╌► apps/server，经 HTTP
 
 任务以**会话**的方式进行，每个请求一道题（先 `StartTask`，再反复 `SubmitAnswer` 直到得出结果）。会话执行器（`libs/api/src/runner.ts`）是建立在引擎的课程、复习、测验和诊断规则之上的纯状态机。它的状态只保存题目引用（知识点、学习点、种子），从不保存题目本身。 已结束的会话仍可阅读：`ListSessions` 列出学习者在一门课程中已结束的会话，`GetSession` 重新打开其中一个，显示题目、作答和解答。`GetTopic` 返回课程中任一主题的课文、由种子生成的新例题，以及它依赖和通向的主题，学习者可以随时重读课文；阅读不改变学习者状态。
 
-题目实例在服务端由种子生成，也在服务端判分，都在编译了所有学科的 API 服务器中进行（§6.1）。答案在提交之前绝不发送给客户端。
+题目实例在服务端由种子生成，也在服务端判分，都在 API 服务器所调用的该学科自己的进程中进行（§6.1）。答案在提交之前绝不发送给客户端。
 
 API 服务器（`apps/server`）用 `src/handler.ts` 应答 `/api` 和 `/voice/v1` 下的一切请求。浏览器、原生应用和 webhook 在网站自己的源上访问 `/api`，即 `https://greatacademy.dev/api/...`：Web Worker（`apps/web/src/server.ts`）把 `/api/` 下的每个请求原样转发到 API 服务器的源站主机 `https://api.greatacademy.dev`，请求体以流传递，重定向原样返回。这个主机在同一个 Cloudflare 区域中，所以 Worker 的子请求在 `CF-Connecting-IP` 中保留学习者的地址。Web 应用的页面在服务端渲染时不含学习者数据，在浏览器中通过 Connect 客户端和 TanStack Query 从自己源上的 `/api` 获取，因此页面在服务端从不需要会话。展示课程目录的公开页面，包括落地页、学科介绍页、`/courses` 和每门课程的页面，在服务端渲染时就带上目录，以便搜索引擎读到课程：Worker 从 API 服务器取课程目录、方案和单门课程的大纲，每样保留五分钟，既存在自己的内存中，也存在同一数据中心所有 Worker 共用的缓存中，随页面一起发出（`src/lib/catalog-seed.ts`）；不存在的课程返回 404。没有跨源的调用，所以没有 CORS，也没有预检请求。每个公开页面在每种语言下各有一个地址：英文不带前缀，中文在 `/zh` 下（`/zh/pricing`、`/zh/courses/algebra-i`）；路由器去掉和加上这个前缀（`src/lib/locale-path.ts`），每个公开页面用 `hreflang` 列出两个地址，规范地址是它自己语言的那个。`ga-locale` cookie（否则看 `Accept-Language`）要中文的访问者，从英文地址被转到中文地址；在公开页面上切换语言会去往另一个地址并设置 cookie。其他页面的语言取自 cookie，否则看 `Accept-Language`，只有一个地址。无论哪种，语言都在服务端决定，所以首屏即为该语言。
 
@@ -172,7 +172,7 @@ API 服务器（`apps/server`）用 `src/handler.ts` 应答 `/api` 和 `/voice/v
 
 - **生产：**
   - Web Worker（`apps/web`，`ga-web`），对外地址为 `greatacademy.dev`，用 `cf deploy` 部署。它渲染页面、提供静态文件，通过它唯一的绑定，即公开文件的 R2 存储桶（`BUCKET`），提供录音，并把 `/api/` 下的每个请求转发到 API 服务器。它没有 secret，也不访问数据库；页面在浏览器中从自己的源调用 API。
-  - API 服务器（`apps/server`），它的源站主机 `api.greatacademy.dev` 只有 Web Worker 使用。`pnpm nx run server:build` 用 rolldown 把它打包成 `dist/server.mjs` 以及命令需要时才导入的分块，使 `migrate` 和 daily 任务从不加载学科；镜像 `ghcr.io/greatacademy/api` 只含 Node、这些文件和迁移。镜像的命令有：`node server.mjs` 提供 HTTP 服务，`job daily` 和 `job quarter` 是定时任务，`migrate` 执行迁移，以及 `grant-admin <email>`。它在集群中以 Deployment `api` 运行：按 CPU 在二到六个副本之间伸缩，有 PodDisruptionBudget，每个 Pod 在服务器启动前于 init 容器中、持 PostgreSQL 咨询锁执行迁移，以无特权用户在只读文件系统上运行，所有学科编译完成后 `/healthz` 才就绪（§6.1）。
+  - API 服务器（`apps/server`），它的源站主机 `api.greatacademy.dev` 只有 Web Worker 使用。`pnpm nx run server:build` 用 rolldown 把它打包成 `dist/server.mjs` 以及命令需要时才导入的分块，使 `migrate` 和 daily 任务从不加载学科；镜像 `ghcr.io/greatacademy/api` 只含 Node、这些文件和迁移。镜像的命令有：`node server.mjs` 提供 HTTP 服务，`subject <id>` 为 API 服务器提供一个学科，`job daily` 和 `job quarter` 是定时任务，`migrate` 执行迁移，以及 `grant-admin <email>`。它在集群中以 Deployment `api` 运行：按 CPU 在二到六个副本之间伸缩，有 PodDisruptionBudget，每个 Pod 在服务器启动前于 init 容器中、持 PostgreSQL 咨询锁执行迁移，以无特权用户在只读文件系统上运行，读完每个学科的 manifest 后 `/healthz` 才就绪（§6.1）。每个学科以一个副本的 Deployment `subject-<id>` 运行，前面是同名的 Service（`deploy/k8s/subjects.yaml`）。
   - 服务器从环境变量读取设置（`apps/server/src/config.ts`）：由 `deploy/k8s/api.env` 生成的 ConfigMap，以及由 `deploy/k8s/keys.py` 写入、不打印任何值的 Secret `api`。Secret 中有 `DATABASE_URL`、`BETTER_AUTH_SECRET`、加密 AI 供应商 API 密钥的 `AI_KEYS_SECRET`、语音服务的密钥，以及各供应商的密钥，其中包括[计费](billing.zh-CN.md) §10 中的 Stripe 密钥，以及 Google 登录（`GOOGLE_CLIENT_ID`、`GOOGLE_CLIENT_SECRET`）和 Apple 登录（`APPLE_SIGN_IN_*`，其客户端密钥由服务器在启动时签发）的 OAuth 客户端。
   - CronJob `daily`（UTC 03:00）和 `quarter`（每 15 分钟）运行同一个镜像。daily 任务，以及没有 `AI_KEYS_SECRET` 时的 quarter 任务，不编译任何学科。
   - ingress-nginx 把 API 服务器的源站主机 `api.greatacademy.dev/api/` 路由到 API 服务器，把 `voice.greatacademy.dev/v1/conversation` 路由到语音服务，证书来自 cert-manager。external-dns 把两条记录写为经 Cloudflare 代理。Cloudflare 向源站出示我们的客户端证书，nginx 只接受出示了它的连接（回源认证，区域为 Full (strict)），所以每个请求都经过 Cloudflare，服务器从 `CF-Connecting-IP` 取得客户端地址。语音服务在 `/voice/v1` 下的调用只在命名空间内部进行。NetworkPolicy 允许 ingress-nginx 访问 API 服务器和语音服务、语音服务访问 API 服务器、Prometheus 访问指标，出站只允许 DNS、PostgreSQL 和公网 HTTPS。
@@ -193,17 +193,18 @@ API 服务器（`apps/server`）用 `src/handler.ts` 应答 `/api` 和 `/voice/v
 - **移动端和桌面端：** 用 `nsh package` 构建各平台的安装包，在网站自己的 `/api` 上调用同一个 API（`apps/nsh/lib/rpc.ts` 中的 `SITE_URL`）。
 - **英语**增加了通过 pi-ai 使用、由平台管理员配置供应商的 AI 模型，以及运行在同一集群上的语音服务（[英语课程体系 §13](english-curriculum.zh-CN.md#13-技术与部署)）。
 
-### 6.1 API 服务器中的学科
+### 6.1 各自进程中的学科
 
-生成器是代码，所以内容不能当作数据加载。API 服务器导入每个学科的内容包，在启动时于进程内编译（`apps/server/src/main.ts` 中的 `compileMath`、`compileEnglish` 和 `compileChinese`），三个学科共约一秒，之后才开始监听，因此 pod 只有在内容进入内存后才就绪。一个 pod 约占 1.2 GB；`deploy/k8s/api.yaml` 为它申请 1280 MiB，上限为 2 GiB。
+生成器是代码，所以内容不能当作数据加载：学科的内容包在进程启动时编译。在集群中，每个学科有自己的进程和 Pod：`node server.mjs subject <id>` 编译一个学科（`apps/server/src/main.ts` 中的 `SUBJECTS`），之后才开始监听，并通过 HTTP 提供它的网关，因此没有哪个 Pod 装着所有学科的内容。单独编译时，物理约占 0.3 GB、用时一秒，数学 0.65 GB，英语 0.85 GB，中文 1.1 GB、用时十五秒；`deploy/k8s/subjects.yaml` 按学科确定每个 Pod 的大小。API 服务器通过 `SUBJECT_URLS`（`deploy/k8s/api.env`）找到它们，只持有它们的 manifest，约 0.6 GB。开发时没有 `SUBJECT_URLS`，API 服务器在自己的进程中编译所有学科，测试也是如此。
 
 ```text
-客户端 ──► API 服务器：Registry ──► 每个学科一个本地网关 ──► topic 定义
-                       listing、manifest                     生成器、判定器
+客户端 ──► API 服务器：Registry ──► 每个学科一个远程网关 ──HTTP──► 学科的进程：本地网关 ──► topic 定义
+                       listing、manifest                                                  生成器、判定器
 ```
 
-- **`localGateway`**（`libs/api`）把编译好的学科包装成 `libs/content` 的 `SubjectGateway`：`manifest`（不含代码的学科），由 `subjectManifest` 一次生成；以及 `SubjectSource` 的 `problems`、`lesson`、`judge` 和 `passage`，由 `topicSource` 基于学科的 topic 定义提供。`SubjectSource` 是异步的，以便学科也可以由另一个进程提供。新增学科只需把它的内容包加入 `apps/server`，并在列表中增加一个编译好的学科。
-- **`Registry`**（`libs/api`）在服务器启动时为每个学科的 manifest 建立索引：引擎图、每门课程的 scope 以及课程之间的关系，三个学科约 100 MB、半秒，使任何请求都不必等待索引。学科多到一个 Pod 装不下时，同一镜像可以在各自的 Deployment 中只提供其中一部分学科，接在异步的 `SubjectSource` 之后。
+- **`localGateway`**（`libs/api`）把编译好的学科包装成 `libs/content` 的 `SubjectGateway`：`manifest`（不含代码的学科），由 `subjectManifest` 一次生成；以及 `SubjectSource` 的 `problems`、`lesson`、`judge` 和 `passage`，由 `topicSource` 基于学科的 topic 定义提供。`SubjectSource` 是异步的，所以学科可以由另一个进程提供。新增学科需要把它的内容包加入 `apps/server`，在 `SUBJECTS` 中加一项，在 `deploy/k8s/subjects.yaml` 中加一个 Deployment，并把它的地址加入 `SUBJECT_URLS`。
+- **`gatewayHandler`** 和 **`remoteGateway`**（`libs/api`）通过 HTTP 传递网关：每个方法是向 `/gateway/<method>` 发送的 JSON POST，失败时带回它的 Connect 代码。每个学科的 manifest、题目、课程、判定和篇章都是纯 JSON，`libs/api` 的测试把它与本地网关对照。API 服务器只读一次每个 manifest，所以启动时它等到每个学科的进程在 `/version` 上答出与自己相同的提交：学科的 Pod 与 API 的 Pod 来自同一镜像，一起滚动更新。跨学科的要求（如物理对数学的要求）由内容包的测试检查，API 服务器自己编译所有学科时也会检查。
+- **`Registry`**（`libs/api`）在服务器启动时为每个学科的 manifest 建立索引：引擎图、每门课程的 scope 以及课程之间的关系，三个学科约 100 MB、半秒，使任何请求都不必等待索引。某个学科的学习者多了，它的 Deployment 可以增加副本。
 - 题库很大的 topic 通过 `slimmed` 或 `slimTopics` 构建，保存时不带生成器，生成器在第一次使用时重新构建题库（[内容](content.zh-CN.md) §4），使进程不必同时持有所有题库。
 
 每个内容包把它的 topic 分组放在 `content/<id>/src/shards/` 中，由 `index.ts` 合在一起：数学有五组，各对应课程体系的一段；英语一组，`core`；语文三组，`core`（母语年级、华裔课程、高考和阅读单元）、`levels`（国际中文的九个等级及其书写）和 `hsk`（HSK 考试 topic）。这些分组只用来组织内容；测试检查每个 topic 恰好属于一组。学习者状态不记录 topic 属于哪一组。

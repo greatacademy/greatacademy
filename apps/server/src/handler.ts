@@ -18,7 +18,6 @@ import {
   type FormStore,
   handleVoice,
   learningService,
-  localGateway,
   type Notify,
   type Payments,
   privacyService,
@@ -31,7 +30,7 @@ import {
   userIdKey,
   VOICE_PREFIX,
 } from "@ga/api";
-import type { CompiledSubject } from "@ga/content";
+import type { SubjectGateway } from "@ga/content";
 import { type Db, localeOfEmail, setUserLocale } from "@ga/db";
 import { AccountService } from "@ga/proto/account/v1/account_pb";
 import { AdminService } from "@ga/proto/admin/v1/admin_pb";
@@ -92,8 +91,8 @@ export interface Services {
 }
 
 /** openServices opens the registry of the subjects and the links to the outside services, all once per process. */
-export async function openServices(config: Config, db: Db, subjects: readonly CompiledSubject[]): Promise<Services> {
-  const registry = await Registry.open(subjects.map(localGateway));
+export async function openServices(config: Config, db: Db, subjects: readonly SubjectGateway[]): Promise<Services> {
+  const registry = await Registry.open(subjects);
   const mail = emailSender(config.email);
   const notify: Notify = async (to, kind) => {
     try {

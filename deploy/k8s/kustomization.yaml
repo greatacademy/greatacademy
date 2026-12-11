@@ -1,4 +1,4 @@
-# Everything of Great Academy on the cluster, in the namespace greatacademy: the API server and its jobs, the voice
+# Everything of Great Academy on the cluster, in the namespace greatacademy: the API server and its jobs, the subjects, the voice
 # service of English, and their public hosts through the cluster's ingress-nginx. The database is the shared
 # pg-cluster in cnpg-system.
 # Secrets are made by keys.py, never committed, except the public CA of origin pulls; push.sh pins the images to pushed digests.
@@ -11,6 +11,7 @@ labels:
 resources:
 - namespace.yaml
 - api.yaml
+- subjects.yaml
 - jobs.yaml
 - voice.yaml
 - scaling.yaml
@@ -32,7 +33,7 @@ secretGenerator:
   options:
     disableNameSuffixHash: true
 images:
-- digest: sha256:3364beec00173b50f964c5444cee390a92adc92734ea788e1a6918a4ea6bae8a
+- digest: sha256:da5071568c5748bb1da6388b58142984033d23a73a8562b3a84676b124405396
   name: api
   newName: ghcr.io/greatacademy/api
 - digest: sha256:1f2554f5f3cf325998170ddb9c08146060ada8c31e1fb045d6aed06915ed3551

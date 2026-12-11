@@ -50,7 +50,7 @@ Nx 把这些目标的结果缓存在 `.nx/`（被 git 忽略）中；只有输�
 | `db` | `libs/db` | Drizzle schema、迁移、数据访问；修改 schema 后执行 `pnpm nx run db:generate -- --name <change>` |
 | `api` | `libs/api` | Connect 服务与会话执行器，在 PGlite 上端到端测试 |
 | `web` | `apps/web` | Web 应用：Workers 上的 TanStack Start，渲染页面、提供静态文件和录音，并调用 API 服务器（§5） |
-| `server` | `apps/server` | Node 上的 API 服务器：Connect 服务、better-auth、Stripe 和 Apple 的通知、语音服务的调用和定时任务，所有学科在进程内编译（[架构](architecture.zh-CN.md) §6.1）；用 `pnpm nx run server:dev` 运行（§5） |
+| `server` | `apps/server` | Node 上的 API 服务器：Connect 服务、better-auth、Stripe 和 Apple 的通知、语音服务的调用和定时任务，除非 `SUBJECT_URLS` 指定了提供学科的进程，所有学科都在进程内编译（[架构](architecture.zh-CN.md) §6.1）；用 `pnpm nx run server:dev` 运行（§5） |
 | `nsh` | `apps/nsh` | Native Shell 应用：欢迎页、登录、注册和年龄问题；学习、进度、课程、我的四个标签页；账号设置（个人资料、每周目标、联赛、密码、监护人）；课程大纲、进度地图、历史记录和任务播放器；隐私、同意和监护人页面；连接 Web 应用的 API（§6） |
 | `simulate` | `tools/simulate` | 用于调校引擎的模拟学生：`pnpm nx run simulate:simulate`（[学习引擎 §8](learning-engine.zh-CN.md#8-参数)） |
 | `audit` | `tools/audit` | 内容审计：课程相对大纲缺少的知识点，以及启发式检查（讲解过短、解答过简、缺少 `wrong`、缺少图形、正确选项总是最长等）。`pnpm nx run audit:audit -- <绝对路径>` 生成 Markdown 报告；结果是待复核的线索，不一定是错误。`pnpm nx run audit:stats -- <学科> [路径] [种子数]` 统计一个学科的课程、topic、知识点、文章和对话，按种子采样每个知识点的不同题目数，并列出低于 content/english/PROGRESS.md 所要求深度的知识点和只有一个知识点的 topic。`pnpm nx run audit:ids` 把各学科已定义但尚未记录的 id 补记到其 `published-ids.txt`，从不删除 id |

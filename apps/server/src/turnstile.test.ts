@@ -9,6 +9,7 @@ const SITEVERIFY = "https://challenges.cloudflare.com/turnstile/v0/siteverify";
 
 const config: Config = {
   port: 0,
+  subjectUrls: new Map(),
   siteUrl: SITE,
   otherOrigins: [],
   databaseUrl: "",

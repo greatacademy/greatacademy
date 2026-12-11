@@ -53,7 +53,7 @@ spec:
     matchLabels:
       app.kubernetes.io/name: voice
 ---
-# The API server scales with its CPU: each pod holds every subject, so a new one is ready in a few seconds.
+# The API server scales with its CPU: the subjects live in their own pods, so a new one is ready in a few seconds.
 apiVersion: autoscaling/v2
 kind: HorizontalPodAutoscaler
 metadata:
