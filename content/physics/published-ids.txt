@@ -171,6 +171,7 @@ topic electromagnet-strength-middle more-or-fewer-paper-clips the-paper-clip-exp
 topic electromagnetic-induction-middle the-generator when-is-a-current-induced which-electromagnetic-principle
 topic electromagnetic-waves-middle electromagnetic-wave-facts sending-information wavelength-and-frequency
 topic electron-diffraction rings-of-electron-diffraction the-davisson-germer-experiment wavelength-of-fast-electrons
+topic electronic-heat-capacity-of-metals electrons-versus-lattice heat-capacity-of-conduction-electrons reading-a-c-over-t-plot
 topic electrostatic-energy-of-charges energy-of-a-charged-sphere-or-shell energy-of-point-charges work-to-bring-in-a-charge
 topic electrostatic-induction-and-shielding charges-induced-on-a-conductor conductors-in-equilibrium-and-their-uses field-of-induced-charges-inside
 topic emf-and-internal-resistance current-and-terminal-voltage short-circuit-and-internal-resistance u-i-graph-of-a-source
@@ -203,6 +204,7 @@ topic eulers-equations angular-acceleration-from-eulers-equations eulers-equatio
 topic evaporation-and-boiling boiling-and-pressure reading-a-boiling-curve what-speeds-evaporation
 topic excitation-and-ionization electron-left-after-exciting-an-atom excitation-by-photons-and-electrons kinetic-energy-after-ionization
 topic explosions-and-recoil a-moving-body-that-splits bodies-pushed-apart recoil-of-a-gun
+topic exponential-atmosphere gases-sorting-by-mass pressure-at-a-height scale-height-of-an-atmosphere
 topic faradays-law emf-from-a-change-of-flux emf-from-a-changing-field when-a-current-is-induced
 topic faradays-law-in-differential-form induced-electric-field-of-a-changing-field the-betatron the-faraday-disc
 topic faradays-law-with-calculus emf-from-a-changing-flux-by-calculus emf-of-a-rotating-coil-by-calculus induced-electric-fields
@@ -232,6 +234,7 @@ topic fresnel-equations-and-brewsters-angle brewsters-angle reflectance-for-p-po
 topic friction acceleration-against-friction sliding-friction static-friction
 topic friction-as-the-pull-grows direction-of-static-friction friction-for-a-given-pull friction-from-spring-scale-readings
 topic friction-middle friction-from-a-steady-pull increase-or-reduce-friction what-sliding-friction-depends-on
+topic fuel-cells-and-batteries efficiency-of-a-fuel-cell voltage-from-gibbs-free-energy voltage-of-a-cell-at-another-temperature
 topic fuses-and-overload-middle choosing-a-fuse most-power-a-circuit-takes
 topic gaokao-ac-generator exam-question harder-exam-question
 topic gaokao-accelerate-then-deflect exam-question harder-exam-question
@@ -345,6 +348,7 @@ topic gausss-law electric-flux-and-gausss-law field-of-a-charged-sphere field-of
 topic gausss-law-in-differential-form charge-density-from-a-field field-inside-a-uniformly-charged-ball field-of-a-charged-slab
 topic generalized-coordinates choosing-generalized-coordinates counting-degrees-of-freedom holonomic-and-nonholonomic-constraints
 topic generating-alternating-current instantaneous-emf peak-emf-of-a-rotating-coil the-neutral-plane
+topic gibbs-factor-and-adsorption competing-molecules-at-a-site langmuir-adsorption-isotherm occupancy-from-gibbs-factors
 topic graphs-of-uniform-motion distance-from-a-v-t-graph faster-on-an-s-t-graph speed-from-an-s-t-graph
 topic gravitation-with-calculus energy-of-an-orbit escape-speed field-inside-a-uniform-sphere
 topic gravitational-potential-energy height-from-potential-energy potential-energy-and-the-path potential-energy-gained-when-lifted
@@ -356,6 +360,7 @@ topic hall-effect flowmeters-and-hall-sensors hall-voltage which-face-is-at-high
 topic hamiltons-equations hamiltons-equations-of-a-system phase-space-orbit-of-an-oscillator rate-of-change-of-a-momentum
 topic hearing-range-ultrasound-and-infrasound audible-ultrasound-or-infrasound hearing-ranges-of-animals
 topic heat-capacities-and-degrees-of-freedom degrees-of-freedom-and-gamma dulong-petit-law heating-a-gas-at-constant-pressure
+topic heat-capacity-of-diatomic-gases rotational-temperature steps-in-the-heat-capacity-of-a-diatomic-gas vibrational-heat-capacity-of-a-gas
 topic heat-conduction conduction-through-layers rate-of-heat-conduction temperature-at-an-interface
 topic heat-engines-middle energy-in-the-strokes strokes-and-flywheel-turns which-stroke
 topic heat-exchange-middle final-temperature-of-mixed-water ratio-of-temperature-changes specific-heat-by-mixing
@@ -396,6 +401,7 @@ topic internal-energy-middle heat-temperature-and-internal-energy what-internal-
 topic interpreting-motion-graphs direction-and-speeding-on-a-velocity-time-graph meeting-on-a-position-time-graph turning-back-on-a-velocity-time-graph
 topic invisible-light infrared-or-ultraviolet properties-of-invisible-light
 topic ising-model-mean-field energy-of-an-ising-chain mean-field-critical-temperature mean-field-magnetization
+topic joule-thomson-effect cooling-or-warming-on-throttling inversion-temperature temperature-change-on-throttling
 topic joules-law-experiment-middle ratio-of-heats-in-the-experiment setting-up-the-joule-experiment which-container-heats-more
 topic joules-law-middle heat-from-joules-law heater-settings the-heating-effect-of-current
 topic judging-collisions equal-masses-exchange-velocities possible-or-impossible-collision range-of-speeds-after-a-collision
@@ -442,6 +448,7 @@ topic mass-on-a-spring changing-the-mass-on-a-spring period-of-a-mass-on-a-sprin
 topic mass-spectrometer isotopes-side-by-side mass-from-a-landing-point radius-in-a-mass-spectrometer
 topic matter-waves de-broglie-wavelength wave-particle-duality wavelength-of-accelerated-electrons
 topic maxwell-construction lever-rule-on-a-flat-isotherm reduced-van-der-waals-equation vapor-pressure-from-equal-areas
+topic maxwell-relations cp-minus-cv-for-any-substance entropy-change-on-isothermal-compression the-four-maxwell-relations
 topic maxwell-speed-distribution fraction-of-molecules-in-a-speed-range most-probable-speed three-characteristic-speeds
 topic maxwells-equations displacement-current magnetic-field-between-charging-plates maxwells-four-equations
 topic mean-free-path mean-free-path-of-a-gas-molecule pressure-for-a-given-mean-free-path time-between-collisions
@@ -586,6 +593,7 @@ topic rotational-equilibrium balancing-a-see-saw force-to-balance-a-lever weight
 topic rotational-kinematics angle-turned-while-accelerating angular-acceleration-from-angular-velocities turns-before-stopping
 topic rotational-kinetic-energy kinetic-energy-of-a-rolling-body kinetic-energy-of-a-spinning-body speed-after-rolling-down-a-slope
 topic rutherford-scattering closest-approach-to-a-nucleus counts-at-two-angles impact-parameter-for-a-deflection
+topic saha-equation quantum-concentration saha-equation-for-hydrogen temperature-of-half-ionization
 topic satellite-orbits keplers-third-law orbital-period orbital-speed
 topic saturated-vapour-and-humidity humidity-when-the-air-cools relative-humidity saturated-vapour-pressure
 topic scalars-and-vectors adding-perpendicular-vectors adding-vectors-along-a-line scalar-or-vector

@@ -691,4 +691,12 @@ export const PRICES: Readonly<Record<string, number>> = {
   "hydrogen-spectrum-and-the-balmer-series": 10,
   "excitation-and-ionization": 11,
   "gases-of-changing-mass": 13,
+  "maxwell-relations": 11,
+  "joule-thomson-effect": 12,
+  "fuel-cells-and-batteries": 13,
+  "exponential-atmosphere": 12,
+  "gibbs-factor-and-adsorption": 13,
+  "saha-equation": 13,
+  "electronic-heat-capacity-of-metals": 11,
+  "heat-capacity-of-diatomic-gases": 11,
 };

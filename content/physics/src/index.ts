@@ -720,6 +720,16 @@ import {
   vanDerWaals,
 } from "./topics/statistical-physics-2.ts";
 import {
+  electronicHeatCapacityOfMetals,
+  exponentialAtmosphere,
+  fuelCellsAndBatteries,
+  gibbsFactorAndAdsorption,
+  heatCapacityOfDiatomicGases,
+  jouleThomsonEffect,
+  maxwellRelations,
+  sahaEquation,
+} from "./topics/statistical-physics-3.ts";
+import {
   boylesLaw,
   brownianMotionAndForces,
   charlesAndGayLussacsLaws,
@@ -1501,6 +1511,14 @@ export const physics: SubjectDef = {
     hydrogenSpectrum,
     excitationAndIonization,
     gasesOfChangingMass,
+    maxwellRelations,
+    jouleThomsonEffect,
+    fuelCellsAndBatteries,
+    exponentialAtmosphere,
+    gibbsFactorAndAdsorption,
+    sahaEquation,
+    electronicHeatCapacityOfMetals,
+    heatCapacityOfDiatomicGases,
   ],
   courses: physicsCourses,
   checkers: physicsCheckers,

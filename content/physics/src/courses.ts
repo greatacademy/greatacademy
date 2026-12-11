@@ -2972,7 +2972,13 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("The partition function", "配分函数"),
-            topics: ["boltzmann-factor-and-partition-function", "average-energy-and-equipartition", "thermal-fluctuations"],
+            topics: [
+              "boltzmann-factor-and-partition-function",
+              "average-energy-and-equipartition",
+              "thermal-fluctuations",
+              "exponential-atmosphere",
+              "heat-capacity-of-diatomic-gases",
+            ],
           },
           {
             title: t("Speeds of molecules", "分子的速率"),
@@ -2985,15 +2991,25 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Free energy and phases", "自由能与相"),
-            topics: ["helmholtz-and-gibbs-free-energies", "phase-stability-and-free-energy", "clausius-clapeyron-and-phase-diagrams"],
+            topics: [
+              "helmholtz-and-gibbs-free-energies",
+              "phase-stability-and-free-energy",
+              "clausius-clapeyron-and-phase-diagrams",
+              "maxwell-relations",
+            ],
           },
           {
             title: t("Real gases", "实际气体"),
-            topics: ["van-der-waals-gas", "maxwell-construction"],
+            topics: ["van-der-waals-gas", "maxwell-construction", "joule-thomson-effect"],
           },
           {
             title: t("Mixtures and reactions", "混合物与化学反应"),
-            topics: ["dilute-solutions-and-osmotic-pressure", "chemical-equilibrium-and-equilibrium-constant"],
+            topics: [
+              "dilute-solutions-and-osmotic-pressure",
+              "chemical-equilibrium-and-equilibrium-constant",
+              "fuel-cells-and-batteries",
+              "saha-equation",
+            ],
           },
         ],
       },
@@ -3002,11 +3018,11 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Bosons and fermions", "玻色子与费米子"),
-            topics: ["quantum-statistics", "degenerate-fermi-gas", "bose-einstein-condensation"],
+            topics: ["gibbs-factor-and-adsorption", "quantum-statistics", "degenerate-fermi-gas", "bose-einstein-condensation"],
           },
           {
             title: t("Photons and phonons", "光子与声子"),
-            topics: ["blackbody-radiation-from-statistics", "debye-theory-of-solids"],
+            topics: ["blackbody-radiation-from-statistics", "debye-theory-of-solids", "electronic-heat-capacity-of-metals"],
           },
         ],
       },
