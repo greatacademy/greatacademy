@@ -1591,11 +1591,11 @@ const stepSvg = (): string => {
     for (let x = x1; x <= x2; x += 1.5) pts.push([x, y - 7 * Math.sin(k * (x - x1))]);
     return polyline(pts, ' class="accent" stroke-width="1.2"');
   };
-  body += wave(34, 132, 88, 0.32) + `<line x1="60" y1="108" x2="110" y2="108" stroke-width="1"/>${arrowHead(118, 108, 1, 0, 6)}`;
+  body += `${wave(34, 132, 88, 0.32)}<line x1="60" y1="108" x2="110" y2="108" stroke-width="1"/>${arrowHead(118, 108, 1, 0, 6)}`;
   body += svgText(85, 124, "1");
-  body += wave(34, 132, 30, 0.32) + `<line x1="110" y1="44" x2="60" y2="44" stroke-width="1"/>${arrowHead(52, 44, -1, 0, 6)}`;
+  body += `${wave(34, 132, 30, 0.32)}<line x1="110" y1="44" x2="60" y2="44" stroke-width="1"/>${arrowHead(52, 44, -1, 0, 6)}`;
   body += svgText(85, 20, "R");
-  body += wave(176, 290, 80, 0.16) + `<line x1="210" y1="44" x2="260" y2="44" stroke-width="1"/>${arrowHead(268, 44, 1, 0, 6)}`;
+  body += `${wave(176, 290, 80, 0.16)}<line x1="210" y1="44" x2="260" y2="44" stroke-width="1"/>${arrowHead(268, 44, 1, 0, 6)}`;
   body += svgText(235, 34, "T");
   return `${svgOpen(320, 186)}${body}</svg>`;
 };
