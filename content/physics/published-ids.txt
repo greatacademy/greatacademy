@@ -20,6 +20,7 @@ topic acceleration-depending-on-position-or-speed slowing-with-deceleration-prop
 topic acceleration-time-graphs change-of-velocity-from-an-acceleration-time-graph motion-from-an-acceleration-time-graph
 topic action-angle-variables action-of-a-ball-between-walls action-of-a-bouncing-ball energy-levels-from-quantized-action
 topic actual-power-middle power-on-another-voltage two-lamps-in-series
+topic adding-magnetic-fields compass-turned-by-a-current field-at-the-centre-of-a-square-of-wires field-of-two-wires-at-a-point
 topic addition-of-angular-momenta allowed-total-angular-momenta dot-product-of-two-angular-momenta spin-probability-in-a-coupled-state
 topic adiabatic-approximation-and-berrys-phase adiabatic-or-sudden berry-phase-of-a-spin slowly-expanding-well
 topic adiabatic-invariants ball-between-slowly-moving-walls magnetic-mirrors slowly-lengthened-pendulum
@@ -48,6 +49,7 @@ topic atomic-magnets-and-the-stern-gerlach-experiment force-on-an-atom-in-a-fiel
 topic atoms-and-the-universe-middle comparing-sizes-in-powers-of-ten from-the-microscopic-to-the-cosmic the-nuclear-model-of-the-atom-middle
 topic attenuation-of-gamma-rays gamma-rays-through-a-shield half-value-thickness-from-counts thickness-of-a-shield
 topic average-and-effective-values-of-ac average-emf-over-a-quarter-turn charge-through-the-circuit-in-a-quarter-turn heat-in-the-resistor-in-one-turn
+topic average-and-instantaneous-power average-power-of-gravity-in-a-fall power-of-a-force-at-an-angle power-of-gravity-at-an-instant
 topic average-energy-and-equipartition average-energy-of-a-quantum-oscillator average-energy-of-a-two-level-system heat-capacity-of-an-einstein-solid
 topic average-speed average-speed-over-two-legs distance-or-time-from-speed speed-from-distance-and-time
 topic average-speed-over-stages-middle average-speed-over-equal-distances average-speed-over-equal-times speed-needed-for-the-second-half
@@ -56,6 +58,7 @@ topic balanced-forces-middle balanced-pair-or-interaction-pair conditions-for-ba
 topic ballistic-pendulum energy-lost-in-a-ballistic-pendulum height-of-a-ballistic-pendulum-swing speed-of-a-bullet-from-the-swing
 topic band-theory-of-solids band-gap-and-light conductors-insulators-and-semiconductors thermal-excitation-across-a-gap
 topic banked-curves angle-of-banking friction-on-a-banked-curve speed-for-a-banked-curve
+topic batteries-of-cells current-from-cells-in-parallel current-from-cells-in-series number-of-cells-to-light-a-lamp
 topic beats beat-frequency beats-after-changing-the-tension unknown-frequency-from-beats
 topic belts-and-gears comparing-points-on-linked-wheels speed-of-a-bicycle wheels-joined-by-a-belt
 topic bernoullis-equation lift-on-a-wing pressure-in-a-narrowing speed-of-efflux
@@ -75,6 +78,7 @@ topic boundary-conditions-in-electrodynamics field-across-a-dielectric-boundary 
 topic box-models-of-dyes-and-quantum-dots colour-of-a-dye-from-a-box-model colour-of-a-quantum-dot length-of-a-dye-from-its-colour
 topic boyles-law boyles-law-calculations isotherms-on-a-p-v-graph p-against-1-over-v
 topic brayton-cycle-and-gas-turbines back-work-ratio-of-a-gas-turbine efficiency-of-a-brayton-cycle temperature-after-the-compressor
+topic breakdown-of-air-and-insulators greatest-charge-on-a-ball-in-air greatest-charge-on-a-capacitor greatest-voltage-across-an-air-gap
 topic brightness-of-bulbs comparing-the-brightness-of-bulbs power-of-each-bulb removing-a-bulb
 topic brownian-motion-and-molecular-forces brownian-motion force-between-molecules potential-energy-between-molecules
 topic brownian-motion-and-the-einstein-relation avogadros-number-from-brownian-motion diffusion-coefficient-of-a-sphere spread-of-a-brownian-particle
@@ -102,6 +106,7 @@ topic chain-of-masses frequency-of-a-wave-on-a-chain highest-frequency-of-a-chai
 topic chain-reactions-and-reactors collisions-to-slow-a-neutron fuel-used-by-a-reactor growth-of-a-chain-reaction
 topic change-of-basis-and-unitary-transformations angle-that-diagonalizes-an-operator diagonal-element-in-a-new-basis off-diagonal-element-in-a-new-basis
 topic changes-of-state-in-daily-life absorbs-or-gives-out-heat name-the-change-of-state the-water-cycle
+topic charged-bodies-under-gravity-and-a-field acceleration-of-a-charged-ball-in-a-vertical-field drop-before-hitting-a-plate speed-at-the-bottom-of-a-track-in-a-field
 topic charged-particle-in-a-magnetic-field diamagnetic-shift-of-an-s-state magnetic-length orbit-centre-in-the-landau-gauge
 topic charged-particles-in-combined-fields circling-when-electric-force-balances-gravity straight-line-through-combined-fields time-on-an-arc-in-combined-fields
 topic charles-and-gay-lussacs-laws constant-pressure-gas constant-volume-gas v-t-and-p-t-graphs
@@ -127,6 +132,7 @@ topic combinations-of-thin-lenses final-image-of-two-lenses overall-magnificatio
 topic commuting-observables-and-degenerate-measurements expectation-value-after-a-degenerate-measurement probability-after-a-degenerate-measurement probability-of-a-degenerate-eigenvalue
 topic comparing-orbits higher-and-lower-orbits ratio-of-orbital-speeds same-orbit-different-masses
 topic comparing-s-t-and-v-t-graphs-middle average-speed-from-a-v-t-graph motion-from-the-shape-of-a-graph speed-of-a-stage-from-an-s-t-graph
+topic components-of-the-earths-field change-of-flux-when-a-lid-swings-up flux-of-the-earths-field-through-a-window horizontal-and-vertical-components-of-the-earths-field
 topic composition-and-resolution-of-forces range-of-a-resultant resultant-of-two-forces-at-an-angle tension-in-two-ropes-holding-a-load
 topic compton-scattering compton-shift energy-of-a-compton-scattered-photon scattering-angle-from-the-compton-shift
 topic condensation condensation-in-daily-life which-side-the-mist-forms
@@ -211,6 +217,7 @@ topic eddy-currents-and-damping eddy-currents electromagnetic-damping electromag
 topic effective-nuclear-charge-and-ionization-energies effective-charge-from-an-ionization-energy ionization-energy-from-an-effective-charge size-of-an-outer-orbit
 topic effective-potential reading-an-effective-potential turning-points-of-an-orbit value-of-the-effective-potential
 topic efficiency efficiency-from-energies energy-in-from-efficiency useful-energy-from-efficiency
+topic efficiency-of-a-source efficiency-of-a-source load-for-a-given-efficiency power-wasted-inside-a-source
 topic effusion-and-molecular-beams grahams-law-of-effusion half-life-of-a-leaking-vessel mean-energy-of-effusing-molecules
 topic einstein-solid adding-a-unit-of-energy energy-of-an-einstein-solid multiplicity-of-an-einstein-solid
 topic einsteins-theory-of-gravity clocks-at-different-heights gravity-as-curved-spacetime the-schwarzschild-radius
@@ -262,6 +269,7 @@ topic energy-in-rc-circuits energy-falling-in-a-discharge energy-stored-while-ch
 topic energy-in-shm maximum-speed-in-shm speed-at-a-displacement total-energy-of-an-oscillator
 topic energy-in-vertical-loops least-starting-speed-for-a-loop push-of-the-track-at-the-bottom-of-a-loop push-of-the-track-at-the-top-of-a-loop
 topic energy-level-diagrams absorbed-passes-or-ionizes excitation-by-electron-collision wavelength-of-an-emitted-photon
+topic energy-of-a-charge-in-a-field kinetic-energy-on-another-equipotential speed-after-crossing-a-potential-difference stopping-distance-against-a-field
 topic energy-of-circular-orbits energy-of-a-circular-orbit energy-to-raise-an-orbit escape-speed-from-a-planet-or-orbit
 topic energy-of-connected-bodies block-on-a-table-pulled-by-a-hanging-mass chain-sliding-off-a-table speed-of-an-atwood-machine
 topic energy-of-elliptical-orbits energy-of-an-elliptical-orbit speed-anywhere-on-an-elliptical-orbit speed-boost-to-raise-an-orbit
@@ -737,12 +745,15 @@ topic potential-of-continuous-distributions potential-of-a-rod-with-varying-dens
 topic potential-of-point-charges potential-energy-of-a-pair-of-charges potential-from-point-charges speed-of-a-released-charge
 topic potentials-and-gauges fields-from-potentials gauge-transformations the-lorenz-gauge
 topic potentials-around-a-circuit potential-at-a-point-of-an-earthed-circuit power-stored-in-a-battery-being-charged terminal-voltage-of-a-battery-being-charged
+topic potentials-in-a-circuit potential-of-a-point-in-a-series-circuit potentials-around-a-real-source voltage-between-two-branches
+topic potentials-in-a-uniform-field field-strength-from-potentials-at-three-points potential-at-a-point-on-a-line potential-at-the-fourth-corner
 topic potentials-of-charged-spheres-and-shells potential-in-and-around-a-charged-shell potential-inside-a-charged-ball potentials-of-concentric-spheres
 topic power power-force-and-speed power-from-work-and-time power-of-lifting
 topic power-in-ac-circuits average-power-in-a-series-rlc-circuit bandwidth-of-a-resonance power-factor-of-a-series-rlc-circuit
 topic power-middle power-from-force-and-speed power-from-work-and-time what-power-means
 topic power-of-people-and-machines-middle estimating-power-middle power-climbing-floors-middle pump-time-from-power-middle
 topic power-range-of-a-circuit-middle fixed-resistors-power-range power-range-within-meter-limits the-rheostats-power-in-series
+topic power-stations-and-stored-energy coal-burned-by-a-power-station energy-stored-in-a-battery time-to-charge-a-battery
 topic power-transmission power-lost-in-transmission-lines raising-the-transmission-voltage step-up-and-step-down
 topic poynting-theorem-and-energy-flow energy-flow-into-a-charging-capacitor energy-flow-into-a-resistor the-poynting-vector
 topic pressure force-from-pressure pressure-from-force-and-area pressure-under-a-weight
@@ -1010,11 +1021,14 @@ topic wheel-and-axle-middle distance-on-a-wheel-and-axle-middle force-on-a-wheel
 topic white-dwarfs-and-the-chandrasekhar-limit chandrasekhar-mass fermi-momentum-in-a-white-dwarf radius-of-a-white-dwarf
 topic widths-of-spectral-lines doppler-against-natural-width doppler-width-of-a-line temperature-from-a-doppler-width
 topic wkb-approximation field-emission-through-a-triangular-barrier wkb-energies-of-a-v-shaped-well wkb-quantization-with-hard-walls
+topic work-and-changes-of-energy air-resistance-from-a-height-reached mechanical-energy-gained-when-lifted mechanical-energy-lost-on-a-rough-slope
 topic work-and-power-of-a-torque power-delivered-by-a-torque work-done-by-a-steady-torque work-done-by-a-varying-torque
 topic work-by-a-variable-force work-by-a-power-law-force work-from-a-force-graph work-stretching-a-spring
+topic work-by-a-varying-force work-by-friction-on-a-round-trip work-from-a-force-distance-graph work-to-stretch-a-spring-further
 topic work-by-external-forces-on-a-system distance-up-a-rough-slope speed-after-a-lifting-force work-to-drag-up-a-rough-slope
 topic work-done-by-a-force positive-negative-and-zero-work work-along-the-motion work-at-an-angle
 topic work-energy-theorem braking-distance-from-energy speed-after-a-net-force-acts work-done-against-resistance
+topic work-energy-theorem-over-a-whole-journey distance-slid-on-a-rough-floor resisting-force-of-sand work-against-friction-on-a-curved-track
 topic work-heat-and-internal-energy internal-energy-change-without-heat temperature-rise-in-joules-experiment warming-of-a-bullet-that-stops
 topic work-middle does-the-force-do-work work-against-gravity work-from-force-and-distance
 topic writing-lagrangians kinetic-energy-in-generalized-coordinates the-lagrangian-of-a-system value-of-a-lagrangian
