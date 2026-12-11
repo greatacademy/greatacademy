@@ -43,6 +43,7 @@ topic applying-the-momentum-theorem average-force-on-landing cushioning-and-impa
 topic archimedes-principle-middle buoyancy-in-two-liquids buoyant-force-from-displaced-volume displaced-water-and-buoyancy
 topic arrhenius-rates-and-activation-energy activation-energy-from-two-rates shelf-life-at-another-temperature speed-up-of-a-reaction-on-warming
 topic atmospheric-pressure-middle air-pressure-around-us force-of-the-air torricelli-experiment
+topic atomic-magnets-and-the-stern-gerlach-experiment force-on-an-atom-in-a-field-gradient separation-of-the-beams speed-of-atoms-from-their-splitting
 topic atoms-and-the-universe-middle comparing-sizes-in-powers-of-ten from-the-microscopic-to-the-cosmic the-nuclear-model-of-the-atom-middle
 topic attenuation-of-gamma-rays gamma-rays-through-a-shield half-value-thickness-from-counts thickness-of-a-shield
 topic average-energy-and-equipartition average-energy-of-a-quantum-oscillator average-energy-of-a-two-level-system heat-capacity-of-an-einstein-solid
@@ -67,6 +68,7 @@ topic bose-einstein-condensation condensate-fraction condensation-temperature de
 topic bose-gas-below-the-condensation-temperature energy-of-a-bose-gas-below-the-condensation-temperature entropy-of-a-bose-gas heat-capacity-of-a-bose-gas
 topic bound-states-of-a-finite-square-well least-depth-for-bound-states number-of-bound-states-in-a-well strength-of-a-finite-well
 topic boundary-conditions-in-electrodynamics field-across-a-dielectric-boundary surface-charge-from-a-jump-in-e surface-current-from-a-jump-in-b
+topic box-models-of-dyes-and-quantum-dots colour-of-a-dye-from-a-box-model colour-of-a-quantum-dot length-of-a-dye-from-its-colour
 topic boyles-law boyles-law-calculations isotherms-on-a-p-v-graph p-against-1-over-v
 topic brayton-cycle-and-gas-turbines back-work-ratio-of-a-gas-turbine efficiency-of-a-brayton-cycle temperature-after-the-compressor
 topic brightness-of-bulbs comparing-the-brightness-of-bulbs power-of-each-bulb removing-a-bulb
@@ -139,7 +141,9 @@ topic cosmic-microwave-background cooling-of-the-universe evidence-for-the-big-b
 topic cosmic-velocities cosmic-velocities-and-geostationary-satellites first-cosmic-velocity height-of-a-synchronous-orbit
 topic coulombs-law changing-the-charges-or-distance distance-for-a-coulomb-force force-between-two-charges
 topic coupled-oscillators normal-frequencies-of-coupled-pendulums normal-frequencies-of-two-coupled-masses shapes-of-normal-modes
+topic critical-density-and-the-fate-of-the-universe critical-density-in-atoms critical-density-of-the-universe density-parameter
 topic critical-exponents mean-field-magnetization-near-the-critical-point order-parameter-from-its-exponent susceptibility-near-the-critical-point
+topic crystal-structures-and-densities density-from-a-lattice-constant lattice-constant-from-a-density nearest-neighbour-distance
 topic current-and-ammeter-middle current-in-series-and-parallel reading-an-ammeter using-an-ammeter
 topic current-and-magnetism-middle electromagnets-and-relays oersted-experiment poles-of-a-solenoid
 topic current-through-the-body-middle current-through-the-body residual-current-and-the-leakage-protector the-test-pens-resistor
@@ -194,6 +198,7 @@ topic dynamic-circuit-analysis maximum-output-power meters-when-a-rheostat-chang
 topic dynamic-equilibrium ball-held-on-a-slope-by-a-board forces-as-the-angle-changes hanger-on-a-rope-between-poles
 topic echoes distance-from-an-echo echo-from-a-moving-car hearing-an-echo-apart
 topic eddy-currents-and-damping eddy-currents electromagnetic-damping electromagnetic-drive
+topic effective-nuclear-charge-and-ionization-energies effective-charge-from-an-ionization-energy ionization-energy-from-an-effective-charge size-of-an-outer-orbit
 topic effective-potential reading-an-effective-potential turning-points-of-an-orbit value-of-the-effective-potential
 topic efficiency efficiency-from-energies energy-in-from-efficiency useful-energy-from-efficiency
 topic effusion-and-molecular-beams grahams-law-of-effusion half-life-of-a-leaking-vessel mean-energy-of-effusing-molecules
@@ -215,6 +220,7 @@ topic electric-field-strength field-of-a-point-charge field-strength-from-force 
 topic electric-motors-middle force-on-a-current-in-a-field how-a-motor-works power-of-a-motor
 topic electric-potential change-in-potential-energy potential-from-potential-energy work-by-the-field
 topic electric-vehicles-middle current-drawn-by-a-vehicles-motor energy-stored-in-a-vehicle-battery range-of-an-electric-vehicle
+topic electrical-conduction-in-metals fermi-speed-against-drift-speed mean-free-path-of-conduction-electrons mean-time-between-collisions
 topic electrical-energy-middle electrical-work power-from-meter-flashes reading-an-electricity-meter
 topic electrical-power electrical-power-formulas kilowatt-hours rated-and-actual-power
 topic electrical-power-middle power-from-voltage-and-current rated-and-actual-power-middle which-lamp-is-brighter
@@ -490,10 +496,12 @@ topic inertial-oscillations-and-geostrophic-wind geostrophic-wind-speed period-o
 topic instantaneous-acceleration cutting-a-support-in-a-hanging-pair cutting-the-horizontal-string which-forces-change-at-once
 topic intensity-of-a-wave intensity-and-amplitude intensity-at-another-distance intensity-from-power-and-distance
 topic interacting-systems-and-equilibrium most-probable-energy-split multiplicity-of-two-solids probability-of-an-energy-split
+topic interference-one-particle-at-a-time fringes-built-from-single-particles photons-in-the-apparatus-at-once spacing-of-electrons-in-a-faint-beam
 topic internal-energy-middle heat-temperature-and-internal-energy what-internal-energy-is work-or-heat-transfer
 topic interpreting-motion-graphs direction-and-speeding-on-a-velocity-time-graph meeting-on-a-position-time-graph turning-back-on-a-velocity-time-graph
 topic intrinsic-semiconductors band-gap-from-conductivity carriers-at-another-temperature intrinsic-carrier-density
 topic invisible-light infrared-or-ultraviolet properties-of-invisible-light
+topic ionic-bonding-and-lattice-energy distance-where-ions-win energy-to-split-an-ionic-molecule-into-atoms lattice-energy-with-the-madelung-constant
 topic ising-chain-exact-solution correlation-length-of-an-ising-chain energy-of-an-exact-ising-chain spin-correlation-along-a-chain
 topic ising-model-in-two-dimensions coupling-from-the-critical-temperature critical-temperature-of-the-square-lattice spontaneous-magnetization-of-the-square-lattice
 topic ising-model-mean-field energy-of-an-ising-chain mean-field-critical-temperature mean-field-magnetization
@@ -674,6 +682,7 @@ topic poissons-and-laplaces-equations potential-from-poissons-equation propertie
 topic polarization-and-bound-charges bound-surface-charge bound-volume-charge polarization
 topic polarization-and-lasers light-through-polarizers polarization-of-light properties-and-uses-of-lasers
 topic polarization-of-electromagnetic-waves malus-law polarizers-in-series wave-plates
+topic populations-of-rotational-levels most-populated-rotational-level population-of-a-rotational-level temperature-from-the-strongest-level
 topic position-time-graphs distance-and-displacement-from-a-position-time-graph reading-a-position-time-graph velocity-from-a-position-time-graph
 topic positronium-and-exotic-atoms ground-state-energy-of-an-exotic-atom lyman-alpha-of-an-exotic-atom size-of-an-exotic-atom
 topic postulates-of-special-relativity relativity-of-simultaneity speed-of-light-in-every-frame two-postulates
@@ -735,6 +744,7 @@ topic refrigeration-cycles cop-from-enthalpies real-and-ideal-heat-pumps throttl
 topic regimes-of-damping classifying-damping critical-damping-constant frequency-of-a-damped-oscillator
 topic relative-motion-middle motion-seen-from-a-moving-body speed-relative-to-another-body walking-on-a-moving-walkway
 topic relative-velocity crossing-a-river relative-velocity-along-a-line speed-across-a-current
+topic relativistic-aberration-and-the-headlight-effect aberration-of-a-light-ray half-angle-of-the-headlight-cone speed-from-an-aberration
 topic relativistic-collisions-and-decays invariant-mass-of-two-photons threshold-energy-of-a-reaction two-body-decay-at-rest
 topic relativistic-doppler-effect doppler-shifted-wavelength speed-from-a-doppler-shift transverse-and-low-speed-doppler
 topic relativistic-force-and-hyperbolic-motion acceleration-along-and-across-the-motion distance-in-hyperbolic-motion speed-under-a-constant-force
@@ -823,6 +833,7 @@ topic spherical-mirrors focal-length-of-a-spherical-mirror the-mirror-equation u
 topic spin-and-the-zeeman-effect normal-zeeman-effect spin-and-stern-gerlach spin-flip-energy
 topic spin-one-and-higher-spins spin-one-through-a-tilted-magnet the-raising-operator-for-any-spin transverse-spin-in-a-state-of-definite-m
 topic spin-one-half-and-pauli-matrices expectation-value-of-spin pauli-matrices spin-measured-along-a-tilted-axis
+topic spin-orbit-coupling-and-doublets field-felt-by-the-electron splitting-behind-a-doublet wavelength-gap-of-a-doublet
 topic spin-precession-in-a-magnetic-field larmor-frequency probability-during-precession time-to-reverse-a-spin
 topic spring-balance-and-elastic-force reading-a-spring-balance stretch-of-a-spring-middle using-a-spring-balance
 topic squeezed-states chance-of-finding-the-ground-state quanta-in-a-squeezed-vacuum spread-of-a-squeezed-state
@@ -868,6 +879,7 @@ topic the-logistic-map fixed-point-of-the-logistic-map iterating-the-logistic-ma
 topic the-michelson-morley-experiment bounding-the-ether-wind the-ether-time-difference the-expected-fringe-shift
 topic the-motor-effect force-on-a-side-of-a-coil moving-coil-meter turning-of-a-coil
 topic the-multimeter choosing-an-ohms-range resistance-from-an-ohmmeter-deflection using-a-multimeter
+topic the-pole-and-barn-paradox length-of-the-moving-pole speed-for-the-pole-to-fit the-doors-in-the-runners-frame
 topic the-schottky-anomaly entropy-under-a-schottky-peak heat-capacity-of-a-two-level-system temperature-of-the-schottky-peak
 topic the-second-virial-coefficient departure-from-the-ideal-gas-law the-boyle-temperature virial-coefficient-of-hard-spheres
 topic the-sliding-friction-experiment-middle controlling-variables-in-the-friction-experiment friction-and-the-pressing-force friction-in-the-board-pulling-set-up
@@ -901,6 +913,7 @@ topic two-dimensional-oscillators isotropic-oscillator-orbits repeat-time-of-an-
 topic two-level-systems-and-rabi-oscillations pi-pulses-and-detuning rabi-oscillation-on-resonance tunnelling-in-a-double-well
 topic two-rods-on-rails charge-through-two-rods common-speed-of-two-rods heat-in-one-of-two-rods
 topic two-state-systems-and-multiplicity multiplicity-of-a-two-state-system probability-of-a-macrostate width-of-the-multiplicity-peak
+topic uncertainties-in-an-infinite-well spacing-of-levels-at-large-n spread-of-position-in-a-box uncertainty-product-in-a-box
 topic uniform-field-and-potential-difference distance-along-the-field field-between-plates potential-difference-in-a-uniform-field
 topic uniformly-magnetized-sphere field-inside-a-magnetized-sphere field-outside-a-magnetized-sphere linear-magnetic-sphere-in-a-uniform-field
 topic units-in-mechanics base-and-derived-units checking-a-formula-by-units units-in-base-units
@@ -935,6 +948,7 @@ topic waves-in-linear-media-and-normal-incidence reflectance-at-normal-incidence
 topic weight-and-mass mass-and-weight-elsewhere mass-from-weight weight-from-mass
 topic wheel-and-axle-middle distance-on-a-wheel-and-axle-middle force-on-a-wheel-and-axle-middle wheel-or-axle-middle
 topic white-dwarfs-and-the-chandrasekhar-limit chandrasekhar-mass fermi-momentum-in-a-white-dwarf radius-of-a-white-dwarf
+topic widths-of-spectral-lines doppler-against-natural-width doppler-width-of-a-line temperature-from-a-doppler-width
 topic wkb-approximation field-emission-through-a-triangular-barrier wkb-energies-of-a-v-shaped-well wkb-quantization-with-hard-walls
 topic work-and-power-of-a-torque power-delivered-by-a-torque work-done-by-a-steady-torque work-done-by-a-varying-torque
 topic work-by-a-variable-force work-by-a-power-law-force work-from-a-force-graph work-stretching-a-spring

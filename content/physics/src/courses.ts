@@ -2524,7 +2524,9 @@ export const physicsCourses: readonly CourseDef[] = [
             title: t("Spacetime", "时空"),
             topics: [
               "lorentz-transformations",
+              "the-pole-and-barn-paradox",
               "relativistic-velocity-addition",
+              "relativistic-aberration-and-the-headlight-effect",
               "spacetime-interval-and-proper-time",
               "relativistic-doppler-effect",
               "twin-paradox",
@@ -2554,7 +2556,9 @@ export const physicsCourses: readonly CourseDef[] = [
             title: t("Matter as waves", "实物粒子的波动性"),
             topics: [
               "matter-waves",
+              "interference-one-particle-at-a-time",
               "heisenberg-uncertainty-principle",
+              "widths-of-spectral-lines",
               "wave-packets-and-group-velocity",
               "models-of-the-atom",
               "bohr-model",
@@ -2573,6 +2577,7 @@ export const physicsCourses: readonly CourseDef[] = [
             topics: [
               "wave-function-and-probability",
               "particle-in-an-infinite-well",
+              "uncertainties-in-an-infinite-well",
               "finite-well-and-tunnelling",
               "reflection-at-potential-steps",
               "quantum-harmonic-oscillator",
@@ -2589,10 +2594,14 @@ export const physicsCourses: readonly CourseDef[] = [
               "hydrogen-quantum-numbers",
               "schrodinger-hydrogen-atom",
               "spin-and-the-zeeman-effect",
+              "atomic-magnets-and-the-stern-gerlach-experiment",
+              "spin-orbit-coupling-and-doublets",
               "pauli-principle-and-x-ray-spectra",
+              "effective-nuclear-charge-and-ionization-energies",
               "lasers-and-stimulated-emission",
               "coherence-of-laser-light",
               "x-ray-diffraction",
+              "crystal-structures-and-densities",
             ],
           },
         ],
@@ -2602,14 +2611,17 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Molecules", "分子"),
-            topics: ["molecular-bonds-and-rotational-spectra", "molecular-vibrations"],
+            topics: ["molecular-bonds-and-rotational-spectra", "ionic-bonding-and-lattice-energy", "molecular-vibrations"],
           },
           {
             title: t("Solids", "固体"),
             topics: [
               "classical-and-quantum-distributions",
+              "populations-of-rotational-levels",
+              "electrical-conduction-in-metals",
               "heat-capacity-of-solids",
               "band-theory-of-solids",
+              "box-models-of-dyes-and-quantum-dots",
               "doped-semiconductors-and-the-p-n-junction",
               "superconductivity",
             ],
@@ -2661,6 +2673,7 @@ export const physicsCourses: readonly CourseDef[] = [
             topics: [
               "gravitational-redshift-and-black-holes",
               "hubbles-law-and-the-expanding-universe",
+              "critical-density-and-the-fate-of-the-universe",
               "dark-matter-and-galaxy-rotation",
               "cosmic-microwave-background",
               "the-early-universe-and-nucleosynthesis",

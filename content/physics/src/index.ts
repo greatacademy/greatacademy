@@ -701,6 +701,22 @@ import {
   pairProductionAndAnnihilation,
   twinParadox,
 } from "./topics/modern-physics-extra-2.ts";
+import {
+  atomicMagnetsAndTheSternGerlachExperiment,
+  boxModelsOfDyesAndQuantumDots,
+  criticalDensityAndTheFateOfTheUniverse,
+  crystalStructuresAndDensities,
+  effectiveNuclearChargeAndIonizationEnergies,
+  electricalConductionInMetals,
+  interferenceOneParticleAtATime,
+  ionicBondingAndLatticeEnergy,
+  populationsOfRotationalLevels,
+  relativisticAberrationAndTheHeadlightEffect,
+  spinOrbitCouplingAndDoublets,
+  thePoleAndBarnParadox,
+  uncertaintiesInAnInfiniteWell,
+  widthsOfSpectralLines,
+} from "./topics/modern-physics-extra-3.ts";
 import { conservationOfMomentum, elasticAndInelasticCollisions, explosionsAndRecoil, impulse, momentum } from "./topics/momentum.ts";
 import { acceleration, averageSpeed, averageVelocity, distanceAndDisplacement } from "./topics/motion-1d.ts";
 import { angledLaunch, horizontalLaunch, relativeVelocity } from "./topics/motion-2d.ts";
@@ -2021,6 +2037,20 @@ export const physics: SubjectDef = {
     landauTheory,
     nucleationAndSupercooling,
     isingModelInTwoDimensions,
+    uncertaintiesInAnInfiniteWell,
+    boxModelsOfDyesAndQuantumDots,
+    spinOrbitCouplingAndDoublets,
+    atomicMagnetsAndTheSternGerlachExperiment,
+    effectiveNuclearChargeAndIonizationEnergies,
+    widthsOfSpectralLines,
+    ionicBondingAndLatticeEnergy,
+    electricalConductionInMetals,
+    populationsOfRotationalLevels,
+    crystalStructuresAndDensities,
+    relativisticAberrationAndTheHeadlightEffect,
+    thePoleAndBarnParadox,
+    criticalDensityAndTheFateOfTheUniverse,
+    interferenceOneParticleAtATime,
     freeBodyDiagrams,
   ],
   courses: physicsCourses,
