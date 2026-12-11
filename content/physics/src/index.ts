@@ -640,6 +640,18 @@ import {
   starsAsBlackBodies,
   xRayDiffraction,
 } from "./topics/modern-physics-extra.ts";
+import {
+  chainReactionsAndReactors,
+  coherenceOfLaserLight,
+  darkMatterAndGalaxyRotation,
+  decayChainsAndRadioactiveEquilibrium,
+  franckHertzExperiment,
+  fusionInTheSun,
+  hydrogenLikeIons,
+  molecularVibrations,
+  pairProductionAndAnnihilation,
+  twinParadox,
+} from "./topics/modern-physics-extra-2.ts";
 import { conservationOfMomentum, elasticAndInelasticCollisions, explosionsAndRecoil, impulse, momentum } from "./topics/momentum.ts";
 import { acceleration, averageSpeed, averageVelocity, distanceAndDisplacement } from "./topics/motion-1d.ts";
 import { angledLaunch, horizontalLaunch, relativeVelocity } from "./topics/motion-2d.ts";
@@ -1671,6 +1683,16 @@ export const physics: SubjectDef = {
     neutrinoOscillations,
     quantumZenoEffect,
     positroniumAndExoticAtoms,
+    twinParadox,
+    pairProductionAndAnnihilation,
+    franckHertzExperiment,
+    hydrogenLikeIons,
+    decayChainsAndRadioactiveEquilibrium,
+    chainReactionsAndReactors,
+    fusionInTheSun,
+    darkMatterAndGalaxyRotation,
+    coherenceOfLaserLight,
+    molecularVibrations,
   ],
   courses: physicsCourses,
   checkers: physicsCheckers,

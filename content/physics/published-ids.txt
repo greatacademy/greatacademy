@@ -80,6 +80,7 @@ topic centrifugal-motion coin-on-a-turntable staying-on-the-circle uses-and-dang
 topic centripetal-acceleration centripetal-acceleration-from-angular-velocity centripetal-acceleration-from-speed direction-of-centripetal-acceleration
 topic centripetal-force centripetal-force-from-speed speed-on-a-flat-bend what-provides-the-centripetal-force
 topic chain-of-masses frequency-of-a-wave-on-a-chain highest-frequency-of-a-chain speed-of-long-waves-on-a-chain
+topic chain-reactions-and-reactors collisions-to-slow-a-neutron fuel-used-by-a-reactor growth-of-a-chain-reaction
 topic changes-of-state-in-daily-life absorbs-or-gives-out-heat name-the-change-of-state the-water-cycle
 topic charles-and-gay-lussacs-laws constant-pressure-gas constant-volume-gas v-t-and-p-t-graphs
 topic chasing-and-meeting braking-to-avoid-a-collision greatest-separation-before-catching-up time-to-catch-up
@@ -89,6 +90,7 @@ topic circular-motion-in-a-magnetic-field how-radius-and-period-change period-of
 topic clausius-clapeyron-and-phase-diagrams boiling-point-at-another-pressure slope-of-a-phase-boundary vapor-pressure-and-temperature
 topic clausius-mossotti-equation clausius-mossotti-for-a-dense-medium polarizability-from-the-dielectric-constant susceptibility-of-a-dilute-gas
 topic coaxial-transmission-lines characteristic-impedance-of-a-coaxial-line delay-along-a-coaxial-line power-carried-by-a-coaxial-line
+topic coherence-of-laser-light coherence-length-from-a-linewidth coherence-length-from-a-spectral-width spread-of-a-laser-beam
 topic coherent-states energy-of-a-coherent-state number-distribution-of-a-coherent-state swing-of-a-coherent-state
 topic collisions-in-the-centre-of-mass-frame energy-available-in-a-collision from-cm-to-lab-angles largest-deflection-of-a-heavy-projectile
 topic colour-and-refractive-index angle-between-red-and-violet-rays critical-angle-and-speed-of-each-colour red-or-violet
@@ -120,7 +122,9 @@ topic cyclic-coordinates-and-conserved-momenta angular-speed-from-a-conserved-mo
 topic cyclotron frequency-of-a-cyclotron maximum-energy-from-a-cyclotron turns-in-a-cyclotron
 topic damped-and-driven-oscillations amplitude-decay-with-damping damping-constant-from-a-graph resonance-and-the-q-factor
 topic damping-and-resonance effects-of-damping examples-of-damping-and-resonance resonance
+topic dark-matter-and-galaxy-rotation dark-fraction-of-a-galaxy keplerian-speed-without-dark-matter mass-inside-an-orbit
 topic debye-theory-of-solids debye-t-cubed-law debye-temperature heat-to-warm-a-cold-solid
+topic decay-chains-and-radioactive-equilibrium atoms-in-secular-equilibrium growth-of-a-daughter mass-of-a-daughter-in-equilibrium
 topic degenerate-fermi-gas degeneracy-pressure fermi-energy-of-a-metal fermi-temperature
 topic degenerate-perturbation-theory good-states linear-stark-effect splitting-of-a-degenerate-level
 topic delta-function-well bound-state-of-a-delta-well size-of-a-delta-bound-state transmission-past-a-delta-well
@@ -246,6 +250,7 @@ topic forces-on-curved-wires-and-in-nonuniform-fields force-on-a-curved-wire for
 topic foucault-pendulum-and-falling-bodies deflection-of-a-horizontal-projectile eastward-deflection-of-a-falling-body foucault-precession-period
 topic four-vectors-and-invariant-mass energy-in-the-centre-of-mass-frame invariant-mass-of-a-system invariant-mass-of-two-photons
 topic fourier-series-and-periodic-driving fourier-coefficients-of-a-periodic-force resonance-with-a-harmonic response-to-each-harmonic
+topic franck-hertz-experiment energy-left-after-inelastic-collisions excitation-energy-from-current-dips light-from-the-excited-atoms
 topic free-electron-gas-and-fermi-energy energy-and-pressure-of-an-electron-gas fermi-energy-of-a-metal fermi-velocity-and-fermi-temperature
 topic free-fall distance-fallen-in-a-time speed-after-falling-for-a-time time-to-fall-a-height
 topic free-particle-and-wave-packets phase-and-group-velocity spreading-of-a-gaussian-packet time-for-a-packet-to-double
@@ -256,6 +261,7 @@ topic friction-as-the-pull-grows direction-of-static-friction friction-for-a-giv
 topic friction-middle friction-from-a-steady-pull increase-or-reduce-friction what-sliding-friction-depends-on
 topic fuel-cells-and-batteries efficiency-of-a-fuel-cell voltage-from-gibbs-free-energy voltage-of-a-cell-at-another-temperature
 topic fuses-and-overload-middle choosing-a-fuse most-power-a-circuit-takes
+topic fusion-in-the-sun flux-of-solar-neutrinos hydrogen-burned-each-second lifetime-of-a-star-on-hydrogen
 topic gamow-theory-of-alpha-decay lifetimes-of-two-alpha-emitters probability-of-escape-per-collision the-gamow-factor
 topic gaokao-ac-generator exam-question harder-exam-question
 topic gaokao-accelerate-then-deflect exam-question harder-exam-question
@@ -405,6 +411,7 @@ topic how-sound-travels sound-needs-a-medium time-for-sound-to-travel two-sounds
 topic hubbles-law-and-the-expanding-universe age-of-the-universe hubbles-law redshift-and-recession-speed
 topic hunds-rules-and-the-periodic-table orbital-angular-momentum-of-a-ground-state spin-multiplicity-of-a-ground-state total-angular-momentum-of-a-ground-state
 topic hydraulic-systems distance-moved-by-the-pistons effort-to-lift-a-load force-on-the-large-piston
+topic hydrogen-like-ions ionization-energy-of-a-hydrogen-like-ion isotope-shift-from-the-reduced-mass spectral-lines-of-a-hydrogen-like-ion
 topic hydrogen-molecule-ion binding-of-the-hydrogen-molecule-ion energy-of-the-hydrogen-molecule-ion overlap-of-two-atomic-orbitals
 topic hydrogen-quantum-numbers allowed-quantum-numbers counting-states-and-angular-momentum selection-rules
 topic hydrogen-radial-wave-functions mean-radius-of-a-hydrogen-state potential-and-kinetic-energy-in-hydrogen radial-nodes-of-hydrogen-states
@@ -506,6 +513,7 @@ topic models-of-the-atom alpha-particle-scattering closest-approach-of-an-alpha-
 topic molecular-bonds-and-rotational-spectra bond-length-from-rotational-lines kinds-of-molecular-bond rotational-energy-levels
 topic molecular-kinetic-theory avogadro-number-calculations molecule-size-from-molar-volume oil-film-estimation
 topic molecular-motion-middle diffusion forces-between-molecules molecular-or-visible-motion
+topic molecular-vibrations isotope-shift-of-a-vibration lines-of-a-vibration-rotation-band vibration-frequency-of-a-bond
 topic moment-of-inertia comparing-moments-of-inertia moment-of-inertia-of-point-masses moment-of-inertia-of-standard-shapes
 topic moment-of-inertia-by-integration moment-of-inertia-of-a-rod-of-varying-density moments-of-inertia-by-integration parallel-axis-theorem
 topic momentum change-of-momentum-on-rebound comparing-momenta momentum-from-mass-and-velocity
@@ -546,6 +554,7 @@ topic operators-and-commutators commutators-of-position-and-momentum hermitian-o
 topic orbital-angular-momentum algebra-of-angular-momentum angle-of-the-angular-momentum-vector spread-of-a-transverse-component
 topic oscillations-from-potential-energy falling-through-a-tunnel-in-a-planet liquid-oscillating-in-a-u-tube period-from-a-potential-energy-function
 topic otto-and-diesel-cycles diesel-cycle-efficiency otto-cycle-efficiency temperatures-in-an-otto-cycle
+topic pair-production-and-annihilation kinetic-energy-of-a-created-pair photons-from-annihilation-at-rest threshold-for-pair-production
 topic parallel-circuits current-divider parallel-circuit-currents resistors-in-parallel
 topic paramagnetism-from-statistics curies-law fraction-of-dipoles-aligned magnetization-of-a-two-state-paramagnet
 topic partial-waves-and-the-born-approximation born-approximation-for-a-yukawa-potential s-wave-scattering-from-a-hard-sphere the-optical-theorem
@@ -742,6 +751,7 @@ topic torque force-for-a-torque torque-at-an-angle torque-from-force-and-distanc
 topic total-internal-reflection conditions-for-total-internal-reflection critical-angle optical-fibres-and-prisms
 topic transformers changing-the-load currents-in-a-transformer voltage-and-turns
 topic transformers-with-several-coils primary-current-with-two-secondaries turns-from-the-volts-per-turn voltage-and-current-transformers
+topic twin-paradox age-difference-of-the-twins birthday-signals-between-the-twins time-on-the-travellers-clock
 topic two-body-problem-and-reduced-mass orbits-about-the-centre-of-mass period-of-a-binary-star reduced-mass
 topic two-dimensional-oscillators isotropic-oscillator-orbits repeat-time-of-an-anisotropic-oscillator shapes-of-equal-frequency-orbits
 topic two-level-systems-and-rabi-oscillations pi-pulses-and-detuning rabi-oscillation-on-resonance tunnelling-in-a-double-well

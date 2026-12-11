@@ -2379,6 +2379,7 @@ export const physicsCourses: readonly CourseDef[] = [
               "relativistic-velocity-addition",
               "spacetime-interval-and-proper-time",
               "relativistic-doppler-effect",
+              "twin-paradox",
             ],
           },
           {
@@ -2398,11 +2399,20 @@ export const physicsCourses: readonly CourseDef[] = [
               "stopping-voltage-and-photoelectric-graphs",
               "photon-momentum",
               "compton-scattering",
+              "pair-production-and-annihilation",
             ],
           },
           {
             title: t("Matter as waves", "实物粒子的波动性"),
-            topics: ["matter-waves", "heisenberg-uncertainty-principle", "models-of-the-atom", "bohr-model", "electron-diffraction"],
+            topics: [
+              "matter-waves",
+              "heisenberg-uncertainty-principle",
+              "models-of-the-atom",
+              "bohr-model",
+              "franck-hertz-experiment",
+              "hydrogen-like-ions",
+              "electron-diffraction",
+            ],
           },
         ],
       },
@@ -2431,6 +2441,7 @@ export const physicsCourses: readonly CourseDef[] = [
               "spin-and-the-zeeman-effect",
               "pauli-principle-and-x-ray-spectra",
               "lasers-and-stimulated-emission",
+              "coherence-of-laser-light",
               "x-ray-diffraction",
             ],
           },
@@ -2441,7 +2452,7 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Molecules", "分子"),
-            topics: ["molecular-bonds-and-rotational-spectra"],
+            topics: ["molecular-bonds-and-rotational-spectra", "molecular-vibrations"],
           },
           {
             title: t("Solids", "固体"),
@@ -2461,6 +2472,7 @@ export const physicsCourses: readonly CourseDef[] = [
               "nuclear-binding-energy",
               "nuclear-radius-and-density",
               "radioactive-decay-law",
+              "decay-chains-and-radioactive-equilibrium",
               "attenuation-of-gamma-rays",
             ],
           },
@@ -2472,6 +2484,8 @@ export const physicsCourses: readonly CourseDef[] = [
               "nuclear-reactions-and-q-values",
               "fission-and-fusion",
               "energetics-of-fission-and-fusion",
+              "chain-reactions-and-reactors",
+              "fusion-in-the-sun",
             ],
           },
         ],
@@ -2485,7 +2499,12 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Cosmology", "宇宙学"),
-            topics: ["hubbles-law-and-the-expanding-universe", "cosmic-microwave-background", "stars-as-black-bodies"],
+            topics: [
+              "hubbles-law-and-the-expanding-universe",
+              "dark-matter-and-galaxy-rotation",
+              "cosmic-microwave-background",
+              "stars-as-black-bodies",
+            ],
           },
         ],
       },
