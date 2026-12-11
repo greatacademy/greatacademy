@@ -37,7 +37,7 @@ interface Worked {
 }
 
 /** apart tells whether two values differ by more than a thousandth, so that a mistake never equals the answer. */
-const apart = (a: number, b: number): boolean => Math.abs(a - b) > 1e-3 * Math.max(Math.abs(a), Math.abs(b), 1e-30);
+const apart = (a: number, b: number): boolean => Math.abs(a - b) > 1e-3 * Math.max(Math.abs(a), Math.abs(b));
 
 /** quantityKP makes a knowledge point that works the case the seed selects into a quantity problem. */
 const quantityKP = <C>(id: string, title: Text, explanation: Text, cases: readonly C[], build: (c: C) => Worked): KnowledgePointDef => ({
@@ -131,7 +131,7 @@ For a tight chain, $a \\ll c$, this is close to the parabola's $\\frac{a^{2}}{2c
 > **Watch out.** $a$ is **half** the span. Subtract $c$: the formula $y = c\\cosh\\frac{x}{c}$ puts the lowest point at height $c$, not $0$.`,
     `两个支点在 $x = \\pm a$ 处且等高时，**垂度**即支点到最低点的落差为
 
-$$s = c\\left(\\cosh\\frac{a}{c} - 1\\right)。$$
+$$s = c\\left(\\cosh\\frac{a}{c} - 1\\right)$$
 
 链条绷紧即 $a \\ll c$ 时，它接近抛物线给出的 $\\frac{a^{2}}{2c}$；链条越松，二者差得越多。
 
@@ -168,7 +168,7 @@ $$s = c\\left(\\cosh\\frac{a}{c} - 1\\right)。$$
 $$s = ${sh(c)}\\left(\\cosh\\frac{${a}}{${sh(c)}} - 1\\right) = ${qv(value, "m")}.$$`,
         `$c = \\frac{T_0}{\\lambda g} = \\frac{${t0}}{${lam} \\times 9.8} = ${sh(c)}\\ \\mathrm{m}$，所以
 
-$$s = ${sh(c)}\\left(\\cosh\\frac{${a}}{${sh(c)}} - 1\\right) = ${qv(value, "m")}。$$`,
+$$s = ${sh(c)}\\left(\\cosh\\frac{${a}}{${sh(c)}} - 1\\right) = ${qv(value, "m")}$$`,
       ),
       check: t(
         `The parabola would give $\\frac{a^{2}}{2c} = ${sh((a * a) / (2 * c))}\\ \\mathrm{m}$, a little less: the catenary sags more, since $\\cosh u - 1 > \\frac{u^{2}}{2}$. ✓`,
@@ -190,7 +190,7 @@ $$\\ell = \\int_{-a}^{a}\\cosh\\frac{x}{c}\\,dx = 2c\\sinh\\frac{a}{c}.$$
 > **Watch out.** The chain is longer than the span $2a$. Integrate from $-a$ to $a$: $c\\sinh\\frac{a}{c}$ is only half the chain.`,
     `沿悬链线 $ds = \\sqrt{1 + y'^{2}}\\,dx = \\cosh\\frac{x}{c}\\,dx$，所以 $x = \\pm a$ 两支点之间的长度为
 
-$$\\ell = \\int_{-a}^{a}\\cosh\\frac{x}{c}\\,dx = 2c\\sinh\\frac{a}{c}。$$
+$$\\ell = \\int_{-a}^{a}\\cosh\\frac{x}{c}\\,dx = 2c\\sinh\\frac{a}{c}$$
 
 > **注意。** 链条比跨度 $2a$ 长。积分从 $-a$ 到 $a$：$c\\sinh\\frac{a}{c}$ 只是半条链。`,
   ),
@@ -213,7 +213,7 @@ $$\\ell = \\int_{-a}^{a}\\cosh\\frac{x}{c}\\,dx = 2c\\sinh\\frac{a}{c}。$$
 $$\\ell = 2c\\sinh\\frac{a}{c} = 2 \\times ${sh(c)} \\times \\sinh\\frac{${a}}{${sh(c)}} = ${qv(value, "m")}.$$`,
         `$c = \\frac{T_0}{\\lambda g} = ${sh(c)}\\ \\mathrm{m}$，所以
 
-$$\\ell = 2c\\sinh\\frac{a}{c} = 2 \\times ${sh(c)} \\times \\sinh\\frac{${a}}{${sh(c)}} = ${qv(value, "m")}。$$`,
+$$\\ell = 2c\\sinh\\frac{a}{c} = 2 \\times ${sh(c)} \\times \\sinh\\frac{${a}}{${sh(c)}} = ${qv(value, "m")}$$`,
       ),
       check: t(
         `The chain weighs $\\lambda g\\ell = ${sh(lam * GRAV * value)}\\ \\mathrm{N}$; each support holds half of it vertically, $${sh((lam * GRAV * value) / 2)}\\ \\mathrm{N}$, which is $T_0\\sinh\\frac{a}{c}$, the slope there times $T_0$. ✓`,
@@ -267,7 +267,7 @@ $s$ 是垂度。它的水平分量是 $T_0$，竖直分量承担半条链的重�
 $$T = T_0\\cosh\\frac{a}{c} = ${t0}\\cosh\\frac{${a}}{${sh(c)}} = ${qv(value, "N")}.$$`,
         `$c = \\frac{T_0}{\\lambda g} = ${sh(c)}\\ \\mathrm{m}$，所以
 
-$$T = T_0\\cosh\\frac{a}{c} = ${t0}\\cosh\\frac{${a}}{${sh(c)}} = ${qv(value, "N")}。$$`,
+$$T = T_0\\cosh\\frac{a}{c} = ${t0}\\cosh\\frac{${a}}{${sh(c)}} = ${qv(value, "N")}$$`,
       ),
       check: t(
         `Horizontal part $${t0}\\ \\mathrm{N}$, vertical part half the weight, $${sh(half)}\\ \\mathrm{N}$: $\\sqrt{${t0}^{2} + ${sh(half)}^{2}} = ${sh(Math.hypot(t0, half))}\\ \\mathrm{N}$. ✓`,
@@ -347,7 +347,7 @@ Pull the rings further apart and no catenoid joins them: the film snaps into two
 > **Watch out.** The limit is about $1.33R$, less than the diameter $2R$.`,
     `令 $u = \\frac{d}{2c}$，则 $\\frac{d}{R} = \\frac{2u}{\\cosh u}$，它先增大到最大值再减小。最大值在 $u\\tanh u = 1$ 处，$u = 1.1997$：
 
-$$d_{\\max} = \\frac{2 \\times 1.1997}{\\cosh 1.1997}R = 1.3255\\,R。$$
+$$d_{\\max} = \\frac{2 \\times 1.1997}{\\cosh 1.1997}R = 1.3255\\,R$$
 
 再把两环拉开，就没有悬链面能连接它们：膜断开成两个平面圆片，各贴在一个环上。
 
@@ -378,7 +378,7 @@ $$d_{\\max} = \\frac{2 \\times 1.1997}{\\cosh 1.1997}R = 1.3255\\,R。$$
 $$d_{\\max} = 1.3255 \\times ${r} = ${qv(value, "cm")}.$$`,
         `只要 $\\frac{d}{R} = \\frac{2u}{\\cosh u}$ 能满足，膜就存在，其最大值为 $1.3255$，所以
 
-$$d_{\\max} = 1.3255 \\times ${r} = ${qv(value, "cm")}。$$`,
+$$d_{\\max} = 1.3255 \\times ${r} = ${qv(value, "cm")}$$`,
       ),
       check: t(
         `At the limit the neck radius is $c = \\frac{d}{2u} = ${sh(value / (2 * U_STAR))}\\ \\mathrm{cm}$, and $c\\cosh 1.1997 = ${sh((value / (2 * U_STAR)) * Math.cosh(U_STAR))}\\ \\mathrm{cm} = R$. ✓`,
@@ -469,7 +469,7 @@ Compare it with the two flat discs, $2\\pi R^{2}$, the other way to fill the rin
 > **Watch out.** The film is not a cylinder: its area is less than $2\\pi R d$ because it pinches in.`,
     `在悬链面上 $\\sqrt{1 + y'^{2}} = \\cosh\\frac{x}{c}$，所以面积为
 
-$$A = 2\\pi\\int_{-d/2}^{d/2} c\\cosh^{2}\\frac{x}{c}\\,dx = \\pi c\\left(d + c\\sinh\\frac{d}{c}\\right)。$$
+$$A = 2\\pi\\int_{-d/2}^{d/2} c\\cosh^{2}\\frac{x}{c}\\,dx = \\pi c\\left(d + c\\sinh\\frac{d}{c}\\right)$$
 
 把它与两个平面圆片的面积 $2\\pi R^{2}$ 比较，那是填满两环的另一种方式：只有悬链面面积较小时它才是真正的最小值，这在膜不复存在之前不久就结束了。
 
@@ -506,7 +506,7 @@ $$A = 2\\pi\\int_{-d/2}^{d/2} c\\cosh^{2}\\frac{x}{c}\\,dx = \\pi c\\left(d + c\
       ],
       reason: t(
         `$$A = \\pi c\\left(d + c\\sinh\\frac{d}{c}\\right) = \\pi \\times ${sh(c, 4)}\\left(${d} + ${sh(c, 4)}\\sinh\\frac{${d}}{${sh(c, 4)}}\\right) = ${qv(value, "cm^2")}.$$`,
-        `$$A = \\pi c\\left(d + c\\sinh\\frac{d}{c}\\right) = \\pi \\times ${sh(c, 4)}\\left(${d} + ${sh(c, 4)}\\sinh\\frac{${d}}{${sh(c, 4)}}\\right) = ${qv(value, "cm^2")}。$$`,
+        `$$A = \\pi c\\left(d + c\\sinh\\frac{d}{c}\\right) = \\pi \\times ${sh(c, 4)}\\left(${d} + ${sh(c, 4)}\\sinh\\frac{${d}}{${sh(c, 4)}}\\right) = ${qv(value, "cm^2")}$$`,
       ),
       check: t(
         `It lies between the cylinders of radius $c$ and $R$: $${sh(2 * Math.PI * c * d)} < ${sh(value)} < ${sh(2 * Math.PI * r * d)}\\ \\mathrm{cm^2}$. ✓`,
@@ -572,7 +572,7 @@ A square of the same perimeter encloses only $\\frac{L^{2}}{16} = 0.0625\\,L^{2}
 > **Watch out.** The radius is $\\frac{L}{2\\pi}$, not $\\frac{L}{\\pi}$.`,
     `对闭合环，圆最好：$L = 2\\pi r$，所以
 
-$$A = \\pi r^{2} = \\frac{L^{2}}{4\\pi} \\approx 0.0796\\,L^{2}。$$
+$$A = \\pi r^{2} = \\frac{L^{2}}{4\\pi} \\approx 0.0796\\,L^{2}$$
 
 同样周长的正方形只围出 $\\frac{L^{2}}{16} = 0.0625\\,L^{2}$。
 
@@ -603,7 +603,7 @@ $$A = \\pi r^{2} = \\frac{L^{2}}{4\\pi} \\approx 0.0796\\,L^{2}。$$
 $$A = \\frac{L^{2}}{4\\pi} = \\frac{${len}^{2}}{4\\pi} = ${qv(value, "m^2")}.$$`,
         `最优的环是半径 $r = \\frac{${len}}{2\\pi} = ${sh(len / (2 * Math.PI))}\\ \\mathrm{m}$ 的圆：
 
-$$A = \\frac{L^{2}}{4\\pi} = \\frac{${len}^{2}}{4\\pi} = ${qv(value, "m^2")}。$$`,
+$$A = \\frac{L^{2}}{4\\pi} = \\frac{${len}^{2}}{4\\pi} = ${qv(value, "m^2")}$$`,
       ),
       check: t(
         `A square pen of side $${sh(len / 4)}\\ \\mathrm{m}$ would hold $${sh((len * len) / 16)}\\ \\mathrm{m^2}$, about $21\\%$ less. ✓`,
@@ -658,7 +658,7 @@ $$A = \\frac{L^{2}}{2\\pi} \\approx 0.159\\,L^{2}，$$
 $$A = \\frac{1}{2}\\pi r^{2} = \\frac{L^{2}}{2\\pi} = ${qv(value, "m^2")}.$$`,
         `绳子围成半径 $r = \\frac{${len}}{\\pi} = ${sh(len / Math.PI)}\\ \\mathrm{m}$ 的半圆：
 
-$$A = \\frac{1}{2}\\pi r^{2} = \\frac{L^{2}}{2\\pi} = ${qv(value, "m^2")}。$$`,
+$$A = \\frac{1}{2}\\pi r^{2} = \\frac{L^{2}}{2\\pi} = ${qv(value, "m^2")}$$`,
       ),
       check: t(
         `A rectangle $${sh(len / 4)}\\ \\mathrm{m}$ deep and $${sh(len / 2)}\\ \\mathrm{m}$ long encloses $${sh((len * len) / 8)}\\ \\mathrm{m^2}$, less. ✓`,
@@ -698,7 +698,7 @@ The narrower the corner, the more the walls do and the more ground the same rope
 > **Watch out.** Put $\\alpha$ in **radians**. In a right-angled corner, $\\alpha = \\frac{\\pi}{2}$, so $A = \\frac{L^{2}}{\\pi}$, a quarter circle.`,
     `在夹角为 $\\alpha$（弧度）的两面墙之间，绳子围成以墙角为圆心的圆弧，所围区域是**扇形**：
 
-$$r = \\frac{L}{\\alpha}, \\qquad A = \\frac{L^{2}}{2\\alpha}。$$
+$$r = \\frac{L}{\\alpha}, \\qquad A = \\frac{L^{2}}{2\\alpha}$$
 
 墙角越窄，墙出力越多，同一根绳子围出的地面就越大。
 
@@ -730,7 +730,7 @@ $$r = \\frac{L}{\\alpha}, \\qquad A = \\frac{L^{2}}{2\\alpha}。$$
 $$A = \\frac{L^{2}}{2\\alpha} = \\frac{${len}^{2}}{2 \\times ${sh(a, 4)}} = ${qv(value, "m^2")}.$$`,
         `$\\alpha = ${angle}^{\\circ} = ${sh(a, 4)}\\ \\mathrm{rad}$，所以圆弧半径 $r = \\frac{${len}}{${sh(a, 4)}} = ${sh(len / a)}\\ \\mathrm{m}$，
 
-$$A = \\frac{L^{2}}{2\\alpha} = \\frac{${len}^{2}}{2 \\times ${sh(a, 4)}} = ${qv(value, "m^2")}。$$`,
+$$A = \\frac{L^{2}}{2\\alpha} = \\frac{${len}^{2}}{2 \\times ${sh(a, 4)}} = ${qv(value, "m^2")}$$`,
       ),
       check: t(
         `The sector is $\\frac{${angle}}{360}$ of a disc of radius $${sh(len / a)}\\ \\mathrm{m}$: $\\frac{${angle}}{360}\\pi \\times ${sh(len / a)}^{2} = ${sh((angle / 360) * Math.PI * (len / a) ** 2)}\\ \\mathrm{m^2}$. ✓`,
@@ -776,7 +776,7 @@ $$\\mathcal L = \\frac{1}{2}(M + m)\\dot X^{2} + mL\\dot X\\dot\\theta\\cos\\the
 $X$ is **cyclic**, so its momentum $p_X = (M + m)\\dot X + mL\\dot\\theta\\cos\\theta$, the total horizontal momentum, is conserved. Started at rest, it stays zero: the centre of mass never moves sideways.`,
   `质量为 $m$、长为 $L$ 的摆挂在质量为 $M$ 的小车上，小车可在水平轨道上自由滑动。以小车位置 $X$ 和摆角 $\\theta$ 为坐标，
 
-$$\\mathcal L = \\frac{1}{2}(M + m)\\dot X^{2} + mL\\dot X\\dot\\theta\\cos\\theta + \\frac{1}{2}mL^{2}\\dot\\theta^{2} + mgL\\cos\\theta。$$
+$$\\mathcal L = \\frac{1}{2}(M + m)\\dot X^{2} + mL\\dot X\\dot\\theta\\cos\\theta + \\frac{1}{2}mL^{2}\\dot\\theta^{2} + mgL\\cos\\theta$$
 
 $X$ 是**循环坐标**，所以它的动量 $p_X = (M + m)\\dot X + mL\\dot\\theta\\cos\\theta$，即总的水平动量守恒。从静止开始时它一直为零：质心在水平方向不动。`,
 );
@@ -818,7 +818,7 @@ The pendulum swings **faster** than on a fixed support, because the cart moves t
 > **Watch out.** It is $\\frac{M + m}{M}$, the cart's mass underneath; with the masses swapped the factor is wrong.`,
     `小摆动时，从 $\\theta$ 的方程中消去 $\\ddot X = -\\frac{mL}{M + m}\\ddot\\theta$：
 
-$$\\ddot\\theta = -\\frac{(M + m)g}{ML}\\theta, \\qquad \\omega = \\sqrt{\\frac{(M + m)g}{ML}}。$$
+$$\\ddot\\theta = -\\frac{(M + m)g}{ML}\\theta, \\qquad \\omega = \\sqrt{\\frac{(M + m)g}{ML}}$$
 
 摆比挂在固定支点上摆得**快**，因为小车向反方向运动。小车很重 $M \\gg m$ 时，回到 $\\sqrt{\\frac{g}{L}}$。
 
@@ -848,7 +848,7 @@ $$\\ddot\\theta = -\\frac{(M + m)g}{ML}\\theta, \\qquad \\omega = \\sqrt{\\frac{
       ],
       reason: t(
         `$$\\omega = \\sqrt{\\frac{(M + m)g}{ML}} = \\sqrt{\\frac{${bigM + m} \\times 9.8}{${bigM} \\times ${len}}} = ${sh(w)}\\ \\mathrm{rad/s}, \\qquad T = \\frac{2\\pi}{\\omega} = ${qv(value, "s")}.$$`,
-        `$$\\omega = \\sqrt{\\frac{(M + m)g}{ML}} = \\sqrt{\\frac{${bigM + m} \\times 9.8}{${bigM} \\times ${len}}} = ${sh(w)}\\ \\mathrm{rad/s}, \\qquad T = \\frac{2\\pi}{\\omega} = ${qv(value, "s")}。$$`,
+        `$$\\omega = \\sqrt{\\frac{(M + m)g}{ML}} = \\sqrt{\\frac{${bigM + m} \\times 9.8}{${bigM} \\times ${len}}} = ${sh(w)}\\ \\mathrm{rad/s}, \\qquad T = \\frac{2\\pi}{\\omega} = ${qv(value, "s")}$$`,
       ),
       check: t(
         `On a fixed support the period would be $2\\pi\\sqrt{L/g} = ${sh(fixed)}\\ \\mathrm{s}$; the free cart shortens it by $\\sqrt{\\frac{M}{M + m}} = ${sh(Math.sqrt(bigM / (bigM + m)))}$. ✓`,
@@ -872,7 +872,7 @@ This holds at every angle, not only for small swings. The cart sways from $+X$ t
 > **Watch out.** Divide by the **total** mass $M + m$: the cart and bob move about their common centre of mass.`,
     `总水平动量为零，质心不动：$MX + m(X + L\\sin\\theta)$ 为常数。所以摆球向外摆出 $L\\sin\\theta$ 时，小车向后移动
 
-$$X = \\frac{mL\\sin\\theta}{M + m}。$$
+$$X = \\frac{mL\\sin\\theta}{M + m}$$
 
 这在任何角度都成立，不限于小摆动。摆球从 $-\\theta_0$ 摆到 $\\theta_0$ 时，小车从 $+X$ 摆到 $-X$。
 
@@ -911,7 +911,7 @@ $$X = \\frac{mL\\sin\\theta}{M + m}。$$
 $$X = \\frac{mL\\sin\\theta_0}{M + m} = \\frac{${m} \\times ${sh(len * s)}}{${bigM + m}} = ${sh(value / 100)}\\ \\mathrm{m} = ${qv(value, "cm")}.$$`,
         `起初摆球在支点一侧 $L\\sin${th}^{\\circ} = ${sh(len * s)}\\ \\mathrm{m}$ 处；到最低点时在支点正下方。质心不动，
 
-$$X = \\frac{mL\\sin\\theta_0}{M + m} = \\frac{${m} \\times ${sh(len * s)}}{${bigM + m}} = ${sh(value / 100)}\\ \\mathrm{m} = ${qv(value, "cm")}。$$`,
+$$X = \\frac{mL\\sin\\theta_0}{M + m} = \\frac{${m} \\times ${sh(len * s)}}{${bigM + m}} = ${sh(value / 100)}\\ \\mathrm{m} = ${qv(value, "cm")}$$`,
       ),
       check: t(
         `The bob moves $${sh(len * s - value / 100)}\\ \\mathrm{m}$ one way and the cart $${sh(value / 100)}\\ \\mathrm{m}$ the other; $${m} \\times ${sh(len * s - value / 100)} = ${bigM} \\times ${sh(value / 100)}$. ✓`,
@@ -941,7 +941,7 @@ $$mv = MV, \\qquad mgL(1 - \\cos\\theta_0) = \\frac{1}{2}mv^{2} + \\frac{1}{2}MV
 
 解得
 
-$$V = m\\sqrt{\\frac{2gL(1 - \\cos\\theta_0)}{M(M + m)}}。$$
+$$V = m\\sqrt{\\frac{2gL(1 - \\cos\\theta_0)}{M(M + m)}}$$
 
 > **注意。** 能量是**共享**的：摆球达不到 $\\sqrt{2gL(1 - \\cos\\theta_0)}$，因为小车分走了一部分。`,
   ),
@@ -984,7 +984,7 @@ $$V = m\\sqrt{\\frac{2gL(1 - \\cos\\theta_0)}{M(M + m)}}。$$
 $$V = m\\sqrt{\\frac{2gL(1 - \\cos\\theta_0)}{M(M + m)}} = ${m}\\sqrt{\\frac{2 \\times ${sh(drop)}}{${bigM} \\times ${bigM + m}}} = ${qv(value, "m/s")}.$$`,
         `摆球下降 $L(1 - \\cos${th}^{\\circ}) = ${sh(len * (1 - Math.cos(th * DEG)))}\\ \\mathrm{m}$。由 $mv = MV$ 且能量共享，
 
-$$V = m\\sqrt{\\frac{2gL(1 - \\cos\\theta_0)}{M(M + m)}} = ${m}\\sqrt{\\frac{2 \\times ${sh(drop)}}{${bigM} \\times ${bigM + m}}} = ${qv(value, "m/s")}。$$`,
+$$V = m\\sqrt{\\frac{2gL(1 - \\cos\\theta_0)}{M(M + m)}} = ${m}\\sqrt{\\frac{2 \\times ${sh(drop)}}{${bigM} \\times ${bigM + m}}} = ${qv(value, "m/s")}$$`,
       ),
       check: t(
         `The bob moves at $v = \\frac{MV}{m} = ${sh((bigM * value) / m)}\\ \\mathrm{m/s}$; the kinetic energies add to $${sh(0.5 * m * ((bigM * value) / m) ** 2 + 0.5 * bigM * value * value)}\\ \\mathrm{J}$, which is $mgL(1 - \\cos\\theta_0) = ${sh(m * drop)}\\ \\mathrm{J}$. ✓`,
@@ -1036,7 +1036,7 @@ $$\\mathcal L = \\frac{1}{2}mL^{2}\\left(\\dot\\theta^{2} + \\sin^{2}\\theta\\,\
 
 $\\theta$ 从竖直向下方向量起。$\\varphi$ 是循环坐标，所以绕竖直轴的角动量 $p_\\varphi = mL^{2}\\sin^{2}\\theta\\,\\dot\\varphi$ 守恒。$\\theta$ 的方程为
 
-$$\\ddot\\theta = \\sin\\theta\\cos\\theta\\,\\dot\\varphi^{2} - \\frac{g}{L}\\sin\\theta。$$`,
+$$\\ddot\\theta = \\sin\\theta\\cos\\theta\\,\\dot\\varphi^{2} - \\frac{g}{L}\\sin\\theta$$`,
 );
 
 /** coneCases are a string's length in m and the angle of steady conical motion from the vertical in degrees. */
@@ -1069,7 +1069,7 @@ Since $\\omega > \\Omega$ the nodding is not in step with the circling, which is
 > **Watch out.** $p_\\varphi$, not $\\dot\\varphi$, stays fixed as $\\theta$ nods; holding $\\dot\\varphi$ fixed gives the wrong factor.`,
     `在 $\\theta_0$ 处的匀速圆锥运动要求 $\\ddot\\theta = 0$：$\\dot\\varphi^{2} = \\Omega^{2} = \\frac{g}{L\\cos\\theta_0}$。轻推一下，$\\theta$ 就绕 $\\theta_0$ **点头**振动。保持 $p_\\varphi$ 不变并线性化，
 
-$$\\omega = \\Omega\\sqrt{1 + 3\\cos^{2}\\theta_0}。$$
+$$\\omega = \\Omega\\sqrt{1 + 3\\cos^{2}\\theta_0}$$
 
 由于 $\\omega > \\Omega$，点头振动与绕圈不同步，所以球面摆的轨迹是一朵不断转动的玫瑰线。
 
@@ -1112,7 +1112,7 @@ $$\\omega = \\Omega\\sqrt{1 + 3\\cos^{2}\\theta_0}。$$
 $$\\omega = \\Omega\\sqrt{1 + 3\\cos^{2}\\theta_0} = ${sh(w)}\\ \\mathrm{rad/s}, \\qquad T = \\frac{2\\pi}{\\omega} = ${qv(value, "s")}.$$`,
         `$\\Omega = \\sqrt{\\frac{g}{L\\cos\\theta_0}} = \\sqrt{\\frac{9.8}{${len} \\times ${sh(c, 4)}}} = ${sh(bigOmega)}\\ \\mathrm{rad/s}$，所以
 
-$$\\omega = \\Omega\\sqrt{1 + 3\\cos^{2}\\theta_0} = ${sh(w)}\\ \\mathrm{rad/s}, \\qquad T = \\frac{2\\pi}{\\omega} = ${qv(value, "s")}。$$`,
+$$\\omega = \\Omega\\sqrt{1 + 3\\cos^{2}\\theta_0} = ${sh(w)}\\ \\mathrm{rad/s}, \\qquad T = \\frac{2\\pi}{\\omega} = ${qv(value, "s")}$$`,
       ),
       check: t(
         `For a small cone, $\\theta_0 \\to 0$, $\\omega \\to 2\\Omega$: the bob passes through the middle twice per turn, as an ellipse about its centre does. Here $\\frac{\\omega}{\\Omega} = ${sh(w / bigOmega)}$, between $1$ and $2$. ✓`,
@@ -1152,7 +1152,7 @@ This needs $\\Omega > \\sqrt{\\frac{g}{L}}$; turned more slowly, the bob can onl
 > **Watch out.** $\\theta$ is from the **vertical**, so it is $\\cos\\theta_0$, not $\\sin\\theta_0$, that equals $\\frac{g}{L\\Omega^{2}}$.`,
     `摆球要在固定角度上绕圈，需 $\\ddot\\theta = 0$ 且 $\\sin\\theta \\ne 0$：
 
-$$\\cos\\theta_0 = \\frac{g}{L\\Omega^{2}}。$$
+$$\\cos\\theta_0 = \\frac{g}{L\\Omega^{2}}$$
 
 这要求 $\\Omega > \\sqrt{\\frac{g}{L}}$；转得更慢，摆球只能竖直下垂。转得越快，圆锥越向水平方向张开。
 
@@ -1189,7 +1189,7 @@ $$\\cos\\theta_0 = \\frac{g}{L\\Omega^{2}}。$$
       ],
       reason: t(
         `$$\\cos\\theta_0 = \\frac{g}{L\\Omega^{2}} = \\frac{9.8}{${len} \\times ${w}^{2}} = ${sh(ratio, 4)}, \\qquad \\theta_0 = ${qv(value, "°")}.$$`,
-        `$$\\cos\\theta_0 = \\frac{g}{L\\Omega^{2}} = \\frac{9.8}{${len} \\times ${w}^{2}} = ${sh(ratio, 4)}, \\qquad \\theta_0 = ${qv(value, "°")}。$$`,
+        `$$\\cos\\theta_0 = \\frac{g}{L\\Omega^{2}} = \\frac{9.8}{${len} \\times ${w}^{2}} = ${sh(ratio, 4)}, \\qquad \\theta_0 = ${qv(value, "°")}$$`,
       ),
       check: t(
         `The string's tension $T$ holds the weight, $T\\cos\\theta_0 = mg$, and turns the bob, $T\\sin\\theta_0 = mL\\sin\\theta_0\\,\\Omega^{2}$; dividing, $\\cos\\theta_0 = \\frac{g}{L\\Omega^{2}}$ again. ✓`,
@@ -1229,7 +1229,7 @@ It is the same law that speeds up a skater who pulls in both arms: the distance 
 > **Watch out.** Square the sines. And the rate goes **up** as $\\sin\\theta$ goes down.`,
     `由于 $p_\\varphi = mL^{2}\\sin^{2}\\theta\\,\\dot\\varphi$ 守恒，摆球离竖直轴越近，绕轴转得越快：
 
-$$\\dot\\varphi_2 = \\dot\\varphi_1\\,\\frac{\\sin^{2}\\theta_1}{\\sin^{2}\\theta_2}。$$
+$$\\dot\\varphi_2 = \\dot\\varphi_1\\,\\frac{\\sin^{2}\\theta_1}{\\sin^{2}\\theta_2}$$
 
 这与滑冰者收拢双臂是同一规律：到轴的距离是 $L\\sin\\theta$，以平方出现。
 
@@ -1262,7 +1262,7 @@ $$\\dot\\varphi_2 = \\dot\\varphi_1\\,\\frac{\\sin^{2}\\theta_1}{\\sin^{2}\\thet
 $$\\dot\\varphi_2 = ${w1} \\times \\frac{\\sin^{2}${th1}^{\\circ}}{\\sin^{2}${th2}^{\\circ}} = ${w1} \\times \\frac{${sh(s1 * s1, 4)}}{${sh(s2 * s2, 4)}} = ${qv(value, "rad/s")}.$$`,
         `$p_\\varphi$ 守恒，所以两个角度下 $\\sin^{2}\\theta\\,\\dot\\varphi$ 相同：
 
-$$\\dot\\varphi_2 = ${w1} \\times \\frac{\\sin^{2}${th1}^{\\circ}}{\\sin^{2}${th2}^{\\circ}} = ${w1} \\times \\frac{${sh(s1 * s1, 4)}}{${sh(s2 * s2, 4)}} = ${qv(value, "rad/s")}。$$`,
+$$\\dot\\varphi_2 = ${w1} \\times \\frac{\\sin^{2}${th1}^{\\circ}}{\\sin^{2}${th2}^{\\circ}} = ${w1} \\times \\frac{${sh(s1 * s1, 4)}}{${sh(s2 * s2, 4)}} = ${qv(value, "rad/s")}$$`,
       ),
       check: t(
         `$\\sin^{2}${th2}^{\\circ} \\times ${sh(value)} = ${sh(s2 * s2 * value, 4)}$ and $\\sin^{2}${th1}^{\\circ} \\times ${w1} = ${sh(s1 * s1 * w1, 4)}$: the same. ✓`,
@@ -1308,7 +1308,7 @@ $$\\mathcal L = \\frac{1}{2}(1 + k)m(R - r)^{2}\\dot\\varphi^{2} + mg(R - r)\\co
 The constraint leaves one coordinate; spin simply adds $k$ to the effective mass. For a solid sphere $k = \\frac{2}{5}$, a hollow sphere $\\frac{2}{3}$, a solid cylinder $\\frac{1}{2}$ and a thin pipe $1$.`,
   `半径为 $r$ 的球或圆柱在半径为 $R$ 的碗或槽内做纯滚动。它的中心在半径 $R - r$ 的圆上运动，与最低点成角 $\\varphi$；滚动把自转与 $\\dot\\varphi$ 联系起来：$r\\omega = (R - r)\\dot\\varphi$。把转动惯量写成 $I = kmr^{2}$，
 
-$$\\mathcal L = \\frac{1}{2}(1 + k)m(R - r)^{2}\\dot\\varphi^{2} + mg(R - r)\\cos\\varphi。$$
+$$\\mathcal L = \\frac{1}{2}(1 + k)m(R - r)^{2}\\dot\\varphi^{2} + mg(R - r)\\cos\\varphi$$
 
 约束只留下一个坐标；自转只是在等效质量上加了 $k$。实心球 $k = \\frac{2}{5}$，空心球 $\\frac{2}{3}$，实心圆柱 $\\frac{1}{2}$，薄壁管 $1$。`,
 );
@@ -1357,7 +1357,7 @@ A frictionless bead sliding on the same path would have $k = 0$; the spin makes 
 > **Watch out.** The centre moves on radius $R - r$, not $R$. And do not leave out the $k$.`,
     `$\\varphi$ 很小时运动方程为 $(1 + k)(R - r)\\ddot\\varphi = -g\\varphi$，所以
 
-$$T = 2\\pi\\sqrt{\\frac{(1 + k)(R - r)}{g}}。$$
+$$T = 2\\pi\\sqrt{\\frac{(1 + k)(R - r)}{g}}$$
 
 沿同一路径无摩擦滑动的小珠相当于 $k = 0$；自转使滚动的物体变慢。
 
@@ -1396,7 +1396,7 @@ $$T = 2\\pi\\sqrt{\\frac{(1 + k)(R - r)}{g}}。$$
 $$T = 2\\pi\\sqrt{\\frac{(1 + k)(R - r)}{g}} = 2\\pi\\sqrt{\\frac{${sh(1 + body.k, 4)} \\times ${sh(bigR - r)}}{9.8}} = ${qv(value, "s")}.$$`,
         `${body.zh}的 $k = ${body.kTex}$，所以
 
-$$T = 2\\pi\\sqrt{\\frac{(1 + k)(R - r)}{g}} = 2\\pi\\sqrt{\\frac{${sh(1 + body.k, 4)} \\times ${sh(bigR - r)}}{9.8}} = ${qv(value, "s")}。$$`,
+$$T = 2\\pi\\sqrt{\\frac{(1 + k)(R - r)}{g}} = 2\\pi\\sqrt{\\frac{${sh(1 + body.k, 4)} \\times ${sh(bigR - r)}}{9.8}} = ${qv(value, "s")}$$`,
       ),
       check: t(
         `A bead sliding without friction on the same circle would take $2\\pi\\sqrt{\\frac{R - r}{g}} = ${sh(2 * Math.PI * Math.sqrt((bigR - r) / GRAV))}\\ \\mathrm{s}$; the ${body.en} is slower by $\\sqrt{1 + k} = ${sh(Math.sqrt(1 + body.k))}$. ✓`,
@@ -1418,7 +1418,7 @@ $$v = \\sqrt{\\frac{2g(R - r)(1 - \\cos\\varphi_0)}{1 + k}}.$$
 > **Watch out.** The centre falls $(R - r)(1 - \\cos\\varphi_0)$, and part of the energy goes into spin.`,
     `拉格朗日量不显含时间，所以能量守恒。从 $\\varphi_0$ 处由静止释放，到最低点时中心的速率 $v = (R - r)\\dot\\varphi$ 满足 $\\frac{1}{2}(1 + k)mv^{2} = mg(R - r)(1 - \\cos\\varphi_0)$：
 
-$$v = \\sqrt{\\frac{2g(R - r)(1 - \\cos\\varphi_0)}{1 + k}}。$$
+$$v = \\sqrt{\\frac{2g(R - r)(1 - \\cos\\varphi_0)}{1 + k}}$$
 
 > **注意。** 中心下降 $(R - r)(1 - \\cos\\varphi_0)$，并且一部分能量变成了自转动能。`,
   ),
@@ -1452,7 +1452,7 @@ $$v = \\sqrt{\\frac{2g(R - r)(1 - \\cos\\varphi_0)}{1 + k}}。$$
 $$v = \\sqrt{\\frac{2g \\times ${sh(drop)}}{1 + k}} = \\sqrt{\\frac{2 \\times 9.8 \\times ${sh(drop)}}{${sh(1 + body.k, 4)}}} = ${qv(value, "m/s")}.$$`,
         `中心下降 $(R - r)(1 - \\cos${phi}^{\\circ}) = ${sh(drop)}\\ \\mathrm{m}$，$k = ${body.kTex}$：
 
-$$v = \\sqrt{\\frac{2g \\times ${sh(drop)}}{1 + k}} = \\sqrt{\\frac{2 \\times 9.8 \\times ${sh(drop)}}{${sh(1 + body.k, 4)}}} = ${qv(value, "m/s")}。$$`,
+$$v = \\sqrt{\\frac{2g \\times ${sh(drop)}}{1 + k}} = \\sqrt{\\frac{2 \\times 9.8 \\times ${sh(drop)}}{${sh(1 + body.k, 4)}}} = ${qv(value, "m/s")}$$`,
       ),
       check: t(
         `Of the energy $mg \\times ${sh(drop)}$, the fraction $\\frac{1}{1 + k} = ${sh(1 / (1 + body.k))}$ is in moving the centre and $\\frac{k}{1 + k} = ${sh(body.k / (1 + body.k))}$ in spin. ✓`,
@@ -1476,7 +1476,7 @@ $$N = mg + \\frac{mv^{2}}{R - r} = mg\\left[1 + \\frac{2(1 - \\cos\\varphi_0)}{1
 > **Watch out.** The radius of the centre's circle is $R - r$, and $v^{2}$ is less than for sliding because of the spin.`,
     `运动求出后，约束力由牛顿定律得出。在最低点，中心以速率 $v$ 在半径 $R - r$ 的圆上运动，所以支持力比重力大 $\\frac{mv^{2}}{R - r}$：
 
-$$N = mg + \\frac{mv^{2}}{R - r} = mg\\left[1 + \\frac{2(1 - \\cos\\varphi_0)}{1 + k}\\right]。$$
+$$N = mg + \\frac{mv^{2}}{R - r} = mg\\left[1 + \\frac{2(1 - \\cos\\varphi_0)}{1 + k}\\right]$$
 
 （摩擦力不做功，沿槽的方向；在最低点它为零。）
 
@@ -1521,7 +1521,7 @@ $$N = mg + \\frac{mv^{2}}{R - r} = mg\\left[1 + \\frac{2(1 - \\cos\\varphi_0)}{1
 $$N = mg\\left[1 + \\frac{2(1 - \\cos${phi}^{\\circ})}{1 + ${body.kTex}}\\right] = ${sh(m * GRAV)} \\times ${sh(1 + (2 * f) / (1 + body.k), 4)} = ${qv(value, "N")}.$$`,
         `$v^{2} = \\frac{2g(R - r)(1 - \\cos\\varphi_0)}{1 + k}$，所以 $\\frac{mv^{2}}{R - r} = \\frac{2mg(1 - \\cos\\varphi_0)}{1 + k}$，
 
-$$N = mg\\left[1 + \\frac{2(1 - \\cos${phi}^{\\circ})}{1 + ${body.kTex}}\\right] = ${sh(m * GRAV)} \\times ${sh(1 + (2 * f) / (1 + body.k), 4)} = ${qv(value, "N")}。$$`,
+$$N = mg\\left[1 + \\frac{2(1 - \\cos${phi}^{\\circ})}{1 + ${body.kTex}}\\right] = ${sh(m * GRAV)} \\times ${sh(1 + (2 * f) / (1 + body.k), 4)} = ${qv(value, "N")}$$`,
       ),
       check: t(
         `The force does not depend on $R$ or $r$; and since $k > 0$ it is less than the $mg(3 - 2\\cos\\varphi_0) = ${sh(m * GRAV * (3 - 2 * Math.cos(phi * DEG)))}\\ \\mathrm{N}$ for a sliding bead. ✓`,
@@ -1571,11 +1571,11 @@ $$I_{ij} = I^{\\mathrm{cm}}_{ij} + M\\left(d^{2}\\delta_{ij} - d_id_j\\right).$$
 About its centre, a uniform rectangular block of sides $a$, $b$, $c$ along $x$, $y$, $z$ has principal moments $\\frac{M(b^{2} + c^{2})}{12}$, $\\frac{M(c^{2} + a^{2})}{12}$ and $\\frac{M(a^{2} + b^{2})}{12}$.`,
   `惯性张量给出绕**任意**轴的转动惯量。设 $\\hat n$ 是沿该轴的单位矢量，轴过张量所取的参考点，则
 
-$$I_{\\hat n} = \\hat n^{\\mathsf T}\\,\\mathbf I\\,\\hat n = \\sum_{ij} I_{ij}n_in_j。$$
+$$I_{\\hat n} = \\hat n^{\\mathsf T}\\,\\mathbf I\\,\\hat n = \\sum_{ij} I_{ij}n_in_j$$
 
 把张量从质心移到位移为 $\\vec d$ 的点，用张量形式的**平行轴定理**：
 
-$$I_{ij} = I^{\\mathrm{cm}}_{ij} + M\\left(d^{2}\\delta_{ij} - d_id_j\\right)。$$
+$$I_{ij} = I^{\\mathrm{cm}}_{ij} + M\\left(d^{2}\\delta_{ij} - d_id_j\\right)$$
 
 边长分别为 $a$、$b$、$c$（沿 $x$、$y$、$z$）的均匀长方体，绕其中心的主转动惯量为 $\\frac{M(b^{2} + c^{2})}{12}$、$\\frac{M(c^{2} + a^{2})}{12}$ 和 $\\frac{M(a^{2} + b^{2})}{12}$。`,
 );
@@ -1608,7 +1608,7 @@ $$I_{\\mathrm{edge}} = \\frac{M(a^{2} + b^{2})}{12} + \\frac{M(a^{2} + b^{2})}{4
 > **Watch out.** The edge's own length $c$ does not enter. The shift is the distance from the centre to the edge, $\\frac{1}{2}\\sqrt{a^{2} + b^{2}}$, not a whole side.`,
     `平行于 $z$ 的棱相对中心的位移为 $\\vec d = \\left(\\frac{a}{2}, \\frac{b}{2}, 0\\right)$。对这根轴只需 $I_{zz}$，且 $d^{2} - d_z^{2} = \\frac{a^{2} + b^{2}}{4}$：
 
-$$I_{\\mathrm{edge}} = \\frac{M(a^{2} + b^{2})}{12} + \\frac{M(a^{2} + b^{2})}{4} = \\frac{M(a^{2} + b^{2})}{3}。$$
+$$I_{\\mathrm{edge}} = \\frac{M(a^{2} + b^{2})}{12} + \\frac{M(a^{2} + b^{2})}{4} = \\frac{M(a^{2} + b^{2})}{3}$$
 
 > **注意。** 棱本身的长度 $c$ 不出现。平移的距离是中心到棱的距离 $\\frac{1}{2}\\sqrt{a^{2} + b^{2}}$，不是一整条边。`,
   ),
@@ -1642,7 +1642,7 @@ $$I_{\\mathrm{edge}} = \\frac{M(a^{2} + b^{2})}{12} + \\frac{M(a^{2} + b^{2})}{4
       ],
       reason: t(
         `$$I = \\frac{M(a^{2} + b^{2})}{12} + M\\frac{a^{2} + b^{2}}{4} = \\frac{M(a^{2} + b^{2})}{3} = \\frac{${m} \\times ${sh(s, 4)}}{3} = ${qv(value, "kg·m^2")}.$$`,
-        `$$I = \\frac{M(a^{2} + b^{2})}{12} + M\\frac{a^{2} + b^{2}}{4} = \\frac{M(a^{2} + b^{2})}{3} = \\frac{${m} \\times ${sh(s, 4)}}{3} = ${qv(value, "kg·m^2")}。$$`,
+        `$$I = \\frac{M(a^{2} + b^{2})}{12} + M\\frac{a^{2} + b^{2}}{4} = \\frac{M(a^{2} + b^{2})}{3} = \\frac{${m} \\times ${sh(s, 4)}}{3} = ${qv(value, "kg·m^2")}$$`,
       ),
       check: t(
         `It is four times the moment about the parallel axis through the centre, $${sh((m * s) / 12)}\\ \\mathrm{kg \\cdot m^2}$, just as a rod about its end has four times its moment about its centre. ✓`,
@@ -1680,7 +1680,7 @@ $$I_{\\mathrm{diag}} = \\frac{a^{2}I_{xx} + b^{2}I_{yy}}{a^{2} + b^{2}} = \\frac
 > **Watch out.** $\\hat n$ must be a **unit** vector; and $n_x^{2}$ multiplies $I_{xx}$, which contains $b^{2}$, not $a^{2}$.`,
     `$xy$ 平面内 $a \\times b$ 的矩形薄板，绕中心有 $I_{xx} = \\frac{Mb^{2}}{12}$、$I_{yy} = \\frac{Ma^{2}}{12}$，惯性积 $I_{xy}$ 为零。对角线方向为 $\\hat n = \\frac{(a, b, 0)}{\\sqrt{a^{2} + b^{2}}}$，所以
 
-$$I_{\\mathrm{diag}} = \\frac{a^{2}I_{xx} + b^{2}I_{yy}}{a^{2} + b^{2}} = \\frac{Ma^{2}b^{2}}{6(a^{2} + b^{2})}。$$
+$$I_{\\mathrm{diag}} = \\frac{a^{2}I_{xx} + b^{2}I_{yy}}{a^{2} + b^{2}} = \\frac{Ma^{2}b^{2}}{6(a^{2} + b^{2})}$$
 
 > **注意。** $\\hat n$ 必须是**单位**矢量；$n_x^{2}$ 乘的是 $I_{xx}$，其中含 $b^{2}$ 而不是 $a^{2}$。`,
   ),
@@ -1714,7 +1714,7 @@ $$I_{\\mathrm{diag}} = \\frac{a^{2}I_{xx} + b^{2}I_{yy}}{a^{2} + b^{2}} = \\frac
 $$I = \\frac{Ma^{2}b^{2}}{6(a^{2} + b^{2})} = \\frac{${m} \\times ${a}^{2} \\times ${b}^{2}}{6 \\times ${sh(s, 4)}} = ${qv(value, "kg·m^2")}.$$`,
         `$I_{xx} = \\frac{M \\times ${b}^{2}}{12}$，$I_{yy} = \\frac{M \\times ${a}^{2}}{12}$，$n_x^{2} = \\frac{${a}^{2}}{${sh(s, 4)}}$，$n_y^{2} = \\frac{${b}^{2}}{${sh(s, 4)}}$：
 
-$$I = \\frac{Ma^{2}b^{2}}{6(a^{2} + b^{2})} = \\frac{${m} \\times ${a}^{2} \\times ${b}^{2}}{6 \\times ${sh(s, 4)}} = ${qv(value, "kg·m^2")}。$$`,
+$$I = \\frac{Ma^{2}b^{2}}{6(a^{2} + b^{2})} = \\frac{${m} \\times ${a}^{2} \\times ${b}^{2}}{6 \\times ${sh(s, 4)}} = ${qv(value, "kg·m^2")}$$`,
       ),
       check: t(
         `It lies between the plate's two in-plane principal moments, $${sh((m * Math.min(a, b) ** 2) / 12)}$ and $${sh((m * Math.max(a, b) ** 2) / 12)}\\ \\mathrm{kg \\cdot m^2}$, as a moment about a tilted axis must. ✓`,
@@ -1738,7 +1738,7 @@ For a cube every axis through the centre gives $\\frac{Ma^{2}}{6}$: its tensor i
 > **Watch out.** It is a weighted average of the principal moments, not their plain average.`,
     `体对角线过中心，方向为 $\\hat n = \\frac{(a, b, c)}{\\sqrt{a^{2} + b^{2} + c^{2}}}$。以 $n_i^{2}$ 为权对各主转动惯量加权，
 
-$$I_{\\mathrm{diag}} = \\frac{a^{2}(b^{2} + c^{2}) + b^{2}(c^{2} + a^{2}) + c^{2}(a^{2} + b^{2})}{12(a^{2} + b^{2} + c^{2})}M = \\frac{M\\left(a^{2}b^{2} + b^{2}c^{2} + c^{2}a^{2}\\right)}{6(a^{2} + b^{2} + c^{2})}。$$
+$$I_{\\mathrm{diag}} = \\frac{a^{2}(b^{2} + c^{2}) + b^{2}(c^{2} + a^{2}) + c^{2}(a^{2} + b^{2})}{12(a^{2} + b^{2} + c^{2})}M = \\frac{M\\left(a^{2}b^{2} + b^{2}c^{2} + c^{2}a^{2}\\right)}{6(a^{2} + b^{2} + c^{2})}$$
 
 对立方体，过中心的任何轴都给出 $\\frac{Ma^{2}}{6}$：它的张量是单位阵的倍数。
 
@@ -1779,7 +1779,7 @@ $$I_{\\mathrm{diag}} = \\frac{a^{2}(b^{2} + c^{2}) + b^{2}(c^{2} + a^{2}) + c^{2
 $$I = \\frac{${m} \\times ${sh(p, 4)}}{6 \\times ${sh(s, 4)}} = ${qv(value, "kg·m^2")}.$$`,
         `$a^{2}b^{2} + b^{2}c^{2} + c^{2}a^{2} = ${sh(p, 4)}\\ \\mathrm{m^4}$，$a^{2} + b^{2} + c^{2} = ${sh(s, 4)}\\ \\mathrm{m^2}$，所以
 
-$$I = \\frac{${m} \\times ${sh(p, 4)}}{6 \\times ${sh(s, 4)}} = ${qv(value, "kg·m^2")}。$$`,
+$$I = \\frac{${m} \\times ${sh(p, 4)}}{6 \\times ${sh(s, 4)}} = ${qv(value, "kg·m^2")}$$`,
       ),
       check: t(
         `The principal moments are $${sh((m * (b * b + c * c)) / 12)}$, $${sh((m * (c * c + a * a)) / 12)}$ and $${sh((m * (a * a + b * b)) / 12)}\\ \\mathrm{kg \\cdot m^2}$; the answer lies between the least and the greatest. ✓`,
@@ -1825,7 +1825,7 @@ $$\\vec\\tau = \\frac{d\\vec L}{dt} = \\vec\\omega \\times \\vec L.$$
 The bearings must supply it, and they feel it as a force that rotates with the shaft: the vibration of an unbalanced wheel. Take a uniform disc or cylinder of mass $M$, radius $R$ and thickness $h$, mounted on its shaft with its symmetry axis tilted by $\\alpha$. Its moments are $I_1 = \\frac{MR^{2}}{2}$ about the symmetry axis and $I_2 = \\frac{M(3R^{2} + h^{2})}{12}$ about a diameter.`,
   `物体绕**非**主轴转动时，它的角动量 $\\vec L = \\mathbf I\\vec\\omega$ 不沿 $\\vec\\omega$。物体转动时 $\\vec L$ 跟着它转，而转动 $\\vec L$ 需要力矩：
 
-$$\\vec\\tau = \\frac{d\\vec L}{dt} = \\vec\\omega \\times \\vec L。$$
+$$\\vec\\tau = \\frac{d\\vec L}{dt} = \\vec\\omega \\times \\vec L$$
 
 轴承必须提供它，并感受到一个随轴转动的力：这就是不平衡车轮的振动。取质量 $M$、半径 $R$、厚度 $h$ 的均匀圆盘或圆柱，装在轴上时其对称轴倾斜了 $\\alpha$。它绕对称轴的转动惯量为 $I_1 = \\frac{MR^{2}}{2}$，绕直径为 $I_2 = \\frac{M(3R^{2} + h^{2})}{12}$。`,
 );
@@ -1870,7 +1870,7 @@ So $\\vec L$ makes an angle $\\beta$ with the symmetry axis where $\\tan\\beta =
 > **Watch out.** $\\beta$ is measured from the symmetry axis, not from the shaft; the angle you want is the difference.`,
     `把 $\\vec\\omega$ 分解为沿对称轴的 $\\omega\\cos\\alpha$ 和垂直于它的 $\\omega\\sin\\alpha$。各部分乘以各自的转动惯量：
 
-$$L_1 = I_1\\omega\\cos\\alpha, \\qquad L_2 = I_2\\omega\\sin\\alpha。$$
+$$L_1 = I_1\\omega\\cos\\alpha, \\qquad L_2 = I_2\\omega\\sin\\alpha$$
 
 所以 $\\vec L$ 与对称轴成角 $\\beta$，$\\tan\\beta = \\frac{I_2}{I_1}\\tan\\alpha$，$\\vec L$ 与 $\\vec\\omega$ 的夹角为 $\\alpha - \\beta$。
 
@@ -1907,7 +1907,7 @@ $$L_1 = I_1\\omega\\cos\\alpha, \\qquad L_2 = I_2\\omega\\sin\\alpha。$$
 $$${tilt}^{\\circ} - ${sh(deg(beta), 4)}^{\\circ} = ${qv(value, "°")}.$$`,
         `$I_1 = ${sh(i1)}\\ \\mathrm{kg \\cdot m^2}$，$I_2 = ${sh(i2)}\\ \\mathrm{kg \\cdot m^2}$，所以 $\\tan\\beta = ${sh(i2 / i1, 4)} \\times \\tan${tilt}^{\\circ} = ${sh(Math.tan(beta), 4)}$，$\\beta = ${sh(deg(beta), 4)}^{\\circ}$。$\\vec L$ 与 $\\vec\\omega$ 的夹角为
 
-$$${tilt}^{\\circ} - ${sh(deg(beta), 4)}^{\\circ} = ${qv(value, "°")}。$$`,
+$$${tilt}^{\\circ} - ${sh(deg(beta), 4)}^{\\circ} = ${qv(value, "°")}$$`,
       ),
       check: t(
         `The angle does not depend on the speed; and since $I_2 < I_1$, $\\vec L$ leans towards the symmetry axis, so the angle is less than the tilt $${tilt}^{\\circ}$. ✓`,
@@ -1937,7 +1937,7 @@ $$L_\\perp = (I_1 - I_2)\\,\\omega\\sin\\alpha\\cos\\alpha$$
 
 每转一圈绕一周。以角速度 $\\omega$ 转动长度为 $L_\\perp$ 的矢量需要力矩
 
-$$\\tau = \\omega L_\\perp = (I_1 - I_2)\\,\\omega^{2}\\sin\\alpha\\cos\\alpha。$$
+$$\\tau = \\omega L_\\perp = (I_1 - I_2)\\,\\omega^{2}\\sin\\alpha\\cos\\alpha$$
 
 > **注意。** $\\omega$ 以**平方**出现，一次在 $L$ 中，一次在它的转动中；要用 rad/s。`,
   ),
@@ -1971,7 +1971,7 @@ $$\\tau = \\omega L_\\perp = (I_1 - I_2)\\,\\omega^{2}\\sin\\alpha\\cos\\alpha�
 $$\\tau = (I_1 - I_2)\\,\\omega^{2}\\sin\\alpha\\cos\\alpha = ${sh(i1 - i2)} \\times ${sh(w)}^{2} \\times \\sin${tilt}^{\\circ}\\cos${tilt}^{\\circ} = ${qv(torque, "N·m")}.$$`,
         `$\\omega = \\frac{${rpm} \\times 2\\pi}{60} = ${sh(w)}\\ \\mathrm{rad/s}$，$I_1 - I_2 = ${sh(i1)} - ${sh(i2)} = ${sh(i1 - i2)}\\ \\mathrm{kg \\cdot m^2}$，所以
 
-$$\\tau = (I_1 - I_2)\\,\\omega^{2}\\sin\\alpha\\cos\\alpha = ${sh(i1 - i2)} \\times ${sh(w)}^{2} \\times \\sin${tilt}^{\\circ}\\cos${tilt}^{\\circ} = ${qv(torque, "N·m")}。$$`,
+$$\\tau = (I_1 - I_2)\\,\\omega^{2}\\sin\\alpha\\cos\\alpha = ${sh(i1 - i2)} \\times ${sh(w)}^{2} \\times \\sin${tilt}^{\\circ}\\cos${tilt}^{\\circ} = ${qv(torque, "N·m")}$$`,
       ),
       check: t(
         `Doubling the speed would quadruple the torque, which is why a slightly crooked wheel that is quiet when slow shakes hard when fast. Here $L_\\perp = ${sh(torque / w)}\\ \\mathrm{kg \\cdot m^2/s}$ turning at $${sh(w)}\\ \\mathrm{rad/s}$. ✓`,
@@ -1995,7 +1995,7 @@ The forces turn with the shaft, so each bearing is pushed round in a circle once
 > **Watch out.** A couple $F$ at arm $D$ gives torque $FD$: each bearing carries $\\frac{\\tau}{D}$, not $\\frac{\\tau}{2D}$.`,
     `相距 $D$ 的两个轴承以**力偶**提供力矩：每个轴承上一个大小相等、方向相反的侧向力，
 
-$$F = \\frac{\\tau}{D}。$$
+$$F = \\frac{\\tau}{D}$$
 
 这些力随轴转动，所以每个轴承每转一圈都被推着转一圈。给车轮做动平衡，就是加上小配重让转轴成为主轴，以消除这种旋转载荷。
 
@@ -2023,7 +2023,7 @@ $$F = \\frac{\\tau}{D}。$$
 $$F = \\frac{\\tau}{D} = \\frac{${sh(torque)}}{${d}} = ${qv(value, "N")}.$$`,
         `力矩 $\\tau = (I_1 - I_2)\\,\\omega^{2}\\sin\\alpha\\cos\\alpha = ${sh(torque)}\\ \\mathrm{N \\cdot m}$，由力臂 $${d}\\ \\mathrm{m}$ 的力偶提供：
 
-$$F = \\frac{\\tau}{D} = \\frac{${sh(torque)}}{${d}} = ${qv(value, "N")}。$$`,
+$$F = \\frac{\\tau}{D} = \\frac{${sh(torque)}}{${d}} = ${qv(value, "N")}$$`,
       ),
       check: t(
         `Compare the disc's weight, $${sh(m * GRAV)}\\ \\mathrm{N}$: the rotating force is ${value > (m * GRAV) / 2 ? "larger than" : "smaller than"} the $${sh((m * GRAV) / 2)}\\ \\mathrm{N}$ each bearing carries at rest, and it grows as the square of the speed. ✓`,
@@ -2077,7 +2077,7 @@ $$I_P\\,\\omega = Jx, \\qquad J + J_P = Md\\,\\omega，$$
 
 $J_P$ 是支点提供的冲量。所以
 
-$$J_P = J\\left(\\frac{Mdx}{I_P} - 1\\right)。$$
+$$J_P = J\\left(\\frac{Mdx}{I_P} - 1\\right)$$
 
 当 $x = \\frac{I_P}{Md}$ 时支点毫无感觉：这就是**打击中心**，击球手所说的“甜点”。它等于物体绕该支点摆动的等值单摆的摆长。`,
 );
@@ -2112,7 +2112,7 @@ Held at its very end, $d = \\frac{L}{2}$ and $x = \\frac{2L}{3}$.
 > **Watch out.** Measure $d$ and $x$ from the **grip**, not from the end of the rod. The sweet spot lies beyond the centre of mass.`,
     `长为 $L$ 的均匀细杆在离一端 $p$ 处被握住，质心离握点 $d = \\frac{L}{2} - p$，$I_P = M\\left(\\frac{L^{2}}{12} + d^{2}\\right)$，所以
 
-$$x = \\frac{I_P}{Md} = d + \\frac{L^{2}}{12d}。$$
+$$x = \\frac{I_P}{Md} = d + \\frac{L^{2}}{12d}$$
 
 握在最末端时 $d = \\frac{L}{2}$，$x = \\frac{2L}{3}$。
 
@@ -2152,7 +2152,7 @@ $$x = \\frac{I_P}{Md} = d + \\frac{L^{2}}{12d}。$$
 $$x = d + \\frac{L^{2}}{12d} = ${sh(d)} + \\frac{${len}^{2}}{12 \\times ${sh(d)}} = ${sh(value / 100)}\\ \\mathrm{m} = ${qv(value, "cm")}.$$`,
         `质心离握点 $d = \\frac{${len}}{2} - ${p} = ${sh(d)}\\ \\mathrm{m}$，所以
 
-$$x = d + \\frac{L^{2}}{12d} = ${sh(d)} + \\frac{${len}^{2}}{12 \\times ${sh(d)}} = ${sh(value / 100)}\\ \\mathrm{m} = ${qv(value, "cm")}。$$`,
+$$x = d + \\frac{L^{2}}{12d} = ${sh(d)} + \\frac{${len}^{2}}{12 \\times ${sh(d)}} = ${sh(value / 100)}\\ \\mathrm{m} = ${qv(value, "cm")}$$`,
       ),
       check: t(
         `The spot is on the rod, $${sh(value / 100)}\\ \\mathrm{m} \\le L - p = ${sh(len - p)}\\ \\mathrm{m}$, and beyond the centre of mass. Swinging about the grip, the rod has the period of a simple pendulum of length $${sh(value / 100)}\\ \\mathrm{m}$. ✓`,
@@ -2192,7 +2192,7 @@ A body with its mass spread far from the centre of mass, a large $I_{\\mathrm{cm
 > **Watch out.** Use the moment about the **pivot**, $I_{\\mathrm{cm}} + Md^{2}$, and measure $x$ from the pivot.`,
     `对任何物体，用平行轴定理 $I_P = I_{\\mathrm{cm}} + Md^{2}$：
 
-$$x = \\frac{I_{\\mathrm{cm}} + Md^{2}}{Md} = d + \\frac{I_{\\mathrm{cm}}}{Md}。$$
+$$x = \\frac{I_{\\mathrm{cm}} + Md^{2}}{Md} = d + \\frac{I_{\\mathrm{cm}}}{Md}$$
 
 质量分布离质心越远（$I_{\\mathrm{cm}}$ 越大），甜点越靠外。
 
@@ -2223,7 +2223,7 @@ $$x = \\frac{I_{\\mathrm{cm}} + Md^{2}}{Md} = d + \\frac{I_{\\mathrm{cm}}}{Md}�
       ],
       reason: t(
         `$$x = d + \\frac{I_{\\mathrm{cm}}}{Md} = ${d} + \\frac{${icm}}{${m} \\times ${d}} = ${sh(value / 100)}\\ \\mathrm{m} = ${qv(value, "cm")}.$$`,
-        `$$x = d + \\frac{I_{\\mathrm{cm}}}{Md} = ${d} + \\frac{${icm}}{${m} \\times ${d}} = ${sh(value / 100)}\\ \\mathrm{m} = ${qv(value, "cm")}。$$`,
+        `$$x = d + \\frac{I_{\\mathrm{cm}}}{Md} = ${d} + \\frac{${icm}}{${m} \\times ${d}} = ${sh(value / 100)}\\ \\mathrm{m} = ${qv(value, "cm")}$$`,
       ),
       check: t(
         `$I_P = ${icm} + ${m} \\times ${d}^{2} = ${sh(icm + m * d * d)}\\ \\mathrm{kg \\cdot m^2}$, and $\\frac{I_P}{Md} = ${sh((icm + m * d * d) / (m * d))}\\ \\mathrm{m}$. ✓`,
@@ -2263,7 +2263,7 @@ Struck nearer than $\\frac{2L}{3}$, the pivot pushes **against** the blow ($J_P 
 > **Watch out.** The pivot's impulse is not $J$: the rod's own inertia takes part of the blow, and at the centre of percussion all of it.`,
     `对一端为支点、长为 $L$ 的均匀细杆，$d = \\frac{L}{2}$，$I_P = \\frac{ML^{2}}{3}$，所以
 
-$$J_P = J\\left(\\frac{3x}{2L} - 1\\right)。$$
+$$J_P = J\\left(\\frac{3x}{2L} - 1\\right)$$
 
 打在 $\\frac{2L}{3}$ 以内，支点**逆着**打击方向推（$J_P < 0$）；打在更外面，杆的上端会向后踢，支点要**顺着**打击方向推住它。其大小 $|J_P|$ 就是手感受到的震动。
 
@@ -2353,7 +2353,7 @@ $$\\frac{\\partial S}{\\partial t} + H\\left(q, \\frac{\\partial S}{\\partial q}
 
 它的导数给出两端的动量：
 
-$$p = \\frac{\\partial S}{\\partial q}, \\qquad p_0 = -\\frac{\\partial S}{\\partial q_0}。$$
+$$p = \\frac{\\partial S}{\\partial q}, \\qquad p_0 = -\\frac{\\partial S}{\\partial q_0}$$
 
 $S$ 是把时刻 $t$ 的状态变回恒定初始数据的正则变换的生成函数。知道了 $S$，运动就解出来了。`,
 );
@@ -2388,7 +2388,7 @@ Check: $\\frac{\\partial S}{\\partial x} = \\frac{m(x - x_0)}{t} = mv = p$, and 
 > **Watch out.** $S$ is the Lagrangian times the time, $\\frac{1}{2}mv^{2}t$, not $mv^{2}t$.`,
     `对自由粒子 $H = \\frac{p^{2}}{2m}$。从 $t = 0$ 时的 $x_0$ 到 $t$ 时的 $x$，真实路径是以 $v = \\frac{x - x_0}{t}$ 匀速直行，$\\mathcal L = \\frac{1}{2}mv^{2}$ 为常数，所以
 
-$$S = \\frac{m(x - x_0)^{2}}{2t}。$$
+$$S = \\frac{m(x - x_0)^{2}}{2t}$$
 
 验证：$\\frac{\\partial S}{\\partial x} = \\frac{m(x - x_0)}{t} = mv = p$，$\\frac{\\partial S}{\\partial t} = -\\frac{m(x - x_0)^{2}}{2t^{2}} = -\\frac{p^{2}}{2m} = -H$。
 
@@ -2415,7 +2415,7 @@ $$S = \\frac{m(x - x_0)^{2}}{2t}。$$
       ],
       reason: t(
         `$$S = \\frac{m(x - x_0)^{2}}{2t} = \\frac{${m} \\times ${dx}^{2}}{2 \\times ${tt}} = ${qv(value, "J·s")}.$$`,
-        `$$S = \\frac{m(x - x_0)^{2}}{2t} = \\frac{${m} \\times ${dx}^{2}}{2 \\times ${tt}} = ${qv(value, "J·s")}。$$`,
+        `$$S = \\frac{m(x - x_0)^{2}}{2t} = \\frac{${m} \\times ${dx}^{2}}{2 \\times ${tt}} = ${qv(value, "J·s")}$$`,
       ),
       check: t(
         `The speed is $${sh(dx / tt)}\\ \\mathrm{m/s}$, so $\\mathcal L = \\frac{1}{2}mv^{2} = ${sh(0.5 * m * (dx / tt) ** 2)}\\ \\mathrm{J}$ for $${tt}\\ \\mathrm{s}$: $${sh(0.5 * m * (dx / tt) ** 2 * tt)}\\ \\mathrm{J \\cdot s}$. ✓`,
@@ -2455,7 +2455,7 @@ The first term is the free particle's; gravity adds the others.
 > **Watch out.** Integrate along the **true** path, which curves; the last term is negative.`,
     `对上下运动的球，$\\mathcal L = \\frac{1}{2}m\\dot z^{2} - mgz$。从 $t = 0$ 时 $z = 0$ 到时刻 $t$ 高度 $h$ 的真实路径，初速度为 $v_0 = \\frac{h}{t} + \\frac{gt}{2}$；沿它积分 $\\mathcal L$ 得
 
-$$S = \\frac{mh^{2}}{2t} - \\frac{mgth}{2} - \\frac{mg^{2}t^{3}}{24}。$$
+$$S = \\frac{mh^{2}}{2t} - \\frac{mgth}{2} - \\frac{mg^{2}t^{3}}{24}$$
 
 第一项是自由粒子的；其余各项来自重力。
 
@@ -2489,7 +2489,7 @@ $$S = \\frac{mh^{2}}{2t} - \\frac{mgth}{2} - \\frac{mg^{2}t^{3}}{24}。$$
 $$S = ${sh(free)} - ${sh(mid)} - ${sh(last)} = ${qv(value, "J·s")}.$$`,
         `$\\frac{mh^{2}}{2t} = ${sh(free)}$，$\\frac{mgth}{2} = ${sh(mid)}$，$\\frac{mg^{2}t^{3}}{24} = ${sh(last)}$，单位都是 $\\mathrm{J \\cdot s}$，所以
 
-$$S = ${sh(free)} - ${sh(mid)} - ${sh(last)} = ${qv(value, "J·s")}。$$`,
+$$S = ${sh(free)} - ${sh(mid)} - ${sh(last)} = ${qv(value, "J·s")}$$`,
       ),
       check: t(
         `Directly: $v_0 = ${sh(h / tt + (GRAV * tt) / 2)}\\ \\mathrm{m/s}$, and $\\int_0^t \\mathcal L\\,dt = \\frac{1}{2}mv_0^{2}t - mgv_0t^{2} + \\frac{1}{3}mg^{2}t^{3} = ${sh(0.5 * m * (h / tt + (GRAV * tt) / 2) ** 2 * tt - m * GRAV * (h / tt + (GRAV * tt) / 2) * tt * tt + (m * GRAV * GRAV * tt ** 3) / 3)}\\ \\mathrm{J \\cdot s}$. ✓`,
@@ -2529,7 +2529,7 @@ The average momentum $\\frac{mh}{t}$ is shifted down at the end and up at the st
 > **Watch out.** Mind the sign: $p_0$ is **minus** $\\frac{\\partial S}{\\partial z_0}$. A negative $p$ means the ball is falling.`,
     `把抛体的 $S = \\frac{m(z - z_0)^{2}}{2t} - \\frac{mgt(z + z_0)}{2} - \\frac{mg^{2}t^{3}}{24}$ 对两端分别求导，再令 $z_0 = 0$、$z = h$：
 
-$$p = \\frac{\\partial S}{\\partial z} = \\frac{mh}{t} - \\frac{mgt}{2}, \\qquad p_0 = -\\frac{\\partial S}{\\partial z_0} = \\frac{mh}{t} + \\frac{mgt}{2}。$$
+$$p = \\frac{\\partial S}{\\partial z} = \\frac{mh}{t} - \\frac{mgt}{2}, \\qquad p_0 = -\\frac{\\partial S}{\\partial z_0} = \\frac{mh}{t} + \\frac{mgt}{2}$$
 
 平均动量 $\\frac{mh}{t}$ 在终点向下、在起点向上各偏移重力冲量 $mgt$ 的一半。
 
@@ -2569,7 +2569,7 @@ $$p = \\frac{\\partial S}{\\partial z} = \\frac{mh}{t} - \\frac{mgt}{2}, \\qquad
 $$${atEnd ? "p = \\frac{\\partial S}{\\partial z}" : "p_0 = -\\frac{\\partial S}{\\partial z_0}"} = ${sh(avg)} ${atEnd ? "-" : "+"} ${sh(half)} = ${qv(value, "kg·m/s")}.$$`,
         `$\\frac{mh}{t} = ${sh(avg)}$，$\\frac{mgt}{2} = ${sh(half)}$，所以
 
-$$${atEnd ? "p = \\frac{\\partial S}{\\partial z}" : "p_0 = -\\frac{\\partial S}{\\partial z_0}"} = ${sh(avg)} ${atEnd ? "-" : "+"} ${sh(half)} = ${qv(value, "kg·m/s")}。$$`,
+$$${atEnd ? "p = \\frac{\\partial S}{\\partial z}" : "p_0 = -\\frac{\\partial S}{\\partial z_0}"} = ${sh(avg)} ${atEnd ? "-" : "+"} ${sh(half)} = ${qv(value, "kg·m/s")}$$`,
       ),
       check: t(
         `The two end momenta differ by $mgt = ${sh(2 * half)}\\ \\mathrm{kg \\cdot m/s}$, the impulse of gravity, and average to $\\frac{mh}{t}$. ✓`,
@@ -2624,11 +2624,11 @@ $$\\nu = \\frac{\\partial H}{\\partial J}.$$
 So writing the energy as a function of the action gives the frequency without solving the equations of motion. The action is also the quantity that stays fixed when the system changes slowly, and the one the old quantum theory set equal to $nh$.`,
   `对单个坐标的周期运动，**作用量**是它在相空间中闭合轨道的面积：
 
-$$J = \\oint p\\,dq。$$
+$$J = \\oint p\\,dq$$
 
 把 $J$ 当作新的动量，它是常数；与它共轭的**角变量** $w$ 以运动的频率均匀增长：
 
-$$\\nu = \\frac{\\partial H}{\\partial J}。$$
+$$\\nu = \\frac{\\partial H}{\\partial J}$$
 
 所以把能量写成作用量的函数，不解运动方程就能得到频率。作用量也是系统缓慢变化时保持不变的量，旧量子论令它等于 $nh$。`,
 );
@@ -2663,7 +2663,7 @@ Then $E = \\frac{J^{2}}{8mL^{2}}$ and $\\nu = \\frac{\\partial E}{\\partial J} =
 > **Watch out.** A full cycle is a **round trip**: there and back, $2L$.`,
     `在相距 $L$ 的两墙之间做弹性碰撞的小球，去时动量 $+p$，回来时 $-p$。它在相空间中的轨道是一个高 $2p$、宽 $L$ 的矩形：
 
-$$J = \\oint p\\,dq = 2Lp = 2L\\sqrt{2mE}。$$
+$$J = \\oint p\\,dq = 2Lp = 2L\\sqrt{2mE}$$
 
 于是 $E = \\frac{J^{2}}{8mL^{2}}$，$\\nu = \\frac{\\partial E}{\\partial J} = \\frac{J}{4mL^{2}} = \\frac{v}{2L}$，即往返的频率。
 
@@ -2694,7 +2694,7 @@ $$J = \\oint p\\,dq = 2Lp = 2L\\sqrt{2mE}。$$
 $$J = 2Lp = 2 \\times ${len} \\times ${sh(m * v)} = ${qv(value, "J·s")}.$$`,
         `$p = mv = ${sh(m * v)}\\ \\mathrm{kg \\cdot m/s}$，所以
 
-$$J = 2Lp = 2 \\times ${len} \\times ${sh(m * v)} = ${qv(value, "J·s")}。$$`,
+$$J = 2Lp = 2 \\times ${len} \\times ${sh(m * v)} = ${qv(value, "J·s")}$$`,
       ),
       check: t(
         `$\\nu = \\frac{J}{4mL^{2}} = ${sh(value / (4 * m * len * len))}\\ \\mathrm{Hz}$, which is $\\frac{v}{2L} = ${sh(v / (2 * len))}\\ \\mathrm{Hz}$, the round trips per second. ✓`,
@@ -2734,7 +2734,7 @@ With $E = mgh$ this is $J \\propto E^{3/2}$, so $\\nu = \\frac{\\partial E}{\\pa
 > **Watch out.** The momentum is not constant: integrate, do not multiply the greatest momentum by $2h$.`,
     `在地板上弹性弹跳、最高到 $h$ 的小球，$p = \\pm m\\sqrt{2g(h - z)}$。上去再下来，
 
-$$J = 2\\int_0^{h} m\\sqrt{2g(h - z)}\\,dz = \\frac{4}{3}m\\sqrt{2g}\\,h^{3/2}。$$
+$$J = 2\\int_0^{h} m\\sqrt{2g(h - z)}\\,dz = \\frac{4}{3}m\\sqrt{2g}\\,h^{3/2}$$
 
 由 $E = mgh$，$J \\propto E^{3/2}$，所以 $\\nu = \\frac{\\partial E}{\\partial J}$ 随弹跳增高而减小：$\\nu = \\frac{1}{2}\\sqrt{\\frac{g}{2h}}$，每 $2\\sqrt{\\frac{2h}{g}}$ 弹一次。
 
@@ -2765,7 +2765,7 @@ $$J = 2\\int_0^{h} m\\sqrt{2g(h - z)}\\,dz = \\frac{4}{3}m\\sqrt{2g}\\,h^{3/2}�
       ],
       reason: t(
         `$$J = \\frac{4}{3}m\\sqrt{2g}\\,h^{3/2} = \\frac{4}{3} \\times ${m} \\times \\sqrt{2 \\times 9.8} \\times ${h}^{3/2} = ${qv(value, "J·s")}.$$`,
-        `$$J = \\frac{4}{3}m\\sqrt{2g}\\,h^{3/2} = \\frac{4}{3} \\times ${m} \\times \\sqrt{2 \\times 9.8} \\times ${h}^{3/2} = ${qv(value, "J·s")}。$$`,
+        `$$J = \\frac{4}{3}m\\sqrt{2g}\\,h^{3/2} = \\frac{4}{3} \\times ${m} \\times \\sqrt{2 \\times 9.8} \\times ${h}^{3/2} = ${qv(value, "J·s")}$$`,
       ),
       check: t(
         `From $J \\propto E^{3/2}$, $\\frac{\\partial J}{\\partial E} = \\frac{3J}{2E} = \\frac{3 \\times ${sh(value)}}{2 \\times ${sh(m * GRAV * h)}} = ${sh((3 * value) / (2 * m * GRAV * h))}\\ \\mathrm{s}$, which is the time between bounces, $2\\sqrt{\\frac{2h}{g}} = ${sh(2 * Math.sqrt((2 * h) / GRAV))}\\ \\mathrm{s}$. ✓`,
@@ -2809,7 +2809,7 @@ which is exactly what the Schrödinger equation gives for this case.
 > **Watch out.** Use $h$, not $\\hbar$, with $\\oint p\\,dq$; and the round trip $2L$.`,
     `玻尔和索末菲的旧量子论只保留作用量为普朗克常量整数倍的轨道：
 
-$$J = \\oint p\\,dq = nh。$$
+$$J = \\oint p\\,dq = nh$$
 
 对宽为 $L$ 的盒中粒子，$J = 2Lp$，所以 $p = \\frac{nh}{2L}$，
 
@@ -2841,7 +2841,7 @@ $$E_n = \\frac{p^{2}}{2m} = \\frac{n^{2}h^{2}}{8mL^{2}}，$$
 $$E = \\frac{p^{2}}{2m} = ${sh(value * EV)}\\ \\mathrm{J} = ${qv(value, "eV")}.$$`,
         `$p = \\frac{${n}h}{2L} = \\frac{${n} \\times 6.626 \\times 10^{-34}}{2 \\times ${nm} \\times 10^{-9}} = ${sh((n * H_PLANCK) / (2 * len))}\\ \\mathrm{kg \\cdot m/s}$，所以
 
-$$E = \\frac{p^{2}}{2m} = ${sh(value * EV)}\\ \\mathrm{J} = ${qv(value, "eV")}。$$`,
+$$E = \\frac{p^{2}}{2m} = ${sh(value * EV)}\\ \\mathrm{J} = ${qv(value, "eV")}$$`,
       ),
       check: t(
         `The lowest level in a $1\\ \\mathrm{nm}$ box is $0.376\\ \\mathrm{eV}$; this one is $n^{2} = ${n * n}$ times that, divided by $${nm}^{2}$: $${sh((0.376 * n * n) / (nm * nm))}\\ \\mathrm{eV}$. ✓`,
@@ -2891,11 +2891,11 @@ $$\\omega^{2} = \\frac{g}{L\\left(1 \\pm \\sqrt{\\mu}\\right)}.$$
 The $+$ sign is the slow mode, the $-$ sign the fast one.`,
   `两个摆球用等长 $L$ 的轻杆上下相连：上面的质量为 $m_1$，下面的为 $m_2$。对偏离竖直方向的小角度 $\\theta_1$、$\\theta_2$，拉格朗日量给出质量矩阵和刚度矩阵
 
-$$\\mathbf M = L^{2}\\begin{pmatrix} m_1 + m_2 & m_2 \\\\ m_2 & m_2 \\end{pmatrix}, \\qquad \\mathbf K = gL\\begin{pmatrix} m_1 + m_2 & 0 \\\\ 0 & m_2 \\end{pmatrix}。$$
+$$\\mathbf M = L^{2}\\begin{pmatrix} m_1 + m_2 & m_2 \\\\ m_2 & m_2 \\end{pmatrix}, \\qquad \\mathbf K = gL\\begin{pmatrix} m_1 + m_2 & 0 \\\\ 0 & m_2 \\end{pmatrix}$$
 
 令 $\\det(\\mathbf K - \\omega^{2}\\mathbf M) = 0$，记 $\\mu = \\frac{m_2}{m_1 + m_2}$，
 
-$$\\omega^{2} = \\frac{g}{L\\left(1 \\pm \\sqrt{\\mu}\\right)}。$$
+$$\\omega^{2} = \\frac{g}{L\\left(1 \\pm \\sqrt{\\mu}\\right)}$$
 
 取 $+$ 号的是慢模式，取 $-$ 号的是快模式。`,
 );
@@ -2983,7 +2983,7 @@ $$T_{\\mathrm{slow}} = 2\\pi\\sqrt{\\frac{L(1 + \\sqrt{\\mu})}{g}}，$$
 $$T_{\\mathrm{slow}} = 2\\pi\\sqrt{\\frac{${len} \\times ${sh(1 + r, 4)}}{9.8}} = ${qv(slow, "s")}.$$`,
         `$\\mu = \\frac{${m2}}{${m1 + m2}} = ${sh(mu, 4)}$，$\\sqrt{\\mu} = ${sh(r, 4)}$，所以
 
-$$T_{\\mathrm{slow}} = 2\\pi\\sqrt{\\frac{${len} \\times ${sh(1 + r, 4)}}{9.8}} = ${qv(slow, "s")}。$$`,
+$$T_{\\mathrm{slow}} = 2\\pi\\sqrt{\\frac{${len} \\times ${sh(1 + r, 4)}}{9.8}} = ${qv(slow, "s")}$$`,
       ),
       check: t(
         `It lies between the single pendulums of length $L$ and $2L$, $${sh(2 * Math.PI * Math.sqrt(len / GRAV))}$ and $${sh(2 * Math.PI * Math.sqrt((2 * len) / GRAV))}\\ \\mathrm{s}$. ✓`,
@@ -3042,7 +3042,7 @@ $$T_{\\mathrm{fast}} = 2\\pi\\sqrt{\\frac{L(1 - \\sqrt{\\mu})}{g}}，$$
 $$T_{\\mathrm{fast}} = 2\\pi\\sqrt{\\frac{${len} \\times ${sh(1 - r, 4)}}{9.8}} = ${qv(fast, "s")}.$$`,
         `$\\mu = \\frac{${m2}}{${m1 + m2}} = ${sh(mu, 4)}$，$\\sqrt{\\mu} = ${sh(r, 4)}$，所以
 
-$$T_{\\mathrm{fast}} = 2\\pi\\sqrt{\\frac{${len} \\times ${sh(1 - r, 4)}}{9.8}} = ${qv(fast, "s")}。$$`,
+$$T_{\\mathrm{fast}} = 2\\pi\\sqrt{\\frac{${len} \\times ${sh(1 - r, 4)}}{9.8}} = ${qv(fast, "s")}$$`,
       ),
       check: t(
         `The two periods satisfy $\\frac{1}{T_{\\mathrm{slow}}^{2}} + \\frac{1}{T_{\\mathrm{fast}}^{2}} = \\frac{2g}{4\\pi^{2}L(1 - \\mu)}$: here both sides are $${sh(1 / (slow * slow) + 1 / (fast * fast), 4)}\\ \\mathrm{s^{-2}}$. ✓`,
@@ -3066,7 +3066,7 @@ In the slow mode the lower rod swings $\\frac{1}{\\sqrt{\\mu}}$ times as far as 
 > **Watch out.** The ratio is of **angles**, each rod's from the vertical; it is $\\frac{1}{\\sqrt{\\mu}}$, more than $1$.`,
     `把 $\\omega^{2}$ 代回 $(\\mathbf K - \\omega^{2}\\mathbf M)\\vec\\theta = 0$ 的第一行。记 $\\lambda = \\frac{\\omega^{2}L}{g} = \\frac{1}{1 \\pm \\sqrt{\\mu}}$，得 $(m_1 + m_2)(1 - \\lambda)\\theta_1 = m_2\\lambda\\theta_2$，所以
 
-$$\\frac{\\theta_2}{\\theta_1} = \\pm\\frac{1}{\\sqrt{\\mu}}。$$
+$$\\frac{\\theta_2}{\\theta_1} = \\pm\\frac{1}{\\sqrt{\\mu}}$$
 
 慢模式中下面的杆摆角是上面的 $\\frac{1}{\\sqrt{\\mu}}$ 倍，方向相同；快模式中也是 $\\frac{1}{\\sqrt{\\mu}}$ 倍，方向相反。等质量时比值为 $\\sqrt{2}$。
 
@@ -3094,7 +3094,7 @@ $$\\frac{\\theta_2}{\\theta_1} = \\pm\\frac{1}{\\sqrt{\\mu}}。$$
 $$\\frac{\\theta_2}{\\theta_1} = \\frac{1}{\\sqrt{\\mu}} = \\frac{1}{${sh(r, 4)}} = ${qv(value, "")}.$$`,
         `$\\mu = \\frac{${m2}}{${m1 + m2}} = ${sh(mu, 4)}$，所以
 
-$$\\frac{\\theta_2}{\\theta_1} = \\frac{1}{\\sqrt{\\mu}} = \\frac{1}{${sh(r, 4)}} = ${qv(value, "")}。$$`,
+$$\\frac{\\theta_2}{\\theta_1} = \\frac{1}{\\sqrt{\\mu}} = \\frac{1}{${sh(r, 4)}} = ${qv(value, "")}$$`,
       ),
       check: t(
         `With $\\lambda = \\frac{1}{1 + \\sqrt{\\mu}} = ${sh(1 / (1 + r), 4)}$, the first row gives $\\frac{(m_1 + m_2)(1 - \\lambda)}{m_2\\lambda} = \\frac{${m1 + m2} \\times ${sh(1 - 1 / (1 + r), 4)}}{${m2} \\times ${sh(1 / (1 + r), 4)}} = ${sh(((m1 + m2) * (1 - 1 / (1 + r))) / (m2 / (1 + r)))}$. ✓`,
@@ -3144,7 +3144,7 @@ $$e = 1 + \\frac{r_pv_\\infty^{2}}{GM} > 1,$$
 and the planet turns the spacecraft's path through an angle $\\delta$ with $\\sin\\frac{\\delta}{2} = \\frac{1}{e}$. In the planet's frame the speed is unchanged; in the Sun's frame the turn adds or removes speed: a **gravity assist**.`,
   `以超过逃逸能量的能量经过行星的航天器，绕它走一条**双曲线**。在远处它以**双曲剩余速度** $v_\\infty$ 运动；在离行星中心 $r_p$ 的最近点，能量守恒给出
 
-$$v_p^{2} = v_\\infty^{2} + \\frac{2GM}{r_p}。$$
+$$v_p^{2} = v_\\infty^{2} + \\frac{2GM}{r_p}$$
 
 轨道的偏心率为
 
@@ -3198,7 +3198,7 @@ $$v_p = \\sqrt{v_\\infty^{2} + v_{\\mathrm{esc}}^{2}}, \\qquad v_{\\mathrm{esc}}
 > **Watch out.** Add the **squares**, not the speeds. And put $r_p$ in metres, measured from the planet's **centre**.`,
     `最近点的速度只由能量决定：
 
-$$v_p = \\sqrt{v_\\infty^{2} + v_{\\mathrm{esc}}^{2}}, \\qquad v_{\\mathrm{esc}}^{2} = \\frac{2GM}{r_p}。$$
+$$v_p = \\sqrt{v_\\infty^{2} + v_{\\mathrm{esc}}^{2}}, \\qquad v_{\\mathrm{esc}}^{2} = \\frac{2GM}{r_p}$$
 
 > **注意。** 要把**平方**相加，而不是把速度相加。$r_p$ 用米，从行星**中心**量起。`,
   ),
@@ -3229,7 +3229,7 @@ $$v_p = \\sqrt{v_\\infty^{2} + v_{\\mathrm{esc}}^{2}}, \\qquad v_{\\mathrm{esc}}
 $$v_p = \\sqrt{${sh(v * v)} + ${sh(esc2)}} = ${sh(vp)}\\ \\mathrm{m/s} = ${qv(value, "km/s")}.$$`,
         `$\\frac{2GM}{r_p} = \\frac{2 \\times ${sh(gm, 4)}}{${sh(rp)}} = ${sh(esc2)}\\ \\mathrm{m^2/s^2}$，$v_\\infty^{2} = ${sh(v * v)}\\ \\mathrm{m^2/s^2}$，所以
 
-$$v_p = \\sqrt{${sh(v * v)} + ${sh(esc2)}} = ${sh(vp)}\\ \\mathrm{m/s} = ${qv(value, "km/s")}。$$`,
+$$v_p = \\sqrt{${sh(v * v)} + ${sh(esc2)}} = ${sh(vp)}\\ \\mathrm{m/s} = ${qv(value, "km/s")}$$`,
       ),
       check: t(
         `It exceeds both the excess speed, $${vKm}\\ \\mathrm{km/s}$, and the escape speed there, $${sh(Math.sqrt(esc2) / 1e3)}\\ \\mathrm{km/s}$, as it must on a hyperbola. ✓`,
@@ -3253,7 +3253,7 @@ A slow, close pass gives $e$ near $1$, nearly a parabola that swings right round
 > **Watch out.** The $1$ is part of it: every hyperbola has $e > 1$.`,
     `在最近点 $r_p = a(e - 1)$，双曲线的半轴 $a = \\frac{GM}{v_\\infty^{2}}$ 来自能量 $\\frac{1}{2}v_\\infty^{2} = \\frac{GM}{2a}$。所以
 
-$$e = 1 + \\frac{r_p}{a} = 1 + \\frac{r_pv_\\infty^{2}}{GM}。$$
+$$e = 1 + \\frac{r_p}{a} = 1 + \\frac{r_pv_\\infty^{2}}{GM}$$
 
 慢速近距离飞过时 $e$ 接近 $1$，近似抛物线，几乎绕一整圈；快速远距离飞过时 $e$ 很大，路径几乎不弯。
 
@@ -3281,7 +3281,7 @@ $$e = 1 + \\frac{r_p}{a} = 1 + \\frac{r_pv_\\infty^{2}}{GM}。$$
       ],
       reason: t(
         `$$e = 1 + \\frac{r_pv_\\infty^{2}}{GM} = 1 + \\frac{${sh(rp)} \\times (${sh(v)})^{2}}{${sh(gm, 4)}} = ${qv(e, "")}.$$`,
-        `$$e = 1 + \\frac{r_pv_\\infty^{2}}{GM} = 1 + \\frac{${sh(rp)} \\times (${sh(v)})^{2}}{${sh(gm, 4)}} = ${qv(e, "")}。$$`,
+        `$$e = 1 + \\frac{r_pv_\\infty^{2}}{GM} = 1 + \\frac{${sh(rp)} \\times (${sh(v)})^{2}}{${sh(gm, 4)}} = ${qv(e, "")}$$`,
       ),
       check: t(
         `Angular momentum agrees: $r_pv_p = ${sh(rp * Math.sqrt(v * v + (2 * gm) / rp))}\\ \\mathrm{m^2/s}$, and $\\sqrt{GMa(e^{2} - 1)}$ with $a = ${sh(gm / (v * v))}\\ \\mathrm{m}$ gives $${sh(Math.sqrt(((gm * gm) / (v * v)) * (e * e - 1)))}\\ \\mathrm{m^2/s}$. ✓`,
@@ -3305,7 +3305,7 @@ The turn rotates the velocity relative to the planet; added to the planet's own 
 > **Watch out.** Double the angle: $\\arcsin\\frac{1}{e}$ is only half the turn.`,
     `双曲线的两条渐近线与最近点连线成 $\\pm\\arccos\\left(-\\frac{1}{e}\\right)$ 角，所以路径转过
 
-$$\\delta = 2\\arcsin\\frac{1}{e}。$$
+$$\\delta = 2\\arcsin\\frac{1}{e}$$
 
 这一转弯旋转了相对行星的速度；把它加上行星自身的轨道速度，飞掠就改变了航天器绕太阳的速度。
 
@@ -3343,7 +3343,7 @@ $$\\delta = 2\\arcsin\\frac{1}{e}。$$
 $$\\delta = 2\\arcsin\\frac{1}{${sh(e, 4)}} = 2 \\times ${sh(deg(half), 4)}^{\\circ} = ${qv(value, "°")}.$$`,
         `$e = 1 + \\frac{r_pv_\\infty^{2}}{GM} = ${sh(e, 4)}$，所以
 
-$$\\delta = 2\\arcsin\\frac{1}{${sh(e, 4)}} = 2 \\times ${sh(deg(half), 4)}^{\\circ} = ${qv(value, "°")}。$$`,
+$$\\delta = 2\\arcsin\\frac{1}{${sh(e, 4)}} = 2 \\times ${sh(deg(half), 4)}^{\\circ} = ${qv(value, "°")}$$`,
       ),
       check: t(
         `The turn is less than $180^{\\circ}$, as for any hyperbola, and the speed change it gives relative to the planet is $2v_\\infty\\sin\\frac{\\delta}{2} = \\frac{2v_\\infty}{e} = ${sh((2 * vKm) / e)}\\ \\mathrm{km/s}$. ✓`,
@@ -3393,7 +3393,7 @@ $$f = 2\\Omega\\sin\\lambda, \\qquad \\Omega = 7.29 \\times 10^{-5}\\ \\mathrm{r
 Only the vertical part of $\\vec\\Omega$, $\\Omega\\sin\\lambda$, turns horizontal motion, which is why the effect vanishes at the equator and is strongest at the poles.`,
   `在转动的地球上，纬度 $\\lambda$ 处水平运动的物体受到垂直于其速度的水平科里奥利加速度 $fv$，北半球向右，其中**科里奥利参数**为
 
-$$f = 2\\Omega\\sin\\lambda, \\qquad \\Omega = 7.29 \\times 10^{-5}\\ \\mathrm{rad/s}。$$
+$$f = 2\\Omega\\sin\\lambda, \\qquad \\Omega = 7.29 \\times 10^{-5}\\ \\mathrm{rad/s}$$
 
 只有 $\\vec\\Omega$ 的竖直分量 $\\Omega\\sin\\lambda$ 使水平运动转弯，所以这一效应在赤道为零、在两极最强。`,
 );
@@ -3468,7 +3468,7 @@ $$T = \\frac{2\\pi}{f} = \\frac{\\pi}{\\Omega\\sin\\lambda}，$$
 $$T = \\frac{2\\pi}{f} = ${sh(value * 3600)}\\ \\mathrm{s} = ${qv(value, "h")}.$$`,
         `$f = 2\\Omega\\sin${lat}^{\\circ} = ${sh(f)}\\ \\mathrm{rad/s}$，所以
 
-$$T = \\frac{2\\pi}{f} = ${sh(value * 3600)}\\ \\mathrm{s} = ${qv(value, "h")}。$$`,
+$$T = \\frac{2\\pi}{f} = ${sh(value * 3600)}\\ \\mathrm{s} = ${qv(value, "h")}$$`,
       ),
       check: t(
         `At the pole it would be $\\frac{\\pi}{\\Omega} = 11.97\\ \\mathrm{h}$, half a day; at $${lat}^{\\circ}$ it is longer by $\\frac{1}{\\sin${lat}^{\\circ}} = ${sh(1 / Math.sin(lat * DEG))}$. ✓`,
@@ -3492,7 +3492,7 @@ Because $f$ is so small, even slow currents trace circles kilometres across.
 > **Watch out.** Divide by $f = 2\\Omega\\sin\\lambda$, with the 2.`,
     `在惯性圆上，科里奥利加速度 $fv$ 提供向心加速度 $\\frac{v^{2}}{r}$：
 
-$$r = \\frac{v}{f} = \\frac{v}{2\\Omega\\sin\\lambda}。$$
+$$r = \\frac{v}{f} = \\frac{v}{2\\Omega\\sin\\lambda}$$
 
 由于 $f$ 很小，即使很慢的海流也画出几千米宽的圆。
 
@@ -3524,7 +3524,7 @@ $$r = \\frac{v}{f} = \\frac{v}{2\\Omega\\sin\\lambda}。$$
 $$r = \\frac{v}{f} = \\frac{${v}}{${sh(f)}} = ${sh(value * 1000)}\\ \\mathrm{m} = ${qv(value, "km")}.$$`,
         `$f = 2\\Omega\\sin${lat}^{\\circ} = ${sh(f)}\\ \\mathrm{rad/s}$，所以
 
-$$r = \\frac{v}{f} = \\frac{${v}}{${sh(f)}} = ${sh(value * 1000)}\\ \\mathrm{m} = ${qv(value, "km")}。$$`,
+$$r = \\frac{v}{f} = \\frac{${v}}{${sh(f)}} = ${sh(value * 1000)}\\ \\mathrm{m} = ${qv(value, "km")}$$`,
       ),
       check: t(
         `Going round at $${v}\\ \\mathrm{m/s}$, the circle's circumference $2\\pi r = ${sh(2 * Math.PI * value)}\\ \\mathrm{km}$ takes $${sh((2 * Math.PI * value * 1000) / v / 3600)}\\ \\mathrm{h}$, the period $\\frac{2\\pi}{f}$. ✓`,
@@ -3581,7 +3581,7 @@ $$v = \\frac{1}{\\rho f}\\frac{\\Delta p}{\\Delta x}，$$
 $$v = \\frac{${sh(grad)}}{1.2 \\times ${sh(f)}} = ${qv(value, "m/s")}.$$`,
         `$\\frac{\\Delta p}{\\Delta x} = \\frac{${dp * 100}\\ \\mathrm{Pa}}{${dx * 1000}\\ \\mathrm{m}} = ${sh(grad)}\\ \\mathrm{Pa/m}$，$f = 2\\Omega\\sin${lat}^{\\circ} = ${sh(f)}\\ \\mathrm{s^{-1}}$，所以
 
-$$v = \\frac{${sh(grad)}}{1.2 \\times ${sh(f)}} = ${qv(value, "m/s")}。$$`,
+$$v = \\frac{${sh(grad)}}{1.2 \\times ${sh(f)}} = ${qv(value, "m/s")}$$`,
       ),
       check: t(
         `Per unit mass, the Coriolis force $fv = ${sh(f * value)}\\ \\mathrm{m/s^2}$ balances the pressure force $\\frac{1}{\\rho}\\frac{\\Delta p}{\\Delta x} = ${sh(grad / RHO_AIR)}\\ \\mathrm{m/s^2}$. ✓`,

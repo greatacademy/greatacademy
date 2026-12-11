@@ -388,7 +388,7 @@ Then $Q = \\Delta U - W$. Expanding at constant pressure: $\\Delta U > 0$ and $W
 
 > **Watch out.** A rise in temperature does not by itself mean heat flowed in: in a quick compression the temperature rises with $Q = 0$, all from the work.`,
     `热力学第一定律，$W$ 为外界对气体做的功：
-$$\\Delta U = Q + W 。$$
+$$\\Delta U = Q + W $$
 要判断某段过程吸热还是放热，先判断另外两个量的正负：
 - 理想气体的 **$\\Delta U$** 随温度变化，而 $T \\propto pV$：$pV$ 增大则 $\\Delta U > 0$；温度不变则 $\\Delta U = 0$。
 - **$W$**：气体膨胀时为负，被压缩时为正，体积不变时为零。
@@ -412,7 +412,7 @@ A loop enclosing $600\\ \\mathrm{J}$ with $2400\\ \\mathrm{J}$ taken in has $e =
 
 > **Watch out.** Divide by the heat **taken in**, not by the heat given out, and use the **net** work, the area of the loop, not the work of one stage.`,
     `热机让工作气体一次又一次地完成循环。每个循环中气体吸收热量 $Q_{吸}$，对外做净功 $W$（顺时针循环图线所围的面积），其余作为热量 $Q_{放}$ 放出。一个循环中 $\\Delta U = 0$，所以
-$$W = Q_{吸} - Q_{放},\\qquad \\eta = \\frac{W}{Q_{吸}}。$$
+$$W = Q_{吸} - Q_{放},\\qquad \\eta = \\frac{W}{Q_{吸}}$$
 图线所围面积为 $600\\ \\mathrm{J}$、吸热 $2400\\ \\mathrm{J}$ 的循环，$\\eta = 600 / 2400 = 25\\%$，放出 $1800\\ \\mathrm{J}$。
 
 > **注意。** 要除以**吸收**的热量，不是放出的热量；要用**净功**，即图线所围面积，而不是某一段过程的功。`,
@@ -528,7 +528,7 @@ $$V = \\frac{kq}{r},$$
 取无穷远处 $V = 0$。正电荷附近电势为正，负电荷附近为负，随 $1/r$ 减小，而不是 $1/r^2$。
 
 电势是**标量**，几个电荷产生的电势直接相加，**连同正负号**：
-$$V = \\frac{kq_1}{r_1} + \\frac{kq_2}{r_2}。$$
+$$V = \\frac{kq_1}{r_1} + \\frac{kq_2}{r_2}$$
 $0.3\\ \\mathrm{m}$ 处的 $+2\\ \\mathrm{\\mu C}$ 与 $0.2\\ \\mathrm{m}$ 处的 $-1\\ \\mathrm{\\mu C}$：$9 \\times 10^9 \\times (6.67 - 5.00) \\times 10^{-6} = 1.5 \\times 10^4\\ \\mathrm{V}$。
 
 > **注意。** 电势不像场强那样有方向要合成，只要保留每个电荷的正负号。`,
@@ -674,7 +674,7 @@ $Q = +4\\ \\mathrm{\\mu C}$, $q = +2\\ \\mathrm{\\mu C}$, $m = 20\\ \\mathrm{g}$
 
 > **Watch out.** The energy released is the **difference** of the two potential energies, and the mass must be in kilograms.`,
     `把带电小球放在一个同号的固定电荷附近，释放后它会被推开。只有电场力做功，系统能量守恒：减少的电势能变为动能，
-$$\\tfrac12 mv^2 = kQq\\left(\\frac{1}{r_1} - \\frac{1}{r_2}\\right)。$$
+$$\\tfrac12 mv^2 = kQq\\left(\\frac{1}{r_1} - \\frac{1}{r_2}\\right)$$
 到无穷远处（$r_2 \\to \\infty$）时括号里只剩 $1/r_1$。
 
 $Q = +4\\ \\mathrm{\\mu C}$，$q = +2\\ \\mathrm{\\mu C}$，$m = 20\\ \\mathrm{g}$，由 $0.1\\ \\mathrm{m}$ 到 $0.2\\ \\mathrm{m}$：$kQq(10 - 5) = 0.072 \\times 5 = 0.36\\ \\mathrm{J}$，所以 $v = \\sqrt{2 \\times 0.36 / 0.020} = 6\\ \\mathrm{m/s}$。
@@ -832,7 +832,7 @@ A rise of $40\\ \\mathrm{V}$ over $2\\ \\mathrm{cm}$: $E = 40 / 0.02 = 2000\\ \\
 
 > **Watch out.** Turn centimetres into metres before dividing, and read the field from the **slope**, not from the value of $V$.`,
     `沿一条直线，电场强度等于电势变化的陡峭程度，方向指向**电势降低**的一侧：
-$$E = -\\frac{\\Delta V}{\\Delta x}。$$
+$$E = -\\frac{\\Delta V}{\\Delta x}$$
 在 $V$–$x$ 图像上，每段直线上场强的大小等于其斜率的大小，方向指向电势较低处。图线水平的地方场强为零，无论 $V$ 多大。
 
 $2\\ \\mathrm{cm}$ 内电势升高 $40\\ \\mathrm{V}$：$E = 40 / 0.02 = 2000\\ \\mathrm{V/m}$，方向指向 $x$ 减小的方向。
@@ -1047,7 +1047,7 @@ $2000\\ \\mathrm{V/m}$ for $3\\ \\mathrm{cm}$, then $4000\\ \\mathrm{V/m}$ for $
 
 > **Watch out.** Measure the widths in metres, and add the pieces: the last value of $E$ times the whole distance is not the area.`,
     `电场沿 $+x$ 方向时，电势随 $x$ 增大而降低。在一小段 $\\Delta x$ 上降低 $E\\,\\Delta x$，所以在一段距离上电势降低的量等于 **$E$–$x$ 图线下的面积**：
-$$V_A - V_B = E\\text{–}x \\text{ 图线下从 } A \\text{ 到 } B \\text{ 的面积}。$$
+$$V_A - V_B = E\\text{–}x \\text{ 图线下从 } A \\text{ 到 } B \\text{ 的面积}$$
 匀强电场中就是 $E\\,d$；场强从零均匀增大时是三角形面积 $\\tfrac12 E_{\\max} d$。
 
 $3\\ \\mathrm{cm}$ 内为 $2000\\ \\mathrm{V/m}$，接着 $2\\ \\mathrm{cm}$ 内为 $4000\\ \\mathrm{V/m}$：$2000 \\times 0.03 + 4000 \\times 0.02 = 60 + 80 = 140\\ \\mathrm{V}$。
@@ -1137,7 +1137,7 @@ In **electronvolts** this is easy: a charge of $e$ through $1\\ \\mathrm{V}$ cha
 
 > **Watch out.** Keep the sign of the charge: the same climb of $30\\ \\mathrm{V}$ gives an electron $30\\ \\mathrm{eV}$ and takes $30\\ \\mathrm{eV}$ from a proton.`,
     `只有电场力做功时，电荷 $q$ 的电势能 $qV$ 与动能相互转化：由 $A$ 到 $B$，
-$$\\Delta K = -q\\,(V_B - V_A)。$$
+$$\\Delta K = -q\\,(V_B - V_A)$$
 用**电子伏特**计算最方便：电荷量为 $e$ 的粒子经过 $1\\ \\mathrm{V}$ 的电势差，能量改变 $1\\ \\mathrm{eV}$。
 - **正**电荷向电势**低**处运动时加速；
 - **电子**向电势**高**处运动时加速；
@@ -1557,7 +1557,7 @@ $3\\ \\mathrm{\\mu F}$ in effect on $12\\ \\mathrm{V}$: $\\tfrac12 \\times 3 \\t
 
 > **Watch out.** Keep the ½: the battery does work $QU$, but only half of it is stored; the rest is turned to heat in the wires while charging.`,
     `充电后的电容器储存的能量为
-$$E = \\tfrac12 CU^2 = \\tfrac12 QU 。$$
+$$E = \\tfrac12 CU^2 = \\tfrac12 QU $$
 接在电池上的整个电容器组储存的能量等于其等效电容器的能量 $\\tfrac12 C_{等效}U^2$，也等于各电容器能量之和。
 
 等效为 $3\\ \\mathrm{\\mu F}$、接在 $12\\ \\mathrm{V}$ 上：$\\tfrac12 \\times 3 \\times 144 = 216\\ \\mathrm{\\mu J}$，$C$ 用微法时能量的单位为微焦。
@@ -1957,7 +1957,7 @@ If you do not know which way a current flows, guess a direction and use the rule
 
 > **Watch out.** Do not add all the currents together: currents flowing in and currents flowing out sit on opposite sides of the rule.`,
     `电荷守恒，也不会在导线中堆积，所以在电路的每个节点处
-$$\\sum I_{入} = \\sum I_{出} 。$$
+$$\\sum I_{入} = \\sum I_{出} $$
 这就是**基尔霍夫节点电流定律**。如果流入 $3\\ \\mathrm{A}$ 和 $2\\ \\mathrm{A}$，一根导线流出 $1.5\\ \\mathrm{A}$，那么最后一根导线必定**流出** $3.5\\ \\mathrm{A}$。
 
 不知道某个电流的方向时，可以先假设一个方向再用这个定律：得到负值就说明电流实际沿相反方向。
@@ -2085,11 +2085,11 @@ $12\\ \\mathrm{V}$ against $6\\ \\mathrm{V}$ through $6\\ \\Omega$: $I = 6 / 6 =
 
 > **Watch out.** Look at which way each cell faces before adding its emf: the long plate is the positive terminal.`,
     `电势像高度：沿回路绕一圈回到出发点，所以沿任何闭合回路电势变化之和为零：
-$$\\sum \\Delta V = 0 。$$
+$$\\sum \\Delta V = 0 $$
 这就是**基尔霍夫回路电压定律**。沿电流方向绕行，从电池的 $-$ 极到 $+$ 极，电势升高 $E$；从 $+$ 极到 $-$ 极，电势降低 $E$；经过每个电阻，电势降低 $IR$。
 
 所以在单回路中，推动方向**相同**的电池电动势相加，方向**相反**的相减：
-$$I = \\frac{E_1 \\pm E_2}{R_1 + R_2}。$$
+$$I = \\frac{E_1 \\pm E_2}{R_1 + R_2}$$
 $12\\ \\mathrm{V}$ 与 $6\\ \\mathrm{V}$ 反向串联、总电阻 $6\\ \\Omega$：$I = 6 / 6 = 1\\ \\mathrm{A}$，沿较大电池推动的方向。
 
 > **注意。** 先看清每个电池的朝向再加减电动势：长的极板是正极。`,
@@ -2957,7 +2957,7 @@ A line through $(50\\ \\mathrm{m^{-1}},\\ 50\\ \\mathrm{\\mu T})$ has slope $1.0
 
 > **Watch out.** Turn microtesla into tesla before dividing, and use the slope, not a single reading of $B$.`,
     `为了检验 $B = \\dfrac{\\mu_0 I}{2\\pi r}$，学生用磁场传感器测量离导线不同距离处的磁场。$B$–$r$ 图像是曲线，而 $B$–$1/r$ 图像是**过原点的直线**，
-$$\\text{斜率} = \\frac{\\mu_0 I}{2\\pi} = 2 \\times 10^{-7}\\,I 。$$
+$$\\text{斜率} = \\frac{\\mu_0 I}{2\\pi} = 2 \\times 10^{-7}\\,I $$
 所以电流等于斜率除以 $2 \\times 10^{-7}\\ \\mathrm{T \\cdot m/A}$。
 
 经过 $(50\\ \\mathrm{m^{-1}},\\ 50\\ \\mathrm{\\mu T})$ 的直线斜率为 $1.0 \\times 10^{-6}\\ \\mathrm{T \\cdot m}$，所以 $I = 5\\ \\mathrm{A}$。
@@ -4316,7 +4316,7 @@ Points $(20\\ \\mathrm{cm},\\ 1)$ and $(40\\ \\mathrm{cm},\\ 3)$: slope $= 2/20\
 
 > **Watch out.** The focal length is the **reciprocal** of the slope, and at $m = 1$ the image distance is $2f$, not $f$.`,
     `成实像时，放大率的大小为 $m = d_i/d_o$。把薄透镜公式两边乘以 $d_i$，得
-$$\\frac{d_i}{d_o} + 1 = \\frac{d_i}{f}\\quad\\Longrightarrow\\quad m = \\frac{1}{f}\\,d_i - 1 。$$
+$$\\frac{d_i}{d_o} + 1 = \\frac{d_i}{f}\\quad\\Longrightarrow\\quad m = \\frac{1}{f}\\,d_i - 1 $$
 所以 $m$–$d_i$ 图像是**斜率为 $1/f$ 的直线**，与 $d_i$ 轴交于 $d_i = f$，在 $d_i = 2f$ 处 $m = 1$。
 
 两点 $(20\\ \\mathrm{cm},\\ 1)$ 与 $(40\\ \\mathrm{cm},\\ 3)$：斜率 $= 2/20\\ \\mathrm{cm} = 0.1\\ \\mathrm{cm^{-1}}$，所以 $f = 10\\ \\mathrm{cm}$。
@@ -4883,7 +4883,7 @@ $600$ lines per mm, $500\\ \\mathrm{nm}$: $d/\\lambda = 1667/500 = 3.33$, so $m_
 
 > **Watch out.** Round **down**, never to the nearest whole number, and remember the orders on both sides.`,
     `由于 $\\sin\\theta$ 不能大于 $1$，能看到的级次满足 $m\\lambda < d$，即
-$$m < \\frac{d}{\\lambda}。$$
+$$m < \\frac{d}{\\lambda}$$
 最高级次是**小于** $d/\\lambda$ 的最大整数。若 $d/\\lambda$ 恰为整数，该级出现在 $90^\\circ$，沿光栅平面方向，看不到。算上两侧和中央亮线，亮线总数为 $2m_{\\max} + 1$。
 
 每毫米 $600$ 条、$500\\ \\mathrm{nm}$：$d/\\lambda = 1667/500 = 3.33$，所以 $m_{\\max} = 3$，共 $7$ 条亮线。
@@ -5630,7 +5630,7 @@ A $200\\ \\mathrm{Hz}$ string against a $203\\ \\mathrm{Hz}$ fork gives $3$ beat
 
 > **Watch out.** A $4\\%$ rise in tension raises the frequency by only about $2\\%$, and too large a change can overshoot, giving beats again on the other side.`,
     `弦上的波速 $v = \\sqrt{F/\\mu}$，频率 $f = v/2L$ 与 $v$ 成正比。所以频率与张力的**平方根**成正比：
-$$\\frac{f'}{f} = \\sqrt{\\frac{F'}{F}} 。$$
+$$\\frac{f'}{f} = \\sqrt{\\frac{F'}{F}} $$
 乐手调音时，听琴弦与标准音之间的拍：琴弦频率接近标准音时，拍变慢直至消失。
 
 $200\\ \\mathrm{Hz}$ 的弦与 $203\\ \\mathrm{Hz}$ 的音叉产生 $3$ 拍。张力增大 $2.01\\%$，$f$ 乘以 $\\sqrt{1.0201} = 1.01$，变为 $202\\ \\mathrm{Hz}$：现在每秒 $1$ 拍。
@@ -5857,9 +5857,9 @@ $512\\ \\mathrm{Hz}$ with $L_1 = 16.0\\ \\mathrm{cm}$ and $L_2 = 49.2\\ \\mathrm
 
 > **Watch out.** $v = 4fL_1$ ignores the end correction and comes out low; the difference of two lengths does not depend on it.`,
     `把频率为 $f$ 的音叉放在管口上方，管中水面可以降低。被水面封闭的空气柱在长度约为 $\\lambda/4$ 和 $3\\lambda/4$ 的 $L_1$、$L_2$ 处发生强烈共振。波腹位于开口**上方**一点，即有端点修正 $e$，所以
-$$L_1 + e = \\frac{\\lambda}{4},\\qquad L_2 + e = \\frac{3\\lambda}{4} 。$$
+$$L_1 + e = \\frac{\\lambda}{4},\\qquad L_2 + e = \\frac{3\\lambda}{4} $$
 两式相减消去 $e$：$L_2 - L_1 = \\lambda/2$，所以
-$$v = f\\lambda = 2f(L_2 - L_1)。$$
+$$v = f\\lambda = 2f(L_2 - L_1)$$
 
 $512\\ \\mathrm{Hz}$，$L_1 = 16.0\\ \\mathrm{cm}$，$L_2 = 49.2\\ \\mathrm{cm}$：$v = 2 \\times 512 \\times 0.332 = 340\\ \\mathrm{m/s}$。
 
@@ -6043,7 +6043,7 @@ From $-7\\ \\mathrm{eV}$ to $-12\\ \\mathrm{eV}$: $E = 5\\ \\mathrm{eV}$, $\\lam
 
 > **Watch out.** Use the difference of the two levels, never the value of one level.`,
     `电子从较高能级跃迁到较低能级时，原子辐射一个光子，带走两能级之**差**，$E_{\\text{光子}} = E_{\\text{高}} - E_{\\text{低}}$。由 $E = hc/\\lambda$ 得波长；取 $hc = 1240\\ \\mathrm{eV \\cdot nm}$，
-$$\\lambda = \\frac{1240\\ \\mathrm{eV \\cdot nm}}{E_{\\text{光子}}}。$$
+$$\\lambda = \\frac{1240\\ \\mathrm{eV \\cdot nm}}{E_{\\text{光子}}}$$
 
 从 $-7\\ \\mathrm{eV}$ 到 $-12\\ \\mathrm{eV}$：$E = 5\\ \\mathrm{eV}$，$\\lambda = 1240/5 = 248\\ \\mathrm{nm}$，在紫外区。跃迁的能量差越大，波长越短。
 
@@ -6227,7 +6227,7 @@ Levels $-12$, $-7$, $-4$, $-2.5\\ \\mathrm{eV}$ and an electron of $8.5\\ \\math
 
 > **Watch out.** This is the difference from photons: a $6\\ \\mathrm{eV}$ photon would pass through, but a $6\\ \\mathrm{eV}$ electron can excite the $5\\ \\mathrm{eV}$ level and keep $1\\ \\mathrm{eV}$.`,
     `撞击原子的电子（或其他粒子）不必交出全部动能。它可以只交出它付得起的某个能量差，带着其余动能继续运动：
-$$K_{\\text{后}} = K - \\Delta E 。$$
+$$K_{\\text{后}} = K - \\Delta E $$
 所以它最少剩下的动能，取决于**不大于 $K$ 的最大能量差**。若 $K$ 小于最小的能量差，原子不能被激发，电子带着全部动能 $K$ 弹开（原子质量大得多）。
 
 能级为 $-12$、$-7$、$-4$、$-2.5\\ \\mathrm{eV}$，电子动能 $8.5\\ \\mathrm{eV}$：$5$ 和 $8\\ \\mathrm{eV}$ 的能量差付得起，$9.5$ 付不起，所以它至少剩 $0.5\\ \\mathrm{eV}$。

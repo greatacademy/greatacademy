@@ -1657,7 +1657,7 @@ A flywheel at $1800\\ \\mathrm{r/min}$ turns $30$ times a second, so each second
 
 > **Watch out.** First turn r/min into turns per second by dividing by $60$.`,
     `四冲程汽油机每个工作循环有 **4 个冲程**，飞轮转 **2 圈**，对外做功 **1 次**：
-$$1 \\text{ 个工作循环} = 4 \\text{ 个冲程} = 2 \\text{ 圈} = 1 \\text{ 次做功}。$$
+$$1 \\text{ 个工作循环} = 4 \\text{ 个冲程} = 2 \\text{ 圈} = 1 \\text{ 次做功}$$
 飞轮转速为 $1800\\ \\mathrm{r/min}$ 时，每秒转 $30$ 圈，所以每秒完成 $15$ 个工作循环、$60$ 个冲程，对外做功 $15$ 次。
 
 > **注意。** 先把 r/min 除以 $60$，化成每秒转的圈数。`,
@@ -1755,7 +1755,7 @@ Petrol's is $4.6 \\times 10^{7}\\ \\mathrm{J/kg}$: burning $0.5\\ \\mathrm{kg}$ 
 
 > **Watch out.** Turn grams into kilograms; for gases the unit is $\\mathrm{J/m^3}$, so use the volume.`,
     `某种燃料**完全燃烧**放出的热量与其质量之比，叫做这种燃料的**热值** $q$，数值上等于 $1\\ \\mathrm{kg}$（气体为 $1\\ \\mathrm{m^3}$）燃料完全燃烧放出的热量。所以
-$$Q = m q \\quad \\text{或} \\quad Q = V q。$$
+$$Q = m q \\quad \\text{或} \\quad Q = V q$$
 汽油的热值是 $4.6 \\times 10^{7}\\ \\mathrm{J/kg}$：$0.5\\ \\mathrm{kg}$ 汽油完全燃烧放出 $0.5 \\times 4.6 \\times 10^{7} = 2.3 \\times 10^{7}\\ \\mathrm{J}$。
 
 > **注意。** 克要化成千克；气体燃料热值的单位是 $\\mathrm{J/m^3}$，要用体积。`,
@@ -1957,7 +1957,7 @@ To give $6.8 \\times 10^{6}\\ \\mathrm{J}$ with coal of $q = 3.4 \\times 10^{7}\
 
 > **Watch out.** Divide the heat by the heat value, not the other way round.`,
     `由 $Q = m q$ 变形，要完全燃烧放出热量 $Q$ 所需燃料的质量为
-$$m = \\frac{Q}{q}，\\quad \\text{气体为} \\quad V = \\frac{Q}{q}。$$
+$$m = \\frac{Q}{q}，\\quad \\text{气体为} \\quad V = \\frac{Q}{q}$$
 用热值 $q = 3.4 \\times 10^{7}\\ \\mathrm{J/kg}$ 的无烟煤放出 $6.8 \\times 10^{6}\\ \\mathrm{J}$ 的热量，需要 $m = \\frac{6.8 \\times 10^{6}}{3.4 \\times 10^{7}} = 0.2\\ \\mathrm{kg}$。
 
 > **注意。** 用热量除以热值，不要颠倒。`,
@@ -2085,7 +2085,7 @@ The rest heats the pot, the air and the surroundings, or is lost when the fuel b
 
 > **Watch out.** The water's mass goes in $c m \\Delta t$ and the fuel's in $m' q$; keep them apart.`,
     `用炉子烧水时，有用的热量是水吸收的热量 $Q_{\\text{吸}} = c m \\Delta t$，燃料完全燃烧放出 $Q_{\\text{放}} = m' q$（或 $V q$）。效率为
-$$\\eta = \\frac{Q_{\\text{吸}}}{Q_{\\text{放}}} \\times 100\\% = \\frac{c m \\Delta t}{m' q} \\times 100\\%。$$
+$$\\eta = \\frac{Q_{\\text{吸}}}{Q_{\\text{放}}} \\times 100\\% = \\frac{c m \\Delta t}{m' q} \\times 100\\%$$
 其余热量被锅、空气和周围物体吸收，或因燃料燃烧不充分而损失。
 
 > **注意。** 水的质量用在 $c m \\Delta t$ 中，燃料的质量用在 $m' q$ 中，不要混淆。`,
@@ -2204,7 +2204,7 @@ Petrol engines reach about 20–30%, diesels 30–45%. Most of the energy leaves
 
 > **Watch out.** Time in seconds and power in watts, so that $P t$ comes out in joules.`,
     `热机用来做有用功的那部分能量与燃料完全燃烧放出的能量之比，叫做热机的**效率**：
-$$\\eta = \\frac{W}{Q} = \\frac{W}{m q} \\times 100\\%。$$
+$$\\eta = \\frac{W}{Q} = \\frac{W}{m q} \\times 100\\%$$
 有用功可由功率和时间求 $W = P t$，或由牵引力和距离求 $W = F s$。功率 $23\\ \\mathrm{kW}$ 的发动机工作 $600\\ \\mathrm{s}$ 做功 $1.38 \\times 10^{7}\\ \\mathrm{J}$；若消耗汽油 $1.2\\ \\mathrm{kg}$，$Q = 5.52 \\times 10^{7}\\ \\mathrm{J}$，$\\eta = 25\\%$。
 
 汽油机的效率约为 20%～30%，柴油机约为 30%～45%。大部分能量被高温废气带走。

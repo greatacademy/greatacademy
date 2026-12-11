@@ -84,7 +84,7 @@ After one time constant $\\tau$ the body has reached $1 - e^{-1} \\approx 63\\%$
 > **Watch out.** The speed approaches $v_t$ but never exceeds it, and it is always less than the speed $gt$ the body would have without drag.`,
     `从静止释放、受阻力 $bv$ 作用的物体满足 $m\\dfrac{dv}{dt} = mg - bv$。分离变量，从 $t = 0$ 时 $v = 0$ 开始积分：
 
-$$v(t) = v_t\\left(1 - e^{-t/\\tau}\\right), \\qquad v_t = \\frac{mg}{b}, \\qquad \\tau = \\frac{m}{b}。$$
+$$v(t) = v_t\\left(1 - e^{-t/\\tau}\\right), \\qquad v_t = \\frac{mg}{b}, \\qquad \\tau = \\frac{m}{b}$$
 
 经过一个时间常量 $\\tau$，物体达到终极速度的 $1 - e^{-1} \\approx 63\\%$；经过 $3\\tau$，约达 $95\\%$。
 
@@ -150,7 +150,7 @@ Linear drag $bv$ suits tiny or slow bodies such as dust and droplets in oil; qua
 > **Watch out.** With quadratic drag the terminal speed grows as the square root of the weight: four times the mass, twice the terminal speed.`,
     `对在空气中运动、大于几毫米的物体，阻力与速度的平方成正比：$F = cv^2$，其中 $c = \\tfrac12 C_d\\rho A$ 取决于形状、空气和横截面积。当阻力等于重力时物体不再加速：
 
-$$cv_t^2 = mg \\quad\\Rightarrow\\quad v_t = \\sqrt{\\frac{mg}{c}}。$$
+$$cv_t^2 = mg \\quad\\Rightarrow\\quad v_t = \\sqrt{\\frac{mg}{c}}$$
 
 线性阻力 $bv$ 适用于很小或很慢的物体，如尘埃和油中的液滴；二次阻力适用于球、人和冰雹。
 
@@ -410,7 +410,7 @@ This is Tsiolkovsky's rocket equation. Only the exhaust speed and the mass ratio
 > **Watch out.** The logarithm is natural, and the ratio is starting mass over final mass; doubling the fuel does not double the speed.`,
     `质量为 $m$ 的火箭以相对自身的速度 $u$ 喷出燃气。在时间 $dt$ 内它失去质量 $-dm$；没有外力时，由动量守恒得 $m\\,dv = -u\\,dm$。从初始质量 $m_0$ 积分到末质量 $m$：
 
-$$\\Delta v = u\\ln\\frac{m_0}{m}。$$
+$$\\Delta v = u\\ln\\frac{m_0}{m}$$
 
 这就是齐奥尔科夫斯基火箭方程。只有喷气速度和质量比起作用，与燃料燃烧的快慢无关。
 
@@ -479,7 +479,7 @@ A speed change equal to the exhaust speed burns $1 - e^{-1} \\approx 63\\%$ of t
 > **Watch out.** The fuel is the mass that is burned, $m_0 - m$, not the mass $m$ that is left.`,
     `把火箭方程倒过来，可求出初始质量中有多少必须是燃料：
 
-$$\\frac{m}{m_0} = e^{-\\Delta v/u}, \\qquad m_{\\text{燃料}} = m_0 - m = m_0\\left(1 - e^{-\\Delta v/u}\\right)。$$
+$$\\frac{m}{m_0} = e^{-\\Delta v/u}, \\qquad m_{\\text{燃料}} = m_0 - m = m_0\\left(1 - e^{-\\Delta v/u}\\right)$$
 
 速度改变量等于喷气速度时，要烧掉初始质量的 $1 - e^{-1} \\approx 63\\%$；等于喷气速度的两倍时，要烧掉 $86\\%$。所以火箭大部分是燃料，并且要抛掉空的级。
 
@@ -544,11 +544,11 @@ As the fuel burns $m$ falls, so with steady thrust the acceleration grows during
 > **Watch out.** Subtract the weight on a vertical launch: if $u\\mu < m_0g$ the rocket does not leave the pad.`,
     `火箭每秒以速度 $u$ 喷出质量 $\\mu = |dm/dt|$ 的燃气，每秒给燃气动量 $\\mu u$。燃气对火箭的反作用力就是**推力**：
 
-$$F = u\\mu。$$
+$$F = u\\mu$$
 
 从地面竖直发射时，火箭还受重力。起飞时它的加速度为
 
-$$a = \\frac{u\\mu - m_0g}{m_0}。$$
+$$a = \\frac{u\\mu - m_0g}{m_0}$$
 
 燃料燃烧使 $m$ 减小，所以推力不变时加速度在飞行中不断增大。
 
@@ -753,7 +753,7 @@ Engineers aim close to $b_c$ when a system must settle quickly without bouncing:
 > **Watch out.** The factor 2 comes from $\\gamma = b/2m$; and $b_c$ grows as the square root of both $k$ and $m$.`,
     `振动与不振动的分界是 $\\gamma = \\omega_0$，即 $\\dfrac{b}{2m} = \\sqrt{\\dfrac{k}{m}}$：
 
-$$b_c = 2\\sqrt{km}。$$
+$$b_c = 2\\sqrt{km}$$
 
 当系统必须很快稳定而不来回弹跳时，工程师把阻尼设计得接近 $b_c$：汽车悬架、闭门器、仪表指针。
 
@@ -817,7 +817,7 @@ Damping slows the oscillation down a little; for light damping $\\omega_d$ is ve
 > **Watch out.** Subtract the squares, $\\omega_0^2 - \\gamma^2$, and use $\\gamma = b/2m$, not $b/m$.`,
     `欠阻尼振子的运动为 $x = Ae^{-\\gamma t}\\cos(\\omega_d t + \\varphi)$，其中
 
-$$\\omega_d = \\sqrt{\\omega_0^2 - \\gamma^2}, \\qquad \\omega_0 = \\sqrt{\\frac{k}{m}}, \\qquad \\gamma = \\frac{b}{2m}。$$
+$$\\omega_d = \\sqrt{\\omega_0^2 - \\gamma^2}, \\qquad \\omega_0 = \\sqrt{\\frac{k}{m}}, \\qquad \\gamma = \\frac{b}{2m}$$
 
 阻尼使振动稍微变慢；阻尼很小时 $\\omega_d$ 非常接近 $\\omega_0$，临界阻尼时它降为零。
 
@@ -909,7 +909,7 @@ The energy's time constant $m/b$ is half the amplitude's $2m/b$: energy dies awa
 > **Watch out.** The exponent for energy is $bt/m$; $bt/2m$ is the exponent for amplitude.`,
     `阻尼较小时振幅按 $A_0e^{-\\gamma t}$ 衰减，而能量与振幅的平方成正比：
 
-$$E = E_0e^{-2\\gamma t} = E_0e^{-bt/m}。$$
+$$E = E_0e^{-2\\gamma t} = E_0e^{-bt/m}$$
 
 能量的时间常量 $m/b$ 是振幅的 $2m/b$ 的一半：能量衰减得比振幅快一倍。
 
@@ -977,7 +977,7 @@ An oscillator rings for about $Q/\\pi$ cycles before its energy falls to $e^{-2}
 > **Watch out.** $Q$ is a pure number: check that $\\sqrt{km}/b$ has no units left.`,
     `**品质因数**衡量振子的阻尼有多小：
 
-$$Q = \\frac{\\omega_0}{2\\gamma} = \\frac{m\\omega_0}{b} = \\frac{\\sqrt{km}}{b}。$$
+$$Q = \\frac{\\omega_0}{2\\gamma} = \\frac{m\\omega_0}{b} = \\frac{\\sqrt{km}}{b}$$
 
 粗略地说，振子在能量降到 $e^{-2}$ 之前大约振动 $Q/\\pi$ 个周期。汽车悬架的 $Q$ 约为 1，摆钟几百，石英晶体约一百万。临界阻尼对应 $Q = \\tfrac12$。
 
@@ -1042,7 +1042,7 @@ This is an equivalent definition of $Q$: $2\\pi$ times the energy stored over th
 > **Watch out.** The fraction is $2\\pi/Q$, not $1/Q$; the approximation holds when $Q$ is large, say above 5.`,
     `阻尼较小时，一个周期 $T = 2\\pi/\\omega_0$ 内能量变为原来的 $e^{-2\\gamma T}$ 倍。因为 $2\\gamma T = 2\\pi\\cdot\\dfrac{2\\gamma}{\\omega_0} = \\dfrac{2\\pi}{Q}$，每个周期损失的能量比例为
 
-$$\\frac{\\Delta E}{E} \\approx \\frac{2\\pi}{Q}。$$
+$$\\frac{\\Delta E}{E} \\approx \\frac{2\\pi}{Q}$$
 
 这也是 $Q$ 的一种等价定义：储存的能量与每周期损失的能量之比再乘 $2\\pi$。
 
@@ -1148,7 +1148,7 @@ Far below resonance $A \\to F_0/k$, the static stretch; near $\\omega_0$ the fir
 > **Watch out.** Square $\\omega_0^2 - \\omega^2$ and $2\\gamma\\omega$ separately before adding, and remember $\\gamma = b/2m$.`,
     `用力 $F_0\\cos\\omega t$ 驱动阻尼振子：$\\ddot x + 2\\gamma\\dot x + \\omega_0^2x = \\dfrac{F_0}{m}\\cos\\omega t$。自由运动消失后，物体以驱动频率运动，$x = A\\cos(\\omega t - \\delta)$，其中
 
-$$A(\\omega) = \\frac{F_0/m}{\\sqrt{(\\omega_0^2 - \\omega^2)^2 + (2\\gamma\\omega)^2}}。$$
+$$A(\\omega) = \\frac{F_0/m}{\\sqrt{(\\omega_0^2 - \\omega^2)^2 + (2\\gamma\\omega)^2}}$$
 
 远低于共振频率时 $A \\to F_0/k$，即静态伸长；接近 $\\omega_0$ 时第一项消失，只有阻尼限制 $A$；远高于时 $A$ 按 $1/\\omega^2$ 减小。
 
@@ -1200,7 +1200,7 @@ Below resonance the mass nearly keeps step with the force, $\\delta$ near $0$; a
 > **Watch out.** Above resonance the denominator is negative, so $\\delta$ lies between $90^\\circ$ and $180^\\circ$: add $180^\\circ$ to what the calculator's arctangent gives.`,
     `稳定运动 $x = A\\cos(\\omega t - \\delta)$ 比驱动力滞后相角 $\\delta$，其中
 
-$$\\tan\\delta = \\frac{2\\gamma\\omega}{\\omega_0^2 - \\omega^2}, \\qquad 0 \\le \\delta \\le 180^\\circ。$$
+$$\\tan\\delta = \\frac{2\\gamma\\omega}{\\omega_0^2 - \\omega^2}, \\qquad 0 \\le \\delta \\le 180^\\circ$$
 
 低于共振时物体几乎与力同步，$\\delta$ 接近 $0$；共振时 $\\delta$ 恰为 $90^\\circ$，力与速度同步，输入能量最快；远高于共振时物体与力反向运动，$\\delta$ 接近 $180^\\circ$。
 
@@ -1261,7 +1261,7 @@ A high $Q$ means a narrow, sharp resonance: a radio tuned to one station, a wine
 > **Watch out.** The full width is $2\\gamma = b/m$, both sides of the peak together; $\\gamma = b/2m$ is the half width.`,
     `受迫振子吸收的功率在 $\\omega_0$ 处最大。阻尼较小时，功率在 $(\\omega_0^2 - \\omega^2)^2 = (2\\gamma\\omega)^2$ 处降为峰值的一半，即 $\\omega \\approx \\omega_0 \\pm \\gamma$。所以**半功率全宽**为
 
-$$\\Delta\\omega = 2\\gamma = \\frac{b}{m}, \\qquad Q = \\frac{\\omega_0}{\\Delta\\omega}。$$
+$$\\Delta\\omega = 2\\gamma = \\frac{b}{m}, \\qquad Q = \\frac{\\omega_0}{\\Delta\\omega}$$
 
 $Q$ 高意味着共振峰窄而尖：收音机只调到一个电台，酒杯只在一个音高上发声。
 
@@ -1498,7 +1498,7 @@ Two shortcuts: if $f$ has no $y$, then $\\partial f/\\partial y'$ is constant; i
 > **Watch out.** Treat $y$ and $y'$ as independent when taking partial derivatives, then take the total derivative $d/dx$, which acts on $x$, $y$ and $y'$ alike.`,
     `**泛函** $S = \\displaystyle\\int_{x_1}^{x_2} f(y, y', x)\\,dx$ 对两端固定的每条曲线 $y(x)$ 给出一个数。使 $S$ 取驻值的曲线满足**欧拉—拉格朗日方程**
 
-$$\\frac{\\partial f}{\\partial y} - \\frac{d}{dx}\\frac{\\partial f}{\\partial y'} = 0。$$
+$$\\frac{\\partial f}{\\partial y} - \\frac{d}{dx}\\frac{\\partial f}{\\partial y'} = 0$$
 
 两个捷径：若 $f$ 不含 $y$，则 $\\partial f/\\partial y'$ 为常数；若 $f$ 不含 $x$，则 $f - y'\\,\\partial f/\\partial y'$ 为常数。
 
@@ -1538,7 +1538,7 @@ $$s = \\sqrt{(R\\Delta\\varphi)^2 + (\\Delta z)^2}.$$
 
 把圆柱面展开成平面，螺旋线变成直线，两条直角边为 $R\\Delta\\varphi$ 和 $\\Delta z$：
 
-$$s = \\sqrt{(R\\Delta\\varphi)^2 + (\\Delta z)^2}。$$
+$$s = \\sqrt{(R\\Delta\\varphi)^2 + (\\Delta z)^2}$$
 
 > **注意。** $\\Delta\\varphi$ 要用弧度，并且要留在面上：穿过内部的直弦更短，但不允许。`,
   ),
@@ -1598,11 +1598,11 @@ The lowest point is $\\pi a$ across and $2a$ down.
 > **Watch out.** The cycloid beats the straight ramp even though it is longer: it drops steeply first and gains speed early.`,
     `小珠从静止开始无摩擦地从一点滑到较低的另一点。什么形状的导轨让它最快到达？取 $y$ 向下，速度为 $\\sqrt{2gy}$，时间为 $\\displaystyle\\int \\frac{\\sqrt{1 + (y')^2}}{\\sqrt{2gy}}\\,dx$，欧拉—拉格朗日方程给出**摆线**，即半径为 $a$ 的圆滚动时圆周上一点画出的曲线：
 
-$$x = a(\\theta - \\sin\\theta), \\qquad y = a(1 - \\cos\\theta)。$$
+$$x = a(\\theta - \\sin\\theta), \\qquad y = a(1 - \\cos\\theta)$$
 
 从尖点到最低点，$\\theta$ 从 $0$ 到 $\\pi$，所用时间为
 
-$$t = \\pi\\sqrt{\\frac{a}{g}}。$$
+$$t = \\pi\\sqrt{\\frac{a}{g}}$$
 
 最低点在水平方向 $\\pi a$、竖直向下 $2a$ 处。
 
@@ -1808,7 +1808,7 @@ A rod of fixed length, a surface, or rolling without slipping each give constrai
 > **Watch out.** A curve in space takes two equations, a surface one; and a motion that is prescribed, such as a hoop turned at a fixed rate, is not a degree of freedom.`,
     `系统的**自由度**是确定它的位形所需的独立量的个数。对空间中 $N$ 个质点，从 $3N$ 个坐标（平面上 $2N$ 个）开始，每个独立的约束方程减去一个：
 
-$$n = 3N - (\\text{约束数})。$$
+$$n = 3N - (\\text{约束数})$$
 
 长度固定的杆、曲面、无滑动滚动都给出约束方程。用来描述系统的这 $n$ 个量，如角度或沿导线的距离，就是它的**广义坐标**。
 
@@ -2621,7 +2621,7 @@ Write $T$ by finding the speed of each part, including the spinning of any wheel
 > **Watch out.** It is $T - V$, not the energy $T + V$; and get the sign of $V$ right by asking whether moving in the direction of $q$ raises or lowers the energy.`,
     `系统的**拉格朗日量**是动能减去势能，用广义坐标及其变化率写出：
 
-$$L(q, \\dot q, t) = T - V。$$
+$$L(q, \\dot q, t) = T - V$$
 
 写 $T$ 时求出每一部分的速度，包括轮子或滑轮的转动；由高度和伸长写 $V$。不做功的约束力，如摆线中的张力或光滑面的支持力，根本不出现。
 
@@ -2666,7 +2666,7 @@ Unlike the energy $T + V$, the value of $L$ is not conserved and has no meaning 
 > **Watch out.** Fix the zero of $V$ as the problem states, such as the pivot for a pendulum or infinity for gravity, and keep its sign.`,
     `在任一时刻拉格朗日量都有一个以焦耳为单位的值：由那一时刻的坐标和速度求出 $T$ 和 $V$ 再相减。
 
-$$L = T - V。$$
+$$L = T - V$$
 
 与能量 $T + V$ 不同，$L$ 的值不守恒，单独来看也没有意义；重要的是它如何依赖 $q$ 和 $\\dot q$。但求它的值可以检验每一项是否写对。
 
@@ -2991,7 +2991,7 @@ The left side is the rate of change of a generalized momentum, the right side a 
 > **Watch out.** Take $\\partial L/\\partial \\dot q$ first, then differentiate it with respect to time, including any $q$ or $t$ it contains.`,
     `哈密顿原理说，运动使作用量 $\\displaystyle\\int L\\,dt$ 取驻值，所以每个广义坐标满足**拉格朗日方程**
 
-$$\\frac{d}{dt}\\frac{\\partial L}{\\partial \\dot q} = \\frac{\\partial L}{\\partial q}。$$
+$$\\frac{d}{dt}\\frac{\\partial L}{\\partial \\dot q} = \\frac{\\partial L}{\\partial q}$$
 
 左边是广义动量的变化率，右边是广义力。在直角坐标中它就是 $m\\ddot x = F$；用角度和半径时，它自动给出力矩、离心项等。
 
@@ -3032,11 +3032,11 @@ Below that speed the bottom is the only stable place; above it the bottom become
 > **Watch out.** If $\\omega^2R < g$ there is no off-centre equilibrium: the bead stays at the bottom, $\\theta = 0$.`,
     `套在半径为 $R$、以 $\\omega$ 绕竖直直径转动的光滑圆环上的小珠满足
 
-$$\\ddot\\theta = \\sin\\theta\\left(\\omega^2\\cos\\theta - \\frac{g}{R}\\right)。$$
+$$\\ddot\\theta = \\sin\\theta\\left(\\omega^2\\cos\\theta - \\frac{g}{R}\\right)$$
 
 在 $\\ddot\\theta = 0$ 处它平衡：在最低点 $\\theta = 0$；若 $\\omega^2 > g/R$，还在
 
-$$\\cos\\theta_0 = \\frac{g}{\\omega^2R}。$$
+$$\\cos\\theta_0 = \\frac{g}{\\omega^2R}$$
 
 低于这个转速时只有最低点是稳定位置；高于它时最低点变得不稳定，小珠停在 $\\theta_0$，随 $\\omega$ 增大向赤道升高。
 
@@ -3123,11 +3123,11 @@ The tensions on the two sides, which differ when the pulley has mass, never need
 > **Watch out.** A disc adds $\\tfrac12M$ to the inertia, a ring $M$: the pulley's share is $I/r^2$.`,
     `设 $x$ 是较重的物体 $m_1$ 下降的距离。两物体速率都是 $\\dot x$，质量为 $M$、半径为 $r$ 的均匀圆盘滑轮以 $\\dot x/r$ 转动，$I = \\tfrac12Mr^2$：
 
-$$L = \\tfrac12\\left(m_1 + m_2 + \\tfrac12M\\right)\\dot x^2 + (m_1 - m_2)gx。$$
+$$L = \\tfrac12\\left(m_1 + m_2 + \\tfrac12M\\right)\\dot x^2 + (m_1 - m_2)gx$$
 
 拉格朗日方程立即给出
 
-$$\\ddot x = \\frac{(m_1 - m_2)g}{m_1 + m_2 + \\tfrac12M}。$$
+$$\\ddot x = \\frac{(m_1 - m_2)g}{m_1 + m_2 + \\tfrac12M}$$
 
 滑轮有质量时两边的张力不同，但根本不必求出它们。
 
@@ -3404,7 +3404,7 @@ Halving the radius quadruples the angular speed. The pull on the string does wor
 > **Watch out.** It is $r^2\\dot\\varphi$ that is conserved, not the speed $r\\dot\\varphi$ and not $\\dot\\varphi$.`,
     `光滑桌面上的冰球系在穿过小孔的绳上，绳被往下拉。绳只沿半径方向拉，所以在 $L = \\tfrac12m\\left(\\dot r^2 + r^2\\dot\\varphi^2\\right)$ 中角 $\\varphi$ 是循环坐标，
 
-$$p_\\varphi = mr^2\\dot\\varphi \\quad\\text{守恒：} \\quad \\dot\\varphi_2 = \\dot\\varphi_1\\left(\\frac{r_1}{r_2}\\right)^2。$$
+$$p_\\varphi = mr^2\\dot\\varphi \\quad\\text{守恒：} \\quad \\dot\\varphi_2 = \\dot\\varphi_1\\left(\\frac{r_1}{r_2}\\right)^2$$
 
 半径减半，角速度变为四倍。拉绳的力做功，所以动能增大。
 
@@ -3465,7 +3465,7 @@ $\\varphi$ is cyclic, so $p_\\varphi = \\left(I + mr^2\\right)\\dot\\varphi$ is 
 > **Watch out.** Include both the rod's $I$ and the bead's $mr^2$ in the conserved momentum.`,
     `转动惯量为 $I$ 的杆绕过一端的竖直轴在水平桌面上自由转动，杆上套着可无摩擦滑动的小珠。用杆的转角 $\\varphi$ 和小珠到轴的距离 $r$ 作坐标，
 
-$$L = \\tfrac12I\\dot\\varphi^2 + \\tfrac12m\\left(\\dot r^2 + r^2\\dot\\varphi^2\\right)。$$
+$$L = \\tfrac12I\\dot\\varphi^2 + \\tfrac12m\\left(\\dot r^2 + r^2\\dot\\varphi^2\\right)$$
 
 $\\varphi$ 是循环坐标，所以 $p_\\varphi = \\left(I + mr^2\\right)\\dot\\varphi$ 守恒：小珠向外滑时杆转慢了。
 
@@ -3570,7 +3570,7 @@ The first term, the **centrifugal barrier**, is positive and grows without limit
 > **Watch out.** The barrier term is $L^2/2mr^2$: square $L$ and $r$, and keep the factor 2 in the denominator.`,
     `受有心力（势能 $U(r)$）作用的质点，其角动量 $L = mr^2\\dot\\varphi$ 守恒。把 $\\dot\\varphi = L/mr^2$ 代入能量：
 
-$$E = \\tfrac12m\\dot r^2 + \\frac{L^2}{2mr^2} + U(r) = \\tfrac12m\\dot r^2 + U_{\\text{eff}}(r)。$$
+$$E = \\tfrac12m\\dot r^2 + \\frac{L^2}{2mr^2} + U(r) = \\tfrac12m\\dot r^2 + U_{\\text{eff}}(r)$$
 
 于是径向运动是一维的，在**有效势**
 
@@ -3828,7 +3828,7 @@ With $E < 0$ both roots are positive: the smaller is the periapsis $r_{\\min}$, 
 > **Watch out.** $E$ is negative, so dividing by $2E$ flips signs: check that both roots come out positive and pick the one asked for.`,
     `转折点在 $E = U_{\\text{eff}}(r)$ 处。对引力，$E = \\dfrac{L^2}{2mr^2} - \\dfrac{k}{r}$；乘以 $r^2$：
 
-$$Er^2 + kr - \\frac{L^2}{2m} = 0, \\qquad r = \\frac{-k \\pm \\sqrt{k^2 + 2EL^2/m}}{2E}。$$
+$$Er^2 + kr - \\frac{L^2}{2m} = 0, \\qquad r = \\frac{-k \\pm \\sqrt{k^2 + 2EL^2/m}}{2E}$$
 
 $E < 0$ 时两根都为正：较小的是近点距离 $r_{\\min}$，较大的是远点距离 $r_{\\max}$。二者之和为 $-k/E$，即半长轴的两倍。
 
@@ -3942,11 +3942,11 @@ $$r_0 = \\frac{L^2}{mk}.$$
 > **Watch out.** The power of $r_0$ is $n + 3$: $r_0 = L^2/mk$ only for the inverse square; for a spring, $r_0^4 = L^2/mk$.`,
     `圆轨道在 $U_{\\text{eff}}$ 的驻点处，$dU_{\\text{eff}}/dr = 0$。这说明力恰好提供向心力：
 
-$$\\frac{L^2}{mr^3} = |F(r)|。$$
+$$\\frac{L^2}{mr^3} = |F(r)|$$
 
 对吸引力 $|F| = kr^n$，得 $r_0^{\\,n+3} = \\dfrac{L^2}{mk}$；对引力，$n = -2$，
 
-$$r_0 = \\frac{L^2}{mk}。$$
+$$r_0 = \\frac{L^2}{mk}$$
 
 > **注意。** $r_0$ 的幂次是 $n + 3$：只有平方反比时 $r_0 = L^2/mk$；弹簧力时 $r_0^4 = L^2/mk$。`,
   ),
@@ -4105,7 +4105,7 @@ So gravity ($n = -2$), springs ($n = 1$) and constant forces give stable circles
 
 对吸引力 $F = -kr^n$，$U_{\\text{eff}}''(r_0) > 0$ 化为
 
-$$n > -3。$$
+$$n > -3$$
 
 所以引力（$n = -2$）、弹簧力（$n = 1$）和恒力给出稳定的圆，而像 $1/r^3$ 一样快或更快减小的力无法在小扰动下把质点保持在圆上。
 
@@ -4152,11 +4152,11 @@ For gravity $\\psi = 180^\\circ$, so the orbit closes on itself; for a spring $\
 > **Watch out.** The apsidal angle is from periapsis to apoapsis, half a radial period, so it is $180^\\circ/\\sqrt{n+3}$, not $360^\\circ/\\sqrt{n+3}$.`,
     `稍微扰动一个稳定的圆轨道，$r$ 以角频率 $\\omega_r$ 在 $r_0$ 附近振动，而质点以 $\\omega_\\varphi = L/mr_0^2$ 绕行。对吸引力 $F = -kr^n$，
 
-$$\\omega_r = \\sqrt{n + 3}\\;\\omega_\\varphi。$$
+$$\\omega_r = \\sqrt{n + 3}\\;\\omega_\\varphi$$
 
 从一次最近到下一次最远，即半个径向振动，质点转过的角是**拱点角**
 
-$$\\psi = \\frac{\\pi}{\\sqrt{n + 3}} = \\frac{180^\\circ}{\\sqrt{n + 3}}。$$
+$$\\psi = \\frac{\\pi}{\\sqrt{n + 3}} = \\frac{180^\\circ}{\\sqrt{n + 3}}$$
 
 引力时 $\\psi = 180^\\circ$，轨道自行闭合；弹簧力时 $\\psi = 90^\\circ$，是以原点为中心的椭圆。其他值都使轨道的轴进动。
 
@@ -4290,11 +4290,11 @@ $$e = \\frac{r_a - r_p}{r_a + r_p}.$$
 > **Watch out.** Measure both distances from the focus, the centre of the attracting body, not from the centre of the ellipse or the surface of a planet.`,
     `求解引力的径向方程，得到一条以吸引天体为一个焦点的圆锥曲线：
 
-$$r = \\frac{r_0}{1 + e\\cos\\varphi}, \\qquad r_0 = \\frac{L^2}{mk}。$$
+$$r = \\frac{r_0}{1 + e\\cos\\varphi}, \\qquad r_0 = \\frac{L^2}{mk}$$
 
 $0 \\le e < 1$ 时是椭圆。最近点即**近点**在 $r_p = a(1 - e)$，最远点即**远点**在 $r_a = a(1 + e)$，其中 $a = \\tfrac12(r_p + r_a)$ 是半长轴。所以
 
-$$e = \\frac{r_a - r_p}{r_a + r_p}。$$
+$$e = \\frac{r_a - r_p}{r_a + r_p}$$
 
 {{figure 0}}
 
@@ -4374,11 +4374,11 @@ So the speed at any one point fixes the size of the orbit, whatever the directio
 > **Watch out.** Use $r$ from the centre of the planet in metres, and $v$ in m/s, so that the units match $GM$.`,
     `开普勒轨道的能量只取决于半长轴：
 
-$$E = \\tfrac12mv^2 - \\frac{GMm}{r} = -\\frac{GMm}{2a}。$$
+$$E = \\tfrac12mv^2 - \\frac{GMm}{r} = -\\frac{GMm}{2a}$$
 
 除以 $m$ 得**活力公式**
 
-$$v^2 = GM\\left(\\frac{2}{r} - \\frac{1}{a}\\right), \\qquad \\frac{1}{a} = \\frac{2}{r} - \\frac{v^2}{GM}。$$
+$$v^2 = GM\\left(\\frac{2}{r} - \\frac{1}{a}\\right), \\qquad \\frac{1}{a} = \\frac{2}{r} - \\frac{v^2}{GM}$$
 
 所以任一点的速率就确定了轨道的大小，与运动方向无关。速率大于圆轨道速率 $\\sqrt{GM/r}$ 时 $a > r$；小于时 $a < r$。
 
@@ -4473,7 +4473,7 @@ Conservation of angular momentum ties the two: $r_pv_p = r_av_a$, so the body is
 > **Watch out.** The speed at periapsis is above the circular speed $\\sqrt{GM/r_p}$, and at apoapsis below $\\sqrt{GM/r_a}$: an elliptical orbit is not a circle at either end.`,
     `在近点和远点，速度与半径垂直。设 $a = \\tfrac12(r_p + r_a)$，由活力公式得
 
-$$v_p = \\sqrt{GM\\left(\\frac{2}{r_p} - \\frac{1}{a}\\right)}, \\qquad v_a = \\sqrt{GM\\left(\\frac{2}{r_a} - \\frac{1}{a}\\right)}。$$
+$$v_p = \\sqrt{GM\\left(\\frac{2}{r_p} - \\frac{1}{a}\\right)}, \\qquad v_a = \\sqrt{GM\\left(\\frac{2}{r_a} - \\frac{1}{a}\\right)}$$
 
 角动量守恒把二者联系起来：$r_pv_p = r_av_a$，所以物体在近点最快。
 
@@ -4668,7 +4668,7 @@ $$\\Delta v_1 = \\sqrt{\\frac{GM}{r_1}}\\left(\\sqrt{\\frac{2r_2}{r_1 + r_2}} - 
 
 第一次点火把速率从圆轨道速率 $v_1 = \\sqrt{GM/r_1}$ 提高到转移椭圆的近点速率：
 
-$$\\Delta v_1 = \\sqrt{\\frac{GM}{r_1}}\\left(\\sqrt{\\frac{2r_2}{r_1 + r_2}} - 1\\right)。$$
+$$\\Delta v_1 = \\sqrt{\\frac{GM}{r_1}}\\left(\\sqrt{\\frac{2r_2}{r_1 + r_2}} - 1\\right)$$
 
 > **注意。** $\\Delta v_1$ 是速率之差，即 $r_1$ 处的活力公式速率减去那里的圆轨道速率，不是其中任何一个速率本身。`,
   ),
@@ -4722,7 +4722,7 @@ Without it the craft would fall back along the ellipse to $r_1$. The total cost 
 > **Watch out.** The craft arrives at $r_2$ too slow, so the second burn speeds it up, even though the outer circular speed is less than the inner one.`,
     `半圈之后，航天器到达转移椭圆的远点 $r_2$，速率小于那里的圆轨道速率。第二次点火补上差额：
 
-$$\\Delta v_2 = \\sqrt{\\frac{GM}{r_2}}\\left(1 - \\sqrt{\\frac{2r_1}{r_1 + r_2}}\\right)。$$
+$$\\Delta v_2 = \\sqrt{\\frac{GM}{r_2}}\\left(1 - \\sqrt{\\frac{2r_1}{r_1 + r_2}}\\right)$$
 
 没有它，航天器会沿椭圆落回 $r_1$。转移的总代价是 $\\Delta v_1 + \\Delta v_2$。
 
@@ -4778,7 +4778,7 @@ A trip from low Earth orbit to geostationary orbit takes about five hours; one t
 > **Watch out.** Use the transfer ellipse's $a$, the mean of the two radii, not either radius; and the trip is half a period.`,
     `转移是半长轴为 $a = \\tfrac12(r_1 + r_2)$ 的椭圆的一半。由开普勒第三定律 $T = 2\\pi\\sqrt{a^3/GM}$，所以飞行时间为
 
-$$t = \\pi\\sqrt{\\frac{a^3}{GM}}。$$
+$$t = \\pi\\sqrt{\\frac{a^3}{GM}}$$
 
 从近地轨道到地球同步轨道约需五小时；到月球距离约需五天。
 

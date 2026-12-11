@@ -40,7 +40,7 @@ interface Worked {
 }
 
 /** apart tells whether two values differ by more than a thousandth, so that a mistake never equals the answer. */
-const apart = (a: number, b: number): boolean => Math.abs(a - b) > 1e-3 * Math.max(Math.abs(a), Math.abs(b), 1e-12);
+const apart = (a: number, b: number): boolean => Math.abs(a - b) > 1e-3 * Math.max(Math.abs(a), Math.abs(b));
 
 /** quantityKP makes a knowledge point that works the case the seed selects into a quantity problem. */
 const quantityKP = <C>(id: string, title: Text, explanation: Text, cases: readonly C[], build: (c: C) => Worked): KnowledgePointDef => ({
@@ -1934,6 +1934,32 @@ ${enExtra}`,
 ${zhExtra}`,
   );
 
+/** antisymmetricExplanation recalls the three modes in prose and gives the antisymmetric frequency, listing them only once in the topic. */
+const antisymmetricExplanation = (enExtra: string, zhExtra: string): Text =>
+  t(
+    `The three masses $m$–$M$–$m$ joined by two springs $k$ can move as a whole at $\\omega = 0$, or in the symmetric stretch at $\\omega_1 = \\sqrt{k/m}$ with the middle mass still. In the third mode, the **antisymmetric stretch**, the outer masses move together one way while the middle mass moves the other way, at
+
+$$\\omega_2 = \\sqrt{\\frac{k}{m}\\left(1 + \\frac{2m}{M}\\right)}.$$
+
+${enExtra}`,
+    `由两根劲度系数为 $k$ 的弹簧相连的三个质量 $m$–$M$–$m$，可以整体以 $\\omega = 0$ 运动，也可以中间质量不动、以 $\\omega_1 = \\sqrt{k/m}$ 做对称伸缩。第三个模式是**反对称伸缩**：两个外侧质量一起朝一个方向运动，中间质量朝另一个方向运动，角频率为
+
+$$\\omega_2 = \\sqrt{\\frac{k}{m}\\left(1 + \\frac{2m}{M}\\right)}.$$
+
+${zhExtra}`,
+  );
+
+/** middleExplanation recalls the two stretches in prose before the centre-of-mass argument, listing the modes only once in the topic. */
+const middleExplanation = (enExtra: string, zhExtra: string): Text =>
+  t(
+    `In the two vibrations of the molecule $m$–$M$–$m$, the outer masses either move oppositely, the symmetric stretch, or together one way, the antisymmetric stretch. How far the middle mass moves follows from momentum alone.
+
+${enExtra}`,
+    `在分子 $m$–$M$–$m$ 的两种振动中，两个外侧质量要么反向运动（对称伸缩），要么一起朝一个方向运动（反对称伸缩）。中间质量移动多远，只用动量就能求出。
+
+${zhExtra}`,
+  );
+
 const symmetricKP = quantityKP(
   "symmetric-stretch",
   t("The symmetric stretch", "对称伸缩"),
@@ -1988,7 +2014,7 @@ $$f_1 = \\frac{\\omega_1}{2\\pi} \\approx ${qv(f, "Hz")}.$$`,
 const antisymmetricKP = quantityKP(
   "antisymmetric-stretch",
   t("The antisymmetric stretch", "反对称伸缩"),
-  triatomicExplanation(
+  antisymmetricExplanation(
     `In the antisymmetric stretch both springs are compressed and stretched at once, and the middle mass moves too. Its frequency is higher than the symmetric one by the factor $\\sqrt{1 + 2m/M}$: much higher when the middle mass is light.
 
 > **Watch out.** The factor is $1 + \\dfrac{2m}{M}$, with the **outer** mass on top.`,
@@ -2056,7 +2082,7 @@ const middleCases: readonly (readonly [number, number, number])[] = [
 const middleKP = quantityKP(
   "motion-of-the-middle-mass",
   t("The motion of the middle mass", "中间质量的运动"),
-  triatomicExplanation(
+  middleExplanation(
     `No outside force acts along the line, so in any vibration the **centre of mass stays still**. In the antisymmetric stretch both outer masses move by $A$ one way, so the middle mass moves the other way by
 
 $$mA + mA + Mx_M = 0 \\quad\\Rightarrow\\quad |x_M| = \\frac{2m}{M}A.$$

@@ -41,6 +41,7 @@ topic antennas-and-magnetic-dipole-radiation magnetic-dipole-radiation power-rad
 topic apparent-weight acceleration-from-a-scale-reading overweight-and-weightlessness scale-reading-in-a-lift
 topic applying-the-momentum-theorem average-force-on-landing cushioning-and-impact-time force-of-a-stream
 topic archimedes-principle-middle buoyancy-in-two-liquids buoyant-force-from-displaced-volume displaced-water-and-buoyancy
+topic arrhenius-rates-and-activation-energy activation-energy-from-two-rates shelf-life-at-another-temperature speed-up-of-a-reaction-on-warming
 topic atmospheric-pressure-middle air-pressure-around-us force-of-the-air torricelli-experiment
 topic atoms-and-the-universe-middle comparing-sizes-in-powers-of-ten from-the-microscopic-to-the-cosmic the-nuclear-model-of-the-atom-middle
 topic attenuation-of-gamma-rays gamma-rays-through-a-shield half-value-thickness-from-counts thickness-of-a-shield
@@ -61,11 +62,13 @@ topic blackbody-radiation-from-statistics number-of-photons-in-blackbody-radiati
 topic bohr-model counting-spectral-lines energy-levels-of-hydrogen photons-from-transitions
 topic boltzmann-factor-and-partition-function boltzmann-factor-with-degeneracy partition-function-and-probabilities rotational-level-populations
 topic born-approximation-for-central-potentials born-cross-section-of-a-square-well falloff-of-gaussian-scattering first-diffraction-minimum-of-a-nucleus
+topic bose-condensates-in-traps atoms-needed-for-condensation condensate-fraction-in-a-harmonic-trap condensation-temperature-in-a-harmonic-trap
 topic bose-einstein-condensation condensate-fraction condensation-temperature density-for-condensation
 topic bose-gas-below-the-condensation-temperature energy-of-a-bose-gas-below-the-condensation-temperature entropy-of-a-bose-gas heat-capacity-of-a-bose-gas
 topic bound-states-of-a-finite-square-well least-depth-for-bound-states number-of-bound-states-in-a-well strength-of-a-finite-well
 topic boundary-conditions-in-electrodynamics field-across-a-dielectric-boundary surface-charge-from-a-jump-in-e surface-current-from-a-jump-in-b
 topic boyles-law boyles-law-calculations isotherms-on-a-p-v-graph p-against-1-over-v
+topic brayton-cycle-and-gas-turbines back-work-ratio-of-a-gas-turbine efficiency-of-a-brayton-cycle temperature-after-the-compressor
 topic brightness-of-bulbs comparing-the-brightness-of-bulbs power-of-each-bulb removing-a-bulb
 topic brownian-motion-and-molecular-forces brownian-motion force-between-molecules potential-energy-between-molecules
 topic brownian-motion-and-the-einstein-relation avogadros-number-from-brownian-motion diffusion-coefficient-of-a-sphere spread-of-a-brownian-particle
@@ -158,6 +161,7 @@ topic density-by-weighing-in-liquids-middle density-of-a-solid-by-weighing readi
 topic density-from-graphs-middle comparing-densities-on-a-graph-middle container-and-liquid-graph-middle density-from-an-m-v-graph-middle
 topic density-matrices-and-mixed-states expectation-value-from-a-density-matrix length-of-the-bloch-vector purity-of-a-mixed-state
 topic density-of-mixtures-middle density-of-an-alloy-middle equal-volumes-or-equal-masses-middle mass-of-each-metal-middle
+topic density-of-states electron-states-below-an-energy fraction-of-electrons-near-the-fermi-level photon-modes-in-a-cavity
 topic describing-alternating-current power-with-alternating-current reading-an-ac-graph rms-values
 topic detecting-and-using-radiation choosing-a-radiation-for-a-use count-rates-with-background gamma-count-rate-and-distance
 topic dielectric-sphere-in-a-uniform-field bound-charge-on-a-dielectric-sphere field-inside-a-dielectric-sphere polarization-of-a-dielectric-sphere
@@ -192,6 +196,7 @@ topic echoes distance-from-an-echo echo-from-a-moving-car hearing-an-echo-apart
 topic eddy-currents-and-damping eddy-currents electromagnetic-damping electromagnetic-drive
 topic effective-potential reading-an-effective-potential turning-points-of-an-orbit value-of-the-effective-potential
 topic efficiency efficiency-from-energies energy-in-from-efficiency useful-energy-from-efficiency
+topic effusion-and-molecular-beams grahams-law-of-effusion half-life-of-a-leaking-vessel mean-energy-of-effusing-molecules
 topic einstein-solid adding-a-unit-of-energy energy-of-an-einstein-solid multiplicity-of-an-einstein-solid
 topic einsteins-theory-of-gravity clocks-at-different-heights gravity-as-curved-spacetime the-schwarzschild-radius
 topic elastic-and-inelastic-collisions elastic-collision-with-a-body-at-rest elastic-or-inelastic kinetic-energy-lost-in-a-collision
@@ -490,6 +495,7 @@ topic interpreting-motion-graphs direction-and-speeding-on-a-velocity-time-graph
 topic intrinsic-semiconductors band-gap-from-conductivity carriers-at-another-temperature intrinsic-carrier-density
 topic invisible-light infrared-or-ultraviolet properties-of-invisible-light
 topic ising-chain-exact-solution correlation-length-of-an-ising-chain energy-of-an-exact-ising-chain spin-correlation-along-a-chain
+topic ising-model-in-two-dimensions coupling-from-the-critical-temperature critical-temperature-of-the-square-lattice spontaneous-magnetization-of-the-square-lattice
 topic ising-model-mean-field energy-of-an-ising-chain mean-field-critical-temperature mean-field-magnetization
 topic isoperimetric-problems largest-area-against-a-wall largest-area-in-a-corner largest-area-inside-a-loop
 topic johnson-nyquist-noise noise-power-into-a-matched-load noise-voltage-of-a-resistor temperature-from-johnson-noise
@@ -510,6 +516,7 @@ topic lagrangian-equations-of-motion atwood-machine-with-a-heavy-pulley bead-on-
 topic lagrangian-of-a-charged-particle canonical-momentum-of-a-charge kick-from-a-collapsing-field velocity-from-the-conserved-canonical-momentum
 topic lamp-with-a-series-resistor-middle lamp-and-resistor-in-parallel power-wasted-in-a-series-resistor series-resistor-for-a-lamp
 topic landau-levels energy-of-a-landau-level filling-factor-of-landau-levels spacing-of-landau-levels
+topic landau-theory-of-phase-transitions jump-in-heat-capacity-at-the-transition order-parameter-below-the-transition temperature-for-a-given-order
 topic laplaces-equation-in-spherical-coordinates legendre-polynomials potential-inside-a-sphere-from-its-surface potential-outside-a-sphere-from-its-surface
 topic lasers-and-stimulated-emission laser-photons-and-power populations-in-thermal-equilibrium stimulated-emission-and-population-inversion
 topic latent-heat-and-calorimetry heat-along-a-heating-curve heat-for-a-change-of-state melting-ice-in-warm-water
@@ -621,6 +628,7 @@ topic nuclear-decay counting-alpha-and-beta-decays decay-equations decay-in-a-ma
 topic nuclear-radius-and-density nuclear-density nuclear-force-and-stability nuclear-radius
 topic nuclear-reactions-and-q-values conservation-in-nuclear-reactions q-value-from-masses threshold-of-an-endothermic-reaction
 topic nuclear-shell-model-and-nuclear-spin filling-nuclear-shells ground-state-spin-of-odd-nuclei nuclear-magnetic-resonance-frequency
+topic nucleation-and-supercooling atoms-in-a-critical-nucleus barrier-to-nucleation critical-radius-of-a-nucleus
 topic observing-water-boil-middle before-during-after-boiling-middle boiling-point-from-data-middle heating-time-or-boiling-point-middle
 topic ohms-law-and-charge-relaxation charge-relaxation-time conductor-or-insulator-by-frequency resistance-from-capacitance
 topic ohms-law-in-circuits-middle meters-when-the-slider-moves parallel-circuit-calculations series-circuit-calculations
@@ -703,6 +711,7 @@ topic quarks-and-the-standard-model charges-of-quark-combinations quarks-leptons
 topic radial-equation-and-effective-potential bottom-of-the-effective-potential height-of-the-centrifugal-barrier outer-turning-point-of-a-hydrogen-state
 topic radiation-from-relativistic-charges energy-lost-per-turn lienards-generalization-of-larmor power-radiated-by-a-circulating-electron
 topic radiation-reaction quality-factor-of-a-classical-atom radiative-damping-of-an-oscillator the-radiation-reaction-time
+topic radiative-equilibrium-of-planets equilibrium-temperature-of-a-planet equilibrium-temperature-of-an-exoplanet surface-temperature-under-a-greenhouse-layer
 topic radioactive-decay-law activity decay-constant-and-mean-life radioactive-dating
 topic radioactivity alpha-beta-and-gamma-rays composition-of-a-nucleus rays-in-fields
 topic rankine-cycle-and-steam-engines efficiency-of-a-rankine-cycle enthalpy-and-heat-at-constant-pressure power-of-a-steam-turbine
@@ -772,6 +781,7 @@ topic scattering-of-radiation-by-charges mean-free-path-for-thomson-scattering r
 topic schrodinger-equation-in-three-dimensions degeneracy-in-a-cubical-box energy-in-a-rectangular-box energy-in-a-spherical-well
 topic schrodinger-hydrogen-atom most-probable-radius probability-beyond-a-radius radial-probability-density
 topic second-law-and-heat-engines entropy-and-irreversibility heat-engine-efficiency second-law-statements
+topic sedimentation-and-centrifuges isotope-separation-in-a-centrifuge pressure-ratio-in-a-gas-centrifuge sedimentation-height-of-a-suspension
 topic self-and-mutual-induction mutual-induction self-induced-emf self-induction-in-circuits
 topic sending-and-receiving-radio-waves capacitance-to-tune-a-station modulation-tuning-and-demodulation wavelengths-a-receiver-can-tune
 topic sensitivity-and-lyapunov-exponents growth-of-a-small-separation lyapunov-exponent-from-data prediction-horizon
@@ -823,6 +833,7 @@ topic stars-as-black-bodies brightness-of-a-distant-star luminosity-of-a-star ra
 topic starting-a-vehicle acceleration-at-constant-power greatest-speed-at-rated-power starting-with-steady-acceleration
 topic static-equilibrium-of-extended-bodies beam-hinged-to-a-wall ladder-against-a-smooth-wall plank-on-two-supports
 topic steering-light-with-mirrors-middle images-in-two-mirrors-middle light-between-two-mirrors-middle placing-a-mirror-to-steer-light-middle
+topic stirling-cycle efficiency-of-a-stirling-engine-without-a-regenerator heat-stored-in-a-regenerator work-of-a-stirling-cycle
 topic stopping-distance braking-distance thinking-distance total-stopping-distance
 topic stopping-voltage-and-photoelectric-graphs kinetic-energy-frequency-graph reading-photocurrent-curves stopping-voltage
 topic straight-line-propagation light-sources pinhole-image-size straight-reflection-or-refraction
@@ -857,14 +868,17 @@ topic the-logistic-map fixed-point-of-the-logistic-map iterating-the-logistic-ma
 topic the-michelson-morley-experiment bounding-the-ether-wind the-ether-time-difference the-expected-fringe-shift
 topic the-motor-effect force-on-a-side-of-a-coil moving-coil-meter turning-of-a-coil
 topic the-multimeter choosing-an-ohms-range resistance-from-an-ohmmeter-deflection using-a-multimeter
+topic the-schottky-anomaly entropy-under-a-schottky-peak heat-capacity-of-a-two-level-system temperature-of-the-schottky-peak
 topic the-second-virial-coefficient departure-from-the-ideal-gas-law the-boyle-temperature virial-coefficient-of-hard-spheres
 topic the-sliding-friction-experiment-middle controlling-variables-in-the-friction-experiment friction-and-the-pressing-force friction-in-the-board-pulling-set-up
 topic the-spherical-pendulum angle-of-steady-conical-motion nodding-about-steady-conical-motion turning-rate-of-a-spherical-pendulum
 topic the-stress-tensor maximum-shear-stress normal-stress-on-a-tilted-plane principal-stresses
+topic the-third-law-and-residual-entropy entropy-of-a-solid-near-absolute-zero residual-entropy-of-a-crystal spin-entropy-of-a-paramagnetic-salt
 topic the-time-evolution-operator revival-time-in-a-well survival-probability-of-a-two-level-state survival-probability-of-three-levels
 topic the-wave-equation speed-from-frequency-and-wavelength wavelength-from-a-count-of-oscillations wavelength-from-speed-and-frequency
 topic thermal-expansion linear-thermal-expansion overflow-from-a-heated-container volume-thermal-expansion
 topic thermal-fluctuations energy-fluctuations number-fluctuations thermal-motion-of-a-spring
+topic thermionic-emission change-of-emission-with-temperature current-from-a-hot-cathode work-function-from-emission
 topic thermodynamic-processes first-law-on-a-p-v-graph naming-gas-processes work-from-a-p-v-graph
 topic thin-film-interference air-wedge-fringes antireflection-coating thin-film-colours
 topic thin-lens-equation images-in-a-diverging-lens magnification-of-a-lens the-thin-lens-equation

@@ -40,7 +40,7 @@ interface Worked {
 }
 
 /** apart tells whether two values differ by more than a thousandth, so that a mistake never equals the answer. */
-const apart = (a: number, b: number): boolean => Math.abs(a - b) > 1e-3 * Math.max(Math.abs(a), Math.abs(b), 1e-12);
+const apart = (a: number, b: number): boolean => Math.abs(a - b) > 1e-3 * Math.max(Math.abs(a), Math.abs(b));
 
 /** quantityKP makes a knowledge point that works the case the seed selects into a quantity problem. */
 const quantityKP = <C>(
@@ -99,7 +99,7 @@ $$\\ddot\\phi + 2\\beta\\dot\\phi + \\omega_0^2\\sin\\phi = \\gamma\\,\\omega_0^
 The **drive strength** $\\gamma$ compares the drive with the weight. Because of $\\sin\\phi$ the equation is **nonlinear**: for small $\\gamma$ the motion is the familiar sinusoidal response, but as $\\gamma$ approaches and passes $1$ the pendulum can respond with period two, three or more drive periods, or never repeat at all.`,
   zh: `长 $L$、质量 $m$ 的单摆，受阻尼力 $-bv$ 和作用在摆球上的水平驱动力 $F_0\\cos\\omega t$，满足
 
-$$\\ddot\\phi + 2\\beta\\dot\\phi + \\omega_0^2\\sin\\phi = \\gamma\\,\\omega_0^2\\cos\\omega t, \\qquad \\omega_0 = \\sqrt{g/L}, \\quad 2\\beta = \\frac bm, \\quad \\gamma = \\frac{F_0}{mg}。$$
+$$\\ddot\\phi + 2\\beta\\dot\\phi + \\omega_0^2\\sin\\phi = \\gamma\\,\\omega_0^2\\cos\\omega t, \\qquad \\omega_0 = \\sqrt{g/L}, \\quad 2\\beta = \\frac bm, \\quad \\gamma = \\frac{F_0}{mg}$$
 
 **驱动强度** $\\gamma$ 把驱动力与重力相比。由于 $\\sin\\phi$，方程是**非线性**的：$\\gamma$ 小时运动是熟悉的正弦响应；当 $\\gamma$ 接近并超过 $1$ 时，单摆的响应周期可以是驱动周期的二倍、三倍或更多，甚至永不重复。`,
 };
@@ -518,7 +518,7 @@ and the fixed point is stable for $1 < r < 3$. At $r = 3$ the slope reaches $-1$
 
 **不动点**满足 $x^* = f(x^*)$；除 $x = 0$ 外，
 
-$$x^* = 1 - \\frac1r。$$
+$$x^* = 1 - \\frac1r$$
 
 若附近的点越靠越近，它就是稳定的：小偏离 $\\epsilon$ 变为 $f'(x^*)\\epsilon$，所以 $|f'(x^*)| < 1$ 时不动点稳定。这里 $f'(x) = r(1 - 2x)$，所以
 
@@ -611,7 +611,7 @@ They exist only for $r > 3$, and the cycle is stable up to $r = 1 + \\sqrt6 = 3.
 
 $r = 3$ 之后，迭代值进入**二周期循环**，在两个值 $x_\\pm$ 之间交替，$f(x_+) = x_-$，$f(x_-) = x_+$。它们是 $f(f(x))$ 的不动点；除去 $f$ 的不动点后剩下一个二次方程，其根为
 
-$$x_\\pm = \\frac{(r + 1) \\pm \\sqrt{(r + 1)(r - 3)}}{2r}。$$
+$$x_\\pm = \\frac{(r + 1) \\pm \\sqrt{(r + 1)(r - 3)}}{2r}$$
 
 它们只在 $r > 3$ 时存在，这个循环在 $r = 1 + \\sqrt6 = 3.449$ 之前稳定，在那里再次倍化为四周期循环。
 
@@ -836,7 +836,7 @@ $$\\delta = \\lim_{n\\to\\infty}\\frac{r_n - r_{n-1}}{r_{n+1} - r_n} = 4.6692\\l
 
 费根鲍姆证明 $\\delta$ 是**普适**的：单摆、滴水的水龙头、电路和对流的流体都给出同一个数。由它可以用两个阈值预测下一个，$r_{n+1} \\approx r_n + \\dfrac{r_n - r_{n-1}}{\\delta}$；把整个几何级数加起来，就得到混沌的起点
 
-$$r_\\infty \\approx r_n + \\frac{r_n - r_{n-1}}{\\delta - 1}。$$
+$$r_\\infty \\approx r_n + \\frac{r_n - r_{n-1}}{\\delta - 1}$$
 
 > **注意。** 每个间隔都是上一个的 $1/\\delta$，所以下一个阈值只比上一个稍远一点。`,
   ),
@@ -982,7 +982,7 @@ $$|\\Delta(t)| \\approx \\Delta_0\\,e^{\\lambda t}.$$
 The rate $\\lambda$ is the **Lyapunov exponent**. If $\\lambda < 0$ nearby motions converge and the system forgets its starting point; if $\\lambda > 0$ the smallest uncertainty grows until it is as large as the motion itself. A positive Lyapunov exponent is the signature of **chaos**: the motion is fully deterministic, yet unpredictable in practice.`,
   zh: `在混沌系统中，起初相距微小距离 $\\Delta_0$ 的两个运动平均而言按指数分离：
 
-$$|\\Delta(t)| \\approx \\Delta_0\\,e^{\\lambda t}。$$
+$$|\\Delta(t)| \\approx \\Delta_0\\,e^{\\lambda t}$$
 
 速率 $\\lambda$ 是**李雅普诺夫指数**。若 $\\lambda < 0$，相邻运动彼此靠拢，系统忘掉它的起点；若 $\\lambda > 0$，最小的不确定性也会增长，直到与运动本身一样大。正的李雅普诺夫指数是**混沌**的标志：运动完全确定，在实践中却无法预测。`,
 };
@@ -1112,7 +1112,7 @@ Because of the logarithm, a thousand times better measurement buys only $\\ln 10
 
 若初始状态的精度为 $\\Delta_0$，可容许的误差为 $D$，那么当 $\\Delta_0e^{\\lambda t} = D$ 时预测失效，所经时间为
 
-$$t = \\frac1\\lambda\\ln\\frac{D}{\\Delta_0}。$$
+$$t = \\frac1\\lambda\\ln\\frac{D}{\\Delta_0}$$
 
 由于对数，测量精确一千倍只能多换来 $\\ln 1000/\\lambda = 6.9/\\lambda$ 的时间。这就是为什么无论数据多好，天气预报一两周后就会失效。
 
@@ -1178,7 +1178,7 @@ In practice one averages this slope over many pairs of nearby orbits and long st
 
 已知两个时刻的距离，指数就是 $\\ln|\\Delta|$ 对 $t$ 的斜率：
 
-$$\\lambda = \\frac{\\ln(\\Delta_2/\\Delta_1)}{t_2 - t_1}。$$
+$$\\lambda = \\frac{\\ln(\\Delta_2/\\Delta_1)}{t_2 - t_1}$$
 
 实际中要在距离饱和之前，对许多对相邻轨道和很长的时间段平均这个斜率。
 
@@ -1245,7 +1245,7 @@ const stateIntro = {
 $$\\mu = \\frac\\tau2 \\pm \\sqrt{\\frac{\\tau^2}{4} - \\Delta}, \\qquad \\tau = a + d, \\quad \\Delta = ad - bc.$$`,
   zh: `把任何二阶运动方程写成**状态空间** $(x, v)$ 中的两个一阶方程：$\\dot x = v$，$\\dot v = a(x, v)$。两个变化率都为零的点是**不动点**。在它附近，小偏离服从线性方程组 $\\dot{\\mathbf u} = J\\mathbf u$，其中 $J = \\begin{pmatrix}a & b\\\\ c & d\\end{pmatrix}$ 是**雅可比**矩阵，偏离按 $e^{\\mu t}$ 增长或衰减，$\\mu$ 是 $J$ 的本征值：
 
-$$\\mu = \\frac\\tau2 \\pm \\sqrt{\\frac{\\tau^2}{4} - \\Delta}, \\qquad \\tau = a + d, \\quad \\Delta = ad - bc。$$`,
+$$\\mu = \\frac\\tau2 \\pm \\sqrt{\\frac{\\tau^2}{4} - \\Delta}, \\qquad \\tau = a + d, \\quad \\Delta = ad - bc$$`,
 };
 
 const tiltCases: readonly { L: number; a: number; b: number }[] = [
@@ -1436,7 +1436,7 @@ Saddles organize state space: the orbits that lead into and out of them, the **s
 
 在**鞍点**（$\\Delta < 0$）处，有一个本征值 $\\mu_+$ 为正。沿其本征矢的偏离按 $e^{\\mu_+t}$ 增长，所以偏离增大 $e$ 倍所需时间为
 
-$$t_e = \\frac{1}{\\mu_+}, \\qquad \\mu_+ = \\frac\\tau2 + \\sqrt{\\frac{\\tau^2}{4} - \\Delta}。$$
+$$t_e = \\frac{1}{\\mu_+}, \\qquad \\mu_+ = \\frac\\tau2 + \\sqrt{\\frac{\\tau^2}{4} - \\Delta}$$
 
 鞍点组织了状态空间：进出鞍点的轨道，即**分界线**，把不同运动的区域分开。
 
@@ -1509,7 +1509,7 @@ $$\\tfrac12\\dot\\phi^2 - \\omega_0^2\\cos\\phi = \\text{const}.$$
 Small energies give closed loops around $(0, 0)$, oscillations; large energies give wavy lines that never close, rotations over the top. Between them runs the **separatrix**, the orbit of exactly the energy to reach the top, $\\dot\\phi = \\pm2\\omega_0\\cos(\\phi/2)$, which ends at the saddles $(\\pm\\pi, 0)$.`,
   zh: `**相空间图**一次画出系统从许多起点出发的轨道 $(\\phi, \\dot\\phi)$。对无阻尼单摆，能量守恒给出每条轨道：
 
-$$\\tfrac12\\dot\\phi^2 - \\omega_0^2\\cos\\phi = \\text{常量}。$$
+$$\\tfrac12\\dot\\phi^2 - \\omega_0^2\\cos\\phi = \\text{常量}$$
 
 能量小时得到绕 $(0, 0)$ 的闭合回路，即振动；能量大时得到永不闭合的波浪线，即越过顶点的转动。两者之间是**分界线**，即能量恰好够到达顶点的轨道 $\\dot\\phi = \\pm2\\omega_0\\cos(\\phi/2)$，它终止于鞍点 $(\\pm\\pi, 0)$。`,
 };
@@ -1672,7 +1672,7 @@ At the bottom $\\dot\\phi = 2\\omega_0$; approaching the top it slows to zero an
 
 在分界线上，能量等于单摆倒立静止时的能量，$\\tfrac12\\dot\\phi^2 - \\omega_0^2\\cos\\phi = \\omega_0^2$，所以
 
-$$\\dot\\phi = 2\\omega_0\\cos\\frac\\phi2, \\qquad \\omega_0 = \\sqrt{g/L}。$$
+$$\\dot\\phi = 2\\omega_0\\cos\\frac\\phi2, \\qquad \\omega_0 = \\sqrt{g/L}$$
 
 在最低点 $\\dot\\phi = 2\\omega_0$；接近顶点时它慢到零，要无限长时间才能到达，所以分界线终止于鞍点。
 
@@ -1899,7 +1899,7 @@ $$\\mu\\ddot{\\mathbf r} = \\mathbf F(\\mathbf r), \\qquad \\mu = \\frac{m_1m_2}
 
 这正是质量为**约化质量** $\\mu$ 的单个物体绕固定中心运动的方程。在质心系中，每个物体都在相对轨道按比例缩小的复本上运动：
 
-$$\\mathbf r_1 = \\frac{m_2}{M}\\mathbf r, \\qquad \\mathbf r_2 = -\\frac{m_1}{M}\\mathbf r, \\qquad M = m_1 + m_2。$$`,
+$$\\mathbf r_1 = \\frac{m_2}{M}\\mathbf r, \\qquad \\mathbf r_2 = -\\frac{m_1}{M}\\mathbf r, \\qquad M = m_1 + m_2$$`,
 };
 
 const muCases: readonly { a: number; b: number }[] = [
@@ -2229,7 +2229,7 @@ For a heavy target, $\\theta_L \\approx \\theta$; for equal masses, $\\theta_L =
 
 质量 $m_1$ 的入射粒子撞上静止的靶 $m_2$ 时，质心以 $V = m_1v/M$ 运动，入射粒子在质心系中的速率为 $m_2v/M$。把 $V$ 加回散射后的质心系速度，就得到实验室系角度：
 
-$$\\tan\\theta_L = \\frac{\\sin\\theta}{\\cos\\theta + m_1/m_2}。$$
+$$\\tan\\theta_L = \\frac{\\sin\\theta}{\\cos\\theta + m_1/m_2}$$
 
 靶很重时 $\\theta_L \\approx \\theta$；两质量相等时 $\\theta_L = \\theta/2$，所以等质量粒子的散射角从不超过 $90^\\circ$。
 
@@ -2308,7 +2308,7 @@ So a heavy particle plows almost straight through light ones: an alpha particle 
 
 当入射粒子比靶重，$m_1 > m_2$ 时，它在质心系中的速率 $m_2v/M$ 小于质心的速率 $V = m_1v/M$。它的实验室系速度是 $\\mathbf V$ 加上一个长度固定为 $m_2v/M$、方向任意的矢量，因此最多只能偏转
 
-$$\\sin\\theta_{\\max} = \\frac{m_2}{m_1}。$$
+$$\\sin\\theta_{\\max} = \\frac{m_2}{m_1}$$
 
 所以重粒子几乎笔直地穿过轻粒子：α 粒子撞电子最多偏转 $0.008^\\circ$，这就是为什么卢瑟福观察到的大角度偏转必定来自某个很重的东西。
 
@@ -2402,63 +2402,80 @@ const sphereCases: readonly { R1: number; R2: number }[] = [
   { R1: 0.4, R2: 0.2 },
 ];
 
-const sphereKP = quantityKP(
-  "hard-sphere-cross-section",
-  t("The cross section of hard spheres", "硬球的截面"),
-  t(
-    `${crossIntro.en}
+/**
+ * sphereFigure draws the hard-sphere cross section: a sphere of radius R₁ coming in from the left hits one of radius R₂
+ * whenever its centre's path passes within R₁ + R₂ of the target's centre, inside the disc σ seen edge on.
+ */
+const sphereFigure: Figure = fig(
+  `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 190" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" font-size="13" text-anchor="middle"><line x1="20" y1="47" x2="300" y2="47" stroke-dasharray="4 4"/><line x1="20" y1="143" x2="300" y2="143" stroke-dasharray="4 4"/><line x1="20" y1="95" x2="300" y2="95" stroke-dasharray="1 4"/><ellipse class="result" cx="210" cy="95" rx="11" ry="48" fill="currentColor" fill-opacity="0.15"/><circle class="accent" cx="210" cy="95" r="30" fill="currentColor" fill-opacity="0.12"/><circle cx="210" cy="95" r="2.5" fill="currentColor" stroke="none"/><circle cx="210" cy="95" r="48" stroke-dasharray="2 3" stroke-opacity="0.6"/><circle class="action" cx="70" cy="75" r="18" fill="currentColor" fill-opacity="0.12"/><circle cx="70" cy="75" r="2.5" fill="currentColor" stroke="none"/><g class="action" stroke-width="2"><line x1="92" y1="75" x2="121" y2="75"/><polygon points="130,75 121,71 121,79" fill="currentColor" stroke="none"/></g><line x1="70" y1="75" x2="70" y2="57"/><line x1="210" y1="95" x2="236" y2="80"/><line x1="278" y1="95" x2="278" y2="143"/><line x1="273" y1="95" x2="283" y2="95"/><line x1="273" y1="143" x2="283" y2="143"/><g stroke="none" fill="currentColor"><text x="56" y="70" font-style="italic">R₁</text><text x="230" y="98" font-style="italic">R₂</text><text x="297" y="124" font-style="italic">R₁+R₂</text><text x="210" y="36" font-style="italic">σ</text></g></svg>`,
+  "Hard-sphere collisions: a sphere of radius R₁ moves in from the left towards a sphere of radius R₂. Dashed lines a distance R₁ + R₂ above and below the target's centre bound the paths of the incoming centre that end in a collision; the disc of radius R₁ + R₂ between them, seen edge on and marked σ, is the cross section.",
+  "硬球碰撞：半径为 R₁ 的球从左边射向半径为 R₂ 的球。在靶球球心上下 R₁ + R₂ 处的两条虚线，界定了会发生碰撞的入射球心路径；两线之间半径为 R₁ + R₂ 的圆盘（侧面看，标为 σ）就是截面。",
+);
+
+const sphereKP: KnowledgePointDef = {
+  ...quantityKP(
+    "hard-sphere-cross-section",
+    t("The cross section of hard spheres", "硬球的截面"),
+    t(
+      `${crossIntro.en}
 
 A hard sphere of radius $R_1$ hits a hard sphere of radius $R_2$ whenever its centre passes within $R_1 + R_2$ of the other's centre, so
 
 $$\\sigma = \\pi(R_1 + R_2)^2.$$
 
+{{figure 0}}
+
 For hard spheres the scattering is **isotropic** in the CM frame: $d\\sigma/d\\Omega = (R_1 + R_2)^2/4$ in every direction, which integrates over $4\\pi$ to $\\sigma$.
 
 > **Watch out.** Use the sum of the radii, not one radius, and do not add the two areas $\\pi R_1^2 + \\pi R_2^2$.`,
-    `${crossIntro.zh}
+      `${crossIntro.zh}
 
 半径 $R_1$ 的硬球与半径 $R_2$ 的硬球，只要两球心的距离小于 $R_1 + R_2$ 就会相撞，所以
 
-$$\\sigma = \\pi(R_1 + R_2)^2。$$
+$$\\sigma = \\pi(R_1 + R_2)^2$$
+
+{{figure 0}}
 
 硬球的散射在质心系中是**各向同性**的：每个方向上 $d\\sigma/d\\Omega = (R_1 + R_2)^2/4$，对 $4\\pi$ 积分得 $\\sigma$。
 
 > **注意。** 要用半径之和，而不是一个半径；也不要把两块面积 $\\pi R_1^2 + \\pi R_2^2$ 相加。`,
+    ),
+    sphereCases,
+    ({ R1, R2 }) => {
+      const s = Math.PI * (R1 + R2) ** 2;
+      return {
+        prompt: t(
+          `Model two kinds of molecules as hard spheres of radii $${R1}\\ \\mathrm{nm}$ and $${R2}\\ \\mathrm{nm}$. Find the cross section for a collision between them.`,
+          `把两种分子看作半径为 $${R1}\\ \\mathrm{nm}$ 与 $${R2}\\ \\mathrm{nm}$ 的硬球。求它们之间碰撞的截面。`,
+        ),
+        answer: s,
+        unit: "nm^2",
+        mistakes: [
+          miss(
+            Math.PI * (R1 * R1 + R2 * R2),
+            "The centres must come within R₁ + R₂: square the sum.",
+            "两球心要靠近到 R₁ + R₂ 以内：把和平方。",
+          ),
+          miss(Math.PI * Math.max(R1, R2) ** 2, "Use the sum of the radii, not the larger one.", "要用半径之和，而不是较大的那个。"),
+          miss(
+            4 * Math.PI * (R1 + R2) ** 2,
+            "That is a surface area; the cross section is a disc, π(R₁ + R₂)².",
+            "这是球面面积；截面是圆盘 π(R₁ + R₂)²。",
+          ),
+        ],
+        reason: t(
+          `$R_1 + R_2 = ${sh(R1 + R2)}\\ \\mathrm{nm}$, so $\\sigma = \\pi \\times ${sh(R1 + R2)}^2 = ${qv(s, "nm^2")}$.`,
+          `$R_1 + R_2 = ${sh(R1 + R2)}\\ \\mathrm{nm}$，所以 $\\sigma = \\pi \\times ${sh(R1 + R2)}^2 = ${qv(s, "nm^2")}$。`,
+        ),
+        check: t(
+          `The two discs alone would cover $\\pi(R_1^2 + R_2^2) = ${qv(Math.PI * (R1 * R1 + R2 * R2), "nm^2")}$; $\\sigma$ is larger, because the radii add before squaring. ✓`,
+          `两个圆盘本身只覆盖 $\\pi(R_1^2 + R_2^2) = ${qv(Math.PI * (R1 * R1 + R2 * R2), "nm^2")}$；$\\sigma$ 更大，因为半径先相加再平方。✓`,
+        ),
+      };
+    },
   ),
-  sphereCases,
-  ({ R1, R2 }) => {
-    const s = Math.PI * (R1 + R2) ** 2;
-    return {
-      prompt: t(
-        `Model two kinds of molecules as hard spheres of radii $${R1}\\ \\mathrm{nm}$ and $${R2}\\ \\mathrm{nm}$. Find the cross section for a collision between them.`,
-        `把两种分子看作半径为 $${R1}\\ \\mathrm{nm}$ 与 $${R2}\\ \\mathrm{nm}$ 的硬球。求它们之间碰撞的截面。`,
-      ),
-      answer: s,
-      unit: "nm^2",
-      mistakes: [
-        miss(
-          Math.PI * (R1 * R1 + R2 * R2),
-          "The centres must come within R₁ + R₂: square the sum.",
-          "两球心要靠近到 R₁ + R₂ 以内：把和平方。",
-        ),
-        miss(Math.PI * Math.max(R1, R2) ** 2, "Use the sum of the radii, not the larger one.", "要用半径之和，而不是较大的那个。"),
-        miss(
-          4 * Math.PI * (R1 + R2) ** 2,
-          "That is a surface area; the cross section is a disc, π(R₁ + R₂)².",
-          "这是球面面积；截面是圆盘 π(R₁ + R₂)²。",
-        ),
-      ],
-      reason: t(
-        `$R_1 + R_2 = ${sh(R1 + R2)}\\ \\mathrm{nm}$, so $\\sigma = \\pi \\times ${sh(R1 + R2)}^2 = ${qv(s, "nm^2")}$.`,
-        `$R_1 + R_2 = ${sh(R1 + R2)}\\ \\mathrm{nm}$，所以 $\\sigma = \\pi \\times ${sh(R1 + R2)}^2 = ${qv(s, "nm^2")}$。`,
-      ),
-      check: t(
-        `The two discs alone would cover $\\pi(R_1^2 + R_2^2) = ${qv(Math.PI * (R1 * R1 + R2 * R2), "nm^2")}$; $\\sigma$ is larger, because the radii add before squaring. ✓`,
-        `两个圆盘本身只覆盖 $\\pi(R_1^2 + R_2^2) = ${qv(Math.PI * (R1 * R1 + R2 * R2), "nm^2")}$；$\\sigma$ 更大，因为半径先相加再平方。✓`,
-      ),
-    };
-  },
-);
+  figures: [sphereFigure],
+};
 
 const fracCases: readonly { n: number; s: number; t: number }[] = [
   { n: 2.5, s: 0.4, t: 0.002 },
@@ -2550,7 +2567,7 @@ In air, $n \\approx 2.5 \\times 10^{25}\\ \\mathrm{m^{-3}}$ and $\\sigma \\appro
 
 粒子运动时扫过一个截面为 $\\sigma$ 的圆柱；在长度 $\\ell$ 上，圆柱平均包含 $n\\sigma\\ell$ 个靶粒子，它等于一时
 
-$$\\ell = \\frac1{n\\sigma}。$$
+$$\\ell = \\frac1{n\\sigma}$$
 
 在空气中 $n \\approx 2.5 \\times 10^{25}\\ \\mathrm{m^{-3}}$，$\\sigma \\approx 0.4\\ \\mathrm{nm^2}$，所以 $\\ell \\approx 100\\ \\mathrm{nm}$，远大于分子的间距。
 
@@ -2621,11 +2638,11 @@ Smaller $b$ means larger deflection. Since all particles with impact parameter l
 $$\\frac{d\\sigma}{d\\Omega} = \\left(\\frac{kqQ}{4E}\\right)^2\\frac{1}{\\sin^4(\\theta/2)}.$$`,
   zh: `动能为 $E$、电荷为 $q = z e$ 的粒子经过电荷为 $Q = Ze$ 的固定原子核时沿双曲线运动。它的偏转角 $\\theta$ 取决于**碰撞参数** $b$，即不偏转时它与原子核错开的距离：
 
-$$b = \\frac{kqQ}{2E}\\cot\\frac\\theta2, \\qquad kqQ = 1.44\\ zZ\\ \\mathrm{MeV\\cdot fm}。$$
+$$b = \\frac{kqQ}{2E}\\cot\\frac\\theta2, \\qquad kqQ = 1.44\\ zZ\\ \\mathrm{MeV\\cdot fm}$$
 
 $b$ 越小偏转越大。碰撞参数小于 $b$ 的所有粒子偏转都超过 $\\theta$，由此得到**卢瑟福截面**
 
-$$\\frac{d\\sigma}{d\\Omega} = \\left(\\frac{kqQ}{4E}\\right)^2\\frac{1}{\\sin^4(\\theta/2)}。$$`,
+$$\\frac{d\\sigma}{d\\Omega} = \\left(\\frac{kqQ}{4E}\\right)^2\\frac{1}{\\sin^4(\\theta/2)}$$`,
 };
 
 const nuclei: readonly (readonly [string, string, number])[] = [
@@ -2655,53 +2672,113 @@ const impactCases: readonly { Z: number; E: number; th: number }[] = [
   { Z: 5, E: 6.5, th: 75 },
 ];
 
-const impactKP = quantityKP(
-  "impact-parameter-for-a-deflection",
-  t("The impact parameter for a deflection", "给定偏转角的碰撞参数"),
-  t(
-    `${rutherfordIntro.en}
+/**
+ * rutherfordPath draws the hyperbola of a charge repelled by a nucleus at (150, 160), in drawing units with κ = kqQ/2E =
+ * 12: it comes in from the left at height b = κ cot(θ/2) and leaves at θ, clipped to the drawing.
+ */
+function rutherfordPath(theta: number): { points: string; tip: [number, number]; out: [number, number] } {
+  const kappa = 12;
+  const b = kappa / Math.tan(rad(theta / 2));
+  const e = 1 / Math.sin(rad(theta / 2));
+  const p = (b * b) / kappa;
+  const out: [number, number] = [Math.cos(rad(theta)), Math.sin(rad(theta))];
+  const [nx, ny] = [out[0] - 1, out[1]];
+  const nl = Math.hypot(nx, ny);
+  const n0 = Math.atan2(ny / nl, nx / nl);
+  const psiMax = Math.acos(1 / e);
+  const points: [number, number][] = [];
+  for (let i = 1; i < 400; i++) {
+    const psi = -psiMax + (2 * psiMax * i) / 400;
+    const r = p / (e * Math.cos(psi) - 1);
+    const [x, y] = [150 + r * Math.cos(n0 + psi), 160 - r * Math.sin(n0 + psi)];
+    if (x >= 10 && x <= 330 && y >= 10 && y <= 200) points.push([x, y]);
+  }
+  const ends = [points[0], points.at(-1)] as [number, number][];
+  const score = ([x, y]: [number, number]) => (x - 150) * out[0] - (y - 160) * out[1];
+  const tip = score(ends[0] ?? [0, 0]) > score(ends[1] ?? [0, 0]) ? (ends[0] ?? [0, 0]) : (ends[1] ?? [0, 0]);
+  return { points: points.map(([x, y]) => `${r2(x)},${r2(y)}`).join(" "), tip, out };
+}
+
+/** arrowHead draws a filled head at a point, pointing along a direction given with y up. */
+const arrowHead = ([x, y]: [number, number], [dx, dy]: [number, number]): string => {
+  const [bx, by] = [x - 9 * dx, y + 9 * dy];
+  return `<polygon points="${r2(x)},${r2(y)} ${r2(bx - 4 * dy)},${r2(by - 4 * dx)} ${r2(bx + 4 * dy)},${r2(by + 4 * dx)}" fill="currentColor" stroke="none"/>`;
+};
+
+/**
+ * rutherfordFigure draws alpha particles passing a nucleus at four impact parameters, deflected by 150°, 90°, 50° and
+ * 25°: the closer the aim, the larger the deflection. The 50° path shows its impact parameter b and its angle θ, which
+ * the asymptotes make where they meet, a distance κ = kqQ/2E to the left of the nucleus.
+ */
+const rutherfordFigure: Figure = fig(
+  `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 210" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" font-size="13" text-anchor="middle"><line x1="10" y1="160" x2="330" y2="160" stroke-dasharray="1 4"/>${[
+    150, 90, 50, 25,
+  ]
+    .map((th) => {
+      const path = rutherfordPath(th);
+      return `<g class="${th === 50 ? "accent" : "action"}"${th === 50 ? ' stroke-width="2"' : ""}><polyline points="${path.points}"/>${arrowHead(path.tip, path.out)}</g>`;
+    })
+    .join(
+      "",
+    )}<line x1="${r2(138)}" y1="${r2(160 - 12 / Math.tan(rad(25)))}" x2="320" y2="${r2(160 - 12 / Math.tan(rad(25)))}" stroke-dasharray="4 4"/><line x1="138" y1="${r2(160 - 12 / Math.tan(rad(25)))}" x2="${r2(138 + 150 * Math.cos(rad(50)))}" y2="${r2(160 - 12 / Math.tan(rad(25)) - 150 * Math.sin(rad(50)))}" stroke-dasharray="4 4"/><path d="M ${r2(138 + 40)} ${r2(160 - 12 / Math.tan(rad(25)))} A 40 40 0 0 0 ${r2(138 + 40 * Math.cos(rad(50)))} ${r2(160 - 12 / Math.tan(rad(25)) - 40 * Math.sin(rad(50)))}"/><line x1="30" y1="160" x2="30" y2="${r2(160 - 12 / Math.tan(rad(25)))}"/><line x1="25" y1="160" x2="35" y2="160"/><line x1="25" y1="${r2(160 - 12 / Math.tan(rad(25)))}" x2="35" y2="${r2(160 - 12 / Math.tan(rad(25)))}"/><circle class="result" cx="150" cy="160" r="5" fill="currentColor" stroke="none"/><g stroke="none" fill="currentColor" font-style="italic"><text x="20" y="${r2(160 - 6 / Math.tan(rad(25)) + 4)}">b</text><text x="${r2(138 + 52 * Math.cos(rad(25)))}" y="${r2(160 - 12 / Math.tan(rad(25)) - 52 * Math.sin(rad(25)) + 4)}">θ</text></g><text x="150" y="182" stroke="none" fill="currentColor">Ze</text></svg>`,
+  "Alpha particles come in from the left, aimed at different distances from a nucleus Ze, and follow hyperbolas. The one aimed closest turns almost straight back; wider ones are deflected less and less. One path is marked: its impact parameter b is the height of its incoming line above the nucleus, and its deflection θ is the angle between its incoming and outgoing directions, shown where the two dashed asymptotes meet.",
+  "α 粒子从左边射来，瞄准离原子核 Ze 不同的距离，沿双曲线运动。瞄得最近的几乎被弹回；瞄得越远，偏转越小。其中一条路径做了标记：碰撞参数 b 是它入射线在原子核上方的高度，偏转角 θ 是入射方向与出射方向的夹角，画在两条虚线渐近线的交点处。",
+);
+
+const impactKP: KnowledgePointDef = {
+  ...quantityKP(
+    "impact-parameter-for-a-deflection",
+    t("The impact parameter for a deflection", "给定偏转角的碰撞参数"),
+    t(
+      `${rutherfordIntro.en}
+
+{{figure 0}}
 
 The length $kqQ/E$ is the scale of the encounter: the closest approach in a head-on collision. A particle aimed at a distance $b$ comparable to it is strongly deflected; one aimed much wider passes almost straight.
 
 > **Watch out.** It is the cotangent of **half** the angle: for $\\theta = 90^\\circ$, $\\cot 45^\\circ = 1$ and $b = kqQ/2E$.`,
-    `${rutherfordIntro.zh}
+      `${rutherfordIntro.zh}
+
+{{figure 0}}
 
 长度 $kqQ/E$ 是这次相遇的尺度：正碰时的最近距离。瞄准距离 $b$ 与它相当的粒子偏转很大；瞄得远得多的粒子几乎笔直通过。
 
 > **注意。** 是**半角**的余切：$\\theta = 90^\\circ$ 时 $\\cot 45^\\circ = 1$，$b = kqQ/2E$。`,
-  ),
-  impactCases,
-  ({ Z, E, th }) => {
-    const [en, zh, z] = nuclei[Z] ?? ["gold", "金", 79];
-    const kqQ = KE2 * 2 * z;
-    const b = kqQ / (2 * E) / Math.tan(rad(th / 2));
-    return {
-      prompt: t(
-        `Alpha particles of $${E}\\ \\mathrm{MeV}$ ($z = 2$) strike ${en} nuclei ($Z = ${z}$). At what impact parameter is an alpha particle deflected by $${th}^\\circ$?`,
-        `$${E}\\ \\mathrm{MeV}$ 的 α 粒子（$z = 2$）射向${zh}核（$Z = ${z}$）。碰撞参数为多少时 α 粒子偏转 $${th}^\\circ$？`,
-      ),
-      answer: b,
-      unit: "fm",
-      mistakes: [
-        miss(
-          (kqQ / (2 * E)) * Math.tan(rad(th / 2)),
-          "Smaller b gives a larger deflection: it is cot(θ/2), not tan.",
-          "b 越小偏转越大：是 cot(θ/2)，不是正切。",
+    ),
+    impactCases,
+    ({ Z, E, th }) => {
+      const [en, zh, z] = nuclei[Z] ?? ["gold", "金", 79];
+      const kqQ = KE2 * 2 * z;
+      const b = kqQ / (2 * E) / Math.tan(rad(th / 2));
+      return {
+        prompt: t(
+          `Alpha particles of $${E}\\ \\mathrm{MeV}$ ($z = 2$) strike ${en} nuclei ($Z = ${z}$). At what impact parameter is an alpha particle deflected by $${th}^\\circ$?`,
+          `$${E}\\ \\mathrm{MeV}$ 的 α 粒子（$z = 2$）射向${zh}核（$Z = ${z}$）。碰撞参数为多少时 α 粒子偏转 $${th}^\\circ$？`,
         ),
-        miss(kqQ / (2 * E) / Math.tan(rad(th)), "Use half the angle.", "要用半角。"),
-        miss((KE2 * z) / (2 * E) / Math.tan(rad(th / 2)), "The alpha particle has charge 2e.", "α 粒子的电荷是 2e。"),
-      ],
-      reason: t(
-        `$kqQ = 1.44 \\times 2 \\times ${z} = ${sh(kqQ)}\\ \\mathrm{MeV\\cdot fm}$, so $b = \\dfrac{${sh(kqQ)}}{2 \\times ${E}}\\cot ${th / 2}^\\circ = ${sh(kqQ / (2 * E))} \\times ${sh(1 / Math.tan(rad(th / 2)))} = ${qv(b, "fm")}$.`,
-        `$kqQ = 1.44 \\times 2 \\times ${z} = ${sh(kqQ)}\\ \\mathrm{MeV\\cdot fm}$，所以 $b = \\dfrac{${sh(kqQ)}}{2 \\times ${E}}\\cot ${th / 2}^\\circ = ${sh(kqQ / (2 * E))} \\times ${sh(1 / Math.tan(rad(th / 2)))} = ${qv(b, "fm")}$。`,
-      ),
-      check: t(
-        `The head-on closest approach is $kqQ/E = ${qv(kqQ / E, "fm")}$; ${th > 90 ? "a backward deflection needs an impact parameter smaller than half of it" : "a deflection under 90° needs an impact parameter larger than half of it"}. ✓`,
-        `正碰最近距离为 $kqQ/E = ${qv(kqQ / E, "fm")}$；${th > 90 ? "向后偏转需要小于它一半的碰撞参数" : "小于 90° 的偏转需要大于它一半的碰撞参数"}。✓`,
-      ),
-    };
-  },
-);
+        answer: b,
+        unit: "fm",
+        mistakes: [
+          miss(
+            (kqQ / (2 * E)) * Math.tan(rad(th / 2)),
+            "Smaller b gives a larger deflection: it is cot(θ/2), not tan.",
+            "b 越小偏转越大：是 cot(θ/2)，不是正切。",
+          ),
+          miss(kqQ / (2 * E) / Math.tan(rad(th)), "Use half the angle.", "要用半角。"),
+          miss((KE2 * z) / (2 * E) / Math.tan(rad(th / 2)), "The alpha particle has charge 2e.", "α 粒子的电荷是 2e。"),
+        ],
+        reason: t(
+          `$kqQ = 1.44 \\times 2 \\times ${z} = ${sh(kqQ)}\\ \\mathrm{MeV\\cdot fm}$, so $b = \\dfrac{${sh(kqQ)}}{2 \\times ${E}}\\cot ${th / 2}^\\circ = ${sh(kqQ / (2 * E))} \\times ${sh(1 / Math.tan(rad(th / 2)))} = ${qv(b, "fm")}$.`,
+          `$kqQ = 1.44 \\times 2 \\times ${z} = ${sh(kqQ)}\\ \\mathrm{MeV\\cdot fm}$，所以 $b = \\dfrac{${sh(kqQ)}}{2 \\times ${E}}\\cot ${th / 2}^\\circ = ${sh(kqQ / (2 * E))} \\times ${sh(1 / Math.tan(rad(th / 2)))} = ${qv(b, "fm")}$。`,
+        ),
+        check: t(
+          `The head-on closest approach is $kqQ/E = ${qv(kqQ / E, "fm")}$; ${th > 90 ? "a backward deflection needs an impact parameter smaller than half of it" : "a deflection under 90° needs an impact parameter larger than half of it"}. ✓`,
+          `正碰最近距离为 $kqQ/E = ${qv(kqQ / E, "fm")}$；${th > 90 ? "向后偏转需要小于它一半的碰撞参数" : "小于 90° 的偏转需要大于它一半的碰撞参数"}。✓`,
+        ),
+      };
+    },
+  ),
+  figures: [rutherfordFigure],
+};
 
 const approachCases: readonly { Z: number; E: number; z: number }[] = [
   { Z: 0, E: 5, z: 2 },
@@ -2735,7 +2812,7 @@ Rutherford's formula held for alpha particles on gold down to about this distanc
 
 正碰时 $b = 0$，$\\theta = 180^\\circ$：粒子在全部动能都变成电势能的地方停下，
 
-$$d = \\frac{kqQ}{E}。$$
+$$d = \\frac{kqQ}{E}$$
 
 对 α 粒子打金，卢瑟福公式一直成立到大约这个距离，这表明原子核小于约 $30\\ \\mathrm{fm}$。对轻核和快粒子，$d$ 小于核半径 $1.2A^{1/3}\\ \\mathrm{fm}$，公式因强相互作用接管而失效。
 
@@ -2806,7 +2883,7 @@ Geiger and Marsden checked this steep fall over a factor of $100\\,000$ in count
 
 在角度 $\\theta$ 处、大小固定的探测器的计数率正比于 $d\\sigma/d\\Omega$，所以对同样的粒子束和金箔
 
-$$\\frac{N_2}{N_1} = \\frac{\\sin^4(\\theta_1/2)}{\\sin^4(\\theta_2/2)}。$$
+$$\\frac{N_2}{N_1} = \\frac{\\sin^4(\\theta_1/2)}{\\sin^4(\\theta_2/2)}$$
 
 盖革和马斯登从 $15^\\circ$ 到 $150^\\circ$ 检验了计数相差 $100\\,000$ 倍的这种陡降，这就是存在一个微小而沉重的原子核的证据。
 
@@ -3005,7 +3082,7 @@ The Sun pulls the Earth about $180$ times harder than the Moon does, yet the Moo
 
 对同一个物体，两个潮汐之比为
 
-$$\\frac{\\Delta a_1}{\\Delta a_2} = \\frac{M_1}{M_2}\\left(\\frac{r_2}{r_1}\\right)^3。$$
+$$\\frac{\\Delta a_1}{\\Delta a_2} = \\frac{M_1}{M_2}\\left(\\frac{r_2}{r_1}\\right)^3$$
 
 太阳对地球的引力约为月球的 $180$ 倍，可是月球的潮汐约为太阳的 $2.2$ 倍，因为月球近 $390$ 倍。在新月和满月两者成一直线时，潮汐相加形成**大潮**；在上下弦时部分抵消形成**小潮**。
 
@@ -3147,7 +3224,7 @@ $$\\frac{d}{dt}\\frac{\\partial\\mathcal L}{\\partial\\dot q_i} - \\frac{\\parti
 The extra terms are the **generalized constraint forces**: the force a string, a track or a surface must exert to keep the constraint. With $f = r - L$ for a pendulum, $\\lambda$ is minus the tension; for a bead on a surface it is the normal force.`,
   zh: `当坐标受约束 $f(q_1, q_2, \\ldots) = 0$ 联系时，可以保留所有坐标，加上一个**拉格朗日乘子** $\\lambda$：
 
-$$\\frac{d}{dt}\\frac{\\partial\\mathcal L}{\\partial\\dot q_i} - \\frac{\\partial\\mathcal L}{\\partial q_i} = \\lambda\\frac{\\partial f}{\\partial q_i}。$$
+$$\\frac{d}{dt}\\frac{\\partial\\mathcal L}{\\partial\\dot q_i} - \\frac{\\partial\\mathcal L}{\\partial q_i} = \\lambda\\frac{\\partial f}{\\partial q_i}$$
 
 多出来的项是**广义约束力**：绳、轨道或曲面为保持约束必须施加的力。对单摆取 $f = r - L$，$\\lambda$ 是张力的负值；对曲面上的珠子，它是法向力。`,
 };
@@ -3186,11 +3263,11 @@ $$T = mg(3\\cos\\phi - 2\\cos A).$$
 
 对极坐标中的单摆，$\\mathcal L = \\tfrac12m(\\dot r^2 + r^2\\dot\\phi^2) + mgr\\cos\\phi$，$f = r - L$。在 $r = L$ 处的 $r$ 方程给出
 
-$$-mL\\dot\\phi^2 - mg\\cos\\phi = \\lambda, \\qquad T = -\\lambda = mg\\cos\\phi + mL\\dot\\phi^2。$$
+$$-mL\\dot\\phi^2 - mg\\cos\\phi = \\lambda, \\qquad T = -\\lambda = mg\\cos\\phi + mL\\dot\\phi^2$$
 
 从振幅 $A$ 处静止出发，能量守恒给出 $L\\dot\\phi^2 = 2g(\\cos\\phi - \\cos A)$，所以
 
-$$T = mg(3\\cos\\phi - 2\\cos A)。$$
+$$T = mg(3\\cos\\phi - 2\\cos A)$$
 
 > **注意。** 张力不是 $mg\\cos\\phi$：绳还要提供向心力 $mL\\dot\\phi^2$。`,
   ),
@@ -3350,7 +3427,7 @@ The multiplier gives the tension directly, which the single-coordinate method wo
 
 对阿特伍德机，保留两个高度 $y_1, y_2$（向下为正），约束为 $f = y_1 + y_2 - \\ell = 0$。于是 $m_1\\ddot y_1 = m_1g + \\lambda$，$m_2\\ddot y_2 = m_2g + \\lambda$，所以 $\\lambda = -T$ 就是张力。利用 $\\ddot y_2 = -\\ddot y_1$，
 
-$$\\ddot y_1 = \\frac{m_1 - m_2}{m_1 + m_2}g, \\qquad T = \\frac{2m_1m_2}{m_1 + m_2}g。$$
+$$\\ddot y_1 = \\frac{m_1 - m_2}{m_1 + m_2}g, \\qquad T = \\frac{2m_1m_2}{m_1 + m_2}g$$
 
 乘子直接给出张力，而单坐标方法会把它隐藏起来。
 
@@ -3426,7 +3503,7 @@ $$E^2 - (pc)^2 = (Mc^2)^2.$$
 For a system of particles, add the four-vectors and square the sum: the result is the **invariant mass** $M$, the mass the system would have if it were a single particle, and $Mc^2$ is its total energy in its own centre-of-mass frame. A photon has $E = pc$, zero invariant mass; two photons together generally do not.`,
   zh: `能量和动量组成**四维矢量** $p = (E/c, \\mathbf p)$，它在惯性系之间像 $(ct, \\mathbf x)$ 一样变换。它的平方在每个参考系中都相同：
 
-$$E^2 - (pc)^2 = (Mc^2)^2。$$
+$$E^2 - (pc)^2 = (Mc^2)^2$$
 
 对粒子系统，把四维矢量相加再求和的平方：结果就是**不变质量** $M$，即这个系统若是单个粒子时应有的质量，$Mc^2$ 是它在自身质心系中的总能量。光子 $E = pc$，不变质量为零；两个光子合起来一般不为零。`,
 };
@@ -3463,7 +3540,7 @@ This is how the neutral pion ($135\\ \\mathrm{MeV}$) and the Higgs boson ($125\\
 
 对能量为 $E_1$、$E_2$、夹角为 $\\theta$ 的两个光子，$(Mc^2)^2 = (E_1 + E_2)^2 - |\\mathbf p_1 + \\mathbf p_2|^2c^2 = 2E_1E_2(1 - \\cos\\theta)$：
 
-$$Mc^2 = \\sqrt{2E_1E_2(1 - \\cos\\theta)}。$$
+$$Mc^2 = \\sqrt{2E_1E_2(1 - \\cos\\theta)}$$
 
 中性 π 介子（$135\\ \\mathrm{MeV}$）和希格斯玻色子（$125\\ \\mathrm{GeV}$）就是这样找到的：一对对光子的不变质量堆积在同一个值上。
 
@@ -3536,7 +3613,7 @@ For $E \\gg mc^2$ this grows only as $\\sqrt{2mc^2E}$: most of the beam energy g
 
 总能量为 $E$ 的束流粒子撞上一个静止的质量为 $m$ 的同种粒子。总四维动量的能量为 $E + mc^2$，动量为 $p$，且 $(pc)^2 = E^2 - (mc^2)^2$，所以
 
-$$E_{\\text{质心}} = Mc^2 = \\sqrt{2(mc^2)^2 + 2mc^2E}。$$
+$$E_{\\text{质心}} = Mc^2 = \\sqrt{2(mc^2)^2 + 2mc^2E}$$
 
 $E \\gg mc^2$ 时它只按 $\\sqrt{2mc^2E}$ 增长：束流能量大部分用来推动质心。两束能量为 $E$ 的粒子迎头相撞则给出 $E_{\\text{质心}} = 2E$，这就是现代加速器采用对撞的原因。
 
@@ -3605,7 +3682,7 @@ If the particles came from the decay of one particle, $M$ is that particle's mas
 
 求任何一组粒子的不变质量时，把它们的能量相加，把动量矢量相加，然后
 
-$$Mc^2 = \\sqrt{E_{\\text{总}}^2 - (p_{\\text{总}}c)^2}。$$
+$$Mc^2 = \\sqrt{E_{\\text{总}}^2 - (p_{\\text{总}}c)^2}$$
 
 若这些粒子来自一个粒子的衰变，$M$ 就是那个粒子的质量，与参考系和产物如何运动无关。它不是各粒子质量之和：它们在质心系中的动能也计算在内。
 
@@ -3678,7 +3755,7 @@ $$y(x, t) = \\sum_{n} b_n\\sin\\frac{n\\pi x}{L}\\cos\\omega_nt, \\qquad \\omega
 each an independent oscillator, with coefficients $b_n$ fixed by the initial shape.`,
   zh: `张力为 $T$、线密度为 $\\mu$ 的弦，动能为 $\\int\\tfrac12\\mu\\dot y^2dx$，势能为 $\\int\\tfrac12Ty'^2dx$，即拉伸它所做的功。它的拉格朗日密度 $\\mathcal L = \\tfrac12\\mu\\dot y^2 - \\tfrac12Ty'^2$ 给出**波动方程**
 
-$$\\mu\\ddot y = Ty'', \\qquad v = \\sqrt{T/\\mu}。$$
+$$\\mu\\ddot y = Ty'', \\qquad v = \\sqrt{T/\\mu}$$
 
 两端固定在 $x = 0$ 与 $x = L$ 时，每个运动都是**简正模**之和：
 
@@ -3755,7 +3832,7 @@ $$b_n = \\frac{2hL^2}{\\pi^2n^2a(L - a)}\\sin\\frac{n\\pi a}{L}，$$
 
 所以相对于基频，
 
-$$\\frac{b_n}{b_1} = \\frac{\\sin(n\\pi a/L)}{n^2\\sin(\\pi a/L)}。$$
+$$\\frac{b_n}{b_1} = \\frac{\\sin(n\\pi a/L)}{n^2\\sin(\\pi a/L)}$$
 
 $1/n^2$ 使高次谐波很弱；在靠近端点处拨弦时，$\\sin(n\\pi a/L)$ 几乎正比于 $n$，谐波只按 $1/n$ 减小，音色更明亮。
 
@@ -3828,7 +3905,7 @@ Because the modes are orthogonal, the total energy is just the sum of the mode e
 
 模 $n$ 经过 $y = 0$ 的时刻，它的能量全是动能：$\\dot y = -b_n\\omega_n\\sin(n\\pi x/L)\\sin\\omega_nt$，而 $\\sin^2$ 沿弦的平均值为 $\\tfrac12$，所以
 
-$$E_n = \\tfrac12\\mu\\omega_n^2b_n^2\\int_0^L\\sin^2\\frac{n\\pi x}{L}dx = \\tfrac14\\mu L\\,\\omega_n^2b_n^2。$$
+$$E_n = \\tfrac12\\mu\\omega_n^2b_n^2\\int_0^L\\sin^2\\frac{n\\pi x}{L}dx = \\tfrac14\\mu L\\,\\omega_n^2b_n^2$$
 
 由于各模正交，总能量就是各模能量之和：没有交叉项。
 
@@ -3965,7 +4042,7 @@ $$\\sigma = \\begin{pmatrix}\\sigma_{xx} & \\tau\\\\ \\tau & \\sigma_{yy}\\end{p
 
 描述：跨过单位法向为 $\\hat{\\mathbf n}$ 的面的单位面积力为 $\\sigma\\hat{\\mathbf n}$。对角元是**正应力**（拉为正），非对角元 $\\tau$ 是**切应力**；张量是对称的，否则小体元会越转越快。在它的本征矢方向，即**主轴**上，没有切应力，本征值是**主应力**
 
-$$\\sigma_{1,2} = \\frac{\\sigma_{xx} + \\sigma_{yy}}2 \\pm \\sqrt{\\left(\\frac{\\sigma_{xx} - \\sigma_{yy}}2\\right)^2 + \\tau^2}。$$`,
+$$\\sigma_{1,2} = \\frac{\\sigma_{xx} + \\sigma_{yy}}2 \\pm \\sqrt{\\left(\\frac{\\sigma_{xx} - \\sigma_{yy}}2\\right)^2 + \\tau^2}$$`,
 };
 
 const principalCases: readonly { xx: number; yy: number; xy: number; big: boolean }[] = [
@@ -4059,7 +4136,7 @@ A bar under tension $\\sigma$ alone has $\\sigma\\cos^2\\theta$ across a plane t
 
 在法向与 $x$ 轴成角 $\\theta$ 的平面上，$\\hat{\\mathbf n} = (\\cos\\theta, \\sin\\theta)$，正应力为 $\\hat{\\mathbf n}\\cdot\\sigma\\hat{\\mathbf n}$：
 
-$$\\sigma_n = \\sigma_{xx}\\cos^2\\theta + \\sigma_{yy}\\sin^2\\theta + 2\\tau\\sin\\theta\\cos\\theta。$$
+$$\\sigma_n = \\sigma_{xx}\\cos^2\\theta + \\sigma_{yy}\\sin^2\\theta + 2\\tau\\sin\\theta\\cos\\theta$$
 
 只受拉应力 $\\sigma$ 的杆，在倾斜 $\\theta$ 的面上正应力为 $\\sigma\\cos^2\\theta$，这就是为什么斜切的胶接面承受的正应力较小。
 
@@ -4203,11 +4280,11 @@ $$v_P = \\sqrt{\\frac{K + \\tfrac43G}{\\rho}}, \\qquad v_S = \\sqrt{\\frac G\\rh
 Fluids have $G = 0$ and carry no S waves.`,
   zh: `各向同性固体有两个独立的弹性常量。杨氏模量 $E$ 和**泊松比** $\\nu$（单位伸长对应的横向收缩）决定其他常量：**切变模量** $G$（切应力与切应变之比）和**体积模量** $K$（压强与体积相对变化之比），
 
-$$G = \\frac{E}{2(1 + \\nu)}, \\qquad K = \\frac{E}{3(1 - 2\\nu)}。$$
+$$G = \\frac{E}{2(1 + \\nu)}, \\qquad K = \\frac{E}{3(1 - 2\\nu)}$$
 
 固体能传播两种波：**P 波**（纵波，压缩波）和 **S 波**（横波，切变波），速度为
 
-$$v_P = \\sqrt{\\frac{K + \\tfrac43G}{\\rho}}, \\qquad v_S = \\sqrt{\\frac G\\rho}。$$
+$$v_P = \\sqrt{\\frac{K + \\tfrac43G}{\\rho}}, \\qquad v_S = \\sqrt{\\frac G\\rho}$$
 
 流体的 $G = 0$，不能传播 S 波。`,
 };
@@ -4392,7 +4469,7 @@ With crustal speeds of about $6$ and $3.5\\ \\mathrm{km/s}$, each second of dela
 
 地震的 P 波和 S 波同时出发，但 P 波先到。传播距离 $d$ 后，两者到达时间相差 $\\Delta t = d/v_S - d/v_P$，所以
 
-$$d = \\frac{\\Delta t}{1/v_S - 1/v_P} = \\frac{v_Pv_S\\,\\Delta t}{v_P - v_S}。$$
+$$d = \\frac{\\Delta t}{1/v_S - 1/v_P} = \\frac{v_Pv_S\\,\\Delta t}{v_P - v_S}$$
 
 地壳中的速度约为 $6$ 和 $3.5\\ \\mathrm{km/s}$，延迟每一秒约相当于 $8\\ \\mathrm{km}$。三个台站就能定出震中。
 

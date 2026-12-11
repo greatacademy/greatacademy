@@ -93,11 +93,11 @@ $$V(b) - V(a) = -\\int_a^b \\vec E \\cdot d\\vec l, \\qquad \\vec E = -\\nabla V
 A trial field whose curl is not zero cannot be the field of any arrangement of charges at rest.`,
   `静电场，即静止电荷的场，**没有旋度**：
 
-$$\\nabla \\times \\vec E = 0, \\qquad \\oint \\vec E \\cdot d\\vec l = 0。$$
+$$\\nabla \\times \\vec E = 0, \\qquad \\oint \\vec E \\cdot d\\vec l = 0$$
 
 由斯托克斯定理，两种说法是一回事。因为沿任何闭合路径的线积分都为零，从 $a$ 到 $b$ 的线积分沿**任何**路径都相同，它定义了电势：
 
-$$V(b) - V(a) = -\\int_a^b \\vec E \\cdot d\\vec l, \\qquad \\vec E = -\\nabla V。$$
+$$V(b) - V(a) = -\\int_a^b \\vec E \\cdot d\\vec l, \\qquad \\vec E = -\\nabla V$$
 
 旋度不为零的试探场，不可能是任何静止电荷分布产生的场。`,
 );
@@ -132,7 +132,7 @@ Differentiate each component with respect to the **other** coordinate, subtract 
 > **Watch out.** The order matters: $\\partial_x E_y$ comes first. And differentiate before you put in the point's coordinates.`,
     `对 $xy$ 平面内的场 $\\vec E = (E_x, E_y, 0)$，旋度只剩 $z$ 分量：
 
-$$(\\nabla \\times \\vec E)_z = \\frac{\\partial E_y}{\\partial x} - \\frac{\\partial E_x}{\\partial y}。$$
+$$(\\nabla \\times \\vec E)_z = \\frac{\\partial E_y}{\\partial x} - \\frac{\\partial E_x}{\\partial y}$$
 
 每个分量对**另一个**坐标求导，按这个次序相减，再代入该点。结果不为零，这个场就不是静电场。
 
@@ -162,7 +162,7 @@ $$(\\nabla \\times \\vec E)_z = (${2 * b} - ${a})x = ${sh(2 * b - a)} \\times ${
 It is not zero, so no arrangement of charges at rest makes this field.`,
         `$\\frac{\\partial E_y}{\\partial x} = ${2 * b}x$，$\\frac{\\partial E_x}{\\partial y} = ${a}x$，所以
 
-$$(\\nabla \\times \\vec E)_z = (${2 * b} - ${a})x = ${sh(2 * b - a)} \\times ${x} = ${qv(value, "V/m^2")}。$$
+$$(\\nabla \\times \\vec E)_z = (${2 * b} - ${a})x = ${sh(2 * b - a)} \\times ${x} = ${qv(value, "V/m^2")}$$
 
 它不为零，所以任何静止电荷分布都产生不了这个场。`,
       ),
@@ -204,7 +204,7 @@ Or find a function whose negative gradient is $\\vec E$ and subtract its values 
 > **Watch out.** The minus sign: the potential **falls** along the field. On the leg along the $x$ axis, put $y = 0$ into $E_x$ before integrating.`,
     `旋度为零时，可以挑最省事的路径。从原点到 $(x_0, y_0)$，先沿 $x$ 轴走（那里 $y = 0$），再在 $x = x_0$ 处竖直向上：
 
-$$V(x_0, y_0) - V(0, 0) = -\\int_0^{x_0} E_x(x, 0)\\,dx - \\int_0^{y_0} E_y(x_0, y)\\,dy。$$
+$$V(x_0, y_0) - V(0, 0) = -\\int_0^{x_0} E_x(x, 0)\\,dx - \\int_0^{y_0} E_y(x_0, y)\\,dy$$
 
 也可以找一个负梯度等于 $\\vec E$ 的函数，用两端的值相减。
 
@@ -240,7 +240,7 @@ $$V(x_0, y_0) - V(0, 0) = -\\int_0^{x_0} E_x(x, 0)\\,dx - \\int_0^{y_0} E_y(x_0,
 $$V(P) - V(O) = -${sh(a * x * x)} \\times ${y} = ${qv(value, "V")}.$$`,
         `沿 $x$ 轴 $E_x = 0$，第一段没有贡献。沿直线 $x = ${x}$ 向上，$E_y = ${a}(${x})^{2} = ${sh(a * x * x)}\\ \\mathrm{V/m}$ 为常量：
 
-$$V(P) - V(O) = -${sh(a * x * x)} \\times ${y} = ${qv(value, "V")}。$$`,
+$$V(P) - V(O) = -${sh(a * x * x)} \\times ${y} = ${qv(value, "V")}$$`,
       ),
       check: t(
         `$V = -${a}x^{2}y$ gives $-\\partial_x V = ${2 * a}xy$ and $-\\partial_y V = ${a}x^{2}$, the given field, and $V(P) = -${a}(${x})^{2}(${y}) = ${sh(value)}\\ \\mathrm{V}$. ✓`,
@@ -285,7 +285,7 @@ The two are equal at every point only if $\\beta(m+1) = n$.
 > **Watch out.** The power of $x$ in $E_y$ is $m + 1$, so its derivative brings down $m + 1$, not $m$.`,
     `带未知常数的场，可以选这个常数让旋度处处为零，从而成为静电场。对 $\\vec E = E_0(x^{m}y^{n},\\ \\beta x^{m+1}y^{n-1},\\ 0)$：
 
-$$\\frac{\\partial E_y}{\\partial x} = E_0\\beta(m+1)x^{m}y^{n-1}, \\qquad \\frac{\\partial E_x}{\\partial y} = E_0 n\\,x^{m}y^{n-1}。$$
+$$\\frac{\\partial E_y}{\\partial x} = E_0\\beta(m+1)x^{m}y^{n-1}, \\qquad \\frac{\\partial E_x}{\\partial y} = E_0 n\\,x^{m}y^{n-1}$$
 
 只有 $\\beta(m+1) = n$ 时两者才处处相等。
 
@@ -320,7 +320,7 @@ $$\\frac{\\partial E_y}{\\partial x} = E_0\\beta(m+1)x^{m}y^{n-1}, \\qquad \\fra
 $$\\beta = \\frac{${n}}{${m + 1}} = ${sh(value)}.$$`,
         `$\\partial_x E_y = E_0\\beta(${m + 1})${dd}$，$\\partial_y E_x = E_0(${n})${dd}$。两者处处相等要求
 
-$$\\beta = \\frac{${n}}{${m + 1}} = ${sh(value)}。$$`,
+$$\\beta = \\frac{${n}}{${m + 1}} = ${sh(value)}$$`,
       ),
       check: t(
         `With this $\\beta$, $\\vec E = -\\nabla V$ for $V = -\\frac{E_0}{${m + 1}}${mono(m + 1, n)}$: $-\\partial_x V = E_0 ${ex}$ and $-\\partial_y V = \\frac{${n}}{${m + 1}}E_0 ${ey}$. ✓`,
@@ -366,7 +366,7 @@ $$E_{\\text{above}}^{\\perp} - E_{\\text{below}}^{\\perp} = \\frac{\\sigma}{\\va
 Here $\\perp$ means the component along the normal that points from below to above. Only the normal part jumps; the part along the surface is continuous. Other charges nearby add the same field on both sides, so the jump depends on $\\sigma$ alone.`,
   `面电荷 $\\sigma$ 使电场在穿过它时**跃变**。在薄扁盒上用高斯定律、在细回路上用 $\\vec E$ 的旋度为零，得到两条边界条件：
 
-$$E_{\\text{上}}^{\\perp} - E_{\\text{下}}^{\\perp} = \\frac{\\sigma}{\\varepsilon_0}, \\qquad \\vec E_{\\text{上}}^{\\parallel} = \\vec E_{\\text{下}}^{\\parallel}。$$
+$$E_{\\text{上}}^{\\perp} - E_{\\text{下}}^{\\perp} = \\frac{\\sigma}{\\varepsilon_0}, \\qquad \\vec E_{\\text{上}}^{\\parallel} = \\vec E_{\\text{下}}^{\\parallel}$$
 
 $\\perp$ 指沿从下指向上的法线方向的分量。只有法向分量跃变，沿表面的分量连续。附近其他电荷在两侧产生相同的场，所以跃变只取决于 $\\sigma$。`,
 );
@@ -401,7 +401,7 @@ A field pointing down counts as negative. A sheet alone, with $\\sigma > 0$, has
 > **Watch out.** Subtract the components with their signs. Adding the magnitudes is right only when the field points away from the sheet on both sides.`,
     `测出紧贴面上方和下方电场的法向分量，二者都沿**同一条**向上的法线，则
 
-$$\\sigma = \\varepsilon_0\\left(E_{\\text{上}}^{\\perp} - E_{\\text{下}}^{\\perp}\\right)。$$
+$$\\sigma = \\varepsilon_0\\left(E_{\\text{上}}^{\\perp} - E_{\\text{下}}^{\\perp}\\right)$$
 
 向下的场记为负。单独一张 $\\sigma > 0$ 的面，上方为 $+\\frac{\\sigma}{2\\varepsilon_0}$，下方为 $-\\frac{\\sigma}{2\\varepsilon_0}$。
 
@@ -433,7 +433,7 @@ $$\\sigma = \\varepsilon_0\\left(E_{\\text{上}}^{\\perp} - E_{\\text{下}}^{\\p
 $$\\sigma = \\varepsilon_0 \\times ${sh((up - down) * 1e3)}\\ \\mathrm{V/m} = ${qv(value, "nC/m^2")}.$$`,
         `跃变为 $${up} - (${down}) = ${up - down}\\ \\mathrm{kV/m}$，所以
 
-$$\\sigma = \\varepsilon_0 \\times ${sh((up - down) * 1e3)}\\ \\mathrm{V/m} = ${qv(value, "nC/m^2")}。$$`,
+$$\\sigma = \\varepsilon_0 \\times ${sh((up - down) * 1e3)}\\ \\mathrm{V/m} = ${qv(value, "nC/m^2")}$$`,
       ),
       check: t(
         `The sheet alone gives $\\pm\\frac{\\sigma}{2\\varepsilon_0} = \\pm${sh((up - down) / 2)}\\ \\mathrm{kV/m}$; the rest, $${sh((up + down) / 2)}\\ \\mathrm{kV/m}$ on both sides, comes from other charges: $${sh((up + down) / 2)} + ${sh((up - down) / 2)} = ${up}$. ✓`,
@@ -473,7 +473,7 @@ The whole jump $\\frac{\\sigma}{\\varepsilon_0}$ is used, because it is the diff
 > **Watch out.** Going **down** through a positive sheet the normal component **falls** by $\\frac{\\sigma}{\\varepsilon_0}$. A result that changes sign means the field points the other way below.`,
     `已知一侧的场和面上的电荷，就得到另一侧的法向场：
 
-$$E_{\\text{下}}^{\\perp} = E_{\\text{上}}^{\\perp} - \\frac{\\sigma}{\\varepsilon_0}。$$
+$$E_{\\text{下}}^{\\perp} = E_{\\text{上}}^{\\perp} - \\frac{\\sigma}{\\varepsilon_0}$$
 
 用的是整个跃变 $\\frac{\\sigma}{\\varepsilon_0}$，因为它就是两侧之差。
 
@@ -506,7 +506,7 @@ $$E_{\\text{下}}^{\\perp} = E_{\\text{上}}^{\\perp} - \\frac{\\sigma}{\\vareps
 $$E_{\\text{below}}^{\\perp} = ${up} - (${sh(jump)}) = ${qv(value, "kV/m")}.$$`,
         `跃变为 $\\frac{\\sigma}{\\varepsilon_0} = \\frac{${sh(s * 1e-9)}}{8.85 \\times 10^{-12}} = ${qv(jump, "kV/m")}$，所以
 
-$$E_{\\text{下}}^{\\perp} = ${up} - (${sh(jump)}) = ${qv(value, "kV/m")}。$$`,
+$$E_{\\text{下}}^{\\perp} = ${up} - (${sh(jump)}) = ${qv(value, "kV/m")}$$`,
       ),
       check: t(
         `$\\varepsilon_0(E_{\\text{above}}^{\\perp} - E_{\\text{below}}^{\\perp}) = 8.85 \\times 10^{-12} \\times ${sh((up - value) * 1e3)} \\approx ${sh(EPS0 * (up - value) * 1e12)}\\ \\mathrm{nC/m^2}$, the charge on the sheet. ✓`,
@@ -546,7 +546,7 @@ The angles are measured from the normal.
 > **Watch out.** The tangential part is the one that stays the same, not the angle. Measure both angles from the **normal**, not from the surface.`,
     `把上方的场分成沿表面的部分和沿法线的部分。沿表面的部分原样穿过；法向部分改变 $\\frac{\\sigma}{\\varepsilon_0}$：
 
-$$E^{\\parallel} = E_1\\sin\\theta_1, \\qquad E_{\\text{下}}^{\\perp} = E_1\\cos\\theta_1 - \\frac{\\sigma}{\\varepsilon_0}, \\qquad \\tan\\theta_2 = \\frac{E^{\\parallel}}{E_{\\text{下}}^{\\perp}}。$$
+$$E^{\\parallel} = E_1\\sin\\theta_1, \\qquad E_{\\text{下}}^{\\perp} = E_1\\cos\\theta_1 - \\frac{\\sigma}{\\varepsilon_0}, \\qquad \\tan\\theta_2 = \\frac{E^{\\parallel}}{E_{\\text{下}}^{\\perp}}$$
 
 两个角都从法线量起。
 
@@ -586,7 +586,7 @@ $$E^{\\parallel} = E_1\\sin\\theta_1, \\qquad E_{\\text{下}}^{\\perp} = E_1\\co
 $$\\theta_2 = \\arctan\\frac{${sh(par)}}{${sh(nBelow)}} = ${qv(value, "°")}.$$`,
         `$E^{\\parallel} = ${e1}\\sin${th}^{\\circ} = ${sh(par)}\\ \\mathrm{kV/m}$，$E_{\\text{上}}^{\\perp} = ${e1}\\cos${th}^{\\circ} = ${sh(nAbove)}\\ \\mathrm{kV/m}$，$\\frac{\\sigma}{\\varepsilon_0} = ${sh(jump)}\\ \\mathrm{kV/m}$，所以 $E_{\\text{下}}^{\\perp} = ${sh(nBelow)}\\ \\mathrm{kV/m}$，
 
-$$\\theta_2 = \\arctan\\frac{${sh(par)}}{${sh(nBelow)}} = ${qv(value, "°")}。$$`,
+$$\\theta_2 = \\arctan\\frac{${sh(par)}}{${sh(nBelow)}} = ${qv(value, "°")}$$`,
       ),
       check: t(
         `A positive sheet weakens the normal field below, so the field there leans further from the normal: ${s > 0 ? `$${sh(value)}^{\\circ} > ${th}^{\\circ}$` : `here $\\sigma < 0$ strengthens it, and $${sh(value)}^{\\circ} < ${th}^{\\circ}$`}. ✓`,
@@ -632,7 +632,7 @@ $$u = \\frac{\\varepsilon_0}{2}E^{2}, \\qquad W = \\frac{\\varepsilon_0}{2}\\int
 Counting it this way tells you not only how much energy there is but **where** it is: integrate $u$ over just the region you care about. For fields with spherical or cylindrical symmetry, cut the region into thin shells: $d\\tau = 4\\pi r^{2}dr$ or, per length $L$, $d\\tau = 2\\pi s L\\,ds$.`,
   `一组电荷的能量可以看作储存在它们的场中，能量密度为
 
-$$u = \\frac{\\varepsilon_0}{2}E^{2}, \\qquad W = \\frac{\\varepsilon_0}{2}\\int E^{2}\\,d\\tau。$$
+$$u = \\frac{\\varepsilon_0}{2}E^{2}, \\qquad W = \\frac{\\varepsilon_0}{2}\\int E^{2}\\,d\\tau$$
 
 这样计数，不仅知道能量有多少，还知道它在**哪里**：只在关心的区域上积分 $u$。对球对称或柱对称的场，把区域切成薄壳：$d\\tau = 4\\pi r^{2}dr$，或对长度 $L$ 取 $d\\tau = 2\\pi s L\\,ds$。`,
 );
@@ -667,7 +667,7 @@ Most of the energy sits close in: a point charge has infinite energy because the
 > **Watch out.** Keep the $\\frac{1}{2}$ from $u = \\frac{\\varepsilon_0}{2}E^{2}$, and do not stop at $\\frac{1}{a}$: the region ends at $b$, not at infinity.`,
     `点电荷周围 $E = \\frac{kq}{r^{2}}$，所以在半径 $a$ 与 $b$ 之间
 
-$$W = \\int_a^b \\frac{\\varepsilon_0}{2}\\left(\\frac{kq}{r^{2}}\\right)^{2}4\\pi r^{2}\\,dr = \\frac{kq^{2}}{2}\\left(\\frac{1}{a} - \\frac{1}{b}\\right)。$$
+$$W = \\int_a^b \\frac{\\varepsilon_0}{2}\\left(\\frac{kq}{r^{2}}\\right)^{2}4\\pi r^{2}\\,dr = \\frac{kq^{2}}{2}\\left(\\frac{1}{a} - \\frac{1}{b}\\right)$$
 
 大部分能量集中在近处：点电荷的能量无穷大，因为 $a \\to 0$ 时积分发散。
 
@@ -708,7 +708,7 @@ $$W = \\int_a^b \\frac{\\varepsilon_0}{2}\\left(\\frac{kq}{r^{2}}\\right)^{2}4\\
 $$W = \\frac{${sh(kq2)}}{2}\\left(\\frac{1}{${sh(a / 100)}} - \\frac{1}{${sh(b / 100)}}\\right) = ${qv(value, "µJ")}.$$`,
         `$kq^{2} = 8.99 \\times 10^{9} \\times (${sh(q * 1e-9)})^{2} = ${sh(kq2)}\\ \\mathrm{J \\cdot m}$，所以
 
-$$W = \\frac{${sh(kq2)}}{2}\\left(\\frac{1}{${sh(a / 100)}} - \\frac{1}{${sh(b / 100)}}\\right) = ${qv(value, "µJ")}。$$`,
+$$W = \\frac{${sh(kq2)}}{2}\\left(\\frac{1}{${sh(a / 100)}} - \\frac{1}{${sh(b / 100)}}\\right) = ${qv(value, "µJ")}$$`,
       ),
       check: t(
         `This equals the energy of a conducting shell of radius ${a} cm carrying $q$, $\\frac{kq^{2}}{2a} = ${sh((kq2 / 2 / (a / 100)) * 1e6)}\\ \\mathrm{\\mu J}$, minus that of one of radius ${b} cm, $${sh((kq2 / 2 / (b / 100)) * 1e6)}\\ \\mathrm{\\mu J}$. ✓`,
@@ -754,7 +754,7 @@ Only a sixth of the energy is inside the ball; five sixths are in the field outs
 > **Watch out.** Inside, $E$ grows as $r$, so $E^{2}r^{2}$ grows as $r^{4}$ and integrates to $\\frac{R^{5}}{5}$. A conducting sphere, with its charge on the surface, has no field inside at all.`,
     `半径 $R$、电荷 $Q$ 均匀分布在体内的球，内部 $E = \\frac{kQr}{R^{3}}$，外部 $E = \\frac{kQ}{r^{2}}$。逐层积分：
 
-$$W_{\\text{内}} = \\frac{kQ^{2}}{10R}, \\qquad W_{\\text{外}} = \\frac{kQ^{2}}{2R}, \\qquad W = \\frac{3kQ^{2}}{5R}。$$
+$$W_{\\text{内}} = \\frac{kQ^{2}}{10R}, \\qquad W_{\\text{外}} = \\frac{kQ^{2}}{2R}, \\qquad W = \\frac{3kQ^{2}}{5R}$$
 
 球内只有六分之一的能量，六分之五在球外的场中。
 
@@ -800,7 +800,7 @@ $$W_{\\text{内}} = \\frac{kQ^{2}}{10R}, \\qquad W_{\\text{外}} = \\frac{kQ^{2}
 $$W = ${qv(value, "µJ")}.$$`,
         `$\\frac{kQ^{2}}{R} = \\frac{8.99 \\times 10^{9} \\times (${sh(q * 1e-9)})^{2}}{${sh(r / 100)}} = ${sh(kq2r * 1e6)}\\ \\mathrm{\\mu J}$，${where[1]}占的份额为 $${part === "inside" ? "\\frac{1}{10}" : part === "outside" ? "\\frac{1}{2}" : "\\frac{3}{5}"}$：
 
-$$W = ${qv(value, "µJ")}。$$`,
+$$W = ${qv(value, "µJ")}$$`,
       ),
       check: t(
         `The parts add up: $\\frac{1}{10} + \\frac{1}{2} = \\frac{3}{5}$, so inside $${sh(0.1 * kq2r * 1e6)}$ plus outside $${sh(0.5 * kq2r * 1e6)}$ gives $${sh(0.6 * kq2r * 1e6)}\\ \\mathrm{\\mu J}$ in all. ✓`,
@@ -840,7 +840,7 @@ It agrees with $\\frac{Q^{2}}{2C}$ for a coaxial capacitor, $C = \\frac{2\\pi\\v
 > **Watch out.** The logarithm is natural, and $\\frac{b}{a}$ has no units, so millimetres can stay millimetres inside it.`,
     `长线电荷 $\\lambda$，或同轴电缆的内导线，有 $E = \\frac{\\lambda}{2\\pi\\varepsilon_0 s} = \\frac{2k\\lambda}{s}$。在半径 $a$ 与 $b$ 之间、长度 $L$ 上：
 
-$$W = \\int_a^b \\frac{\\varepsilon_0}{2}\\left(\\frac{\\lambda}{2\\pi\\varepsilon_0 s}\\right)^{2}2\\pi sL\\,ds = \\frac{\\lambda^{2}L}{4\\pi\\varepsilon_0}\\ln\\frac{b}{a} = k\\lambda^{2}L\\ln\\frac{b}{a}。$$
+$$W = \\int_a^b \\frac{\\varepsilon_0}{2}\\left(\\frac{\\lambda}{2\\pi\\varepsilon_0 s}\\right)^{2}2\\pi sL\\,ds = \\frac{\\lambda^{2}L}{4\\pi\\varepsilon_0}\\ln\\frac{b}{a} = k\\lambda^{2}L\\ln\\frac{b}{a}$$
 
 它与同轴电容器的 $\\frac{Q^{2}}{2C}$ 一致，其中 $C = \\frac{2\\pi\\varepsilon_0 L}{\\ln(b/a)}$。
 
@@ -877,7 +877,7 @@ $$W = \\int_a^b \\frac{\\varepsilon_0}{2}\\left(\\frac{\\lambda}{2\\pi\\varepsil
 $$W = ${sh(kl2)} \\times ${len} \\times ${sh(Math.log(b / a))} = ${qv(value, "µJ")}.$$`,
         `$k\\lambda^{2} = 8.99 \\times 10^{9} \\times (${sh(lam * 1e-9)})^{2} = ${sh(kl2)}\\ \\mathrm{J/m}$，$\\ln\\frac{${b}}{${a}} = ${sh(Math.log(b / a))}$，所以
 
-$$W = ${sh(kl2)} \\times ${len} \\times ${sh(Math.log(b / a))} = ${qv(value, "µJ")}。$$`,
+$$W = ${sh(kl2)} \\times ${len} \\times ${sh(Math.log(b / a))} = ${qv(value, "µJ")}$$`,
       ),
       check: t(
         `As a coaxial capacitor: $Q = ${sh(lam * 1e-9 * len)}\\ \\mathrm{C}$, $C = \\frac{${len}}{2k\\ln(b/a)} = ${sh(len / (2 * K * Math.log(b / a)))}\\ \\mathrm{F}$, and $\\frac{Q^{2}}{2C} \\approx ${sh(((lam * 1e-9 * len) ** 2 / (2 * (len / (2 * K * Math.log(b / a))))) * 1e6)}\\ \\mathrm{\\mu J}$. ✓`,
@@ -923,7 +923,7 @@ $$\\vec F = (\\vec p \\cdot \\nabla)\\vec E, \\qquad U = -\\vec p \\cdot \\vec E
 A dipole lined up with the field is drawn toward where the field is **stronger**; that is why charged objects pick up neutral bits of paper, whose molecules are polarized along the field.`,
   `在均匀场中，偶极子两端所受的力相互抵消，只剩力矩。在**非均匀**场中则不然：处在较强场中的一端受力更大。对小偶极子 $\\vec p$
 
-$$\\vec F = (\\vec p \\cdot \\nabla)\\vec E, \\qquad U = -\\vec p \\cdot \\vec E。$$
+$$\\vec F = (\\vec p \\cdot \\nabla)\\vec E, \\qquad U = -\\vec p \\cdot \\vec E$$
 
 与场同向排列的偶极子被拉向场**更强**的地方；带电物体能吸起中性的纸屑，就是因为纸屑的分子沿场被极化了。`,
 );
@@ -1084,7 +1084,7 @@ $$U = -pE\\cos\\alpha = -\\frac{kQp\\cos\\alpha}{r^{2}}，$$
 $$U = -pE\\cos\\alpha = -${sh(p)} \\times ${sh(e)} \\times \\cos${alpha}^{\\circ} = ${qv(value, "µJ")}.$$`,
         `该处的场为 $E = \\frac{kQ}{r^{2}} = ${sh(e)}\\ \\mathrm{V/m}$，所以
 
-$$U = -pE\\cos\\alpha = -${sh(p)} \\times ${sh(e)} \\times \\cos${alpha}^{\\circ} = ${qv(value, "µJ")}。$$`,
+$$U = -pE\\cos\\alpha = -${sh(p)} \\times ${sh(e)} \\times \\cos${alpha}^{\\circ} = ${qv(value, "µJ")}$$`,
       ),
       check: t(
         `${alpha < 90 ? "The moment leans along the field, so the energy is negative" : "The moment leans against the field, so the energy is positive"}, and it is $\\cos${alpha}^{\\circ} = ${sh(Math.cos(alpha * DEG))}$ times the extreme $\\mp pE = \\mp${sh(p * e * 1e6)}\\ \\mathrm{\\mu J}$. ✓`,
@@ -1124,7 +1124,7 @@ The force falls as $\\frac{1}{r^{4}}$: dipoles barely interact once they are a f
 > **Watch out.** Differentiating $\\frac{1}{r^{3}}$ brings down a $3$; end to end there is also the $2$ of the axial field, giving $6$.`,
     `偶极子 $p_1$ 的场，沿其轴线为 $\\frac{2kp_1}{r^{3}}$，在侧面为 $\\frac{kp_1}{r^{3}}$。与它平行的第二个偶极子 $p_2$ 感受到这个场的梯度：
 
-$$F_{\\text{首尾相接}} = \\frac{6kp_1p_2}{r^{4}}\\ \\text{（相吸）}, \\qquad F_{\\text{并排}} = \\frac{3kp_1p_2}{r^{4}}\\ \\text{（相斥）}。$$
+$$F_{\\text{首尾相接}} = \\frac{6kp_1p_2}{r^{4}}\\ \\text{（相吸）}, \\qquad F_{\\text{并排}} = \\frac{3kp_1p_2}{r^{4}}\\ \\text{（相斥）}$$
 
 力按 $\\frac{1}{r^{4}}$ 减小：相距几倍自身尺寸后，偶极子几乎不再相互作用。
 
@@ -1249,7 +1249,7 @@ Far away it falls as $\\frac{1}{d^{3}}$; close to the surface it approaches the 
 > **Watch out.** The image is not at the centre and is not $-q$: both its size and its place depend on $d$.`,
     `$q$ 所受的力就是像电荷 $q' = -\\frac{R}{d}q$ 的库仑吸引力。像位于距球心 $\\frac{R^{2}}{d}$ 处，与 $q$ 相距 $d - \\frac{R^{2}}{d}$：
 
-$$F = \\frac{k q^{2}(R/d)}{(d - R^{2}/d)^{2}} = \\frac{kq^{2}Rd}{(d^{2} - R^{2})^{2}}。$$
+$$F = \\frac{k q^{2}(R/d)}{(d - R^{2}/d)^{2}} = \\frac{kq^{2}Rd}{(d^{2} - R^{2})^{2}}$$
 
 远处它按 $\\frac{1}{d^{3}}$ 减小；靠近表面时趋于平面的结果 $\\frac{kq^{2}}{4x^{2}}$，其中 $x = d - R$。
 
@@ -1452,7 +1452,7 @@ $F = \\sqrt{F_x^{2} + F_y^{2}}$。
 $$F = \\sqrt{F_x^{2} + F_y^{2}} = ${qv(value, "mN")}.$$`,
         `$kq^{2} = ${sh(kq2)}\\ \\mathrm{N \\cdot m^2}$：$F_x = ${sh(fx * 1e3)}\\ \\mathrm{mN}$，$F_y = ${sh(fy * 1e3)}\\ \\mathrm{mN}$，都指向板，所以
 
-$$F = \\sqrt{F_x^{2} + F_y^{2}} = ${qv(value, "mN")}。$$`,
+$$F = \\sqrt{F_x^{2} + F_y^{2}} = ${qv(value, "mN")}$$`,
       ),
       check: t(
         `The potential on the plate $x = 0$, at a point $(0, y)$: the charge and its image across that plate are equally far, and so are the other two, so their contributions cancel in pairs. ✓`,
@@ -1533,7 +1533,7 @@ The exact potential is $kq\\left(\\frac{1}{z - d} + \\frac{1}{z + d} - \\frac{2}
 > **Watch out.** The monopole and dipole terms are both zero, so the potential falls as $\\frac{1}{z^{3}}$, not $\\frac{1}{z}$ or $\\frac{1}{z^{2}}$. Both outer charges count.`,
     `在轴线上，两端电荷的 $\\theta' = 0$，$P_2(1) = 1$；中间的电荷在原点，对四极项没有贡献：
 
-$$V \\approx \\frac{k}{z^{3}}(qd^{2} + qd^{2}) = \\frac{2kqd^{2}}{z^{3}}。$$
+$$V \\approx \\frac{k}{z^{3}}(qd^{2} + qd^{2}) = \\frac{2kqd^{2}}{z^{3}}$$
 
 精确的电势为 $kq\\left(\\frac{1}{z - d} + \\frac{1}{z + d} - \\frac{2}{z}\\right) = \\frac{2kqd^{2}}{z(z^{2} - d^{2})}$，$z \\gg d$ 时与之一致。
 
@@ -1569,7 +1569,7 @@ $$V \\approx \\frac{k}{z^{3}}(qd^{2} + qd^{2}) = \\frac{2kqd^{2}}{z^{3}}。$$
 $$V = \\frac{2kqd^{2}}{z^{3}} = \\frac{2 \\times ${sh(kq)} \\times (${sh(d)})^{2}}{(${sh(z)})^{3}} = ${qv(value, "V")}.$$`,
         `$kq = ${sh(kq)}\\ \\mathrm{V \\cdot m}$，$d = ${sh(d)}\\ \\mathrm{m}$，$z = ${sh(z)}\\ \\mathrm{m}$：
 
-$$V = \\frac{2kqd^{2}}{z^{3}} = \\frac{2 \\times ${sh(kq)} \\times (${sh(d)})^{2}}{(${sh(z)})^{3}} = ${qv(value, "V")}。$$`,
+$$V = \\frac{2kqd^{2}}{z^{3}} = \\frac{2 \\times ${sh(kq)} \\times (${sh(d)})^{2}}{(${sh(z)})^{3}} = ${qv(value, "V")}$$`,
       ),
       check: t(
         `The exact sum $kq\\left(\\frac{1}{z - d} + \\frac{1}{z + d} - \\frac{2}{z}\\right) = ${sh(exact)}\\ \\mathrm{V}$, larger by the factor $\\frac{z^{2}}{z^{2} - d^{2}} = ${sh((z * z) / (z * z - d * d), 5)}$. ✓`,
@@ -1609,7 +1609,7 @@ It is positive near the axis, negative near the equator, and zero on the cone $\
 > **Watch out.** $P_2$ carries a $\\frac{1}{2}$, which cancels the $2$ from the two charges. It is $\\cos^{2}\\theta$, not $\\cos\\theta$.`,
     `在距离 $r$、与轴成 $\\theta$ 角处，两端电荷的 $\\cos\\theta' = \\pm\\cos\\theta$，$P_2$ 是偶函数，所以两者相同：
 
-$$V \\approx \\frac{2kqd^{2}}{r^{3}}P_2(\\cos\\theta) = \\frac{kqd^{2}}{r^{3}}(3\\cos^{2}\\theta - 1)。$$
+$$V \\approx \\frac{2kqd^{2}}{r^{3}}P_2(\\cos\\theta) = \\frac{kqd^{2}}{r^{3}}(3\\cos^{2}\\theta - 1)$$
 
 它在轴附近为正，赤道附近为负，在 $\\cos^{2}\\theta = \\frac{1}{3}$ 即约 $54.7^{\\circ}$ 的锥面上为零。
 
@@ -1654,7 +1654,7 @@ $$V \\approx \\frac{2kqd^{2}}{r^{3}}P_2(\\cos\\theta) = \\frac{kqd^{2}}{r^{3}}(3
 $$V = \\frac{kqd^{2}}{r^{3}}(3\\cos^{2}\\theta - 1) = ${sh((kq * d * d) / r ** 3)} \\times ${sh(3 * c * c - 1)} = ${qv(value, "V")}.$$`,
         `$\\cos^{2}${th}^{\\circ} = ${sh(c * c)}$，$3\\cos^{2}\\theta - 1 = ${sh(3 * c * c - 1)}$，所以
 
-$$V = \\frac{kqd^{2}}{r^{3}}(3\\cos^{2}\\theta - 1) = ${sh((kq * d * d) / r ** 3)} \\times ${sh(3 * c * c - 1)} = ${qv(value, "V")}。$$`,
+$$V = \\frac{kqd^{2}}{r^{3}}(3\\cos^{2}\\theta - 1) = ${sh((kq * d * d) / r ** 3)} \\times ${sh(3 * c * c - 1)} = ${qv(value, "V")}$$`,
       ),
       check: t(
         `Summing the three charges exactly gives $${sh(exact)}\\ \\mathrm{V}$, close because $d \\ll r$. ✓`,
@@ -1694,7 +1694,7 @@ So $V \\approx \\frac{3kqa^{2}}{x^{3}}$ on the line through the positive charges
 > **Watch out.** Both pairs contribute to the $\\frac{1}{x^{3}}$ term, with the **same** sign on the $x$ axis.`,
     `把 $+q$ 放在 $(\\pm a, 0)$，$-q$ 放在 $(0, \\pm a)$，即正方形相间的顶点。在 $x$ 轴远处，把每一项展开到 $\\frac{a^{2}}{x^{3}}$ 阶：
 
-$$kq\\left(\\frac{1}{x - a} + \\frac{1}{x + a}\\right) \\approx \\frac{2kq}{x} + \\frac{2kqa^{2}}{x^{3}}, \\qquad -\\frac{2kq}{\\sqrt{x^{2} + a^{2}}} \\approx -\\frac{2kq}{x} + \\frac{kqa^{2}}{x^{3}}。$$
+$$kq\\left(\\frac{1}{x - a} + \\frac{1}{x + a}\\right) \\approx \\frac{2kq}{x} + \\frac{2kqa^{2}}{x^{3}}, \\qquad -\\frac{2kq}{\\sqrt{x^{2} + a^{2}}} \\approx -\\frac{2kq}{x} + \\frac{kqa^{2}}{x^{3}}$$
 
 所以在过正电荷的直线上 $V \\approx \\frac{3kqa^{2}}{x^{3}}$，在过负电荷的直线上为 $-\\frac{3kqa^{2}}{y^{3}}$。沿对角线为零。
 
@@ -1739,7 +1739,7 @@ $$kq\\left(\\frac{1}{x - a} + \\frac{1}{x + a}\\right) \\approx \\frac{2kq}{x} +
 $$V = ${sign < 0 ? "-" : ""}\\frac{3kqa^{2}}{r^{3}} = ${qv(value, "V")}.$$`,
         `$kq = ${sh(kq)}\\ \\mathrm{V \\cdot m}$，$a = ${sh(a)}\\ \\mathrm{m}$，该点在过${line === "plus" ? "正" : "负"}电荷的直线上，距中心 $${sh(x)}\\ \\mathrm{m}$：
 
-$$V = ${sign < 0 ? "-" : ""}\\frac{3kqa^{2}}{r^{3}} = ${qv(value, "V")}。$$`,
+$$V = ${sign < 0 ? "-" : ""}\\frac{3kqa^{2}}{r^{3}} = ${qv(value, "V")}$$`,
       ),
       check: t(
         `Summing the four charges exactly gives $${sh(exact)}\\ \\mathrm{V}$. ✓`,
@@ -1789,7 +1789,7 @@ It is $-E_0 s\\cos\\phi$ far away, the uniform field, and zero on $s = R$.`,
 
 对半径为 $R$ 的接地导体圆柱，$E_0$ 沿 $\\phi = 0$ 方向：
 
-$$V = -E_0\\left(s - \\frac{R^{2}}{s}\\right)\\cos\\phi。$$
+$$V = -E_0\\left(s - \\frac{R^{2}}{s}\\right)\\cos\\phi$$
 
 远处它是 $-E_0 s\\cos\\phi$，即均匀场；在 $s = R$ 上为零。`,
 );
@@ -1824,7 +1824,7 @@ It is positive on the side the field points to and negative on the other. For a 
 > **Watch out.** Differentiate both terms: $\\frac{R^{2}}{s}$ gives $+\\frac{R^{2}}{s^{2}}$, which doubles the result at the surface.`,
     `面电荷等于 $\\varepsilon_0$ 乘表面处向外的场：
 
-$$\\sigma = -\\varepsilon_0\\frac{\\partial V}{\\partial s}\\Big|_{s = R} = \\varepsilon_0E_0\\left(1 + \\frac{R^{2}}{s^{2}}\\right)\\cos\\phi\\Big|_{s = R} = 2\\varepsilon_0E_0\\cos\\phi。$$
+$$\\sigma = -\\varepsilon_0\\frac{\\partial V}{\\partial s}\\Big|_{s = R} = \\varepsilon_0E_0\\left(1 + \\frac{R^{2}}{s^{2}}\\right)\\cos\\phi\\Big|_{s = R} = 2\\varepsilon_0E_0\\cos\\phi$$
 
 在场所指的一侧为正，另一侧为负。球的因子是 $3$，圆柱是 $2$。
 
@@ -1857,7 +1857,7 @@ $$\\sigma = -\\varepsilon_0\\frac{\\partial V}{\\partial s}\\Big|_{s = R} = \\va
       ],
       reason: t(
         `$$\\sigma = 2\\varepsilon_0E_0\\cos\\phi = 2 \\times 8.85 \\times 10^{-12} \\times ${sh(e0 * 1e3)} \\times \\cos${phi}^{\\circ} = ${qv(value, "nC/m^2")}.$$`,
-        `$$\\sigma = 2\\varepsilon_0E_0\\cos\\phi = 2 \\times 8.85 \\times 10^{-12} \\times ${sh(e0 * 1e3)} \\times \\cos${phi}^{\\circ} = ${qv(value, "nC/m^2")}。$$`,
+        `$$\\sigma = 2\\varepsilon_0E_0\\cos\\phi = 2 \\times 8.85 \\times 10^{-12} \\times ${sh(e0 * 1e3)} \\times \\cos${phi}^{\\circ} = ${qv(value, "nC/m^2")}$$`,
       ),
       check: t(
         `The charge is $+$ on one half and $-$ on the other in equal amounts, so the grounded cylinder stays neutral: $\\int_0^{2\\pi}\\cos\\phi\\,d\\phi = 0$. ✓`,
@@ -1947,7 +1947,7 @@ $$E = E_0\\left(1 - \\frac{R^{2}}{s^{2}}\\right)，$$
 $$E = ${e0}\\,(1 ${sign > 0 ? "+" : "-"} ${sh(ratio)}) = ${qv(value, "kV/m")}.$$`,
         `$\\frac{R^{2}}{s^{2}} = \\left(\\frac{${rCm}}{${sCm}}\\right)^{2} = ${sh(ratio)}$，所以
 
-$$E = ${e0}\\,(1 ${sign > 0 ? "+" : "-"} ${sh(ratio)}) = ${qv(value, "kV/m")}。$$`,
+$$E = ${e0}\\,(1 ${sign > 0 ? "+" : "-"} ${sh(ratio)}) = ${qv(value, "kV/m")}$$`,
       ),
       check: t(
         `At the surface the formula gives ${where === "along" ? "$2E_0$, matching $\\sigma = 2\\varepsilon_0E_0$" : "$0$, as a tangential field at a conductor must be"}; far away it gives $E_0$. Here $s$ lies between, and so does $${sh(value)}$. ✓`,
@@ -1987,7 +1987,7 @@ The bound charge on the surface opposes the applied field and weakens it inside.
 > **Watch out.** A sphere gives $\\frac{3}{\\varepsilon_r + 2}E_0$. A cylinder has $2$ and $1$ where the sphere has $3$ and $2$.`,
     `对横放在场中、相对介电常数为 $\\varepsilon_r$ 的长电介质圆柱，内部试取 $V = -As\\cos\\phi$，外部 $V = -E_0\\left(s - \\frac{B}{s}\\right)\\cos\\phi$。在 $s = R$ 处 $V$ 连续、$\\varepsilon_r\\frac{\\partial V}{\\partial s}$ 连续，得到内部的**均匀**场
 
-$$E_{\\text{内}} = \\frac{2}{\\varepsilon_r + 1}E_0。$$
+$$E_{\\text{内}} = \\frac{2}{\\varepsilon_r + 1}E_0$$
 
 表面的束缚电荷与外场相反，使内部的场减弱。
 
@@ -2015,7 +2015,7 @@ $$E_{\\text{内}} = \\frac{2}{\\varepsilon_r + 1}E_0。$$
       ],
       reason: t(
         `$$E_{\\text{in}} = \\frac{2}{\\varepsilon_r + 1}E_0 = \\frac{2}{${er + 1}} \\times ${e0} = ${qv(value, "kV/m")}.$$`,
-        `$$E_{\\text{内}} = \\frac{2}{\\varepsilon_r + 1}E_0 = \\frac{2}{${er + 1}} \\times ${e0} = ${qv(value, "kV/m")}。$$`,
+        `$$E_{\\text{内}} = \\frac{2}{\\varepsilon_r + 1}E_0 = \\frac{2}{${er + 1}} \\times ${e0} = ${qv(value, "kV/m")}$$`,
       ),
       check: t(
         `With $\\varepsilon_r = 1$ the formula gives $E_0$, no cylinder at all, and as $\\varepsilon_r \\to \\infty$ it gives $0$, a conductor. Here $${sh(value)}$ lies between. ✓`,
@@ -2065,11 +2065,11 @@ $$\\frac{\\tan\\theta_2}{\\tan\\theta_1} = \\frac{\\varepsilon_{r2}}{\\varepsilo
 Field lines bend **away** from the normal on entering the material with the larger permittivity.`,
   `两种电介质交界、界面上没有自由电荷时，场满足
 
-$$E_1^{\\parallel} = E_2^{\\parallel}, \\qquad \\varepsilon_{r1}E_1^{\\perp} = \\varepsilon_{r2}E_2^{\\perp}。$$
+$$E_1^{\\parallel} = E_2^{\\parallel}, \\qquad \\varepsilon_{r1}E_1^{\\perp} = \\varepsilon_{r2}E_2^{\\perp}$$
 
 $\\vec E$ 的切向分量连续，$\\vec D = \\varepsilon_0\\varepsilon_r\\vec E$ 的法向分量也连续。两式相除，角 $\\theta$ 从法线量起，
 
-$$\\frac{\\tan\\theta_2}{\\tan\\theta_1} = \\frac{\\varepsilon_{r2}}{\\varepsilon_{r1}}。$$
+$$\\frac{\\tan\\theta_2}{\\tan\\theta_1} = \\frac{\\varepsilon_{r2}}{\\varepsilon_{r1}}$$
 
 电场线进入介电常数较大的材料时**偏离**法线。`,
 );
@@ -2104,7 +2104,7 @@ It is not Snell's law: it relates tangents, not sines, and the field bends the o
 > **Watch out.** Put the permittivity of the side you are going **to** on top. Measure angles from the normal.`,
     `求另一侧的角：
 
-$$\\theta_2 = \\arctan\\left(\\frac{\\varepsilon_{r2}}{\\varepsilon_{r1}}\\tan\\theta_1\\right)。$$
+$$\\theta_2 = \\arctan\\left(\\frac{\\varepsilon_{r2}}{\\varepsilon_{r1}}\\tan\\theta_1\\right)$$
 
 它不是斯涅尔定律：联系的是正切而不是正弦，而且电场偏折的方向与光相反，在介电常数大的材料中更贴近表面。
 
@@ -2137,7 +2137,7 @@ $$\\theta_2 = \\arctan\\left(\\frac{\\varepsilon_{r2}}{\\varepsilon_{r1}}\\tan\\
       ],
       reason: t(
         `$$\\tan\\theta_2 = \\frac{${e2r}}{${e1r}}\\tan${th}^{\\circ} = ${sh((e2r / e1r) * tan1)}, \\qquad \\theta_2 = ${qv(value, "°")}.$$`,
-        `$$\\tan\\theta_2 = \\frac{${e2r}}{${e1r}}\\tan${th}^{\\circ} = ${sh((e2r / e1r) * tan1)}, \\qquad \\theta_2 = ${qv(value, "°")}。$$`,
+        `$$\\tan\\theta_2 = \\frac{${e2r}}{${e1r}}\\tan${th}^{\\circ} = ${sh((e2r / e1r) * tan1)}, \\qquad \\theta_2 = ${qv(value, "°")}$$`,
       ),
       check: t(
         `${e2r > e1r ? "The second dielectric has the larger permittivity, so the field leans further from the normal" : "The second dielectric has the smaller permittivity, so the field turns toward the normal"}: $${sh(value)}^{\\circ}$ ${e2r > e1r ? ">" : "<"} $${th}^{\\circ}$. ✓`,
@@ -2159,7 +2159,7 @@ $$E^{\\parallel} = E_1\\sin\\theta_1, \\qquad E_2^{\\perp} = \\frac{\\varepsilon
 > **Watch out.** Only the normal part is scaled by the ratio of permittivities. Scaling the whole field is right only when it meets the boundary head on.`,
     `把第一侧的场分解，各分量按各自的规则穿过界面，再合成：
 
-$$E^{\\parallel} = E_1\\sin\\theta_1, \\qquad E_2^{\\perp} = \\frac{\\varepsilon_{r1}}{\\varepsilon_{r2}}E_1\\cos\\theta_1, \\qquad E_2 = \\sqrt{(E^{\\parallel})^{2} + (E_2^{\\perp})^{2}}。$$
+$$E^{\\parallel} = E_1\\sin\\theta_1, \\qquad E_2^{\\perp} = \\frac{\\varepsilon_{r1}}{\\varepsilon_{r2}}E_1\\cos\\theta_1, \\qquad E_2 = \\sqrt{(E^{\\parallel})^{2} + (E_2^{\\perp})^{2}}$$
 
 > **注意。** 只有法向分量按介电常数之比缩放。只有场正对界面时，整个场才按比例缩放。`,
   ),
@@ -2199,7 +2199,7 @@ $$E^{\\parallel} = E_1\\sin\\theta_1, \\qquad E_2^{\\perp} = \\frac{\\varepsilon
 $$E_2 = \\sqrt{${sh(par)}^{2} + ${sh(perp)}^{2}} = ${qv(value, "kV/m")}.$$`,
         `$E^{\\parallel} = ${e1}\\sin${th}^{\\circ} = ${sh(par)}\\ \\mathrm{kV/m}$，$E_2^{\\perp} = \\frac{${e1r}}{${e2r}} \\times ${e1}\\cos${th}^{\\circ} = ${sh(perp)}\\ \\mathrm{kV/m}$，所以
 
-$$E_2 = \\sqrt{${sh(par)}^{2} + ${sh(perp)}^{2}} = ${qv(value, "kV/m")}。$$`,
+$$E_2 = \\sqrt{${sh(par)}^{2} + ${sh(perp)}^{2}} = ${qv(value, "kV/m")}$$`,
       ),
       check: t(
         `The answer lies between $E^{\\parallel} = ${sh(par)}$, all that would be left if the second side were a conductor, and $E_1 = ${e1}$ scaled by the larger of $1$ and $\\frac{${e1r}}{${e2r}}$. ✓`,
@@ -2221,7 +2221,7 @@ $$\\sigma_b = \\varepsilon_0\\left(E_2^{\\perp} - E_1^{\\perp}\\right), \\qquad 
 > **Watch out.** It is $\\vec E$, not $\\vec D$, whose jump gives the bound charge; $D^{\\perp}$ does not jump at all here. The sign depends on which side is more polarizable.`,
     `即使没有自由电荷，界面上也有**束缚**电荷，因为两种材料的极化程度不同。$\\vec E$ 的高斯定律计入一切电荷，所以取法线从第 1 侧指向第 2 侧：
 
-$$\\sigma_b = \\varepsilon_0\\left(E_2^{\\perp} - E_1^{\\perp}\\right), \\qquad E_2^{\\perp} = \\frac{\\varepsilon_{r1}}{\\varepsilon_{r2}}E_1^{\\perp}。$$
+$$\\sigma_b = \\varepsilon_0\\left(E_2^{\\perp} - E_1^{\\perp}\\right), \\qquad E_2^{\\perp} = \\frac{\\varepsilon_{r1}}{\\varepsilon_{r2}}E_1^{\\perp}$$
 
 > **注意。** 给出束缚电荷的是 $\\vec E$ 的跃变，而不是 $\\vec D$ 的；这里 $D^{\\perp}$ 根本不跃变。符号取决于哪一侧更容易极化。`,
   ),
@@ -2253,7 +2253,7 @@ $$\\sigma_b = \\varepsilon_0\\left(E_2^{\\perp} - E_1^{\\perp}\\right), \\qquad 
 $$\\sigma_b = 8.85 \\times 10^{-12} \\times (${sh(n2)} - ${sh(n1)}) = ${qv(value, "nC/m^2")}.$$`,
         `$E_1^{\\perp} = ${e1}\\cos${th}^{\\circ} = ${sh(n1 / 1e3)}\\ \\mathrm{kV/m}$，$E_2^{\\perp} = \\frac{${e1r}}{${e2r}}E_1^{\\perp} = ${sh(n2 / 1e3)}\\ \\mathrm{kV/m}$，所以
 
-$$\\sigma_b = 8.85 \\times 10^{-12} \\times (${sh(n2)} - ${sh(n1)}) = ${qv(value, "nC/m^2")}。$$`,
+$$\\sigma_b = 8.85 \\times 10^{-12} \\times (${sh(n2)} - ${sh(n1)}) = ${qv(value, "nC/m^2")}$$`,
       ),
       check: t(
         `From the polarizations: $\\sigma_b = P_1^{\\perp} - P_2^{\\perp} = \\varepsilon_0[(${e1r} - 1)E_1^{\\perp} - (${e2r} - 1)E_2^{\\perp}] = ${sh(EPS0 * ((e1r - 1) * n1 - (e2r - 1) * n2) * 1e9)}\\ \\mathrm{nC/m^2}$. ✓`,
@@ -2334,7 +2334,7 @@ A gap of a millimetre usually counts for more than tens of centimetres of iron.
 > **Watch out.** Both terms belong: $H$ is $\\mu_r$ times larger in the gap than in the iron. Put lengths in metres.`,
     `程长为 $l$ 的铁环被开出一个细缝 $g$，绕有 $N$ 匝、通电流 $I$ 的线圈。磁通穿过气隙时几乎不扩散，且 $B^{\\perp}$ 连续，所以铁中和气隙中 $B$ 相同。沿环对 $\\vec H$ 用安培环路定理：
 
-$$\\frac{B}{\\mu_0\\mu_r}l + \\frac{B}{\\mu_0}g = NI \\quad\\Rightarrow\\quad B = \\frac{\\mu_0NI}{g + l/\\mu_r}。$$
+$$\\frac{B}{\\mu_0\\mu_r}l + \\frac{B}{\\mu_0}g = NI \\quad\\Rightarrow\\quad B = \\frac{\\mu_0NI}{g + l/\\mu_r}$$
 
 一毫米的气隙往往比几十厘米的铁影响还大。
 
@@ -2380,7 +2380,7 @@ $$\\frac{B}{\\mu_0\\mu_r}l + \\frac{B}{\\mu_0}g = NI \\quad\\Rightarrow\\quad B 
 $$B = \\frac{\\mu_0NI}{g + l/\\mu_r} = \\frac{4\\pi \\times 10^{-7} \\times ${n} \\times ${i}}{${sh(g + l / mur)}} = ${qv(value, "mT")}.$$`,
         `$\\frac{l}{\\mu_r} = \\frac{${sh(l)}}{${mur}} = ${sh(l / mur)}\\ \\mathrm{m}$，$g = ${sh(g)}\\ \\mathrm{m}$：
 
-$$B = \\frac{\\mu_0NI}{g + l/\\mu_r} = \\frac{4\\pi \\times 10^{-7} \\times ${n} \\times ${i}}{${sh(g + l / mur)}} = ${qv(value, "mT")}。$$`,
+$$B = \\frac{\\mu_0NI}{g + l/\\mu_r} = \\frac{4\\pi \\times 10^{-7} \\times ${n} \\times ${i}}{${sh(g + l / mur)}} = ${qv(value, "mT")}$$`,
       ),
       check: t(
         `Around the ring: $H_{\\text{iron}}l + H_{\\text{gap}}g = ${sh((value / 1e3 / (MU0 * mur)) * l)} + ${sh((value / 1e3 / MU0) * g)} = ${sh((value / 1e3 / (MU0 * mur)) * l + (value / 1e3 / MU0) * g)}\\ \\mathrm{A} = NI = ${n * i}\\ \\mathrm{A}$. ✓`,
@@ -2420,7 +2420,7 @@ The quantity $NI$ is the **magnetomotive force**, in ampere-turns; most of it is
 > **Watch out.** Convert the field to tesla and the lengths to metres before dividing by $\\mu_0$.`,
     `把磁路反过来用就能设计磁铁：要在气隙中得到磁场 $B$，
 
-$$NI = B\\left(\\frac{g}{\\mu_0} + \\frac{l}{\\mu_0\\mu_r}\\right), \\qquad I = \\frac{B(g + l/\\mu_r)}{\\mu_0N}。$$
+$$NI = B\\left(\\frac{g}{\\mu_0} + \\frac{l}{\\mu_0\\mu_r}\\right), \\qquad I = \\frac{B(g + l/\\mu_r)}{\\mu_0N}$$
 
 $NI$ 叫做**磁动势**，单位是安匝；其中大部分用于驱动磁通穿过气隙。
 
@@ -2451,7 +2451,7 @@ $NI$ 叫做**磁动势**，单位是安匝；其中大部分用于驱动磁通�
       ],
       reason: t(
         `$$NI = \\frac{B(g + l/\\mu_r)}{\\mu_0} = \\frac{${sh(b)} \\times ${sh(g + l / mur)}}{4\\pi \\times 10^{-7}} = ${sh(value * n)}\\ \\mathrm{A}, \\qquad I = \\frac{${sh(value * n)}}{${n}} = ${qv(value, "A")}.$$`,
-        `$$NI = \\frac{B(g + l/\\mu_r)}{\\mu_0} = \\frac{${sh(b)} \\times ${sh(g + l / mur)}}{4\\pi \\times 10^{-7}} = ${sh(value * n)}\\ \\mathrm{A}, \\qquad I = \\frac{${sh(value * n)}}{${n}} = ${qv(value, "A")}。$$`,
+        `$$NI = \\frac{B(g + l/\\mu_r)}{\\mu_0} = \\frac{${sh(b)} \\times ${sh(g + l / mur)}}{4\\pi \\times 10^{-7}} = ${sh(value * n)}\\ \\mathrm{A}, \\qquad I = \\frac{${sh(value * n)}}{${n}} = ${qv(value, "A")}$$`,
       ),
       check: t(
         `Of the $${sh(value * n)}$ ampere-turns, the gap takes $\\frac{Bg}{\\mu_0} = ${sh((b * g) / MU0)}$, that is $${sh((100 * g) / (g + l / mur))}\\%$. ✓`,
@@ -2491,7 +2491,7 @@ Even a field that runs nearly along the surface inside the iron leaves it close 
 > **Watch out.** It is the tangents that scale, by $\\mu_r$, not the sines; and going into air the angle gets **smaller**.`,
     `从铁（$\\mu_r$）进入空气（$\\mu_r = 1$）：
 
-$$\\tan\\theta_{\\text{空气}} = \\frac{\\tan\\theta_{\\text{铁}}}{\\mu_r}。$$
+$$\\tan\\theta_{\\text{空气}} = \\frac{\\tan\\theta_{\\text{铁}}}{\\mu_r}$$
 
 即使在铁中几乎沿表面走的磁场，离开时也接近法线。所以电磁铁的磁极把磁场径直送过气隙。
 
@@ -2524,7 +2524,7 @@ $$\\tan\\theta_{\\text{空气}} = \\frac{\\tan\\theta_{\\text{铁}}}{\\mu_r}。$
       ],
       reason: t(
         `$$\\tan\\theta_{\\text{air}} = \\frac{\\tan${th}^{\\circ}}{${mur}} = \\frac{${sh(tanIron)}}{${mur}} = ${sh(tanIron / mur)}, \\qquad \\theta_{\\text{air}} = ${qv(value, "°")}.$$`,
-        `$$\\tan\\theta_{\\text{空气}} = \\frac{\\tan${th}^{\\circ}}{${mur}} = \\frac{${sh(tanIron)}}{${mur}} = ${sh(tanIron / mur)}, \\qquad \\theta_{\\text{空气}} = ${qv(value, "°")}。$$`,
+        `$$\\tan\\theta_{\\text{空气}} = \\frac{\\tan${th}^{\\circ}}{${mur}} = \\frac{${sh(tanIron)}}{${mur}} = ${sh(tanIron / mur)}, \\qquad \\theta_{\\text{空气}} = ${qv(value, "°")}$$`,
       ),
       check: t(
         `$B^{\\perp}$ is shared and $H^{\\parallel}$ is shared, so $\\frac{B_{\\text{air}}^{\\parallel}}{B^{\\perp}} = \\frac{1}{\\mu_r}\\frac{B_{\\text{iron}}^{\\parallel}}{B^{\\perp}}$: the field in air leans $${mur}$ times less in tangent. ✓`,
@@ -2639,7 +2639,7 @@ $$p = \\varepsilon_0EB\\sin\\alpha\\,V，$$
       ],
       reason: t(
         `$$p = \\varepsilon_0EB\\sin\\alpha\\,V = 8.85 \\times 10^{-12} \\times ${sh(eK * 1e3)} \\times ${b} \\times \\sin${alpha}^{\\circ} \\times ${sh(vol)} = ${qv(value, "nN·s")}.$$`,
-        `$$p = \\varepsilon_0EB\\sin\\alpha\\,V = 8.85 \\times 10^{-12} \\times ${sh(eK * 1e3)} \\times ${b} \\times \\sin${alpha}^{\\circ} \\times ${sh(vol)} = ${qv(value, "nN·s")}。$$`,
+        `$$p = \\varepsilon_0EB\\sin\\alpha\\,V = 8.85 \\times 10^{-12} \\times ${sh(eK * 1e3)} \\times ${b} \\times \\sin${alpha}^{\\circ} \\times ${sh(vol)} = ${qv(value, "nN·s")}$$`,
       ),
       check: t(
         `As $\\frac{S}{c^{2}}V$: $S = \\frac{EB\\sin\\alpha}{\\mu_0} = ${sh((eK * 1e3 * b * s) / MU0)}\\ \\mathrm{W/m^2}$, and $\\frac{SV}{c^{2}} = ${sh((((eK * 1e3 * b * s) / MU0) * vol * 1e9) / (C * C))}\\ \\mathrm{nN \\cdot s}$, the same since $\\varepsilon_0\\mu_0 = \\frac{1}{c^{2}}$. ✓`,
@@ -2679,7 +2679,7 @@ Connect the plates through a wire across the gap and the discharge current $I$ f
 > **Watch out.** The plate area cancels. The gap goes in metres; the result is independent of how fast the capacitor discharges.`,
     `电荷为 $Q$、间距为 $d$ 的平行板电容器处在沿板方向的均匀 $\\vec B$ 中。板间 $E = \\frac{Q}{\\varepsilon_0A}$，所以场中含有
 
-$$p = \\varepsilon_0EB(Ad) = QBd。$$
+$$p = \\varepsilon_0EB(Ad) = QBd$$
 
 用横跨间隙的导线把两板接通，放电电流 $I$ 受力 $IdB$；整个放电过程的冲量为 $QdB$，恰好等于场原来含有的动量。
 
@@ -2707,7 +2707,7 @@ $$p = \\varepsilon_0EB(Ad) = QBd。$$
       ],
       reason: t(
         `$$J = \\int IdB\\,dt = QdB = ${sh(qUc * 1e-6)} \\times ${sh(dMm / 1000)} \\times ${b} = ${qv(value, "nN·s")}.$$`,
-        `$$J = \\int IdB\\,dt = QdB = ${sh(qUc * 1e-6)} \\times ${sh(dMm / 1000)} \\times ${b} = ${qv(value, "nN·s")}。$$`,
+        `$$J = \\int IdB\\,dt = QdB = ${sh(qUc * 1e-6)} \\times ${sh(dMm / 1000)} \\times ${b} = ${qv(value, "nN·s")}$$`,
       ),
       check: t(
         `For plates of $1\\ \\mathrm{m^2}$: $E = \\frac{Q}{\\varepsilon_0A} = ${sh((qUc * 1e-6) / EPS0)}\\ \\mathrm{V/m}$ and $\\varepsilon_0EB(Ad) = ${sh(EPS0 * ((qUc * 1e-6) / EPS0) * b * (dMm / 1000) * 1e9)}\\ \\mathrm{nN \\cdot s}$; any other area gives the same. ✓`,
@@ -2747,7 +2747,7 @@ The angular momentum was stored in the static fields: the charge's radial $\\vec
 > **Watch out.** Only the flux inside the solenoid counts, so it is $a^{2}$, not $b^{2}$. The shell's radius cancels.`,
     `半径为 $a$ 的长螺线管内有磁场 $B$。它外面一个半径 $b > a$ 的同轴圆筒带电 $Q$，可以自由转动。关断电流时，减小的磁通 $\\pi a^{2}B$ 在圆筒处感应出环向电场 $E \\cdot 2\\pi b = \\pi a^{2}\\frac{dB}{dt}$，它的力矩 $QEb$ 使圆筒转起来：
 
-$$L = \\int QEb\\,dt = \\frac{QBa^{2}}{2}。$$
+$$L = \\int QEb\\,dt = \\frac{QBa^{2}}{2}$$
 
 角动量原本储存在静态场中：电荷的径向 $\\vec E$ 与螺线管的 $\\vec B$ 相交。
 
@@ -2784,7 +2784,7 @@ $$L = \\int QEb\\,dt = \\frac{QBa^{2}}{2}。$$
       ],
       reason: t(
         `$$L = \\frac{QBa^{2}}{2} = \\frac{${sh(qUc * 1e-6)} \\times ${b} \\times (${sh(a)})^{2}}{2} = ${qv(value, "kg·m^2/s")}.$$`,
-        `$$L = \\frac{QBa^{2}}{2} = \\frac{${sh(qUc * 1e-6)} \\times ${b} \\times (${sh(a)})^{2}}{2} = ${qv(value, "kg·m^2/s")}。$$`,
+        `$$L = \\frac{QBa^{2}}{2} = \\frac{${sh(qUc * 1e-6)} \\times ${b} \\times (${sh(a)})^{2}}{2} = ${qv(value, "kg·m^2/s")}$$`,
       ),
       check: t(
         `Units: $\\mathrm{C \\cdot T \\cdot m^2} = \\mathrm{C \\cdot \\frac{N \\cdot s}{C \\cdot m} \\cdot m^2} = \\mathrm{N \\cdot m \\cdot s} = \\mathrm{kg \\cdot m^2/s}$. The answer is the same whatever $b$ is, $${bCm}\\ \\mathrm{cm}$ here. ✓`,
@@ -2838,7 +2838,7 @@ $$\\sigma = \\frac{8\\pi}{3}\\left(\\frac{q^{2}}{4\\pi\\varepsilon_0 mc^{2}}\\ri
 for the electron, with $r_e = 2.82 \\times 10^{-15}\\ \\mathrm{m}$. A charge bound in a molecule, driven far below its natural frequency, scatters as $\\omega^{4}$ instead: **Rayleigh** scattering.`,
   `波照到电荷上使它振动，振动的电荷像偶极子一样辐射，把能量送往别的方向：波被**散射**了。散射功率等于入射强度乘以**截面** $\\sigma$，即电荷看起来挡住的面积：
 
-$$P = \\sigma I。$$
+$$P = \\sigma I$$
 
 对质量为 $m$ 的自由电荷 $q$，拉莫尔公式给出与频率无关的**汤姆孙**截面：
 
@@ -2877,7 +2877,7 @@ That is how far light travels, on average, between scatterings. In the Sun's int
 > **Watch out.** The cross section is $\\frac{8\\pi}{3}r_e^{2}$, not $r_e^{2}$ or $\\pi r_e^{2}$. Keep the density per cubic **metre**.`,
     `在每单位体积有 $n$ 个自由电子的气体中，光束经过薄层 $dx$ 损失 $n\\sigma_T\\,dx$ 的份额，按 $e^{-x/\\ell}$ 衰减，**平均自由程**为
 
-$$\\ell = \\frac{1}{n\\sigma_T}。$$
+$$\\ell = \\frac{1}{n\\sigma_T}$$
 
 这是光在两次散射之间平均走过的距离。太阳内部它不到一毫米，所以光要很久才能逃出来。
 
@@ -2906,7 +2906,7 @@ $$\\ell = \\frac{1}{n\\sigma_T}。$$
       ],
       reason: t(
         `$$\\ell = \\frac{1}{n\\sigma_T} = \\frac{1}{${sh(n)} \\times 6.65 \\times 10^{-29}} = ${sh(value * 1000)}\\ \\mathrm{m} = ${qv(value, "km")}.$$`,
-        `$$\\ell = \\frac{1}{n\\sigma_T} = \\frac{1}{${sh(n)} \\times 6.65 \\times 10^{-29}} = ${sh(value * 1000)}\\ \\mathrm{m} = ${qv(value, "km")}。$$`,
+        `$$\\ell = \\frac{1}{n\\sigma_T} = \\frac{1}{${sh(n)} \\times 6.65 \\times 10^{-29}} = ${sh(value * 1000)}\\ \\mathrm{m} = ${qv(value, "km")}$$`,
       ),
       check: t(
         `$n\\sigma_T\\ell = ${sh(n)} \\times 6.65 \\times 10^{-29} \\times ${sh(value * 1000)} = 1$: one scattering, on average, per mean free path. ✓`,
@@ -2946,7 +2946,7 @@ Heavy particles barely scatter light: a proton's cross section is about $3 \\tim
 > **Watch out.** The charge enters to the **fourth** power and the mass to the second: $q^{2}$ in the radius, then the radius squared.`,
     `汤姆孙截面正比于 $\\left(\\frac{q^{2}}{m}\\right)^{2}$。电荷为 $Ze$、质量为 $m$ 的粒子与电子相比：
 
-$$\\frac{\\sigma}{\\sigma_T} = Z^{4}\\left(\\frac{m_e}{m}\\right)^{2}。$$
+$$\\frac{\\sigma}{\\sigma_T} = Z^{4}\\left(\\frac{m_e}{m}\\right)^{2}$$
 
 重粒子几乎不散射光：质子的截面约为电子的 $3 \\times 10^{-7}$，所以等离子体中起散射作用的是电子。
 
@@ -2974,7 +2974,7 @@ $$\\frac{\\sigma}{\\sigma_T} = Z^{4}\\left(\\frac{m_e}{m}\\right)^{2}。$$
       ],
       reason: t(
         `$$\\frac{\\sigma}{\\sigma_T} = Z^{4}\\left(\\frac{m_e}{m}\\right)^{2} = \\frac{${z ** 4}}{${mass}^{2}} = ${sh(value)}.$$`,
-        `$$\\frac{\\sigma}{\\sigma_T} = Z^{4}\\left(\\frac{m_e}{m}\\right)^{2} = \\frac{${z ** 4}}{${mass}^{2}} = ${sh(value)}。$$`,
+        `$$\\frac{\\sigma}{\\sigma_T} = Z^{4}\\left(\\frac{m_e}{m}\\right)^{2} = \\frac{${z ** 4}}{${mass}^{2}} = ${sh(value)}$$`,
       ),
       check: t(
         `In square metres that is $${sh(value * SIGMA_T)}\\ \\mathrm{m^2}$, far below the electron's $6.65 \\times 10^{-29}\\ \\mathrm{m^2}$, as a particle ${sh(mass)} times heavier must give. ✓`,
@@ -3040,7 +3040,7 @@ That is why the sky is blue and the setting Sun red: blue light is scattered sev
 > **Watch out.** The power goes as the **fourth** power, and shorter wavelengths scatter **more**.`,
       `在远低于共振频率处被驱动的束缚电子，振幅几乎与频率无关，所以它的加速度以及辐射的场按 $\\omega^{2}$ 增大，散射功率按 $\\omega^{4}$ 增大：
 
-$$\\frac{P_1}{P_2} = \\left(\\frac{\\omega_1}{\\omega_2}\\right)^{4} = \\left(\\frac{\\lambda_2}{\\lambda_1}\\right)^{4}。$$
+$$\\frac{P_1}{P_2} = \\left(\\frac{\\omega_1}{\\omega_2}\\right)^{4} = \\left(\\frac{\\lambda_2}{\\lambda_1}\\right)^{4}$$
 
 所以天空是蓝的，落日是红的：蓝光被散射的强度是红光的好几倍。
 
@@ -3066,7 +3066,7 @@ $$\\frac{P_1}{P_2} = \\left(\\frac{\\omega_1}{\\omega_2}\\right)^{4} = \\left(\\
         ],
         reason: t(
           `$$\\frac{P_{${l1}}}{P_{${l2}}} = \\left(\\frac{${l2}}{${l1}}\\right)^{4} = (${sh(l2 / l1, 4)})^{4} = ${sh(value)}.$$`,
-          `$$\\frac{P_{${l1}}}{P_{${l2}}} = \\left(\\frac{${l2}}{${l1}}\\right)^{4} = (${sh(l2 / l1, 4)})^{4} = ${sh(value)}。$$`,
+          `$$\\frac{P_{${l1}}}{P_{${l2}}} = \\left(\\frac{${l2}}{${l1}}\\right)^{4} = (${sh(l2 / l1, 4)})^{4} = ${sh(value)}$$`,
         ),
         check: t(
           `The two wavelengths differ by a factor $${sh(l2 / l1)}$; raising it to the fourth power gives the larger ratio $${sh(value)}$, and the shorter wavelength wins. ✓`,
@@ -3114,7 +3114,7 @@ $$E = \\frac{kq}{r^{2}}\\,\\frac{1 - \\beta^{2}}{(1 - \\beta^{2}\\sin^{2}\\theta
 The field is squashed into a pancake: weaker ahead and behind, stronger to the sides. It follows from the Coulomb field in the charge's own frame by a Lorentz transformation.`,
   `以恒定速度 $v = \\beta c$ 运动的电荷 $q$，电场仍从它的**当前**位置沿直线向外，但不再各向相同。在距离 $r$、与运动方向成 $\\theta$ 角处，
 
-$$E = \\frac{kq}{r^{2}}\\,\\frac{1 - \\beta^{2}}{(1 - \\beta^{2}\\sin^{2}\\theta)^{3/2}}。$$
+$$E = \\frac{kq}{r^{2}}\\,\\frac{1 - \\beta^{2}}{(1 - \\beta^{2}\\sin^{2}\\theta)^{3/2}}$$
 
 场被压成薄饼状：前方和后方变弱，两侧变强。它由电荷自身参考系中的库仑场经洛伦兹变换得到。`,
 );
@@ -3152,7 +3152,7 @@ The field to the side is stronger by $\\gamma$. In the charge's frame it is $\\f
 > **Watch out.** Sideways the field grows by $\\gamma$, not $\\gamma^{2}$; it is ahead that it shrinks by $\\gamma^{2}$.`,
     `在 $\\theta = 90^{\\circ}$，即电荷侧旁，$\\sin^{2}\\theta = 1$，
 
-$$E_{\\perp} = \\frac{kq}{r^{2}}\\,\\frac{1 - \\beta^{2}}{(1 - \\beta^{2})^{3/2}} = \\gamma\\frac{kq}{r^{2}}。$$
+$$E_{\\perp} = \\frac{kq}{r^{2}}\\,\\frac{1 - \\beta^{2}}{(1 - \\beta^{2})^{3/2}} = \\gamma\\frac{kq}{r^{2}}$$
 
 侧旁的场增强为 $\\gamma$ 倍。在电荷自身的参考系中它是 $\\frac{kq}{r^{2}}$，变换到电荷运动的参考系时，横向电场乘以 $\\gamma$。
 
@@ -3189,7 +3189,7 @@ $$E_{\\perp} = \\frac{kq}{r^{2}}\\,\\frac{1 - \\beta^{2}}{(1 - \\beta^{2})^{3/2}
 $$E_{\\perp} = \\gamma\\frac{kq}{r^{2}} = ${qv(value, "kV/m")}.$$`,
         `$\\gamma = \\frac{1}{\\sqrt{1 - ${b}^{2}}} = ${sh(g)}$，$\\frac{kq}{r^{2}} = ${sh(e0)}\\ \\mathrm{kV/m}$，所以
 
-$$E_{\\perp} = \\gamma\\frac{kq}{r^{2}} = ${qv(value, "kV/m")}。$$`,
+$$E_{\\perp} = \\gamma\\frac{kq}{r^{2}} = ${qv(value, "kV/m")}$$`,
       ),
       check: t(
         `As $\\beta \\to 0$, $\\gamma \\to 1$ and the field returns to Coulomb's $${sh(e0)}\\ \\mathrm{kV/m}$; at $${b}c$ it is $${sh(g)}$ times that. ✓`,
@@ -3213,7 +3213,7 @@ The ratio of the field to the side to the field ahead, at the same distance, is 
 > **Watch out.** The distance is from where the charge **is now**, not from where it was when a signal left it. The factor ahead is $\\frac{1}{\\gamma^{2}}$, not $\\frac{1}{\\gamma}$.`,
     `在 $\\theta = 0$，即正前方或正后方，$\\sin\\theta = 0$，
 
-$$E_{\\parallel} = (1 - \\beta^{2})\\frac{kq}{r^{2}} = \\frac{1}{\\gamma^{2}}\\frac{kq}{r^{2}}。$$
+$$E_{\\parallel} = (1 - \\beta^{2})\\frac{kq}{r^{2}} = \\frac{1}{\\gamma^{2}}\\frac{kq}{r^{2}}$$
 
 同一距离处侧旁的场与前方的场之比为 $\\gamma^{3}$。
 
@@ -3242,7 +3242,7 @@ $$E_{\\parallel} = (1 - \\beta^{2})\\frac{kq}{r^{2}} = \\frac{1}{\\gamma^{2}}\\f
 $$E_{\\parallel} = (1 - \\beta^{2})\\frac{kq}{r^{2}} = ${qv(value, "kV/m")}.$$`,
         `$1 - \\beta^{2} = 1 - ${b}^{2} = ${sh(1 - b * b)}$，$\\frac{kq}{r^{2}} = ${sh(e0)}\\ \\mathrm{kV/m}$，所以
 
-$$E_{\\parallel} = (1 - \\beta^{2})\\frac{kq}{r^{2}} = ${qv(value, "kV/m")}。$$`,
+$$E_{\\parallel} = (1 - \\beta^{2})\\frac{kq}{r^{2}} = ${qv(value, "kV/m")}$$`,
       ),
       check: t(
         `At the same distance to the side the field is $\\gamma\\frac{kq}{r^{2}} = ${sh(g * e0)}\\ \\mathrm{kV/m}$, and the field ahead is smaller by a factor $\\gamma^{3} = ${sh(g ** 3)}$. ✓`,
@@ -3314,7 +3314,7 @@ The field passes from weaker than Coulomb's to stronger at the angle where $(1 -
 $$E = ${sh(e0)} \\times \\frac{${sh(1 - b * b)}}{(${sh(1 - b * b * s2)})^{3/2}} = ${qv(value, "kV/m")}.$$`,
         `$\\frac{kq}{r^{2}} = ${sh(e0)}\\ \\mathrm{kV/m}$，$1 - \\beta^{2} = ${sh(1 - b * b)}$，$1 - \\beta^{2}\\sin^{2}${th}^{\\circ} = ${sh(1 - b * b * s2)}$，所以
 
-$$E = ${sh(e0)} \\times \\frac{${sh(1 - b * b)}}{(${sh(1 - b * b * s2)})^{3/2}} = ${qv(value, "kV/m")}。$$`,
+$$E = ${sh(e0)} \\times \\frac{${sh(1 - b * b)}}{(${sh(1 - b * b * s2)})^{3/2}} = ${qv(value, "kV/m")}$$`,
       ),
       check: t(
         `The factor $${sh(factor)}$ lies between the value ahead, $1 - \\beta^{2} = ${sh(1 - b * b)}$, and the value to the side, $\\gamma = ${sh(gammaOf(b))}$. ✓`,
@@ -3439,7 +3439,7 @@ $$r = \\frac{p}{eB} = \\frac{pc}{ecB}, \\qquad r\\,[\\mathrm{m}] = \\frac{pc\\,[
 $$r = \\frac{${sh(pc)} \\times 10^{6}}{3 \\times 10^{8} \\times ${b}} = ${sh(value / 100)}\\ \\mathrm{m} = ${qv(value, "cm")}.$$`,
         `$$pc = \\sqrt{K^{2} + 2Kmc^{2}} = \\sqrt{${k}^{2} + 2 \\times ${k} \\times ${m}} = ${sh(pc)}\\ \\mathrm{MeV}，$$
 
-$$r = \\frac{${sh(pc)} \\times 10^{6}}{3 \\times 10^{8} \\times ${b}} = ${sh(value / 100)}\\ \\mathrm{m} = ${qv(value, "cm")}。$$`,
+$$r = \\frac{${sh(pc)} \\times 10^{6}}{3 \\times 10^{8} \\times ${b}} = ${sh(value / 100)}\\ \\mathrm{m} = ${qv(value, "cm")}$$`,
       ),
       check: t(
         `$E = K + mc^{2} = ${sh(k + m)}\\ \\mathrm{MeV}$, and $\\sqrt{E^{2} - (mc^{2})^{2}} = ${sh(Math.sqrt((k + m) ** 2 - m * m))}\\ \\mathrm{MeV} = pc$. ✓`,
@@ -3463,7 +3463,7 @@ At low energy it is the classical cyclotron frequency; as the energy rises it fa
 > **Watch out.** $\\gamma$ divides the frequency. And $\\frac{|q|B}{\\gamma m}$ is the angular frequency $\\omega$; divide by $2\\pi$ for $f$.`,
     `绕一圈的时间为 $\\frac{2\\pi r}{v} = \\frac{2\\pi\\gamma m}{|q|B}$，所以频率为
 
-$$f = \\frac{|q|B}{2\\pi\\gamma m}, \\qquad \\gamma = 1 + \\frac{K}{mc^{2}}。$$
+$$f = \\frac{|q|B}{2\\pi\\gamma m}, \\qquad \\gamma = 1 + \\frac{K}{mc^{2}}$$
 
 低能时它就是经典回旋频率；能量升高时它减小为 $\\frac{1}{\\gamma}$。固定频率的回旋加速器因此会失步，所以同步回旋加速器要把频率逐渐调低。
 
@@ -3495,7 +3495,7 @@ $$f = \\frac{|q|B}{2\\pi\\gamma m}, \\qquad \\gamma = 1 + \\frac{K}{mc^{2}}。$$
 $$f = \\frac{eB}{2\\pi\\gamma m} = \\frac{${sh(f0)}}{${sh(g)}} = ${qv(value, unit)}.$$`,
         `$\\gamma = 1 + \\frac{${k}}{${m}} = ${sh(g)}$，$\\frac{eB}{2\\pi m} = ${qv(f0, unit)}$，所以
 
-$$f = \\frac{eB}{2\\pi\\gamma m} = \\frac{${sh(f0)}}{${sh(g)}} = ${qv(value, unit)}。$$`,
+$$f = \\frac{eB}{2\\pi\\gamma m} = \\frac{${sh(f0)}}{${sh(g)}} = ${qv(value, unit)}$$`,
       ),
       check: t(
         `From the speed: $\\beta = \\sqrt{1 - 1/\\gamma^{2}} = ${sh(Math.sqrt(1 - 1 / (g * g)))}$ and $r = \\frac{pc}{300B}$, so $\\frac{v}{2\\pi r} = ${sh((Math.sqrt(1 - 1 / (g * g)) * C) / (2 * Math.PI * ((Math.sqrt(k * k + 2 * k * m) * 1e6) / (C * b))) / unitScale)}\\ \\mathrm{${unit}}$. ✓`,
@@ -3537,11 +3537,11 @@ $$B\\rho\\,[\\mathrm{T \\cdot m}] = \\frac{10^{9}}{c}\\frac{p\\,[\\mathrm{GeV}/c
 > **Watch out.** Divide by the charge number $Z$: an ion with more charge is easier to bend at the same momentum. The factor is $3.33$, not $0.3$; $0.3$ goes the other way, $p = 0.3ZB\\rho$.`,
     `加速器物理学家用**磁刚度**描述束流有多难偏转，即所需的磁场与半径之积：
 
-$$B\\rho = \\frac{p}{Ze}。$$
+$$B\\rho = \\frac{p}{Ze}$$
 
 $p$ 以 GeV/$c$ 为单位时，$p = \\frac{p\\,[\\mathrm{GeV}] \\times 10^{9}e}{c}$，所以
 
-$$B\\rho\\,[\\mathrm{T \\cdot m}] = \\frac{10^{9}}{c}\\frac{p\\,[\\mathrm{GeV}/c]}{Z} = 3.33\\,\\frac{p\\,[\\mathrm{GeV}/c]}{Z}。$$
+$$B\\rho\\,[\\mathrm{T \\cdot m}] = \\frac{10^{9}}{c}\\frac{p\\,[\\mathrm{GeV}/c]}{Z} = 3.33\\,\\frac{p\\,[\\mathrm{GeV}/c]}{Z}$$
 
 > **注意。** 要除以电荷数 $Z$：同样的动量，电荷多的离子更容易偏转。因子是 $3.33$ 而不是 $0.3$；$0.3$ 用于反过来的式子 $p = 0.3ZB\\rho$。`,
   ),
@@ -3563,7 +3563,7 @@ $$B\\rho\\,[\\mathrm{T \\cdot m}] = \\frac{10^{9}}{c}\\frac{p\\,[\\mathrm{GeV}/c
       ],
       reason: t(
         `$$B\\rho = \\frac{10^{9}}{3 \\times 10^{8}} \\times \\frac{${p}}{${z}} = ${qv(value, "T·m")}.$$`,
-        `$$B\\rho = \\frac{10^{9}}{3 \\times 10^{8}} \\times \\frac{${p}}{${z}} = ${qv(value, "T·m")}。$$`,
+        `$$B\\rho = \\frac{10^{9}}{3 \\times 10^{8}} \\times \\frac{${p}}{${z}} = ${qv(value, "T·m")}$$`,
       ),
       check: t(
         `In SI units $p = \\frac{${p} \\times 10^{9} \\times 1.6 \\times 10^{-19}}{3 \\times 10^{8}} = ${sh((p * 1e9 * E_CHARGE) / C)}\\ \\mathrm{kg \\cdot m/s}$, and $\\frac{p}{Ze} = ${sh((p * 1e9 * E_CHARGE) / C / (z * E_CHARGE))}\\ \\mathrm{T \\cdot m}$. ✓`,
@@ -3644,7 +3644,7 @@ The part along $\\vec B$ simply accelerates the particle along the field lines.
 > **Watch out.** Put $E$ in V/m and $B$ in T before dividing. The drift does not depend on $q$ or $m$, so electrons and ions drift together.`,
     `若 $\\vec E$ 与 $\\vec B$ 成 $\\alpha$ 角，只有它垂直于 $\\vec B$ 的部分引起漂移：
 
-$$v_d = \\frac{E\\sin\\alpha}{B}。$$
+$$v_d = \\frac{E\\sin\\alpha}{B}$$
 
 沿 $\\vec B$ 的部分只是使粒子沿磁感线加速。
 
@@ -3681,7 +3681,7 @@ $$v_d = \\frac{E\\sin\\alpha}{B}。$$
 $$v_d = \\frac{E_{\\perp}}{B} = \\frac{${sh(eK * 1e3 * s)}}{${sh(bmT / 1000)}} = ${sh(value * 1000)}\\ \\mathrm{m/s} = ${qv(value, "km/s")}.$$`,
         `$E_{\\perp} = ${eK}\\sin${alpha}^{\\circ} = ${sh(eK * s)}\\ \\mathrm{kV/m}$，所以
 
-$$v_d = \\frac{E_{\\perp}}{B} = \\frac{${sh(eK * 1e3 * s)}}{${sh(bmT / 1000)}} = ${sh(value * 1000)}\\ \\mathrm{m/s} = ${qv(value, "km/s")}。$$`,
+$$v_d = \\frac{E_{\\perp}}{B} = \\frac{${sh(eK * 1e3 * s)}}{${sh(bmT / 1000)}} = ${sh(value * 1000)}\\ \\mathrm{m/s} = ${qv(value, "km/s")}$$`,
       ),
       check: t(
         `At $v_d$ the magnetic force cancels the electric one: $qv_dB = q \\times ${sh(value * 1000)} \\times ${sh(bmT / 1000)} = q \\times ${sh(value * 1000 * (bmT / 1000))}\\ \\mathrm{V/m} = qE_{\\perp}$. It is far below $c$. ✓`,
@@ -3721,7 +3721,7 @@ So $B' = \\sqrt{B^{2} - \\frac{E^{2}}{c^{2}}}$, which agrees with the invariant 
 > **Watch out.** The field in the drift frame is **smaller** than $B$, by $\\frac{1}{\\gamma}$, not $\\frac{1}{\\gamma^{2}}$.`,
     `把场变换到以 $v_d = \\frac{E}{B}$ 运动的参考系，$\\beta = \\frac{E}{cB}$：
 
-$$E' = \\gamma(E - v_dB) = 0, \\qquad B' = \\gamma\\left(B - \\frac{v_dE}{c^{2}}\\right) = \\gamma B(1 - \\beta^{2}) = \\frac{B}{\\gamma}。$$
+$$E' = \\gamma(E - v_dB) = 0, \\qquad B' = \\gamma\\left(B - \\frac{v_dE}{c^{2}}\\right) = \\gamma B(1 - \\beta^{2}) = \\frac{B}{\\gamma}$$
 
 所以 $B' = \\sqrt{B^{2} - \\frac{E^{2}}{c^{2}}}$，与不变量 $B^{2} - \\frac{E^{2}}{c^{2}}$ 在一切参考系中相同一致。
 
@@ -3750,7 +3750,7 @@ $$E' = \\gamma(E - v_dB) = 0, \\qquad B' = \\gamma\\left(B - \\frac{v_dE}{c^{2}}
 $$B' = \\frac{B}{\\gamma} = \\frac{${b}}{${sh(g)}} = ${qv(value, "mT")}.$$`,
         `$\\beta = \\frac{E}{cB} = \\frac{${sh(eM * 1e6)}}{3 \\times 10^{8} \\times ${b}} = ${sh(beta)}$，$\\gamma = ${sh(g)}$，所以
 
-$$B' = \\frac{B}{\\gamma} = \\frac{${b}}{${sh(g)}} = ${qv(value, "mT")}。$$`,
+$$B' = \\frac{B}{\\gamma} = \\frac{${b}}{${sh(g)}} = ${qv(value, "mT")}$$`,
       ),
       check: t(
         `The invariant: $\\sqrt{B^{2} - E^{2}/c^{2}} = \\sqrt{${b}^{2} - ${sh(((eM * 1e6) / C) ** 2)}} = ${sh(Math.sqrt(b * b - ((eM * 1e6) / C) ** 2) * 1000)}\\ \\mathrm{mT}$. ✓`,
@@ -3790,7 +3790,7 @@ In the lab the circle rolls along at $v_d$: a cycloid. The particle moves out al
 > **Watch out.** The farthest point is a **diameter**, $2r$, away. $B$ enters squared: once from $v_d = \\frac{E}{B}$ and once from the radius.`,
     `从静止释放的粒子，在漂移参考系中速度为 $-\\vec v_d$，所以在那里以速率 $v_d$ 绕圈，半径为
 
-$$r = \\frac{mv_d}{|q|B} = \\frac{mE}{|q|B^{2}}。$$
+$$r = \\frac{mv_d}{|q|B} = \\frac{mE}{|q|B^{2}}$$
 
 在实验室中这个圆以 $v_d$ 向前滚动：轨迹是摆线。粒子沿 $\\vec E$（负电荷则逆着 $\\vec E$）移出，最远离开出发处 $2r$，瞬时停住，再返回，同时继续漂移。
 
@@ -3823,7 +3823,7 @@ $$r = \\frac{mv_d}{|q|B} = \\frac{mE}{|q|B^{2}}。$$
 $$2r = \\frac{2mE}{eB^{2}} = ${qv(value, "mm")}.$$`,
         `$v_d = \\frac{E}{B} = ${sh(e / b)}\\ \\mathrm{m/s}$，$r = \\frac{mv_d}{eB} = ${sh(((m * (e / b)) / (E_CHARGE * b)) * 1000)}\\ \\mathrm{mm}$，所以最远点为
 
-$$2r = \\frac{2mE}{eB^{2}} = ${qv(value, "mm")}。$$`,
+$$2r = \\frac{2mE}{eB^{2}} = ${qv(value, "mm")}$$`,
       ),
       check: t(
         `Energy: at the farthest point the particle moves at $2v_d$, and $\\frac{1}{2}m(2v_d)^{2} = ${sh(0.5 * m * (2 * (e / b)) ** 2)}\\ \\mathrm{J}$ equals $eE \\cdot 2r = ${sh(E_CHARGE * e * (value / 1000))}\\ \\mathrm{J}$, the work of the electric field. ✓`,

@@ -157,7 +157,7 @@ Mass is a property of the body itself: it does **not** change with its shape, it
 
 > **Watch out.** Getting bigger is not gaining mass. A heated rod or a swelling sealed bag takes more space, but contains the same matter.`,
     `物体所含物质的多少叫做**质量**。质量的国际单位是**千克**（$\\mathrm{kg}$），常用单位还有吨、克、毫克：
-$$1\\ \\mathrm{t} = 1000\\ \\mathrm{kg},\\quad 1\\ \\mathrm{kg} = 1000\\ \\mathrm{g},\\quad 1\\ \\mathrm{g} = 1000\\ \\mathrm{mg}。$$
+$$1\\ \\mathrm{t} = 1000\\ \\mathrm{kg},\\quad 1\\ \\mathrm{kg} = 1000\\ \\mathrm{g},\\quad 1\\ \\mathrm{g} = 1000\\ \\mathrm{mg}$$
 
 质量是物体本身的一种属性，它**不**随物体的形状、状态、温度和位置的改变而改变。一块巧克力无论熔化与否、在地球还是在月球上，质量都相同。
 
@@ -1434,7 +1434,7 @@ The same comparison can be made with densities ($\\frac{m}{V} < \\rho_{\\text{me
     `一个质量为 $m$、外部体积为 $V$ 的金属球，内部可能是空心的。金属本身所占的体积只有
 $$V_{\\text{金属}} = \\frac{m}{\\rho_{\\text{金属}}}，$$
 若 $V_{\\text{金属}} < V$，球是空心的，空心部分的体积为
-$$V_{\\text{空}} = V - \\frac{m}{\\rho_{\\text{金属}}}。$$
+$$V_{\\text{空}} = V - \\frac{m}{\\rho_{\\text{金属}}}$$
 
 也可以比较密度（$\\frac{m}{V} < \\rho_{\\text{金属}}$ 则为空心）或质量（$\\rho_{\\text{金属}} V > m$ 则为空心），但只有比较体积才能直接求出空心部分的大小。
 

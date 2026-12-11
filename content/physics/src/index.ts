@@ -980,6 +980,22 @@ import {
   temperatureAndInternalEnergy,
   thermodynamicProcesses,
 } from "./topics/thermal.ts";
+import {
+  arrheniusRates,
+  boseCondensatesInTraps,
+  braytonCycleAndGasTurbines,
+  densityOfStates,
+  effusion,
+  isingModelInTwoDimensions,
+  landauTheory,
+  nucleationAndSupercooling,
+  radiativeEquilibriumOfPlanets,
+  sedimentationAndCentrifuges,
+  stirlingCycle,
+  thermionicEmission,
+  theSchottkyAnomaly,
+  theThirdLawAndResidualEntropy,
+} from "./topics/thermal-statistical-5.ts";
 import { errorsInMeasurement, measurementAndUncertainty } from "./topics/uncertainty.ts";
 import { equationsOfUniformAcceleration, freeFall, stoppingDistance, thrownUpwards } from "./topics/uniform-acceleration.ts";
 import { convertingSpeedUnits, siUnitsAndPrefixes } from "./topics/units.ts";
@@ -1991,6 +2007,20 @@ export const physics: SubjectDef = {
     theDoublePendulum,
     hyperbolicOrbitsAndFlybys,
     inertialOscillationsAndGeostrophicWind,
+    stirlingCycle,
+    braytonCycleAndGasTurbines,
+    theThirdLawAndResidualEntropy,
+    theSchottkyAnomaly,
+    arrheniusRates,
+    sedimentationAndCentrifuges,
+    effusion,
+    radiativeEquilibriumOfPlanets,
+    densityOfStates,
+    boseCondensatesInTraps,
+    thermionicEmission,
+    landauTheory,
+    nucleationAndSupercooling,
+    isingModelInTwoDimensions,
     freeBodyDiagrams,
   ],
   courses: physicsCourses,

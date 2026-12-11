@@ -1191,7 +1191,7 @@ const fracPi = (x: number): string => {
 const omegaTex = (k: number): string => (k === 1 ? "\\pi" : `${k}\\pi`);
 /** shmTex writes x = A sin(kπt + φ) in cm. */
 const shmTex = (A: number, k: number, phi: string): string =>
-  `x = ${A}\\sin\\left(${omegaTex(k)}t${phi === "0" ? "" : ` + ${piTex(phi)}`}\\right)\\ \\mathrm{cm}`;
+  `x = ${A}\\sin\\left(${omegaTex(k)} t${phi === "0" ? "" : ` + ${piTex(phi)}`}\\right)\\ \\mathrm{cm}`;
 
 /** equations are the amplitude in cm, ω in units of π rad/s, the initial phase as a fraction of π, and whether the period or the frequency is asked. */
 const equations = [
@@ -1468,7 +1468,7 @@ Then the equation is $x = A\\sin(\\frac{2\\pi}{T}t + \\varphi)$.
       "振子两个周期内正弦形状的位移—时间图像。",
     );
     const omega = n(2).div(n(c.T));
-    const eqTex = `x = ${c.A}\\sin\\left(${omegaTex(omega.toNumber())}t${c.k === "zero" ? "" : ` + ${phaseTexOf[c.k]}`}\\right)\\ \\mathrm{cm}`;
+    const eqTex = `x = ${c.A}\\sin\\left(${omegaTex(omega.toNumber())} t${c.k === "zero" ? "" : ` + ${phaseTexOf[c.k]}`}\\right)\\ \\mathrm{cm}`;
     const start = {
       zero: t("At $t = 0$ the graph is at $x = 0$ and rising next", "$t = 0$ 时图像在 $x = 0$ 处，接着上升"),
       half: t(`At $t = 0$ the graph is at its top, $x = +${c.A}\\ \\mathrm{cm}$`, `$t = 0$ 时图像在最高点 $x = +${c.A}\\ \\mathrm{cm}$`),

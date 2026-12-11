@@ -150,7 +150,7 @@ A hollow body expands as if it were solid: the hole inside grows with it.
 > **Watch out.** For a volume use $\\beta = 3\\alpha$, not $\\alpha$. Convert the volume: $1\\ \\mathrm{cm^3} = 10^{-6}\\ \\mathrm{m^3}$.`,
     `固体在各个方向上都膨胀。边长为 $L$ 的立方体每条边变为 $L(1 + \\alpha\\Delta T)$，体积变为 $L^3(1 + \\alpha\\Delta T)^3 \\approx L^3(1 + 3\\alpha\\Delta T)$：
 
-$$\\Delta V = \\beta V_0\\,\\Delta T，\\qquad \\beta = 3\\alpha。$$
+$$\\Delta V = \\beta V_0\\,\\Delta T，\\qquad \\beta = 3\\alpha$$
 
 空心物体像实心的一样膨胀：内部的空腔也随之变大。
 
@@ -222,7 +222,7 @@ $$\\Delta V_{\\text{spill}} = (\\beta - 3\\alpha)V_0\\,\\Delta T.$$
 
 把装满液体的容器加热，两者都膨胀。容器内腔像实心体一样增大 $3\\alpha V_0\\Delta T$；液体增大 $\\beta V_0\\Delta T$。溢出的是两者之差：
 
-$$\\Delta V_{\\text{溢}} = (\\beta - 3\\alpha)V_0\\,\\Delta T。$$
+$$\\Delta V_{\\text{溢}} = (\\beta - 3\\alpha)V_0\\,\\Delta T$$
 
 > **注意。** 容器也会膨胀，受热后容积变大，所以溢出的比液体自身的膨胀量少。`,
   ),
@@ -377,7 +377,7 @@ Each $L/k$ is a layer's **thermal resistance** per unit area, and resistances in
 > **Watch out.** Add the resistances $L/k$, not the conductivities: one good insulating layer limits the flow, whatever the other is.`,
   `热量依次通过两层材料（如砖和泡沫）时，在稳定状态下**通过两层的功率 $P$ 相同**。每层需要的温度降为 $\\Delta T_i = P\\dfrac{L_i}{k_iA}$，各层的温度降之和等于总温差：
 
-$$P = \\frac{A\\,(T_h - T_c)}{\\dfrac{L_1}{k_1} + \\dfrac{L_2}{k_2}}。$$
+$$P = \\frac{A\\,(T_h - T_c)}{\\dfrac{L_1}{k_1} + \\dfrac{L_2}{k_2}}$$
 
 每个 $L/k$ 是该层单位面积的**热阻**；依次排列的热阻相加，就像串联的电阻。两层交界处的温度为 $T_h - P\\dfrac{L_1}{k_1A}$。
 
@@ -956,7 +956,7 @@ With $p$ in $10^5\\ \\mathrm{Pa}$ and $V$ in L, each unit of $pV$ is $10^5 \\tim
 > **Watch out.** The area under an adiabat is not that under an isotherm, $nRT\\ln(V_2/V_1)$: the adiabat (solid) falls more steeply than the isotherm (dashed).`,
     `气体做的功是 $p$-$V$ 曲线下的面积，$W = \\int p\\,dV$。沿绝热线 $p = p_1V_1^{\\gamma}/V^{\\gamma}$，积分得
 
-$$W_{\\text{气体}} = \\int_{V_1}^{V_2} p\\,dV = \\frac{p_1V_1 - p_2V_2}{\\gamma - 1}。$$
+$$W_{\\text{气体}} = \\int_{V_1}^{V_2} p\\,dV = \\frac{p_1V_1 - p_2V_2}{\\gamma - 1}$$
 
 由于没有热量交换，它等于内能的减少量 $-\\Delta U = nC_V(T_1 - T_2)$。膨胀时为正；压缩时为负，外界**对**气体做的功为 $\\dfrac{p_2V_2 - p_1V_1}{\\gamma - 1}$。
 
@@ -1063,11 +1063,11 @@ It is positive when the body warms and negative when it cools. The unit is J/K.
 > **Watch out.** The temperatures inside the logarithm must be in kelvins: $\\ln(80/20)$ in degrees Celsius is wrong.`,
     `物体的**熵**变，是沿可逆过程把它吸收的每一份热量除以吸热时的热力学温度再相加：
 
-$$\\Delta S = \\int \\frac{dQ}{T}。$$
+$$\\Delta S = \\int \\frac{dQ}{T}$$
 
 把质量为 $m$、比热容为 $c$ 的物体加热，$dQ = mc\\,dT$，所以
 
-$$\\Delta S = \\int_{T_1}^{T_2} \\frac{mc\\,dT}{T} = mc\\ln\\frac{T_2}{T_1}。$$
+$$\\Delta S = \\int_{T_1}^{T_2} \\frac{mc\\,dT}{T} = mc\\ln\\frac{T_2}{T_1}$$
 
 物体升温时为正，降温时为负。单位是 J/K。
 
@@ -1138,7 +1138,7 @@ Entropy depends only on the state, not on how the gas got there. In a **free exp
 > **Watch out.** A free expansion has $Q = 0$ but is not reversible, so $\\int dQ/T$ along it does not give $\\Delta S$. Use a reversible path between the same states.`,
     `理想气体**等温**膨胀时 $\\Delta U = 0$，吸收的热量等于对外做的功 $Q = nRT\\ln\\dfrac{V_2}{V_1}$，且都在同一温度 $T$ 下吸收：
 
-$$\\Delta S = \\frac{Q}{T} = nR\\ln\\frac{V_2}{V_1}。$$
+$$\\Delta S = \\frac{Q}{T} = nR\\ln\\frac{V_2}{V_1}$$
 
 熵只取决于状态，与气体如何到达该状态无关。气体向真空**自由膨胀**时，没有吸热也不做功，但末态与等温膨胀后相同，所以熵同样增加 $nR\\ln(V_2/V_1)$。
 
@@ -1218,7 +1218,7 @@ This is the **second law** in terms of entropy: in any real process the total en
 
 热量 $Q$ 从温度为 $T_h$ 的高温热源流向温度为 $T_c$ 的低温热源时，高温热源的熵减少 $Q/T_h$，低温热源的熵增加 $Q/T_c$。因为 $T_c < T_h$，总熵增加：
 
-$$\\Delta S_{\\text{总}} = \\frac{Q}{T_c} - \\frac{Q}{T_h} > 0。$$
+$$\\Delta S_{\\text{总}} = \\frac{Q}{T_c} - \\frac{Q}{T_h} > 0$$
 
 这就是用熵表述的**热力学第二定律**：任何实际过程中，所有参与物体的总熵增加。所以热量自发地从高温物体流向低温物体，而不会反过来。
 
@@ -1330,7 +1330,7 @@ The work per cycle is $W = Q_h - Q_c$. No engine between the same two temperatur
 > **Watch out.** Use kelvins: $1 - 27/227$ in degrees Celsius is wrong; it is $1 - 300/500$.`,
     `**卡诺热机**可逆地从温度为 $T_h$ 的高温热源吸热 $Q_h$，向温度为 $T_c$ 的低温热源放热 $Q_c$。一个循环中总熵变为零，所以 $\\dfrac{Q_h}{T_h} = \\dfrac{Q_c}{T_c}$，效率为
 
-$$\\eta = \\frac{W}{Q_h} = 1 - \\frac{Q_c}{Q_h} = 1 - \\frac{T_c}{T_h}。$$
+$$\\eta = \\frac{W}{Q_h} = 1 - \\frac{Q_c}{Q_h} = 1 - \\frac{T_c}{T_h}$$
 
 每个循环做的功为 $W = Q_h - Q_c$。工作在同样两个温度之间的热机，效率不可能比它更高。
 

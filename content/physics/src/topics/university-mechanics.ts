@@ -95,7 +95,7 @@ The work of a constant force over a displacement is $W = \\vec F \\cdot \\vec d$
 > **Watch out.** Keep the signs: a negative product means that part of the force acts against the motion, and the work can come out negative or zero.`,
     `两个矢量的**点积**（数量积）是一个数：
 
-$$\\vec A \\cdot \\vec B = AB\\cos\\theta = A_xB_x + A_yB_y + A_zB_z。$$
+$$\\vec A \\cdot \\vec B = AB\\cos\\theta = A_xB_x + A_yB_y + A_zB_z$$
 
 恒力在一段位移上做的功是 $W = \\vec F \\cdot \\vec d$。对应分量相乘再相加：$\\vec F = (2\\hat\\imath + 3\\hat\\jmath)\\ \\mathrm{N}$、$\\vec d = (4\\hat\\imath - \\hat\\jmath)\\ \\mathrm{m}$ 时，$W = 2 \\times 4 + 3 \\times (-1) = 5\\ \\mathrm{J}$。
 
@@ -160,7 +160,7 @@ A zero dot product means the vectors are **perpendicular**; a negative one means
 > **Watch out.** Divide by both magnitudes, not by their sum, and take the inverse cosine of the ratio, which lies between $-1$ and $1$.`,
     `点积的两种形式给出两个矢量的夹角：
 
-$$\\cos\\theta = \\frac{\\vec A \\cdot \\vec B}{AB} = \\frac{A_xB_x + A_yB_y + A_zB_z}{\\sqrt{A_x^2 + A_y^2 + A_z^2}\\,\\sqrt{B_x^2 + B_y^2 + B_z^2}}。$$
+$$\\cos\\theta = \\frac{\\vec A \\cdot \\vec B}{AB} = \\frac{A_xB_x + A_yB_y + A_zB_z}{\\sqrt{A_x^2 + A_y^2 + A_z^2}\\,\\sqrt{B_x^2 + B_y^2 + B_z^2}}$$
 
 点积为零表示两矢量**垂直**；点积为负表示夹角大于 $90^{\\circ}$。
 
@@ -238,7 +238,7 @@ $$\\vec \\tau = \\vec r \\times \\vec F，$$
 
 其中 $\\vec r$ 从该点指向力的作用点。$\\vec r$ 与 $\\vec F$ 都在 $xy$ 平面内时，力矩沿 $z$ 轴：
 
-$$\\tau_z = r_xF_y - r_yF_x。$$
+$$\\tau_z = r_xF_y - r_yF_x$$
 
 从 $+z$ 方向看，$\\tau_z$ 为正表示使物体逆时针转动。
 
@@ -352,7 +352,7 @@ ${rollingTable.en}
 
 联立得
 
-$$a = \\frac{g\\sin\\theta}{1 + k}。$$
+$$a = \\frac{g\\sin\\theta}{1 + k}$$
 
 ${rollingTable["zh-CN"]}
 
@@ -415,7 +415,7 @@ It does no work, because the point where it acts does not slip. It only moves en
 > **Watch out.** This is static friction, not $\\mu N$: it is only as large as the rolling needs. If the slope needs more than $\\mu_s N$, the body slides as it rolls.`,
     `使滚动物体转动的静摩擦力由转动方程 $f = kma$ 求出，其中 $a = \\dfrac{g\\sin\\theta}{1 + k}$：
 
-$$f = \\frac{k}{1 + k}\\,mg\\sin\\theta。$$
+$$f = \\frac{k}{1 + k}\\,mg\\sin\\theta$$
 
 它不做功，因为作用点不滑动；它只把沿斜面运动的能量转为转动的能量。
 
@@ -480,11 +480,11 @@ $$\\frac{E_{\\text{rot}}}{E_k} = \\frac{k}{1 + k}.$$
 > **Watch out.** Friction does no work in rolling without slipping, so mechanical energy is conserved; it just splits between the two kinds.`,
     `滚动物体既有平动动能，也有转动动能。由 $\\omega = v/r$、$I = kmr^2$：
 
-$$E_k = \\tfrac12 mv^2 + \\tfrac12 I\\omega^2 = \\tfrac12 (1 + k)mv^2。$$
+$$E_k = \\tfrac12 mv^2 + \\tfrac12 I\\omega^2 = \\tfrac12 (1 + k)mv^2$$
 
 从静止滚下高度 $h$ 时，$mgh = \\tfrac12(1 + k)mv^2$。转动动能所占的比例总是
 
-$$\\frac{E_{\\text{转}}}{E_k} = \\frac{k}{1 + k}。$$
+$$\\frac{E_{\\text{转}}}{E_k} = \\frac{k}{1 + k}$$
 
 > **注意。** 无滑动滚动时摩擦力不做功，机械能守恒，只是分成了两种动能。`,
   ),
@@ -669,7 +669,7 @@ $$\\vec L = \\vec r \\times \\vec p = m\\,\\vec r \\times \\vec v，$$
 
 $\\vec r$ 从该点指向质点。质点不必做圆周运动也有角动量：沿直线经过该点附近的质点有 $L = mvd$，$d$ 是运动直线到该点的垂直距离。在 $xy$ 平面内运动时：
 
-$$L_z = m(xv_y - yv_x)。$$
+$$L_z = m(xv_y - yv_x)$$
 
 > **注意。** 正对该点或背离该点运动的质点 $L = 0$，无论速度多大。`,
   ),
@@ -727,7 +727,7 @@ A child of mass $m$ at a distance $r$ from the axis adds $mr^2$ to the moment of
 > **Watch out.** Count the child in the moment of inertia both before and after, at the distance where they are each time.`,
     `绕某轴没有外力矩时，对该轴的角动量保持不变：
 
-$$I_1\\omega_1 = I_2\\omega_2。$$
+$$I_1\\omega_1 = I_2\\omega_2$$
 
 质量为 $m$、离轴 $r$ 的孩子使转动惯量增加 $mr^2$。孩子跳上转动的转盘边缘，转盘会变慢；孩子向中心走，转盘会变快，就像花样滑冰运动员收拢双臂一样。
 
@@ -800,7 +800,7 @@ $$mvd = \\left(\\tfrac13 ML^2 + md^2\\right)\\omega.$$
 
 撞击时转轴对杆有作用力，所以**动量不守恒**。但这个力作用在转轴上，对转轴没有力矩，所以**对转轴的角动量守恒**：
 
-$$mvd = \\left(\\tfrac13 ML^2 + md^2\\right)\\omega。$$
+$$mvd = \\left(\\tfrac13 ML^2 + md^2\\right)\\omega$$
 
 > **注意。** 不能用 $mv = (M + m)v'$：转轴的力改变了动量。撞击后的转动惯量要算上子弹。`,
   ),
@@ -892,7 +892,7 @@ Its solutions are $x = A\\cos(\\omega t + \\varphi)$: differentiating twice brin
 > **Watch out.** The number in front of $x$ is $\\omega^2$, not $\\omega$: take its square root before finding $T$.`,
     `弹簧振子的牛顿第二定律 $m\\dfrac{d^2x}{dt^2} = -kx$ 是一个**微分方程**：
 
-$$\\frac{d^2x}{dt^2} = -\\omega^2 x，\\qquad \\omega = \\sqrt{\\frac{k}{m}}。$$
+$$\\frac{d^2x}{dt^2} = -\\omega^2 x，\\qquad \\omega = \\sqrt{\\frac{k}{m}}$$
 
 它的解是 $x = A\\cos(\\omega t + \\varphi)$：求两次导数得到 $-\\omega^2$。任何形如 $a\\ddot x + bx = 0$（$a, b > 0$）的方程都描述简谐运动，$\\omega = \\sqrt{b/a}$，周期 $T = 2\\pi/\\omega$。
 
@@ -959,11 +959,11 @@ Take $\\varphi$ between $-\\pi$ and $\\pi$, in the quadrant the signs of $\\cos\
 > **Watch out.** $x_0$ is the amplitude only if the body starts at rest. And $\\sin\\varphi$ has the opposite sign to $v_0$: a body moving up through $x = 0$ has $\\varphi = -\\pi/2$.`,
     `在 $x = A\\cos(\\omega t + \\varphi)$ 中，振幅 $A$ 和**初相** $\\varphi$ 由物体开始时的位置和速度决定。$t = 0$ 时：
 
-$$x_0 = A\\cos\\varphi，\\qquad v_0 = -A\\omega\\sin\\varphi。$$
+$$x_0 = A\\cos\\varphi，\\qquad v_0 = -A\\omega\\sin\\varphi$$
 
 所以
 
-$$A = \\sqrt{x_0^2 + \\left(\\frac{v_0}{\\omega}\\right)^2}，\\qquad \\cos\\varphi = \\frac{x_0}{A}，\\ \\sin\\varphi = -\\frac{v_0}{A\\omega}。$$
+$$A = \\sqrt{x_0^2 + \\left(\\frac{v_0}{\\omega}\\right)^2}，\\qquad \\cos\\varphi = \\frac{x_0}{A}，\\ \\sin\\varphi = -\\frac{v_0}{A\\omega}$$
 
 $\\varphi$ 取在 $-\\pi$ 与 $\\pi$ 之间，所在象限由 $\\cos\\varphi$ 和 $\\sin\\varphi$ 的正负决定。
 
@@ -1057,7 +1057,7 @@ Work out the phase $\\omega t + \\varphi$ first, in **radians**, then take its s
 > **Watch out.** The phase is in radians: set the calculator to radians. And do not drop the minus signs; they say which way the body moves and is pushed.`,
     `对 $x = A\\cos(\\omega t + \\varphi)$ 求一阶和二阶导数：
 
-$$v = \\frac{dx}{dt} = -A\\omega\\sin(\\omega t + \\varphi)，\\qquad a = \\frac{dv}{dt} = -A\\omega^2\\cos(\\omega t + \\varphi) = -\\omega^2 x。$$
+$$v = \\frac{dx}{dt} = -A\\omega\\sin(\\omega t + \\varphi)，\\qquad a = \\frac{dv}{dt} = -A\\omega^2\\cos(\\omega t + \\varphi) = -\\omega^2 x$$
 
 先算出相位 $\\omega t + \\varphi$（用**弧度**），再求它的正弦或余弦。
 
@@ -1295,7 +1295,7 @@ Unlike a swinging pendulum, the restoring torque is exactly proportional to $\\t
 > **Watch out.** $I$ is the moment of inertia about the wire: $\\tfrac12 mR^2$ for a disc hanging from its centre, $\\tfrac{1}{12}mL^2$ for a rod hanging from its middle.`,
   `**扭摆**是悬挂在金属丝下、绕金属丝来回转动的物体。转过角度 $\\theta$ 时，金属丝产生回复力矩 $\\tau = -\\kappa\\theta$，$\\kappa$ 是它的**扭转常量**，单位 N·m/rad。所以
 
-$$I\\frac{d^2\\theta}{dt^2} = -\\kappa\\theta，\\qquad T = 2\\pi\\sqrt{\\frac{I}{\\kappa}}。$$
+$$I\\frac{d^2\\theta}{dt^2} = -\\kappa\\theta，\\qquad T = 2\\pi\\sqrt{\\frac{I}{\\kappa}}$$
 
 与摆动的摆不同，回复力矩严格与 $\\theta$ 成正比，所以即使扭转角很大，周期也不变。扭秤就用这种方法测量极小的力，卡文迪什就这样测出了引力。
 
@@ -1448,11 +1448,11 @@ The amplitude falls by the same fraction in every equal interval of time. It hal
 > **Watch out.** The exponent is $bt/2m$, with the 2. The amplitude falls exponentially, not by a fixed amount each second.`,
     `在弹簧振子上加阻力 $-bv$：
 
-$$m\\frac{d^2x}{dt^2} = -kx - b\\frac{dx}{dt}。$$
+$$m\\frac{d^2x}{dt^2} = -kx - b\\frac{dx}{dt}$$
 
 阻尼较小时，解是振幅按指数衰减的振动：
 
-$$x = A_0e^{-bt/2m}\\cos(\\omega' t + \\varphi)，\\qquad A(t) = A_0e^{-bt/2m}。$$
+$$x = A_0e^{-bt/2m}\\cos(\\omega' t + \\varphi)，\\qquad A(t) = A_0e^{-bt/2m}$$
 
 振幅在每段相等的时间内按相同的比例减小，减半所需的时间为 $t_{1/2} = \\dfrac{2m\\ln 2}{b}$。
 
@@ -1570,7 +1570,7 @@ $$\\frac{A_N}{A_0} = e^{-bt/2m} \\quad\\Rightarrow\\quad b = \\frac{2m}{t}\\ln\\
 > **Watch out.** Take the time from the start to the later peak, $N$ whole periods, and use the natural logarithm of the ratio of the two peaks.`,
     `在小阻尼振子的位移—时间图像上，各个峰值都落在曲线 $A_0e^{-bt/2m}$ 上。读出开始时的振幅 $A_0$ 和经过 $N$ 个周期（时间 $t = NT$）后的振幅 $A_N$：
 
-$$\\frac{A_N}{A_0} = e^{-bt/2m} \\quad\\Rightarrow\\quad b = \\frac{2m}{t}\\ln\\frac{A_0}{A_N}。$$
+$$\\frac{A_N}{A_0} = e^{-bt/2m} \\quad\\Rightarrow\\quad b = \\frac{2m}{t}\\ln\\frac{A_0}{A_N}$$
 
 > **注意。** 时间要从开始量到后一个峰值，即 $N$ 个整周期；对两个峰值之比取自然对数。`,
   ),
@@ -1866,7 +1866,7 @@ The field rises in a straight line from zero at the centre to $g_s$ at the surfa
 
 对半径为 $R$、表面场强为 $g_s$ 的均匀球体，在离球心 $r$ 处只有 $r$ 以内的质量产生引力，占总质量的 $(r/R)^3$。所以
 
-$$g = g_s\\frac{r}{R}\\ \\ (r \\le R)，\\qquad g = g_s\\frac{R^2}{r^2}\\ \\ (r \\ge R)。$$
+$$g = g_s\\frac{r}{R}\\ \\ (r \\le R)，\\qquad g = g_s\\frac{R^2}{r^2}\\ \\ (r \\ge R)$$
 
 场强从球心的零沿直线增大到表面的 $g_s$，再按 $1/r^2$ 减小。
 
@@ -2028,11 +2028,11 @@ $$\\Delta E = \\frac{GMm}{2}\\left(\\frac{1}{r_1} - \\frac{1}{r_2}\\right).$$
 > **Watch out.** $r$ is measured from the centre of the planet: add its radius to the height. And the total energy is half the potential energy, not all of it.`,
     `质量为 $m$、在半径为 $r$ 的圆轨道上运动的卫星满足 $\\dfrac{mv^2}{r} = \\dfrac{GMm}{r^2}$，所以动能为 $\\dfrac{GMm}{2r}$，是势能 $-\\dfrac{GMm}{r}$ 大小的一半。总能量为
 
-$$E = -\\frac{GMm}{2r}。$$
+$$E = -\\frac{GMm}{2r}$$
 
 轨道越高，总能量**越不负**，即越大。从半径 $r_1$ 变到 $r_2$ 所需的能量为
 
-$$\\Delta E = \\frac{GMm}{2}\\left(\\frac{1}{r_1} - \\frac{1}{r_2}\\right)。$$
+$$\\Delta E = \\frac{GMm}{2}\\left(\\frac{1}{r_1} - \\frac{1}{r_2}\\right)$$
 
 > **注意。** $r$ 从行星中心量起：高度要加上行星半径。总能量是势能的一半，而不是全部。`,
   ),
@@ -2283,7 +2283,7 @@ Then the forces give the hinge's pushes: horizontally $H = T\\cos\\theta$, away 
 
 **对铰链**取力矩：铰链的未知力没有力矩，只有拉力的竖直分量 $T\\sin\\theta$ 使横梁向上转：
 
-$$T\\sin\\theta\\,L = mg\\tfrac{L}{2} + Mg\\,x。$$
+$$T\\sin\\theta\\,L = mg\\tfrac{L}{2} + Mg\\,x$$
 
 再由力的平衡求铰链的力：水平分量 $H = T\\cos\\theta$，背离墙面；竖直分量 $V = (m + M)g - T\\sin\\theta$。
 
@@ -2509,7 +2509,7 @@ The power grows as the **square** of the amplitude and the square of the frequen
 > **Watch out.** Put $\\mu$ in kg/m and $A$ in metres: 5 g/m is 0.005 kg/m, 4 mm is 0.004 m. And $\\omega = 2\\pi f$, not $f$.`,
   `传播正弦波的绳子上每一小段都做简谐运动，单位长度的能量为 $\\tfrac12\\mu\\omega^2A^2$，$\\mu$ 是单位长度的质量。波以速度 $v = \\sqrt{T/\\mu}$ 把能量向前输送，所以它输送的**功率**为
 
-$$P = \\tfrac12\\mu\\omega^2A^2v，\\qquad \\omega = 2\\pi f。$$
+$$P = \\tfrac12\\mu\\omega^2A^2v，\\qquad \\omega = 2\\pi f$$
 
 功率与振幅的**平方**、频率的平方成正比。
 
@@ -2640,7 +2640,7 @@ So on the same string, $P \\propto A^2f^2\\sqrt{T}$. Doubling the amplitude or t
 > **Watch out.** The tension enters through the wave speed, as a square root, while amplitude and frequency enter squared.`,
     `把 $v = \\sqrt{T/\\mu}$ 代入 $P = \\tfrac12\\mu\\omega^2A^2v$：
 
-$$P = \\tfrac12\\sqrt{\\mu T}\\,\\omega^2A^2。$$
+$$P = \\tfrac12\\sqrt{\\mu T}\\,\\omega^2A^2$$
 
 所以在同一根绳子上 $P \\propto A^2f^2\\sqrt{T}$。振幅或频率加倍，功率变为**四**倍；拉力变为四倍，功率只加倍。
 

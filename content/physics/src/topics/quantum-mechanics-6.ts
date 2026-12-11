@@ -91,11 +91,11 @@ $$H' = U^{\\dagger}HU, \\qquad H'_{ij} = \\langle i'|H|j'\\rangle.$$
 The physics does not change: the eigenvalues, the trace and the determinant of $H'$ are those of $H$.`,
   `只有选定了基，态和算符才能写成数。同样的物理可以写在许多不同的基中。把正交归一基 $\\{|1\\rangle, |2\\rangle\\}$ 转过角 $\\theta$，得到新基
 
-$$|1'\\rangle = \\cos\\theta\\,|1\\rangle + \\sin\\theta\\,|2\\rangle, \\qquad |2'\\rangle = -\\sin\\theta\\,|1\\rangle + \\cos\\theta\\,|2\\rangle。$$
+$$|1'\\rangle = \\cos\\theta\\,|1\\rangle + \\sin\\theta\\,|2\\rangle, \\qquad |2'\\rangle = -\\sin\\theta\\,|1\\rangle + \\cos\\theta\\,|2\\rangle$$
 
 $U = \\begin{pmatrix} \\cos\\theta & -\\sin\\theta \\\\ \\sin\\theta & \\cos\\theta \\end{pmatrix}$ 的各列就是新的基矢；新基也正交归一，所以 $U$ 是**幺正**的，$U^{\\dagger}U = 1$。算符在新基中的矩阵为
 
-$$H' = U^{\\dagger}HU, \\qquad H'_{ij} = \\langle i'|H|j'\\rangle。$$
+$$H' = U^{\\dagger}HU, \\qquad H'_{ij} = \\langle i'|H|j'\\rangle$$
 
 物理不变：$H'$ 的本征值、迹和行列式都与 $H$ 的相同。`,
 );
@@ -130,7 +130,7 @@ The cross term appears twice, once as $H_{12}$ and once as $H_{21}$, which are e
 > **Watch out.** Keep the factor $2$ on the off-diagonal term, and pair $\\cos^{2}\\theta$ with $H_{11}$: at $\\theta = 0$ the new basis is the old one.`,
     `对角元就是 $H$ 在新基态中的期望值。用 $|1'\\rangle = \\cos\\theta|1\\rangle + \\sin\\theta|2\\rangle$ 展开 $\\langle 1'|H|1'\\rangle$：
 
-$$H'_{11} = H_{11}\\cos^{2}\\theta + 2H_{12}\\sin\\theta\\cos\\theta + H_{22}\\sin^{2}\\theta。$$
+$$H'_{11} = H_{11}\\cos^{2}\\theta + 2H_{12}\\sin\\theta\\cos\\theta + H_{22}\\sin^{2}\\theta$$
 
 交叉项出现两次，一次是 $H_{12}$，一次是 $H_{21}$；对实对称矩阵两者相等。
 
@@ -173,7 +173,7 @@ $$H'_{11} = H_{11}\\cos^{2}\\theta + 2H_{12}\\sin\\theta\\cos\\theta + H_{22}\\s
 $$H'_{11} = ${a}(${sh(c)})^{2} + 2(${b})(${sh(s)})(${sh(c)}) + ${d}(${sh(s)})^{2} \\approx ${qv(value, "meV")}.$$`,
         `$\\cos\\theta = ${sh(c)}$，$\\sin\\theta = ${sh(s)}$：
 
-$$H'_{11} = ${a}(${sh(c)})^{2} + 2(${b})(${sh(s)})(${sh(c)}) + ${d}(${sh(s)})^{2} \\approx ${qv(value, "meV")}。$$`,
+$$H'_{11} = ${a}(${sh(c)})^{2} + 2(${b})(${sh(s)})(${sh(c)}) + ${d}(${sh(s)})^{2} \\approx ${qv(value, "meV")}$$`,
       ),
       check: t(
         `The trace is unchanged: $H'_{22} = ${a}\\sin^{2}\\theta - 2(${b})\\sin\\theta\\cos\\theta + ${d}\\cos^{2}\\theta \\approx ${sh(other)}\\ \\mathrm{meV}$, and $H'_{11} + H'_{22} \\approx ${sh(value + other)} = ${a} + ${d}$. ✓`,
@@ -213,7 +213,7 @@ It measures how far the new basis is from the eigenbasis: in the eigenbasis it i
 > **Watch out.** The order is $H_{22} - H_{11}$, because $|2'\\rangle$ carries $-\\sin\\theta$ on $|1\\rangle$. Check with $H = 1$: $H'_{12}$ must vanish for every $\\theta$.`,
     `非对角元耦合两个新态：
 
-$$H'_{12} = \\langle 1'|H|2'\\rangle = (H_{22} - H_{11})\\sin\\theta\\cos\\theta + H_{12}(\\cos^{2}\\theta - \\sin^{2}\\theta) = \\tfrac12(H_{22} - H_{11})\\sin 2\\theta + H_{12}\\cos 2\\theta。$$
+$$H'_{12} = \\langle 1'|H|2'\\rangle = (H_{22} - H_{11})\\sin\\theta\\cos\\theta + H_{12}(\\cos^{2}\\theta - \\sin^{2}\\theta) = \\tfrac12(H_{22} - H_{11})\\sin 2\\theta + H_{12}\\cos 2\\theta$$
 
 它衡量新基离本征基有多远：在本征基中它为零，制备在 $|1'\\rangle$ 的系统就停留在那里。
 
@@ -247,7 +247,7 @@ $$H'_{12} = \\langle 1'|H|2'\\rangle = (H_{22} - H_{11})\\sin\\theta\\cos\\theta
 $$H'_{12} = \\tfrac12(${d} - ${a})\\sin ${2 * deg}^{\\circ} + (${b})\\cos ${2 * deg}^{\\circ} = \\tfrac12(${d - a})(${sh(s2)}) + (${b})(${sh(c2)}) \\approx ${qv(value, "meV")}.$$`,
         `$2\\theta = ${2 * deg}^{\\circ}$：
 
-$$H'_{12} = \\tfrac12(${d} - ${a})\\sin ${2 * deg}^{\\circ} + (${b})\\cos ${2 * deg}^{\\circ} = \\tfrac12(${d - a})(${sh(s2)}) + (${b})(${sh(c2)}) \\approx ${qv(value, "meV")}。$$`,
+$$H'_{12} = \\tfrac12(${d} - ${a})\\sin ${2 * deg}^{\\circ} + (${b})\\cos ${2 * deg}^{\\circ} = \\tfrac12(${d - a})(${sh(s2)}) + (${b})(${sh(c2)}) \\approx ${qv(value, "meV")}$$`,
       ),
       check: t(
         `At $\\theta = 0$ the formula gives $H_{12} = ${b}$, the old element, as it must. Since $H'_{12} \\ne 0$, this basis does not diagonalize $H$. ✓`,
@@ -287,7 +287,7 @@ This **mixing angle** says how much each eigenstate is made of $|1\\rangle$ and 
 > **Watch out.** The formula gives $2\\theta$; halve it. The diagonal elements then become the eigenvalues $\\frac{H_{11} + H_{22}}{2} \\pm \\sqrt{\\left(\\frac{H_{11} - H_{22}}{2}\\right)^{2} + H_{12}^{2}}$.`,
     `选取 $\\theta$ 使 $H'_{12} = \\tfrac12(H_{22} - H_{11})\\sin 2\\theta + H_{12}\\cos 2\\theta$ 为零，新基就成为本征基：
 
-$$\\tan 2\\theta = \\frac{2H_{12}}{H_{11} - H_{22}}。$$
+$$\\tan 2\\theta = \\frac{2H_{12}}{H_{11} - H_{22}}$$
 
 这个**混合角**说明每个本征态中 $|1\\rangle$ 和 $|2\\rangle$ 各占多少。弱耦合 $H_{12} \\ll H_{11} - H_{22}$ 给出小角；能量相同的两个能级完全混合，$\\theta = 45^{\\circ}$。中微子和 $K^{0}$ 介子的混合也由同一公式决定。
 
@@ -319,7 +319,7 @@ $$\\tan 2\\theta = \\frac{2H_{12}}{H_{11} - H_{22}}。$$
       ],
       reason: t(
         `$$\\tan 2\\theta = \\frac{2(${b})}{${a} - (${d})} = ${sh((2 * b) / (a - d))}, \\qquad 2\\theta \\approx ${sh(2 * value)}^{\\circ}, \\qquad \\theta \\approx ${sh(value)}^{\\circ}.$$`,
-        `$$\\tan 2\\theta = \\frac{2(${b})}{${a} - (${d})} = ${sh((2 * b) / (a - d))}，\\qquad 2\\theta \\approx ${sh(2 * value)}^{\\circ}，\\qquad \\theta \\approx ${sh(value)}^{\\circ}。$$`,
+        `$$\\tan 2\\theta = \\frac{2(${b})}{${a} - (${d})} = ${sh((2 * b) / (a - d))}，\\qquad 2\\theta \\approx ${sh(2 * value)}^{\\circ}，\\qquad \\theta \\approx ${sh(value)}^{\\circ}$$`,
       ),
       check: t(
         `At this angle $H'_{11} = ${a}\\cos^{2}\\theta + 2(${b})\\sin\\theta\\cos\\theta + ${d}\\sin^{2}\\theta \\approx ${sh(h11)}\\ \\mathrm{meV}$, which is the upper eigenvalue $\\frac{${a} + ${d}}{2} + \\sqrt{${sh(((a - d) / 2) ** 2)} + ${b * b}} \\approx ${sh(top)}\\ \\mathrm{meV}$. ✓`,
@@ -414,7 +414,7 @@ $$P(\\alpha) = \\langle\\psi|P_{\\alpha}|\\psi\\rangle = \\frac{c_1^{2} + c_2^{2
 > **Watch out.** Add the probabilities of **all** the states with that eigenvalue, and square the amplitudes before adding: signs do not cancel.`,
     `本征值的概率是态在其整个本征子空间上的投影长度的平方。对简并的 $\\alpha$，投影算符为 $P_{\\alpha} = |1\\rangle\\langle 1| + |2\\rangle\\langle 2|$，所以
 
-$$P(\\alpha) = \\langle\\psi|P_{\\alpha}|\\psi\\rangle = \\frac{c_1^{2} + c_2^{2}}{N}。$$
+$$P(\\alpha) = \\langle\\psi|P_{\\alpha}|\\psi\\rangle = \\frac{c_1^{2} + c_2^{2}}{N}$$
 
 > **注意。** 要把具有该本征值的**所有**态的概率加起来；先把振幅平方再相加，符号不会相消。`,
   ),
@@ -447,7 +447,7 @@ $$P(\\alpha) = \\langle\\psi|P_{\\alpha}|\\psi\\rangle = \\frac{c_1^{2} + c_2^{2
 $$P = \\frac{${c1 * c1} + ${c2 * c2}}{${N}} = \\frac{${c1 * c1 + c2 * c2}}{${N}} \\approx ${sh(value)}.$$`,
         `$N = ${c1 * c1} + ${c2 * c2} + ${c3 * c3} = ${N}$。本征值 $${j.a[0]}$ 属于 $|1\\rangle$ 和 $|2\\rangle$：
 
-$$P = \\frac{${c1 * c1} + ${c2 * c2}}{${N}} = \\frac{${c1 * c1 + c2 * c2}}{${N}} \\approx ${sh(value)}。$$`,
+$$P = \\frac{${c1 * c1} + ${c2 * c2}}{${N}} = \\frac{${c1 * c1 + c2 * c2}}{${N}} \\approx ${sh(value)}$$`,
       ),
       check: t(
         `The other result, $${j.a[1]}$, has probability $\\frac{${c3 * c3}}{${N}}$, and the two add to $1$. ✓`,
@@ -471,7 +471,7 @@ A following measurement of the commuting $B$ then gives $b_1$ with probability $
 > **Watch out.** Renormalize over the surviving states only. The measurement of $A$ removed $|3\\rangle$; its share no longer counts.`,
     `测量得到简并本征值时，并不挑出某一个基态。它把态**投影**到本征子空间上并重新归一化，保留子空间内各振幅的比例：
 
-$$|\\psi\\rangle \\to \\frac{c_1|1\\rangle + c_2|2\\rangle}{\\sqrt{c_1^{2} + c_2^{2}}}。$$
+$$|\\psi\\rangle \\to \\frac{c_1|1\\rangle + c_2|2\\rangle}{\\sqrt{c_1^{2} + c_2^{2}}}$$
 
 随后测量与之对易的 $B$，得到 $b_1$ 的概率为 $\\frac{c_1^{2}}{c_1^{2} + c_2^{2}}$。由于 $A$ 与 $B$ 对易，测量 $B$ 不会改变 $A$ 的值 $\\alpha$。
 
@@ -510,7 +510,7 @@ $$|\\psi\\rangle \\to \\frac{c_1|1\\rangle + c_2|2\\rangle}{\\sqrt{c_1^{2} + c_2
 $$P(b_1) = \\frac{${c1 * c1}}{${kept}} \\approx ${sh(value)}.$$`,
         `得到 $${j.a[0]}$ 后态投影到 $|1\\rangle, |2\\rangle$ 上：$|\\psi\\rangle \\to \\frac{${ket3([c1, c2])}}{\\sqrt{${kept}}}$。于是
 
-$$P(b_1) = \\frac{${c1 * c1}}{${kept}} \\approx ${sh(value)}。$$`,
+$$P(b_1) = \\frac{${c1 * c1}}{${kept}} \\approx ${sh(value)}$$`,
       ),
       check: t(
         `The two possible results after the projection, $${j.b[0]}$ and $${j.b[1]}$, have probabilities $\\frac{${c1 * c1}}{${kept}}$ and $\\frac{${c2 * c2}}{${kept}}$, which add to $1$; $${j.b[2]}$ can no longer occur. ✓`,
@@ -534,7 +534,7 @@ This is a **conditional** mean: it differs from $\\langle B\\rangle$ in the orig
 > **Watch out.** Weight $b_1$ and $b_2$ by the probabilities, not equally, and divide by $c_1^{2} + c_2^{2}$, not by $N$.`,
     `$A$ 给出简并值 $\\alpha$ 后，态为 $\\frac{c_1|1\\rangle + c_2|2\\rangle}{\\sqrt{c_1^{2} + c_2^{2}}}$，对易可观测量 $B$ 在其中的平均值为
 
-$$\\langle B\\rangle_{\\alpha} = \\frac{b_1c_1^{2} + b_2c_2^{2}}{c_1^{2} + c_2^{2}}。$$
+$$\\langle B\\rangle_{\\alpha} = \\frac{b_1c_1^{2} + b_2c_2^{2}}{c_1^{2} + c_2^{2}}$$
 
 这是**条件**平均：它不同于原来的态中的 $\\langle B\\rangle$，后者还计入了 $|3\\rangle$。知道了 $A$ 的结果，对 $B$ 的预期就变了。
 
@@ -567,7 +567,7 @@ $$\\langle B\\rangle_{\\alpha} = \\frac{b_1c_1^{2} + b_2c_2^{2}}{c_1^{2} + c_2^{
 $$\\langle B\\rangle = \\frac{(${b1})(${c1 * c1}) + (${b2})(${c2 * c2})}{${kept}} \\approx ${sh(value)}.$$`,
         `此时态为 $\\frac{${ket3([c1, c2])}}{\\sqrt{${kept}}}$：
 
-$$\\langle B\\rangle = \\frac{(${b1})(${c1 * c1}) + (${b2})(${c2 * c2})}{${kept}} \\approx ${sh(value)}。$$`,
+$$\\langle B\\rangle = \\frac{(${b1})(${c1 * c1}) + (${b2})(${c2 * c2})}{${kept}} \\approx ${sh(value)}$$`,
       ),
       check: t(
         `The mean lies between $b_1 = ${b1}$ and $b_2 = ${b2}$, as a weighted average must. Before the measurement it was $${sh(before)}$. ✓`,
@@ -659,7 +659,7 @@ It swings between $1$ and $(p_1 - p_2)^{2}$ with period $\\frac{h}{\\Delta E}$; 
 > **Watch out.** The phase is $\\frac{\\Delta E\\,t}{\\hbar}$, with $\\hbar$, not $h$. The interference term $2p_1p_2\\cos(\\cdot)$ is what makes the state change at all.`,
     `对权重为 $p_1$ 和 $p_2 = 1 - p_1$、间距为 $\\Delta E$ 的两个能级，整体相位消去：
 
-$$P(t) = \\left|p_1 + p_2e^{-i\\Delta E\\,t/\\hbar}\\right|^{2} = p_1^{2} + p_2^{2} + 2p_1p_2\\cos\\frac{\\Delta E\\,t}{\\hbar}。$$
+$$P(t) = \\left|p_1 + p_2e^{-i\\Delta E\\,t/\\hbar}\\right|^{2} = p_1^{2} + p_2^{2} + 2p_1p_2\\cos\\frac{\\Delta E\\,t}{\\hbar}$$
 
 它在 $1$ 与 $(p_1 - p_2)^{2}$ 之间摆动，周期为 $\\frac{h}{\\Delta E}$；只有等权混合才能完全离开初态。
 
@@ -692,7 +692,7 @@ $$P(t) = \\left|p_1 + p_2e^{-i\\Delta E\\,t/\\hbar}\\right|^{2} = p_1^{2} + p_2^
 $$P = ${p}^{2} + ${sh(q)}^{2} + 2(${p})(${sh(q)})\\cos ${sh(phi)} \\approx ${sh(value)}.$$`,
         `相位差为 $\\frac{\\Delta E\\,t}{\\hbar} = \\frac{${dE} \\times ${time}}{0.6582} \\approx ${sh(phi)}\\ \\mathrm{rad}$。于是
 
-$$P = ${p}^{2} + ${sh(q)}^{2} + 2(${p})(${sh(q)})\\cos ${sh(phi)} \\approx ${sh(value)}。$$`,
+$$P = ${p}^{2} + ${sh(q)}^{2} + 2(${p})(${sh(q)})\\cos ${sh(phi)} \\approx ${sh(value)}$$`,
       ),
       check: t(
         `$P$ must lie between $(p_1 - p_2)^{2} = ${sh((p - q) ** 2)}$ and $1$; it returns to $1$ every $\\frac{h}{\\Delta E} = ${qv((2 * Math.PI * HBAR_MEVPS) / dE, "ps")}$. ✓`,
@@ -736,7 +736,7 @@ The outer pair is $2\\Delta E$ apart, so its term turns twice as fast. With more
 > **Watch out.** The pair $E_0, E_0 + 2\\Delta E$ has phase $2\\varphi$, not $\\varphi$.`,
     `三个等间距能级 $E_0$、$E_0 + \\Delta E$、$E_0 + 2\\Delta E$，权重为 $p_0, p_1, p_2$，记 $\\varphi = \\frac{\\Delta E\\,t}{\\hbar}$。把存活振幅 $p_0 + p_1e^{-i\\varphi} + p_2e^{-2i\\varphi}$ 平方，每一对能级给出一个交叉项：
 
-$$P(t) = p_0^{2} + p_1^{2} + p_2^{2} + 2(p_0p_1 + p_1p_2)\\cos\\varphi + 2p_0p_2\\cos 2\\varphi。$$
+$$P(t) = p_0^{2} + p_1^{2} + p_2^{2} + 2(p_0p_1 + p_1p_2)\\cos\\varphi + 2p_0p_2\\cos 2\\varphi$$
 
 最外的一对相距 $2\\Delta E$，它的项转得快一倍。能级越多，下降越深，回复越尖锐：这就是波包。
 
@@ -768,7 +768,7 @@ $$P(t) = p_0^{2} + p_1^{2} + p_2^{2} + 2(p_0p_1 + p_1p_2)\\cos\\varphi + 2p_0p_2
 $$P = ${sh(a * a + b * b + c * c)} + 2(${sh(a * b + b * c)})\\cos ${sh(phi)} + 2(${sh(a * c)})\\cos ${sh(2 * phi)} \\approx ${sh(value)}.$$`,
         `$\\varphi = \\frac{${dE} \\times ${time}}{0.6582} \\approx ${sh(phi)}\\ \\mathrm{rad}$，所以
 
-$$P = ${sh(a * a + b * b + c * c)} + 2(${sh(a * b + b * c)})\\cos ${sh(phi)} + 2(${sh(a * c)})\\cos ${sh(2 * phi)} \\approx ${sh(value)}。$$`,
+$$P = ${sh(a * a + b * b + c * c)} + 2(${sh(a * b + b * c)})\\cos ${sh(phi)} + 2(${sh(a * c)})\\cos ${sh(2 * phi)} \\approx ${sh(value)}$$`,
       ),
       check: t(
         `At $t = 0$ the same formula gives $(${a} + ${b} + ${c})^{2} = 1$, and $P$ returns to $1$ after $\\frac{h}{\\Delta E} = ${qv((2 * Math.PI * HBAR_MEVPS) / dE, "ps")}$. ✓`,
@@ -795,7 +795,7 @@ For an electron $E_1 = \\frac{h^{2}}{8m_eL^{2}} = \\frac{0.376\\ \\mathrm{eV \\c
 > **Watch out.** $T_{\\text{rev}}$ is $\\frac{h}{E_1}$, not the beat period $\\frac{h}{E_2 - E_1} = \\frac{h}{3E_1}$ of the two lowest levels; at that time the higher components are generally out of step.`,
     `无限深势阱中 $E_n = n^{2}E_1$，所以经过时间 $T$，第 $n$ 个分量转过 $n^{2}\\frac{E_1T}{\\hbar}$。当 $\\frac{E_1T}{\\hbar} = 2\\pi$ 时，所有相位同时转过整数圈，**任何**波包都完全复原：
 
-$$T_{\\text{rev}} = \\frac{2\\pi\\hbar}{E_1} = \\frac{h}{E_1} = \\frac{4mL^{2}}{\\pi\\hbar}。$$
+$$T_{\\text{rev}} = \\frac{2\\pi\\hbar}{E_1} = \\frac{h}{E_1} = \\frac{4mL^{2}}{\\pi\\hbar}$$
 
 对电子 $E_1 = \\frac{h^{2}}{8m_eL^{2}} = \\frac{0.376\\ \\mathrm{eV \\cdot nm^{2}}}{L^{2}}$，$h = 4.136\\ \\mathrm{eV \\cdot fs}$。在此之间，波包散开，并在 $T_{\\text{rev}}$ 的若干分数处分裂成自身的若干副本：这就是**量子地毯**。
 
@@ -831,7 +831,7 @@ $$T_{\\text{rev}} = \\frac{2\\pi\\hbar}{E_1} = \\frac{h}{E_1} = \\frac{4mL^{2}}{
 $$T_{\\text{rev}} = \\frac{h}{E_1} = \\frac{4.136}{${sh(E1)}} \\approx ${qv(value, "fs")}.$$`,
         `$E_1 = \\frac{0.376}{${L}^{2}} \\approx ${qv(E1, "eV")}$，所以
 
-$$T_{\\text{rev}} = \\frac{h}{E_1} = \\frac{4.136}{${sh(E1)}} \\approx ${qv(value, "fs")}。$$`,
+$$T_{\\text{rev}} = \\frac{h}{E_1} = \\frac{4.136}{${sh(E1)}} \\approx ${qv(value, "fs")}$$`,
       ),
       check: t(
         `At $T_{\\text{rev}}$ the level $n$ has turned $n^{2}$ whole turns: $1, 4, 9, \\ldots$ The time grows as $L^{2}$: a well twice as wide revives four times later. ✓`,
@@ -877,7 +877,7 @@ $$T(d) = e^{-i\\hat p d/\\hbar}, \\quad T(d)\\psi(x) = \\psi(x - d); \\qquad R_{
 In the same way $e^{iq\\hat x/\\hbar}$ shifts momentum by $q$: it is the kick a particle gets on absorbing or emitting momentum. A Gaussian state $\\psi \\propto e^{-x^{2}/4\\sigma^{2}}$, such as an oscillator's ground state, with $\\sigma = \\Delta x$, has overlaps with its shifted copies that are Gaussian too.`,
   `对称操作通过由可观测量生成的幺正算符作用于态。动量生成平移，角动量生成转动：
 
-$$T(d) = e^{-i\\hat p d/\\hbar}, \\quad T(d)\\psi(x) = \\psi(x - d)；\\qquad R_{\\hat n}(\\alpha) = e^{-i\\alpha\\,\\hat n\\cdot\\mathbf J/\\hbar}。$$
+$$T(d) = e^{-i\\hat p d/\\hbar}, \\quad T(d)\\psi(x) = \\psi(x - d)；\\qquad R_{\\hat n}(\\alpha) = e^{-i\\alpha\\,\\hat n\\cdot\\mathbf J/\\hbar}$$
 
 同样，$e^{iq\\hat x/\\hbar}$ 使动量移动 $q$：这就是粒子吸收或发射动量时受到的冲击。高斯态 $\\psi \\propto e^{-x^{2}/4\\sigma^{2}}$（例如谐振子的基态，$\\sigma = \\Delta x$）与它移动后的副本的重叠也是高斯形的。`,
 );
@@ -912,7 +912,7 @@ This is the **Franck–Condon factor** of a molecule. An electronic transition i
 > **Watch out.** Square the overlap for a probability, and use $4\\sigma^{2}$ with $\\sigma = \\Delta x$.`,
     `把高斯态平移 $d$，重叠为
 
-$$\\langle\\psi|T(d)|\\psi\\rangle = e^{-d^{2}/8\\sigma^{2}}, \\qquad P = |\\langle\\psi|T(d)|\\psi\\rangle|^{2} = e^{-d^{2}/4\\sigma^{2}}。$$
+$$\\langle\\psi|T(d)|\\psi\\rangle = e^{-d^{2}/8\\sigma^{2}}, \\qquad P = |\\langle\\psi|T(d)|\\psi\\rangle|^{2} = e^{-d^{2}/4\\sigma^{2}}$$
 
 这就是分子的**弗兰克–康登因子**。电子跃迁快得原子核来不及移动，但新的电子态的平衡键长移动了 $d$。原来的振动基态于是成了新振动基态的平移副本，$P$ 就是落入新振动基态的机会：$0 \\to 0$ 谱线的强度。
 
@@ -939,7 +939,7 @@ $$\\langle\\psi|T(d)|\\psi\\rangle = e^{-d^{2}/8\\sigma^{2}}, \\qquad P = |\\lan
       ],
       reason: t(
         `$$P = e^{-d^{2}/4\\sigma^{2}} = \\exp\\left(-\\frac{${d}^{2}}{4 \\times ${s}^{2}}\\right) = e^{-${sh((d * d) / (4 * s * s))}} \\approx ${sh(value)}.$$`,
-        `$$P = e^{-d^{2}/4\\sigma^{2}} = \\exp\\left(-\\frac{${d}^{2}}{4 \\times ${s}^{2}}\\right) = e^{-${sh((d * d) / (4 * s * s))}} \\approx ${sh(value)}。$$`,
+        `$$P = e^{-d^{2}/4\\sigma^{2}} = \\exp\\left(-\\frac{${d}^{2}}{4 \\times ${s}^{2}}\\right) = e^{-${sh((d * d) / (4 * s * s))}} \\approx ${sh(value)}$$`,
       ),
       check: t(
         `With no shift $P = 1$; a shift of $2\\Delta x$ leaves only $e^{-1} \\approx 0.37$. Here $d = ${sh(d / s)}\\,\\Delta x$, so the remainder goes into excited vibrational levels. ✓`,
@@ -1012,7 +1012,7 @@ $$f = |\\langle 0|e^{ik\\hat x}|0\\rangle|^{2} = e^{-k^{2}\\sigma^{2}}，$$
 $$f = e^{-${sh(x)}} \\approx ${sh(value)}.$$`,
         `$k = \\frac{${E}}{0.1973} \\approx ${sh(k)}\\ \\mathrm{nm^{-1}}$，$\\sigma = ${sh(s / 1000)}\\ \\mathrm{nm}$，所以 $k^{2}\\sigma^{2} \\approx ${sh(x)}$，
 
-$$f = e^{-${sh(x)}} \\approx ${sh(value)}。$$`,
+$$f = e^{-${sh(x)}} \\approx ${sh(value)}$$`,
       ),
       check: t(
         `The rest, $${sh(1 - value)}$, of the emissions excite lattice vibrations and miss the resonance. Harder gamma rays and looser lattices give smaller $f$, which is why the Mössbauer effect favours low-energy lines and cold crystals. ✓`,
@@ -1059,7 +1059,7 @@ This was measured in 1975, confirming the $4\\pi$ symmetry of spinors.
 
 这个符号在干涉中显现出来。在**中子干涉仪**中，一束中子穿过长 $L$ 的磁场 $B$，在时间 $\\frac{L}{v}$ 内其自旋以 $\\gamma B$ 进动，转过 $\\alpha = \\frac{\\gamma BL}{v}$，$\\gamma = 1.832 \\times 10^{8}\\ \\mathrm{rad\\,s^{-1}\\,T^{-1}}$。两束重新会合，强度 $\\propto 1 + \\cos\\frac{\\alpha}{2}$，所以随 $B$ 增大，图样每隔 $\\Delta\\alpha = 4\\pi$ 重复一次：
 
-$$\\Delta B = \\frac{4\\pi v}{\\gamma L}。$$
+$$\\Delta B = \\frac{4\\pi v}{\\gamma L}$$
 
 1975 年的测量证实了旋量的 $4\\pi$ 对称性。
 
@@ -1086,7 +1086,7 @@ $$\\Delta B = \\frac{4\\pi v}{\\gamma L}。$$
 $$\\Delta B = \\frac{4\\pi v}{\\gamma L} = \\frac{4\\pi \\times ${v}}{1.832 \\times 10^{8} \\times ${sh(L / 100)}} \\approx ${qv(value, "mT")}.$$`,
         `在磁场中的时间为 $\\frac{L}{v}$，所以 $\\alpha = \\frac{\\gamma BL}{v}$；一个周期需要 $\\Delta\\alpha = 4\\pi$：
 
-$$\\Delta B = \\frac{4\\pi v}{\\gamma L} = \\frac{4\\pi \\times ${v}}{1.832 \\times 10^{8} \\times ${sh(L / 100)}} \\approx ${qv(value, "mT")}。$$`,
+$$\\Delta B = \\frac{4\\pi v}{\\gamma L} = \\frac{4\\pi \\times ${v}}{1.832 \\times 10^{8} \\times ${sh(L / 100)}} \\approx ${qv(value, "mT")}$$`,
       ),
       check: t(
         `At half this field the spin has precessed by $2\\pi$, back to its old direction, yet the intensity is at the opposite extreme: the sign change of a spinor seen directly. ✓`,
@@ -1207,7 +1207,7 @@ $$P_{\\text{same}} = pq + (1 - p)(1 - q).$$
 > **Watch out.** "Same" has two ways to happen, $00$ and $11$; add them. The overlap $|\\langle\\phi|\\chi\\rangle|^{2}$ of the two states is a different quantity: it compares the states, not the results of measuring them.`,
     `积态中两部分彼此独立：$|ij\\rangle$ 的振幅是两部分振幅的乘积，所以联合概率相乘。若第 1 部分处于 $|0\\rangle$ 的概率为 $p$，第 2 部分为 $q$，两者被发现处于**相同**状态的机会为
 
-$$P_{\\text{same}} = pq + (1 - p)(1 - q)。$$
+$$P_{\\text{same}} = pq + (1 - p)(1 - q)$$
 
 > **注意。** "相同"有 $00$ 和 $11$ 两种情形，要相加。两个态的重叠 $|\\langle\\phi|\\chi\\rangle|^{2}$ 是另一个量：它比较的是两个态，而不是测量它们的结果。`,
   ),
@@ -1243,7 +1243,7 @@ $$P_{\\text{same}} = pq + (1 - p)(1 - q)。$$
 $$P_{\\text{same}} = (${sh(p)})(${sh(q)}) + (${sh(1 - p)})(${sh(1 - q)}) \\approx ${sh(value)}.$$`,
         `$p = \\left(\\tfrac{${s1[0]}}{${s1[2]}}\\right)^{2} = ${sh(p)}$，$q = \\left(\\tfrac{${s2[0]}}{${s2[2]}}\\right)^{2} = ${sh(q)}$：
 
-$$P_{\\text{same}} = (${sh(p)})(${sh(q)}) + (${sh(1 - p)})(${sh(1 - q)}) \\approx ${sh(value)}。$$`,
+$$P_{\\text{same}} = (${sh(p)})(${sh(q)}) + (${sh(1 - p)})(${sh(1 - q)}) \\approx ${sh(value)}$$`,
       ),
       check: t(
         `The four joint probabilities $pq$, $p(1 - q)$, $(1 - p)q$, $(1 - p)(1 - q)$ add to $1$, and "different" has probability $${sh(1 - value)}$. ✓`,
@@ -1297,7 +1297,7 @@ It measures **correlation**: $+1$ if the parts always agree, $-1$ if they always
 > **Watch out.** For an entangled state $\\langle Z \\otimes Z\\rangle \\ne \\langle Z_1\\rangle\\langle Z_2\\rangle$: the mean of a product is the product of the means only for a product state.`,
     `设在基 $|0\\rangle, |1\\rangle$ 中 $Z = \\mathrm{diag}(1, -1)$。算符 $Z \\otimes Z$ 把两部分的值相乘，所以它在 $|00\\rangle$ 和 $|11\\rangle$ 上为 $+1$，在 $|01\\rangle$ 和 $|10\\rangle$ 上为 $-1$：
 
-$$\\langle Z \\otimes Z\\rangle = \\frac{a^{2} - b^{2} - c^{2} + d^{2}}{a^{2} + b^{2} + c^{2} + d^{2}}。$$
+$$\\langle Z \\otimes Z\\rangle = \\frac{a^{2} - b^{2} - c^{2} + d^{2}}{a^{2} + b^{2} + c^{2} + d^{2}}$$
 
 它衡量**关联**：两部分总是一致时为 $+1$，总是相反时为 $-1$。
 
@@ -1335,7 +1335,7 @@ $$\\langle Z \\otimes Z\\rangle = \\frac{a^{2} - b^{2} - c^{2} + d^{2}}{a^{2} + 
 $$\\langle Z \\otimes Z\\rangle = \\frac{${a * a} - ${b * b} - ${c * c} + ${d * d}}{${N}} \\approx ${sh(value)}.$$`,
         `$N = ${a * a} + ${b * b} + ${c * c} + ${d * d} = ${N}$。$|00\\rangle, |11\\rangle$ 计 $+1$，$|01\\rangle, |10\\rangle$ 计 $-1$：
 
-$$\\langle Z \\otimes Z\\rangle = \\frac{${a * a} - ${b * b} - ${c * c} + ${d * d}}{${N}} \\approx ${sh(value)}。$$`,
+$$\\langle Z \\otimes Z\\rangle = \\frac{${a * a} - ${b * b} - ${c * c} + ${d * d}}{${N}} \\approx ${sh(value)}$$`,
       ),
       check: t(
         `Separately $\\langle Z_1\\rangle = ${sh(z1)}$ and $\\langle Z_2\\rangle = ${sh(z2)}$, whose product $${sh(z1 * z2)}$ differs, because $ad = ${a * d} \\ne bc = ${b * c}$: the qubits are entangled. ✓`,
@@ -1375,7 +1375,7 @@ For an entangled state this differs from the probability $\\frac{a^{2} + b^{2}}{
 > **Watch out.** Keep only the terms in which part 2 is $|1\\rangle$, and renormalize over them.`,
     `只测量第 2 部分并发现 $|1\\rangle$，就保留 $b|01\\rangle + d|11\\rangle$ 两项并重新归一化：
 
-$$|\\psi\\rangle \\to \\frac{b|0\\rangle + d|1\\rangle}{\\sqrt{b^{2} + d^{2}}} \\otimes |1\\rangle, \\qquad P(\\text{第 1 部分处于 } |0\\rangle) = \\frac{b^{2}}{b^{2} + d^{2}}。$$
+$$|\\psi\\rangle \\to \\frac{b|0\\rangle + d|1\\rangle}{\\sqrt{b^{2} + d^{2}}} \\otimes |1\\rangle, \\qquad P(\\text{第 1 部分处于 } |0\\rangle) = \\frac{b^{2}}{b^{2} + d^{2}}$$
 
 对纠缠态，这与测量前的概率 $\\frac{a^{2} + b^{2}}{N}$ 不同：了解一部分，就改变了对另一部分的预测，无论两者相距多远。对积态两者相同。
 
@@ -1416,7 +1416,7 @@ $$|\\psi\\rangle \\to \\frac{b|0\\rangle + d|1\\rangle}{\\sqrt{b^{2} + d^{2}}} \
 $$P = \\frac{${b * b}}{${b * b} + ${d * d}} \\approx ${sh(value)}.$$`,
         `发现第 2 个量子比特处于 $|1\\rangle$ 后剩下 $${tail(b, d)}$，权重为 $${b * b}$ 和 $${d * d}$：
 
-$$P = \\frac{${b * b}}{${b * b} + ${d * d}} \\approx ${sh(value)}。$$`,
+$$P = \\frac{${b * b}}{${b * b} + ${d * d}} \\approx ${sh(value)}$$`,
       ),
       check: t(
         `Before the measurement the probability was $\\frac{${a * a} + ${b * b}}{${N}} \\approx ${sh(before)}$. The two differ because the state is entangled. ✓`,
@@ -1462,7 +1462,7 @@ $$\\Delta x = \\frac{x_0}{\\sqrt2}e^{-r}, \\qquad \\Delta p = \\frac{\\hbar}{\\s
 Squeezing is quoted in decibels of noise **power**, that is of variance: $S = 10\\log_{10}\\frac{\\Delta x_{\\text{vac}}^{2}}{\\Delta x^{2}}$, so $r = \\frac{S\\ln 10}{20} = \\frac{S}{8.686\\ \\mathrm{dB}}$. Squeezed light lowers the quantum noise in gravitational-wave detectors.`,
   `谐振子的基态以及任何相干态，两个正交分量的弥散相等，$\\Delta x = \\frac{x_0}{\\sqrt2}$，$\\Delta p = \\frac{\\hbar}{\\sqrt2\\,x_0}$，$x_0 = \\sqrt{\\hbar/m\\omega}$，恰好达到下限 $\\Delta x\\,\\Delta p = \\frac{\\hbar}{2}$。不确定性原理只限制乘积，所以一个弥散可以变小，代价是另一个增大。压缩参数为 $r$ 的**压缩真空**有
 
-$$\\Delta x = \\frac{x_0}{\\sqrt2}e^{-r}, \\qquad \\Delta p = \\frac{\\hbar}{\\sqrt2\\,x_0}e^{r}, \\qquad \\langle n\\rangle = \\sinh^{2} r。$$
+$$\\Delta x = \\frac{x_0}{\\sqrt2}e^{-r}, \\qquad \\Delta p = \\frac{\\hbar}{\\sqrt2\\,x_0}e^{r}, \\qquad \\langle n\\rangle = \\sinh^{2} r$$
 
 压缩量用噪声**功率**即方差的分贝数表示：$S = 10\\log_{10}\\frac{\\Delta x_{\\text{vac}}^{2}}{\\Delta x^{2}}$，所以 $r = \\frac{S\\ln 10}{20} = \\frac{S}{8.686\\ \\mathrm{dB}}$。压缩光降低了引力波探测器中的量子噪声。`,
 );
@@ -1497,7 +1497,7 @@ Each $3\\ \\mathrm{dB}$ halves the variance and divides the spread by $\\sqrt2$;
 > **Watch out.** Decibels count the variance, $\\Delta x^{2}$; the spread falls by $10^{-S/20}$, not $10^{-S/10}$.`,
     `由 $S$ 的定义，压缩后的弥散为
 
-$$\\Delta x = \\Delta x_{\\text{vac}} \\times 10^{-S/20}。$$
+$$\\Delta x = \\Delta x_{\\text{vac}} \\times 10^{-S/20}$$
 
 每 $3\\ \\mathrm{dB}$ 使方差减半、弥散除以 $\\sqrt2$；$10\\ \\mathrm{dB}$ 使方差除以 $10$、弥散除以 $\\sqrt{10}$。
 
@@ -1528,7 +1528,7 @@ $$\\Delta x = \\Delta x_{\\text{vac}} \\times 10^{-S/20}。$$
       ],
       reason: t(
         `$$\\Delta x = ${dx} \\times 10^{-${S}/20} = ${dx} \\times ${sh(10 ** (-S / 20))} \\approx ${qv(value, "nm")}.$$`,
-        `$$\\Delta x = ${dx} \\times 10^{-${S}/20} = ${dx} \\times ${sh(10 ** (-S / 20))} \\approx ${qv(value, "nm")}。$$`,
+        `$$\\Delta x = ${dx} \\times 10^{-${S}/20} = ${dx} \\times ${sh(10 ** (-S / 20))} \\approx ${qv(value, "nm")}$$`,
       ),
       check: t(
         `The momentum spread grows by the same factor, $10^{${S}/20} \\approx ${sh(10 ** (S / 20))}$, so $\\Delta x\\,\\Delta p$ stays at $\\frac{\\hbar}{2}$. ✓`,
@@ -1583,7 +1583,7 @@ $$\\langle n\\rangle = \\sinh^{2} r$$
 $$\\langle n\\rangle = \\sinh^{2} r \\approx ${sh(value)}.$$`,
         `$r = \\frac{${S}}{8.686} \\approx ${sh(r)}$，$\\sinh r \\approx ${sh(Math.sinh(r))}$，所以
 
-$$\\langle n\\rangle = \\sinh^{2} r \\approx ${sh(value)}。$$`,
+$$\\langle n\\rangle = \\sinh^{2} r \\approx ${sh(value)}$$`,
       ),
       check: t(
         `The variance in the squeezed quadrature has fallen by $e^{2r} \\approx ${sh(Math.exp(2 * r))} = 10^{${S}/10}$, as $${S}\\ \\mathrm{dB}$ requires. ✓`,
@@ -1607,7 +1607,7 @@ It falls slowly with squeezing. A coherent state with the same $\\langle n\\rang
 > **Watch out.** The amplitude is $(\\cosh r)^{-1/2}$, so the probability is $\\frac{1}{\\cosh r}$, not $\\frac{1}{\\cosh^{2} r}$.`,
     `按粒子数态展开，压缩真空只含偶数 $n$，它在 $n = 0$ 上的振幅为 $\\frac{1}{\\sqrt{\\cosh r}}$。所以一个量子也没有的概率为
 
-$$P_0 = |\\langle 0|\\xi\\rangle|^{2} = \\frac{1}{\\cosh r}。$$
+$$P_0 = |\\langle 0|\\xi\\rangle|^{2} = \\frac{1}{\\cosh r}$$
 
 它随压缩缓慢下降。具有相同 $\\langle n\\rangle$ 的相干态有 $P_0 = e^{-\\langle n\\rangle}$，即泊松分布，与此不同：压缩态不是相干态。
 
@@ -1644,7 +1644,7 @@ $$P_0 = |\\langle 0|\\xi\\rangle|^{2} = \\frac{1}{\\cosh r}。$$
 $$P_0 = \\frac{1}{\\cosh r} \\approx ${sh(value)}.$$`,
         `$r = \\frac{${S}}{8.686} \\approx ${sh(r)}$，$\\cosh r \\approx ${sh(Math.cosh(r))}$：
 
-$$P_0 = \\frac{1}{\\cosh r} \\approx ${sh(value)}。$$`,
+$$P_0 = \\frac{1}{\\cosh r} \\approx ${sh(value)}$$`,
       ),
       check: t(
         `The mean number is $\\sinh^{2} r \\approx ${sh(n)}$, yet the state is in the ground state $${sh(100 * value)}\\%$ of the time: the rest of the probability lies in $n = 2, 4, \\ldots$, as pairs. ✓`,
@@ -1725,7 +1725,7 @@ It keeps particles with $l > 0$ away from the centre, which is why only $s$ wave
 > **Watch out.** Use $l(l + 1)$, not $l^{2}$, and do not double the $\\frac{\\hbar^{2}}{2m}$ already given.`,
     `半径 $r$ 处的势垒为
 
-$$V_{\\text{cent}}(r) = \\frac{\\hbar^{2}}{2m}\\frac{l(l + 1)}{r^{2}}。$$
+$$V_{\\text{cent}}(r) = \\frac{\\hbar^{2}}{2m}\\frac{l(l + 1)}{r^{2}}$$
 
 它使 $l > 0$ 的粒子远离中心，所以低能时只有 $s$ 波能感受到原子核，也只有 $s$ 电子能到达原子核。在原子核的尺度上它有几 MeV，与核子的能量相当。
 
@@ -1757,7 +1757,7 @@ $$V_{\\text{cent}}(r) = \\frac{\\hbar^{2}}{2m}\\frac{l(l + 1)}{r^{2}}。$$
       ],
       reason: t(
         `$$V_{\\text{cent}} = ${c}\\times\\frac{${l}(${l + 1})}{${r}^{2}} \\approx ${qv(value, unit)}.$$`,
-        `$$V_{\\text{cent}} = ${c}\\times\\frac{${l}(${l + 1})}{${r}^{2}} \\approx ${qv(value, unit)}。$$`,
+        `$$V_{\\text{cent}} = ${c}\\times\\frac{${l}(${l + 1})}{${r}^{2}} \\approx ${qv(value, unit)}$$`,
       ),
       check: t(
         `Doubling $r$ would lower the barrier fourfold, to $${qv(value / 4, unit)}$. ✓`,
@@ -1797,7 +1797,7 @@ No state with angular momentum $l$ can lie below $V_{\\min}$: kinetic energy in 
 > **Watch out.** The minimum has $l(l + 1)$ in the denominator; $(l + 1)^{2}$ gives the energy of the lowest state, which lies higher.`,
     `对类氢离子，$V = -\\frac{Zke^{2}}{r}$。此时有效势有一个极小值：令 $\\frac{dV_{\\text{eff}}}{dr} = 0$，得
 
-$$r_{\\min} = \\frac{l(l + 1)a_0}{Z}, \\qquad V_{\\min} = -\\frac{13.6\\ \\mathrm{eV}\\ Z^{2}}{l(l + 1)}。$$
+$$r_{\\min} = \\frac{l(l + 1)a_0}{Z}, \\qquad V_{\\min} = -\\frac{13.6\\ \\mathrm{eV}\\ Z^{2}}{l(l + 1)}$$
 
 角动量为 $l$ 的态都不能低于 $V_{\\min}$：$u''$ 中的动能只会增加能量。最低的这种态 $n = l + 1$ 的能量为 $E = -\\frac{13.6\\ \\mathrm{eV}\\ Z^{2}}{(l + 1)^{2}}$，恰在它上方。
 
@@ -1834,7 +1834,7 @@ $$r_{\\min} = \\frac{l(l + 1)a_0}{Z}, \\qquad V_{\\min} = -\\frac{13.6\\ \\mathr
 $$V_{\\min} = -\\frac{13.6 \\times ${Z * Z}}{${l * (l + 1)}} \\approx ${qv(value, "eV")}.$$`,
         `以 $a_0$ 为单位，$V_{\\text{eff}} = 13.6\\ \\mathrm{eV}\\left[-\\frac{2Z}{\\rho} + \\frac{l(l + 1)}{\\rho^{2}}\\right]$，$\\rho = r/a_0$；极小值在 $\\rho = \\frac{l(l + 1)}{Z} = ${sh((l * (l + 1)) / Z)}$ 处，
 
-$$V_{\\min} = -\\frac{13.6 \\times ${Z * Z}}{${l * (l + 1)}} \\approx ${qv(value, "eV")}。$$`,
+$$V_{\\min} = -\\frac{13.6 \\times ${Z * Z}}{${l * (l + 1)}} \\approx ${qv(value, "eV")}$$`,
       ),
       check: t(
         `The lowest state with this $l$, $n = ${l + 1}$, has $E = ${qv(lowest, "eV")}$, just above $V_{\\min}$, as it must be. ✓`,
@@ -1874,7 +1874,7 @@ The wave function oscillates between them and decays beyond $r_+$. For an $s$ st
 > **Watch out.** The outer turning point is not the Bohr radius $n^{2}a_0$; it lies further out, by up to a factor 2.`,
     `在 $V_{\\text{eff}}(r) = E$ 处，经典的径向运动会折返。取 $E_n = -\\frac{13.6\\ \\mathrm{eV}\\ Z^{2}}{n^{2}}$，$\\rho = \\frac{Zr}{a_0}$，条件 $-\\frac{1}{n^{2}} = -\\frac{2}{\\rho} + \\frac{l(l + 1)}{\\rho^{2}}$ 有两个根
 
-$$r_{\\pm} = \\frac{n^{2}a_0}{Z}\\left(1 \\pm \\sqrt{1 - \\frac{l(l + 1)}{n^{2}}}\\right)。$$
+$$r_{\\pm} = \\frac{n^{2}a_0}{Z}\\left(1 \\pm \\sqrt{1 - \\frac{l(l + 1)}{n^{2}}}\\right)$$
 
 波函数在两者之间振荡，在 $r_+$ 之外衰减。对 $s$ 态，内转折点就是原子核，外转折点为 $\\frac{2n^{2}a_0}{Z}$；$l$ 越大，两点越靠近，趋于圆轨道。
 
@@ -1904,7 +1904,7 @@ $$r_{\\pm} = \\frac{n^{2}a_0}{Z}\\left(1 \\pm \\sqrt{1 - \\frac{l(l + 1)}{n^{2}}
       ],
       reason: t(
         `$$r_+ = \\frac{${n * n} \\times 0.0529}{${Z}}\\left(1 + \\sqrt{1 - \\frac{${l * (l + 1)}}{${n * n}}}\\right) = ${sh((n * n * A0) / Z)} \\times ${sh(1 + root)} \\approx ${qv(value, "nm")}.$$`,
-        `$$r_+ = \\frac{${n * n} \\times 0.0529}{${Z}}\\left(1 + \\sqrt{1 - \\frac{${l * (l + 1)}}{${n * n}}}\\right) = ${sh((n * n * A0) / Z)} \\times ${sh(1 + root)} \\approx ${qv(value, "nm")}。$$`,
+        `$$r_+ = \\frac{${n * n} \\times 0.0529}{${Z}}\\left(1 + \\sqrt{1 - \\frac{${l * (l + 1)}}{${n * n}}}\\right) = ${sh((n * n * A0) / Z)} \\times ${sh(1 + root)} \\approx ${qv(value, "nm")}$$`,
       ),
       check: t(
         `The two turning points add to $\\frac{2n^{2}a_0}{Z} = ${qv((2 * n * n * A0) / Z, "nm")}$, the major axis of the matching Kepler ellipse; the inner one is at $${qv(inner, "nm")}$. ✓`,
@@ -1989,7 +1989,7 @@ Unlike a one-dimensional well, which binds however shallow it is, a three-dimens
 > **Watch out.** The threshold is $z_0 = \\frac{\\pi}{2}$, not $\\pi$; and use the reduced mass, $\\frac{\\hbar^{2}}{2\\mu} = \\frac{\\hbar^{2}}{m_N}$ for two nucleons.`,
     `第一个奇态在 $z_0 = \\frac{\\pi}{2}$ 时出现，所以最小深度为
 
-$$V_{0,\\min} = \\frac{\\pi^{2}}{4}\\,\\frac{\\hbar^{2}}{2\\mu R^{2}}。$$
+$$V_{0,\\min} = \\frac{\\pi^{2}}{4}\\,\\frac{\\hbar^{2}}{2\\mu R^{2}}$$
 
 一维势阱无论多浅都能束缚粒子，三维势阱则可能弱得什么也束缚不住。中子和质子之间的核力恰好够强：氘核只有一个勉强束缚的态，两个中子则一个也没有。
 
@@ -2042,7 +2042,7 @@ $$V_{0,\\min} = \\frac{\\pi^{2}}{4}\\,\\frac{\\hbar^{2}}{2\\mu R^{2}}。$$
 $$V_{0,\\min} = \\frac{\\pi^{2}}{4} \\times \\frac{${c}}{${R}^{2}} \\approx ${qv(value, unit)}.$$`,
         `这里 $\\frac{\\hbar^{2}}{2\\mu} = ${c}\\ \\mathrm{${unit} \\cdot ${len}^{2}}$。令 $z_0 = \\frac{\\pi}{2}$：
 
-$$V_{0,\\min} = \\frac{\\pi^{2}}{4} \\times \\frac{${c}}{${R}^{2}} \\approx ${qv(value, unit)}。$$`,
+$$V_{0,\\min} = \\frac{\\pi^{2}}{4} \\times \\frac{${c}}{${R}^{2}} \\approx ${qv(value, unit)}$$`,
       ),
       check: t(
         `At this depth the state sits at $E = 0$, with $kR = \\frac{\\pi}{2}$: the wave function reaches its crest at the wall and goes on flat outside. A deeper well binds it. ✓`,
@@ -2121,7 +2121,7 @@ $$\\frac{1}{\\kappa} = \\frac{\\hbar}{\\sqrt{2\\mu B}} = \\sqrt{\\frac{\\hbar^{2
 $$\\frac{1}{\\kappa} = \\sqrt{\\frac{${sh(c, 4)}}{${B}}} \\approx ${qv(value, "fm")}.$$`,
         `$\\frac{\\hbar^{2}}{2\\mu} = 20.72 \\times \\frac{${A + 1}}{${A}} \\approx ${sh(c, 4)}\\ \\mathrm{MeV \\cdot fm^{2}}$，所以
 
-$$\\frac{1}{\\kappa} = \\sqrt{\\frac{${sh(c, 4)}}{${B}}} \\approx ${qv(value, "fm")}。$$`,
+$$\\frac{1}{\\kappa} = \\sqrt{\\frac{${sh(c, 4)}}{${B}}} \\approx ${qv(value, "fm")}$$`,
       ),
       check: t(
         `The weaker the binding, the larger the pair: $\\frac{1}{\\kappa} \\propto B^{-1/2}$. The range of the nuclear force is about $2\\ \\mathrm{fm}$, so this pair reaches ${value > 2 ? "well beyond" : "about as far as"} it. ✓`,
@@ -2213,7 +2213,7 @@ $$\\int_0^{R}\\sin^{2}kr\\,dr = \\frac{R}{2} - \\frac{\\sin 2kR}{4k}, \\qquad \\
 $$P_{\\text{out}} = \\frac{${sh(outside)}}{${sh(inside)} + ${sh(outside)}} \\approx ${sh(value)}.$$`,
         `$k = \\sqrt{\\frac{${V} - ${B}}{41.44}} \\approx ${sh(k)}\\ \\mathrm{fm^{-1}}$，所以 $kR \\approx ${sh(x)}$；$\\kappa = \\sqrt{\\frac{${B}}{41.44}} \\approx ${sh(kappa)}\\ \\mathrm{fm^{-1}}$。阱内：$\\frac{${R}}{2} - \\frac{\\sin ${sh(2 * x)}}{4 \\times ${sh(k)}} \\approx ${sh(inside)}\\ \\mathrm{fm}$；阱外：$\\frac{\\sin^{2}${sh(x)}}{2 \\times ${sh(kappa)}} \\approx ${sh(outside)}\\ \\mathrm{fm}$。
 
-$$P_{\\text{out}} = \\frac{${sh(outside)}}{${sh(inside)} + ${sh(outside)}} \\approx ${sh(value)}。$$`,
+$$P_{\\text{out}} = \\frac{${sh(outside)}}{${sh(inside)} + ${sh(outside)}} \\approx ${sh(value)}$$`,
       ),
       check: t(
         `$kR$ lies between $\\frac{\\pi}{2}$ and $\\pi$, as the single bound state needs, and $k\\cot kR \\approx ${sh(k / Math.tan(x))} \\approx -\\kappa$. ✓`,
@@ -2263,7 +2263,7 @@ Inverse powers are weighted towards small $r$ and depend on $l$ strongly; positi
 
 $$\\langle r\\rangle = \\frac{a}{2}\\left[3n^{2} - l(l + 1)\\right], \\qquad \\langle r^{2}\\rangle = \\frac{a^{2}n^{2}}{2}\\left[5n^{2} + 1 - 3l(l + 1)\\right]，$$
 
-$$\\left\\langle\\frac{1}{r^{2}}\\right\\rangle = \\frac{1}{n^{3}\\left(l + \\tfrac12\\right)a^{2}}, \\qquad \\left\\langle\\frac{1}{r^{3}}\\right\\rangle = \\frac{1}{n^{3}l\\left(l + \\tfrac12\\right)(l + 1)a^{3}} \\quad (l > 0)。$$
+$$\\left\\langle\\frac{1}{r^{2}}\\right\\rangle = \\frac{1}{n^{3}\\left(l + \\tfrac12\\right)a^{2}}, \\qquad \\left\\langle\\frac{1}{r^{3}}\\right\\rangle = \\frac{1}{n^{3}l\\left(l + \\tfrac12\\right)(l + 1)a^{3}} \\quad (l > 0)$$
 
 负幂偏重小 $r$，强烈依赖于 $l$；正幂偏重外侧。这里 $a_0 = 0.0529\\ \\mathrm{nm}$。`,
 );
@@ -2311,7 +2311,7 @@ For the ground state $\\langle r\\rangle = 1.5a_0$ and $\\langle r^{2}\\rangle =
 > **Watch out.** $\\sqrt{\\langle r^{2}\\rangle}$ is the rms radius, not the spread; subtract $\\langle r\\rangle^{2}$ first.`,
     `半径的弥散为
 
-$$\\Delta r = \\sqrt{\\langle r^{2}\\rangle - \\langle r\\rangle^{2}}。$$
+$$\\Delta r = \\sqrt{\\langle r^{2}\\rangle - \\langle r\\rangle^{2}}$$
 
 基态 $\\langle r\\rangle = 1.5a_0$，$\\langle r^{2}\\rangle = 3a_0^{2}$，所以 $\\Delta r \\approx 0.87a_0$：电子散布的范围与原子一样大。$l = n - 1$ 最大的态即圆态相对尖锐：$\\frac{\\Delta r}{\\langle r\\rangle} \\approx \\frac{1}{\\sqrt{2n}}$，随 $n$ 增大而变小，趋于玻尔轨道。
 
@@ -2346,7 +2346,7 @@ $$\\Delta r = \\sqrt{\\langle r^{2}\\rangle - \\langle r\\rangle^{2}}。$$
 $$\\Delta r = \\sqrt{${sh(r2)} - ${sh(r1)}^{2}} \\approx ${qv(value, "pm")}.$$`,
         `$a = \\frac{a_0}{${Z}} = ${sh(a)}\\ \\mathrm{pm}$：$\\langle r\\rangle = \\frac{a}{2}(${3 * n * n} - ${l * (l + 1)}) = ${sh(r1)}\\ \\mathrm{pm}$，$\\langle r^{2}\\rangle = \\frac{a^{2}\\cdot ${n * n}}{2}(${5 * n * n + 1} - ${3 * l * (l + 1)}) \\approx ${sh(r2)}\\ \\mathrm{pm^{2}}$。
 
-$$\\Delta r = \\sqrt{${sh(r2)} - ${sh(r1)}^{2}} \\approx ${qv(value, "pm")}。$$`,
+$$\\Delta r = \\sqrt{${sh(r2)} - ${sh(r1)}^{2}} \\approx ${qv(value, "pm")}$$`,
       ),
       check: t(
         `$\\frac{\\Delta r}{\\langle r\\rangle} \\approx ${sh(value / r1)}$: ${l === n - 1 && n > 1 ? "a circular state is comparatively sharp" : "the electron is spread over a range comparable to the atom itself"}. ✓`,
@@ -2386,7 +2386,7 @@ It is part of the total kinetic energy $\\langle T\\rangle = \\frac{13.6\\ \\mat
 > **Watch out.** $\\left\\langle\\frac{1}{r^{2}}\\right\\rangle \\ne \\frac{1}{\\langle r\\rangle^{2}}$: average the inverse square itself.`,
     `动能分为径向部分和转动部分 $\\frac{L^{2}}{2mr^{2}}$。后者的平均值需要 $\\left\\langle\\frac{1}{r^{2}}\\right\\rangle$；由于 $\\frac{\\hbar^{2}}{2m_ea_0^{2}} = 13.6\\ \\mathrm{eV}$，
 
-$$\\left\\langle\\frac{L^{2}}{2m_er^{2}}\\right\\rangle = \\frac{l(l + 1)\\hbar^{2}}{2m_e}\\left\\langle\\frac{1}{r^{2}}\\right\\rangle = \\frac{13.6\\ \\mathrm{eV}\\ Z^{2}\\,l(l + 1)}{n^{3}\\left(l + \\frac12\\right)}。$$
+$$\\left\\langle\\frac{L^{2}}{2m_er^{2}}\\right\\rangle = \\frac{l(l + 1)\\hbar^{2}}{2m_e}\\left\\langle\\frac{1}{r^{2}}\\right\\rangle = \\frac{13.6\\ \\mathrm{eV}\\ Z^{2}\\,l(l + 1)}{n^{3}\\left(l + \\frac12\\right)}$$
 
 它是总动能 $\\langle T\\rangle = \\frac{13.6\\ \\mathrm{eV}\\ Z^{2}}{n^{2}}$ 的一部分；对圆态，它几乎就是全部。
 
@@ -2416,7 +2416,7 @@ $$\\left\\langle\\frac{L^{2}}{2m_er^{2}}\\right\\rangle = \\frac{l(l + 1)\\hbar^
       ],
       reason: t(
         `$$\\left\\langle\\frac{L^{2}}{2m_er^{2}}\\right\\rangle = \\frac{13.6 \\times ${Z * Z} \\times ${l * (l + 1)}}{${n ** 3} \\times ${l + 0.5}} \\approx ${qv(value, "eV")}.$$`,
-        `$$\\left\\langle\\frac{L^{2}}{2m_er^{2}}\\right\\rangle = \\frac{13.6 \\times ${Z * Z} \\times ${l * (l + 1)}}{${n ** 3} \\times ${l + 0.5}} \\approx ${qv(value, "eV")}。$$`,
+        `$$\\left\\langle\\frac{L^{2}}{2m_er^{2}}\\right\\rangle = \\frac{13.6 \\times ${Z * Z} \\times ${l * (l + 1)}}{${n ** 3} \\times ${l + 0.5}} \\approx ${qv(value, "eV")}$$`,
       ),
       check: t(
         `The total kinetic energy is $\\langle T\\rangle = \\frac{13.6 \\times ${Z * Z}}{${n * n}} \\approx ${qv(T, "eV")}$, so rotation carries $${sh((100 * value) / T)}\\%$ of it and radial motion the rest. ✓`,
@@ -2459,7 +2459,7 @@ This field, felt by the nucleus, sets the orbital part of hyperfine structure; f
 > **Watch out.** Use $\\left\\langle\\frac{1}{r^{3}}\\right\\rangle$, not $\\frac{1}{\\langle r\\rangle^{3}}$, and $L_z = m_l\\hbar$, not $\\sqrt{l(l + 1)}\\hbar$.`,
     `绕核运动的电子是一个电流，由毕奥–萨伐尔定律，它在原子核处产生磁场 $\\mathbf B = \\frac{\\mu_0}{4\\pi}\\frac{e}{m_e}\\frac{\\mathbf L}{r^{3}}$（电子带负电，方向与 $\\mathbf L$ 相反）。在 $L_z = m_l\\hbar$ 的态中，其 $z$ 分量平均值的大小为
 
-$$\\langle B_z\\rangle = \\frac{\\mu_0 e\\hbar}{4\\pi m_e}\\,m_l\\left\\langle\\frac{1}{r^{3}}\\right\\rangle = 12.53\\ \\mathrm{T} \\times \\frac{m_l Z^{3}}{n^{3}l\\left(l + \\frac12\\right)(l + 1)}。$$
+$$\\langle B_z\\rangle = \\frac{\\mu_0 e\\hbar}{4\\pi m_e}\\,m_l\\left\\langle\\frac{1}{r^{3}}\\right\\rangle = 12.53\\ \\mathrm{T} \\times \\frac{m_l Z^{3}}{n^{3}l\\left(l + \\frac12\\right)(l + 1)}$$
 
 原子核感受到的这个磁场决定超精细结构的轨道部分；在电子自身的参考系中感受到的同类磁场则导致精细结构。
 
@@ -2501,7 +2501,7 @@ $$\\langle B_z\\rangle = \\frac{\\mu_0 e\\hbar}{4\\pi m_e}\\,m_l\\left\\langle\\
 $$\\langle B_z\\rangle = 12.53 \\times ${l} \\times ${sh(inv3)} \\approx ${qv(value, "T")}.$$`,
         `$\\left\\langle\\frac{1}{r^{3}}\\right\\rangle a_0^{3} = \\frac{${Z ** 3}}{${n ** 3} \\times ${l} \\times ${l + 0.5} \\times ${l + 1}} \\approx ${sh(inv3)}$，所以
 
-$$\\langle B_z\\rangle = 12.53 \\times ${l} \\times ${sh(inv3)} \\approx ${qv(value, "T")}。$$`,
+$$\\langle B_z\\rangle = 12.53 \\times ${l} \\times ${sh(inv3)} \\approx ${qv(value, "T")}$$`,
       ),
       check: t(
         `For hydrogen's $2p$ state this gives about $0.5\\ \\mathrm{T}$, a field of laboratory-magnet size made by one electron. The field grows as $Z^{3}$ and falls quickly with $n$ and $l$. ✓`,
@@ -2607,7 +2607,7 @@ $n$ 很大时接近 $\\frac{2\\,\\mathrm{Ry}}{hn^{3}}$。在 $n = 20$ 到 $n = 1
       ],
       reason: t(
         `$$f = 3.288 \\times 10^{6}\\ \\mathrm{GHz}\\times\\left[\\frac{1}{${n - 1}^{2}} - \\frac{1}{${n}^{2}}\\right] \\approx ${qv(value, "GHz")}.$$`,
-        `$$f = 3.288 \\times 10^{6}\\ \\mathrm{GHz}\\times\\left[\\frac{1}{${n - 1}^{2}} - \\frac{1}{${n}^{2}}\\right] \\approx ${qv(value, "GHz")}。$$`,
+        `$$f = 3.288 \\times 10^{6}\\ \\mathrm{GHz}\\times\\left[\\frac{1}{${n - 1}^{2}} - \\frac{1}{${n}^{2}}\\right] \\approx ${qv(value, "GHz")}$$`,
       ),
       check: t(
         `The approximation $\\frac{2\\,\\mathrm{Ry}}{hn^{3}} \\approx ${qv((2 * RYC) / n ** 3, "GHz")}$ is a little lower, by about $\\frac{3}{2n}$, as it should be. ✓`,
@@ -2637,7 +2637,7 @@ The steep $n^{-4}$ is what makes **field ionization** useful: ramping a field up
 > **Watch out.** Square the binding energy: $F \\propto E_n^{2} \\propto n^{-4}$, not $n^{-2}$.`,
     `在沿 $-z$ 方向的电场 $F$ 中，电子沿场方向的势为 $-\\frac{ke^{2}}{r} - eFz$。它在 $z = \\sqrt{\\frac{ke^{2}}{eF}}$ 处有一个鞍点，高度为 $-2\\sqrt{ke^{2}\\cdot eF}$。鞍点降到电子的能量 $-\\frac{\\mathrm{Ry}}{n^{2}}$ 时，电子就越过鞍点逃逸。用 $\\mathrm{Ry} = \\frac{ke^{2}}{2a_0}$，得经典的电离场
 
-$$F = \\frac{1}{16n^{4}}\\,\\frac{ke}{a_0^{2}} = \\frac{5.142 \\times 10^{11}\\ \\mathrm{V/m}}{16n^{4}}。$$
+$$F = \\frac{1}{16n^{4}}\\,\\frac{ke}{a_0^{2}} = \\frac{5.142 \\times 10^{11}\\ \\mathrm{V/m}}{16n^{4}}$$
 
 陡峭的 $n^{-4}$ 使**场电离**很有用：逐渐加大电场并记录每个原子电离的时刻，就读出了它的 $n$。
 
@@ -2664,7 +2664,7 @@ $$F = \\frac{1}{16n^{4}}\\,\\frac{ke}{a_0^{2}} = \\frac{5.142 \\times 10^{11}\\ 
       ],
       reason: t(
         `$$F = \\frac{5.142 \\times 10^{11}}{16 \\times ${n}^{4}}\\ \\mathrm{V/m} \\approx ${qv(value, "V/m")}.$$`,
-        `$$F = \\frac{5.142 \\times 10^{11}}{16 \\times ${n}^{4}}\\ \\mathrm{V/m} \\approx ${qv(value, "V/m")}。$$`,
+        `$$F = \\frac{5.142 \\times 10^{11}}{16 \\times ${n}^{4}}\\ \\mathrm{V/m} \\approx ${qv(value, "V/m")}$$`,
       ),
       check: t(
         `Ground-state hydrogen would need about $3 \\times 10^{10}\\ \\mathrm{V/m}$; at $n = ${n}$ the atom gives way to a field $${n}^{4}$ times weaker, one a lab can apply across two plates. ✓`,
@@ -2714,7 +2714,7 @@ $$T = \\frac{h}{dE_n/dn} = \\frac{hn^{3}}{2\\,\\mathrm{Ry}} = n^{3} \\times 0.15
       ],
       reason: t(
         `$$T = \\frac{hn^{3}}{2\\,\\mathrm{Ry}} = \\frac{4.136 \\times ${n}^{3}}{27.2}\\ \\mathrm{fs} \\approx ${qv(value, "ps")}.$$`,
-        `$$T = \\frac{hn^{3}}{2\\,\\mathrm{Ry}} = \\frac{4.136 \\times ${n}^{3}}{27.2}\\ \\mathrm{fs} \\approx ${qv(value, "ps")}。$$`,
+        `$$T = \\frac{hn^{3}}{2\\,\\mathrm{Ry}} = \\frac{4.136 \\times ${n}^{3}}{27.2}\\ \\mathrm{fs} \\approx ${qv(value, "ps")}$$`,
       ),
       check: t(
         `At $n = 1$ this is $0.152\\ \\mathrm{fs}$, the period of the Bohr orbit; the Rydberg orbit is $${n}^{3}$ times slower. ✓`,
@@ -2825,7 +2825,7 @@ $$E_{\\text{ion}} = \\frac{13.6\\ \\mathrm{eV}}{(n - \\delta_l)^{2}}$$
 $$E_{\\text{ion}} = \\frac{13.6}{${sh(n - d, 4)}^{2}}\\ \\mathrm{eV} \\approx ${qv(value, "eV")}.$$`,
         `$n^{*} = ${n} - ${d} = ${sh(n - d, 4)}$，所以
 
-$$E_{\\text{ion}} = \\frac{13.6}{${sh(n - d, 4)}^{2}}\\ \\mathrm{eV} \\approx ${qv(value, "eV")}。$$`,
+$$E_{\\text{ion}} = \\frac{13.6}{${sh(n - d, 4)}^{2}}\\ \\mathrm{eV} \\approx ${qv(value, "eV")}$$`,
       ),
       check: t(
         `The level lies $${sh(value / (RY / n ** 2))}$ times deeper than hydrogen's $n = ${n}$ level, because the electron penetrates the core. ✓`,
@@ -2906,7 +2906,7 @@ $$\\Delta E = 13.6\\ \\mathrm{eV}\\left[\\frac{1}{(n_1 - \\delta_1)^{2}} - \\fra
 $$\\Delta E = 13.6\\left[\\frac{1}{${sh(lo, 4)}^{2}} - \\frac{1}{${sh(up, 4)}^{2}}\\right] \\approx ${qv(dE, "eV", 4)}, \\qquad \\lambda = \\frac{1239.8}{${sh(dE, 4)}} \\approx ${qv(value, "nm")}.$$`,
         `$n_1^{*} = ${sh(up, 4)}$，$n_2^{*} = ${sh(lo, 4)}$：
 
-$$\\Delta E = 13.6\\left[\\frac{1}{${sh(lo, 4)}^{2}} - \\frac{1}{${sh(up, 4)}^{2}}\\right] \\approx ${qv(dE, "eV", 4)}, \\qquad \\lambda = \\frac{1239.8}{${sh(dE, 4)}} \\approx ${qv(value, "nm")}。$$`,
+$$\\Delta E = 13.6\\left[\\frac{1}{${sh(lo, 4)}^{2}} - \\frac{1}{${sh(up, 4)}^{2}}\\right] \\approx ${qv(dE, "eV", 4)}, \\qquad \\lambda = \\frac{1239.8}{${sh(dE, 4)}} \\approx ${qv(value, "nm")}$$`,
       ),
       check: t(
         `${value < 380 ? "The line lies in the ultraviolet" : value > 750 ? "The line lies in the near infrared" : "The line lies in the visible"}, where this ${en} line is observed. In hydrogen ${n1 === n2 ? "the two levels would coincide and there would be no line" : "the same n would give a different wavelength"}. ✓`,
@@ -2949,7 +2949,7 @@ Atoms with one $s$ electron outside a filled $d$ shell, such as copper, silver a
 > **Watch out.** $n^{*}$ is the square root of $\\frac{13.6}{E}$, and the defect is what is left of $n$.`,
     `反过来，由测得的电离能可以求出量子亏损：
 
-$$n^{*} = \\sqrt{\\frac{13.6\\ \\mathrm{eV}}{E_{\\text{ion}}}}, \\qquad \\delta = n - n^{*}。$$
+$$n^{*} = \\sqrt{\\frac{13.6\\ \\mathrm{eV}}{E_{\\text{ion}}}}, \\qquad \\delta = n - n^{*}$$
 
 在填满的 $d$ 壳层外有一个 $s$ 电子的原子，如铜、银和金，遵从同样的规律，量子亏损更大，因为 $d$ 壳层对原子核的屏蔽很差。钫的基态比铯的束缚得更紧，这是重原子中相对论效应的迹象。
 
@@ -2973,7 +2973,7 @@ $$n^{*} = \\sqrt{\\frac{13.6\\ \\mathrm{eV}}{E_{\\text{ion}}}}, \\qquad \\delta 
       ],
       reason: t(
         `$$n^{*} = \\sqrt{\\frac{13.6}{${E}}} \\approx ${sh(star, 4)}, \\qquad \\delta = ${n} - ${sh(star, 4)} \\approx ${sh(value)}.$$`,
-        `$$n^{*} = \\sqrt{\\frac{13.6}{${E}}} \\approx ${sh(star, 4)}, \\qquad \\delta = ${n} - ${sh(star, 4)} \\approx ${sh(value)}。$$`,
+        `$$n^{*} = \\sqrt{\\frac{13.6}{${E}}} \\approx ${sh(star, 4)}, \\qquad \\delta = ${n} - ${sh(star, 4)} \\approx ${sh(value)}$$`,
       ),
       check: t(
         `Back in the formula, $\\frac{13.6}{(${n} - ${sh(value)})^{2}} \\approx ${qv(RY / (n - Number(value.toPrecision(3))) ** 2, "eV")}$, close to the measured $${E}\\ \\mathrm{eV}$. ✓`,
@@ -3027,7 +3027,7 @@ $$\\ell_B = \\sqrt{\\frac{\\hbar}{eB}} = \\frac{25.66\\ \\mathrm{nm}}{\\sqrt{B/\
 
 和一个频率 $\\omega_c = \\frac{eB}{m}$。在**朗道规范** $\\mathbf A = Bx\\,\\hat y$ 中，$p_y$ 与 $H$ 对易，所以本征态是沿 $y$ 的平面波 $e^{ik_yy}$ 乘以沿 $x$ 的谐振子函数，中心在
 
-$$x_0 = k_y\\ell_B^{2}。$$
+$$x_0 = k_y\\ell_B^{2}$$
 
 能量 $\\left(n + \\frac12\\right)\\hbar\\omega_c$ 与 $x_0$ 无关：这就是每个朗道能级的巨大简并。`,
 );
@@ -3071,7 +3071,7 @@ const lengthKP = quantityKP(
       ],
       reason: t(
         `$$\\ell_B = \\sqrt{\\frac{1.055 \\times 10^{-34}}{1.602 \\times 10^{-19} \\times ${B}}}\\ \\mathrm{m} = \\frac{25.66\\ \\mathrm{nm}}{\\sqrt{${B}}} \\approx ${qv(value, "nm")}.$$`,
-        `$$\\ell_B = \\sqrt{\\frac{1.055 \\times 10^{-34}}{1.602 \\times 10^{-19} \\times ${B}}}\\ \\mathrm{m} = \\frac{25.66\\ \\mathrm{nm}}{\\sqrt{${B}}} \\approx ${qv(value, "nm")}。$$`,
+        `$$\\ell_B = \\sqrt{\\frac{1.055 \\times 10^{-34}}{1.602 \\times 10^{-19} \\times ${B}}}\\ \\mathrm{m} = \\frac{25.66\\ \\mathrm{nm}}{\\sqrt{${B}}} \\approx ${qv(value, "nm")}$$`,
       ),
       check: t(
         `The flux through a disk of radius $\\sqrt2\\,\\ell_B$ is $B \\cdot 2\\pi\\ell_B^{2} = \\frac{2\\pi\\hbar}{e} = \\frac{h}{e}$, one flux quantum. ✓`,
@@ -3114,7 +3114,7 @@ Neighbouring states are $\\frac{h}{eBL_y}$ apart: each occupies a strip of area 
 > **Watch out.** $\\frac{2\\pi\\hbar}{eBL_y}$ is $\\frac{h}{eBL_y}$: keep the $2\\pi$ from the allowed $k_y$.`,
     `在宽为 $L_y$、取周期性边界条件的长条上，$k_y = \\frac{2\\pi j}{L_y}$，$j$ 为整数，所以这些态位于
 
-$$x_0 = k_y\\ell_B^{2} = \\frac{2\\pi j}{L_y}\\cdot\\frac{\\hbar}{eB} = \\frac{jh}{eBL_y}。$$
+$$x_0 = k_y\\ell_B^{2} = \\frac{2\\pi j}{L_y}\\cdot\\frac{\\hbar}{eB} = \\frac{jh}{eBL_y}$$
 
 相邻的态相距 $\\frac{h}{eBL_y}$：每个态占据面积为 $\\frac{h}{eB}$ 的长条，即一个磁通量子的面积，所以一个能级每单位面积容纳 $\\frac{eB}{h}$ 个态。沿 $y$ 的动量变成了沿 $x$ 的位置。
 
@@ -3137,7 +3137,7 @@ $$x_0 = k_y\\ell_B^{2} = \\frac{2\\pi j}{L_y}\\cdot\\frac{\\hbar}{eB} = \\frac{j
       ],
       reason: t(
         `$$x_0 = \\frac{jh}{eBL_y} = \\frac{${j} \\times 4.136 \\times 10^{-15}}{${B} \\times ${Ly} \\times 10^{-6}}\\ \\mathrm{m} \\approx ${qv(value, "nm")}.$$`,
-        `$$x_0 = \\frac{jh}{eBL_y} = \\frac{${j} \\times 4.136 \\times 10^{-15}}{${B} \\times ${Ly} \\times 10^{-6}}\\ \\mathrm{m} \\approx ${qv(value, "nm")}。$$`,
+        `$$x_0 = \\frac{jh}{eBL_y} = \\frac{${j} \\times 4.136 \\times 10^{-15}}{${B} \\times ${Ly} \\times 10^{-6}}\\ \\mathrm{m} \\approx ${qv(value, "nm")}$$`,
       ),
       check: t(
         `The magnetic length is $${qv(L_B / Math.sqrt(B), "nm")}$, so neighbouring centres, $${qv(H_E / (B * Ly), "nm")}$ apart, overlap heavily: they form a continuous level across the strip. ✓`,
@@ -3184,11 +3184,11 @@ It always raises the energy and grows as $n^{4}$: negligible in the ground state
 > **Watch out.** Only the two components across the field count: $\\langle x^{2} + y^{2}\\rangle = \\frac23\\langle r^{2}\\rangle$.`,
     `在对称规范 $\\mathbf A = \\frac12\\mathbf B \\times \\mathbf r$ 中，磁场中原子的哈密顿量多出两项：顺磁项 $\\frac{eB}{2m}L_z$ 和**抗磁项**
 
-$$H_{\\text{dia}} = \\frac{e^{2}B^{2}}{8m}(x^{2} + y^{2})。$$
+$$H_{\\text{dia}} = \\frac{e^{2}B^{2}}{8m}(x^{2} + y^{2})$$
 
 在 $s$ 态中 $L_z = 0$，只有后者起作用；对球对称的态 $\\langle x^{2} + y^{2}\\rangle = \\frac23\\langle r^{2}\\rangle$：
 
-$$\\Delta E = \\frac{e^{2}B^{2}}{12m}\\langle r^{2}\\rangle, \\qquad \\langle r^{2}\\rangle_{ns} = \\frac{n^{2}}{2}(5n^{2} + 1)a_0^{2}。$$
+$$\\Delta E = \\frac{e^{2}B^{2}}{12m}\\langle r^{2}\\rangle, \\qquad \\langle r^{2}\\rangle_{ns} = \\frac{n^{2}}{2}(5n^{2} + 1)a_0^{2}$$
 
 它总是使能量升高，按 $n^{4}$ 增长：在基态中可以忽略，在磁场中的里德伯原子光谱中却占主导。
 
@@ -3216,7 +3216,7 @@ $$\\Delta E = \\frac{e^{2}B^{2}}{12m}\\langle r^{2}\\rangle, \\qquad \\langle r^
 $$\\Delta E = 4.101 \\times 10^{-5} \\times ${B}^{2} \\times ${sh(r2)}\\ \\mathrm{\\mu eV} \\approx ${qv(value, "µeV")}.$$`,
         `$\\langle r^{2}\\rangle = \\frac{${n * n}}{2}(${5 * n * n + 1})a_0^{2} = ${sh(r2)}\\,a_0^{2}$，所以
 
-$$\\Delta E = 4.101 \\times 10^{-5} \\times ${B}^{2} \\times ${sh(r2)}\\ \\mathrm{\\mu eV} \\approx ${qv(value, "µeV")}。$$`,
+$$\\Delta E = 4.101 \\times 10^{-5} \\times ${B}^{2} \\times ${sh(r2)}\\ \\mathrm{\\mu eV} \\approx ${qv(value, "µeV")}$$`,
       ),
       check: t(
         `The ground state in the same field would shift by only $${qv(DIA * B * B * 3, "µeV")}$: the shift grows as $n^{4}$. ✓`,
@@ -3300,7 +3300,7 @@ For a prolate top, like a cigar, $A > B$ and levels rise with $|K|$; for an obla
 > **Watch out.** The $K^{2}$ term has $A - B$, not $A$: part of the rotation about the axis is already in $BJ(J + 1)$.`,
     `由于 $L^{2} = L_\\perp^{2} + L_\\parallel^{2}$，能量 $\\frac{L_\\perp^{2}}{2I_\\perp} + \\frac{L_\\parallel^{2}}{2I_\\parallel}$ 等于 $\\frac{L^{2}}{2I_\\perp} + \\left(\\frac{1}{2I_\\parallel} - \\frac{1}{2I_\\perp}\\right)L_\\parallel^{2}$；代入 $L^{2} = J(J + 1)\\hbar^{2}$，$L_\\parallel = K\\hbar$：
 
-$$E_{JK} = BJ(J + 1) + (A - B)K^{2}。$$
+$$E_{JK} = BJ(J + 1) + (A - B)K^{2}$$
 
 长对称陀螺像雪茄，$A > B$，能级随 $|K|$ 升高；扁对称陀螺像圆盘，$C < B$，能级随之降低。$K \\ne 0$ 的能级都是二重简并的，即 $\\pm K$。
 
@@ -3325,7 +3325,7 @@ $$E_{JK} = BJ(J + 1) + (A - B)K^{2}。$$
       ],
       reason: t(
         `$$E = ${B} \\times ${J * (J + 1)} + (${A} - ${B}) \\times ${K * K} \\approx ${qv(value, "meV")}.$$`,
-        `$$E = ${B} \\times ${J * (J + 1)} + (${A} - ${B}) \\times ${K * K} \\approx ${qv(value, "meV")}。$$`,
+        `$$E = ${B} \\times ${J * (J + 1)} + (${A} - ${B}) \\times ${K * K} \\approx ${qv(value, "meV")}$$`,
       ),
       check: t(
         `${oblate ? "Ammonia is oblate, $C < B$, so" : "The molecule is prolate, $A > B$, so"} the level with $K = ${K}$ lies ${oblate ? "below" : "above"} the one with $K = 0$, at $${qv(B * J * (J + 1), "meV")}$. ✓`,
@@ -3392,7 +3392,7 @@ $$T_{\\text{rev}} = \\frac{\\pi\\hbar}{B} = \\frac{h}{2B}$$
       ],
       reason: t(
         `$$T_{\\text{rev}} = \\frac{h}{2B} = \\frac{4.1357}{2 \\times ${B}}\\ \\mathrm{ps} \\approx ${qv(value, "ps")}.$$`,
-        `$$T_{\\text{rev}} = \\frac{h}{2B} = \\frac{4.1357}{2 \\times ${B}}\\ \\mathrm{ps} \\approx ${qv(value, "ps")}。$$`,
+        `$$T_{\\text{rev}} = \\frac{h}{2B} = \\frac{4.1357}{2 \\times ${B}}\\ \\mathrm{ps} \\approx ${qv(value, "ps")}$$`,
       ),
       check: t(
         `At $t = T_{\\text{rev}}$ each phase is $\\pi J(J + 1)$, a multiple of $2\\pi$ since $J(J + 1)$ is even. ${B > 1 ? "A light molecule turns fast, so its revival comes early." : "A heavier molecule turns slowly, so its revival comes late."} ✓`,
@@ -3470,7 +3470,7 @@ $$\\Delta E = \\frac{\\hbar^{2}}{2m_eR^{2}}(2m_{\\text{H}} + 1), \\qquad \\lambd
 $$\\Delta E = \\frac{0.0381 \\times ${2 * m + 1}}{${R}^{2}} \\approx ${qv(dE, "eV")}, \\qquad \\lambda = \\frac{1239.8}{${sh(dE)}} \\approx ${qv(value, "nm")}.$$`,
         `$N = ${N}$ 填到 $m_{\\text{H}} = \\frac{${N} - 2}{4} = ${m}$。于是
 
-$$\\Delta E = \\frac{0.0381 \\times ${2 * m + 1}}{${R}^{2}} \\approx ${qv(dE, "eV")}, \\qquad \\lambda = \\frac{1239.8}{${sh(dE)}} \\approx ${qv(value, "nm")}。$$`,
+$$\\Delta E = \\frac{0.0381 \\times ${2 * m + 1}}{${R}^{2}} \\approx ${qv(dE, "eV")}, \\qquad \\lambda = \\frac{1239.8}{${sh(dE)}} \\approx ${qv(value, "nm")}$$`,
       ),
       check: t(
         `${value < 400 ? "The absorption lies in the ultraviolet, so the molecule is colourless." : "The absorption reaches the visible, so the molecule is coloured."} Larger rings and more electrons push it to longer wavelengths. ✓`,
@@ -3547,7 +3547,7 @@ Larger spins are more sensitive to the tilt: at $\\theta = 90°$ a spin $\\frac1
 > **Watch out.** The power is $4j$: $2j$ parts, each with probability $\\cos^{2}\\frac{\\theta}{2}$, not $\\cos\\frac{\\theta}{2}$.`,
     `要在态 $|j\\,j\\rangle$ 中沿 $\\hat n$ 测得 $m' = j$，$2j$ 个自旋 $\\frac12$ 部分都必须朝上：
 
-$$P(m' = j) = \\left|d^{j}_{jj}(\\theta)\\right|^{2} = \\left(\\cos^{2}\\frac{\\theta}{2}\\right)^{2j} = \\cos^{4j}\\frac{\\theta}{2}。$$
+$$P(m' = j) = \\left|d^{j}_{jj}(\\theta)\\right|^{2} = \\left(\\cos^{2}\\frac{\\theta}{2}\\right)^{2j} = \\cos^{4j}\\frac{\\theta}{2}$$
 
 自旋越大，对倾斜越敏感：在 $\\theta = 90°$ 时，自旋 $\\frac12$ 有一半时间朝上，自旋 $3$ 只有 $64$ 次中的一次。
 
@@ -3579,7 +3579,7 @@ $$P(m' = j) = \\left|d^{j}_{jj}(\\theta)\\right|^{2} = \\left(\\cos^{2}\\frac{\\
 $$P = (${sh(c2)})^{${2 * j}} \\approx ${sh(value)}.$$`,
         `$\\cos^{2}\\frac{${deg}°}{2} \\approx ${sh(c2)}$，$2j = ${2 * j}$ 个部分必须都朝上：
 
-$$P = (${sh(c2)})^{${2 * j}} \\approx ${sh(value)}。$$`,
+$$P = (${sh(c2)})^{${2 * j}} \\approx ${sh(value)}$$`,
       ),
       check: t(
         `At $\\theta = 0$ the probability is $1$, and it falls faster with the angle the larger the spin. ✓`,
@@ -3619,7 +3619,7 @@ For spin $1$ this is $\\frac12\\sin^{2}\\theta$, the familiar $|d^{1}_{01}|^{2}$
 > **Watch out.** Count the $2j$ ways to choose which part is flipped.`,
     `要测得 $m' = j - 1$，$2j$ 个部分中必须恰好有一个朝下。可以是其中任何一个，所以
 
-$$P(m' = j - 1) = 2j\\cos^{4j - 2}\\frac{\\theta}{2}\\,\\sin^{2}\\frac{\\theta}{2}。$$
+$$P(m' = j - 1) = 2j\\cos^{4j - 2}\\frac{\\theta}{2}\\,\\sin^{2}\\frac{\\theta}{2}$$
 
 对自旋 $1$，这就是 $\\frac12\\sin^{2}\\theta$，即熟悉的 $|d^{1}_{01}|^{2}$。所有 $m'$ 的概率服从二项分布，总和为一。
 
@@ -3652,7 +3652,7 @@ $$P(m' = j - 1) = 2j\\cos^{4j - 2}\\frac{\\theta}{2}\\,\\sin^{2}\\frac{\\theta}{
 $$P = ${2 * j} \\times (${sh(c2)})^{${2 * j - 1}} \\times ${sh(s2)} \\approx ${sh(value)}.$$`,
         `$\\cos^{2}\\frac{\\theta}{2} \\approx ${sh(c2)}$，$\\sin^{2}\\frac{\\theta}{2} \\approx ${sh(s2)}$；$${2 * j}$ 个部分中翻转一个：
 
-$$P = ${2 * j} \\times (${sh(c2)})^{${2 * j - 1}} \\times ${sh(s2)} \\approx ${sh(value)}。$$`,
+$$P = ${2 * j} \\times (${sh(c2)})^{${2 * j - 1}} \\times ${sh(s2)} \\approx ${sh(value)}$$`,
       ),
       check: t(
         `Together with $P(m' = ${half(j)}) \\approx ${sh(c2 ** (2 * j))}$ this makes $${sh(value + c2 ** (2 * j))}$, no more than $1$; the rest goes to lower $m'$. ✓`,
@@ -3692,7 +3692,7 @@ Even when $\\langle J_n\\rangle = m\\hbar\\cos\\theta$ vanishes, the square does
 > **Watch out.** Across $z$ only $j(j + 1) - m^{2}$ remains, shared equally between $x$ and $y$.`,
     `在态 $|j\\,m\\rangle$ 中，沿 $\\hat n = (\\sin\\theta, 0, \\cos\\theta)$ 的分量为 $J_n = J_x\\sin\\theta + J_z\\cos\\theta$。由于 $\\langle J_x\\rangle = 0$，$\\langle J_xJ_z + J_zJ_x\\rangle = 0$，并由对称性 $\\langle J_x^{2}\\rangle = \\frac12\\langle J_x^{2} + J_y^{2}\\rangle = \\frac{\\hbar^{2}}{2}\\left[j(j + 1) - m^{2}\\right]$，
 
-$$\\frac{\\langle J_n^{2}\\rangle}{\\hbar^{2}} = m^{2}\\cos^{2}\\theta + \\frac12\\left[j(j + 1) - m^{2}\\right]\\sin^{2}\\theta。$$
+$$\\frac{\\langle J_n^{2}\\rangle}{\\hbar^{2}} = m^{2}\\cos^{2}\\theta + \\frac12\\left[j(j + 1) - m^{2}\\right]\\sin^{2}\\theta$$
 
 即使 $\\langle J_n\\rangle = m\\hbar\\cos\\theta$ 为零，平方也不为零：垂直于 $z$ 的分量从不为零。
 
@@ -3734,7 +3734,7 @@ $$\\frac{\\langle J_n^{2}\\rangle}{\\hbar^{2}} = m^{2}\\cos^{2}\\theta + \\frac1
 $$\\frac{\\langle J_n^{2}\\rangle}{\\hbar^{2}} = ${sh(m * m)}\\cos^{2}${deg}° + \\tfrac12(${sh(across)})\\sin^{2}${deg}° \\approx ${sh(value)}.$$`,
         `$m^{2} = ${sh(m * m)}$，$j(j + 1) - m^{2} = ${sh(across)}$：
 
-$$\\frac{\\langle J_n^{2}\\rangle}{\\hbar^{2}} = ${sh(m * m)}\\cos^{2}${deg}° + \\tfrac12(${sh(across)})\\sin^{2}${deg}° \\approx ${sh(value)}。$$`,
+$$\\frac{\\langle J_n^{2}\\rangle}{\\hbar^{2}} = ${sh(m * m)}\\cos^{2}${deg}° + \\tfrac12(${sh(across)})\\sin^{2}${deg}° \\approx ${sh(value)}$$`,
       ),
       check: t(
         `The value lies between $m^{2} = ${sh(m * m)}$ (along $z$) and $\\frac12[j(j + 1) - m^{2}] = ${sh(across / 2)}$ (across it), as a mixture of the two must. ✓`,

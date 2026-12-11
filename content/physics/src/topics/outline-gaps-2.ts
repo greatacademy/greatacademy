@@ -1050,7 +1050,7 @@ A probe $10\\ \\mathrm{cm}$ deep in salt water of $1.2 \\times 10^{3}\\ \\mathrm
 
 > **Watch out.** $h$ is the probe's depth below the surface of the liquid in the beaker; $\\Delta h$ is the difference between the two water levels in the U-tube.`,
     `不计橡皮膜本身的影响时，探头处液体的压强等于 U 形管中高度差产生的压强：
-$$\\rho_{液} g h = \\rho_{水} g \\Delta h,\\qquad \\Delta h = \\dfrac{\\rho_{液}}{\\rho_{水}} h。$$
+$$\\rho_{液} g h = \\rho_{水} g \\Delta h,\\qquad \\Delta h = \\dfrac{\\rho_{液}}{\\rho_{水}} h$$
 探头在密度为 $1.2 \\times 10^{3}\\ \\mathrm{kg/m^3}$ 的盐水中深 $10\\ \\mathrm{cm}$，则 $\\Delta h = 1.2 \\times 10 = 12\\ \\mathrm{cm}$（水柱）。同样的关系也可以由 $\\Delta h$ 和 $h$ 求出未知液体的密度。
 
 > **注意。** $h$ 是探头到烧杯中液面的深度，$\\Delta h$ 是 U 形管中两侧水面的高度差。`,
@@ -1577,7 +1577,7 @@ $$F \\times l_F = G \\times l_G.$$
 
 > **Watch out.** The arm is the perpendicular distance from O to the line of the force, not the grid distance, whenever the pull slants.`,
     `每个钩码重 $0.5\\ \\mathrm{N}$，每格长度相同。杠杆在水平位置平衡时，
-$$F \\times l_F = G \\times l_G。$$
+$$F \\times l_F = G \\times l_G$$
 - 竖直拉的测力计若在支点**另一侧**，要向**下**拉；若与钩码在**同一侧**，要向**上**拉。力臂都等于它所在的格数。
 - 拉力与竖直方向成 $30^{\\circ}$ 时，力臂为 $b\\cos 30^{\\circ}$，所以示数比竖直拉时大。
 
@@ -2395,7 +2395,7 @@ Divide the leading numbers and **subtract** the powers. Recall $1\\ \\mu\\mathrm
 
 > **Watch out.** Before dividing, turn μm and nm into metres; $60\\ \\mu\\mathrm{m}$ over $20\\ \\mathrm{nm}$ is not $3$.`,
     `从原子核到星系，尺度跨越四十多个数量级，所以用**科学记数法**表示。比较两个尺度时，先化成**同一单位**，再相除：
-$$\\frac{6 \\times 10^{-5}\\ \\mathrm{m}}{2 \\times 10^{-8}\\ \\mathrm{m}} = 3 \\times 10^{3}。$$
+$$\\frac{6 \\times 10^{-5}\\ \\mathrm{m}}{2 \\times 10^{-8}\\ \\mathrm{m}} = 3 \\times 10^{3}$$
 前面的数相除，10 的指数**相减**。注意 $1\\ \\mu\\mathrm{m} = 10^{-6}\\ \\mathrm{m}$，$1\\ \\mathrm{nm} = 10^{-9}\\ \\mathrm{m}$。
 
 > **注意。** 相除前要把 μm、nm 化成米；$60\\ \\mu\\mathrm{m}$ 除以 $20\\ \\mathrm{nm}$ 不等于 $3$。`,
@@ -3100,7 +3100,7 @@ Solve for $v_{2x}$ and $v_{2y}$, then $v_2 = \\sqrt{v_{2x}^2 + v_{2y}^2}$. This 
 
 > **Watch out.** Before the collision there is **no** momentum along $y$, so after it the $y$-components of the two balls must cancel.`,
     `球 1 沿 $x$ 方向运动，与静止的球 2 斜碰后沿与原方向成 $\\theta$ 的方向运动。在每个方向上，
-$$m_1 v_0 = m_1 v_1\\cos\\theta + m_2 v_{2x},\\qquad 0 = m_1 v_1\\sin\\theta - m_2 v_{2y}。$$
+$$m_1 v_0 = m_1 v_1\\cos\\theta + m_2 v_{2x},\\qquad 0 = m_1 v_1\\sin\\theta - m_2 v_{2y}$$
 解出 $v_{2x}$、$v_{2y}$，再求 $v_2 = \\sqrt{v_{2x}^2 + v_{2y}^2}$。这里不需要假设碰撞是否弹性。
 
 > **注意。** 碰前沿 $y$ 方向的动量为**零**，所以碰后两球沿 $y$ 方向的分动量必须相互抵消。`,
@@ -3400,7 +3400,7 @@ The **fourth power** of the radius dominates: halving the radius cuts the flow t
 
 > **Watch out.** Unlike in the continuity equation, $Q$ here is set by the pipe and the pressure; it goes as $r^4$, not as the area $r^2$.`,
     `黏性流体在压强差 $\\Delta p$ 作用下平稳地流过半径 $r$、长 $L$ 的管子，体积流量为
-$$Q = \\frac{\\pi r^{4}\\,\\Delta p}{8 \\eta L}。$$
+$$Q = \\frac{\\pi r^{4}\\,\\Delta p}{8 \\eta L}$$
 半径的**四次方**起主导作用：半径减半，流量变为 $\\tfrac{1}{16}$。所以动脉稍微变窄，就需要高得多的血压才能保持同样的血流量。
 
 > **注意。** 与连续性方程不同，这里的 $Q$ 由管子和压强差决定，与 $r^4$ 成正比，而不是与面积 $r^2$ 成正比。`,
@@ -3802,9 +3802,9 @@ The ice that just cools the water to $0\\ ^{\\circ}\\mathrm{C}$ has $m_i = m_w t
 
 > **Watch out.** The melted ice must also be warmed from $0\\ ^{\\circ}\\mathrm{C}$ to $t$; forgetting it gives too high a temperature.`,
     `把 $0\\ ^{\\circ}\\mathrm{C}$ 的冰放入温水中，冰先**熔化**，熔化成的水再**升温**。若冰全部熔化且无热损失，
-$$m_w c\\,(t_w - t) = m_i L + m_i c\\,t。$$
+$$m_w c\\,(t_w - t) = m_i L + m_i c\\,t$$
 水的 $L = 3.36 \\times 10^{5}\\ \\mathrm{J/kg} = 80\\,c$，于是 $m_w(t_w - t) = m_i(80 + t)$，
-$$t = \\frac{m_w t_w - 80\\, m_i}{m_w + m_i}。$$
+$$t = \\frac{m_w t_w - 80\\, m_i}{m_w + m_i}$$
 恰好把水冷却到 $0\\ ^{\\circ}\\mathrm{C}$ 的冰的质量为 $m_i = m_w t_w / 80$。
 
 > **注意。** 熔化成的水也要从 $0\\ ^{\\circ}\\mathrm{C}$ 升温到 $t$；忘了这一步，求出的温度会偏高。`,
@@ -4539,7 +4539,7 @@ At the moment of starting, $\\varepsilon = 0$ and $I_{\\text{start}} = V/R$. A $
 
 > **Watch out.** Ohm's law $I = V/R$ for the whole supply voltage applies only while the motor is **not** turning.`,
     `线圈电阻为 $R$ 的电动机接在电压 $V$ 上，转动时反电动势为 $\\varepsilon$，电流为
-$$I = \\frac{V - \\varepsilon}{R}。$$
+$$I = \\frac{V - \\varepsilon}{R}$$
 启动瞬间 $\\varepsilon = 0$，$I_{启} = V/R$。$120\\ \\mathrm{V}$、$2\\ \\Omega$ 的电动机，$\\varepsilon = 110\\ \\mathrm{V}$ 时正常运转电流 $5\\ \\mathrm{A}$，启动电流却有 $60\\ \\mathrm{A}$。
 
 > **注意。** 只有电动机**不转**时，才能对整个电源电压用欧姆定律 $I = V/R$。`,
@@ -4655,9 +4655,9 @@ $$\\eta = \\frac{\\varepsilon I}{VI} = \\frac{\\varepsilon}{V}.$$
 
 > **Watch out.** For a motor $VI \\ne I^2R$: the heat is only part of the power, so $P = V^2/R$ does not apply to a turning motor.`,
     `把 $V = \\varepsilon + IR$ 两边乘以 $I$，电动机消耗的功率分为两部分：
-$$VI = \\varepsilon I + I^{2}R。$$
+$$VI = \\varepsilon I + I^{2}R$$
 $VI$ 是输入的电功率，$I^2R$ 使线圈发热，$\\varepsilon I = VI - I^2R$ 转化为**机械**功率。效率为
-$$\\eta = \\frac{\\varepsilon I}{VI} = \\frac{\\varepsilon}{V}。$$
+$$\\eta = \\frac{\\varepsilon I}{VI} = \\frac{\\varepsilon}{V}$$
 
 > **注意。** 对电动机 $VI \\ne I^2R$：发热只是功率的一部分，所以 $P = V^2/R$ 不适用于转动的电动机。`,
   ),
@@ -4807,7 +4807,7 @@ The total charge $Q$ is conserved; the **larger** sphere takes the larger share,
 
 > **Watch out.** Charge is not shared equally unless the spheres are the same size: equal **potentials**, not equal charges.`,
     `用导线连接后，两个导体成为一个整体，达到**相同的电势**。对相距很远的两球，各自 $V = kq/r$，所以
-$$\\frac{q_1}{r_1} = \\frac{q_2}{r_2},\\qquad q_1 + q_2 = Q\\ \\Rightarrow\\ q_1 = Q\\,\\frac{r_1}{r_1 + r_2}。$$
+$$\\frac{q_1}{r_1} = \\frac{q_2}{r_2},\\qquad q_1 + q_2 = Q\\ \\Rightarrow\\ q_1 = Q\\,\\frac{r_1}{r_1 + r_2}$$
 总电荷 $Q$ 守恒；**大**球分得的电荷多，与半径成正比。
 
 > **注意。** 只有两球一样大时电荷才平分：相等的是**电势**，不是电荷。`,
@@ -4865,7 +4865,7 @@ Their capacitances, proportional to the radii, simply add, as for capacitors in 
 
 > **Watch out.** Radii in centimetres and charges in nanocoulombs must be turned into metres and coulombs.`,
     `连接后两球电势都为 $V$，$q_1 = 4\\pi\\varepsilon_0 r_1 V$，$q_2 = 4\\pi\\varepsilon_0 r_2 V$。相加得
-$$V = \\frac{kQ}{r_1 + r_2},\\qquad k = \\frac{1}{4\\pi\\varepsilon_0} = 9.0 \\times 10^{9}\\ \\mathrm{N \\cdot m^2/C^2}。$$
+$$V = \\frac{kQ}{r_1 + r_2},\\qquad k = \\frac{1}{4\\pi\\varepsilon_0} = 9.0 \\times 10^{9}\\ \\mathrm{N \\cdot m^2/C^2}$$
 两球的电容与半径成正比，直接相加，就像并联的电容器。
 
 > **注意。** 半径以厘米、电荷以纳库给出时，要化成米和库仑。`,
@@ -4920,7 +4920,7 @@ The **smaller** sphere has the **stronger** field. This is why charge crowds ont
 
 > **Watch out.** The smaller sphere carries **less** charge but has the **larger** field and charge density.`,
     `球面上 $E = \\dfrac{kq}{r^2} = \\dfrac{V}{r}$，面电荷密度 $\\sigma = \\dfrac{q}{4\\pi r^2} = \\varepsilon_0 E$。两球电势 $V$ 相同，所以
-$$\\frac{E_1}{E_2} = \\frac{\\sigma_1}{\\sigma_2} = \\frac{r_2}{r_1}。$$
+$$\\frac{E_1}{E_2} = \\frac{\\sigma_1}{\\sigma_2} = \\frac{r_2}{r_1}$$
 **小**球表面的电场**更强**。这说明了电荷为什么聚集在导体的尖端，以及避雷针等为什么做成尖的。
 
 > **注意。** 小球所带电荷**少**，表面的电场和面电荷密度却**大**。`,

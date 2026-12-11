@@ -43,7 +43,7 @@ Each reading goes to the smallest division, here $1\\ \\mathrm{mm}$, and **one e
 
 > **Watch out.** The reading at the far end is not the length unless the object starts at zero: subtract the starting mark.`,
     `刻度尺不一定要从零刻度线量起：零刻度线磨损时，可以让物体的一端对准某一条**清晰的整刻度线**，再相减：
-$$L = 末端读数 - 始端读数。$$
+$$L = 末端读数 - 始端读数$$
 每个读数都要读到分度值（这里是 $1\\ \\mathrm{mm}$），并**估读到下一位**。末端在 $5.3\\ \\mathrm{cm}$ 和 $5.4\\ \\mathrm{cm}$ 两条刻度线正中间，读作 $5.35\\ \\mathrm{cm}$；始端正对 $2\\ \\mathrm{cm}$ 刻度线，读作 $2.00\\ \\mathrm{cm}$。
 
 > **注意。** 物体不从零刻度线开始时，末端读数并不是长度，要减去始端所对的刻度。`,
@@ -719,7 +719,7 @@ $$t = \\frac{L}{\\frac{L}{t_1} + \\frac{L}{t_2}} = \\frac{t_1 t_2}{t_1 + t_2}.$$
 - 逆着扶梯方向走：$v = v_1 - v_2$。
 
 如果站在运行的扶梯上不动需要 $t_1$，扶梯不动时人走上去需要 $t_2$，则 $v_2 = \\frac{L}{t_1}$，$v_1 = \\frac{L}{t_2}$，人在运行的扶梯上走上去需要
-$$t = \\frac{L}{\\frac{L}{t_1} + \\frac{L}{t_2}} = \\frac{t_1 t_2}{t_1 + t_2}。$$
+$$t = \\frac{L}{\\frac{L}{t_1} + \\frac{L}{t_2}} = \\frac{t_1 t_2}{t_1 + t_2}$$
 
 > **注意。** 要把速度相加，而不是把时间相加：所用时间比 $t_1$、$t_2$ 都短，不是它们的平均值。`,
   ),
@@ -852,7 +852,7 @@ Half a journey at $4\\ \\mathrm{m/s}$ and half at $6\\ \\mathrm{m/s}$ averages $
 
 > **Watch out.** $\\frac{v_1 + v_2}{2}$ is wrong here: the body spends more time at the lower speed.`,
     `平均速度等于**总路程除以总时间**，而不是速度的平均值。物体以 $v_1$ 通过路程 $s$ 的前一半，以 $v_2$ 通过后一半：
-$$t = \\frac{s/2}{v_1} + \\frac{s/2}{v_2}，\\qquad v = \\frac{s}{t} = \\frac{2 v_1 v_2}{v_1 + v_2}。$$
+$$t = \\frac{s/2}{v_1} + \\frac{s/2}{v_2}，\\qquad v = \\frac{s}{t} = \\frac{2 v_1 v_2}{v_1 + v_2}$$
 前一半路程 $4\\ \\mathrm{m/s}$、后一半 $6\\ \\mathrm{m/s}$，平均速度为 $\\frac{2 \\times 4 \\times 6}{10} = 4.8\\ \\mathrm{m/s}$，小于 $5\\ \\mathrm{m/s}$：慢的那一半用时更长。
 
 > **注意。** 这里不能用 $\\frac{v_1 + v_2}{2}$：物体以较小速度运动的时间更长。`,
@@ -919,7 +919,7 @@ Only for **equal times** is the average speed the mean of the speeds. For equal 
 
 > **Watch out.** Read whether the halves are halves of the **time** or of the **distance**: the two give different answers.`,
     `物体在前一半时间内以 $v_1$ 运动，后一半时间内以 $v_2$ 运动，两段路程为 $v_1 \\frac{t}{2}$ 和 $v_2 \\frac{t}{2}$，所以
-$$v = \\frac{v_1 \\frac{t}{2} + v_2 \\frac{t}{2}}{t} = \\frac{v_1 + v_2}{2}。$$
+$$v = \\frac{v_1 \\frac{t}{2} + v_2 \\frac{t}{2}}{t} = \\frac{v_1 + v_2}{2}$$
 只有**时间相等**时，平均速度才等于两个速度的平均值。路程相等时平均速度为 $\\frac{2 v_1 v_2}{v_1 + v_2}$，比它小。
 
 > **注意。** 看清楚是一半**时间**还是一半**路程**：两种情况的结果不同。`,
@@ -986,7 +986,7 @@ Work with **times**: a runner who averages $3\\ \\mathrm{m/s}$ over the first $6
 
 > **Watch out.** "Make up the shortfall" by $2v - v_1$ is wrong: the slow first half used more than half the time.`,
     `要在路程 $s$ 上达到计划的平均速度 $v$，全程用时应为 $t = \\frac{s}{v}$。前一半路程已用时 $t_1 = \\frac{s/2}{v_1}$，后一半只剩 $t_2 = t - t_1$，需要的速度为
-$$v_2 = \\frac{s/2}{t_2}。$$
+$$v_2 = \\frac{s/2}{t_2}$$
 要用**时间**来算：跑 $1200\\ \\mathrm{m}$，前 $600\\ \\mathrm{m}$ 平均 $3\\ \\mathrm{m/s}$，已用去计划 $300\\ \\mathrm{s}$ 中的 $200\\ \\mathrm{s}$，剩下 $600\\ \\mathrm{m}$ 只有 $100\\ \\mathrm{s}$：需要 $6\\ \\mathrm{m/s}$。
 
 > **注意。** 用 $2v - v_1$ "补回差额"是错的：较慢的前半程已经用去了一半以上的时间。`,
@@ -1135,7 +1135,7 @@ At the meeting the two distances add up to $d$: $v_1 t + v_2 t = d$.
 
 > **Watch out.** Moving towards each other, the speeds **add**; do not divide by one speed alone.`,
     `相距 $d$ 的两个物体以 $v_1$ 和 $v_2$ **相向**运动。每秒两者之间的距离缩短 $v_1 + v_2$，所以相遇时间为
-$$t = \\frac{d}{v_1 + v_2}。$$
+$$t = \\frac{d}{v_1 + v_2}$$
 相遇时两者通过的路程之和等于 $d$：$v_1 t + v_2 t = d$。
 
 > **注意。** 相向运动时速度要**相加**，不能只除以其中一个速度。`,
@@ -1232,7 +1232,7 @@ If the slower one set off $t_0$ earlier from the same place, its lead when the c
 
 > **Watch out.** Moving the same way, the gap closes by the **difference** of the speeds; and a head start in time must first be turned into a distance.`,
     `较快的物体**同向**追赶较慢的物体，每秒追近 $v_2 - v_1$，所以领先的距离 $d$ 追上所需的时间为
-$$t = \\frac{d}{v_2 - v_1}。$$
+$$t = \\frac{d}{v_2 - v_1}$$
 如果较慢的物体从同一地点早出发 $t_0$，追赶开始时它领先 $d = v_1 t_0$。
 
 > **注意。** 同向运动时距离以速度**之差**缩短；提前出发的时间要先换算成领先的距离。`,
@@ -1305,7 +1305,7 @@ They meet **nearer the slower one's start**: the faster covers more.
 
 > **Watch out.** They meet at the middle only if their speeds are equal; and say from whose start the distance is measured.`,
     `两个物体同时相向出发，到相遇时运动的**时间相同**，所以各自通过的路程与速度成正比：
-$$s_1 = v_1 t = \\frac{v_1}{v_1 + v_2}\\, d。$$
+$$s_1 = v_1 t = \\frac{v_1}{v_1 + v_2}\\, d$$
 相遇地点**离较慢者的出发点更近**：较快的物体走得更多。
 
 > **注意。** 只有速度相等时才在中点相遇；还要看清楚距离是从谁的出发点量起。`,
@@ -1612,7 +1612,7 @@ A **level** piece is a stop: no distance is gained. The **average speed** over t
 
 > **Watch out.** Use the change in distance during the stage, not the reading at its end; and keep the stop's time in the average.`,
     `由几段直线组成的路程–时间图像表示**分段**的运动。对每一段，读出增加的路程和所用的时间：
-$$v = \\frac{\\Delta s}{\\Delta t}。$$
+$$v = \\frac{\\Delta s}{\\Delta t}$$
 **水平**的一段表示停止，路程不增加。整个过程的**平均速度**等于总路程除以总时间，停止的时间也要算在内。
 
 > **注意。** 要用这一段内路程的变化量，而不是这一段末端的读数；求平均速度时停止的时间也要计入。`,
@@ -1738,7 +1738,7 @@ Two seconds at $6\\ \\mathrm{m/s}$ and eight at $3\\ \\mathrm{m/s}$ cover $12 + 
 
 > **Watch out.** The mean of the two speeds is right only when the two times are equal; weight each speed by its time.`,
     `在速度–时间图像上，匀速运动的一段通过的路程等于它下方矩形的**面积**：$s = v t$。分两段运动时：
-$$v_{\\text{平均}} = \\frac{v_1 t_1 + v_2 t_2}{t_1 + t_2}。$$
+$$v_{\\text{平均}} = \\frac{v_1 t_1 + v_2 t_2}{t_1 + t_2}$$
 以 $6\\ \\mathrm{m/s}$ 运动 $2\\ \\mathrm{s}$、以 $3\\ \\mathrm{m/s}$ 运动 $8\\ \\mathrm{s}$，$10\\ \\mathrm{s}$ 内通过 $12 + 24 = 36\\ \\mathrm{m}$：平均速度 $3.6\\ \\mathrm{m/s}$。
 
 > **注意。** 只有两段时间相等时，平均速度才等于两个速度的平均值；一般要按时间加权。`,
@@ -2153,7 +2153,7 @@ An arrow four lengths long, with each length standing for $10\\ \\mathrm{N}$, sh
 
 > **Watch out.** Count the **lengths**, not the tick marks between them: an arrow of four lengths has only three marks inside it.`,
     `按**标度**画的力的图示中，用一小段线段表示一定大小的力。读一个力时，数出它的线段（从作用点的起点到箭头尖端）含有几段标度：
-$$F = 段数 \\times 每段表示的力。$$
+$$F = 段数 \\times 每段表示的力$$
 线段长四段，每段表示 $10\\ \\mathrm{N}$，力就是 $40\\ \\mathrm{N}$。
 
 > **注意。** 要数**段数**，不是数中间的分隔点：四段的线段中间只有三个分隔点。`,
@@ -2829,7 +2829,7 @@ A $4\\ \\mathrm{N}$ block pulled steadily with $1.2\\ \\mathrm{N}$ needs $1.8\\ 
 
 > **Watch out.** Friction grows in **proportion**: it does not grow by the weight added, which would make it larger than the weight itself.`,
     `实验表明，在同一接触面上，滑动摩擦力与**压力成正比**：压力增大一倍，摩擦力也增大一倍。在水平面上压力等于物体的总重，所以
-$$\\frac{f_2}{f_1} = \\frac{G_2}{G_1}。$$
+$$\\frac{f_2}{f_1} = \\frac{G_2}{G_1}$$
 重 $4\\ \\mathrm{N}$ 的木块匀速拉动需要 $1.2\\ \\mathrm{N}$；加砝码使总重为 $6\\ \\mathrm{N}$ 后，需要 $1.8\\ \\mathrm{N}$。
 
 > **注意。** 摩擦力是**成比例**增大，而不是增加的重量直接加到摩擦力上。`,
@@ -3188,7 +3188,7 @@ $$F = f_1 + f_2, \\qquad f_2 = F - f_1.$$
     `改进后的装置中，木块放在木板上，用固定在墙上的弹簧测力计拉住。用力 $F$ 把木板从木块下面拉出。木块静止，测力计的示数等于**木块与木板之间的摩擦力**，与木板运动的快慢无关。
 
 木板受到两个摩擦力，方向都与它的运动方向相反：木块对它的摩擦力 $f_1$（等于示数），地面对它的摩擦力 $f_2$。木板匀速运动时
-$$F = f_1 + f_2，\\qquad f_2 = F - f_1。$$
+$$F = f_1 + f_2，\\qquad f_2 = F - f_1$$
 
 > **注意。** 测力计只测出木块受到的摩擦力；拉木板的力还要克服地面的摩擦。`,
   ),
@@ -4673,7 +4673,7 @@ With $20\\ \\mathrm{m}$ of water on one side and $5\\ \\mathrm{m}$ on the other,
 
 > **Watch out.** The pressures act in opposite directions, so subtract the depths; do not add them.`,
     `关闭的闸门两侧都受到水的压强。在闸门底部，深水一侧的压强为 $\\rho g h_1$，浅水一侧为 $\\rho g h_2$，所以闸门承受的压强差为
-$$\\Delta p = \\rho g (h_1 - h_2)。$$
+$$\\Delta p = \\rho g (h_1 - h_2)$$
 一侧水深 $20\\ \\mathrm{m}$、另一侧 $5\\ \\mathrm{m}$ 时，$\\Delta p = 1000 \\times 10 \\times 15 = 1.5 \\times 10^5\\ \\mathrm{Pa}$。打开阀门，压强差逐渐减小到零。
 
 > **注意。** 两侧的压强方向相反，要把深度相减，不能相加。`,
@@ -4762,7 +4762,7 @@ A barometer reading $1.00 \\times 10^5\\ \\mathrm{Pa}$ at the foot of a hill and
 
 > **Watch out.** Each $100\\ \\mathrm{Pa}$ is $10\\ \\mathrm{m}$, not $1\\ \\mathrm{m}$; and the pressure at the top is **lower** than at the foot.`,
     `大气压随**高度增加而减小**：越往高处，上方的空气越少。在海拔 $3000\\ \\mathrm{m}$ 以内，大约每升高 $10\\ \\mathrm{m}$，大气压减小 $100\\ \\mathrm{Pa}$，所以
-$$h \\approx \\frac{\\Delta p}{100\\ \\mathrm{Pa}} \\times 10\\ \\mathrm{m}。$$
+$$h \\approx \\frac{\\Delta p}{100\\ \\mathrm{Pa}} \\times 10\\ \\mathrm{m}$$
 山脚气压计读数为 $1.00 \\times 10^5\\ \\mathrm{Pa}$，山顶为 $9.80 \\times 10^4\\ \\mathrm{Pa}$，减小了 $2000\\ \\mathrm{Pa}$：山高约 $200\\ \\mathrm{m}$。高度计就是按米刻度的气压计。
 
 > **注意。** 每 $100\\ \\mathrm{Pa}$ 对应 $10\\ \\mathrm{m}$，而不是 $1\\ \\mathrm{m}$；山顶的气压比山脚**低**。`,
@@ -4909,7 +4909,7 @@ Mercury, very dense, needs only about $0.76\\ \\mathrm{m}$; water at $p_0 = 1.0 
 
 > **Watch out.** The lighter the liquid, the **taller** its column: the height goes as $1/\\rho$.`,
     `大气压能支持任何液体的液柱，直到液柱产生的压强等于大气压：
-$$\\rho g h = p_0，\\qquad h = \\frac{p_0}{\\rho g}。$$
+$$\\rho g h = p_0，\\qquad h = \\frac{p_0}{\\rho g}$$
 水银密度很大，只要约 $0.76\\ \\mathrm{m}$；在 $p_0 = 1.0 \\times 10^5\\ \\mathrm{Pa}$ 时，水柱要 $h = \\frac{10^5}{1000 \\times 10} = 10\\ \\mathrm{m}$。所以抽水机最多只能把水抽高约 $10\\ \\mathrm{m}$，托里拆利也因此选用水银。
 
 > **注意。** 液体越轻，液柱越**高**：高度与 $\\rho$ 成反比。`,
@@ -5022,7 +5022,7 @@ Only in a **straight-sided** container does this force equal the liquid's weight
 
 > **Watch out.** Do not take the liquid's weight as the force on the base; use $\\rho g h$ with $h$ the depth, then $F = pS$, all in metres and square metres.`,
     `求液体对容器底的压力，要**先求压强**，再求压力：
-$$p = \\rho g h，\\qquad F = pS。$$
+$$p = \\rho g h，\\qquad F = pS$$
 只有在**直壁**容器中，这个压力才等于液体的重力。**上口大**的容器所装液体比底面上方的液柱多，多出的部分由倾斜的侧壁承担：$F < G$；**上口小**的容器，侧壁向下压液体：$F > G$。
 
 > **注意。** 不能直接把液体的重力当作对容器底的压力；要先用 $\\rho g h$（$h$ 是深度）求压强，再用 $F = pS$，单位都用米和平方米。`,
@@ -5104,7 +5104,7 @@ This is a different question from the pressure of the liquid on the base, which 
 
 > **Watch out.** For the table, start from the **forces** and then divide by the area; for the base, start from the **pressure** $\\rho g h$ and then multiply by the area.`,
     `容器和液体作为一个整体，像**固体**一样压在桌面上：压力等于它们的总重，作用在底面上，
-$$F = G_{\\text{容器}} + G_{\\text{液体}}，\\qquad p = \\frac{F}{S}。$$
+$$F = G_{\\text{容器}} + G_{\\text{液体}}，\\qquad p = \\frac{F}{S}$$
 这与液体对容器底的压强不同，后者是 $\\rho g h$，与容器重多少无关。
 
 > **注意。** 求对桌面的压强，**先求压力**再除以面积；求液体对容器底的压力，**先求压强** $\\rho g h$ 再乘以面积。`,
@@ -5364,7 +5364,7 @@ For water, every $1\\ \\mathrm{N}$ lost is $10^{-4}\\ \\mathrm{m^3} = 100\\ \\ma
 
 > **Watch out.** Use the **loss** of reading, $G - F'$, not the reading in water.`,
     `用弹簧测力计挂着物体，再把它完全浸没在水中，示数减小的量就是浮力，$F_{\\text{浮}} = G - F'$；由阿基米德原理，它等于 $\\rho_{\\text{水}} g V$。所以物体的体积
-$$V = \\frac{G - F'}{\\rho_{\\text{水}} g}。$$
+$$V = \\frac{G - F'}{\\rho_{\\text{水}} g}$$
 在水中，示数每减小 $1\\ \\mathrm{N}$，体积就是 $10^{-4}\\ \\mathrm{m^3} = 100\\ \\mathrm{cm^3}$。这样不用量筒就能测出任意形状石块的体积。
 
 > **注意。** 要用示数的**减小量** $G - F'$，不是物体在水中时的示数。`,
@@ -5436,7 +5436,7 @@ A stone reading $5\\ \\mathrm{N}$ in air and $3\\ \\mathrm{N}$ in water: $\\rho 
 
 > **Watch out.** The denominator is the **loss**, $G - F'$; the closer the reading in water is to $G$, the denser the solid.`,
     `弹簧测力计的两次读数，在空气中为 $G$，完全浸没在水中为 $F'$，就能求出固体的密度。质量 $m = \\frac{G}{g}$，体积 $V = \\frac{G - F'}{\\rho_{\\text{水}} g}$，所以
-$$\\rho = \\frac{m}{V} = \\frac{G}{G - F'}\\, \\rho_{\\text{水}}。$$
+$$\\rho = \\frac{m}{V} = \\frac{G}{G - F'}\\, \\rho_{\\text{水}}$$
 石块在空气中示数 $5\\ \\mathrm{N}$、在水中 $3\\ \\mathrm{N}$：$\\rho = \\frac{5}{2} \\times 1000 = 2.5 \\times 10^3\\ \\mathrm{kg/m^3}$。
 
 > **注意。** 分母是示数的**减小量** $G - F'$；在水中的示数越接近 $G$，固体的密度越大。`,
@@ -5529,7 +5529,7 @@ A $5\\ \\mathrm{N}$ body of $200\\ \\mathrm{cm^3}$, half under water: $F_{\\text
 
 > **Watch out.** Use the volume **under the surface**, and the density of the liquid it is in.`,
     `物体只有一部分浸在液体中时，只有这一部分排开液体：
-$$F_{\\text{浮}} = \\rho_{\\text{液}} g V_{\\text{浸}}，\\qquad F' = G - F_{\\text{浮}}。$$
+$$F_{\\text{浮}} = \\rho_{\\text{液}} g V_{\\text{浸}}，\\qquad F' = G - F_{\\text{浮}}$$
 重 $5\\ \\mathrm{N}$、体积 $200\\ \\mathrm{cm^3}$ 的物体一半浸入水中：$F_{\\text{浮}} = 1000 \\times 10 \\times 1 \\times 10^{-4} = 1\\ \\mathrm{N}$，测力计示数为 $4\\ \\mathrm{N}$。继续下放，示数减小，直到物体完全浸没；此后无论多深，示数都不变。
 
 > **注意。** 要用**浸在液面下**的体积，以及物体所在液体的密度。`,
@@ -5709,7 +5709,7 @@ Sinking $8\\ \\mathrm{cm}$ in water and $10\\ \\mathrm{cm}$ in a liquid gives $\
 
 > **Watch out.** The depth is **inversely** proportional to the density: deeper means less dense.`,
     `同一支密度计漂浮在任何液体中，受到的**浮力都相同**，等于它的重力。横截面积 $S$ 均匀时，排开液体的体积为 $Sh$，所以
-$$\\rho_{\\text{水}} g S h_{\\text{水}} = \\rho_x g S h_x，\\qquad \\rho_x = \\frac{h_{\\text{水}}}{h_x}\\, \\rho_{\\text{水}}。$$
+$$\\rho_{\\text{水}} g S h_{\\text{水}} = \\rho_x g S h_x，\\qquad \\rho_x = \\frac{h_{\\text{水}}}{h_x}\\, \\rho_{\\text{水}}$$
 在水中浸入 $8\\ \\mathrm{cm}$，在某液体中浸入 $10\\ \\mathrm{cm}$：$\\rho_x = \\frac{8}{10} \\times 1000 = 800\\ \\mathrm{kg/m^3}$。
 
 > **注意。** 浸入深度与液体密度成**反比**：浸得越深，密度越小。`,
@@ -5956,7 +5956,7 @@ A ship of $1000\\ \\mathrm{t}$ displacement feels $1000 \\times 10^3 \\times 10 
 
 > **Watch out.** $1\\ \\mathrm{t} = 1000\\ \\mathrm{kg}$: turn tonnes into kilograms before multiplying by $g$.`,
     `轮船的**排水量**是它满载时排开水的质量。漂浮时排开水的重力等于自身的重力，所以
-$$F_{\\text{浮}} = G_{\\text{船和货}} = m_{\\text{排}}\\, g。$$
+$$F_{\\text{浮}} = G_{\\text{船和货}} = m_{\\text{排}}\\, g$$
 排水量为 $1000\\ \\mathrm{t}$ 的轮船满载时，受到的浮力为 $1000 \\times 10^3 \\times 10 = 1 \\times 10^7\\ \\mathrm{N}$。如果空船质量为 $400\\ \\mathrm{t}$，最多能装 $600\\ \\mathrm{t}$ 的货物，重 $6 \\times 10^6\\ \\mathrm{N}$。
 
 > **注意。** $1\\ \\mathrm{t} = 1000\\ \\mathrm{kg}$：先把吨换算成千克，再乘以 $g$。`,
@@ -6039,7 +6039,7 @@ A $1030\\ \\mathrm{t}$ ship displaces $1030\\ \\mathrm{m^3}$ of river water but 
 
 > **Watch out.** The buoyant force does not change between river and sea; only the volume under water does.`,
     `轮船在江河和大海中都漂浮，浮力都等于它的重力。但海水的密度（$1.03 \\times 10^3\\ \\mathrm{kg/m^3}$）比淡水大，所以在海里排开水的**体积较小**：
-$$V = \\frac{m}{\\rho}。$$
+$$V = \\frac{m}{\\rho}$$
 $1030\\ \\mathrm{t}$ 的轮船在江河中排开 $1030\\ \\mathrm{m^3}$ 的水，在海里只排开 $1000\\ \\mathrm{m^3}$：从江河驶入大海，船身会**上浮**一些。
 
 > **注意。** 从江河到大海，浮力不变，变的只是排开水的体积。`,
@@ -6147,7 +6147,7 @@ A $100\\ \\mathrm{m^3}$ helium balloon ($0.18\\ \\mathrm{kg/m^3}$) with a $300\\
 
 > **Watch out.** The gas inside has weight too; that is why the lightest gases, hydrogen and helium, are used.`,
     `气球受到它排开的**空气**的浮力：$F_{\\text{浮}} = \\rho_{\\text{空气}} g V$，$\\rho_{\\text{空气}} = 1.29\\ \\mathrm{kg/m^3}$。这个力要托起球内的气体、球皮和所吊的重物，所以最多能吊起的重物
-$$G_{\\text{物}} = \\rho_{\\text{空气}} g V - \\rho_{\\text{气}} g V - G_{\\text{球皮}}。$$
+$$G_{\\text{物}} = \\rho_{\\text{空气}} g V - \\rho_{\\text{气}} g V - G_{\\text{球皮}}$$
 体积 $100\\ \\mathrm{m^3}$ 的氦气球（$0.18\\ \\mathrm{kg/m^3}$），球皮重 $300\\ \\mathrm{N}$：$1290 - 180 - 300 = 810\\ \\mathrm{N}$。
 
 > **注意。** 球内的气体也有重力；所以要用最轻的气体，氢气或氦气。`,

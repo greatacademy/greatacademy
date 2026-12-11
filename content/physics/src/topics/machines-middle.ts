@@ -33,7 +33,7 @@ Pushing a cart with $50\\ \\mathrm{N}$ for $20\\ \\mathrm{m}$ along level ground
 
 > **Watch out.** Use the force that moves the body and the distance along that force; the weight of a body moved along level ground does no work.`,
     `作用在物体上的力，使物体在**力的方向上**移动了一段距离，这个力就对物体**做了功**：
-$$W = F s，\\qquad 1\\ \\mathrm{J} = 1\\ \\mathrm{N \\cdot m}。$$
+$$W = F s，\\qquad 1\\ \\mathrm{J} = 1\\ \\mathrm{N \\cdot m}$$
 用 $50\\ \\mathrm{N}$ 的力沿水平地面推车前进 $20\\ \\mathrm{m}$，做功 $W = 50 \\times 20 = 1000\\ \\mathrm{J}$。
 
 > **注意。** 要用推动物体的力和沿这个力方向移动的距离；沿水平地面移动时，重力不做功。`,
@@ -230,7 +230,7 @@ Only the **height** counts, not the path: a $50\\ \\mathrm{kg}$ student climbing
 
 > **Watch out.** Use the weight in newtons, $mg$, not the mass, and the vertical height, not the distance walked.`,
     `匀速提升物体时，所用的力等于物体的重力，物体沿力的方向上升了高度 $h$。所以克服重力做的功为
-$$W = G h = m g h。$$
+$$W = G h = m g h$$
 只有**竖直高度**起作用，与路径无关：$50\\ \\mathrm{kg}$ 的学生爬上 $6\\ \\mathrm{m}$ 高的楼梯，做功 $50 \\times 10 \\times 6 = 3000\\ \\mathrm{J}$，无论楼梯有多长。
 
 > **注意。** 要用重力 $mg$（牛），而不是质量；要用竖直高度，而不是走过的路程。`,
@@ -322,7 +322,7 @@ A $50\\ \\mathrm{kg}$ student running up $9\\ \\mathrm{m}$ of stairs in $15\\ \\
 
 > **Watch out.** First find the work, then divide by the time in seconds.`,
     `**功率**表示做功的快慢，等于单位时间内做的功：
-$$P = \\frac{W}{t}，\\qquad 1\\ \\mathrm{W} = 1\\ \\mathrm{J/s}，\\quad 1\\ \\mathrm{kW} = 1000\\ \\mathrm{W}。$$
+$$P = \\frac{W}{t}，\\qquad 1\\ \\mathrm{W} = 1\\ \\mathrm{J/s}，\\quad 1\\ \\mathrm{kW} = 1000\\ \\mathrm{W}$$
 $50\\ \\mathrm{kg}$ 的学生用 $15\\ \\mathrm{s}$ 跑上 $9\\ \\mathrm{m}$ 高的楼梯，做功 $W = mgh = 4500\\ \\mathrm{J}$，功率 $P = \\frac{4500}{15} = 300\\ \\mathrm{W}$。
 
 > **注意。** 先求功，再除以以秒为单位的时间。`,
@@ -2168,7 +2168,7 @@ To find $n$, count the strands attached to the **lower block**. With $n = 3$, a 
 
 > **Watch out.** A free end pulled down over a fixed pulley does not hold up the lower block; do not count it.`,
     `滑轮组中，物体和动滑轮由同一根绳子的 $n$ 段承担，每段的拉力相同。不计摩擦和绳重时，绳子自由端的拉力为
-$$F = \\frac{G + G_{\\text{动}}}{n}。$$
+$$F = \\frac{G + G_{\\text{动}}}{n}$$
 $n$ 是与**下面滑轮框（动滑轮）**相连的绳子段数。若 $n = 3$，物重 $570\\ \\mathrm{N}$，动滑轮重 $30\\ \\mathrm{N}$：$F = \\frac{600}{3} = 200\\ \\mathrm{N}$。
 
 > **注意。** 绕过定滑轮向下拉的自由端不承担下面滑轮框的重，不要算进去。`,
@@ -2377,7 +2377,7 @@ For a block and tackle $s = n h$, so $\\eta = \\frac{G h}{F n h} = \\frac{G}{n F
 
 > **Watch out.** There is always extra work, so $\\eta < 100\\%$.`,
     `把重 $G$ 的物体提高 $h$ 是**有用功** $W_{\\text{有}} = G h$。拉力做的是**总功** $W_{\\text{总}} = F s$，其中包括提升动滑轮和克服摩擦所做的**额外功**。**机械效率**为
-$$\\eta = \\frac{W_{\\text{有}}}{W_{\\text{总}}} \\times 100\\%。$$
+$$\\eta = \\frac{W_{\\text{有}}}{W_{\\text{总}}} \\times 100\\%$$
 对滑轮组 $s = n h$，所以 $\\eta = \\frac{G h}{F n h} = \\frac{G}{n F}$：$n = 3$、$G = 600\\ \\mathrm{N}$、$F = 250\\ \\mathrm{N}$ 时，$\\eta = \\frac{600}{750} = 80\\%$。
 
 > **注意。** 额外功总是存在的，所以 $\\eta < 100\\%$。`,
@@ -2458,7 +2458,7 @@ A $1000\\ \\mathrm{N}$ crate pulled with $250\\ \\mathrm{N}$ up a $5\\ \\mathrm{
 - 总功是沿斜面的拉力做的功：$W_{\\text{总}} = F s$；
 - 额外功是克服摩擦做的功：$W_{\\text{总}} - W_{\\text{有}}$。
 
-$$\\eta = \\frac{G h}{F s} \\times 100\\%。$$
+$$\\eta = \\frac{G h}{F s} \\times 100\\%$$
 用 $250\\ \\mathrm{N}$ 的力把 $1000\\ \\mathrm{N}$ 的木箱沿长 $5\\ \\mathrm{m}$、高 $1\\ \\mathrm{m}$ 的斜面拉上去：$\\eta = \\frac{1000}{1250} = 80\\%$。
 
 > **注意。** 有用功用高度 $h$，总功用斜面长度 $s$。`,

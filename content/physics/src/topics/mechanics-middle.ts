@@ -330,7 +330,7 @@ A ruler is laid along what it measures, read with the eye straight above, to its
 
 > **Watch out.** A recorded length tells the ruler used: in $25.36\\ \\mathrm{cm}$ the $6$ is estimated, so the ruler reads to millimetres.`,
     `长度的单位是**米**，时间的单位是**秒**：
-$$1\\ \\mathrm{km} = 10^{3}\\ \\mathrm{m},\\ 1\\ \\mathrm{m} = 10\\ \\mathrm{dm} = 100\\ \\mathrm{cm} = 1000\\ \\mathrm{mm},\\ 1\\ \\mathrm{mm} = 10^{3}\\ \\mathrm{\\mu m} = 10^{6}\\ \\mathrm{nm};\\quad 1\\ \\mathrm{h} = 60\\ \\mathrm{min} = 3600\\ \\mathrm{s}。$$
+$$1\\ \\mathrm{km} = 10^{3}\\ \\mathrm{m},\\ 1\\ \\mathrm{m} = 10\\ \\mathrm{dm} = 100\\ \\mathrm{cm} = 1000\\ \\mathrm{mm},\\ 1\\ \\mathrm{mm} = 10^{3}\\ \\mathrm{\\mu m} = 10^{6}\\ \\mathrm{nm};\\quad 1\\ \\mathrm{h} = 60\\ \\mathrm{min} = 3600\\ \\mathrm{s}$$
 
 刻度尺要沿着被测长度放置，读数时视线正对刻度线，读到分度值并**估读**到下一位。测量值与真实值之间的差异叫做**误差**：多次测量求平均值、选用精密仪器可以减小误差，但不能消除。**错误**由不正确的操作造成，是可以避免的，与其他读数相差很大的数据要去掉。
 
@@ -988,7 +988,7 @@ A $200\\ \\mathrm{m}$ train that crosses a $1000\\ \\mathrm{m}$ bridge in $60\\ 
 
 > **Watch out.** The bridge alone is too short: the train is not across until its last carriage is off.`,
     `火车**通过**大桥，是从车头上桥到车尾离桥。在这段时间里，车头通过的路程是桥长**加上**车长：
-$$s = L_{\\text{桥}} + L_{\\text{车}}, \\qquad v = \\frac{s}{t}。$$
+$$s = L_{\\text{桥}} + L_{\\text{车}}, \\qquad v = \\frac{s}{t}$$
 长 $200\\ \\mathrm{m}$ 的火车用 $60\\ \\mathrm{s}$ 通过 $1000\\ \\mathrm{m}$ 长的大桥，这段时间通过的路程是 $1200\\ \\mathrm{m}$：$v = 20\\ \\mathrm{m/s}$。
 
 > **注意。** 只算桥长是不够的：最后一节车厢离开大桥，火车才算通过。`,
@@ -1188,7 +1188,7 @@ In uniform motion the speed does not depend on the distance or the time: the dis
 
 > **Watch out.** Put speeds in the same unit before comparing them: $18\\ \\mathrm{km/h}$ is only $5\\ \\mathrm{m/s}$.`,
     `比较物体运动快慢有两种方法：**路程相同**，比时间，用时少的快；**时间相同**，比路程，路程长的快。**速度**把两者结合起来，表示单位时间内通过的路程：
-$$v = \\frac{s}{t}, \\qquad 1\\ \\mathrm{m/s} = 3.6\\ \\mathrm{km/h}。$$
+$$v = \\frac{s}{t}, \\qquad 1\\ \\mathrm{m/s} = 3.6\\ \\mathrm{km/h}$$
 匀速直线运动中，速度与路程、时间无关：路程与时间成正比。
 
 > **注意。** 比较速度前先统一单位：$18\\ \\mathrm{km/h}$ 只有 $5\\ \\mathrm{m/s}$。`,
@@ -1254,7 +1254,7 @@ A line through $(4\\ \\mathrm{s}, 20\\ \\mathrm{m})$ gives $v = 5\\ \\mathrm{m/s
 
 > **Watch out.** Divide distance by time, $\\frac{s}{t}$, not time by distance; and read a point where the line crosses grid lines exactly.`,
     `匀速直线运动的**路程–时间图像**（$s$–$t$ 图像）是一条过原点的直线：路程与时间成正比。在直线上读一点，用它的路程除以时间，就得到速度：
-$$v = \\frac{s}{t}。$$
+$$v = \\frac{s}{t}$$
 过点 $(4\\ \\mathrm{s}, 20\\ \\mathrm{m})$ 的直线表示 $v = 5\\ \\mathrm{m/s}$。直线越陡，物体运动越快。
 
 > **注意。** 是路程除以时间 $\\frac{s}{t}$，不是时间除以路程；要选直线恰好经过网格交点的点来读。`,
@@ -1440,7 +1440,7 @@ A line at $4\\ \\mathrm{m/s}$ gives $4 \\times 5 = 20\\ \\mathrm{m}$ in the firs
 
 > **Watch out.** On a $v$–$t$ graph the height is the speed, not the distance; the distance is height times width.`,
     `匀速直线运动的**速度–时间图像**（$v$–$t$ 图像）是一条**水平直线**：每一时刻速度都相同。一段时间内通过的路程等于速度乘时间 $s = vt$，也就是直线下方**矩形的面积**：
-$$s = v \\times t。$$
+$$s = v \\times t$$
 速度为 $4\\ \\mathrm{m/s}$ 的直线，前 $5\\ \\mathrm{s}$ 通过 $4 \\times 5 = 20\\ \\mathrm{m}$。
 
 > **注意。** 在 $v$–$t$ 图像中，高度表示速度而不是路程；路程是高乘宽。`,
@@ -1553,7 +1553,7 @@ Driving $90\\ \\mathrm{km}$ in $1\\ \\mathrm{h}$, stopping $0.5\\ \\mathrm{h}$, 
 
 > **Watch out.** The average speed is not the mean of the speeds of the parts, and the time at rest still counts.`,
     `整个行程的平均速度等于**总路程**除以**总时间**，总时间包括途中所有停留的时间：
-$$v = \\frac{s_1 + s_2}{t_1 + t_{\\text{停}} + t_2}。$$
+$$v = \\frac{s_1 + s_2}{t_1 + t_{\\text{停}} + t_2}$$
 $1\\ \\mathrm{h}$ 行驶 $90\\ \\mathrm{km}$，停留 $0.5\\ \\mathrm{h}$，再用 $1\\ \\mathrm{h}$ 行驶 $60\\ \\mathrm{km}$，平均速度为 $\\frac{150}{2.5} = 60\\ \\mathrm{km/h}$。
 
 > **注意。** 平均速度不是各段速度的平均值，停留的时间也要算进去。`,
@@ -1625,7 +1625,7 @@ The cart speeds up, so $v_3 > v_1 > v_2$. A gentle slope makes the times longer 
 
 > **Watch out.** The lower half is not timed by releasing the cart from the middle: that would start it from rest there. Subtract times and distances instead.`,
     `测量平均速度，要用刻度尺测路程，用停表测时间，再用 $v = \\frac{s}{t}$ 计算。让小车从斜面顶端由静止滑下，测出通过全程 $s_1$ 的时间 $t_1$ 和通过上半段 $s_2$ 的时间 $t_2$，终点处用金属片挡住小车。**下半段**由两者相减得出：
-$$v_3 = \\frac{s_1 - s_2}{t_1 - t_2}。$$
+$$v_3 = \\frac{s_1 - s_2}{t_1 - t_2}$$
 小车越来越快，所以 $v_3 > v_1 > v_2$。斜面坡度小一些，时间长一些，更便于测量。
 
 > **注意。** 不能让小车从中点由静止滑下来测下半段的时间，那样它在中点的速度为零。应该把路程和时间分别相减。`,
@@ -1694,7 +1694,7 @@ $$8{:}00 \\to 10{:}30 \\text{ is } 2\\ \\mathrm{h}\\ 30\\ \\mathrm{min} = 2.5\\ 
 
 > **Watch out.** Minutes are sixtieths of an hour, not hundredths: $2\\ \\mathrm{h}\\ 30\\ \\mathrm{min}$ is $2.5\\ \\mathrm{h}$, not $2.3\\ \\mathrm{h}$.`,
     `列车时刻表给出列车从一站出发和到达下一站的时刻，以及两站间的里程。所用时间等于**两个时刻之差**，再化成小时：
-$$8{:}00 \\to 10{:}30 \\text{ 为 } 2\\ \\mathrm{h}\\ 30\\ \\mathrm{min} = 2.5\\ \\mathrm{h}, \\qquad v = \\frac{300\\ \\mathrm{km}}{2.5\\ \\mathrm{h}} = 120\\ \\mathrm{km/h}。$$
+$$8{:}00 \\to 10{:}30 \\text{ 为 } 2\\ \\mathrm{h}\\ 30\\ \\mathrm{min} = 2.5\\ \\mathrm{h}, \\qquad v = \\frac{300\\ \\mathrm{km}}{2.5\\ \\mathrm{h}} = 120\\ \\mathrm{km/h}$$
 
 > **注意。** 1 分钟是 1 小时的六十分之一，不是百分之一：$2\\ \\mathrm{h}\\ 30\\ \\mathrm{min}$ 是 $2.5\\ \\mathrm{h}$，不是 $2.3\\ \\mathrm{h}$。`,
   ),
@@ -2544,7 +2544,7 @@ A $10\\ \\mathrm{cm}$ spring that is $12\\ \\mathrm{cm}$ long under $2\\ \\mathr
 
 > **Watch out.** It is the stretch that is proportional to the pull, not the whole length: add the natural length back at the end.`,
     `在弹性限度内，弹簧的**伸长量**（长度减去原长）与拉力成正比：
-$$\\frac{\\Delta L_2}{\\Delta L_1} = \\frac{F_2}{F_1}。$$
+$$\\frac{\\Delta L_2}{\\Delta L_1} = \\frac{F_2}{F_1}$$
 原长 $10\\ \\mathrm{cm}$ 的弹簧在 $2\\ \\mathrm{N}$ 拉力下长 $12\\ \\mathrm{cm}$，每牛伸长 $1\\ \\mathrm{cm}$；在 $5\\ \\mathrm{N}$ 拉力下伸长 $5\\ \\mathrm{cm}$，长 $15\\ \\mathrm{cm}$。
 
 > **注意。** 与拉力成正比的是伸长量，不是弹簧的总长度：最后要加上原长。`,
@@ -2692,7 +2692,7 @@ A box weighing $120\\ \\mathrm{N}$ has a mass of $\\frac{120}{10} = 12\\ \\mathr
 
 > **Watch out.** Divide by $g$, and the answer comes out in kilograms.`,
     `把 $G = mg$ 变形，就能由重力求质量：
-$$m = \\frac{G}{g}。$$
+$$m = \\frac{G}{g}$$
 重 $120\\ \\mathrm{N}$ 的箱子，质量为 $\\frac{120}{10} = 12\\ \\mathrm{kg}$。要化成克，再乘以 $1000$。
 
 > **注意。** 要除以 $g$，结果的单位是千克。`,
@@ -4414,7 +4414,7 @@ For a body standing on level ground, the pressing force equals its weight, $F = 
 
 > **Watch out.** Count every foot in contact, and turn cm² into m² before dividing.`,
     `物体所受压力的大小与受力面积之比叫做**压强**：
-$$p = \\frac{F}{S}, \\qquad 1\\ \\mathrm{Pa} = 1\\ \\mathrm{N/m^2}。$$
+$$p = \\frac{F}{S}, \\qquad 1\\ \\mathrm{Pa} = 1\\ \\mathrm{N/m^2}$$
 物体放在水平地面上时，压力等于重力 $F = G = mg$；$S$ 是实际接触的面积，以**平方米**为单位：$1\\ \\mathrm{cm^2} = 10^{-4}\\ \\mathrm{m^2}$。$50\\ \\mathrm{kg}$ 的学生双脚站立，每只脚 $200\\ \\mathrm{cm^2}$，受力面积为 $400\\ \\mathrm{cm^2} = 0.04\\ \\mathrm{m^2}$：$p = \\frac{500}{0.04} = 1.25 \\times 10^{4}\\ \\mathrm{Pa}$。
 
 > **注意。** 要算上所有接触地面的脚，并在相除前把 cm² 化成 m²。`,
@@ -4607,7 +4607,7 @@ A $2\\ \\mathrm{kg}$ brick of $20 \\times 10 \\times 5\\ \\mathrm{cm}$ on its en
 
 > **Watch out.** The force is the same for every face; only the area changes.`,
     `长、宽、高分别为 $a$、$b$、$c$ 的砖块，无论哪个面着地，压力都等于重力，但受力面积不同：平放为 $ab$，侧放为 $ac$，竖放为 $bc$。面积最小时压强**最大**：
-$$p = \\frac{mg}{S}。$$
+$$p = \\frac{mg}{S}$$
 $2\\ \\mathrm{kg}$、$20 \\times 10 \\times 5\\ \\mathrm{cm}$ 的砖竖放时，受力面积为 $50\\ \\mathrm{cm^2}$：$p = \\frac{20}{0.005} = 4000\\ \\mathrm{Pa}$。
 
 > **注意。** 无论怎样放，压力都相同；变化的只是受力面积。`,
@@ -5330,7 +5330,7 @@ Tilting the tube, using a thicker one, or pushing it deeper leaves the **vertica
 
 > **Watch out.** The height is vertical, measured from the surface of the mercury in the dish.`,
     `**马德堡半球实验**证明了大气压的存在而且很大。**托里拆利**测出了它的值：把约 $1\\ \\mathrm{m}$ 长的玻璃管灌满水银，堵住管口倒插在水银槽中，放开后水银柱下降，到高出槽中水银面约 **$760\\ \\mathrm{mm}$** 时停止，上方是真空。大气压作用在槽中水银面上，支持着这段水银柱：
-$$p_0 = \\rho_{\\text{汞}} g h \\approx 1.013 \\times 10^{5}\\ \\mathrm{Pa}。$$
+$$p_0 = \\rho_{\\text{汞}} g h \\approx 1.013 \\times 10^{5}\\ \\mathrm{Pa}$$
 把管倾斜、换粗管、把管按深一些，**竖直**高度都不变；只有管内混入空气或大气压变化才会改变它。
 
 > **注意。** 高度是竖直高度，从槽中水银面量起。`,
@@ -6229,7 +6229,7 @@ A stone of $5\\ \\mathrm{N}$ that reads $3\\ \\mathrm{N}$ in water has a buoyant
 
 > **Watch out.** The reading in water is not the buoyant force: it is what is left of the weight.`,
     `液体对浸在其中的物体有向上托的力，叫做**浮力** $F_{\\text{浮}}$。用弹簧测力计先在空气中称出物体的重力 $G$，再把物体浸在液体中读出示数 $F'$。示数变小，是因为液体帮着托住了物体：
-$$F_{\\text{浮}} = G - F'。$$
+$$F_{\\text{浮}} = G - F'$$
 重 $5\\ \\mathrm{N}$ 的石块在水中示数为 $3\\ \\mathrm{N}$，受到的浮力为 $2\\ \\mathrm{N}$，方向**竖直向上**。
 
 > **注意。** 在水中的示数不是浮力，而是重力减去浮力后剩下的部分。`,
@@ -6300,7 +6300,7 @@ A block pushed up with $15\\ \\mathrm{N}$ and down with $7\\ \\mathrm{N}$ feels 
 
 > **Watch out.** A body whose bottom sits tightly on the bed, like a bridge pier, has no liquid under it and feels no buoyant force.`,
     `浮力是由液体压强产生的。浸没在水中的物块，侧面受到的压力相互抵消，但它的**下表面**比上表面深，液体对下表面向上的压力大于对上表面向下的压力：
-$$F_{\\text{浮}} = F_{\\text{向上}} - F_{\\text{向下}}。$$
+$$F_{\\text{浮}} = F_{\\text{向上}} - F_{\\text{向下}}$$
 下表面受到向上 $15\\ \\mathrm{N}$、上表面受到向下 $7\\ \\mathrm{N}$ 的压力，浮力为 $8\\ \\mathrm{N}$。
 
 > **注意。** 底部与河床紧密接触的物体，如桥墩，下面没有液体，不受浮力。`,
@@ -6567,7 +6567,7 @@ $V_{\\text{displaced}}$ is the volume of the body **under** the liquid, in $\\ma
 
 > **Watch out.** Use the density of the **liquid**, not of the body, and only the part under the surface.`,
     `**阿基米德原理**：浸在液体中的物体受到向上的浮力，浮力的大小等于它**排开的液体所受的重力**：
-$$F_{\\text{浮}} = G_{\\text{排}} = \\rho_{\\text{液}} g V_{\\text{排}}。$$
+$$F_{\\text{浮}} = G_{\\text{排}} = \\rho_{\\text{液}} g V_{\\text{排}}$$
 $V_{\\text{排}}$ 是物体浸在液体**中**的体积，以 $\\mathrm{m^3}$ 为单位：浸没时等于物体的体积，漂浮时只是一部分。$1\\ \\mathrm{cm^3} = 10^{-6}\\ \\mathrm{m^3}$。$200\\ \\mathrm{cm^3}$ 的石块浸没在水中：$F = 1000 \\times 10 \\times 2 \\times 10^{-4} = 2\\ \\mathrm{N}$。
 
 > **注意。** 用的是**液体**的密度，而不是物体的密度；体积只算浸在液面以下的部分。`,
@@ -6647,7 +6647,7 @@ If $120\\ \\mathrm{g}$ of water overflows, $F = 0.12 \\times 10 = 1.2\\ \\mathrm
 
 > **Watch out.** The cup must be full to its spout before the body goes in, and the mass must be turned into kilograms.`,
     `**溢水杯**装满水到溢水口，放入物体后溢出的水，正好是物体排开的水。根据阿基米德原理，浮力等于这些液体的**重力**：
-$$F_{\\text{浮}} = m_{\\text{排}} g。$$
+$$F_{\\text{浮}} = m_{\\text{排}} g$$
 溢出 $120\\ \\mathrm{g}$ 水，$F_{\\text{浮}} = 0.12 \\times 10 = 1.2\\ \\mathrm{N}$。
 
 > **注意。** 放入物体前溢水杯必须装满到溢水口；质量要化成千克。`,
@@ -6706,7 +6706,7 @@ A $5\\ \\mathrm{N}$ stone reading $3\\ \\mathrm{N}$ in water and $3.4\\ \\mathrm
 
 > **Watch out.** Compare the buoyant forces, $G - F'$, not the readings themselves.`,
     `把同一物体分别浸没在水和另一种液体中。两次排开液体的体积相同，由 $F_{\\text{浮}} = \\rho g V$，浮力之比等于液体密度之比：
-$$\\frac{\\rho_{\\text{液}}}{\\rho_{\\text{水}}} = \\frac{G - F_{\\text{液}}'}{G - F_{\\text{水}}'}。$$
+$$\\frac{\\rho_{\\text{液}}}{\\rho_{\\text{水}}} = \\frac{G - F_{\\text{液}}'}{G - F_{\\text{水}}'}$$
 重 $5\\ \\mathrm{N}$ 的石块在水中示数 $3\\ \\mathrm{N}$，在油中示数 $3.4\\ \\mathrm{N}$：$\\rho = \\frac{1.6}{2} \\times 1000 = 800\\ \\mathrm{kg/m^3}$。
 
 > **注意。** 比较的是浮力 $G - F'$，而不是示数本身。`,
@@ -6943,9 +6943,9 @@ A $600\\ \\mathrm{g}$ block floating in water feels $6\\ \\mathrm{N}$ and has $6
 
 > **Watch out.** For a floating body, the buoyant force is its weight, whatever its size: do not use its whole volume.`,
     `**漂浮**在液面上静止的物体处于平衡状态，它受到的浮力等于重力：
-$$F_{\\text{浮}} = G = mg。$$
+$$F_{\\text{浮}} = G = mg$$
 根据阿基米德原理，它排开的液体重等于自身的重力，所以浸在液面下的体积为
-$$V_{\\text{排}} = \\frac{m}{\\rho_{\\text{液}}}。$$
+$$V_{\\text{排}} = \\frac{m}{\\rho_{\\text{液}}}$$
 $600\\ \\mathrm{g}$ 的木块漂浮在水面上，受到 $6\\ \\mathrm{N}$ 的浮力，浸在水中的体积为 $600\\ \\mathrm{cm^3}$。
 
 > **注意。** 漂浮物体受到的浮力等于它的重力，与它的大小无关：不要用它的整个体积计算。`,

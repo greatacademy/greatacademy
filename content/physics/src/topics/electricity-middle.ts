@@ -2493,7 +2493,7 @@ Rearranged, $U = IR$ and $R = \\dfrac{U}{I}$. Use volts, amperes and ohms togeth
 > **Watch out.** $U$, $I$ and $R$ must belong to the **same** conductor at the **same** time. Change mA to A first.`,
     `**欧姆定律**：导体中的电流跟导体两端的电压成正比，跟导体的电阻成反比：
 
-$$I = \\dfrac{U}{R}。$$
+$$I = \\dfrac{U}{R}$$
 
 变形得 $U = IR$，$R = \\dfrac{U}{I}$。单位要统一用伏、安、欧。$10\\ \\Omega$ 的电阻接在 $3\\ \\mathrm{V}$ 两端，电流为 $\\dfrac{3}{10} = 0.3\\ \\mathrm{A}$。
 
@@ -2771,7 +2771,7 @@ Of two lines on the same axes (I up, U across), the **steeper** one carries more
 > **Watch out.** Read the axes' units: if current is in mA, change it to A before dividing.`,
     `定值电阻的电流随电压变化的图像是一条**过原点的直线**。求电阻时，在直线上找一个两个坐标都容易读的点，相除：
 
-$$R = \\dfrac{U}{I}。$$
+$$R = \\dfrac{U}{I}$$
 
 同一坐标系中两条直线（纵轴 I，横轴 U），**较陡**的那条在相同电压下电流大，电阻**小**。
 
@@ -3366,7 +3366,7 @@ Read each dial carefully: which range is wired, the value of one division, the n
 > **Watch out.** A 0–0.6 A division is $0.02\\ \\mathrm{A}$ and a 0–3 V division $0.1\\ \\mathrm{V}$; mixing up the scales gives an answer 5 times too large or too small.`,
     `**伏安法**用欧姆定律测电阻：电压表与电阻并联，电流表与电阻串联，读出两表示数，相除：
 
-$$R = \\dfrac{U}{I}。$$
+$$R = \\dfrac{U}{I}$$
 
 每个表都要仔细读：看所接量程，确定分度值，数格数。
 
@@ -3948,7 +3948,7 @@ In joules, use volts, amperes and **seconds**. In kilowatt-hours, use the power 
 > **Watch out.** Change minutes to seconds for joules, and to hours for kW·h. $1\\ \\mathrm{kW \\cdot h} = 3.6 \\times 10^6\\ \\mathrm{J}$.`,
     `电流通过用电器时，电能转化为其他形式的能，即电流**做功**。电功
 
-$$W = UIt。$$
+$$W = UIt$$
 
 求焦耳时，用伏、安和**秒**。求千瓦时时，功率用千瓦、时间用**小时**：$UI$ 化成 kW 再乘 $t$。220 V、5 A 的电热器工作 2 h：$1.1\\ \\mathrm{kW} \\times 2\\ \\mathrm{h} = 2.2\\ \\mathrm{kW \\cdot h}$。
 
@@ -4047,7 +4047,7 @@ $$W = \\dfrac{n}{N}\\ \\mathrm{kW \\cdot h}, \\qquad P = \\dfrac{W}{t}.$$
 
 只让一个用电器工作，数出时间 $t$ 内闪烁的次数 $n$：
 
-$$W = \\dfrac{n}{N}\\ \\mathrm{kW \\cdot h}，\\qquad P = \\dfrac{W}{t}。$$
+$$W = \\dfrac{n}{N}\\ \\mathrm{kW \\cdot h}，\\qquad P = \\dfrac{W}{t}$$
 
 3200 imp/(kW·h) 的电能表闪烁 160 次，消耗 $0.05\\ \\mathrm{kW \\cdot h}$；用时 5 min（$\\tfrac{1}{12}$ h），$P = 0.6\\ \\mathrm{kW} = 600\\ \\mathrm{W}$。
 
@@ -4158,7 +4158,7 @@ $1\\ \\mathrm{kW} = 1000\\ \\mathrm{W}$.
 > **Watch out.** $P = U^2/R$ and $P = I^2R$ hold for resistors and heaters; for a running motor use only $P = UI$.`,
     `**电功率**表示电流做功的快慢：$P = \\dfrac{W}{t}$。由 $W = UIt$ 得
 
-$$P = UI。$$
+$$P = UI$$
 
 结合欧姆定律还可写成 $P = \\dfrac{U^2}{R}$ 和 $P = I^2 R$。由 $I = \\dfrac{P}{U}$ 可求用电器的电流。
 
@@ -4564,7 +4564,7 @@ Set the voltmeter to the **rated voltage** (2.5 V for the usual lamp) and the pr
 > **Watch out.** Read each dial on the range wired: 0–3 V in steps of 0.1 V, 0–0.6 A in steps of 0.02 A.`,
     `测小灯泡电功率的电路与伏安法测电阻相同：电压表与灯并联，电流表串联，用滑动变阻器调节电压。读出两表示数相乘：
 
-$$P = UI。$$
+$$P = UI$$
 
 把电压表示数调到**额定电压**（常用小灯泡为 2.5 V），得到的就是**额定功率**；其他电压下得到的是该电压下的实际功率。
 
@@ -4954,7 +4954,7 @@ For a heater, where all the electrical energy becomes heat, $Q = W = UIt = \\dfr
 > **Watch out.** Square the current, and use seconds.`,
     `**焦耳定律**：电流通过导体产生的热量跟电流的**二次方**成正比，跟导体的电阻成正比，跟通电时间成正比：
 
-$$Q = I^2 R t。$$
+$$Q = I^2 R t$$
 
 $10\\ \\Omega$ 的电阻丝通过 $2\\ \\mathrm{A}$ 电流 $60\\ \\mathrm{s}$，产生热量 $2^2 \\times 10 \\times 60 = 2400\\ \\mathrm{J}$。
 
@@ -5718,7 +5718,7 @@ If this exceeds what the fuse, air switch or wiring is rated for, the circuit is
 > **Watch out.** Multiply each power by how many such appliances there are before adding.`,
     `家用电器**并联**在 220 V 电路中，功率相加，电流也相加：
 
-$$I = \\dfrac{P_\\text{总}}{U} = \\dfrac{P_1 + P_2 + \\dots}{220\\ \\mathrm{V}}。$$
+$$I = \\dfrac{P_\\text{总}}{U} = \\dfrac{P_1 + P_2 + \\dots}{220\\ \\mathrm{V}}$$
 
 若总电流超过保险丝、空气开关或导线允许的电流，电路就**过载**了。1000 W 的电水壶和两盏 100 W 的灯总电流为 $\\dfrac{1200}{220} \\approx 5.5\\ \\mathrm{A}$。
 

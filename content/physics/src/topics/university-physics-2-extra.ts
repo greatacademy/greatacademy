@@ -192,9 +192,9 @@ $$W = U(\\theta_2) - U(\\theta_1) = pE(\\cos\\theta_1 - \\cos\\theta_2).$$
 
 > **Watch out.** The energy goes with $\\cos\\theta$, not $\\sin\\theta$; and turning from $0^\\circ$ to $180^\\circ$ takes $2pE$, not $pE$.`,
     `克服力矩 $pE\\sin\\theta$ 转动偶极子需要做功，这些功储存为势能。积分并取 $\\theta = 90^\\circ$ 时 $U = 0$，得
-$$U(\\theta) = -pE\\cos\\theta = -\\vec{p}\\cdot\\vec{E}。$$
+$$U(\\theta) = -pE\\cos\\theta = -\\vec{p}\\cdot\\vec{E}$$
 偶极子与电场同向时能量最低，为 $-pE$；反向时最高，为 $+pE$。把它从 $\\theta_1$ 缓慢转到 $\\theta_2$ 需要做功
-$$W = U(\\theta_2) - U(\\theta_1) = pE(\\cos\\theta_1 - \\cos\\theta_2)。$$
+$$W = U(\\theta_2) - U(\\theta_1) = pE(\\cos\\theta_1 - \\cos\\theta_2)$$
 
 > **注意。** 能量与 $\\cos\\theta$ 有关，而不是 $\\sin\\theta$；从 $0^\\circ$ 转到 $180^\\circ$ 需要 $2pE$，而不是 $pE$。`,
   ),
@@ -273,7 +273,7 @@ For two small balls of mass $m$ on a light rod of length $d$, turning about its 
 
 > **Watch out.** Each ball is $\\frac{d}{2}$ from the axis, not $d$; and it is the torque constant $pE$ over $I$ under the root, like $\\frac{k}{m}$ for a spring.`,
     `偶极子稍微偏离电场方向时，受到回复力矩 $\\tau = -pE\\sin\\theta \\approx -pE\\theta$。设转动惯量为 $I$，则 $I\\ddot{\\theta} = -pE\\theta$：这是简谐运动，
-$$\\omega = \\sqrt{\\frac{pE}{I}}，\\qquad T = 2\\pi\\sqrt{\\frac{I}{pE}}。$$
+$$\\omega = \\sqrt{\\frac{pE}{I}}，\\qquad T = 2\\pi\\sqrt{\\frac{I}{pE}}$$
 对于长 $d$ 的轻杆两端各有一个质量 $m$ 的小球、绕中心转动的情形，$I = 2m\\left(\\frac{d}{2}\\right)^2 = \\frac{md^2}{2}$。
 
 > **注意。** 每个小球到转轴的距离是 $\\frac{d}{2}$，不是 $d$；根号下是力矩常量 $pE$ 与 $I$ 之比，就像弹簧的 $\\frac{k}{m}$。`,
@@ -365,7 +365,7 @@ The current **leads** the voltage by $90^\\circ$: it is greatest when the voltag
 
 > **Watch out.** Use $\\omega = 2\\pi f$, not $f$; and rms voltage gives rms current, not the peak.`,
     `电容器接在交变电压 $v = V_0\\sin\\omega t$ 上时，每个周期都在充电和放电，所以有电流 $i = C\\frac{dv}{dt} = \\omega CV_0\\cos\\omega t$。它的峰值（以及有效值）等于电压除以**容抗**
-$$X_C = \\frac{1}{\\omega C} = \\frac{1}{2\\pi fC}，\\qquad I_{\\text{有效}} = \\frac{V_{\\text{有效}}}{X_C}。$$
+$$X_C = \\frac{1}{\\omega C} = \\frac{1}{2\\pi fC}，\\qquad I_{\\text{有效}} = \\frac{V_{\\text{有效}}}{X_C}$$
 电流比电压**超前** $90^\\circ$：电压变化最快时电流最大。频率越高，$X_C$ 越小，电流越大。
 
 > **注意。** 要用 $\\omega = 2\\pi f$，而不是 $f$；有效值电压得到的是有效值电流，不是峰值。`,
@@ -433,7 +433,7 @@ The current **lags** the voltage by $90^\\circ$. The higher the frequency, the l
 
 > **Watch out.** $X_L$ grows with frequency while $X_C$ shrinks; and $X_L = 2\\pi fL$ needs $L$ in henries.`,
     `理想电感器接在交变电压上时必须满足 $v = L\\frac{di}{dt}$，所以电流是电压的积分：$i = -\\frac{V_0}{\\omega L}\\cos\\omega t$。电流大小由**感抗**决定
-$$X_L = \\omega L = 2\\pi fL，\\qquad I_{\\text{有效}} = \\frac{V_{\\text{有效}}}{X_L}。$$
+$$X_L = \\omega L = 2\\pi fL，\\qquad I_{\\text{有效}} = \\frac{V_{\\text{有效}}}{X_L}$$
 电流比电压**滞后** $90^\\circ$。频率越高，$X_L$ 越大，电流越小，与电容器相反。
 
 > **注意。** $X_L$ 随频率增大，$X_C$ 随频率减小；$X_L = 2\\pi fL$ 中 $L$ 要用亨。`,
@@ -610,7 +610,7 @@ $\\varphi$ is the angle by which the voltage leads the current: positive when $X
 - $V_C = IX_C$ **滞后**电流四分之一周。
 
 $V_L$ 与 $V_C$ 方向相反，电源电压是它们的矢量和：
-$$V = IZ，\\qquad Z = \\sqrt{R^2 + (X_L - X_C)^2}，\\qquad \\tan\\varphi = \\frac{X_L - X_C}{R}。$$
+$$V = IZ，\\qquad Z = \\sqrt{R^2 + (X_L - X_C)^2}，\\qquad \\tan\\varphi = \\frac{X_L - X_C}{R}$$
 $\\varphi$ 是电压超前电流的角度：$X_L > X_C$ 时为正（电路呈感性），$X_C > X_L$ 时为负，谐振时为零。
 
 > **注意。** 是差 $X_L - X_C$ 除以 $R$，而且符号有意义：容性电路中电压滞后于电流。`,
@@ -690,7 +690,7 @@ Near resonance $V_L$ and $V_C$ can each be **larger than the supply voltage**: t
 
 > **Watch out.** Do not share out the supply voltage in proportion to $R$, $X_L$ and $X_C$ as for resistors in series: the voltages add as phasors, not as numbers.`,
     `求 RLC 串联电路中某个元件两端的电压，先由阻抗求出共同的电流，再乘以该元件的电阻或电抗：
-$$I = \\frac{V}{Z} = \\frac{V}{\\sqrt{R^2 + (X_L - X_C)^2}}，\\qquad V_R = IR，\\quad V_L = IX_L，\\quad V_C = IX_C。$$
+$$I = \\frac{V}{Z} = \\frac{V}{\\sqrt{R^2 + (X_L - X_C)^2}}，\\qquad V_R = IR，\\quad V_L = IX_L，\\quad V_C = IX_C$$
 在谐振附近，$V_L$ 和 $V_C$ 各自都可能**大于电源电压**：它们步调相反，大部分互相抵消。
 
 > **注意。** 不能像串联电阻那样按 $R$、$X_L$、$X_C$ 的比例分配电源电压：各电压按相量相加，而不是按数值相加。`,
@@ -765,7 +765,7 @@ A circuit can show $100\\ \\mathrm{V}$ across a coil and $80\\ \\mathrm{V}$ acro
 
 > **Watch out.** Neither the plain sum nor the root of the sum of all three squares: $V_L$ and $V_C$ are opposite, so subtract them first.`,
     `接在串联的 $R$、$L$、$C$ 两端的交流电压表读数（有效值）**加起来并不等于**电源电压。$V_R$ 与电流同步，$V_L$ 和 $V_C$ 分别超前和滞后四分之一周期，所以按相量相加
-$$V = \\sqrt{V_R^2 + (V_L - V_C)^2}。$$
+$$V = \\sqrt{V_R^2 + (V_L - V_C)^2}$$
 电源只有 $30\\ \\mathrm{V}$ 时，线圈两端可能有 $100\\ \\mathrm{V}$，电容器两端有 $80\\ \\mathrm{V}$。
 
 > **注意。** 既不是直接相加，也不是三者平方和开方：$V_L$ 与 $V_C$ 方向相反，要先相减。`,
@@ -860,7 +860,7 @@ It is $1$ for a pure resistance or at resonance, and $0$ for a pure reactance. P
     `交流电路中只有电阻真正消耗能量；电感器和电容器每个周期储存能量再放回。平均功率为
 $$P = V_{\\text{有效}}I_{\\text{有效}}\\cos\\varphi，$$
 因子 $\\cos\\varphi$ 称为**功率因数**。由阻抗三角形
-$$\\cos\\varphi = \\frac{R}{Z} = \\frac{R}{\\sqrt{R^2 + (X_L - X_C)^2}}。$$
+$$\\cos\\varphi = \\frac{R}{Z} = \\frac{R}{\\sqrt{R^2 + (X_L - X_C)^2}}$$
 纯电阻或谐振时它为 $1$，纯电抗时为 $0$。电力公司希望它接近 $1$，这样电流以及输电线上的发热都不会超过需要。
 
 > **注意。** $\\cos\\varphi$ 是 $R$ 与 $Z$ 之比，不是与 $R + X_L + X_C$ 之比；它永远不超过 $1$。`,
@@ -931,7 +931,7 @@ The product $V_{\\text{rms}}I_{\\text{rms}}$ alone is the **apparent power**, in
 
 > **Watch out.** $\\frac{V^2}{R}$ would be right only at resonance, and $\\frac{V^2}{Z}$ is the apparent power; use $I^2R$ with $I = \\frac{V}{Z}$.`,
     `平均功率全部消耗在电阻上，所以
-$$P = I_{\\text{有效}}^2R = \\frac{V_{\\text{有效}}^2R}{Z^2} = V_{\\text{有效}}I_{\\text{有效}}\\cos\\varphi。$$
+$$P = I_{\\text{有效}}^2R = \\frac{V_{\\text{有效}}^2R}{Z^2} = V_{\\text{有效}}I_{\\text{有效}}\\cos\\varphi$$
 单独的乘积 $V_{\\text{有效}}I_{\\text{有效}}$ 是**视在功率**，单位为伏安；只要 $\\cos\\varphi < 1$，它就大于实际功率。
 
 > **注意。** $\\frac{V^2}{R}$ 只在谐振时才对，$\\frac{V^2}{Z}$ 是视在功率；要用 $I^2R$，其中 $I = \\frac{V}{Z}$。`,
@@ -1123,7 +1123,7 @@ A thin lens is two such surfaces close together.
 
 > **Watch out.** The indices multiply the distances: solve for $\\frac{n_2}{s'}$ first, then $s' = \\frac{n_2}{(\\ldots)}$, not $\\frac{1}{(\\ldots)}$.`,
     `物体位于折射率为 $n_1$ 的介质中，光射到半径为 $R$ 的球面，进入折射率为 $n_2$ 的介质。对靠近光轴的光线，用小角度下的折射定律可得
-$$\\frac{n_1}{s} + \\frac{n_2}{s'} = \\frac{n_2 - n_1}{R}。$$
+$$\\frac{n_1}{s} + \\frac{n_2}{s'} = \\frac{n_2 - n_1}{R}$$
 符号规定：
 - 实物在球面前方，$s$ 为正。
 - 实像在球面后方，$s'$ 为正；虚像在物体一侧，$s'$ 为负。
@@ -1281,9 +1281,9 @@ In water a glass lens bends light much less, and its focal length grows several 
 
 > **Watch out.** The factor is $\\frac{n}{n_m} - 1$, not $n - n_m$: the bending depends on the ratio of the indices.`,
     `在折射率为 $n_m$ 的介质中，透镜制造者公式变为
-$$\\frac{1}{f'} = \\left(\\frac{n}{n_m} - 1\\right)\\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right)。$$
+$$\\frac{1}{f'} = \\left(\\frac{n}{n_m} - 1\\right)\\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right)$$
 形状因子与在空气中相同，两式相除得
-$$f' = f\\,\\frac{n - 1}{\\frac{n}{n_m} - 1}。$$
+$$f' = f\\,\\frac{n - 1}{\\frac{n}{n_m} - 1}$$
 在水中，玻璃透镜对光的偏折大大减弱，焦距变为原来的几倍；这也是我们在水下看东西模糊的原因：角膜失去了大部分光焦度。
 
 > **注意。** 因子是 $\\frac{n}{n_m} - 1$，不是 $n - n_m$：偏折取决于两个折射率之比。`,
@@ -1559,7 +1559,7 @@ A negative $m$ means the final image is inverted relative to the object; $|m| > 
 
 > **Watch out.** Multiply the magnifications, do not add them, and keep their signs: each sign records an inversion.`,
     `每个透镜都把前一个透镜所成的像放大，所以放大率**相乘**：
-$$m = m_1 m_2，\\qquad m_1 = -\\frac{s_1'}{s_1}，\\quad m_2 = -\\frac{s_2'}{s_2}。$$
+$$m = m_1 m_2，\\qquad m_1 = -\\frac{s_1'}{s_1}，\\quad m_2 = -\\frac{s_2'}{s_2}$$
 $m$ 为负表示最终的像相对物体是倒立的；$|m| > 1$ 表示像比物大。两次倒立得到正立的像。
 
 > **注意。** 放大率要相乘而不是相加，并保留符号：每个符号记录了一次倒立。`,
@@ -1746,7 +1746,7 @@ $$M = m_o M_e = -\\frac{L}{f_o}\\cdot\\frac{25\\ \\mathrm{cm}}{f_e}.$$
 - **目镜**焦距为 $f_e$，相当于观察这个像的放大镜；最终的像在无穷远时 $M_e = \\frac{25\\ \\mathrm{cm}}{f_e}$。
 
 所以总的角放大率为
-$$M = m_o M_e = -\\frac{L}{f_o}\\cdot\\frac{25\\ \\mathrm{cm}}{f_e}。$$
+$$M = m_o M_e = -\\frac{L}{f_o}\\cdot\\frac{25\\ \\mathrm{cm}}{f_e}$$
 
 > **注意。** 两个放大率要相乘，并统一单位：物镜焦距常以毫米给出。`,
   ),
@@ -1818,7 +1818,7 @@ The specimen sits **just outside** the focal point, by $\\frac{f_o^2}{L}$. That 
 
 > **Watch out.** The image distance is $f_o + L$, counted from the lens, not $L$; and the specimen is outside the focal point, not on it.`,
     `物镜必须在镜筒远端成像，即在它后方 $f_o + L$ 处。由透镜公式可定出标本的位置：
-$$\\frac{1}{s} = \\frac{1}{f_o} - \\frac{1}{f_o + L}，\\qquad s = \\frac{f_o(f_o + L)}{L} = f_o + \\frac{f_o^2}{L}。$$
+$$\\frac{1}{s} = \\frac{1}{f_o} - \\frac{1}{f_o + L}，\\qquad s = \\frac{f_o(f_o + L)}{L} = f_o + \\frac{f_o^2}{L}$$
 标本位于焦点**稍外侧**，超出 $\\frac{f_o^2}{L}$。所以调焦时显微镜只需移动很小的距离，不到一毫米。
 
 > **注意。** 像距是从透镜量起的 $f_o + L$，不是 $L$；标本在焦点外侧，而不是在焦点上。`,
@@ -1908,7 +1908,7 @@ The minus sign says the image is inverted. For a reflecting telescope the object
 
 > **Watch out.** Use the same units for both focal lengths, and halve a mirror's radius of curvature to get its focal length.`,
     `望远镜观察远处的物体，其光以平行光到达。物镜（透镜或凹面镜）在焦点处成像，目镜作为放大镜观察这个像。两者都对无穷远调焦时，角放大率为
-$$M = -\\frac{f_o}{f_e}。$$
+$$M = -\\frac{f_o}{f_e}$$
 负号表示像是倒立的。反射望远镜的物镜是曲率半径为 $R$ 的反射镜，$f_o = \\frac{R}{2}$。物镜焦距长、目镜焦距短，望远镜的放大率就大。
 
 > **注意。** 两个焦距要用相同的单位；反射镜的曲率半径要减半才是焦距。`,
@@ -1986,9 +1986,9 @@ $$f_e = \\frac{L}{M + 1}, \\qquad f_o = \\frac{ML}{M + 1}.$$
 
 > **Watch out.** The length is the **sum** of the focal lengths: dividing $L$ by $M$ alone gives too large an eyepiece.`,
     `对无穷远调焦的望远镜，物镜所成的像同时位于两个透镜的焦点上，所以两个透镜相距
-$$L = f_o + f_e。$$
+$$L = f_o + f_e$$
 又有 $M = \\frac{f_o}{f_e}$，于是 $f_o = Mf_e$，$L = (M + 1)f_e$，所以
-$$f_e = \\frac{L}{M + 1}，\\qquad f_o = \\frac{ML}{M + 1}。$$
+$$f_e = \\frac{L}{M + 1}，\\qquad f_o = \\frac{ML}{M + 1}$$
 
 > **注意。** 镜身长度是两个焦距的**和**：只用 $L$ 除以 $M$ 会得到偏大的目镜焦距。`,
   ),
@@ -2190,7 +2190,7 @@ Measuring $D$ with a spectrometer is the most precise way to find the index of a
 
 > **Watch out.** Both angles are halved: it is $\\sin\\frac{A + D}{2}$ over $\\sin\\frac{A}{2}$, not $\\sin(A + D)$ over $\\sin A$.`,
     `转动棱镜时，光线的偏向角 $D$ 会经过一个最小值。在**最小偏向**时光路对称：光线在棱镜内平行于底边，在两个面内侧的折射角都是 $\\frac{A}{2}$，入射角和出射角都是 $\\frac{A + D}{2}$。在任一面应用折射定律得
-$$n = \\frac{\\sin\\frac{A + D}{2}}{\\sin\\frac{A}{2}}。$$
+$$n = \\frac{\\sin\\frac{A + D}{2}}{\\sin\\frac{A}{2}}$$
 用分光计测量 $D$ 是测定玻璃折射率最精确的方法。
 
 > **注意。** 两个角都要减半：是 $\\sin\\frac{A + D}{2}$ 除以 $\\sin\\frac{A}{2}$，不是 $\\sin(A + D)$ 除以 $\\sin A$。`,
@@ -2263,7 +2263,7 @@ A larger index or a larger apex angle bends light more. For a thin prism, with s
 
 > **Watch out.** After the arcsine and doubling, subtract $A$: $2\\arcsin(\\ldots)$ is $A + D$, not $D$.`,
     `反过来，同一关系给出棱镜产生的偏向角：
-$$\\sin\\frac{A + D}{2} = n\\sin\\frac{A}{2}，\\qquad D = 2\\arcsin\\left(n\\sin\\frac{A}{2}\\right) - A。$$
+$$\\sin\\frac{A + D}{2} = n\\sin\\frac{A}{2}，\\qquad D = 2\\arcsin\\left(n\\sin\\frac{A}{2}\\right) - A$$
 折射率越大或顶角越大，光偏折越多。对于薄棱镜，各角都很小，此式化为 $D \\approx (n - 1)A$。
 
 > **注意。** 取反正弦并加倍之后要减去 $A$：$2\\arcsin(\\ldots)$ 是 $A + D$，不是 $D$。`,
@@ -2337,7 +2337,7 @@ Violet is bent the most. A rainbow spreads the colours the same way, by dispersi
 
 > **Watch out.** The spread depends on the **difference** of the indices, not on either index minus one: $(n_v - 1)A$ is the deviation of the violet ray alone.`,
     `玻璃的折射率与波长有关：紫光的折射率比红光大。这就是**色散**，它使棱镜把白光分散成光谱。顶角为 $A$ 的薄棱镜使每种色光偏折约 $(n - 1)A$，所以红光与紫光之间的夹角为
-$$\\Delta\\delta = \\delta_v - \\delta_r = (n_v - n_r)A。$$
+$$\\Delta\\delta = \\delta_v - \\delta_r = (n_v - n_r)A$$
 紫光偏折最多。彩虹也是这样，由水滴中的色散把颜色分开。
 
 > **注意。** 色散角取决于两个折射率之**差**，而不是某个折射率减一：$(n_v - 1)A$ 只是紫光的偏向角。`,
@@ -2459,7 +2459,7 @@ const michelsonExplain = t(
 $$2d = N\\lambda.$$
 It measures lengths in wavelengths of light; its descendants detect gravitational waves.`,
   `**迈克耳孙干涉仪**用半透半反镜把一束光分开，分别射向两个反射镜，再让它们重新会合。把一个反射镜移动距离 $d$，这束光的光程改变 $2d$，因为光要往返一次。光程每改变一个波长，条纹就移动一条，所以数出 $N$ 条条纹，有
-$$2d = N\\lambda。$$
+$$2d = N\\lambda$$
 它以光的波长为尺子测量长度；它的后代可以探测引力波。`,
 );
 
@@ -2616,7 +2616,7 @@ Gases have indices very close to $1$, such as $n - 1 \\approx 2.9 \\times 10^{-4
 
 > **Watch out.** The path difference comes from $n - 1$, not $n$; and the light crosses the cell twice.`,
     `在一条光路中放一个长 $L$ 的真空气室，再让气体流入。光两次穿过气室，光程增加 $2(n - 1)L$，数出 $N$ 条条纹，有
-$$2(n - 1)L = N\\lambda，\\qquad n - 1 = \\frac{N\\lambda}{2L}。$$
+$$2(n - 1)L = N\\lambda，\\qquad n - 1 = \\frac{N\\lambda}{2L}$$
 气体的折射率非常接近 $1$，例如空气的 $n - 1 \\approx 2.9 \\times 10^{-4}$；只有干涉仪能直接测出这么小的差别。
 
 > **注意。** 光程差来自 $n - 1$，而不是 $n$；光要两次穿过气室。`,
@@ -2810,7 +2810,7 @@ Any constant extra gap cancels in the difference. Lens makers check their surfac
 
 > **Watch out.** Subtract the **squares** of the radii, not the radii, and divide by the number of rings between them, $k$.`,
     `牛顿环可以用来测量透镜的曲率。接触点从来不是理想的，灰尘也可能把透镜稍微垫高，所以不用单个环，而是比较两个环：第 $m$ 个和第 $m + k$ 个暗环满足 $r_{m+k}^2 - r_m^2 = k\\lambda R$，所以
-$$R = \\frac{r_{m+k}^2 - r_m^2}{k\\lambda}。$$
+$$R = \\frac{r_{m+k}^2 - r_m^2}{k\\lambda}$$
 任何恒定的附加空隙都在相减时消去。透镜工匠就是这样用样板检验镜面的。
 
 > **注意。** 要相减的是半径的**平方**，不是半径本身；还要除以两环之间的环数 $k$。`,
@@ -2883,7 +2883,7 @@ Every ring shrinks by the factor $\\sqrt{n}$, which is one way to measure the in
 
 > **Watch out.** The radius goes as $\\frac{1}{\\sqrt{n}}$, not $\\frac{1}{n}$: it is $r^2$ that is inversely proportional to $n$.`,
     `在空隙中充满折射率为 $n$（小于玻璃）的液体，空隙中的波长变为 $\\frac{\\lambda}{n}$。反射时的相位突变不变，所以暗环在 $2nt = m\\lambda$ 处：
-$$r_m = \\sqrt{\\frac{m\\lambda R}{n}}，\\qquad r_{\\text{液}} = \\frac{r_{\\text{空气}}}{\\sqrt{n}}。$$
+$$r_m = \\sqrt{\\frac{m\\lambda R}{n}}，\\qquad r_{\\text{液}} = \\frac{r_{\\text{空气}}}{\\sqrt{n}}$$
 每个环都缩小为原来的 $\\frac{1}{\\sqrt{n}}$；这是测量几滴液体折射率的一种方法。
 
 > **注意。** 半径与 $\\frac{1}{\\sqrt{n}}$ 成正比，而不是 $\\frac{1}{n}$：与 $n$ 成反比的是 $r^2$。`,
@@ -3403,7 +3403,7 @@ Doubling the number of slits halves the width of every principal maximum, though
     `${slitsExplain["zh-CN"]}
 
 中央主极大旁的第一个极小出现在第一条缝与第 $N$ 条缝的光程差为一个波长处：$Nd\\sin\\theta = \\lambda$。所以从主极大中心到该极小的角度，即**半角宽度**，为
-$$\\Delta\\theta \\approx \\frac{\\lambda}{Nd}。$$
+$$\\Delta\\theta \\approx \\frac{\\lambda}{Nd}$$
 缝数加倍，每个主极大的宽度减半，而它们的位置不变。
 
 > **注意。** 是 $\\frac{\\lambda}{Nd}$，不是 $\\frac{\\lambda}{d}$：间距 $d$ 决定主极大的位置，总宽度 $Nd$ 决定它们的锐利程度。`,
@@ -3488,7 +3488,7 @@ const rayleighExplain = t(
 $$\\theta = 1.22\\frac{\\lambda}{D}.$$
 By the **Rayleigh criterion**, two points are just resolved when the centre of one disc falls on the first dark ring of the other: their angular separation is $\\theta_{\\min} = 1.22\\frac{\\lambda}{D}$, in radians. A larger aperture or a shorter wavelength sees finer detail.`,
   `直径为 $D$ 的圆孔（眼睛的瞳孔或望远镜的物镜）把每个光点变成一个小衍射斑，其第一暗环位于
-$$\\theta = 1.22\\frac{\\lambda}{D}。$$
+$$\\theta = 1.22\\frac{\\lambda}{D}$$
 按**瑞利判据**，一个斑的中心恰好落在另一个斑的第一暗环上时，两点恰好能分辨：它们的角距离为 $\\theta_{\\min} = 1.22\\frac{\\lambda}{D}$（弧度）。孔径越大或波长越短，能看清的细节越精细。`,
 );
 
@@ -3570,7 +3570,7 @@ $$s = L\\theta_{\\min} = 1.22\\frac{\\lambda L}{D}.$$
     `${rayleighExplain["zh-CN"]}
 
 距离为 $L$、相距 $s$ 的两点所张的角为 $\\frac{s}{L}$。当它等于 $\\theta_{\\min}$ 时两点恰好能分辨，所以
-$$s = L\\theta_{\\min} = 1.22\\frac{\\lambda L}{D}。$$
+$$s = L\\theta_{\\min} = 1.22\\frac{\\lambda L}{D}$$
 
 > **注意。** 所有长度都用米，圆孔要用 $1.22$：结果是长度，等于 $L$ 乘以以弧度表示的角。`,
   ),
@@ -3638,7 +3638,7 @@ This is why spy satellites and large telescopes need wide mirrors: no magnificat
     `${rayleighExplain["zh-CN"]}
 
 要从距离 $L$ 处看清相距 $s$ 的细节，孔径必须使 $\\theta_{\\min} \\le \\frac{s}{L}$：
-$$D \\ge 1.22\\frac{\\lambda L}{s}。$$
+$$D \\ge 1.22\\frac{\\lambda L}{s}$$
 这就是侦察卫星和大型望远镜需要大口径反射镜的原因：孔径分辨不了的东西，放大多少倍也看不出来。
 
 > **注意。** $D$ 随 $L$ 增大、随 $s$ 减小；相除之前要把 $\\lambda$、$L$、$s$ 都化为米。`,

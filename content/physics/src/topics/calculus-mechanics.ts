@@ -148,7 +148,7 @@ For $x = 2t^{3} - 4t + 1$: $v = 6t^{2} - 4$ and $a = 12t$. The acceleration chan
 > **Watch out.** Differentiate twice; once gives the velocity.`,
     `加速度是速度的导数，即位置的**二阶导数**：
 
-$$a = \\frac{dv}{dt} = \\frac{d^{2}x}{dt^{2}}。$$
+$$a = \\frac{dv}{dt} = \\frac{d^{2}x}{dt^{2}}$$
 
 若 $x = 2t^{3} - 4t + 1$，则 $v = 6t^{2} - 4$，$a = 12t$。加速度随时间变化，匀变速运动的公式不再适用。
 
@@ -321,11 +321,11 @@ $$v_t = \\frac{mg}{b}.$$
 > **Watch out.** At terminal speed the net force is zero, not the drag: the drag equals the weight.`,
     `在流体中缓慢运动时，阻力大致与速度成正比，$F = -bv$。物体从静止开始下落，由牛顿第二定律得到一个**微分方程**：
 
-$$m\\frac{dv}{dt} = mg - bv。$$
+$$m\\frac{dv}{dt} = mg - bv$$
 
 速度增大，阻力随之增大，加速度减小。当 $mg = bv_t$ 时加速度为零，速度达到**终极速度**：
 
-$$v_t = \\frac{mg}{b}。$$
+$$v_t = \\frac{mg}{b}$$
 
 > **注意。** 达到终极速度时为零的是合力，不是阻力：阻力等于重力。`,
   ),
@@ -370,7 +370,7 @@ It starts at $g$ when $v = 0$ and falls to zero at the terminal speed.
 > **Watch out.** Subtract the drag from the weight before dividing by the mass: the drag acts upward, against the motion.`,
     `物体在阻力 $bv$ 作用下下落时，合力为 $mg - bv$，所以速度为 $v$ 时的加速度为
 
-$$a = g - \\frac{bv}{m}。$$
+$$a = g - \\frac{bv}{m}$$
 
 $v = 0$ 时加速度为 $g$，达到终极速度时减小到零。
 
@@ -589,7 +589,7 @@ $$v = v_t\\left(1 - e^{-t/\\tau}\\right), \\qquad \\tau = \\frac{m}{b}.$$
 > **Watch out.** Doubling $b$ halves both $v_t$ and $\\tau$; doubling $m$ doubles both.`,
         `从静止开始解 $m\\dfrac{dv}{dt} = mg - bv$，得到
 
-$$v = v_t\\left(1 - e^{-t/\\tau}\\right)，\\qquad \\tau = \\frac{m}{b}。$$
+$$v = v_t\\left(1 - e^{-t/\\tau}\\right)，\\qquad \\tau = \\frac{m}{b}$$
 
 - $t = 0$ 时斜率为 $g$：还没有阻力。
 - 经过一个**时间常数** $\\tau$，速度达到 $v_t$ 的 $1 - 1/e \\approx 63\\%$。
@@ -643,7 +643,7 @@ $$W = \\int_{x_1}^{x_2} F\\,dx，$$
 
 即 $F$–$x$ 图像下的面积。拉伸弹簧所用的力为 $F = kx$，所以伸长量从 $x_1$ 到 $x_2$ 做的功为
 
-$$W = \\int_{x_1}^{x_2} kx\\,dx = \\tfrac12 k\\left(x_2^{2} - x_1^{2}\\right)。$$
+$$W = \\int_{x_1}^{x_2} kx\\,dx = \\tfrac12 k\\left(x_2^{2} - x_1^{2}\\right)$$
 
 若让弹簧从 $x_1$ 回缩到较小的 $x_2$，结果为负：是弹簧对你做功。
 
@@ -713,7 +713,7 @@ For $F = 3x^{2}$ from 0 to 2 m: $W = [x^{3}]_0^2 = 8\\ \\mathrm{J}$.
 > **Watch out.** Do not forget to divide by $n + 1$, and do not take the force at the end times the distance.`,
     `许多实际的弹簧和绳子越拉越硬：拉力可能是 $F = kx^{2}$ 或 $kx^{3}$。用 $\\int x^{n}\\,dx = \\dfrac{x^{n+1}}{n+1}$ 积分：
 
-$$W = \\int_a^b kx^{n}\\,dx = \\frac{k\\left(b^{n+1} - a^{n+1}\\right)}{n+1}。$$
+$$W = \\int_a^b kx^{n}\\,dx = \\frac{k\\left(b^{n+1} - a^{n+1}\\right)}{n+1}$$
 
 若 $F = 3x^{2}$，从 0 到 2 m：$W = [x^{3}]_0^2 = 8\\ \\mathrm{J}$。
 
@@ -951,7 +951,7 @@ For a spring, $U = \\tfrac12 kx^{2}$ gives $F = -kx$, Hooke's law; for gravity n
 > **Watch out.** Keep the minus sign: the force points **downhill** on the $U$–$x$ graph.`,
     `对保守力，力做的功等于势能的减少量：$F\\,dx = -dU$。所以力等于势能**斜率的相反数**：
 
-$$F = -\\frac{dU}{dx}。$$
+$$F = -\\frac{dU}{dx}$$
 
 对弹簧，$U = \\tfrac12 kx^{2}$ 给出 $F = -kx$，即胡克定律；对地面附近的重力，$U = mgy$ 给出 $F = -mg$，方向向下。
 
@@ -1324,7 +1324,7 @@ For $\\lambda = kx^{n}$: $M = \\dfrac{kL^{n+1}}{n+1}$.
 > **Watch out.** The density at the end times the length is too much: the rod is lighter nearer $x = 0$.`,
     `细杆的**线密度** $\\lambda$ 是单位长度的质量，单位 kg/m。$\\lambda$ 沿杆变化时，把杆分成许多小段 $dx$，每段质量 $dm = \\lambda\\,dx$，再相加：
 
-$$M = \\int_0^L \\lambda\\,dx。$$
+$$M = \\int_0^L \\lambda\\,dx$$
 
 若 $\\lambda = kx^{n}$，则 $M = \\dfrac{kL^{n+1}}{n+1}$。
 
@@ -1390,7 +1390,7 @@ For $\\lambda = kx^{n}$: $x_{\\mathrm{cm}} = \\dfrac{kL^{n+2}/(n+2)}{kL^{n+1}/(n
 > **Watch out.** $L/2$ is right only for a uniform rod; measure $x$ from the light end, where $x = 0$.`,
     `质心按质量对位置加权。线密度为 $\\lambda(x)$ 的杆，
 
-$$x_{\\mathrm{cm}} = \\frac{\\int x\\,dm}{\\int dm} = \\frac{\\int_0^L x\\lambda\\,dx}{\\int_0^L \\lambda\\,dx}。$$
+$$x_{\\mathrm{cm}} = \\frac{\\int x\\,dm}{\\int dm} = \\frac{\\int_0^L x\\lambda\\,dx}{\\int_0^L \\lambda\\,dx}$$
 
 若 $\\lambda = kx^{n}$，则 $x_{\\mathrm{cm}} = \\dfrac{kL^{n+2}/(n+2)}{kL^{n+1}/(n+1)} = \\dfrac{n+1}{n+2}L$，常数 $k$ 约去了。$n = 1$ 时为 $\\tfrac23 L$，偏向较重的一端。
 
@@ -1560,7 +1560,7 @@ $$I = \\int r^{2}\\,dm.$$
 > **Watch out.** The same rod has a moment of inertia four times larger about an end than about its centre.`,
     `物体由距转轴 $r$ 的许多小块 $dm$ 组成：
 
-$$I = \\int r^{2}\\,dm。$$
+$$I = \\int r^{2}\\,dm$$
 
 - **杆绕中点**：$dm = \\dfrac{M}{L}dx$，$I = \\int_{-L/2}^{L/2} \\dfrac{M}{L}x^{2}\\,dx = \\tfrac{1}{12}ML^{2}$。
 - **杆绕一端**：$\\int_0^L \\dfrac{M}{L}x^{2}\\,dx = \\tfrac13 ML^{2}$。
@@ -1754,7 +1754,7 @@ For a rod about its end, $\\tfrac{1}{12}ML^{2} + M\\left(\\tfrac{L}{2}\\right)^{
 > **Watch out.** The axes must be parallel, and one of them must pass through the centre of mass; $I$ is least about the centre of mass.`,
     `已知绕过质心的轴的转动惯量 $I_{\\mathrm{cm}}$，则绕与它**平行**、相距 $d$ 的轴的转动惯量为
 
-$$I = I_{\\mathrm{cm}} + Md^{2}。$$
+$$I = I_{\\mathrm{cm}} + Md^{2}$$
 
 杆绕一端：$\\tfrac{1}{12}ML^{2} + M\\left(\\tfrac{L}{2}\\right)^{2} = \\tfrac13 ML^{2}$，与积分的结果一致。圆盘绕边缘上一点：$\\tfrac12 MR^{2} + MR^{2} = \\tfrac32 MR^{2}$。
 
@@ -1819,7 +1819,7 @@ With $M = \\dfrac{kL^{n+1}}{n+1}$, this is $I = \\dfrac{n+1}{n+3}ML^{2}$: $\\tfr
 > **Watch out.** Multiply the density by $x^{2}$ before integrating; $\\tfrac13 ML^2$ holds only for a uniform rod.`,
     `线密度 $\\lambda = kx^{n}$ 的杆绕 $x = 0$ 一端转动，每一小段 $dm = kx^{n}\\,dx$ 到轴的距离为 $x$：
 
-$$I = \\int_0^L x^{2} \\cdot kx^{n}\\,dx = \\frac{kL^{n+3}}{n+3}。$$
+$$I = \\int_0^L x^{2} \\cdot kx^{n}\\,dx = \\frac{kL^{n+3}}{n+3}$$
 
 由 $M = \\dfrac{kL^{n+1}}{n+1}$，可写成 $I = \\dfrac{n+1}{n+3}ML^{2}$：$n = 1$ 时为 $\\tfrac12 ML^{2}$，大于均匀杆的 $\\tfrac13 ML^{2}$，因为更多质量分布在远处。
 
@@ -2001,7 +2001,7 @@ A long, thin wire of a soft material stretches most. Compared with Hooke's law, 
 > **Watch out.** Convert the diameter to metres before squaring, and give the extension in the unit asked.`,
     `把 $\\sigma = F/A$ 和 $\\varepsilon = \\Delta L/L$ 代入 $E = \\sigma/\\varepsilon$：
 
-$$\\Delta L = \\frac{FL}{AE}。$$
+$$\\Delta L = \\frac{FL}{AE}$$
 
 又长又细、模量又小的金属丝伸长最多。与胡克定律比较，金属丝的劲度系数 $k = \\dfrac{EA}{L}$。
 
@@ -2066,7 +2066,7 @@ Beyond the **limit of proportionality** the graph curves; past the elastic limit
 > **Watch out.** Read the powers of ten on the axes: with $\\sigma$ in $10^{8}\\ \\mathrm{Pa}$ and $\\varepsilon$ in $10^{-3}$, divide and multiply by $10^{11}$.`,
     `在应力—应变图像上，开始一段是过原点的直线：胡克定律成立。它的**斜率**就是杨氏模量：
 
-$$E = \\frac{\\sigma}{\\varepsilon}。$$
+$$E = \\frac{\\sigma}{\\varepsilon}$$
 
 超过**比例极限**后图像弯曲；超过弹性限度后，卸载时材料不再恢复原长。
 
@@ -2252,7 +2252,7 @@ For $F = kt^{2}$: $\\int_0^T kt^{2}\\,dt = \\tfrac13 kT^{3}$, and $v = \\dfrac{k
 > **Watch out.** Integrate the force first; $F(T)/m$ is the acceleration at the end, not the speed.`,
     `冲量—动量定理对任何力都成立：$\\int F\\,dt = \\Delta p = m\\Delta v$。所以静止物体在力 $F(t)$ 作用下达到的速度为
 
-$$v = \\frac{1}{m}\\int_0^T F\\,dt。$$
+$$v = \\frac{1}{m}\\int_0^T F\\,dt$$
 
 若 $F = kt^{2}$，$\\int_0^T kt^{2}\\,dt = \\tfrac13 kT^{3}$，所以 $v = \\dfrac{kT^{3}}{3m}$。
 
@@ -2315,7 +2315,7 @@ $$J = \\int_0^T ct(T - t)\\,dt = \\frac{cT^{3}}{6} = \\tfrac23 F_{\\max}T.$$
 > **Watch out.** The peak force times the time is too much, and a triangle's $\\tfrac12 F_{\\max}T$ too little: the parabola is fuller than a triangle.`,
     `真实的碰撞中，力从零上升到峰值再降回零。一个简单的模型是抛物线 $F = ct(T - t)$，峰值 $F_{\\max} = \\tfrac14 cT^{2}$ 出现在中间时刻。它的冲量为
 
-$$J = \\int_0^T ct(T - t)\\,dt = \\frac{cT^{3}}{6} = \\tfrac23 F_{\\max}T。$$
+$$J = \\int_0^T ct(T - t)\\,dt = \\frac{cT^{3}}{6} = \\tfrac23 F_{\\max}T$$
 
 > **注意。** 峰值力乘时间会算多，按三角形算的 $\\tfrac12 F_{\\max}T$ 又算少了：抛物线比三角形更“饱满”。`,
   ),

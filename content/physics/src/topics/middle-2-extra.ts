@@ -67,9 +67,9 @@ Mixing $1\\ \\mathrm{kg}$ at $80\\ \\mathrm{°C}$ with $3\\ \\mathrm{kg}$ at $20
 
 > **Watch out.** The final temperature is the plain average of the two only when the masses are equal; otherwise it lies nearer the temperature of the larger mass.`,
     `冷水和热水混合时，热量从热水传给冷水，直到两者达到相同的**末温** $t$。若不计热量损失，热水**放出**的热量等于冷水**吸收**的热量：
-$$Q_放 = Q_吸,\\qquad c\\,m_1(t_1 - t) = c\\,m_2(t - t_2)。$$
+$$Q_放 = Q_吸,\\qquad c\\,m_1(t_1 - t) = c\\,m_2(t - t_2)$$
 水和水混合时 $c$ 可以约去，
-$$t = \\dfrac{m_1 t_1 + m_2 t_2}{m_1 + m_2}。$$
+$$t = \\dfrac{m_1 t_1 + m_2 t_2}{m_1 + m_2}$$
 把 $1\\ \\mathrm{kg}$、$80\\ \\mathrm{°C}$ 的水与 $3\\ \\mathrm{kg}$、$20\\ \\mathrm{°C}$ 的水混合：$t = \\dfrac{80 + 60}{4} = 35\\ \\mathrm{°C}$，更接近质量大的那份水的温度。
 
 > **注意。** 只有两份水质量相等时，末温才是两个温度的平均值；否则末温更接近质量大的那份水的温度。`,
@@ -108,7 +108,7 @@ $$t = \\dfrac{m_1 t_1 + m_2 t_2}{m_1 + m_2}。$$
           `Heat given out by the hot water equals heat taken in by the cold: $c \\times ${show(c.m1)} \\times (${c.t1} - t) = c \\times ${show(c.m2)} \\times (t - ${c.t2})$. So
 $$t = \\dfrac{${show(c.m1)} \\times ${c.t1} + ${show(c.m2)} \\times ${c.t2}}{${show(c.m1)} + ${show(c.m2)}} = ${qty(T, "°C")}.$$`,
           `热水放出的热量等于冷水吸收的热量：$c \\times ${show(c.m1)} \\times (${c.t1} - t) = c \\times ${show(c.m2)} \\times (t - ${c.t2})$。所以
-$$t = \\dfrac{${show(c.m1)} \\times ${c.t1} + ${show(c.m2)} \\times ${c.t2}}{${show(c.m1)} + ${show(c.m2)}} = ${qty(T, "°C")}。$$`,
+$$t = \\dfrac{${show(c.m1)} \\times ${c.t1} + ${show(c.m2)} \\times ${c.t2}}{${show(c.m1)} + ${show(c.m2)}} = ${qty(T, "°C")}$$`,
         ),
         t(
           `The hot water cools by $${show(n(c.t1).sub(T))}\\ \\mathrm{°C}$: $${show(c.m1)} \\times ${show(n(c.t1).sub(T))} = ${show(lost)}$; the cold warms by $${show(T.sub(n(c.t2)))}\\ \\mathrm{°C}$: $${show(c.m2)} \\times ${show(T.sub(n(c.t2)))} = ${show(gained)}$. Equal, and $t$ lies between ${c.t2} and ${c.t1}. ✓`,
@@ -190,7 +190,7 @@ $$c_金 m_金 (t_金 - t) = c_水 m_水 (t - t_水),\\qquad c_金 = \\dfrac{c_�
           `Heat taken in by the water: $Q_吸 = 4.2 \\times 10^3 \\times ${show(c.mw)} \\times (${c.t} - ${c.tw}) = ${qty(Qw, "J")}$. The block gives out the same heat while cooling by $${c.tb} - ${c.t} = ${c.tb - c.t}\\ \\mathrm{°C}$:
 $$c_金 = \\dfrac{${show(Qw)}}{${show(c.mb)} \\times ${c.tb - c.t}} = ${qty(cm, "J/(kg·°C)")}.$$`,
           `水吸收的热量：$Q_吸 = 4.2 \\times 10^3 \\times ${show(c.mw)} \\times (${c.t} - ${c.tw}) = ${qty(Qw, "J")}$。金属块降温 $${c.tb} - ${c.t} = ${c.tb - c.t}\\ \\mathrm{°C}$，放出同样多的热量：
-$$c_金 = \\dfrac{${show(Qw)}}{${show(c.mb)} \\times ${c.tb - c.t}} = ${qty(cm, "J/(kg·°C)")}。$$`,
+$$c_金 = \\dfrac{${show(Qw)}}{${show(c.mb)} \\times ${c.tb - c.t}} = ${qty(cm, "J/(kg·°C)")}$$`,
         ),
         t(
           `Heat given out by the block: $${show(cm)} \\times ${show(c.mb)} \\times ${c.tb - c.t} = ${show(Qw)}\\ \\mathrm{J}$, equal to the water's. The value is far below water's, as for every metal. ✓`,
@@ -226,7 +226,7 @@ If A and B take in heats $2 : 1$, with specific heats $1 : 2$ and masses $1 : 1$
 
 > **Watch out.** Heat sits **above** the line, specific heat and mass **below**: a larger specific heat or mass means a **smaller** temperature change.`,
     `由 $Q = cm\\Delta t$ 得 $\\Delta t = \\dfrac{Q}{cm}$。对 A、B 两个物体，把各量写成比，再相除：
-$$\\dfrac{\\Delta t_A}{\\Delta t_B} = \\dfrac{Q_A}{Q_B} \\div \\left(\\dfrac{c_A}{c_B} \\times \\dfrac{m_A}{m_B}\\right)。$$
+$$\\dfrac{\\Delta t_A}{\\Delta t_B} = \\dfrac{Q_A}{Q_B} \\div \\left(\\dfrac{c_A}{c_B} \\times \\dfrac{m_A}{m_B}\\right)$$
 若 A、B 吸收的热量之比为 $2 : 1$，比热容之比为 $1 : 2$，质量之比为 $1 : 1$：$\\dfrac{\\Delta t_A}{\\Delta t_B} = 2 \\div \\left(\\dfrac12 \\times 1\\right) = 4$。
 
 > **注意。** 热量在分子上，比热容和质量在分母上：比热容或质量越大，温度变化越**小**。`,
@@ -260,7 +260,7 @@ $$\\dfrac{\\Delta t_A}{\\Delta t_B} = \\dfrac{Q_A}{Q_B} \\div \\left(\\dfrac{c_A
           `$\\Delta t = \\dfrac{Q}{cm}$, so
 $$\\dfrac{\\Delta t_A}{\\Delta t_B} = \\dfrac{${c.q[0]}}{${c.q[1]}} \\div \\left(\\dfrac{${c.c[0]}}{${c.c[1]}} \\times \\dfrac{${c.m[0]}}{${c.m[1]}}\\right) = ${show(ans)}.$$`,
           `$\\Delta t = \\dfrac{Q}{cm}$，所以
-$$\\dfrac{\\Delta t_A}{\\Delta t_B} = \\dfrac{${c.q[0]}}{${c.q[1]}} \\div \\left(\\dfrac{${c.c[0]}}{${c.c[1]}} \\times \\dfrac{${c.m[0]}}{${c.m[1]}}\\right) = ${show(ans)}。$$`,
+$$\\dfrac{\\Delta t_A}{\\Delta t_B} = \\dfrac{${c.q[0]}}{${c.q[1]}} \\div \\left(\\dfrac{${c.c[0]}}{${c.c[1]}} \\times \\dfrac{${c.m[0]}}{${c.m[1]}}\\right) = ${show(ans)}$$`,
         ),
         t(
           `Put it back: $\\dfrac{Q_A}{Q_B} = \\dfrac{c_A}{c_B} \\times \\dfrac{m_A}{m_B} \\times \\dfrac{\\Delta t_A}{\\Delta t_B} = ${show(cr)} \\times ${show(mr)} \\times ${show(ans)} = ${show(q)}$, the given ratio of heats. ✓`,
@@ -663,13 +663,13 @@ If oil rises $20\\ \\mathrm{°C}$ while water rises $10\\ \\mathrm{°C}$ in the 
               `Same time on identical heaters means the same heat: $c_水 m \\times ${c.a} = c_液 m \\times ${c.b}$. So
 $$c_液 = 4.2 \\times 10^3 \\times \\dfrac{${c.a}}{${c.b}} = ${qty(ans, "J/(kg·°C)")}.$$`,
               `加热器相同、时间相同，吸热相同：$c_水 m \\times ${c.a} = c_液 m \\times ${c.b}$。所以
-$$c_液 = 4.2 \\times 10^3 \\times \\dfrac{${c.a}}{${c.b}} = ${qty(ans, "J/(kg·°C)")}。$$`,
+$$c_液 = 4.2 \\times 10^3 \\times \\dfrac{${c.a}}{${c.b}} = ${qty(ans, "J/(kg·°C)")}$$`,
             )
           : t(
               `Same mass and same rise, so the heats are as the specific heats; on identical heaters the heats are as the times. So
 $$c_液 = 4.2 \\times 10^3 \\times \\dfrac{${c.b}}{${c.a}} = ${qty(ans, "J/(kg·°C)")}.$$`,
               `质量和升高的温度都相同，吸收的热量之比等于比热容之比；加热器相同时，吸热之比又等于加热时间之比。所以
-$$c_液 = 4.2 \\times 10^3 \\times \\dfrac{${c.b}}{${c.a}} = ${qty(ans, "J/(kg·°C)")}。$$`,
+$$c_液 = 4.2 \\times 10^3 \\times \\dfrac{${c.b}}{${c.a}} = ${qty(ans, "J/(kg·°C)")}$$`,
             ),
         rise
           ? t(
@@ -710,7 +710,7 @@ A heater giving $500\\ \\mathrm{J}$ each second warms $0.5\\ \\mathrm{kg}$ of a 
 
 > **Watch out.** The heat per **second** must be multiplied by the time in **seconds**: change minutes to seconds first.`,
     `加热器每秒给液体一定的热量，例如 $500\\ \\mathrm{J}$，则 $t$ 秒内给出 $Q = 500 \\times t$ 焦。若这些热量全部被液体吸收，
-$$c = \\dfrac{Q}{m\\,\\Delta t}。$$
+$$c = \\dfrac{Q}{m\\,\\Delta t}$$
 每秒放热 $500\\ \\mathrm{J}$ 的加热器在 $2\\ \\mathrm{min}$ 内把 $0.5\\ \\mathrm{kg}$ 液体从 $20\\ \\mathrm{°C}$ 加热到 $60\\ \\mathrm{°C}$：$Q = 500 \\times 120 = 6 \\times 10^4\\ \\mathrm{J}$，$c = \\dfrac{6 \\times 10^4}{0.5 \\times 40} = 3 \\times 10^3\\ \\mathrm{J/(kg \\cdot °C)}$。
 
 > **注意。** 每**秒**的放热要乘以以**秒**为单位的时间：先把分钟化成秒。`,
@@ -743,7 +743,7 @@ $$c = \\dfrac{Q}{m\\,\\Delta t}。$$
           `In $${c.min}\\ \\mathrm{min} = ${secs}\\ \\mathrm{s}$ the liquid takes in $Q = ${c.P} \\times ${secs} = ${qty(Qh, "J")}$. It rises $${c.t1} - ${c.t0} = ${dT}\\ \\mathrm{°C}$, so
 $$c = \\dfrac{Q}{m\\,\\Delta t} = \\dfrac{${show(Qh)}}{${show(c.m)} \\times ${dT}} = ${qty(ans, "J/(kg·°C)")}.$$`,
           `$${c.min}\\ \\mathrm{min} = ${secs}\\ \\mathrm{s}$，液体吸收的热量 $Q = ${c.P} \\times ${secs} = ${qty(Qh, "J")}$。升高的温度为 $${c.t1} - ${c.t0} = ${dT}\\ \\mathrm{°C}$，所以
-$$c = \\dfrac{Q}{m\\,\\Delta t} = \\dfrac{${show(Qh)}}{${show(c.m)} \\times ${dT}} = ${qty(ans, "J/(kg·°C)")}。$$`,
+$$c = \\dfrac{Q}{m\\,\\Delta t} = \\dfrac{${show(Qh)}}{${show(c.m)} \\times ${dT}} = ${qty(ans, "J/(kg·°C)")}$$`,
         ),
         t(
           `$cm\\Delta t = ${show(ans)} \\times ${show(c.m)} \\times ${dT} = ${show(Qh)}\\ \\mathrm{J}$, the heat the heater gave. ✓`,
@@ -806,7 +806,7 @@ At $8 \\times 10^5\\ \\mathrm{Pa}$ on $50\\ \\mathrm{cm^2}$ over $10\\ \\mathrm{
 
 > **Watch out.** Change square centimetres to square metres ($1\\ \\mathrm{cm^2} = 10^{-4}\\ \\mathrm{m^2}$) and centimetres to metres before multiplying.`,
     `做功冲程中，高温燃气以平均压强 $p$ 推动活塞。活塞面积为 $S$ 时，压力 $F = pS$；活塞移动的距离（冲程长）为 $L$ 时，做的功
-$$W = FL = pSL。$$
+$$W = FL = pSL$$
 压强 $8 \\times 10^5\\ \\mathrm{Pa}$、活塞面积 $50\\ \\mathrm{cm^2}$、冲程长 $10\\ \\mathrm{cm}$：$F = 8 \\times 10^5 \\times 5 \\times 10^{-3} = 4000\\ \\mathrm{N}$，$W = 4000 \\times 0.1 = 400\\ \\mathrm{J}$。
 
 > **注意。** 相乘前要把平方厘米化成平方米（$1\\ \\mathrm{cm^2} = 10^{-4}\\ \\mathrm{m^2}$），把厘米化成米。`,
@@ -840,7 +840,7 @@ $$W = FL = pSL。$$
           `$S = ${c.S}\\ \\mathrm{cm^2} = ${show(S)}\\ \\mathrm{m^2}$, so $F = pS = ${show(c.p)} \\times 10^5 \\times ${show(S)} = ${qty(F, "N")}$. With $L = ${show(L)}\\ \\mathrm{m}$,
 $$W = FL = ${show(F)} \\times ${show(L)} = ${qty(W, "J")}.$$`,
           `$S = ${c.S}\\ \\mathrm{cm^2} = ${show(S)}\\ \\mathrm{m^2}$，所以 $F = pS = ${show(c.p)} \\times 10^5 \\times ${show(S)} = ${qty(F, "N")}$。$L = ${show(L)}\\ \\mathrm{m}$，
-$$W = FL = ${show(F)} \\times ${show(L)} = ${qty(W, "J")}。$$`,
+$$W = FL = ${show(F)} \\times ${show(L)} = ${qty(W, "J")}$$`,
         ),
         t(
           `In one step, $W = pSL = ${show(c.p)} \\times 10^5 \\times ${show(S)} \\times ${show(L)} = ${show(W)}\\ \\mathrm{J}$; a few hundred joules a stroke is typical of a small engine. ✓`,
@@ -876,7 +876,7 @@ At $1800\\ \\mathrm{r/min}$: $30$ turns per second, $15$ power strokes, and with
 
 > **Watch out.** There is one power stroke for every **two** turns, not every turn, and minutes must become seconds.`,
     `单缸四冲程内燃机一个工作循环有**四个冲程**，飞轮转**两圈**，对外做功**一次**。飞轮转速为 $N$ 转每分时，每秒转 $\\dfrac{N}{60}$ 圈，每秒做功 $\\dfrac{N}{120}$ 次。每个做功冲程做功 $W$ 时，
-$$P = W \\times \\dfrac{N}{120}。$$
+$$P = W \\times \\dfrac{N}{120}$$
 转速 $1800\\ \\mathrm{r/min}$：每秒转 $30$ 圈，做功 $15$ 次，每次 $300\\ \\mathrm{J}$，$P = 4500\\ \\mathrm{W}$。
 
 > **注意。** 飞轮转**两**圈才做功一次，而不是每圈一次；还要把分钟化成秒。`,
@@ -907,7 +907,7 @@ $$P = W \\times \\dfrac{N}{120}。$$
           `$${c.rpm}\\ \\mathrm{r/min} = ${c.rpm / 60}$ turns per second. Two turns make one power stroke, so there are $${show(perSec)}$ power strokes each second:
 $$P = ${c.W} \\times ${show(perSec)} = ${qty(P, "W")}.$$`,
           `$${c.rpm}\\ \\mathrm{r/min}$ 即每秒 $${c.rpm / 60}$ 圈。飞轮转两圈做功一次，每秒做功 $${show(perSec)}$ 次：
-$$P = ${c.W} \\times ${show(perSec)} = ${qty(P, "W")}。$$`,
+$$P = ${c.W} \\times ${show(perSec)} = ${qty(P, "W")}$$`,
         ),
         t(
           `In one minute the engine does $${c.rpm / 2}$ power strokes, $${c.rpm / 2} \\times ${c.W} = ${show(n((c.rpm / 2) * c.W))}\\ \\mathrm{J}$; divided by $60\\ \\mathrm{s}$ that is $${show(P)}\\ \\mathrm{W}$. ✓`,
@@ -943,7 +943,7 @@ For petrol, $q = 4.6 \\times 10^7\\ \\mathrm{J/kg}$. Going $100\\ \\mathrm{km}$ 
 
 > **Watch out.** Divide by the efficiency: the fuel's heat is **more** than the useful work, never less.`,
     `汽车匀速行驶时，牵引力等于阻力 $F$。行驶路程 $s$，发动机做的有用功 $W = Fs$。效率为 $\\eta$ 时，燃油完全燃烧放出的热量 $Q = \\dfrac{W}{\\eta}$；热值为 $q$ 时，消耗燃油的质量
-$$m = \\dfrac{Q}{q} = \\dfrac{Fs}{\\eta\\,q}。$$
+$$m = \\dfrac{Q}{q} = \\dfrac{Fs}{\\eta\\,q}$$
 汽油的热值 $q = 4.6 \\times 10^7\\ \\mathrm{J/kg}$。阻力 $920\\ \\mathrm{N}$、行驶 $100\\ \\mathrm{km}$、效率 $25\\%$：$W = 9.2 \\times 10^7\\ \\mathrm{J}$，$Q = 3.68 \\times 10^8\\ \\mathrm{J}$，$m = 8\\ \\mathrm{kg}$。
 
 > **注意。** 要除以效率：燃油放出的热量总**大于**有用功。`,
@@ -3003,7 +3003,7 @@ If the reading goes from $0.3\\ \\mathrm{A}$ to $0.5\\ \\mathrm{A}$ on $6\\ \\ma
 
 > **Watch out.** $\\dfrac{U}{I}$ with the new total current is the resistance of the two **together**, not of $R_2$.`,
     `S 闭合、$S_2$ 断开时只有 $R_1$ 工作，干路电流表示数 $I_1 = \\dfrac{U}{R_1}$。闭合 $S_2$，$R_2$ 并联接入。$R_1$ 的电流不变，所以示数**增加的部分**正是 $R_2$ 的电流：
-$$I_2 = I - I_1,\\qquad R_2 = \\dfrac{U}{I - I_1}。$$
+$$I_2 = I - I_1,\\qquad R_2 = \\dfrac{U}{I - I_1}$$
 电源电压 $6\\ \\mathrm{V}$，示数从 $0.3\\ \\mathrm{A}$ 变为 $0.5\\ \\mathrm{A}$：$I_2 = 0.2\\ \\mathrm{A}$，$R_2 = 30\\ \\Omega$。
 
 > **注意。** 用新的总电流算出的 $\\dfrac{U}{I}$ 是两个电阻并联的总电阻，不是 $R_2$。`,
@@ -3036,7 +3036,7 @@ $$I_2 = I - I_1,\\qquad R_2 = \\dfrac{U}{I - I_1}。$$
               `Closing S₂ leaves R₁'s current at $${show(c.I1)}\\ \\mathrm{A}$, so R₂'s current is the increase: $I_2 = ${show(c.I)} - ${show(c.I1)} = ${qty(I2, "A")}$. With the source's voltage across it,
 $$R_2 = \\dfrac{U}{I_2} = \\dfrac{${show(c.U)}}{${show(I2)}} = ${qty(R2, "Ω")}.$$`,
               `闭合 S₂ 后 R₁ 的电流仍为 $${show(c.I1)}\\ \\mathrm{A}$，增加的电流就是 R₂ 的电流：$I_2 = ${show(c.I)} - ${show(c.I1)} = ${qty(I2, "A")}$。R₂ 两端是电源电压，
-$$R_2 = \\dfrac{U}{I_2} = \\dfrac{${show(c.U)}}{${show(I2)}} = ${qty(R2, "Ω")}。$$`,
+$$R_2 = \\dfrac{U}{I_2} = \\dfrac{${show(c.U)}}{${show(I2)}} = ${qty(R2, "Ω")}$$`,
             ),
             t(
               `$\\dfrac{${show(c.U)}}{${show(U.div(n(c.I1)))}} + \\dfrac{${show(c.U)}}{${show(R2)}} = ${show(c.I1)} + ${show(I2)} = ${show(c.I)}\\ \\mathrm{A}$, the second reading. ✓`,
@@ -3170,7 +3170,7 @@ With $U = 6\\ \\mathrm{V}$, $R_1 = 5\\ \\Omega$ and an ammeter of range $0.6\\ \
 
 > **Watch out.** $\\dfrac{U}{I_{\\max}}$ is the **total** resistance; subtract $R_1$ to get the rheostat's share.`,
     `滑动变阻器接入的电阻越小，电流越大。电流不能超过各个限制中**最小**的那个：电流表的量程、定值电阻和变阻器允许通过的最大电流。电流最大为 $I_{\\max}$ 时，
-$$R_{总} = \\dfrac{U}{I_{\\max}},\\qquad R_{2\\min} = \\dfrac{U}{I_{\\max}} - R_1。$$
+$$R_{总} = \\dfrac{U}{I_{\\max}},\\qquad R_{2\\min} = \\dfrac{U}{I_{\\max}} - R_1$$
 $U = 6\\ \\mathrm{V}$、$R_1 = 5\\ \\Omega$、电流表量程 $0.6\\ \\mathrm{A}$：$R_{总} = 10\\ \\Omega$，变阻器至少要接入 $5\\ \\Omega$。
 
 > **注意。** $\\dfrac{U}{I_{\\max}}$ 是**总**电阻，减去 $R_1$ 才是变阻器接入的电阻。`,
@@ -3238,7 +3238,7 @@ With $U = 4.5\\ \\mathrm{V}$ and $R_1 = 5\\ \\Omega$: $U_1 = 1.5\\ \\mathrm{V}$,
 
 > **Watch out.** Find the current from $R_1$, whose voltage is $U - 3\\ \\mathrm{V}$, not from the 3 V across the rheostat, whose resistance is the unknown.`,
     `电压表并联在变阻器两端时，变阻器接入的电阻越**大**，分得的电压越大。电压表量程为 $0$～$3\\ \\mathrm{V}$ 时，变阻器两端电压最多 $3\\ \\mathrm{V}$，其余电压加在 $R_1$ 上：
-$$U_1 = U - 3\\ \\mathrm{V},\\qquad I = \\dfrac{U_1}{R_1},\\qquad R_{2\\max} = \\dfrac{3\\ \\mathrm{V}}{I}。$$
+$$U_1 = U - 3\\ \\mathrm{V},\\qquad I = \\dfrac{U_1}{R_1},\\qquad R_{2\\max} = \\dfrac{3\\ \\mathrm{V}}{I}$$
 $U = 4.5\\ \\mathrm{V}$、$R_1 = 5\\ \\Omega$：$U_1 = 1.5\\ \\mathrm{V}$，$I = 0.3\\ \\mathrm{A}$，$R_{2\\max} = 10\\ \\Omega$。
 
 > **注意。** 要由 $R_1$ 求电流，它两端的电压是 $U - 3\\ \\mathrm{V}$；变阻器的电阻正是未知量，不能用它求电流。`,
@@ -3274,7 +3274,7 @@ $U = 4.5\\ \\mathrm{V}$、$R_1 = 5\\ \\Omega$：$U_1 = 1.5\\ \\mathrm{V}$，$I =
             `At the limit the rheostat has $3\\ \\mathrm{V}$, so $R_1$ has $U_1 = ${show(c.U)} - 3 = ${qty(U1, "V")}$ and the current is $I = \\dfrac{${show(U1)}}{${c.R1}} = ${qty(I, "A")}$. Then
 $$R_{2\\max} = \\dfrac{3}{${show(I)}} = ${qty(ans, "Ω")}.$$`,
             `达到限度时变阻器两端电压为 $3\\ \\mathrm{V}$，$R_1$ 两端电压 $U_1 = ${show(c.U)} - 3 = ${qty(U1, "V")}$，电流 $I = \\dfrac{${show(U1)}}{${c.R1}} = ${qty(I, "A")}$。所以
-$$R_{2\\max} = \\dfrac{3}{${show(I)}} = ${qty(ans, "Ω")}。$$`,
+$$R_{2\\max} = \\dfrac{3}{${show(I)}} = ${qty(ans, "Ω")}$$`,
           ),
           t(
             `The voltages share as the resistances: $\\dfrac{3}{${show(U1)}} = \\dfrac{${show(ans)}}{${c.R1}}$, both $${show(n(3).div(U1))}$. ✓`,
@@ -3702,7 +3702,7 @@ $$1000\\ \\mathrm{W}\\ \\text{for}\\ 30\\ \\mathrm{min} \\;\\to\\; 1\\ \\mathrm{
 
 > **Watch out.** Minutes must become hours ($30\\ \\mathrm{min} = 0.5\\ \\mathrm{h}$) and watts kilowatts before multiplying, or the answer is off by a factor of 60 or 1000.`,
     `用电器先在一个挡位、再在另一个挡位工作时，把每段的电能相加：$W = P_{高}t_{高} + P_{低}t_{低}$。以千瓦时为单位时，功率用 **kW**、时间用 **h**：
-$$1000\\ \\mathrm{W}\\ \\text{工作}\\ 30\\ \\mathrm{min} \\;\\to\\; 1\\ \\mathrm{kW} \\times 0.5\\ \\mathrm{h} = 0.5\\ \\mathrm{kW \\cdot h}。$$
+$$1000\\ \\mathrm{W}\\ \\text{工作}\\ 30\\ \\mathrm{min} \\;\\to\\; 1\\ \\mathrm{kW} \\times 0.5\\ \\mathrm{h} = 0.5\\ \\mathrm{kW \\cdot h}$$
 
 > **注意。** 相乘之前要把分钟化成小时（$30\\ \\mathrm{min} = 0.5\\ \\mathrm{h}$）、瓦化成千瓦，否则结果会差 60 倍或 1000 倍。`,
   ),
@@ -4197,7 +4197,7 @@ In the same time, $\\dfrac{Q_A}{Q_B} = \\dfrac{I^2R_A}{I_B^2R_B}$. With $R_A = R
 
 > **Watch out.** Equal wires in equal parallel branches split the current in **half**, so the heat is a **quarter**, not a half.`,
     `容器 A 中的电阻丝 $R_A$ 在干路上，通过全部电流 $I$。容器 B 中的电阻丝 $R_B$ 与它串联，容器外可能还有一根电阻丝 $R_p$ 与 $R_B$ 并联，分去一部分电流：
-$$I_B = I\\,\\dfrac{R_p}{R_B + R_p}\\quad(\\text{没有 } R_p \\text{ 时 } I_B = I)。$$
+$$I_B = I\\,\\dfrac{R_p}{R_B + R_p}\\quad(\\text{没有 } R_p \\text{ 时 } I_B = I)$$
 相同时间内，$\\dfrac{Q_A}{Q_B} = \\dfrac{I^2R_A}{I_B^2R_B}$。$R_A = R_B = R_p = 5\\ \\Omega$ 时：$I_B = \\dfrac{I}{2}$，$\\dfrac{Q_A}{Q_B} = 4$。
 
 > **注意。** 两条相同的支路把电流分成**一半**，热量变为**四分之一**，而不是一半。`,
@@ -4376,7 +4376,7 @@ A few watts look like nothing, but over a year and many homes they add up: switc
 
 > **Watch out.** $5\\ \\mathrm{W}$ is $0.005\\ \\mathrm{kW}$: move the decimal point three places.`,
     `用电器待机时仍然消耗一个很小的功率，日复一日。电能仍是 $W = Pt$：
-$$5\\ \\mathrm{W} \\times 20\\ \\mathrm{h/天} \\times 30\\ \\mathrm{天} = 0.005\\ \\mathrm{kW} \\times 600\\ \\mathrm{h} = 3\\ \\mathrm{kW \\cdot h}。$$
+$$5\\ \\mathrm{W} \\times 20\\ \\mathrm{h/天} \\times 30\\ \\mathrm{天} = 0.005\\ \\mathrm{kW} \\times 600\\ \\mathrm{h} = 3\\ \\mathrm{kW \\cdot h}$$
 几瓦的功率看似微不足道，但一年下来、千家万户加起来就很可观：用完拔掉插头就能全部节省。
 
 > **注意。** $5\\ \\mathrm{W}$ 是 $0.005\\ \\mathrm{kW}$：小数点要移三位。`,
@@ -4436,7 +4436,7 @@ Replacing a $60\\ \\mathrm{W}$ lamp by an $8\\ \\mathrm{W}$ LED, used $5\\ \\mat
 
 > **Watch out.** The saving is not the LED's energy: it is what the old lamp used **minus** what the LED uses.`,
     `LED 灯与白炽灯亮度相同时功率小得多，因为白炽灯把大部分电能转化成了内能。相同时间内节约的电能等于两者功率之**差**乘时间：
-$$\\Delta W = (P_{旧} - P_{LED})\\,t。$$
+$$\\Delta W = (P_{旧} - P_{LED})\\,t$$
 用 $8\\ \\mathrm{W}$ 的 LED 灯换下 $60\\ \\mathrm{W}$ 的白炽灯，每天用 $5\\ \\mathrm{h}$、用 $30$ 天：$0.052\\ \\mathrm{kW} \\times 150\\ \\mathrm{h} = 7.8\\ \\mathrm{kW \\cdot h}$。
 
 > **注意。** 节约的电能不是 LED 灯消耗的电能，而是白炽灯消耗的**减去** LED 灯消耗的。`,
@@ -5670,7 +5670,7 @@ With $U = 6\\ \\mathrm{V}$, $I_0 = 20\\ \\mathrm{mA}$, $R_0 = 150\\ \\Omega$ and
 
 > **Watch out.** Write $I_0$ in amperes: $20\\ \\mathrm{mA} = 0.02\\ \\mathrm{A}$. And the coil's own resistance is part of the series total.`,
     `温度报警器的控制电路由电源 $U$、定值电阻 $R_0$、线圈（电阻 $R_{线圈}$）和热敏电阻 $R_t$ 串联组成。电流达到 $I_0$ 时衔铁被吸下。这时
-$$R_{总} = \\dfrac{U}{I_0},\\qquad R_t = \\dfrac{U}{I_0} - R_0 - R_{线圈}。$$
+$$R_{总} = \\dfrac{U}{I_0},\\qquad R_t = \\dfrac{U}{I_0} - R_0 - R_{线圈}$$
 $U = 6\\ \\mathrm{V}$、$I_0 = 20\\ \\mathrm{mA}$、$R_0 = 150\\ \\Omega$、$R_{线圈} = 50\\ \\Omega$：$R_{总} = 300\\ \\Omega$，所以 $R_t = 100\\ \\Omega$。
 
 > **注意。** $I_0$ 要化成安培：$20\\ \\mathrm{mA} = 0.02\\ \\mathrm{A}$。线圈自身的电阻也要算进串联总电阻。`,
@@ -5896,7 +5896,7 @@ An echo after $20\\ \\mu\\mathrm{s} = 2 \\times 10^{-5}\\ \\mathrm{s}$: $s = \\d
 
 > **Watch out.** The time is for the trip **there and back**: forgetting to halve it doubles the distance.`,
     `雷达发出电磁波脉冲，并测出回波返回的时间。电磁波以 $c = 3 \\times 10^{8}\\ \\mathrm{m/s}$ 的速度**往返**，距离是路程的一半：
-$$s = \\dfrac{ct}{2}。$$
+$$s = \\dfrac{ct}{2}$$
 回波在 $20\\ \\mu\\mathrm{s} = 2 \\times 10^{-5}\\ \\mathrm{s}$ 后返回：$s = \\dfrac{3 \\times 10^{8} \\times 2 \\times 10^{-5}}{2} = 3000\\ \\mathrm{m} = 3\\ \\mathrm{km}$。
 
 > **注意。** 时间是**往返**的时间：忘了除以 2，距离就算成了两倍。`,
@@ -5919,7 +5919,7 @@ $$s = \\dfrac{ct}{2}。$$
           `The time is $${tText} = ${show(sec)}\\ \\mathrm{s}$, for the trip there and back:
 $$s = \\dfrac{ct}{2} = \\dfrac{3 \\times 10^{8} \\times ${show(sec)}}{2} = ${show(ans.mul(n(1000)))}\\ \\mathrm{m} = ${qty(ans, "km")}.$$`,
           `时间 $${tText} = ${show(sec)}\\ \\mathrm{s}$ 是往返的时间：
-$$s = \\dfrac{ct}{2} = \\dfrac{3 \\times 10^{8} \\times ${show(sec)}}{2} = ${show(ans.mul(n(1000)))}\\ \\mathrm{m} = ${qty(ans, "km")}。$$`,
+$$s = \\dfrac{ct}{2} = \\dfrac{3 \\times 10^{8} \\times ${show(sec)}}{2} = ${show(ans.mul(n(1000)))}\\ \\mathrm{m} = ${qty(ans, "km")}$$`,
         ),
         t(
           `There and back is $2 \\times ${show(ans)} = ${show(ans.mul(n(2)))}\\ \\mathrm{km}$, which at $3 \\times 10^{5}\\ \\mathrm{km/s}$ takes $${show(sec)}\\ \\mathrm{s}$. ✓`,
@@ -6003,7 +6003,7 @@ Through a geostationary satellite, $3.6 \\times 10^{4}\\ \\mathrm{km}$ up, a sig
 
 > **Watch out.** Add up every leg of the path: up **and** down, and for a reply, both ways again.`,
     `无线电波、微波和光都以 $c = 3 \\times 10^{5}\\ \\mathrm{km/s}$ 的速度传播。信号所需的时间等于**全部路程**除以 $c$：
-$$t = \\dfrac{s}{c}。$$
+$$t = \\dfrac{s}{c}$$
 经 $3.6 \\times 10^{4}\\ \\mathrm{km}$ 高的同步卫星转发，信号要上去再下来：$s = 7.2 \\times 10^{4}\\ \\mathrm{km}$，$t = 0.24\\ \\mathrm{s}$，通话时能听出停顿。
 
 > **注意。** 每一段路程都要算上：上去**和**下来；有回答时，还要再往返一次。`,
@@ -6061,7 +6061,7 @@ Thunder $3\\ \\mathrm{s}$ after the flash: the storm is $1020\\ \\mathrm{m}$ awa
 
 > **Watch out.** Light is so fast that its travel time can be left out: the whole gap belongs to the sound.`,
     `闪电和雷声同时产生。光几乎立刻到达，传播几千米只需约 $10^{-5}\\ \\mathrm{s}$；声音的速度约为 $340\\ \\mathrm{m/s}$。所以看到闪电到听到雷声的时间差，就是声音传播的时间：
-$$d = v_{声}\\,\\Delta t = 340\\ \\mathrm{m/s} \\times \\Delta t。$$
+$$d = v_{声}\\,\\Delta t = 340\\ \\mathrm{m/s} \\times \\Delta t$$
 看到闪电 $3\\ \\mathrm{s}$ 后听到雷声：雷电发生在 $1020\\ \\mathrm{m}$ 外。
 
 > **注意。** 光速很大，光传播的时间可以忽略不计：时间差全部是声音传播的时间。`,
@@ -6174,7 +6174,7 @@ $E = 2.1 \\times 10^{7}\\ \\mathrm{J}$ at $40\\%$ heating $50\\ \\mathrm{kg}$ of
 
 > **Watch out.** Only $\\eta E$ goes into the water; using all of $E$ overstates the rise.`,
     `太阳能热水器只吸收照射到它上面的一部分太阳能。效率为 $\\eta$ 时，水吸收的热量 $Q = \\eta E$，再由 $Q = cm\\Delta t$ 求出升高的温度：
-$$\\Delta t = \\dfrac{\\eta E}{cm}。$$
+$$\\Delta t = \\dfrac{\\eta E}{cm}$$
 $E = 2.1 \\times 10^{7}\\ \\mathrm{J}$，效率 $40\\%$，加热 $50\\ \\mathrm{kg}$ 水：$\\Delta t = \\dfrac{8.4 \\times 10^{6}}{4.2 \\times 10^{3} \\times 50} = 40\\ ^{\\circ}\\mathrm{C}$。
 
 > **注意。** 只有 $\\eta E$ 被水吸收；用全部的 $E$ 计算，升高的温度就偏大了。`,
@@ -6235,7 +6235,7 @@ In sunlight of $1000\\ \\mathrm{W/m^2}$, a $2\\ \\mathrm{m^2}$ panel at $20\\%$ 
 
 > **Watch out.** Multiply by the **area** first: the sunlight's figure is for **one** square metre.`,
     `太阳能电池板把太阳能直接转化为电能。太阳光每平方米提供一定的功率，电池板在它的面积上接收，并把其中 $\\eta$ 转化为电功率：
-$$P_{电} = \\eta \\times P_{每平方米} \\times S。$$
+$$P_{电} = \\eta \\times P_{每平方米} \\times S$$
 在 $1000\\ \\mathrm{W/m^2}$ 的阳光下，面积 $2\\ \\mathrm{m^2}$、效率 $20\\%$ 的电池板输出 $0.2 \\times 1000 \\times 2 = 400\\ \\mathrm{W}$。
 
 > **注意。** 要乘**面积**：阳光的功率数据是指**每**平方米的。`,
@@ -6300,7 +6300,7 @@ $100\\ \\mathrm{kg}$ of water warmed by $50\\ ^{\\circ}\\mathrm{C}$ gains $2.1 \
 
 > **Watch out.** There are two masses: the water's goes into $Q = cm\\Delta t$; the coal's is the answer.`,
     `太阳每给水提供一焦耳热量，就可以少烧一焦耳的燃料。水吸收的热量 $Q = cm\\Delta t$；热值为 $q$ 的燃料完全燃烧放出这么多热量需要的质量为
-$$m_{燃料} = \\dfrac{Q}{q}。$$
+$$m_{燃料} = \\dfrac{Q}{q}$$
 $100\\ \\mathrm{kg}$ 水升高 $50\\ ^{\\circ}\\mathrm{C}$ 吸收 $2.1 \\times 10^{7}\\ \\mathrm{J}$；用热值 $q = 3.0 \\times 10^{7}\\ \\mathrm{J/kg}$ 的煤完全燃烧来提供，需要 $0.7\\ \\mathrm{kg}$ 煤。
 
 > **注意。** 题中有两个质量：水的质量用于 $Q = cm\\Delta t$，煤的质量才是答案。`,

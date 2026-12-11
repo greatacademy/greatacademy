@@ -216,7 +216,7 @@ It grows as $n^2$; for the same $n$, states of larger $l$ are a little more comp
 
 把 $r$ 对 $P(r)$ 求平均得
 
-$$\\langle r\\rangle = \\frac{a_0}{2Z}\\left[3n^2 - l(l + 1)\\right], \\qquad a_0 = 0.0529\\ \\mathrm{nm}。$$
+$$\\langle r\\rangle = \\frac{a_0}{2Z}\\left[3n^2 - l(l + 1)\\right], \\qquad a_0 = 0.0529\\ \\mathrm{nm}$$
 
 它按 $n^2$ 增大；$n$ 相同时，$l$ 较大的态平均来说略紧凑一些，不过它们没有内侧的峰。
 
@@ -454,11 +454,11 @@ $$\\psi_\\pm = \\frac{1}{\\sqrt2}\\left[\\psi_a(\\mathbf r_1)\\psi_b(\\mathbf r_
 For fermions $\\psi_- = 0$ when $a = b$: the **Pauli exclusion principle**. With spin, it is the whole state, space times spin, that must be antisymmetric: a symmetric spatial part goes with the antisymmetric **singlet**, an antisymmetric spatial part with a symmetric **triplet**.`,
   zh: `两个**全同**粒子无法区分，所以交换它们只能使波函数改变一个符号：
 
-$$\\psi(\\mathbf r_2, \\mathbf r_1) = \\pm\\psi(\\mathbf r_1, \\mathbf r_2)。$$
+$$\\psi(\\mathbf r_2, \\mathbf r_1) = \\pm\\psi(\\mathbf r_1, \\mathbf r_2)$$
 
 **玻色子**（整数自旋）取 $+$，**费米子**（半整数自旋）取 $-$。由单粒子态 $\\psi_a, \\psi_b$ 得
 
-$$\\psi_\\pm = \\frac{1}{\\sqrt2}\\left[\\psi_a(\\mathbf r_1)\\psi_b(\\mathbf r_2) \\pm \\psi_b(\\mathbf r_1)\\psi_a(\\mathbf r_2)\\right]。$$
+$$\\psi_\\pm = \\frac{1}{\\sqrt2}\\left[\\psi_a(\\mathbf r_1)\\psi_b(\\mathbf r_2) \\pm \\psi_b(\\mathbf r_1)\\psi_a(\\mathbf r_2)\\right]$$
 
 对费米子，当 $a = b$ 时 $\\psi_- = 0$：这就是**泡利不相容原理**。计入自旋后，必须反对称的是整个态（空间乘自旋）：对称的空间部分配反对称的**单态**，反对称的空间部分配对称的**三重态**。`,
 };
@@ -798,7 +798,7 @@ $$k_F = (3\\pi^2 n)^{1/3}, \\qquad n = N/V，$$
 
 占据的最高能量是**费米能**
 
-$$E_F = \\frac{\\hbar^2k_F^2}{2m} = \\frac{\\hbar^2}{2m}(3\\pi^2n)^{2/3}。$$`,
+$$E_F = \\frac{\\hbar^2k_F^2}{2m} = \\frac{\\hbar^2}{2m}(3\\pi^2n)^{2/3}$$`,
 };
 
 const metals: readonly { en: string; zh: string; n: number }[] = [
@@ -988,7 +988,7 @@ With $n$ in $\\mathrm{nm^{-3}}$ and $E_F$ in $\\mathrm{eV}$, $1\\ \\mathrm{eV/nm
 
 在填满的球上取平均（态数按 $k^2\\,dk$ 增长），得到每个电子的平均能量；又因 $E_{\\text{总}} \\propto V^{-2/3}$，得到**简并压**：
 
-$$\\langle E\\rangle = \\frac35E_F, \\qquad P = -\\frac{\\partial E_{\\text{总}}}{\\partial V} = \\frac25nE_F。$$
+$$\\langle E\\rangle = \\frac35E_F, \\qquad P = -\\frac{\\partial E_{\\text{总}}}{\\partial V} = \\frac25nE_F$$
 
 $n$ 以 $\\mathrm{nm^{-3}}$、$E_F$ 以 $\\mathrm{eV}$ 为单位时，$1\\ \\mathrm{eV/nm^3} = 0.1602\\ \\mathrm{GPa}$。使金属与白矮星不致坍缩的正是这个压强，而不是热运动。
 
@@ -1090,7 +1090,7 @@ $$E_n^1 = \\langle\\psi_n^0|H'|\\psi_n^0\\rangle, \\qquad E_n^2 = \\sum_{m \\ne 
 The first-order shift is the perturbation averaged over the unperturbed state; the second order couples it to the others, pushing levels apart.`,
   zh: `当 $H = H^0 + H'$，$H'$ 很小且 $H^0$ 的态 $\\psi_n^0$ 已知时，按 $H'$ 的幂次展开。对**非简并**能级，
 
-$$E_n^1 = \\langle\\psi_n^0|H'|\\psi_n^0\\rangle, \\qquad E_n^2 = \\sum_{m \\ne n}\\frac{|\\langle\\psi_m^0|H'|\\psi_n^0\\rangle|^2}{E_n^0 - E_m^0}。$$
+$$E_n^1 = \\langle\\psi_n^0|H'|\\psi_n^0\\rangle, \\qquad E_n^2 = \\sum_{m \\ne n}\\frac{|\\langle\\psi_m^0|H'|\\psi_n^0\\rangle|^2}{E_n^0 - E_m^0}$$
 
 一级修正是微扰在未微扰态上的平均；二级修正把它与其他态耦合起来，把能级推开。`,
 };
@@ -1125,7 +1125,7 @@ $$E_n^1 = \\alpha|\\psi_n^0(a)|^2 = \\frac{2\\alpha}{L}\\sin^2\\frac{n\\pi a}{L}
 
 宽 $L$ 的无限深势阱中，$\\psi_n^0 = \\sqrt{2/L}\\,\\sin(n\\pi x/L)$。一个小尖峰 $H' = \\alpha\\,\\delta(x - a)$ 只是在 $a$ 处取 $|\\psi_n^0|^2$ 的值：
 
-$$E_n^1 = \\alpha|\\psi_n^0(a)|^2 = \\frac{2\\alpha}{L}\\sin^2\\frac{n\\pi a}{L}。$$
+$$E_n^1 = \\alpha|\\psi_n^0(a)|^2 = \\frac{2\\alpha}{L}\\sin^2\\frac{n\\pi a}{L}$$
 
 > **注意。** 若尖峰位于 $\\psi_n^0$ 的节点上，一级修正为零，无论尖峰多强。`,
   ),
@@ -1201,7 +1201,7 @@ The levels **repel**: the lower goes down, the upper goes up. The exact answer f
 
 两个能级 $E_a^0 < E_b^0$ 只在非对角元上耦合，$\\langle b|H'|a\\rangle = W$，一级修正为零，二级修正为
 
-$$E_a^2 = -\\frac{|W|^2}{E_b^0 - E_a^0}, \\qquad E_b^2 = +\\frac{|W|^2}{E_b^0 - E_a^0}。$$
+$$E_a^2 = -\\frac{|W|^2}{E_b^0 - E_a^0}, \\qquad E_b^2 = +\\frac{|W|^2}{E_b^0 - E_a^0}$$
 
 能级相互**排斥**：下能级下移，上能级上移。这个 $2 \\times 2$ 问题的精确解 $\\tfrac12(E_a^0 + E_b^0) \\pm \\tfrac12\\sqrt{(E_b^0 - E_a^0)^2 + 4|W|^2}$ 在 $|W| \\ll E_b^0 - E_a^0$ 时与之一致。
 
@@ -1442,11 +1442,11 @@ $$E_\\pm^1 = \\frac{W_{aa} + W_{bb}}{2} \\pm \\sqrt{\\left(\\frac{W_{aa} - W_{bb
 If some Hermitian $A$ commutes with both $H^0$ and $H'$ and has distinct eigenvalues within the level, its eigenstates are good states, and $W$ is already diagonal in them.`,
   zh: `若 $\\psi_a^0$ 与 $\\psi_b^0$ 有相同能量 $E^0$，二级公式就要除以零，微扰会挑出特定的组合，即**好态**。在这个能级内构造矩阵
 
-$$W = \\begin{pmatrix} W_{aa} & W_{ab} \\\\ W_{ba} & W_{bb}\\end{pmatrix}, \\qquad W_{ij} = \\langle\\psi_i^0|H'|\\psi_j^0\\rangle。$$
+$$W = \\begin{pmatrix} W_{aa} & W_{ab} \\\\ W_{ba} & W_{bb}\\end{pmatrix}, \\qquad W_{ij} = \\langle\\psi_i^0|H'|\\psi_j^0\\rangle$$
 
 它的本征值就是一级修正，本征矢就是好态：
 
-$$E_\\pm^1 = \\frac{W_{aa} + W_{bb}}{2} \\pm \\sqrt{\\left(\\frac{W_{aa} - W_{bb}}{2}\\right)^2 + |W_{ab}|^2}。$$
+$$E_\\pm^1 = \\frac{W_{aa} + W_{bb}}{2} \\pm \\sqrt{\\left(\\frac{W_{aa} - W_{bb}}{2}\\right)^2 + |W_{ab}|^2}$$
 
 若某个厄米算符 $A$ 与 $H^0$、$H'$ 都对易，且在该能级内有不同的本征值，那么它的本征态就是好态，$W$ 在其中已是对角的。`,
 };
@@ -1550,7 +1550,7 @@ The good states $(\\psi_{200} \\pm \\psi_{210})/\\sqrt2$ shift by $\\mp 3ea_0\\m
 
 氢原子 $n = 2$ 能级有四个态 $\\psi_{200}$、$\\psi_{210}$、$\\psi_{211}$、$\\psi_{21,-1}$。沿 $z$ 的电场 $\\mathcal E$ 给出 $H' = e\\mathcal Ez$，它与 $L_z$ 对易并改变宇称，所以唯一不为零的矩阵元是
 
-$$W_{200,210} = -3ea_0\\mathcal E。$$
+$$W_{200,210} = -3ea_0\\mathcal E$$
 
 好态 $(\\psi_{200} \\pm \\psi_{210})/\\sqrt2$ 移动 $\\mp 3ea_0\\mathcal E$；$\\psi_{21,\\pm1}$ 不动。取 $a_0 = 0.0529\\ \\mathrm{nm}$，$\\mathcal E$ 以 $\\mathrm{V/nm}$ 为单位时，$ea_0\\mathcal E$ 以电子伏为单位。
 
@@ -1845,7 +1845,7 @@ $$E_{\\text{fs}} = -\\frac{(13.6\\ \\mathrm{eV})Z^4\\alpha^2}{n^4}\\left(\\frac{
 Every level moves down, those of smaller $j$ the most, so a level $n$ splits into $n$ sublevels $j = \\tfrac12, \\tfrac32, \\ldots, n - \\tfrac12$.`,
   zh: `两种相对大小为 $\\alpha^2 \\approx 5 \\times 10^{-5}$ 的修正使玻尔能级 $E_n = -13.6Z^2/n^2\\ \\mathrm{eV}$ 移动：动能的**相对论**修正与**自旋–轨道**耦合 $\\propto \\mathbf L\\cdot\\mathbf S$。两者各自都与 $l$ 有关，但它们之和只取决于 $n$ 与 $j$：
 
-$$E_{\\text{fs}} = -\\frac{(13.6\\ \\mathrm{eV})Z^4\\alpha^2}{n^4}\\left(\\frac{n}{j + \\frac12} - \\frac34\\right), \\qquad 13.6\\ \\mathrm{eV} \\times \\alpha^2 = 0.725\\ \\mathrm{meV}。$$
+$$E_{\\text{fs}} = -\\frac{(13.6\\ \\mathrm{eV})Z^4\\alpha^2}{n^4}\\left(\\frac{n}{j + \\frac12} - \\frac34\\right), \\qquad 13.6\\ \\mathrm{eV} \\times \\alpha^2 = 0.725\\ \\mathrm{meV}$$
 
 每个能级都下移，$j$ 越小下移越多，所以能级 $n$ 分裂成 $n$ 个子能级 $j = \\tfrac12, \\tfrac32, \\ldots, n - \\tfrac12$。`,
 };
@@ -2485,7 +2485,7 @@ $$E_{\\text{gs}} \\le \\langle H\\rangle = \\frac{\\langle\\psi|H|\\psi\\rangle}
 Expanding $\\psi$ in the eigenstates of $H$ shows why: $\\langle H\\rangle$ is an average of the energies $E_n$ with weights $|c_n|^2$, so it cannot lie below the smallest. Choose a family of trial functions with a parameter, minimize $\\langle H\\rangle$, and the minimum is the best upper bound the family can give.`,
   zh: `对任何可归一化的试探函数 $\\psi$，**变分原理**指出
 
-$$E_{\\text{基}} \\le \\langle H\\rangle = \\frac{\\langle\\psi|H|\\psi\\rangle}{\\langle\\psi|\\psi\\rangle}。$$
+$$E_{\\text{基}} \\le \\langle H\\rangle = \\frac{\\langle\\psi|H|\\psi\\rangle}{\\langle\\psi|\\psi\\rangle}$$
 
 把 $\\psi$ 按 $H$ 的本征态展开就能看出原因：$\\langle H\\rangle$ 是各能量 $E_n$ 以 $|c_n|^2$ 为权重的平均，不可能低于其中最小的。选一族带参数的试探函数，把 $\\langle H\\rangle$ 取极小，这个极小值就是这一族能给出的最好上界。`,
 };
@@ -2580,7 +2580,7 @@ $$\\langle H\\rangle = \\frac{\\hbar^2b}{2m} - \\alpha\\sqrt{\\frac{2b}{\\pi}}�
 
 它在 $b = \\dfrac{2m^2\\alpha^2}{\\pi\\hbar^4}$ 处最小，给出
 
-$$\\langle H\\rangle_{\\min} = -\\frac{m\\alpha^2}{\\pi\\hbar^2} = -\\frac{\\alpha^2}{2\\pi(\\hbar^2/2m)}。$$
+$$\\langle H\\rangle_{\\min} = -\\frac{m\\alpha^2}{\\pi\\hbar^2} = -\\frac{\\alpha^2}{2\\pi(\\hbar^2/2m)}$$
 
 精确能量为 $-\\dfrac{m\\alpha^2}{2\\hbar^2}$；高斯函数只得到它的 $\\dfrac2\\pi = 64\\%$，因为它无法再现 $x = 0$ 处的尖角。
 
@@ -2820,7 +2820,7 @@ $$H = \\sum_{i=1,2}\\left(-\\frac{\\hbar^2}{2m}\\nabla_i^2 - \\frac{Ze^2}{4\\pi\
 Without the last term, the repulsion of the electrons, each electron would sit in a hydrogen-like orbital of energy $-13.6Z^2/n^2\\ \\mathrm{eV}$. The ground state puts both in $1s$, with a symmetric spatial part and the spins in a singlet. The measured ground-state energy of helium is $-79.0\\ \\mathrm{eV}$.`,
   zh: `电荷为 $Ze$ 的原子核带两个电子时，
 
-$$H = \\sum_{i=1,2}\\left(-\\frac{\\hbar^2}{2m}\\nabla_i^2 - \\frac{Ze^2}{4\\pi\\varepsilon_0r_i}\\right) + \\frac{e^2}{4\\pi\\varepsilon_0|\\mathbf r_1 - \\mathbf r_2|}。$$
+$$H = \\sum_{i=1,2}\\left(-\\frac{\\hbar^2}{2m}\\nabla_i^2 - \\frac{Ze^2}{4\\pi\\varepsilon_0r_i}\\right) + \\frac{e^2}{4\\pi\\varepsilon_0|\\mathbf r_1 - \\mathbf r_2|}$$
 
 没有最后一项（电子间的排斥）时，每个电子都处在能量为 $-13.6Z^2/n^2\\ \\mathrm{eV}$ 的类氢轨道上。基态让两个电子都在 $1s$，空间部分对称，自旋组成单态。实测的氦原子基态能量为 $-79.0\\ \\mathrm{eV}$。`,
 };
@@ -2975,7 +2975,7 @@ For helium, $Z_{\\text{eff}} = 1.69$ and $E = -77.5\\ \\mathrm{eV}$, an upper bo
 
 每个电子都对另一个电子部分**屏蔽**原子核。试取有效电荷 $Z_{\\text{eff}}$ 为参数的类氢 $1s$ 轨道；使 $\\langle H\\rangle$ 最小得
 
-$$Z_{\\text{eff}} = Z - \\frac{5}{16}, \\qquad E = -27.2Z_{\\text{eff}}^2\\ \\mathrm{eV}。$$
+$$Z_{\\text{eff}} = Z - \\frac{5}{16}, \\qquad E = -27.2Z_{\\text{eff}}^2\\ \\mathrm{eV}$$
 
 对氦原子，$Z_{\\text{eff}} = 1.69$，$E = -77.5\\ \\mathrm{eV}$，这个上界比真实值高 $1.5\\ \\mathrm{eV}$。**电离能**则由剩下离子的能量 $-13.6Z^2\\ \\mathrm{eV}$ 减去它得到。
 
@@ -3130,7 +3130,7 @@ with $\\phi$ in eV, $e\\mathcal E$ in eV/nm and $\\sqrt{\\hbar^2/2m} = 0.195\\ \
 
 穿过势垒时，WKB 透射系数为
 
-$$T \\approx e^{-2\\gamma}, \\qquad \\gamma = \\int_{x_1}^{x_2}\\kappa\\,dx。$$
+$$T \\approx e^{-2\\gamma}, \\qquad \\gamma = \\int_{x_1}^{x_2}\\kappa\\,dx$$
 
 强电场 $\\mathcal E$ 把电子从逸出功为 $\\phi$ 的金属中拉出：在金属外 $V - E = \\phi - e\\mathcal Ex$，是宽为 $\\phi/e\\mathcal E$ 的三角形。积分得
 
@@ -3259,7 +3259,7 @@ $$\\int_{x_1}^{x_2}p(x)\\,dx = \\left(n - \\frac12\\right)\\pi\\hbar, \\qquad n 
 
 对 $V = F|x|$，转折点为 $\\pm a$，$a = E/F$，积分为 $\\dfrac43\\sqrt{2m}\\,\\dfrac{E^{3/2}}{F}$，所以
 
-$$E_n = \\left[\\frac{3\\pi}{4}\\left(n - \\frac12\\right)F\\sqrt{\\frac{\\hbar^2}{2m}}\\right]^{2/3}。$$
+$$E_n = \\left[\\frac{3\\pi}{4}\\left(n - \\frac12\\right)F\\sqrt{\\frac{\\hbar^2}{2m}}\\right]^{2/3}$$
 
 {{figure 0}}
 
@@ -3489,7 +3489,7 @@ $$P_b(t) = \\sin^2\\frac{\\Omega t}{2} = \\sin^2(\\pi f_Rt).$$
 
 共振时 $\\Delta = 0$，布居在两态之间完全摆动：
 
-$$P_b(t) = \\sin^2\\frac{\\Omega t}{2} = \\sin^2(\\pi f_Rt)。$$
+$$P_b(t) = \\sin^2\\frac{\\Omega t}{2} = \\sin^2(\\pi f_Rt)$$
 
 {{figure 0}}
 
@@ -3749,11 +3749,11 @@ For a constant $H' = V$ switched on at $t = 0$,
 $$P_{i\\to f}(t) = \\frac{4|V_{fi}|^2}{(E_f - E_i)^2}\\sin^2\\frac{(E_f - E_i)t}{2\\hbar}.$$`,
   zh: `展开 $\\Psi(t) = \\sum_n c_n(t)\\psi_ne^{-iE_nt/\\hbar}$，并加上弱微扰 $H'(t)$。从 $|i\\rangle$ 出发，一级近似下
 
-$$c_f(t) \\approx -\\frac i\\hbar\\int_0^t\\langle f|H'(t')|i\\rangle e^{i\\omega_{fi}t'}dt', \\qquad \\omega_{fi} = \\frac{E_f - E_i}{\\hbar}。$$
+$$c_f(t) \\approx -\\frac i\\hbar\\int_0^t\\langle f|H'(t')|i\\rangle e^{i\\omega_{fi}t'}dt', \\qquad \\omega_{fi} = \\frac{E_f - E_i}{\\hbar}$$
 
 对在 $t = 0$ 时加上的常数微扰 $H' = V$，
 
-$$P_{i\\to f}(t) = \\frac{4|V_{fi}|^2}{(E_f - E_i)^2}\\sin^2\\frac{(E_f - E_i)t}{2\\hbar}。$$`,
+$$P_{i\\to f}(t) = \\frac{4|V_{fi}|^2}{(E_f - E_i)^2}\\sin^2\\frac{(E_f - E_i)t}{2\\hbar}$$`,
 };
 
 const firstCases: readonly { V: number; D: number; tp: number }[] = [
@@ -3846,7 +3846,7 @@ This is **Fermi's golden rule**. Energy is conserved to within about $2\\pi\\hba
 
 当 $|f\\rangle$ 位于每单位能量有 $\\rho$ 个态的**连续谱**中时，$\\sin^2(\\Delta Et/2\\hbar)/\\Delta E^2$ 的峰按 $t^2$ 增高、按 $1/t$ 变窄，所以总概率线性增长：有一个恒定的**速率**
 
-$$\\Gamma = \\frac{2\\pi}{\\hbar}|V_{fi}|^2\\rho(E_f), \\qquad \\tau = \\frac1\\Gamma。$$
+$$\\Gamma = \\frac{2\\pi}{\\hbar}|V_{fi}|^2\\rho(E_f), \\qquad \\tau = \\frac1\\Gamma$$
 
 这就是**费米黄金规则**。能量在约 $2\\pi\\hbar/t$ 以内守恒。
 
@@ -3991,7 +3991,7 @@ The same field and the same matrix element drive both, with equal rates: which o
 
 **简谐**微扰 $H' = V\\cos\\omega t$ 含有 $e^{\\pm i\\omega t}$，所以积分只在下列情形下才大：
 
-$$E_f = E_i + \\hbar\\omega \\ \\ \\text{（吸收）} \\quad\\text{或}\\quad E_f = E_i - \\hbar\\omega \\ \\ \\text{（受激辐射）}。$$
+$$E_f = E_i + \\hbar\\omega \\ \\ \\text{（吸收）} \\quad\\text{或}\\quad E_f = E_i - \\hbar\\omega \\ \\ \\text{（受激辐射）}$$
 
 同一个场、同一个矩阵元驱动两者，速率相等：发生哪一个只取决于系统从下态还是上态出发。
 
@@ -4215,7 +4215,7 @@ So spontaneous emission dominates when $\\hbar\\omega \\gg k_BT$, as for visible
 
 爱因斯坦让原子与能量密度为 $\\rho(\\omega)$ 的黑体辐射达到平衡，找到了各速率之间的联系。吸收与受激辐射的速率都是 $B\\rho$，自发辐射为 $A$，细致平衡与普朗克定律要求
 
-$$\\frac{A}{B\\rho(\\omega)} = e^{\\hbar\\omega/k_BT} - 1。$$
+$$\\frac{A}{B\\rho(\\omega)} = e^{\\hbar\\omega/k_BT} - 1$$
 
 所以 $\\hbar\\omega \\gg k_BT$ 时自发辐射占主导，例如室温下的可见光；$\\hbar\\omega \\ll k_BT$ 时受激辐射占主导，例如微波。
 
@@ -4318,7 +4318,7 @@ The energy lost is the work done on the moving wall. Had the wall jumped suddenl
 
 右壁从 $L$ 缓慢移到 $L'$ 的无限深势阱，把处于态 $n$ 的粒子带到更宽势阱的态 $n$，所以其能量变为
 
-$$E_n' = \\frac{n^2\\pi^2\\hbar^2}{2mL'^2} = E_n\\left(\\frac{L}{L'}\\right)^2。$$
+$$E_n' = \\frac{n^2\\pi^2\\hbar^2}{2mL'^2} = E_n\\left(\\frac{L}{L'}\\right)^2$$
 
 失去的能量就是对移动壁所做的功。若壁突然跳过去，粒子会保持原来的波函数，分布在新势阱的许多态上。
 
@@ -4637,7 +4637,7 @@ which tends to $4\\pi a^2$ as $ka \\to 0$: four times the geometric cross sectio
 
 对球对称势，按角动量为 $l$ 的**分波**展开。每个分波移动一个**相移** $\\delta_l$，且
 
-$$\\sigma = \\frac{4\\pi}{k^2}\\sum_l(2l + 1)\\sin^2\\delta_l。$$
+$$\\sigma = \\frac{4\\pi}{k^2}\\sum_l(2l + 1)\\sin^2\\delta_l$$
 
 低能时只有 $l = 0$ 重要。对半径为 $a$ 的硬球，$s$ 波 $\\sin(kr + \\delta_0)$ 必须在 $r = a$ 处为零，所以 $\\delta_0 = -ka$，
 
@@ -4715,7 +4715,7 @@ $$f(\\theta) \\approx -\\frac{2m}{\\hbar^2\\kappa}\\int_0^\\infty rV(r)\\sin(\\k
 
 $\\hbar\\kappa$ 是转移的动量。对屏蔽库仑势，即**汤川势** $V = \\beta e^{-\\mu r}/r$，
 
-$$f(\\theta) = -\\frac{\\beta}{(\\hbar^2/2m)(\\mu^2 + \\kappa^2)}, \\qquad \\frac{d\\sigma}{d\\Omega} = \\left[\\frac{\\beta}{(\\hbar^2/2m)(\\mu^2 + \\kappa^2)}\\right]^2。$$
+$$f(\\theta) = -\\frac{\\beta}{(\\hbar^2/2m)(\\mu^2 + \\kappa^2)}, \\qquad \\frac{d\\sigma}{d\\Omega} = \\left[\\frac{\\beta}{(\\hbar^2/2m)(\\mu^2 + \\kappa^2)}\\right]^2$$
 
 令 $\\mu \\to 0$，这就成为卢瑟福公式。
 
@@ -4783,7 +4783,7 @@ The scattered wave must take probability from the incident beam, and it does so 
 
 用分波表示，$f(0) = \\dfrac1k\\sum_l(2l + 1)e^{i\\delta_l}\\sin\\delta_l$，其虚部为 $\\dfrac1k\\sum_l(2l + 1)\\sin^2\\delta_l$。与 $\\sigma$ 比较得**光学定理**
 
-$$\\sigma = \\frac{4\\pi}{k}\\,\\mathrm{Im}\\,f(0)。$$
+$$\\sigma = \\frac{4\\pi}{k}\\,\\mathrm{Im}\\,f(0)$$
 
 散射波必须从入射束中取走概率，它通过在向前方向与入射波干涉做到这一点。
 
@@ -4972,7 +4972,7 @@ For the singlet, with all four directions in one plane, the angles $\\hat a = 0$
 
 贝尔证明，任何**局域隐变量**理论（每个粒子都携带预先确定的答案）必须满足量子力学会打破的限制。在克劳泽、霍恩、西摩尼与霍尔特的形式中，一侧有两个设置 $\\hat a, \\hat a'$，另一侧有 $\\hat b, \\hat b'$，
 
-$$S = \\left|E(\\hat a, \\hat b) - E(\\hat a, \\hat b') + E(\\hat a', \\hat b) + E(\\hat a', \\hat b')\\right| \\le 2。$$
+$$S = \\left|E(\\hat a, \\hat b) - E(\\hat a, \\hat b') + E(\\hat a', \\hat b) + E(\\hat a', \\hat b')\\right| \\le 2$$
 
 对单态，四个方向在同一平面内，取 $\\hat a = 0$、$\\hat b = \\varphi$、$\\hat a' = 2\\varphi$、$\\hat b' = 3\\varphi$，得 $S = |3\\cos\\varphi - \\cos3\\varphi|$，在 $\\varphi = 45^\\circ$ 时达到 $2\\sqrt2 = 2.83$。实验测得的正是量子力学的值。
 
@@ -5089,7 +5089,7 @@ If $ad - bc \\ne 0$, the state is **entangled**: no description of each particle
 
 两个量子比特的一般态为 $a|00\\rangle + b|01\\rangle + c|10\\rangle + d|11\\rangle$。它是**直积态** $(\\alpha|0\\rangle + \\beta|1\\rangle)(\\gamma|0\\rangle + \\delta|1\\rangle)$ 当且仅当 $a = \\alpha\\gamma$、$b = \\alpha\\delta$、$c = \\beta\\gamma$、$d = \\beta\\delta$，这迫使
 
-$$ad - bc = 0。$$
+$$ad - bc = 0$$
 
 若 $ad - bc \\ne 0$，态就是**纠缠**的：任何对单个粒子各自的描述都无法再现它。
 

@@ -103,7 +103,7 @@ $$(Mc^2)^2 = E_{\\text{tot}}^2 - (p_{\\text{tot}}c)^2$$
 
 在所有参考系中都相同；$M$ 是**不变质量**，即能衰变成该系统的粒子的质量。对夹角为 $\\theta$、能量为 $E_1$ 与 $E_2$ 的两个光子，$p_1c = E_1$，$p_2c = E_2$，所以
 
-$$Mc^2 = \\sqrt{2E_1E_2(1 - \\cos\\theta)}。$$
+$$Mc^2 = \\sqrt{2E_1E_2(1 - \\cos\\theta)}$$
 
 物理学家就是这样找到 $\\pi^0$、希格斯玻色子等短寿命粒子的。
 
@@ -188,7 +188,7 @@ $$K_{\\text{th}} = \\frac{\\left(\\sum m_f\\right)^2 - (m_1 + m_2)^2}{2m_2}\\,c^
 > **Watch out.** The threshold is more than the energy $Q = (\\sum m_f - m_1 - m_2)c^2$ that turns into mass, because momentum must be conserved and the products must still move in the lab. Divide by twice the **target** mass.`,
     `静能为 $m_1c^2$ 的入射粒子打在静止的靶粒子 $m_2$ 上。在质心系中所有产物都静止时，产物恰好能产生，所以系统的不变质量必须达到产物质量之和 $\\sum m_f$。在实验室系中计算 $E^2 - (pc)^2$，得到**阈动能**
 
-$$K_{\\text{th}} = \\frac{\\left(\\sum m_f\\right)^2 - (m_1 + m_2)^2}{2m_2}\\,c^2。$$
+$$K_{\\text{th}} = \\frac{\\left(\\sum m_f\\right)^2 - (m_1 + m_2)^2}{2m_2}\\,c^2$$
 
 > **注意。** 阈能大于转化为质量的能量 $Q = (\\sum m_f - m_1 - m_2)c^2$，因为动量必须守恒，产物在实验室中仍要运动。分母是**靶**粒子质量的两倍。`,
   ),
@@ -260,7 +260,7 @@ The energies are fixed: a two-body decay always gives the same line in the spect
 > **Watch out.** The energy released, $Q = (M - m_1 - m_2)c^2$, is not shared equally: the lighter particle takes more. Answer with the kinetic energy $K_1$, not the total $E_1$.`,
     `静止的质量为 $M$ 的粒子衰变为 $m_1$ 与 $m_2$ 两个粒子。它们以大小相等、方向相反的动量分开，能量之和为 $Mc^2$。由这两个条件解得
 
-$$E_1 = \\frac{M^2 + m_1^2 - m_2^2}{2M}\\,c^2, \\qquad K_1 = E_1 - m_1c^2。$$
+$$E_1 = \\frac{M^2 + m_1^2 - m_2^2}{2M}\\,c^2, \\qquad K_1 = E_1 - m_1c^2$$
 
 能量是确定的：两体衰变总在能谱上给出同一条谱线。如果能量是弥散的，就像β衰变那样，说明还有第三个看不见的粒子。
 
@@ -348,7 +348,7 @@ For nickel $D = 0.215\\ \\mathrm{nm}$; at $54\\ \\mathrm{V}$ the peak lay at $50
 > **Watch out.** The surface rows form a grating, so the condition is $D\\sin\\varphi = \\lambda$, not Bragg's $2d\\sin\\theta = \\lambda$. The wavelength falls as $1/\\sqrt V$, not $1/V$.`,
     `1927 年，戴维孙和革末用慢电子轰击镍晶体，发现电子在某些角度反射得最强，就像 X 射线那样。表面上的原子行相当于间距为 $D$ 的反射光栅，第一个极大出现在与入射束成 $\\varphi$ 角处，满足
 
-$$D\\sin\\varphi = \\lambda, \\qquad \\lambda = \\frac{h}{\\sqrt{2meV}} = \\frac{1.226}{\\sqrt{V}}\\ \\mathrm{nm}。$$
+$$D\\sin\\varphi = \\lambda, \\qquad \\lambda = \\frac{h}{\\sqrt{2meV}} = \\frac{1.226}{\\sqrt{V}}\\ \\mathrm{nm}$$
 
 镍的 $D = 0.215\\ \\mathrm{nm}$；在 $54\\ \\mathrm{V}$ 时峰值在 $50°$，正如德布罗意波长所预言。
 
@@ -403,7 +403,7 @@ $$pc = \\sqrt{K^2 + 2Km_ec^2}, \\qquad \\lambda = \\frac{hc}{pc} = \\frac{1240\\
 > **Watch out.** The non-relativistic $pc = \\sqrt{2Km_ec^2}$ overestimates the wavelength, by about 5% at 100 keV. And $\\lambda = hc/K$ holds for photons only.`,
     `电子显微镜把电子加速到几十或几百千伏，这时动能 $K$ 与 $m_ec^2 = 511\\ \\mathrm{keV}$ 相比不再很小。动量要由 $E^2 = (pc)^2 + (m_ec^2)^2$ 及 $E = K + m_ec^2$ 求出：
 
-$$pc = \\sqrt{K^2 + 2Km_ec^2}, \\qquad \\lambda = \\frac{hc}{pc} = \\frac{1240\\ \\mathrm{keV{\\cdot}pm}}{\\sqrt{K^2 + 2K \\times 511\\ \\mathrm{keV}}}。$$
+$$pc = \\sqrt{K^2 + 2Km_ec^2}, \\qquad \\lambda = \\frac{hc}{pc} = \\frac{1240\\ \\mathrm{keV{\\cdot}pm}}{\\sqrt{K^2 + 2K \\times 511\\ \\mathrm{keV}}}$$
 
 > **注意。** 非相对论的 $pc = \\sqrt{2Km_ec^2}$ 会高估波长，在 100 keV 时约高 5%。$\\lambda = hc/K$ 只对光子成立。`,
   ),
@@ -640,7 +640,7 @@ With the spacings of several sets of planes, crystallographers work out how the 
 > **Watch out.** Use the glancing angle $\\theta$; if the angle given is the one the beam turns through, halve it first. Divide by $2\\sin\\theta$.`,
     `把布拉格定律反过来就能测量晶体。已知 X 射线的波长，测出反射的角度，就得到晶面间距：
 
-$$d = \\frac{n\\lambda}{2\\sin\\theta}。$$
+$$d = \\frac{n\\lambda}{2\\sin\\theta}$$
 
 有了几组晶面的间距，晶体学家就能推出原子的排列；DNA 的结构就是这样发现的。
 
@@ -794,7 +794,7 @@ The **half-value thickness** $x_{1/2}$ halves the beam; it is about $1.2\\ \\mat
 > **Watch out.** Each half-value thickness halves the beam, so two of them leave a quarter, not none. The fall is exponential, like radioactive decay in time.`,
     `γ 射线束不像 α 粒子那样在确定的深度处被挡住。每一层物质都吸收到达它的光子中的同一比例，所以强度按指数下降：
 
-$$I = I_0\\left(\\tfrac12\\right)^{x/x_{1/2}} = I_0\\,e^{-\\mu x}, \\qquad \\mu = \\frac{\\ln 2}{x_{1/2}}。$$
+$$I = I_0\\left(\\tfrac12\\right)^{x/x_{1/2}} = I_0\\,e^{-\\mu x}, \\qquad \\mu = \\frac{\\ln 2}{x_{1/2}}$$
 
 **半值层厚度** $x_{1/2}$ 使射线束减半；对钴-60 的 γ 射线，它约为 $1.2\\ \\mathrm{cm}$ 的铅。
 
@@ -863,7 +863,7 @@ Ten half-value thicknesses cut a beam about a thousandfold, since $2^{10} = 1024
 > **Watch out.** Divide by $\\ln 2$: the number of halvings is $\\log_2(1/f)$, not $\\ln(1/f)$. And a smaller fraction needs a thicker shield, but only logarithmically.`,
     `要把射线束的强度减到原来的 $f$，解 $(\\tfrac12)^{x/x_{1/2}} = f$：
 
-$$x = x_{1/2}\\,\\log_2\\frac{1}{f} = x_{1/2}\\,\\frac{\\ln(1/f)}{\\ln 2}。$$
+$$x = x_{1/2}\\,\\log_2\\frac{1}{f} = x_{1/2}\\,\\frac{\\ln(1/f)}{\\ln 2}$$
 
 十个半值层使射线束减弱约一千倍，因为 $2^{10} = 1024$。
 
@@ -924,7 +924,7 @@ Plotting $\\ln C$ against $x$ gives a straight line of slope $-\\mu$.
 > **Watch out.** Subtract the background before taking the ratio. The half-value thickness has $\\ln 2$ on top and $\\ln(C_0/C)$ below, not the other way round.`,
     `在实验室里，盖革计数器在没有屏蔽时记录计数率 $C_0$，在厚度为 $x$ 的屏蔽后记录 $C$，两者都已扣除本底。于是
 
-$$\\frac{C}{C_0} = e^{-\\mu x} \\quad\\Rightarrow\\quad \\mu = \\frac{\\ln(C_0/C)}{x}, \\qquad x_{1/2} = \\frac{\\ln 2}{\\mu} = \\frac{x\\ln 2}{\\ln(C_0/C)}。$$
+$$\\frac{C}{C_0} = e^{-\\mu x} \\quad\\Rightarrow\\quad \\mu = \\frac{\\ln(C_0/C)}{x}, \\qquad x_{1/2} = \\frac{\\ln 2}{\\mu} = \\frac{x\\ln 2}{\\ln(C_0/C)}$$
 
 以 $\\ln C$ 对 $x$ 作图得到一条斜率为 $-\\mu$ 的直线。
 
@@ -1015,11 +1015,11 @@ $$\\frac{L}{L_\\odot} = \\left(\\frac{R}{R_\\odot}\\right)^2\\left(\\frac{T}{T_\
 > **Watch out.** The radius enters squared and the temperature to the fourth power: a star twice as hot is sixteen times as bright per square metre.`,
     `恒星的辐射近似于黑体。根据斯特藩–玻尔兹曼定律，其表面每平方米辐射 $\\sigma T^4$，所以半径为 $R$ 的恒星的**光度**为
 
-$$L = 4\\pi R^2\\sigma T^4。$$
+$$L = 4\\pi R^2\\sigma T^4$$
 
 与太阳（$T_\\odot = 5772\\ \\mathrm{K}$）相比，常数就消去了：
 
-$$\\frac{L}{L_\\odot} = \\left(\\frac{R}{R_\\odot}\\right)^2\\left(\\frac{T}{T_\\odot}\\right)^4。$$
+$$\\frac{L}{L_\\odot} = \\left(\\frac{R}{R_\\odot}\\right)^2\\left(\\frac{T}{T_\\odot}\\right)^4$$
 
 > **注意。** 半径以平方出现，温度以四次方出现：温度加倍的恒星每平方米亮十六倍。`,
   ),
@@ -1086,7 +1086,7 @@ This is how we know that red giants are hundreds of times the Sun's size and whi
 > **Watch out.** Take the square root of the luminosity ratio, and divide by the square of the temperature ratio: a hotter star of the same luminosity is smaller.`,
     `恒星的光度由其亮度与距离求出，温度由其颜色通过维恩定律求出。由 $L = 4\\pi R^2\\sigma T^4$ 解出半径：
 
-$$\\frac{R}{R_\\odot} = \\sqrt{\\frac{L}{L_\\odot}}\\left(\\frac{T_\\odot}{T}\\right)^2。$$
+$$\\frac{R}{R_\\odot} = \\sqrt{\\frac{L}{L_\\odot}}\\left(\\frac{T_\\odot}{T}\\right)^2$$
 
 我们就是这样知道红巨星是太阳的几百倍大，而白矮星只有地球那么大。
 
@@ -1151,7 +1151,7 @@ The Sun, with $L_\\odot = 3.83 \\times 10^{26}\\ \\mathrm{W}$, gives the Earth a
 > **Watch out.** The area is $4\\pi d^2$, the whole sphere, and the distance must be in metres: a light-year is $9.46 \\times 10^{15}\\ \\mathrm{m}$.`,
     `恒星的光分布在球面上，所以在距离 $d$ 处每平方米通过的功率，即它的**亮度**或辐射通量，为
 
-$$F = \\frac{L}{4\\pi d^2}。$$
+$$F = \\frac{L}{4\\pi d^2}$$
 
 太阳的 $L_\\odot = 3.83 \\times 10^{26}\\ \\mathrm{W}$，照到地球上约 $1360\\ \\mathrm{W/m^2}$；最近的恒星给的要少千亿倍。
 
@@ -1174,8 +1174,8 @@ $$F = \\frac{L}{4\\pi d^2}。$$
         miss((L * L_SUN) / (4 * Math.PI * d * d), "Convert light-years to metres first.", "先把光年化成米。"),
       ],
       reason: t(
-        `$d = ${d} \\times 9.46 \\times 10^{15} = ${sh(dm)}\\ \\mathrm{m}$ and $L = ${sh(L * L_SUN)}\\ \\mathrm{W}$, so $F = ${sh(L * L_SUN)}/(4\\pi \\times ${sh(dm)}^2) = ${qv(F, "W/m^2")}$.`,
-        `$d = ${d} \\times 9.46 \\times 10^{15} = ${sh(dm)}\\ \\mathrm{m}$，$L = ${sh(L * L_SUN)}\\ \\mathrm{W}$，所以 $F = ${sh(L * L_SUN)}/(4\\pi \\times ${sh(dm)}^2) = ${qv(F, "W/m^2")}$。`,
+        `$d = ${d} \\times 9.46 \\times 10^{15} = ${sh(dm)}\\ \\mathrm{m}$ and $L = ${sh(L * L_SUN)}\\ \\mathrm{W}$, so $F = ${sh(L * L_SUN)}/(4\\pi \\times (${sh(dm)})^2) = ${qv(F, "W/m^2")}$.`,
+        `$d = ${d} \\times 9.46 \\times 10^{15} = ${sh(dm)}\\ \\mathrm{m}$，$L = ${sh(L * L_SUN)}\\ \\mathrm{W}$，所以 $F = ${sh(L * L_SUN)}/(4\\pi \\times (${sh(dm)})^2) = ${qv(F, "W/m^2")}$。`,
       ),
       check: t(
         `Multiplying back, $4\\pi d^2 F = ${sh(4 * Math.PI * dm * dm * F)}\\ \\mathrm{W}$ is the star's luminosity. ✓`,
@@ -1241,7 +1241,7 @@ Detectors at colliders measure the curvature of tracks to find each particle's m
 > **Watch out.** The radius gives the momentum, not the speed or the energy. The factor is $299.8\\ \\mathrm{MeV}$ per tesla-metre: $c$ times $e$ in these units.`,
     `垂直穿过磁场 $B$ 的带电粒子弯成半径为 $r = p/qB$ 的圆，只要 $p$ 取相对论动量，这对任何速度都成立。对电荷为 $e$ 的粒子，用以 MeV 为单位的 $pc$ 来量动量很方便：
 
-$$pc = ecBr = 299.8\\ \\mathrm{MeV} \\times \\frac{B}{1\\ \\mathrm{T}} \\times \\frac{r}{1\\ \\mathrm{m}}。$$
+$$pc = ecBr = 299.8\\ \\mathrm{MeV} \\times \\frac{B}{1\\ \\mathrm{T}} \\times \\frac{r}{1\\ \\mathrm{m}}$$
 
 对撞机上的探测器就是通过测量径迹的曲率求出每个粒子的动量。
 
@@ -1315,7 +1315,7 @@ For $pc \\ll mc^2$ this reduces to $K \\approx (pc)^2/2mc^2$; for $pc \\gg mc^2$
 > **Watch out.** Use $K = (pc)^2/2mc^2$ only when $pc$ is much less than $mc^2$; otherwise it overestimates. And $E$ includes the rest energy, so subtract it for $K$.`,
     `径迹给出 $pc$ 以后，粒子的种类给出它的静能 $mc^2$，能量由下式求出：
 
-$$E = \\sqrt{(pc)^2 + (mc^2)^2}, \\qquad K = E - mc^2。$$
+$$E = \\sqrt{(pc)^2 + (mc^2)^2}, \\qquad K = E - mc^2$$
 
 当 $pc \\ll mc^2$ 时它化为 $K \\approx (pc)^2/2mc^2$；当 $pc \\gg mc^2$ 时，$K \\approx pc$。
 
@@ -1382,7 +1382,7 @@ Faster particles bend less; at a given energy, lighter particles have less momen
 > **Watch out.** The Newtonian $pc = \\sqrt{2Kmc^2}$ is wrong once $K$ is comparable with $mc^2$, and it is far wrong for electrons of an MeV or more.`,
     `要预言动能已知的粒子弯得多厉害，先求它的动量：
 
-$$pc = \\sqrt{K^2 + 2Kmc^2}, \\qquad r = \\frac{pc}{ecB} = \\frac{pc}{299.8\\ \\mathrm{MeV} \\times B/\\mathrm{T}}\\ \\mathrm{m}。$$
+$$pc = \\sqrt{K^2 + 2Kmc^2}, \\qquad r = \\frac{pc}{ecB} = \\frac{pc}{299.8\\ \\mathrm{MeV} \\times B/\\mathrm{T}}\\ \\mathrm{m}$$
 
 越快的粒子弯得越少；能量相同时，较轻的粒子动量较小，弯得更厉害。
 

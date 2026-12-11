@@ -485,7 +485,7 @@ Fast muons made high in the atmosphere reach the ground although at rest they wo
 > **Watch out.** $\\Delta t$ is always longer than $\\Delta\\tau$: divide by the root to go from proper time to the observer's time, multiply to go back.`,
     `相对观察者以速度 $v$ 运动的钟，在观察者看来走得**慢**。若这个钟测得的时间间隔为 $\\Delta\\tau$（**固有时间**，即在它自己的参考系中同一地点发生的两个事件的时间间隔），观察者测得的时间间隔更长：
 
-$$\\Delta t = \\frac{\\Delta\\tau}{\\sqrt{1 - \\dfrac{v^2}{c^2}}}。$$
+$$\\Delta t = \\frac{\\Delta\\tau}{\\sqrt{1 - \\dfrac{v^2}{c^2}}}$$
 
 记 $v = \\beta c$，则 $\\sqrt{1 - v^2/c^2} = \\sqrt{1 - \\beta^2}$。速度为 $0.6c$ 时它等于 0.8；为 $0.8c$ 时等于 0.6。
 
@@ -823,7 +823,7 @@ Going back, $l_0 = \\dfrac{l}{\\sqrt{1 - v^2/c^2}}$; and from the ratio $l/l_0$,
 > **Watch out.** Only the length **along** the motion contracts; widths across it do not change.`,
     `物体在相对它静止的参考系中的长度叫**固有长度** $l_0$。在它**沿长度方向**以速度 $v$ 运动的参考系中测得的长度更短：
 
-$$l = l_0\\sqrt{1 - \\frac{v^2}{c^2}}。$$
+$$l = l_0\\sqrt{1 - \\frac{v^2}{c^2}}$$
 
 反过来，$l_0 = \\dfrac{l}{\\sqrt{1 - v^2/c^2}}$；由比值 $l/l_0$ 可求 $\\dfrac{v}{c} = \\sqrt{1 - (l/l_0)^2}$。
 
@@ -1245,7 +1245,7 @@ Even for a satellite at $7.9\\ \\mathrm{km/s}$ this is about 30 microseconds a d
 > **Watch out.** Use seconds for $t$ and metres per second for $v$; one day is $86\\,400\\ \\mathrm{s}$.`,
     `当 $v \\ll c$ 时，根式几乎等于 1：$\\dfrac{1}{\\sqrt{1 - v^2/c^2}} \\approx 1 + \\dfrac{v^2}{2c^2}$。所以在时间 $t$ 内，以速度 $v$ 运动的钟比静止的钟大约慢
 
-$$\\Delta \\approx \\frac{v^2}{2c^2}\\,t。$$
+$$\\Delta \\approx \\frac{v^2}{2c^2}\\,t$$
 
 即使是速度为 $7.9\\ \\mathrm{km/s}$ 的卫星，每天也只慢约 30 微秒：对人来说微不足道，对卫星导航却很重要。
 
@@ -1547,7 +1547,7 @@ $$P_{\\text{out}} = UI - I^{2}r, \\qquad \\eta = \\frac{P_{\\text{out}}}{P_{\\te
 > **Watch out.** For a turning motor $U \\ne Ir$: the current is not $U/r$, and $I^{2}r$ is only the heating.`,
     `电动机两端电压为 $U$、电流为 $I$ 时，输入功率 $P_{\\text{入}} = UI$。电阻为 $r$ 的线圈把 $P_{\\text{热}} = I^{2}r$ 转化为内能，其余转化为机械功率：
 
-$$P_{\\text{出}} = UI - I^{2}r，\\qquad \\eta = \\frac{P_{\\text{出}}}{P_{\\text{入}}} = \\frac{UI - I^{2}r}{UI}。$$
+$$P_{\\text{出}} = UI - I^{2}r，\\qquad \\eta = \\frac{P_{\\text{出}}}{P_{\\text{入}}} = \\frac{UI - I^{2}r}{UI}$$
 
 > **注意。** 转动的电动机 $U \\ne Ir$：电流不等于 $U/r$，$I^{2}r$ 只是发热功率。`,
   ),
@@ -1612,7 +1612,7 @@ The rest of the input heats the coils and is lost to friction.
 > **Watch out.** At steady speed the pull equals the weight $mg$; the useful power is that force times the speed.`,
     `电动机以恒定速度 $v$ 提升质量为 $m$ 的重物时，有用功率是重力势能增加的快慢，$P_{\\text{出}} = mgv$。输入电功率为 $UI$，所以
 
-$$\\eta = \\frac{mgv}{UI}。$$
+$$\\eta = \\frac{mgv}{UI}$$
 
 其余的输入能量使线圈发热，或因摩擦而损失。
 
@@ -1676,7 +1676,7 @@ The rest warms the kettle and escapes to the air.
 > **Watch out.** Time in seconds: $Pt$ is in joules only if $t$ is.`,
     `功率为 $P$ 的电热器工作时间 $t$，消耗电能 $Pt$。水吸收的热量 $Q = cm\\Delta T$，水的比热容 $c = 4.2 \\times 10^{3}\\ \\mathrm{J/(kg \\cdot {}^{\\circ}C)}$。所以
 
-$$\\eta = \\frac{cm\\Delta T}{Pt}。$$
+$$\\eta = \\frac{cm\\Delta T}{Pt}$$
 
 其余的能量使壶体升温或散失到空气中。
 
@@ -2081,7 +2081,7 @@ A lamp of 5% efficiency is really a heater that also gives a little light.
 > **Watch out.** Use $1 - \\eta$ for the wasted share, and seconds for the time if the answer is in joules.`,
     `由能量守恒，没有成为有用输出的能量都耗散了，主要成为内能：
 
-$$E_{\\text{浪费}} = (1 - \\eta)E_{\\text{入}}，\\qquad E_{\\text{入}} = Pt。$$
+$$E_{\\text{浪费}} = (1 - \\eta)E_{\\text{入}}，\\qquad E_{\\text{入}} = Pt$$
 
 效率只有 5% 的灯实际上是一个顺便发一点光的加热器。
 
@@ -2198,7 +2198,7 @@ One kilowatt-hour is $3.6 \\times 10^{6}\\ \\mathrm{J}$.
 > **Watch out.** It does not create energy: it takes more in pumping than it gives back. Its value is in moving energy from times of low demand to times of high demand.`,
     `**抽水蓄能电站**在夜间用电低谷时把水抽到高处的水库中储存电能，在用电高峰时放水发电。体积为 $V$ 的水下落高度 $h$，减少的重力势能为 $\\rho Vgh$，$\\rho = 1.0 \\times 10^{3}\\ \\mathrm{kg/m^3}$；电站把其中 $\\eta$ 的比例转化为电能：
 
-$$E = \\eta\\rho Vgh。$$
+$$E = \\eta\\rho Vgh$$
 
 1 千瓦时等于 $3.6 \\times 10^{6}\\ \\mathrm{J}$。
 
@@ -2262,7 +2262,7 @@ The power goes as the **cube** of the wind speed: twice the wind gives eight tim
 > **Watch out.** Use the area $\\pi r^2$ swept by the blades, with the radius, the length of one blade.`,
     `在时间 $t$ 内，穿过半径为 $r$ 的风轮的空气构成体积为 $\\pi r^{2}vt$ 的圆柱，质量为 $\\rho\\pi r^{2}vt$，动能为 $\\tfrac12\\rho\\pi r^{2}v^{3}t$。风力发电机把其中 $\\eta$ 的比例转化为电能：
 
-$$P = \\tfrac12\\eta\\rho\\pi r^{2}v^{3}，\\qquad \\rho \\approx 1.3\\ \\mathrm{kg/m^3}。$$
+$$P = \\tfrac12\\eta\\rho\\pi r^{2}v^{3}，\\qquad \\rho \\approx 1.3\\ \\mathrm{kg/m^3}$$
 
 功率与风速的**三次方**成正比：风速加倍，功率变为 8 倍。
 
@@ -2328,7 +2328,7 @@ Energy for a day uses the number of hours of full sunshine it is equal to; divid
 > **Watch out.** Sunshine varies through the day and the year, and stops at night: solar power needs storage.`,
     `阳光照射到单位面积上的功率叫**辐照强度** $I$，在地面最大约为 $1000\\ \\mathrm{W/m^2}$。面积为 $A$、效率为 $\\eta$ 的电池板输出
 
-$$P = \\eta IA，\\qquad E = Pt。$$
+$$P = \\eta IA，\\qquad E = Pt$$
 
 一天的电能按相当于满日照的小时数计算；瓦时除以 1000 得千瓦时。
 

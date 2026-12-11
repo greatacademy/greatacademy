@@ -1390,9 +1390,9 @@ A fast particle is far harder to speed up than to turn; this is why a synchrotro
       ],
       reason: t(
         `$F = eE = ${qv(F, "N")}$, so
-$$a_${along ? "\\parallel" : "\\perp"} = \\frac{F}{${along ? "\\gamma^{3}" : "\\gamma"}m} = \\frac{${sh(F)}}{${sh(along ? g ** 3 : g)} \\times ${sh(m)}} = ${qv(a, "m/s^2")}.$$`,
+$$a_${along ? "\\parallel" : "\\perp"} = \\frac{F}{${along ? "\\gamma^{3}" : "\\gamma"} m} = \\frac{${sh(F)}}{${sh(along ? g ** 3 : g)} \\times ${sh(m)}} = ${qv(a, "m/s^2")}.$$`,
         `$F = eE = ${qv(F, "N")}$，所以
-$$a_${along ? "\\parallel" : "\\perp"} = \\frac{F}{${along ? "\\gamma^{3}" : "\\gamma"}m} = \\frac{${sh(F)}}{${sh(along ? g ** 3 : g)} \\times ${sh(m)}} = ${qv(a, "m/s^2")}.$$`,
+$$a_${along ? "\\parallel" : "\\perp"} = \\frac{F}{${along ? "\\gamma^{3}" : "\\gamma"} m} = \\frac{${sh(F)}}{${sh(along ? g ** 3 : g)} \\times ${sh(m)}} = ${qv(a, "m/s^2")}.$$`,
       ),
       check: t(
         `It is ${sh(along ? g ** 3 : g)} times smaller than $F/m = ${qv(F / m, "m/s^2")}$. ✓`,

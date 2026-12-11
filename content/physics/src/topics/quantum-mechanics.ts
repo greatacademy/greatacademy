@@ -149,7 +149,7 @@ $$T = \\frac{2\\pi\\hbar}{E} = \\frac{h}{E}, \\qquad h = 4.136\\ \\mathrm{eV{\\c
 > **Watch out.** Use $h = 2\\pi\\hbar$, not $\\hbar$, for a full turn of the phase. This overall phase cannot be observed by itself; only differences of energies show up in measurements.`,
     `波函数满足**含时薛定谔方程**
 
-$$i\\hbar\\frac{\\partial\\Psi}{\\partial t} = -\\frac{\\hbar^2}{2m}\\frac{\\partial^2\\Psi}{\\partial x^2} + V\\Psi。$$
+$$i\\hbar\\frac{\\partial\\Psi}{\\partial t} = -\\frac{\\hbar^2}{2m}\\frac{\\partial^2\\Psi}{\\partial x^2} + V\\Psi$$
 
 当 $V$ 与时间无关时，分离变量得到**定态**
 
@@ -157,7 +157,7 @@ $$\\Psi(x, t) = \\psi(x)\\,e^{-iEt/\\hbar}，$$
 
 其中 $\\psi$ 满足定态方程 $H\\psi = E\\psi$。全部时间依赖只是一个相位，它转一圈用时
 
-$$T = \\frac{2\\pi\\hbar}{E} = \\frac{h}{E}, \\qquad h = 4.136\\ \\mathrm{eV{\\cdot}fs}。$$
+$$T = \\frac{2\\pi\\hbar}{E} = \\frac{h}{E}, \\qquad h = 4.136\\ \\mathrm{eV{\\cdot}fs}$$
 
 > **注意。** 相位转一整圈要用 $h = 2\\pi\\hbar$，不是 $\\hbar$。这个整体相位本身观测不到；测量中只出现能量之差。`,
   ),
@@ -604,7 +604,7 @@ For three normalized wave functions:
 > **Watch out.** $\\sigma_x$ is not $\\sqrt{\\langle x^2\\rangle}$ unless $\\langle x\\rangle = 0$: subtract $\\langle x\\rangle^2$ first.`,
     `$x$ 的**期望值** $\\langle x\\rangle = \\int x|\\psi|^2dx$ 是对许多相同系统的平均。它的弥散，即**标准差**，为
 
-$$\\sigma_x = \\sqrt{\\langle x^2\\rangle - \\langle x\\rangle^2}。$$
+$$\\sigma_x = \\sqrt{\\langle x^2\\rangle - \\langle x\\rangle^2}$$
 
 三个归一化的波函数：
 
@@ -681,7 +681,7 @@ It lies between $E_1$ and $E_2$, and it does not change in time. For an infinite
 > **Watch out.** Normalize first, and weight by the **squares** of the coefficients: $|c_n|^2$ are the probabilities.`,
     `若 $\\Psi = c_1\\psi_1 + c_2\\psi_2$，其中定态正交归一，则 $\\int|\\Psi|^2dx = |c_1|^2 + |c_2|^2$，所以把给定组合 $A(a\\psi_1 + b\\psi_2)$ 归一化，就是 $A^2(a^2 + b^2) = 1$。于是期望能量为
 
-$$\\langle H\\rangle = |c_1|^2E_1 + |c_2|^2E_2 = \\frac{a^2E_1 + b^2E_2}{a^2 + b^2}。$$
+$$\\langle H\\rangle = |c_1|^2E_1 + |c_2|^2E_2 = \\frac{a^2E_1 + b^2E_2}{a^2 + b^2}$$
 
 它介于 $E_1$ 与 $E_2$ 之间，且不随时间变化。无限深势阱中 $E_n = n^2E_1$。
 
@@ -875,7 +875,7 @@ To work out any other, act on a test function $f$, or use the rules $[A, B] = -[
 > **Watch out.** Keep operators in order: $xp \\ne px$. When you expand a commutator of products, the factors that are not commuted keep their places.`,
     `可观测量是**算符**：位置 $x$、动量 $p = -i\\hbar\\,d/dx$、能量 $H = p^2/2m + V(x)$。算符不一定对易；**对易子** $[A, B] = AB - BA$ 衡量它们相差多少。最基本的是
 
-$$[x, p] = i\\hbar。$$
+$$[x, p] = i\\hbar$$
 
 求其他对易子时，作用在试探函数 $f$ 上，或用规则 $[A, B] = -[B, A]$ 与 $[AB, C] = A[B, C] + [A, C]B$。例如 $[x, p^2] = 2i\\hbar p$，$[p, f(x)] = -i\\hbar f'(x)$。
 
@@ -923,7 +923,7 @@ $$\\langle p\\rangle = \\hbar k_0, \\qquad \\langle p^2\\rangle = \\hbar^2\\left
 
 所以 $\\sigma_p = \\hbar/2\\sigma$，$\\sigma_x\\sigma_p = \\hbar/2$，是不确定性原理允许的最小值。动能为
 
-$$\\langle T\\rangle = \\frac{\\langle p^2\\rangle}{2m} = \\frac{\\hbar^2}{2m}\\left(k_0^2 + \\frac{1}{4\\sigma^2}\\right)。$$
+$$\\langle T\\rangle = \\frac{\\langle p^2\\rangle}{2m} = \\frac{\\hbar^2}{2m}\\left(k_0^2 + \\frac{1}{4\\sigma^2}\\right)$$
 
 > **注意。** $\\langle p^2\\rangle \\ne \\langle p\\rangle^2$：即使 $k_0 = 0$，动量的弥散也贡献动能。`,
   ),
@@ -1055,7 +1055,7 @@ Useful facts: multiplying by a real function is Hermitian; $d/dx$ is **anti**-He
 > **Watch out.** Reverse the order when taking the adjoint of a product: $(xp)^\\dagger = px$, not $xp$.`,
     `可观测量在每个态中的期望值都必须是实数，这要求它的算符是**厄米**的：
 
-$$\\langle f|Qg\\rangle = \\langle Qf|g\\rangle\\ (\\text{对所有}\\ f, g), \\qquad Q^\\dagger = Q。$$
+$$\\langle f|Qg\\rangle = \\langle Qf|g\\rangle\\ (\\text{对所有}\\ f, g), \\qquad Q^\\dagger = Q$$
 
 有用的事实：乘以实函数是厄米的；$d/dx$ 是**反**厄米的（分部积分使它变号），所以 $-i\\hbar\\,d/dx$ 是厄米的；$(AB)^\\dagger = B^\\dagger A^\\dagger$，所以两个厄米算符之积只有在它们对易时才是厄米的；$i$ 乘以厄米算符是反厄米的。
 
@@ -1140,7 +1140,7 @@ The group velocity is the classical speed $\\sqrt{2K/m}$; for an electron, $v = 
 > **Watch out.** The particle travels with the **group**, at the classical speed; the phase velocity is half of it.`,
     `自由粒子的定态是平面波 $e^{i(kx - \\omega t)}$，$E = \\hbar\\omega = \\hbar^2k^2/2m$。平面波不能归一化，所以真实的粒子是**波包**，即 $k_0$ 附近许多 $k$ 的叠加。它的波纹以**相速度**运动，包络以**群速度**运动：
 
-$$v_{\\text{相}} = \\frac{\\omega}{k} = \\frac{\\hbar k}{2m}, \\qquad v_{\\text{群}} = \\frac{d\\omega}{dk} = \\frac{\\hbar k}{m} = 2v_{\\text{相}}。$$
+$$v_{\\text{相}} = \\frac{\\omega}{k} = \\frac{\\hbar k}{2m}, \\qquad v_{\\text{群}} = \\frac{d\\omega}{dk} = \\frac{\\hbar k}{m} = 2v_{\\text{相}}$$
 
 群速度就是经典速率 $\\sqrt{2K/m}$；对电子，$v = c\\sqrt{2K/m_ec^2}$，$m_ec^2 = 511\\ \\mathrm{keV}$。
 
@@ -1208,7 +1208,7 @@ The narrower the packet starts, the larger its spread of momenta $\\hbar/2\\sigm
 > **Watch out.** The correction adds in quadrature, under the square root; it does not multiply $\\sigma_0$ by $1 + \\hbar t/2m\\sigma_0^2$.`,
     `自由波包含有一定范围的动量，所以它的各部分以不同速度运动，波包扩散。初始宽度为 $\\sigma_0$ 的高斯波包在时刻 $t$ 有
 
-$$\\sigma(t) = \\sigma_0\\sqrt{1 + \\left(\\frac{\\hbar t}{2m\\sigma_0^2}\\right)^2}。$$
+$$\\sigma(t) = \\sigma_0\\sqrt{1 + \\left(\\frac{\\hbar t}{2m\\sigma_0^2}\\right)^2}$$
 
 波包开始时越窄，动量弥散 $\\hbar/2\\sigma_0$ 越大，扩散越快。电子的 $\\hbar/m_e = 0.116\\ \\mathrm{nm^2/fs}$。
 
@@ -1273,7 +1273,7 @@ The time grows as the **square** of the initial width and in proportion to the m
 > **Watch out.** Doubling means $\\sqrt{1 + u^2} = 2$, so $u = \\sqrt3$, not $u = 1$ or $u = 2$.`,
     `由 $\\sigma(t) = \\sigma_0\\sqrt{1 + (\\hbar t/2m\\sigma_0^2)^2}$，当 $\\hbar t/2m\\sigma_0^2 = \\sqrt3$ 时宽度加倍：
 
-$$t_2 = \\frac{2\\sqrt3\\,m\\sigma_0^2}{\\hbar}。$$
+$$t_2 = \\frac{2\\sqrt3\\,m\\sigma_0^2}{\\hbar}$$
 
 这个时间与初始宽度的**平方**及质量成正比，所以又重又宽的波包能更久地保持形状。电子的 $\\hbar/m_e = 0.116\\ \\mathrm{nm^2/fs}$；质子重 $1836$ 倍。
 
@@ -1384,7 +1384,7 @@ ${en}
 
 它恰有一个束缚态：
 
-$$\\psi = \\sqrt\\kappa\\,e^{-\\kappa|x|}, \\qquad \\kappa = \\frac{m\\alpha}{\\hbar^2}, \\qquad E = -\\frac{m\\alpha^2}{2\\hbar^2}。$$
+$$\\psi = \\sqrt\\kappa\\,e^{-\\kappa|x|}, \\qquad \\kappa = \\frac{m\\alpha}{\\hbar^2}, \\qquad E = -\\frac{m\\alpha^2}{2\\hbar^2}$$
 
 ${zh}
 
@@ -1446,7 +1446,7 @@ A weak well binds loosely: the particle spreads far from the spike.
 > **Watch out.** $\\kappa = m\\alpha/\\hbar^2$ has $\\hbar^2$, not $\\hbar^2/2m$, in the denominator, which is why the factor $2$ appears.`,
     `束缚态按 $e^{-\\kappa|x|}$ 衰减，所以它的大小是**衰减长度**
 
-$$\\frac1\\kappa = \\frac{\\hbar^2}{m\\alpha} = \\frac{2(\\hbar^2/2m)}{\\alpha}。$$
+$$\\frac1\\kappa = \\frac{\\hbar^2}{m\\alpha} = \\frac{2(\\hbar^2/2m)}{\\alpha}$$
 
 弱势阱束缚得松：粒子分布到离尖峰很远处。
 
@@ -1634,7 +1634,7 @@ ${en}
 {{figure 0}}`,
     `在从 $V = 0$ 到 $V = V_0$ 的势阶处，能量 $E > V_0$ 的粒子在左边的波数为 $k_1 = \\sqrt{2mE}/\\hbar$，右边为 $k_2 = \\sqrt{2m(E - V_0)}/\\hbar$。在势阶处衔接 $\\psi$ 与 $\\psi'$ 得
 
-$$R = \\left(\\frac{k_1 - k_2}{k_1 + k_2}\\right)^2, \\qquad T = \\frac{4k_1k_2}{(k_1 + k_2)^2}, \\qquad R + T = 1。$$
+$$R = \\left(\\frac{k_1 - k_2}{k_1 + k_2}\\right)^2, \\qquad T = \\frac{4k_1k_2}{(k_1 + k_2)^2}, \\qquad R + T = 1$$
 
 由于 $k$ 与动能的平方根成正比，只有比值 $k_2/k_1 = \\sqrt{(E - V_0)/E}$ 要紧，与质量无关。
 
@@ -2085,11 +2085,11 @@ $$a_+\\psi_n = \\sqrt{n + 1}\\,\\psi_{n+1}, \\qquad a_-\\psi_n = \\sqrt{n}\\,\\p
 > **Watch out.** Raising carries $\\sqrt{n + 1}$ and lowering $\\sqrt n$, square roots, not $n$ itself.`,
     `对振子 $H = \\dfrac{p^2}{2m} + \\dfrac12m\\omega^2x^2$，定义**升降算符**
 
-$$a_\\pm = \\frac{1}{\\sqrt{2\\hbar m\\omega}}(\\mp ip + m\\omega x), \\qquad [a_-, a_+] = 1, \\qquad H = \\hbar\\omega\\left(a_+a_- + \\tfrac12\\right)。$$
+$$a_\\pm = \\frac{1}{\\sqrt{2\\hbar m\\omega}}(\\mp ip + m\\omega x), \\qquad [a_-, a_+] = 1, \\qquad H = \\hbar\\omega\\left(a_+a_- + \\tfrac12\\right)$$
 
 由于 $[H, a_\\pm] = \\pm\\hbar\\omega\\,a_\\pm$，$a_+$ 使能量升高 $\\hbar\\omega$，$a_-$ 使它降低。阶梯必须在底部终止，$a_-\\psi_0 = 0$，由此得 $E_n = (n + \\tfrac12)\\hbar\\omega$ 以及
 
-$$a_+\\psi_n = \\sqrt{n + 1}\\,\\psi_{n+1}, \\qquad a_-\\psi_n = \\sqrt{n}\\,\\psi_{n-1}。$$
+$$a_+\\psi_n = \\sqrt{n + 1}\\,\\psi_{n+1}, \\qquad a_-\\psi_n = \\sqrt{n}\\,\\psi_{n-1}$$
 
 > **注意。** 升算符带 $\\sqrt{n + 1}$，降算符带 $\\sqrt n$，是平方根，不是 $n$ 本身。`,
   ),
@@ -2137,7 +2137,7 @@ $$x^2 = \\frac{\\hbar}{2m\\omega}\\left(a_+^2 + a_+a_- + a_-a_+ + a_-^2\\right)�
 
 只有中间两项使 $\\psi_n$ 保持不变：$a_+a_- \\to n$，$a_-a_+ \\to n + 1$。所以 $\\langle x\\rangle = 0$，且
 
-$$\\sigma_x^2 = \\langle x^2\\rangle = \\left(n + \\tfrac12\\right)\\frac{\\hbar}{m\\omega}。$$
+$$\\sigma_x^2 = \\langle x^2\\rangle = \\left(n + \\tfrac12\\right)\\frac{\\hbar}{m\\omega}$$
 
 对电子，$\\dfrac{\\hbar}{m\\omega} = \\dfrac{\\hbar^2}{m\\,\\hbar\\omega} = \\dfrac{2(\\hbar^2/2m)}{\\hbar\\omega}$，其中 $\\hbar^2/2m = 0.0381\\ \\mathrm{eV{\\cdot}nm^2}$。
 
@@ -2202,7 +2202,7 @@ The centre of the packet swings at the classical frequency $\\omega$. For an ele
 > **Watch out.** Normalize first: for $A(a\\psi_0 + b\\psi_1)$, $c_0c_1 = ab/(a^2 + b^2)$. The factor $2$ comes from the two cross terms.`,
     `实系数 $c_0, c_1$ 的叠加 $\\Psi = c_0\\psi_0e^{-i\\omega t/2} + c_1\\psi_1e^{-3i\\omega t/2}$ 不是定态。由 $x = \\sqrt{\\hbar/2m\\omega}\\,(a_+ + a_-)$，只有 $\\langle\\psi_0|x|\\psi_1\\rangle = \\langle\\psi_1|x|\\psi_0\\rangle = \\sqrt{\\hbar/2m\\omega}$ 两项留下，所以
 
-$$\\langle x\\rangle(t) = 2c_0c_1\\sqrt{\\frac{\\hbar}{2m\\omega}}\\cos\\omega t。$$
+$$\\langle x\\rangle(t) = 2c_0c_1\\sqrt{\\frac{\\hbar}{2m\\omega}}\\cos\\omega t$$
 
 波包中心以经典频率 $\\omega$ 摆动。对电子，$\\dfrac{\\hbar}{2m\\omega} = \\dfrac{\\hbar^2/2m}{\\hbar\\omega}$。
 
@@ -2893,11 +2893,11 @@ The same holds for spin: $\\sigma_{S_x}\\sigma_{S_y} \\ge \\tfrac12\\hbar|\\lang
 > **Watch out.** The bound depends on the state through $\\langle[A, B]\\rangle$; it is not a fixed number unless the commutator is a constant.`,
     `对任意两个可观测量，**广义不确定性原理**指出
 
-$$\\sigma_A\\sigma_B \\ge \\left|\\frac{1}{2i}\\langle[A, B]\\rangle\\right|。$$
+$$\\sigma_A\\sigma_B \\ge \\left|\\frac{1}{2i}\\langle[A, B]\\rangle\\right|$$
 
 由 $[x, p] = i\\hbar$ 得 $\\sigma_x\\sigma_p \\ge \\hbar/2$。对角动量 $[L_x, L_y] = i\\hbar L_z$，所以在态 $|l, m\\rangle$ 中
 
-$$\\sigma_{L_x}\\sigma_{L_y} \\ge \\tfrac12\\hbar|\\langle L_z\\rangle| = \\tfrac12|m|\\hbar^2。$$
+$$\\sigma_{L_x}\\sigma_{L_y} \\ge \\tfrac12\\hbar|\\langle L_z\\rangle| = \\tfrac12|m|\\hbar^2$$
 
 自旋也一样：$\\sigma_{S_x}\\sigma_{S_y} \\ge \\tfrac12\\hbar|\\langle S_z\\rangle|$；对 $\\sqrt p\\,|{\\uparrow}\\rangle + \\sqrt{1 - p}\\,|{\\downarrow}\\rangle$，$\\langle S_z\\rangle = (2p - 1)\\hbar/2$。
 
@@ -3163,11 +3163,11 @@ Expectation values obey Newton's laws on average. Applied to $Q$ itself, the gen
 > **Watch out.** $\\langle V'(x)\\rangle$ is generally not $V'(\\langle x\\rangle)$; they agree only when $V$ is at most quadratic.`,
     `对任意可观测量，
 
-$$\\frac{d\\langle Q\\rangle}{dt} = \\frac{i}{\\hbar}\\langle[H, Q]\\rangle + \\left\\langle\\frac{\\partial Q}{\\partial t}\\right\\rangle。$$
+$$\\frac{d\\langle Q\\rangle}{dt} = \\frac{i}{\\hbar}\\langle[H, Q]\\rangle + \\left\\langle\\frac{\\partial Q}{\\partial t}\\right\\rangle$$
 
 所以与 $H$ 对易且不显含时间的量守恒。对 $H = p^2/2m + V(x)$，这给出**埃伦费斯特定理**：
 
-$$\\frac{d\\langle x\\rangle}{dt} = \\frac{\\langle p\\rangle}{m}, \\qquad \\frac{d\\langle p\\rangle}{dt} = -\\left\\langle\\frac{\\partial V}{\\partial x}\\right\\rangle。$$
+$$\\frac{d\\langle x\\rangle}{dt} = \\frac{\\langle p\\rangle}{m}, \\qquad \\frac{d\\langle p\\rangle}{dt} = -\\left\\langle\\frac{\\partial V}{\\partial x}\\right\\rangle$$
 
 期望值平均而言遵守牛顿定律。把广义不确定性原理用于 $Q$ 本身，得 $\\sigma_H\\,\\Delta t \\ge \\hbar/2$。
 
@@ -3301,7 +3301,7 @@ For an electron, $\\dfrac{\\pi^2\\hbar^2}{2m} = 0.376\\ \\mathrm{eV{\\cdot}nm^2}
 > **Watch out.** Divide each $n^2$ by the **square** of its own side; the energy is a sum of three terms, not a product.`,
     `在边长为 $L_x$、$L_y$、$L_z$ 且壁无限高的长方体盒中，分离出的三个方程给出
 
-$$E = \\frac{\\pi^2\\hbar^2}{2m}\\left(\\frac{n_x^2}{L_x^2} + \\frac{n_y^2}{L_y^2} + \\frac{n_z^2}{L_z^2}\\right)。$$
+$$E = \\frac{\\pi^2\\hbar^2}{2m}\\left(\\frac{n_x^2}{L_x^2} + \\frac{n_y^2}{L_y^2} + \\frac{n_z^2}{L_z^2}\\right)$$
 
 对电子，$\\dfrac{\\pi^2\\hbar^2}{2m} = 0.376\\ \\mathrm{eV{\\cdot}nm^2}$，即 $1\\ \\mathrm{nm}$ 势阱的基态能量。每个方向贡献自己的一维能量；长边贡献最小。
 
@@ -3394,7 +3394,7 @@ In an infinite spherical well of radius $a$, $R$ is a spherical Bessel function 
 > **Watch out.** Only for $l = 0$ are the zeros $n\\pi$; for higher $l$ the centrifugal barrier pushes them up.`,
     `对中心势 $V(r)$，在球坐标中分离变量：$\\psi = R(r)Y_l^m(\\theta, \\phi)$。令 $u = rR$，**径向方程**是多了离心项的一维方程：
 
-$$-\\frac{\\hbar^2}{2m}u'' + \\left[V + \\frac{\\hbar^2}{2m}\\frac{l(l + 1)}{r^2}\\right]u = Eu。$$
+$$-\\frac{\\hbar^2}{2m}u'' + \\left[V + \\frac{\\hbar^2}{2m}\\frac{l(l + 1)}{r^2}\\right]u = Eu$$
 
 在半径为 $a$ 的无限深球形势阱中，$R$ 是球贝塞尔函数 $j_l(kr)$，由 $j_l(ka) = 0$ 得 $E = \\dfrac{\\hbar^2}{2m}\\dfrac{z_{nl}^2}{a^2}$，零点为
 
@@ -3545,11 +3545,11 @@ $$\\cos\\theta = \\frac{m}{\\sqrt{l(l + 1)}}.$$
 > **Watch out.** The length is $\\sqrt{l(l + 1)}\\,\\hbar$, larger than $l\\hbar$, so even for $m = l$ the vector never points straight up.`,
     `轨道角动量 $\\mathbf L = \\mathbf r \\times \\mathbf p$ 的分量互不对易，$[L_x, L_y] = i\\hbar L_z$ 及其轮换，但每个分量都与 $L^2$ 对易。所以 $L^2$ 与 $L_z$ 可以同时确定：
 
-$$L^2 = l(l + 1)\\hbar^2, \\qquad L_z = m\\hbar, \\qquad m = -l, \\ldots, l。$$
+$$L^2 = l(l + 1)\\hbar^2, \\qquad L_z = m\\hbar, \\qquad m = -l, \\ldots, l$$
 
 在**矢量模型**中，$\\mathbf L$ 长 $\\sqrt{l(l + 1)}\\,\\hbar$，位于绕 $z$ 轴的圆锥上，夹角为
 
-$$\\cos\\theta = \\frac{m}{\\sqrt{l(l + 1)}}。$$
+$$\\cos\\theta = \\frac{m}{\\sqrt{l(l + 1)}}$$
 
 {{figure 0}}
 
@@ -3615,7 +3615,7 @@ The vector spins round its cone: whatever is not in $L_z$ is shared equally by $
 > **Watch out.** Divide by $2$: $L^2 - L_z^2$ is shared between **two** components.`,
     `在态 $|l, m\\rangle$ 中，分量 $L_x$ 与 $L_y$ 不确定。写成 $L_x = (L_+ + L_-)/2$，升降算符改变 $m$，得 $\\langle L_x\\rangle = \\langle L_y\\rangle = 0$。由对称性 $\\langle L_x^2\\rangle = \\langle L_y^2\\rangle$，而 $L_x^2 + L_y^2 = L^2 - L_z^2$，所以
 
-$$\\sigma_{L_x} = \\sqrt{\\langle L_x^2\\rangle} = \\hbar\\sqrt{\\frac{l(l + 1) - m^2}{2}}。$$
+$$\\sigma_{L_x} = \\sqrt{\\langle L_x^2\\rangle} = \\hbar\\sqrt{\\frac{l(l + 1) - m^2}{2}}$$
 
 矢量绕着它的圆锥转：不在 $L_z$ 中的部分由 $L_x$ 与 $L_y$ 平分。
 
@@ -3790,7 +3790,7 @@ The ladder ends at $m = \\pm l$, giving $L^2 = l(l + 1)\\hbar^2$ and $2l + 1$ va
 > **Watch out.** Only $L^2$ and one component can be sharp together; the other two components stay uncertain.`,
     `由 $[L_x, L_y] = i\\hbar L_z$（及其轮换）和 $[L^2, L_i] = 0$，升降算符 $L_\\pm = L_x \\pm iL_y$ 使 $m$ 升高或降低：
 
-$$L_\\pm Y_l^m = \\hbar\\sqrt{l(l + 1) - m(m \\pm 1)}\\,Y_l^{m\\pm1}。$$
+$$L_\\pm Y_l^m = \\hbar\\sqrt{l(l + 1) - m(m \\pm 1)}\\,Y_l^{m\\pm1}$$
 
 阶梯止于 $m = \\pm l$，给出 $L^2 = l(l + 1)\\hbar^2$ 与 $2l + 1$ 个 $m$ 值。在球坐标中 $L_z = -i\\hbar\\,\\partial/\\partial\\phi$，本征函数是**球谐函数** $Y_l^m \\propto e^{im\\phi}P_l^m(\\cos\\theta)$，宇称为 $(-1)^l$。
 
@@ -3857,11 +3857,11 @@ $$P(+\\tfrac\\hbar2) = \\cos^2\\tfrac\\theta2, \\qquad P(-\\tfrac\\hbar2) = \\si
 > **Watch out.** Use the **half** angle: perpendicular axes, $\\theta = 90°$, give $\\tfrac12$ each, and opposite axes, $\\theta = 180°$, give $0$ and $1$.`,
     `自旋 ½ 粒子沿任何轴都有两个态 $\\pm\\hbar/2$。沿与 $z$ 轴夹角为 $\\theta$（在 $xz$ 平面内）的单位矢量自旋向上的态为
 
-$$|{\\uparrow_n}\\rangle = \\cos\\tfrac\\theta2\\,|{\\uparrow}\\rangle + \\sin\\tfrac\\theta2\\,|{\\downarrow}\\rangle。$$
+$$|{\\uparrow_n}\\rangle = \\cos\\tfrac\\theta2\\,|{\\uparrow}\\rangle + \\sin\\tfrac\\theta2\\,|{\\downarrow}\\rangle$$
 
 所以若自旋沿 $z$ 向上，沿倾斜轴测量得
 
-$$P(+\\tfrac\\hbar2) = \\cos^2\\tfrac\\theta2, \\qquad P(-\\tfrac\\hbar2) = \\sin^2\\tfrac\\theta2。$$
+$$P(+\\tfrac\\hbar2) = \\cos^2\\tfrac\\theta2, \\qquad P(-\\tfrac\\hbar2) = \\sin^2\\tfrac\\theta2$$
 
 > **注意。** 要用**半**角：互相垂直的轴 $\\theta = 90°$ 各给 $\\tfrac12$，相反的轴 $\\theta = 180°$ 给 $0$ 与 $1$。`,
   ),
@@ -3927,11 +3927,11 @@ $$\\langle S_z\\rangle = \\frac\\hbar2\\,\\frac{a^2 - b^2}{a^2 + b^2}, \\qquad \
 > **Watch out.** Divide by $a^2 + b^2$ to normalize, and keep the $\\hbar/2$ of spin ½.`,
     `自旋 ½ 的态是二分量**旋量** $\\chi = \\begin{pmatrix}a\\\\b\\end{pmatrix}$，$|a|^2 + |b|^2 = 1$；自旋算符 $\\mathbf S = \\tfrac\\hbar2\\boldsymbol\\sigma$，泡利矩阵为
 
-$$\\sigma_x = \\begin{pmatrix}0 & 1\\\\ 1 & 0\\end{pmatrix}, \\quad \\sigma_y = \\begin{pmatrix}0 & -i\\\\ i & 0\\end{pmatrix}, \\quad \\sigma_z = \\begin{pmatrix}1 & 0\\\\ 0 & -1\\end{pmatrix}。$$
+$$\\sigma_x = \\begin{pmatrix}0 & 1\\\\ 1 & 0\\end{pmatrix}, \\quad \\sigma_y = \\begin{pmatrix}0 & -i\\\\ i & 0\\end{pmatrix}, \\quad \\sigma_z = \\begin{pmatrix}1 & 0\\\\ 0 & -1\\end{pmatrix}$$
 
 对尚未归一化的实数 $a$、$b$，
 
-$$\\langle S_z\\rangle = \\frac\\hbar2\\,\\frac{a^2 - b^2}{a^2 + b^2}, \\qquad \\langle S_x\\rangle = \\frac\\hbar2\\,\\frac{2ab}{a^2 + b^2}。$$
+$$\\langle S_z\\rangle = \\frac\\hbar2\\,\\frac{a^2 - b^2}{a^2 + b^2}, \\qquad \\langle S_x\\rangle = \\frac\\hbar2\\,\\frac{2ab}{a^2 + b^2}$$
 
 > **注意。** 要除以 $a^2 + b^2$ 来归一化，并保留自旋 ½ 的 $\\hbar/2$。`,
   ),
@@ -4100,7 +4100,7 @@ Each squares to $1$, has trace $0$ and eigenvalues $\\pm1$; $\\sigma_x\\sigma_y 
 > **Watch out.** $S = \\tfrac\\hbar2\\sigma$: the factor $\\tfrac12$ turns $[\\sigma_x, \\sigma_y] = 2i\\sigma_z$ into $[S_x, S_y] = i\\hbar S_z$.`,
     `自旋是没有轨道运动作为背景的角动量。对自旋 $s = \\tfrac12$，态构成二维空间，$\\mathbf S = \\tfrac\\hbar2\\boldsymbol\\sigma$，其中
 
-$$\\sigma_x = \\begin{pmatrix}0 & 1\\\\ 1 & 0\\end{pmatrix}, \\quad \\sigma_y = \\begin{pmatrix}0 & -i\\\\ i & 0\\end{pmatrix}, \\quad \\sigma_z = \\begin{pmatrix}1 & 0\\\\ 0 & -1\\end{pmatrix}。$$
+$$\\sigma_x = \\begin{pmatrix}0 & 1\\\\ 1 & 0\\end{pmatrix}, \\quad \\sigma_y = \\begin{pmatrix}0 & -i\\\\ i & 0\\end{pmatrix}, \\quad \\sigma_z = \\begin{pmatrix}1 & 0\\\\ 0 & -1\\end{pmatrix}$$
 
 每个矩阵平方为 $1$，迹为 $0$，本征值为 $\\pm1$；$\\sigma_x\\sigma_y = i\\sigma_z$ 及其轮换。所以 $[S_x, S_y] = i\\hbar S_z$，每个分量的本征值为 $\\pm\\hbar/2$，$S^2 = \\tfrac34\\hbar^2$。
 
@@ -4168,7 +4168,7 @@ That is $2\\min(j_1, j_2) + 1$ values. Counting states checks it: $\\sum_j(2j + 
 > **Watch out.** Steps are of one, even for half-whole numbers: $\\tfrac32$ and $1$ give $j = \\tfrac52, \\tfrac32, \\tfrac12$.`,
     `两个角动量 $j_1$ 与 $j_2$ 合成 $\\mathbf J = \\mathbf J_1 + \\mathbf J_2$ 时，总量子数以整数步长取从 $|j_1 - j_2|$ 到 $j_1 + j_2$ 的每个值：
 
-$$j = j_1 + j_2,\\ j_1 + j_2 - 1,\\ \\ldots,\\ |j_1 - j_2|。$$
+$$j = j_1 + j_2,\\ j_1 + j_2 - 1,\\ \\ldots,\\ |j_1 - j_2|$$
 
 共 $2\\min(j_1, j_2) + 1$ 个值。数态可以验证：$\\sum_j(2j + 1) = (2j_1 + 1)(2j_2 + 1)$。
 
@@ -4231,7 +4231,7 @@ This is how spin-orbit coupling $\\propto \\mathbf L\\cdot\\mathbf S$ splits a l
 > **Watch out.** Use $j(j + 1)$, not $j^2$, and halve the difference.`,
     `把 $\\mathbf J = \\mathbf J_1 + \\mathbf J_2$ 平方得 $J^2 = J_1^2 + J_2^2 + 2\\mathbf J_1\\cdot\\mathbf J_2$，所以在 $j$ 确定的态中
 
-$$\\langle\\mathbf J_1\\cdot\\mathbf J_2\\rangle = \\frac{\\hbar^2}{2}\\left[j(j + 1) - j_1(j_1 + 1) - j_2(j_2 + 1)\\right]。$$
+$$\\langle\\mathbf J_1\\cdot\\mathbf J_2\\rangle = \\frac{\\hbar^2}{2}\\left[j(j + 1) - j_1(j_1 + 1) - j_2(j_2 + 1)\\right]$$
 
 自旋-轨道耦合 $\\propto \\mathbf L\\cdot\\mathbf S$ 正是这样按 $j$ 劈裂能级；两个自旋 ½ 在三重态中给出 $\\tfrac14\\hbar^2$，在单态中给出 $-\\tfrac34\\hbar^2$。
 
@@ -4293,7 +4293,7 @@ In each case $P({\\downarrow}) = 1 - P({\\uparrow})$.
 > **Watch out.** The two values of $j$ swap the roles of up and down. Check at the top: $j = l + \\tfrac12$, $m_j = j$ is purely spin up.`,
     `轨道 $l$ 与自旋 $\\tfrac12$ 合成 $j = l \\pm \\tfrac12$。态 $|j, m_j\\rangle$ 是 $|m_l = m_j - \\tfrac12\\rangle|{\\uparrow}\\rangle$ 与 $|m_l = m_j + \\tfrac12\\rangle|{\\downarrow}\\rangle$ 的混合，其**克莱布什-戈尔丹**系数的平方给出
 
-$$P({\\uparrow}) = \\frac{l + m_j + \\tfrac12}{2l + 1}\\ (j = l + \\tfrac12), \\qquad P({\\uparrow}) = \\frac{l - m_j + \\tfrac12}{2l + 1}\\ (j = l - \\tfrac12)。$$
+$$P({\\uparrow}) = \\frac{l + m_j + \\tfrac12}{2l + 1}\\ (j = l + \\tfrac12), \\qquad P({\\uparrow}) = \\frac{l - m_j + \\tfrac12}{2l + 1}\\ (j = l - \\tfrac12)$$
 
 每种情形 $P({\\downarrow}) = 1 - P({\\uparrow})$。
 
@@ -4395,7 +4395,7 @@ For the electron $f/B = 28.0\\ \\mathrm{GHz/T}$ (electron spin resonance); for t
 > **Watch out.** $\\omega$ in $\\mathrm{rad/s}$ is $2\\pi$ times $f$ in $\\mathrm{Hz}$; the figures $28.0$ and $42.58$ are already frequencies $f$.`,
     `磁场 $\\mathbf B = B\\hat z$ 中的自旋有 $H = -\\gamma B S_z$，$\\gamma$ 是它的**旋磁比**。两个能量 $\\mp\\tfrac12\\gamma B\\hbar$ 相差 $\\hbar\\gamma B$，$\\langle\\mathbf S\\rangle$ 以**拉莫尔频率**绕 $\\mathbf B$ 进动：
 
-$$\\omega = \\gamma B, \\qquad f = \\frac{\\gamma B}{2\\pi}。$$
+$$\\omega = \\gamma B, \\qquad f = \\frac{\\gamma B}{2\\pi}$$
 
 电子的 $f/B = 28.0\\ \\mathrm{GHz/T}$（电子自旋共振）；质子的 $f/B = 42.58\\ \\mathrm{MHz/T}$（磁共振成像）。
 
@@ -4455,7 +4455,7 @@ The expectation value $\\langle S_x\\rangle = \\tfrac\\hbar2\\cos\\omega t$ turn
 > **Watch out.** Use $\\omega t/2$ in the probability, with $\\omega t$ in radians.`,
     `沿 $x$ 自旋向上的态 $\\chi(0) = \\tfrac{1}{\\sqrt2}(1, 1)$ 处于沿 $z$ 的磁场中。两个分量获得相反的相位 $e^{\\pm i\\omega t/2}$，所以
 
-$$\\chi(t) = \\frac{1}{\\sqrt2}\\begin{pmatrix}e^{i\\omega t/2}\\\\ e^{-i\\omega t/2}\\end{pmatrix}, \\qquad P(S_x = +\\tfrac\\hbar2) = \\cos^2\\frac{\\omega t}{2}。$$
+$$\\chi(t) = \\frac{1}{\\sqrt2}\\begin{pmatrix}e^{i\\omega t/2}\\\\ e^{-i\\omega t/2}\\end{pmatrix}, \\qquad P(S_x = +\\tfrac\\hbar2) = \\cos^2\\frac{\\omega t}{2}$$
 
 期望值 $\\langle S_x\\rangle = \\tfrac\\hbar2\\cos\\omega t$ 以整角 $\\omega t$ 转动，而概率用半角。
 

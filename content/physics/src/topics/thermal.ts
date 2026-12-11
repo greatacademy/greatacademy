@@ -207,11 +207,11 @@ The area is found by counting the squares of a grid under the film (more than ha
 > **Watch out.** Use the volume of **pure oil** in a drop, not the volume of the drop, and change $\\mathrm{mL}$ to $\\mathrm{m^3}$ ($10^{-6}$) and $\\mathrm{cm^2}$ to $\\mathrm{m^2}$ ($10^{-4}$).`,
     `**油酸**滴在水面上会散开成**单分子油膜**。知道油酸的体积 $V$ 和油膜面积 $S$，分子直径约为
 
-$$d = \\frac{V}{S}。$$
+$$d = \\frac{V}{S}$$
 
 纯油酸散开面积太大，所以先用酒精稀释，比如 1 mL 油酸配成 1000 mL 溶液。数出 1 mL 溶液有多少滴，一滴中纯油酸的体积是
 
-$$V = \\frac{1\\ \\mathrm{mL}}{\\text{每毫升的滴数}} \\times \\frac{1}{1000}。$$
+$$V = \\frac{1\\ \\mathrm{mL}}{\\text{每毫升的滴数}} \\times \\frac{1}{1000}$$
 
 油膜面积通过数坐标纸上的方格得到（超过半格算一格，不足半格舍去）。结果的数量级是 $10^{-10}\\ \\mathrm{m}$。
 
@@ -280,7 +280,7 @@ In a **gas** the molecules are far apart, and $V_\\mathrm{mol}/N_\\mathrm{A}$ is
 > **Watch out.** For a gas, $V_\\mathrm{mol}/N_\\mathrm{A}$ gives the spacing, never the size of a molecule.`,
     `**固体和液体**的分子紧密排列，每个分子平均占有的体积就是
 
-$$V_0 = \\frac{V_\\mathrm{mol}}{N_\\mathrm{A}} = \\frac{M}{\\rho N_\\mathrm{A}}。$$
+$$V_0 = \\frac{V_\\mathrm{mol}}{N_\\mathrm{A}} = \\frac{M}{\\rho N_\\mathrm{A}}$$
 
 把分子看成小**立方体**，分子大小 $d = \\sqrt[3]{V_0}$。
 
@@ -978,7 +978,7 @@ So $27\\ ^\\circ\\mathrm{C}$ is $300.15\\ \\mathrm{K}$ (about $300\\ \\mathrm{K}
 > **Watch out.** A temperature **difference** is the same number in K and in °C; do not add 273 to it.`,
     `**热力学温度** $T$ 的单位是**开尔文**（K），它以**绝对零度** $-273.15\\ ^\\circ\\mathrm{C}$ 为起点；绝对零度只能无限接近，不能达到。每 1 K 与 1 °C 大小相同：
 
-$$T = t + 273.15\\ \\mathrm{K}。$$
+$$T = t + 273.15\\ \\mathrm{K}$$
 
 所以 $27\\ ^\\circ\\mathrm{C}$ 是 $300.15\\ \\mathrm{K}$（约 $300\\ \\mathrm{K}$）；温度**变化** 1 °C 就是变化 1 K：$\\Delta T = \\Delta t$。
 
@@ -1929,7 +1929,7 @@ Halve the volume and the pressure doubles. Any units may be used, as long as eac
 > **Watch out.** The law needs the mass and the temperature to stay fixed; check that the gas neither leaks nor is heated.`,
     `**一定质量**的气体在**温度不变**时（**等温变化**），压强与体积成反比，这就是**玻意耳定律**：
 
-$$p_1V_1 = p_2V_2。$$
+$$p_1V_1 = p_2V_2$$
 
 体积减半，压强加倍。只要同一个量两边单位相同，用什么单位都可以。
 
@@ -2323,7 +2323,7 @@ $$\\frac{p_1}{T_1} = \\frac{p_2}{T_2}.$$
 > **Watch out.** Use kelvin, never Celsius: from $27\\ ^\\circ\\mathrm{C}$ to $54\\ ^\\circ\\mathrm{C}$ the pressure does not double.`,
     `**一定质量**的气体在**体积不变**时（**等容变化**），压强与**热力学温度**成正比：
 
-$$\\frac{p_1}{T_1} = \\frac{p_2}{T_2}。$$
+$$\\frac{p_1}{T_1} = \\frac{p_2}{T_2}$$
 
 这就是**查理定律**（英文教材常称盖-吕萨克定律或阿蒙东定律）。这里取 $T = t + 273\\ \\mathrm{K}$。
 
@@ -2429,7 +2429,7 @@ $$\\frac{V_1}{T_1} = \\frac{V_2}{T_2}.$$
 > **Watch out.** As with constant volume, use kelvin: the volume is proportional to $T$, not to $t$.`,
     `**一定质量**的气体在**压强不变**时（**等压变化**），体积与**热力学温度**成正比：
 
-$$\\frac{V_1}{T_1} = \\frac{V_2}{T_2}。$$
+$$\\frac{V_1}{T_1} = \\frac{V_2}{T_2}$$
 
 这就是**盖-吕萨克定律**（英文教材通常称查理定律）。活塞可自由移动的气缸中的气体、开着窗的房间里的空气，都是等压变化。取 $T = t + 273\\ \\mathrm{K}$。
 
@@ -2668,7 +2668,7 @@ Each of the three laws is the special case with one quantity fixed. Use kelvin f
 > **Watch out.** Write the three quantities of each state in a table first, then solve for the one that is missing.`,
     `一定质量的气体压强、体积、温度都变化时，三个实验定律合成**理想气体状态方程**：
 
-$$\\frac{p_1V_1}{T_1} = \\frac{p_2V_2}{T_2}。$$
+$$\\frac{p_1V_1}{T_1} = \\frac{p_2V_2}{T_2}$$
 
 三个实验定律都是它在某个量不变时的特例。$T$ 用热力学温度（这里取 $T = t + 273\\ \\mathrm{K}$）；$p$、$V$ 两边单位一致即可。
 
@@ -2783,7 +2783,7 @@ An **ideal gas** obeys the gas laws exactly: its molecules have no size and exer
 > **Watch out.** $1\\ \\mathrm{L} = 10^{-3}\\ \\mathrm{m^3}$; using litres with $R = 8.31$ gives an answer a thousand times wrong.`,
     `$n$ 摩尔**理想气体**满足
 
-$$pV = nRT，\\qquad R = 8.31\\ \\mathrm{J/(mol \\cdot K)}。$$
+$$pV = nRT，\\qquad R = 8.31\\ \\mathrm{J/(mol \\cdot K)}$$
 
 要用**国际单位**：$p$ 用 Pa，$V$ 用 m³，$T$ 用 K，这样 $pV$ 的单位是 J。
 
@@ -3227,7 +3227,7 @@ $$p_1L_1 = p_2L_2.$$
 > **Watch out.** The mercury column keeps its length $h$; only its position changes and with it the pressure.`,
     `缓慢转动封有空气的玻璃管时温度不变，空气遵守**玻意耳定律**。管子粗细均匀，体积与空气柱长度 $L$ 成正比：
 
-$$p_1L_1 = p_2L_2。$$
+$$p_1L_1 = p_2L_2$$
 
 1. 由水银柱求出每个位置时的压强：$p_0 + h$、$p_0 - h$ 或 $p_0$。
 2. 再求 $L_2 = \\dfrac{p_1L_1}{p_2}$。
@@ -3997,7 +3997,7 @@ AP Physics writes the same law as $\\Delta U = Q + W$, with $W$ also the work do
 > **Watch out.** Decide each sign from the words before substituting: "does work" is negative, "work is done on it" is positive.`,
     `系统内能的改变等于外界对它做的**功**与它吸收的**热量**之和，这就是**热力学第一定律**：
 
-$$\\Delta U = W + Q。$$
+$$\\Delta U = W + Q$$
 
 符号规定：
 
@@ -4840,11 +4840,11 @@ $$\\eta_\\mathrm{max} = 1 - \\frac{T_\\mathrm{c}}{T_\\mathrm{h}}, \\quad T \\tex
 > **Watch out.** $Q_\\mathrm{c}$ can never be zero: no engine turns all its heat into work.`,
     `**热机**从高温热源吸收热量 $Q_\\mathrm{h}$，对外做功 $W$，其余热量 $Q_\\mathrm{c}$ 必须放给低温热源：$Q_\\mathrm{h} = W + Q_\\mathrm{c}$。热机**效率**为
 
-$$\\eta = \\frac{W}{Q_\\mathrm{h}} = 1 - \\frac{Q_\\mathrm{c}}{Q_\\mathrm{h}}。$$
+$$\\eta = \\frac{W}{Q_\\mathrm{h}} = 1 - \\frac{Q_\\mathrm{c}}{Q_\\mathrm{h}}$$
 
 工作在温度 $T_\\mathrm{h}$ 和 $T_\\mathrm{c}$ 之间的热机，效率不可能超过理想的**卡诺**热机：
 
-$$\\eta_\\mathrm{max} = 1 - \\frac{T_\\mathrm{c}}{T_\\mathrm{h}}，\\quad T \\text{ 用热力学温度}。$$
+$$\\eta_\\mathrm{max} = 1 - \\frac{T_\\mathrm{c}}{T_\\mathrm{h}}，\\quad T \\text{ 用热力学温度}$$
 
 > **注意。** $Q_\\mathrm{c}$ 不可能为零：没有热机能把吸收的热量全部变成功。`,
   ),

@@ -324,7 +324,7 @@ Heat is lost and the burning is incomplete, so this is **smaller** than the true
 
 > **Watch out.** Turn the fuel's grams into kilograms, and use the **rise** $\\Delta t$, not the final temperature.`,
     `如果燃料放出的热量全部被水吸收，水吸收的热量就等于燃料放出的热量：
-$$c_{水} m_{水} \\Delta t = m_{燃} q,\\qquad q = \\dfrac{c_{水} m_{水} \\Delta t}{m_{燃}}。$$
+$$c_{水} m_{水} \\Delta t = m_{燃} q,\\qquad q = \\dfrac{c_{水} m_{水} \\Delta t}{m_{燃}}$$
 燃烧 $2\\ \\mathrm{g}$ 燃料使 $0.2\\ \\mathrm{kg}$ 水升温 $50\\ ^{\\circ}\\mathrm{C}$：$Q = 4.2 \\times 10^{3} \\times 0.2 \\times 50 = 4.2 \\times 10^{4}\\ \\mathrm{J}$，所以 $q = \\dfrac{4.2 \\times 10^{4}}{0.002} = 2.1 \\times 10^{7}\\ \\mathrm{J/kg}$。
 
 由于有热量损失，燃料也没有完全燃烧，这样测得的热值比真实值**偏小**。
@@ -357,7 +357,7 @@ $$c_{水} m_{水} \\Delta t = m_{燃} q,\\qquad q = \\dfrac{c_{水} m_{水} \\De
 $$q = \\dfrac{Q}{m} = \\dfrac{${show(Qw)}}{${show(mf)}} = ${qty(q, "J/kg")}.$$
 The true heat value is larger: heat was lost to the air and the beaker.`,
           `水吸收的热量 $Q = c m \\Delta t = 4.2 \\times 10^{3} \\times ${c.mw} \\times ${show(dt)} = ${qty(Qw, "J")}$。燃料的质量为 $${show(mf)}\\ \\mathrm{kg}$，所以
-$$q = \\dfrac{Q}{m} = \\dfrac{${show(Qw)}}{${show(mf)}} = ${qty(q, "J/kg")}。$$
+$$q = \\dfrac{Q}{m} = \\dfrac{${show(Qw)}}{${show(mf)}} = ${qty(q, "J/kg")}$$
 由于有热量散失到空气和烧杯中，真实的热值比这个大。`,
         ),
         t(
@@ -394,7 +394,7 @@ If fuel A, with $q_A = 3.0 \\times 10^{7}\\ \\mathrm{J/kg}$, warms its water by 
 
 > **Watch out.** Compare the **rises**, final temperature minus starting temperature, not the final temperatures.`,
     `质量相同的两种燃料分别加热质量相同的水时，放出的热量之比等于水升高的温度之比，热值之比也是如此：
-$$\\dfrac{q_B}{q_A} = \\dfrac{\\Delta t_B}{\\Delta t_A}。$$
+$$\\dfrac{q_B}{q_A} = \\dfrac{\\Delta t_B}{\\Delta t_A}$$
 热值 $q_A = 3.0 \\times 10^{7}\\ \\mathrm{J/kg}$ 的燃料 A 使水升温 $20\\ ^{\\circ}\\mathrm{C}$，燃料 B 使水升温 $30\\ ^{\\circ}\\mathrm{C}$，则 $q_B = 3.0 \\times 10^{7} \\times \\dfrac{30}{20} = 4.5 \\times 10^{7}\\ \\mathrm{J/kg}$。
 
 > **注意。** 要比较**升高的温度**（末温减初温），不是末温。`,
@@ -427,7 +427,7 @@ $$\\dfrac{q_B}{q_A} = \\dfrac{\\Delta t_B}{\\Delta t_A}。$$
           `The rises are $\\Delta t_A = ${c.ta} - ${c.t0} = ${show(da)}\\ ^{\\circ}\\mathrm{C}$ and $\\Delta t_B = ${c.tb} - ${c.t0} = ${show(db)}\\ ^{\\circ}\\mathrm{C}$. So
 $$q_B = q_A \\cdot \\dfrac{\\Delta t_B}{\\Delta t_A} = ${show(qa)} \\times \\dfrac{${show(db)}}{${show(da)}} = ${qty(qb, "J/kg")}.$$`,
           `升高的温度 $\\Delta t_A = ${c.ta} - ${c.t0} = ${show(da)}\\ ^{\\circ}\\mathrm{C}$，$\\Delta t_B = ${c.tb} - ${c.t0} = ${show(db)}\\ ^{\\circ}\\mathrm{C}$。所以
-$$q_B = q_A \\cdot \\dfrac{\\Delta t_B}{\\Delta t_A} = ${show(qa)} \\times \\dfrac{${show(db)}}{${show(da)}} = ${qty(qb, "J/kg")}。$$`,
+$$q_B = q_A \\cdot \\dfrac{\\Delta t_B}{\\Delta t_A} = ${show(qa)} \\times \\dfrac{${show(db)}}{${show(da)}} = ${qty(qb, "J/kg")}$$`,
         ),
         t(
           `B warmed its water ${db.cmp(da) > 0 ? "more" : "less"} than A, and its heat value is ${db.cmp(da) > 0 ? "larger" : "smaller"}. ✓`,
@@ -1251,7 +1251,7 @@ In series the voltages go as the resistances, so $R_2 = 4R_1$.
 
 > **Watch out.** "The same deflection" means the same needle position, not the same reading: the large range reads five times the small one.`,
     `图中 V₂ 测两个电阻两端的总电压，示数**大于** V₁。若两表指针偏转角度相同，则 V₁ 用 $3\\ \\mathrm{V}$ 量程，V₂ 用 $15\\ \\mathrm{V}$ 量程，
-$$U_{总} = 5U_1,\\qquad U_2 = U_{总} - U_1 = 4U_1。$$
+$$U_{总} = 5U_1,\\qquad U_2 = U_{总} - U_1 = 4U_1$$
 串联电路中电压之比等于电阻之比，所以 $R_2 = 4R_1$。
 
 > **注意。** “偏转角度相同”指指针位置相同，不是示数相同：大量程的示数是小量程的 5 倍。`,
@@ -1363,7 +1363,7 @@ In parallel the currents go inversely as the resistances, so $R_1 = 4R_2$.
 
 > **Watch out.** The branch with the larger current has the **smaller** resistance.`,
     `图中 A 在干路上，示数**大于**支路上的 A₁。若两表指针偏转角度相同，则 A₁ 用 $0.6\\ \\mathrm{A}$ 量程，A 用 $3\\ \\mathrm{A}$ 量程，
-$$I = 5I_1,\\qquad I_2 = I - I_1 = 4I_1。$$
+$$I = 5I_1,\\qquad I_2 = I - I_1 = 4I_1$$
 并联电路中电流之比等于电阻的反比，所以 $R_1 = 4R_2$。
 
 > **注意。** 电流大的支路电阻**小**。`,
@@ -1734,7 +1734,7 @@ On $6\\ \\mathrm{V}$ with $U_0 = 2\\ \\mathrm{V}$, the rheostat takes $4\\ \\mat
 
 > **Watch out.** The ratio $R'/R$ is the same for every resistor in one run, so a larger R needs a larger rheostat setting.`,
     `R 两端电压保持为 $U_0$ 时，滑动变阻器分得其余的电压 $U - U_0$。串联电路中电压之比等于电阻之比：
-$$\\dfrac{R'}{R} = \\dfrac{U - U_0}{U_0},\\qquad R' = R \\cdot \\dfrac{U - U_0}{U_0}。$$
+$$\\dfrac{R'}{R} = \\dfrac{U - U_0}{U_0},\\qquad R' = R \\cdot \\dfrac{U - U_0}{U_0}$$
 电源 $6\\ \\mathrm{V}$、$U_0 = 2\\ \\mathrm{V}$ 时，变阻器分得 $4\\ \\mathrm{V}$，是 R 的 2 倍，所以要调到 $2R$：$10\\ \\Omega$ 的电阻配 $20\\ \\Omega$。
 
 > **注意。** 同一次探究中 $R'/R$ 对每个电阻都相同，所以 R 越大，变阻器接入的阻值也越大。`,
@@ -1767,7 +1767,7 @@ $$\\dfrac{R'}{R} = \\dfrac{U - U_0}{U_0},\\qquad R' = R \\cdot \\dfrac{U - U_0}{
             `The current is $I = \\dfrac{U_0}{R} = \\dfrac{${c.u0}}{${c.r}} = ${show(I)}\\ \\mathrm{A}$, and the rheostat takes $U - U_0 = ${show(rest)}\\ \\mathrm{V}$, so
 $$R' = \\dfrac{${show(rest)}}{${show(I)}} = ${qty(Rp, "Ω")}.$$`,
             `电流 $I = \\dfrac{U_0}{R} = \\dfrac{${c.u0}}{${c.r}} = ${show(I)}\\ \\mathrm{A}$，变阻器分得 $U - U_0 = ${show(rest)}\\ \\mathrm{V}$，所以
-$$R' = \\dfrac{${show(rest)}}{${show(I)}} = ${qty(Rp, "Ω")}。$$`,
+$$R' = \\dfrac{${show(rest)}}{${show(I)}} = ${qty(Rp, "Ω")}$$`,
           ),
           t(
             `$${show(I)} \\times (${c.r} + ${show(Rp)}) = ${show(I.mul(R.add(Rp)))}\\ \\mathrm{V}$, the source's voltage. ✓`,
@@ -1812,9 +1812,9 @@ On $6\\ \\mathrm{V}$ with a $20\\ \\Omega$ rheostat and $U_0 = 2\\ \\mathrm{V}$,
 
 > **Watch out.** The limit comes from the rheostat's **largest** resistance; the least preset voltage is a **smallest** value.`,
     `R 越大，滑动变阻器要分的电压越多。变阻器调到最大阻值 $R'_{\\max}$ 时，R 两端电压仍能降到 $U_0$ 的条件是
-$$R \\le R'_{\\max} \\cdot \\dfrac{U_0}{U - U_0}。$$
+$$R \\le R'_{\\max} \\cdot \\dfrac{U_0}{U - U_0}$$
 反过来，要使最大的电阻 $R$ 也能用，预设电压至少为
-$$U_0 \\ge U \\cdot \\dfrac{R}{R + R'_{\\max}}。$$
+$$U_0 \\ge U \\cdot \\dfrac{R}{R + R'_{\\max}}$$
 电源 $6\\ \\mathrm{V}$、变阻器最大 $20\\ \\Omega$、$U_0 = 2\\ \\mathrm{V}$ 时，能用的最大电阻为 $20 \\times \\dfrac{2}{4} = 10\\ \\Omega$。
 
 > **注意。** 限制来自变阻器的**最大**阻值；预设电压求的是**最小**值。`,
@@ -1852,7 +1852,7 @@ $$U_0 \\ge U \\cdot \\dfrac{R}{R + R'_{\\max}}。$$
               `With the rheostat at $${c.rmax}\\ \\Omega$ taking $${c.u} - ${c.u0} = ${show(U.sub(U0))}\\ \\mathrm{V}$, the current is $\\dfrac{${show(U.sub(U0))}}{${c.rmax}}\\ \\mathrm{A}$, and R, taking $${c.u0}\\ \\mathrm{V}$, can be at most
 $$R = ${c.rmax} \\times \\dfrac{${c.u0}}{${show(U.sub(U0))}} = ${qty(Rlim, "Ω")}.$$`,
               `变阻器取最大阻值 $${c.rmax}\\ \\Omega$、分得 $${c.u} - ${c.u0} = ${show(U.sub(U0))}\\ \\mathrm{V}$ 时，电流为 $\\dfrac{${show(U.sub(U0))}}{${c.rmax}}\\ \\mathrm{A}$，R 分得 $${c.u0}\\ \\mathrm{V}$，所以 R 最大为
-$$R = ${c.rmax} \\times \\dfrac{${c.u0}}{${show(U.sub(U0))}} = ${qty(Rlim, "Ω")}。$$`,
+$$R = ${c.rmax} \\times \\dfrac{${c.u0}}{${show(U.sub(U0))}} = ${qty(Rlim, "Ω")}$$`,
             ),
             t(
               `In series $${show(Rlim)} : ${c.rmax} = ${c.u0} : ${show(U.sub(U0))}$. ✓`,
@@ -1886,7 +1886,7 @@ $$R = ${c.rmax} \\times \\dfrac{${c.u0}}{${show(U.sub(U0))}} = ${qty(Rlim, "Ω")
 $$U_0 = ${c.u} \\times \\dfrac{${c.r}}{${c.r} + ${c.rmax}} = ${qty(U0, "V")}.$$
 Any lower preset voltage could not be reached with this resistor.`,
             `接入最大电阻 $${c.r}\\ \\Omega$、变阻器调到最大 $${c.rmax}\\ \\Omega$ 时，R 分得的电压最小：
-$$U_0 = ${c.u} \\times \\dfrac{${c.r}}{${c.r} + ${c.rmax}} = ${qty(U0, "V")}。$$
+$$U_0 = ${c.u} \\times \\dfrac{${c.r}}{${c.r} + ${c.rmax}} = ${qty(U0, "V")}$$
 预设电压再低，这个电阻就无法调到。`,
           ),
           t(
@@ -1982,7 +1982,7 @@ $$R_x = \\dfrac{U_x}{U - U_x} R_0.$$
 - 断开 S₁，电压表示数为 $U_x$，$R_0$ 两端电压为 $U - U_x$。
 
 串联电流相等，$\\dfrac{U_x}{R_x} = \\dfrac{U - U_x}{R_0}$，所以
-$$R_x = \\dfrac{U_x}{U - U_x} R_0。$$
+$$R_x = \\dfrac{U_x}{U - U_x} R_0$$
 
 > **注意。** 断开 S₁ 时电压表测的不是 $R_0$ 的电压，$R_0$ 两端电压是 $U - U_x$。`,
   ),
@@ -2011,7 +2011,7 @@ $$R_x = \\dfrac{U_x}{U - U_x} R_0。$$
             `S₁ closed shorts $R_0$, so the source gives $U = ${c.u}\\ \\mathrm{V}$. With S₁ open, $R_0$ has $${c.u} - ${c.ux} = ${show(U0)}\\ \\mathrm{V}$, so the current is $I = \\dfrac{${show(U0)}}{${c.r0}} = ${show(I)}\\ \\mathrm{A}$ and
 $$R_x = \\dfrac{U_x}{I} = \\dfrac{${c.ux}}{${show(I)}} = ${qty(Rx, "Ω")}.$$`,
             `闭合 S₁ 时 $R_0$ 被短路，电源电压 $U = ${c.u}\\ \\mathrm{V}$。断开 S₁ 时，$R_0$ 两端电压为 $${c.u} - ${c.ux} = ${show(U0)}\\ \\mathrm{V}$，电流 $I = \\dfrac{${show(U0)}}{${c.r0}} = ${show(I)}\\ \\mathrm{A}$，所以
-$$R_x = \\dfrac{U_x}{I} = \\dfrac{${c.ux}}{${show(I)}} = ${qty(Rx, "Ω")}。$$`,
+$$R_x = \\dfrac{U_x}{I} = \\dfrac{${c.ux}}{${show(I)}} = ${qty(Rx, "Ω")}$$`,
           ),
           t(
             `$${show(I)} \\times (${show(Rx)} + ${c.r0}) = ${show(I.mul(Rx.add(R0)))}\\ \\mathrm{V}$, the source. ✓`,
@@ -2080,7 +2080,7 @@ $$R_x = \\dfrac{I_0}{I - I_0} R_0.$$
 - 闭合 S₁，电流表示数为干路电流 $I$，通过 $R_x$ 的电流为 $I - I_0$。
 
 所以
-$$R_x = \\dfrac{I_0}{I - I_0} R_0。$$
+$$R_x = \\dfrac{I_0}{I - I_0} R_0$$
 
 > **注意。** 闭合 S₁ 时电流表测的是**干路**电流，$R_x$ 的电流是增加的部分 $I - I_0$。`,
   ),
@@ -2115,7 +2115,7 @@ $$R_x = \\dfrac{I_0}{I - I_0} R_0。$$
             `With S₁ open, $U = I_0 R_0 = ${c.i0} \\times ${c.r0} = ${show(U)}\\ \\mathrm{V}$. With S₁ closed, $R_x$ carries $${c.i} - ${c.i0} = ${show(Ix)}\\ \\mathrm{A}$ at the same voltage, so
 $$R_x = \\dfrac{${show(U)}}{${show(Ix)}} = ${qty(Rx, "Ω")}.$$`,
             `断开 S₁ 时，$U = I_0 R_0 = ${c.i0} \\times ${c.r0} = ${show(U)}\\ \\mathrm{V}$。闭合 S₁ 时，通过 $R_x$ 的电流为 $${c.i} - ${c.i0} = ${show(Ix)}\\ \\mathrm{A}$，电压相同，所以
-$$R_x = \\dfrac{${show(U)}}{${show(Ix)}} = ${qty(Rx, "Ω")}。$$`,
+$$R_x = \\dfrac{${show(U)}}{${show(Ix)}} = ${qty(Rx, "Ω")}$$`,
           ),
           t(
             `$\\dfrac{${show(U)}}{${c.r0}} + \\dfrac{${show(U)}}{${show(Rx)}} = ${show(U.div(R0).add(U.div(Rx)))}\\ \\mathrm{A}$, the total. ✓`,
@@ -2182,7 +2182,7 @@ $$R_x = \\dfrac{I_2}{I_1 - I_2} R_0.$$
 - 断开 S₁：$I_2 = \\dfrac{U}{R_x + R_0}$。
 
 两次电源电压相同，$I_1 R_x = I_2 (R_x + R_0)$，所以
-$$R_x = \\dfrac{I_2}{I_1 - I_2} R_0。$$
+$$R_x = \\dfrac{I_2}{I_1 - I_2} R_0$$
 
 > **注意。** 断开 S₁ 时**串入了** $R_0$，电流变小：较大的示数对应 S₁ 闭合。`,
   ),
@@ -2210,7 +2210,7 @@ $$R_x = \\dfrac{I_2}{I_1 - I_2} R_0。$$
             `The source voltage is the same: $${c.i1} R_x = ${c.i2}(R_x + ${c.r0})$, so $(${c.i1} - ${c.i2}) R_x = ${c.i2} \\times ${c.r0}$ and
 $$R_x = \\dfrac{${show(I2.mul(R0))}}{${show(I1.sub(I2))}} = ${qty(Rx, "Ω")}.$$`,
             `电源电压不变：$${c.i1} R_x = ${c.i2}(R_x + ${c.r0})$，所以 $(${c.i1} - ${c.i2}) R_x = ${c.i2} \\times ${c.r0}$，
-$$R_x = \\dfrac{${show(I2.mul(R0))}}{${show(I1.sub(I2))}} = ${qty(Rx, "Ω")}。$$`,
+$$R_x = \\dfrac{${show(I2.mul(R0))}}{${show(I1.sub(I2))}} = ${qty(Rx, "Ω")}$$`,
           ),
           t(
             `$U = ${c.i1} \\times ${show(Rx)} = ${show(U)}\\ \\mathrm{V}$, and $${c.i2} \\times (${show(Rx)} + ${c.r0}) = ${show(I2.mul(Rx.add(R0)))}\\ \\mathrm{V}$ too. ✓`,
@@ -2301,7 +2301,7 @@ Then $U = I_a R_1 + U_a$.
 
 > **Watch out.** As the current rises, the rheostat's voltage **falls**: the voltmeter and ammeter readings change in opposite directions.`,
     `电压表接在滑动变阻器两端时，滑片在任何位置都有 $U = IR_1 + U_2$。两个位置给出两个方程，$U$ 和 $R_1$ 相同：
-$$I_a R_1 + U_a = I_b R_1 + U_b,\\qquad R_1 = \\dfrac{U_a - U_b}{I_b - I_a}。$$
+$$I_a R_1 + U_a = I_b R_1 + U_b,\\qquad R_1 = \\dfrac{U_a - U_b}{I_b - I_a}$$
 再由 $U = I_a R_1 + U_a$ 求电源电压。
 
 > **注意。** 电流变大时，变阻器两端的电压**变小**：电压表与电流表的示数变化方向相反。`,
@@ -2524,7 +2524,7 @@ Solve for $R_1$, then $U$.
 
 > **Watch out.** Write one equation for each state with the **same** $U$ and $R_1$; do not take the source voltage as known.`,
     `没有电压表时，两个电流和变阻器的阻值也够用。滑片在**中点**时变阻器接入 $\\dfrac{R_2}{2}$，在**端点**时接入全部 $R_2$，电源电压不变：
-$$I_{中}\\left(R_1 + \\dfrac{R_2}{2}\\right) = I_{端}(R_1 + R_2)。$$
+$$I_{中}\\left(R_1 + \\dfrac{R_2}{2}\\right) = I_{端}(R_1 + R_2)$$
 解出 $R_1$，再求 $U$。
 
 > **注意。** 每个状态各列一个方程，其中 $U$ 和 $R_1$ **相同**；不要把电源电压当成已知。`,
@@ -2656,7 +2656,7 @@ At $3\\ \\mathrm{V}$, a lamp drawing $0.38\\ \\mathrm{A}$ beside a $10\\ \\Omega
 
 > **Watch out.** The lamp's resistance is not fixed: read its current from its own curve at the given voltage, do not use $U/R$ with a resistance from another point.`,
     `并联时灯泡与电阻两端**电压相同**。从电压轴上这个电压向上找到两个图像，读出两个电流再相加：
-$$I = I_L + I_R。$$
+$$I = I_L + I_R$$
 在 $3\\ \\mathrm{V}$ 时，灯泡电流 $0.38\\ \\mathrm{A}$，$10\\ \\Omega$ 电阻电流 $0.3\\ \\mathrm{A}$，干路电流 $I = 0.68\\ \\mathrm{A}$，总功率 $P = UI = 2.04\\ \\mathrm{W}$。
 
 > **注意。** 灯泡电阻不是定值：要从它自己的曲线读出该电压下的电流，不能用别的点的电阻按 $U/R$ 计算。`,
@@ -2733,7 +2733,7 @@ At $0.3\\ \\mathrm{A}$ the lamp has $2\\ \\mathrm{V}$ and a $10\\ \\Omega$ resis
 
 > **Watch out.** In series read across at the same **current**; in parallel read up at the same **voltage**.`,
     `串联时灯泡与电阻**电流相同**。从电流轴上这个电流水平找到两个图像，读出两个电压再相加：
-$$U = U_L + U_R。$$
+$$U = U_L + U_R$$
 电流 $0.3\\ \\mathrm{A}$ 时，灯泡两端 $2\\ \\mathrm{V}$，$10\\ \\Omega$ 电阻两端 $3\\ \\mathrm{V}$，电源电压为 $5\\ \\mathrm{V}$；灯泡功率为 $2 \\times 0.3 = 0.6\\ \\mathrm{W}$。
 
 > **注意。** 串联时按相同的**电流**横着读；并联时按相同的**电压**竖着读。`,
@@ -2813,7 +2813,7 @@ On $5\\ \\mathrm{V}$ with $10\\ \\Omega$: at $0.3\\ \\mathrm{A}$, $2 + 3 = 5\\ \
 
 > **Watch out.** Try currents on the graph until the voltages add up; a lamp's resistance taken from its rated values would give the wrong current.`,
     `如果给出的是**电源电压**，电流就是未知的，而灯泡电阻随电流变化，不能直接用 $I = \\dfrac{U}{R_L + R}$。要在图像上找出这样的电流：两个电压**之和等于电源电压**：
-$$U_L(I) + U_R(I) = U。$$
+$$U_L(I) + U_R(I) = U$$
 电源 $5\\ \\mathrm{V}$、电阻 $10\\ \\Omega$ 时：$0.3\\ \\mathrm{A}$ 处 $2 + 3 = 5\\ \\mathrm{V}$，所以电流为 $0.3\\ \\mathrm{A}$，灯泡功率为 $0.6\\ \\mathrm{W}$。
 
 > **注意。** 要在图像上试找电流，直到两个电压之和等于电源电压；用额定值算出的灯泡电阻会得到错误的电流。`,
@@ -2842,7 +2842,7 @@ $$U_L(I) + U_R(I) = U。$$
             `Try currents on the graph. At $${c.i}\\ \\mathrm{A}$ the lamp has $${show(UL)}\\ \\mathrm{V}$ and the resistor $${c.i} \\times ${c.r} = ${show(UR)}\\ \\mathrm{V}$, together $${show(U)}\\ \\mathrm{V}$, the source. So $I = ${c.i}\\ \\mathrm{A}$ and
 $$P_L = U_L I = ${show(UL)} \\times ${c.i} = ${qty(PL, "W")}.$$`,
             `在图像上试找电流。$${c.i}\\ \\mathrm{A}$ 时灯泡两端 $${show(UL)}\\ \\mathrm{V}$，电阻两端 $${c.i} \\times ${c.r} = ${show(UR)}\\ \\mathrm{V}$，合计 $${show(U)}\\ \\mathrm{V}$，等于电源电压。所以 $I = ${c.i}\\ \\mathrm{A}$，
-$$P_L = U_L I = ${show(UL)} \\times ${c.i} = ${qty(PL, "W")}。$$`,
+$$P_L = U_L I = ${show(UL)} \\times ${c.i} = ${qty(PL, "W")}$$`,
           ),
           t(
             `$${show(UL)} + ${show(UR)} = ${show(U)}\\ \\mathrm{V}$, and the lamp's curve passes through $(${show(UL)}\\ \\mathrm{V}, ${c.i}\\ \\mathrm{A})$. ✓`,
@@ -3028,9 +3028,9 @@ $$P_{2\\max} = \\dfrac{U^2}{4R_1}.$$
 
 > **Watch out.** As $R_2$ rises from zero its power first **rises, then falls**; it does not keep growing with $R_2$.`,
     `$R_1$ 与滑动变阻器 $R_2$ 串联接在电压 $U$ 上，变阻器的功率为
-$$P_2 = I^2 R_2 = \\left(\\dfrac{U}{R_1 + R_2}\\right)^2 R_2。$$
+$$P_2 = I^2 R_2 = \\left(\\dfrac{U}{R_1 + R_2}\\right)^2 R_2$$
 $R_2 = 0$ 和 $R_2$ 很大时它都接近零，**$R_2 = R_1$ 时最大**，此时两者平分电压：
-$$P_{2\\max} = \\dfrac{U^2}{4R_1}。$$
+$$P_{2\\max} = \\dfrac{U^2}{4R_1}$$
 
 > **注意。** $R_2$ 从零增大时，它的功率**先增大后减小**，并不是一直随 $R_2$ 增大。`,
   ),
@@ -3065,7 +3065,7 @@ $$P_{2\\max} = \\dfrac{U^2}{4R_1}。$$
               `The rheostat's power is largest at $R_2 = R_1 = ${c.r1}\\ \\Omega$, when each has $\\dfrac{${c.u}}{2}\\ \\mathrm{V}$:
 $$P_{2\\max} = \\dfrac{U^2}{4R_1} = \\dfrac{${c.u}^2}{4 \\times ${c.r1}} = ${qty(P, "W")}.$$`,
               `$R_2 = R_1 = ${c.r1}\\ \\Omega$ 时变阻器功率最大，此时两者各分 $\\dfrac{${c.u}}{2}\\ \\mathrm{V}$：
-$$P_{2\\max} = \\dfrac{U^2}{4R_1} = \\dfrac{${c.u}^2}{4 \\times ${c.r1}} = ${qty(P, "W")}。$$`,
+$$P_{2\\max} = \\dfrac{U^2}{4R_1} = \\dfrac{${c.u}^2}{4 \\times ${c.r1}} = ${qty(P, "W")}$$`,
             ),
             t(
               `$\\left(${show(U.div(n(2)))}\\right)^2 \\div ${c.r1} = ${show(P)}\\ \\mathrm{W}$, the half voltage squared over $R_2$. ✓`,
@@ -3096,7 +3096,7 @@ $$P_{2\\max} = \\dfrac{U^2}{4R_1} = \\dfrac{${c.u}^2}{4 \\times ${c.r1}} = ${qty
             `$I = \\dfrac{${c.u}}{${c.r1} + ${c.r2}} = ${show(I)}\\ \\mathrm{A}$, so
 $$P_2 = I^2 R_2 = ${show(I)}^2 \\times ${c.r2} = ${qty(P, "W")}.$$`,
             `$I = \\dfrac{${c.u}}{${c.r1} + ${c.r2}} = ${show(I)}\\ \\mathrm{A}$，所以
-$$P_2 = I^2 R_2 = ${show(I)}^2 \\times ${c.r2} = ${qty(P, "W")}。$$`,
+$$P_2 = I^2 R_2 = ${show(I)}^2 \\times ${c.r2} = ${qty(P, "W")}$$`,
           ),
           t(
             `It is below the peak $\\dfrac{${c.u}^2}{4 \\times ${c.r1}} = ${show(U.mul(U).div(R1.mul(n(4))))}\\ \\mathrm{W}$, since $R_2 \\ne R_1$. ✓`,
@@ -3307,7 +3307,7 @@ A $6\\ \\mathrm{V}$, $3\\ \\mathrm{W}$ lamp on $9\\ \\mathrm{V}$: $I = 0.5\\ \\m
             `Glowing normally, $I = \\dfrac{P_e}{U_e} = \\dfrac{${c.pe}}{${c.ue}} = ${show(I)}\\ \\mathrm{A}$, and the resistor takes $${c.u} - ${c.ue} = ${show(U.sub(Ue))}\\ \\mathrm{V}$, so
 $$R = \\dfrac{${show(U.sub(Ue))}}{${show(I)}} = ${qty(R, "Ω")}.$$`,
             `正常发光时 $I = \\dfrac{P_e}{U_e} = \\dfrac{${c.pe}}{${c.ue}} = ${show(I)}\\ \\mathrm{A}$，电阻分得 $${c.u} - ${c.ue} = ${show(U.sub(Ue))}\\ \\mathrm{V}$，所以
-$$R = \\dfrac{${show(U.sub(Ue))}}{${show(I)}} = ${qty(R, "Ω")}。$$`,
+$$R = \\dfrac{${show(U.sub(Ue))}}{${show(I)}} = ${qty(R, "Ω")}$$`,
           ),
           t(
             `$${show(I)} \\times (${show(Ue.div(I))} + ${show(R)}) = ${show(I.mul(Ue.div(I).add(R)))}\\ \\mathrm{V}$, the source. ✓`,
@@ -3345,7 +3345,7 @@ A $6\\ \\mathrm{V}$, $3\\ \\mathrm{W}$ lamp on $8\\ \\mathrm{V}$: $P_R = 2 \\tim
 
 > **Watch out.** In series the powers divide as the **voltages**: the resistor takes $\\dfrac{U - U_e}{U}$ of the total.`,
     `串联电阻与灯泡电流相同，把它分得的电能转化为内能。灯泡正常发光、$I = \\dfrac{P_e}{U_e}$ 时：
-$$P_R = (U - U_e) I,\\qquad P_{总} = UI,\\qquad \\eta = \\dfrac{P_e}{P_{总}} = \\dfrac{U_e}{U}。$$
+$$P_R = (U - U_e) I,\\qquad P_{总} = UI,\\qquad \\eta = \\dfrac{P_e}{P_{总}} = \\dfrac{U_e}{U}$$
 “6 V 3 W”的灯泡接在 $8\\ \\mathrm{V}$ 上：$P_R = 2 \\times 0.5 = 1\\ \\mathrm{W}$，$P_{总} = 4\\ \\mathrm{W}$，只有 $\\dfrac{6}{8} = 75\\%$ 的功率用来照明。
 
 > **注意。** 串联时功率按**电压**分配：电阻消耗总功率的 $\\dfrac{U - U_e}{U}$。`,
@@ -3461,7 +3461,7 @@ A $6\\ \\mathrm{V}$, $3\\ \\mathrm{W}$ lamp with $I = 0.8\\ \\mathrm{A}$: $I_L =
 
 > **Watch out.** In parallel the resistor does not change the lamp's brightness: "glowing normally" fixes the voltage of both branches.`,
     `与电阻并联的灯泡正常发光，说明电源电压 $U = U_e$。灯泡电流 $I_L = \\dfrac{P_e}{U_e}$，已知干路电流 $I$ 时：
-$$I_R = I - I_L,\\qquad R = \\dfrac{U_e}{I_R},\\qquad P_R = U_e I_R。$$
+$$I_R = I - I_L,\\qquad R = \\dfrac{U_e}{I_R},\\qquad P_R = U_e I_R$$
 “6 V 3 W”的灯泡、$I = 0.8\\ \\mathrm{A}$：$I_L = 0.5\\ \\mathrm{A}$，$I_R = 0.3\\ \\mathrm{A}$，$R = 20\\ \\Omega$。
 
 > **注意。** 并联时电阻不影响灯泡的亮度：“正常发光”确定了两条支路的电压。`,
@@ -3591,7 +3591,7 @@ $$I = \\dfrac{U_0}{R_0},\\qquad P_e = U_e I = U_e \\cdot \\dfrac{U_0}{R_0}.$$
 
 > **Watch out.** First set the lamp to $U_e$; a current read at any other voltage gives the actual power, not the rated power.`,
     `没有电流表时，把已知的定值电阻 $R_0$ 与灯泡串联。移动滑片，使灯泡两端的电压表示数等于**额定电压** $U_e$；这时 $R_0$ 两端电压表的示数 $U_0$ 给出电流：
-$$I = \\dfrac{U_0}{R_0},\\qquad P_e = U_e I = U_e \\cdot \\dfrac{U_0}{R_0}。$$
+$$I = \\dfrac{U_0}{R_0},\\qquad P_e = U_e I = U_e \\cdot \\dfrac{U_0}{R_0}$$
 
 > **注意。** 要先使灯泡两端电压为 $U_e$；在其他电压下得到的是实际功率，不是额定功率。`,
   ),
@@ -3622,7 +3622,7 @@ $$I = \\dfrac{U_0}{R_0},\\qquad P_e = U_e I = U_e \\cdot \\dfrac{U_0}{R_0}。$$
             `The current through $R_0$, and so through the lamp, is $I = \\dfrac{${c.u0}}{${c.r0}} = ${show(I)}\\ \\mathrm{A}$. The lamp is at its rated voltage, so
 $$P_e = U_e I = ${c.ue} \\times ${show(I)} = ${qty(P, "W")}.$$`,
             `通过 $R_0$ 也就是通过灯泡的电流 $I = \\dfrac{${c.u0}}{${c.r0}} = ${show(I)}\\ \\mathrm{A}$。灯泡两端是额定电压，所以
-$$P_e = U_e I = ${c.ue} \\times ${show(I)} = ${qty(P, "W")}。$$`,
+$$P_e = U_e I = ${c.ue} \\times ${show(I)} = ${qty(P, "W")}$$`,
           ),
           t(
             `$\\dfrac{P_e}{U_e} = \\dfrac{${show(P)}}{${c.ue}} = ${show(I)}\\ \\mathrm{A}$, R₀'s current. ✓`,
@@ -3685,7 +3685,7 @@ Then the main-line ammeter A reads $I$, the lamp carries $I - I_1$, and $P_e = U
 
 > **Watch out.** Set A₁ to $\\dfrac{U_e}{R_0}$ first: that is what puts the lamp at its rated voltage.`,
     `没有电压表时，把已知的定值电阻 $R_0$ 与灯泡**并联**，电流表 A₁ 在 $R_0$ 支路上。$R_0$ 两端电压等于 $U_e$ 时灯泡两端也是额定电压，所以移动滑片使
-$$I_1 = \\dfrac{U_e}{R_0}。$$
+$$I_1 = \\dfrac{U_e}{R_0}$$
 这时干路电流表 A 的示数为 $I$，灯泡电流为 $I - I_1$，$P_e = U_e (I - I_1)$。
 
 > **注意。** 要先使 A₁ 的示数为 $\\dfrac{U_e}{R_0}$：这样灯泡两端才是额定电压。`,
@@ -3981,7 +3981,7 @@ Almost all the $220\\ \\mathrm{V}$ falls across the pen's resistor; the body has
 
 > **Watch out.** $1\\ \\mathrm{M\\Omega} = 10^{6}\\ \\Omega$ and $1\\ \\mathrm{mA} = 10^{-3}\\ \\mathrm{A}$; keep the powers of ten straight.`,
     `用试电笔接触火线时，电流经笔、手、人体流入大地。笔内有一个约**兆欧**级的电阻与人体串联，所以电流很小：
-$$I = \\dfrac{U}{R_{笔} + R_{人}} = \\dfrac{220\\ \\mathrm{V}}{1.1 \\times 10^{6}\\ \\Omega} = 2 \\times 10^{-4}\\ \\mathrm{A} = 0.2\\ \\mathrm{mA}。$$
+$$I = \\dfrac{U}{R_{笔} + R_{人}} = \\dfrac{220\\ \\mathrm{V}}{1.1 \\times 10^{6}\\ \\Omega} = 2 \\times 10^{-4}\\ \\mathrm{A} = 0.2\\ \\mathrm{mA}$$
 $220\\ \\mathrm{V}$ 几乎全部加在笔内电阻上，人体分得的电压很小。
 
 > **注意。** $1\\ \\mathrm{M\\Omega} = 10^{6}\\ \\Omega$，$1\\ \\mathrm{mA} = 10^{-3}\\ \\mathrm{A}$，换算时幂次不要弄错。`,
@@ -4077,7 +4077,7 @@ A leakage protector compares the two currents and cuts the circuit when the diff
 
 > **Watch out.** An air switch or fuse reacts to a **large** current; a leakage protector reacts to a **difference** between live and neutral, however small the total.`,
     `正常时火线中的电流经零线流回，两者相等。人接触火线时，有一部分电流经人体流入大地，
-$$I_{漏} = I_{火} - I_{零} = \\dfrac{U}{R_{人}}。$$
+$$I_{漏} = I_{火} - I_{零} = \\dfrac{U}{R_{人}}$$
 漏电保护器比较两线中的电流，差值达到约 $30\\ \\mathrm{mA}$ 时切断电路。
 
 > **注意。** 空气开关、保险丝对**过大**的电流起作用；漏电保护器对火线与零线电流的**差值**起作用，总电流再小也会动作。`,
@@ -5201,7 +5201,7 @@ A $48\\ \\mathrm{V}$, $20\\ \\mathrm{A \\cdot h}$ battery: $W = 48 \\times 20 = 
 
 > **Watch out.** Volts times ampere-hours gives **watt-hours**; divide by 1000 for kW·h, multiply by 3600 for joules.`,
     `标有电压 $U$ 和容量（单位**安时**，A·h）的蓄电池储存的电能为
-$$W = UIt = U \\times （容量，\\mathrm{A \\cdot h}）\\times 3600\\ \\mathrm{s/h}。$$
+$$W = UIt = U \\times （容量，\\mathrm{A \\cdot h}）\\times 3600\\ \\mathrm{s/h}$$
 $48\\ \\mathrm{V}$、$20\\ \\mathrm{A \\cdot h}$ 的电池：$W = 48 \\times 20 = 960\\ \\mathrm{W \\cdot h} = 0.96\\ \\mathrm{kW \\cdot h} = 3.456 \\times 10^{6}\\ \\mathrm{J}$。以功率 $P$ 充电（全部储存）时，充满需要 $t = \\dfrac{W}{P}$。
 
 > **注意。** 伏特乘安时得到的是**瓦时**；除以 1000 得千瓦时，乘以 3600 得焦耳。`,
@@ -5302,7 +5302,7 @@ A $0.96\\ \\mathrm{kW \\cdot h}$ battery at $75\\%$ against $30\\ \\mathrm{N}$: 
 
 > **Watch out.** Turn kW·h into joules ($1\\ \\mathrm{kW \\cdot h} = 3.6 \\times 10^{6}\\ \\mathrm{J}$) before dividing by newtons, and metres into kilometres at the end.`,
     `匀速行驶时电动机的牵引力等于阻力 $F$，有用功为 $Fs$。电池的电能 $W$ 中只有比例 $\\eta$ 用来做这个功，所以
-$$\\eta W = Fs,\\qquad s = \\dfrac{\\eta W}{F}。$$
+$$\\eta W = Fs,\\qquad s = \\dfrac{\\eta W}{F}$$
 $0.96\\ \\mathrm{kW \\cdot h}$ 的电池、效率 $75\\%$、阻力 $30\\ \\mathrm{N}$：$s = \\dfrac{0.75 \\times 3.456 \\times 10^{6}}{30} = 8.64 \\times 10^{4}\\ \\mathrm{m} = 86.4\\ \\mathrm{km}$。
 
 > **注意。** 除以牛顿之前要把千瓦时化成焦耳（$1\\ \\mathrm{kW \\cdot h} = 3.6 \\times 10^{6}\\ \\mathrm{J}$），最后再把米化成千米。`,
@@ -5333,7 +5333,7 @@ $0.96\\ \\mathrm{kW \\cdot h}$ 的电池、效率 $75\\%$、阻力 $30\\ \\mathr
           `$W = ${c.kwh} \\times 3.6 \\times 10^{6} = ${show(W)}\\ \\mathrm{J}$; the useful work is $${show(eta)} \\times ${show(W)} = ${show(eta.mul(W))}\\ \\mathrm{J}$, so
 $$s = \\dfrac{${show(eta.mul(W))}}{${c.f}} = ${show(eta.mul(W).div(F))}\\ \\mathrm{m} = ${qty(sKm, "km")}.$$`,
           `$W = ${c.kwh} \\times 3.6 \\times 10^{6} = ${show(W)}\\ \\mathrm{J}$；有用功为 $${show(eta)} \\times ${show(W)} = ${show(eta.mul(W))}\\ \\mathrm{J}$，所以
-$$s = \\dfrac{${show(eta.mul(W))}}{${c.f}} = ${show(eta.mul(W).div(F))}\\ \\mathrm{m} = ${qty(sKm, "km")}。$$`,
+$$s = \\dfrac{${show(eta.mul(W))}}{${c.f}} = ${show(eta.mul(W).div(F))}\\ \\mathrm{m} = ${qty(sKm, "km")}$$`,
         ),
         t(
           `$${c.f}\\ \\mathrm{N} \\times ${show(sKm.mul(n(1000)))}\\ \\mathrm{m} = ${show(eta.mul(W))}\\ \\mathrm{J}$, the useful work. ✓`,
@@ -5369,7 +5369,7 @@ An e-bike at $5\\ \\mathrm{m/s}$ against $30\\ \\mathrm{N}$, $75\\%$ efficient o
 
 > **Watch out.** $Fv$ is the **output**; the electrical input $UI$ is larger, so divide by $\\eta$.`,
     `以速度 $v$ 匀速行驶、阻力为 $F$ 时，有用功率 $P_{有} = Fv$。电动机从电池获得的电功率为 $P_{电} = UI$，其中比例 $\\eta$ 是有用的：
-$$\\eta UI = Fv,\\qquad I = \\dfrac{Fv}{\\eta U}。$$
+$$\\eta UI = Fv,\\qquad I = \\dfrac{Fv}{\\eta U}$$
 电动自行车以 $5\\ \\mathrm{m/s}$ 行驶、阻力 $30\\ \\mathrm{N}$、效率 $75\\%$、电压 $48\\ \\mathrm{V}$：$I = \\dfrac{150}{0.75 \\times 48} \\approx 4.17\\ \\mathrm{A}$。
 
 > **注意。** $Fv$ 是**输出**功率，输入的电功率 $UI$ 更大，所以要除以 $\\eta$。`,
@@ -5399,7 +5399,7 @@ $$\\eta UI = Fv,\\qquad I = \\dfrac{Fv}{\\eta U}。$$
           `The useful power is $Fv = ${c.f} \\times ${c.v} = ${show(Pout)}\\ \\mathrm{W}$, so the motor takes $\\dfrac{${show(Pout)}}{${show(eta)}} = ${show(Pout.div(eta))}\\ \\mathrm{W}$ and
 $$I = \\dfrac{${show(Pout.div(eta))}}{${c.u}} = ${qty(I, "A")}.$$`,
           `有用功率 $Fv = ${c.f} \\times ${c.v} = ${show(Pout)}\\ \\mathrm{W}$，电动机消耗的电功率为 $\\dfrac{${show(Pout)}}{${show(eta)}} = ${show(Pout.div(eta))}\\ \\mathrm{W}$，所以
-$$I = \\dfrac{${show(Pout.div(eta))}}{${c.u}} = ${qty(I, "A")}。$$`,
+$$I = \\dfrac{${show(Pout.div(eta))}}{${c.u}} = ${qty(I, "A")}$$`,
         ),
         t(
           `$${show(eta)} \\times ${c.u} \\times ${show(I)} = ${show(eta.mul(U).mul(I))}\\ \\mathrm{W} = Fv$. ✓`,

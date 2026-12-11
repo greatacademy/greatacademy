@@ -1839,7 +1839,7 @@ $1\\ \\mathrm{kHz} = 10^3\\ \\mathrm{Hz}$, $1\\ \\mathrm{MHz} = 10^6\\ \\mathrm{
 > **Watch out.** Change kHz and MHz to Hz before dividing.`,
     `**电磁波**在真空中（空气中也近似）的传播速度等于**光速**，$c = 3 \\times 10^8\\ \\mathrm{m/s}$。波速、波长 $\\lambda$ 和频率 $f$ 的关系是
 
-$$c = \\lambda f。$$
+$$c = \\lambda f$$
 
 频率越高，波长越短。100 MHz 的调频台：$\\lambda = \\dfrac{3 \\times 10^8}{1.00 \\times 10^8} = 3\\ \\mathrm{m}$。
 

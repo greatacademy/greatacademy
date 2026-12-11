@@ -80,7 +80,7 @@ Each factor of 10 in intensity adds $10\\ \\mathrm{dB}$. Back from a level: $I =
 
 > **Watch out.** Divide by $I_0$ before taking the logarithm: $10\\log_{10}I$ alone gives a negative number for every sound you can hear.`,
     `人耳能感受的声强约从 $10^{-12}$ 到 $1\\ \\mathrm{W/m^2}$，所以响度用对数标度来量度，即**声强级**
-$$\\beta = 10\\lg\\frac{I}{I_0}\\ \\text{dB}，\\qquad I_0 = 10^{-12}\\ \\mathrm{W/m^2}。$$
+$$\\beta = 10\\lg\\frac{I}{I_0}\\ \\text{dB}，\\qquad I_0 = 10^{-12}\\ \\mathrm{W/m^2}$$
 声强每增大到 10 倍，声强级增加 $10\\ \\mathrm{dB}$。由声强级求声强：$I = I_0 \\times 10^{\\beta/10}$。$10^{-5}\\ \\mathrm{W/m^2}$ 的声音为 $10\\lg 10^{7} = 70\\ \\mathrm{dB}$。
 
 > **注意。** 取对数前要先除以 $I_0$：只算 $10\\lg I$，听得见的声音都会得到负数。`,
@@ -173,7 +173,7 @@ Doubling the intensity, as with two identical machines instead of one, adds $10\
 
 > **Watch out.** Two $60\\ \\mathrm{dB}$ machines together make about $63\\ \\mathrm{dB}$, not $120\\ \\mathrm{dB}$.`,
     `声强可以相加，分贝数不能相加。声强变为原来的 $k$ 倍，声强级改变
-$$\\Delta\\beta = 10\\lg k\\ \\text{dB}。$$
+$$\\Delta\\beta = 10\\lg k\\ \\text{dB}$$
 声强加倍（例如两台相同的机器代替一台）增加 $10\\lg 2 \\approx 3\\ \\mathrm{dB}$；十台增加 $10\\ \\mathrm{dB}$。反过来，声强级升高 $\\Delta\\beta$，声强变为原来的 $10^{\\Delta\\beta/10}$ 倍。
 
 > **注意。** 两台 $60\\ \\mathrm{dB}$ 的机器同时工作约为 $63\\ \\mathrm{dB}$，不是 $120\\ \\mathrm{dB}$。`,
@@ -290,7 +290,7 @@ Moving from $r_1$ to $r_2$ multiplies the intensity by $(r_1/r_2)^2$, so the lev
 
 > **Watch out.** The intensity falls with the **square** of the distance, which is why the level changes by $20\\log$ of the distance ratio, not $10\\log$.`,
     `功率为 $P$ 的小声源，声音向四周球面传播，距离 $r$ 处
-$$I = \\frac{P}{4\\pi r^{2}}，\\qquad \\beta = 10\\lg\\frac{I}{I_0}。$$
+$$I = \\frac{P}{4\\pi r^{2}}，\\qquad \\beta = 10\\lg\\frac{I}{I_0}$$
 从 $r_1$ 移到 $r_2$，声强变为原来的 $(r_1/r_2)^2$，声强级降低 $20\\lg(r_2/r_1)$：距离每加倍约降低 $6\\ \\mathrm{dB}$。
 
 > **注意。** 声强与距离的**平方**成反比，所以声强级变化是距离比的 $20\\lg$，不是 $10\\lg$。`,
@@ -592,7 +592,7 @@ Light helium carries sound almost three times as fast as air, which is why a voi
 
 > **Watch out.** The wavelength stays the same and the frequency changes; a lighter gas gives a **higher** pitch, since $v \\propto 1/\\sqrt M$.`,
     `管的共振波长由管长决定，所以它的频率 $f = v/\\lambda$ 与管内气体中的声速成正比。同一温度下
-$$\\frac{f_2}{f_1} = \\frac{v_2}{v_1} = \\sqrt{\\frac{\\gamma_2 M_1}{\\gamma_1 M_2}}。$$
+$$\\frac{f_2}{f_1} = \\frac{v_2}{v_1} = \\sqrt{\\frac{\\gamma_2 M_1}{\\gamma_1 M_2}}$$
 氦气很轻，声速几乎是空气中的三倍，所以吸入氦气后说话声音很尖：声道的共振频率升高了。
 
 > **注意。** 波长不变，频率改变；气体越轻音调越**高**，因为 $v \\propto 1/\\sqrt M$。`,
@@ -714,7 +714,7 @@ At Mach 2 the cone's half-angle is $30^{\\circ}$; the faster the source, the nar
 
 > **Watch out.** $\\sin\\theta$ is the wave speed over the **source** speed, always less than 1; a source slower than the waves makes no cone.`,
     `波源速度 $v$ 大于波速 $v_s$ 时，波源跑到自己发出的波面前面。在时间 $t$ 内，波源前进 $vt$，而它留下的波面扩展到半径 $v_s t$；波面叠在一个锥面上，形成**激波**，半顶角 $\\theta$ 满足
-$$\\sin\\theta = \\frac{v_s}{v} = \\frac{1}{M}，\\qquad M = \\frac{v}{v_s}\\ \\text{（马赫数）}。$$
+$$\\sin\\theta = \\frac{v_s}{v} = \\frac{1}{M}，\\qquad M = \\frac{v}{v_s}\\ \\text{（马赫数）}$$
 马赫数为 2 时半顶角为 $30^{\\circ}$；波源越快，锥越窄。
 
 > **注意。** $\\sin\\theta$ 是波速与**波源**速度之比，总小于 1；波源比波慢时不形成锥面。`,
@@ -1211,7 +1211,7 @@ For a uniform disc of radius $R$, $I = \\tfrac12 mR^2$. Convert revolutions per 
 
 > **Watch out.** The faster the spin, the **slower** the precession: $\\Omega \\propto 1/\\omega$.`,
     `高速转动的圆盘，角动量 $L = I\\omega$，轴的一端支在支点上，它不会倒下。重力对支点的力矩 $\\tau = mgr$ 沿水平方向且垂直于 $\\vec L$，所以它使 $\\vec L$ 转向而不使它变小。在 $dt$ 时间内轴转过 $d\\phi = \\tau\\,dt/L$：
-$$\\Omega = \\frac{d\\phi}{dt} = \\frac{mgr}{I\\omega}，\\qquad T = \\frac{2\\pi}{\\Omega}。$$
+$$\\Omega = \\frac{d\\phi}{dt} = \\frac{mgr}{I\\omega}，\\qquad T = \\frac{2\\pi}{\\Omega}$$
 半径为 $R$ 的均匀圆盘 $I = \\tfrac12 mR^2$。转速换算成角速度：$\\omega = 2\\pi f$。
 
 > **注意。** 自转越快，进动越**慢**：$\\Omega \\propto 1/\\omega$。`,
@@ -1522,7 +1522,7 @@ For example $m = 0.5\\ \\mathrm{kg}$, $r = 0.1\\ \\mathrm{m}$, $I = 0.002\\ \\ma
 
 > **Watch out.** A **longer** precession period needs a **faster** spin: $\\omega \\propto T$.`,
     `把 $\\Omega = \\dfrac{mgr}{I\\omega}$ 变形，得到陀螺仪以周期 $T$ 进动所需的自转角速度：
-$$\\omega = \\frac{mgr}{I\\Omega} = \\frac{mgrT}{2\\pi I}。$$
+$$\\omega = \\frac{mgr}{I\\Omega} = \\frac{mgrT}{2\\pi I}$$
 例如 $m = 0.5\\ \\mathrm{kg}$，$r = 0.1\\ \\mathrm{m}$，$I = 0.002\\ \\mathrm{kg \\cdot m^2}$，$T = 4\\ \\mathrm{s}$，需要 $\\omega = 0.5 \\times 9.8 \\times 0.1 \\times 4/(2\\pi \\times 0.002) \\approx 156\\ \\mathrm{rad/s}$，约每秒 25 圈。
 
 > **注意。** 进动周期**越长**，需要的自转**越快**：$\\omega \\propto T$。`,
@@ -1632,7 +1632,7 @@ This **tidal** acceleration stretches the body along the line. Across the Earth'
 
 > **Watch out.** The tidal effect falls as $1/r^3$, one power faster than gravity itself.`,
     `引力随距离减小，所以质量为 $M$ 的天体对物体近侧的吸引大于远侧。在离 $M$ 距离 $r$（$r \\gg d$）处，沿连线方向长度为 $d$ 的物体两端引力加速度之差为
-$$\\Delta a \\approx \\left|\\frac{d}{dr}\\frac{GM}{r^2}\\right| d = \\frac{2GMd}{r^{3}}。$$
+$$\\Delta a \\approx \\left|\\frac{d}{dr}\\frac{GM}{r^2}\\right| d = \\frac{2GMd}{r^{3}}$$
 这个**潮汐**加速度沿连线方向拉伸物体。月球在地球直径两端产生的约为 $2 \\times 10^{-6}\\ \\mathrm{m/s^2}$，足以掀起海潮；在中子星附近，它能把人撕裂。
 
 > **注意。** 潮汐效应按 $1/r^3$ 减小，比引力本身多一个幂次。`,
@@ -1723,7 +1723,7 @@ The Sun pulls on the Earth about 180 times harder than the Moon, yet the Moon ra
 
 > **Watch out.** Compare tides with $M/r^3$, not with the gravitational pull $M/r^2$.`,
     `潮汐加速度为 $2GMd/r^3$，所以比较两个天体要比较 $M/r^3$：
-$$\\frac{\\Delta a_{月}}{\\Delta a_{日}} = \\frac{M_{月}}{M_{日}}\\left(\\frac{r_{日}}{r_{月}}\\right)^{3} \\approx 2.2。$$
+$$\\frac{\\Delta a_{月}}{\\Delta a_{日}} = \\frac{M_{月}}{M_{日}}\\left(\\frac{r_{日}}{r_{月}}\\right)^{3} \\approx 2.2$$
 太阳对地球的引力约为月球的 180 倍，但引起的潮汐却比月球小，因为月球**近**得多。天体距离缩小为原来的 $1/k$，潮汐效应变为 $k^3$ 倍。
 
 > **注意。** 比较潮汐要用 $M/r^3$，不是引力的 $M/r^2$。`,
@@ -3164,9 +3164,9 @@ The energy lost to friction is $mgh - \\tfrac12 mv^2 = fL$.
 
 > **Watch out.** Friction acts along the whole slope, so its work uses the slope's length $L$, while gravity's uses the height $h$.`,
     `有非保守力时，机械能不守恒；非保守力做的功改变机械能：
-$$K_1 + U_1 + W_{非保守} = K_2 + U_2。$$
+$$K_1 + U_1 + W_{非保守} = K_2 + U_2$$
 物体从静止沿高 $h$、长 $L$ 的斜面下滑，受摩擦力 $f$，$W_{非保守} = -fL$，所以
-$$\\tfrac12 mv^2 = mgh - fL。$$
+$$\\tfrac12 mv^2 = mgh - fL$$
 因摩擦损失的能量为 $mgh - \\tfrac12 mv^2 = fL$。
 
 > **注意。** 摩擦力沿整个斜面作用，它的功用斜面长 $L$ 计算；重力的功用高度 $h$ 计算。`,
@@ -3572,7 +3572,7 @@ This is Snell's law for any wave. Light from air ($3.0 \\times 10^{8}\\ \\mathrm
 
 > **Watch out.** The wave bends **towards** the normal when it slows and **away** from it when it speeds up.`,
     `设平面波面以入射角 $\\theta_1$ 射到界面上。波面一端还要走 $v_1 t$ 才到达界面，在这段时间里另一端发出的子波在第二种介质中扩展到半径 $v_2 t$。两段距离对应界面上同一段长度 $D$，所以 $v_1 t = D\\sin\\theta_1$，$v_2 t = D\\sin\\theta_2$：
-$$\\frac{\\sin\\theta_1}{\\sin\\theta_2} = \\frac{v_1}{v_2}。$$
+$$\\frac{\\sin\\theta_1}{\\sin\\theta_2} = \\frac{v_1}{v_2}$$
 这就是对任何波都成立的斯涅耳定律。光从空气（$3.0 \\times 10^{8}\\ \\mathrm{m/s}$）以 $30^\\circ$ 射入玻璃（$2.0 \\times 10^{8}\\ \\mathrm{m/s}$），$\\sin\\theta_2 = \\tfrac{2}{3}\\sin 30^\\circ$，$\\theta_2 = 19.5^\\circ$。
 
 > **注意。** 波变慢时向法线**靠拢**，变快时**偏离**法线。`,
@@ -3648,7 +3648,7 @@ A water wave of wavelength $0.4\\ \\mathrm{m}$ moving from water where it travel
 
 > **Watch out.** A slower medium gives a **shorter** wavelength; check that the ratio $v_2/v_1$ is the right way up.`,
     `在惠更斯作图中，子波经过时间 $t$ 扩展到半径 $r = vt$，所以波面向前移动 $vt$。在界面处频率不变（由入射波决定），所以波长与波速成正比：
-$$\\lambda_2 = \\lambda_1\\,\\frac{v_2}{v_1}。$$
+$$\\lambda_2 = \\lambda_1\\,\\frac{v_2}{v_1}$$
 波长 $0.4\\ \\mathrm{m}$ 的水波从波速 $0.8\\ \\mathrm{m/s}$ 的水区进入波速 $0.5\\ \\mathrm{m/s}$ 的水区，波长变为 $0.25\\ \\mathrm{m}$。
 
 > **注意。** 介质越慢，波长越**短**；要检查比值 $v_2/v_1$ 是否放对了。`,

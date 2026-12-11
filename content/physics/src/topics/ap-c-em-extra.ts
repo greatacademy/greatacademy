@@ -136,7 +136,7 @@ For a semicircle, $\\varphi = \\pi$ and $E = \\frac{2k\\lambda}{R}$; for a whole
 
 > **Watch out.** The pieces are all at distance $R$, but their fields point in different directions: $\\frac{kQ}{R^{2}}$ is too big except for a very short arc. Use the angle in **radians** in $\\lambda = \\frac{Q}{R\\varphi}$.`,
     `把半径为 $R$ 的圆弧分成小段 $dq = \\lambda R\\,d\\theta$，其中 $\\lambda = \\frac{Q}{R\\varphi}$，$\\varphi$ 为圆弧所对的圆心角（弧度）。各小段到圆心的距离都是 $R$，由对称性只有沿圆弧对称轴的分量保留下来：
-$$E = \\int_{-\\varphi/2}^{\\varphi/2} \\frac{k\\lambda R\\,d\\theta}{R^{2}}\\cos\\theta = \\frac{2k\\lambda}{R}\\sin\\frac{\\varphi}{2}。$$
+$$E = \\int_{-\\varphi/2}^{\\varphi/2} \\frac{k\\lambda R\\,d\\theta}{R^{2}}\\cos\\theta = \\frac{2k\\lambda}{R}\\sin\\frac{\\varphi}{2}$$
 半圆 $\\varphi = \\pi$，$E = \\frac{2k\\lambda}{R}$；整个圆环 $E = 0$。正电荷的电场背离圆弧中点。
 
 > **注意。** 各小段到圆心的距离都是 $R$，但它们的电场方向不同：除非圆弧很短，$\\frac{kQ}{R^{2}}$ 都偏大。$\\lambda = \\frac{Q}{R\\varphi}$ 中的角度要用**弧度**。`,
@@ -213,7 +213,7 @@ Far away, $d \\gg L$, it becomes $\\frac{kQ}{d^{2}}$; very close, $d \\ll L$, it
 
 > **Watch out.** The distance to the ends, $\\sqrt{d^{2} + L^{2}/4}$, is not the distance of every piece. Only one factor of it appears in the answer, with one factor of $d$.`,
     `把长为 $L$、电荷为 $Q$ 的棒放在 $x$ 轴上，从 $-\\frac{L}{2}$ 到 $\\frac{L}{2}$，P 点在 $y$ 轴上，距棒 $d$。位于 $x$ 与 $-x$ 的两小段，$x$ 分量相互抵消，$y$ 分量相加。取 $\\lambda = \\frac{Q}{L}$，
-$$E = \\int_{-L/2}^{L/2} \\frac{k\\lambda\\,dx}{d^{2} + x^{2}}\\cdot\\frac{d}{\\sqrt{d^{2} + x^{2}}} = \\frac{kQ}{d\\sqrt{d^{2} + L^{2}/4}}。$$
+$$E = \\int_{-L/2}^{L/2} \\frac{k\\lambda\\,dx}{d^{2} + x^{2}}\\cdot\\frac{d}{\\sqrt{d^{2} + x^{2}}} = \\frac{kQ}{d\\sqrt{d^{2} + L^{2}/4}}$$
 很远处 $d \\gg L$，变为 $\\frac{kQ}{d^{2}}$；很近处 $d \\ll L$，变为 $\\frac{2k\\lambda}{d}$，即长直带电线的电场。
 
 > **注意。** 到棒端的距离 $\\sqrt{d^{2} + L^{2}/4}$ 并不是每一小段的距离。答案中它只出现一次，另一个因子是 $d$。`,
@@ -286,7 +286,7 @@ The total charge is $Q = \\int_a^b Ax\\,dx = \\frac{A}{2}(b^{2} - a^{2})$.
 
 > **Watch out.** $\\lambda$ is not a constant here: keep the $x$ from $\\lambda = Ax$ inside the integral. Leaving it out gives $kA\\left(\\frac{1}{a} - \\frac{1}{b}\\right)$, which is wrong even in its units.`,
     `当棒上单位长度的电荷沿棒变化时，$dq = \\lambda(x)\\,dx$，积分中要带着 $\\lambda(x)$。棒在 $x$ 轴上从 $x = a$ 到 $x = b$，$\\lambda = Ax$，各小段对原点处正电荷的作用都沿 $-x$ 方向，
-$$E = \\int_{a}^{b} \\frac{k\\,Ax\\,dx}{x^{2}} = kA\\int_{a}^{b}\\frac{dx}{x} = kA\\ln\\frac{b}{a}。$$
+$$E = \\int_{a}^{b} \\frac{k\\,Ax\\,dx}{x^{2}} = kA\\int_{a}^{b}\\frac{dx}{x} = kA\\ln\\frac{b}{a}$$
 总电荷为 $Q = \\int_a^b Ax\\,dx = \\frac{A}{2}(b^{2} - a^{2})$。
 
 > **注意。** 这里 $\\lambda$ 不是常量：要把 $\\lambda = Ax$ 中的 $x$ 留在积分里。漏掉它会得到 $kA\\left(\\frac{1}{a} - \\frac{1}{b}\\right)$，连单位都不对。`,
@@ -379,7 +379,7 @@ For $\\rho = Ar$, $Q(r) = \\pi A r^{4}$; for $\\rho = Ar^{2}$, $Q(r) = \\frac{4}
 
 > **Watch out.** $\\rho$ times the whole volume, $\\rho(R)\\cdot\\frac{4}{3}\\pi R^{3}$, only works for a constant density. And the volume of a shell is $4\\pi r^{2}\\,dr$, not $dr$.`,
     `当球的电荷体密度 $\\rho$ 随到球心的距离 $r$ 变化时，把球分成许多薄球壳。半径 $r$、厚 $dr$ 的球壳体积为 $4\\pi r^{2}\\,dr$，所以
-$$Q(r) = \\int_0^r \\rho(r')\\,4\\pi r'^{2}\\,dr'。$$
+$$Q(r) = \\int_0^r \\rho(r')\\,4\\pi r'^{2}\\,dr'$$
 $\\rho = Ar$ 时 $Q(r) = \\pi A r^{4}$；$\\rho = Ar^{2}$ 时 $Q(r) = \\frac{4}{5}\\pi A r^{5}$。
 
 > **注意。** 用 $\\rho(R)\\cdot\\frac{4}{3}\\pi R^{3}$ 即密度乘整个体积，只适用于密度不变的情形。薄球壳的体积是 $4\\pi r^{2}\\,dr$，不是 $dr$。`,
@@ -452,7 +452,7 @@ For $\\rho = Ar$, $Q(r) = \\pi A r^{4}$ and $E = \\frac{Ar^{2}}{4\\varepsilon_0}
 
 > **Watch out.** Use the charge **inside $r$**, not the whole ball's. And the uniform-ball formula $E = \\frac{\\rho r}{3\\varepsilon_0}$ does not hold when $\\rho$ varies.`,
     `在球内取半径为 $r$ 的球面应用高斯定理，只计入 $r$ 以内的电荷；外面的球壳在此处不产生电场：
-$$E\\cdot 4\\pi r^{2} = \\frac{Q(r)}{\\varepsilon_0}，\\qquad Q(r) = \\int_0^r \\rho\\,4\\pi r'^{2}\\,dr'。$$
+$$E\\cdot 4\\pi r^{2} = \\frac{Q(r)}{\\varepsilon_0}，\\qquad Q(r) = \\int_0^r \\rho\\,4\\pi r'^{2}\\,dr'$$
 $\\rho = Ar$ 时 $Q(r) = \\pi A r^{4}$，$E = \\frac{Ar^{2}}{4\\varepsilon_0}$。$\\rho = Ar^{2}$ 时 $E = \\frac{Ar^{3}}{5\\varepsilon_0}$。只要 $r < R$，球的半径不出现在结果中。
 
 > **注意。** 要用 **$r$ 以内** 的电荷，而不是整个球的电荷。密度变化时，均匀带电球的公式 $E = \\frac{\\rho r}{3\\varepsilon_0}$ 不成立。`,
@@ -637,7 +637,7 @@ That equals the field at the middle of the rectangle times its area, because $E$
 
 > **Watch out.** Do not use the largest field, at the top edge, for the whole area, nor the field at $y = h$ when the rectangle does not start at $y = 0$.`,
     `电场在面上变化时，把面分成许多场强不变的窄条。电场 $\\vec E = by\\,\\hat x$ 穿过 $x$ 为常数的平面内一个矩形，矩形沿 $z$ 宽 $w$，从 $y = y_0$ 到 $y_0 + h$。高 $dy$ 的窄条面积为 $w\\,dy$，通量为 $by\\,w\\,dy$：
-$$\\Phi_E = \\int_{y_0}^{y_0 + h} bw\\,y\\,dy = \\frac{bw}{2}\\left[(y_0 + h)^{2} - y_0^{2}\\right]。$$
+$$\\Phi_E = \\int_{y_0}^{y_0 + h} bw\\,y\\,dy = \\frac{bw}{2}\\left[(y_0 + h)^{2} - y_0^{2}\\right]$$
 因为 $E$ 线性增大，结果等于矩形中线处的场强乘面积。
 
 > **注意。** 不能用上边缘处的最大场强乘整个面积；矩形不从 $y = 0$ 开始时，也不能用 $y = h$ 处的场强。`,
@@ -705,7 +705,7 @@ For $E = bx$ this is $bs^{3}$ wherever the cube is; for $E = bx^{2}$ it depends 
 
 > **Watch out.** Flux comes **in** through the near face: subtract it. Only the field's change across the cube matters, not its size.`,
     `沿 $x$ 方向且随 $x$ 增大的电场，从立方体远端面穿出的通量多于从近端面穿入的，所以立方体内必有电荷。设 $\\vec E = E(x)\\,\\hat x$，边长为 $s$ 的立方体两个端面位于 $x_1$ 和 $x_1 + s$，四个侧面没有通量，
-$$\\Phi_{\\text{净}} = \\left[E(x_1 + s) - E(x_1)\\right]s^{2}，\\qquad q = \\varepsilon_0\\,\\Phi_{\\text{净}}。$$
+$$\\Phi_{\\text{净}} = \\left[E(x_1 + s) - E(x_1)\\right]s^{2}，\\qquad q = \\varepsilon_0\\,\\Phi_{\\text{净}}$$
 $E = bx$ 时结果为 $bs^{3}$，与立方体的位置无关；$E = bx^{2}$ 时则与 $x_1$ 有关。
 
 > **注意。** 近端面上通量是**穿入**的，要减去。起作用的只是电场在立方体两端的变化，而不是电场本身的大小。`,
@@ -777,7 +777,7 @@ As $R \\to \\infty$ the disk becomes a plane and catches half the total flux $\\
 
 > **Watch out.** Only the component of $\\vec E$ along the disk's normal counts, and both $E$ and that component fall off towards the rim: the field at the centre times $\\pi R^{2}$ is too big.`,
     `点电荷 $q$ 位于半径为 $R$ 的圆盘轴线上，距圆盘 $d$。把圆盘分成半径 $r$、宽 $dr$ 的圆环。圆环处电场与轴线的夹角为 $\\theta$，$\\cos\\theta = \\frac{d}{\\sqrt{d^{2} + r^{2}}}$，所以
-$$\\Phi_E = \\int_0^R \\frac{kq}{d^{2} + r^{2}}\\cdot\\frac{d}{\\sqrt{d^{2} + r^{2}}}\\,2\\pi r\\,dr = \\frac{q}{2\\varepsilon_0}\\left(1 - \\frac{d}{\\sqrt{d^{2} + R^{2}}}\\right)。$$
+$$\\Phi_E = \\int_0^R \\frac{kq}{d^{2} + r^{2}}\\cdot\\frac{d}{\\sqrt{d^{2} + r^{2}}}\\,2\\pi r\\,dr = \\frac{q}{2\\varepsilon_0}\\left(1 - \\frac{d}{\\sqrt{d^{2} + R^{2}}}\\right)$$
 $R \\to \\infty$ 时圆盘变成平面，接收总通量 $\\frac{q}{\\varepsilon_0}$ 的一半。
 
 > **注意。** 只有 $\\vec E$ 沿圆盘法线的分量起作用，而且 $E$ 和这个分量都向边缘减小：用盘心处的场强乘 $\\pi R^{2}$ 偏大。`,
@@ -938,7 +938,7 @@ Far away this tends to $\\frac{kQ}{x}$ with $Q = \\sigma\\pi R^{2}$.
 
 > **Watch out.** Do not forget the $-x$: it comes from the lower limit $r = 0$ of the integral.`,
     `把半径为 $R$、面电荷密度为 $\\sigma$ 的圆盘分成半径 $r$、宽 $dr$ 的圆环。圆环带电 $dq = \\sigma\\,2\\pi r\\,dr$，它到轴线上距盘心 $x$ 的点的距离都是 $\\sqrt{x^{2} + r^{2}}$：
-$$V = \\int_0^R \\frac{k\\sigma\\,2\\pi r\\,dr}{\\sqrt{x^{2} + r^{2}}} = \\frac{\\sigma}{2\\varepsilon_0}\\left(\\sqrt{x^{2} + R^{2}} - x\\right)。$$
+$$V = \\int_0^R \\frac{k\\sigma\\,2\\pi r\\,dr}{\\sqrt{x^{2} + r^{2}}} = \\frac{\\sigma}{2\\varepsilon_0}\\left(\\sqrt{x^{2} + R^{2}} - x\\right)$$
 很远处它趋于 $\\frac{kQ}{x}$，其中 $Q = \\sigma\\pi R^{2}$。
 
 > **注意。** 别忘了 $-x$：它来自积分下限 $r = 0$。`,
@@ -996,7 +996,7 @@ Each piece of length $dx$ contributes the same $kA\\,dx$: the farther pieces car
 
 > **Watch out.** This is the potential, $\\int\\frac{k\\,dq}{r}$, not the field, $\\int\\frac{k\\,dq}{r^{2}}$, which gives $kA\\ln\\frac{b}{a}$ instead.`,
     `取 $dq = \\lambda(x)\\,dx$，电势为 $V = \\int\\frac{k\\lambda(x)\\,dx}{r}$。棒在 $x$ 轴上从 $a$ 到 $b$，$\\lambda = Ax$，从原点看 $r = x$，
-$$V = \\int_a^b \\frac{kAx\\,dx}{x} = kA(b - a)。$$
+$$V = \\int_a^b \\frac{kAx\\,dx}{x} = kA(b - a)$$
 每段 $dx$ 的贡献都是 $kA\\,dx$：越远的小段所带电荷按距离成比例增多。
 
 > **注意。** 这是电势 $\\int\\frac{k\\,dq}{r}$，不是电场 $\\int\\frac{k\\,dq}{r^{2}}$，后者给出 $kA\\ln\\frac{b}{a}$。`,
@@ -1110,9 +1110,9 @@ $$R = \\frac{\\rho L}{b - a}\\int_a^b \\frac{dr}{\\pi r^{2}} = \\frac{\\rho L}{\
 
 > **Watch out.** The average radius $\\frac{a + b}{2}$ does not give the right area: the narrow part, where $\\frac{1}{A}$ is large, counts for more.`,
     `$R = \\frac{\\rho L}{A}$ 只适用于横截面均匀的导体。横截面沿导体变化时，把导体分成许多串联的薄片：厚 $dx$、面积 $A(x)$ 的薄片电阻为 $dR = \\frac{\\rho\\,dx}{A(x)}$，
-$$R = \\int_0^L \\frac{\\rho\\,dx}{A(x)}。$$
+$$R = \\int_0^L \\frac{\\rho\\,dx}{A(x)}$$
 对于半径从 $a$ 线性增大到 $b$ 的圆台，$A = \\pi r^{2}$，$dx = \\frac{L}{b - a}dr$，所以
-$$R = \\frac{\\rho L}{b - a}\\int_a^b \\frac{dr}{\\pi r^{2}} = \\frac{\\rho L}{\\pi ab}。$$
+$$R = \\frac{\\rho L}{b - a}\\int_a^b \\frac{dr}{\\pi r^{2}} = \\frac{\\rho L}{\\pi ab}$$
 
 > **注意。** 用平均半径 $\\frac{a + b}{2}$ 得不到正确的面积：细的部分 $\\frac{1}{A}$ 大，作用更大。`,
   ),
@@ -1184,7 +1184,7 @@ The same result gives the leakage resistance of a coaxial cable's insulation.
 
 > **Watch out.** The current flows **radially**, so the length in $\\frac{\\rho\\,\\ell}{A}$ is the gap $dr$ and the area is the shell's, $2\\pi rL$, not the end area of the cylinder.`,
     `电流从半径为 $a$ 的内圆柱面经电阻率为 $\\rho$ 的材料沿径向流到半径为 $b$ 的外圆柱面，依次穿过许多串联的薄圆柱壳。半径 $r$、厚 $dr$、长 $L$ 的柱壳与电流垂直的面积为 $2\\pi rL$，所以
-$$R = \\int_a^b \\frac{\\rho\\,dr}{2\\pi rL} = \\frac{\\rho}{2\\pi L}\\ln\\frac{b}{a}。$$
+$$R = \\int_a^b \\frac{\\rho\\,dr}{2\\pi rL} = \\frac{\\rho}{2\\pi L}\\ln\\frac{b}{a}$$
 同轴电缆绝缘层的漏电阻也由此式给出。
 
 > **注意。** 电流沿**径向**流动，所以 $\\frac{\\rho\\,\\ell}{A}$ 中的长度是间隙 $dr$，面积是柱壳的面积 $2\\pi rL$，而不是圆柱的端面积。`,
@@ -1256,7 +1256,7 @@ Most of the resistance lies near the inner sphere, where the area is small. As $
 
 > **Watch out.** It is $\\frac{1}{a} - \\frac{1}{b}$, not $\\frac{1}{b - a}$ or $b - a$: the area changes as $r^{2}$ across the gap.`,
     `电流从半径为 $a$ 的球面沿径向流到半径为 $b$ 的同心球面，依次穿过面积为 $4\\pi r^{2}$ 的串联球壳：
-$$R = \\int_a^b \\frac{\\rho\\,dr}{4\\pi r^{2}} = \\frac{\\rho}{4\\pi}\\left(\\frac{1}{a} - \\frac{1}{b}\\right)。$$
+$$R = \\int_a^b \\frac{\\rho\\,dr}{4\\pi r^{2}} = \\frac{\\rho}{4\\pi}\\left(\\frac{1}{a} - \\frac{1}{b}\\right)$$
 电阻大部分集中在内球附近，那里面积小。$b \\to \\infty$ 时 $R \\to \\frac{\\rho}{4\\pi a}$，这就是埋在地下的球形电极对远处大地的电阻。
 
 > **注意。** 是 $\\frac{1}{a} - \\frac{1}{b}$，不是 $\\frac{1}{b - a}$，也不是 $b - a$：面积在间隙中按 $r^{2}$ 变化。`,
@@ -1442,7 +1442,7 @@ After one time constant the charge is $63\\%$ of its final value, but the energy
 
 > **Watch out.** Energy goes as $V^{2}$: square the whole bracket $(1 - e^{-t/\\tau})$, not just the exponential.`,
     `电容器从不带电开始经 $R$ 充电时，电压为 $V = \\mathcal{E}(1 - e^{-t/\\tau})$，$\\tau = RC$，所以能量为
-$$U(t) = \\frac{1}{2}CV^{2} = \\frac{1}{2}C\\mathcal{E}^{2}\\left(1 - e^{-t/\\tau}\\right)^{2}。$$
+$$U(t) = \\frac{1}{2}CV^{2} = \\frac{1}{2}C\\mathcal{E}^{2}\\left(1 - e^{-t/\\tau}\\right)^{2}$$
 经过一个时间常数，电荷达到终值的 $63\\%$，能量却只有 $(0.632)^{2} \\approx 40\\%$。
 
 > **注意。** 能量与 $V^{2}$ 成正比：要把整个括号 $(1 - e^{-t/\\tau})$ 平方，而不只是指数项。`,
@@ -1515,7 +1515,7 @@ The energy halves in $\\frac{\\tau}{2}\\ln 2 \\approx 0.35\\tau$, the charge in 
 
 > **Watch out.** $t = \\tau\\ln\\frac{1}{f}$ is the time for the **charge** to fall to $f$; the energy goes as the square of the charge.`,
     `电容器经 $R$ 放电时，电荷和电压按 $e^{-t/\\tau}$ 减小，$\\tau = RC$，所以能量 $\\frac{1}{2}CV^{2}$ 按 $e^{-2t/\\tau}$ 减小，快一倍。能量减小到初值的 $f$ 倍时，
-$$e^{-2t/\\tau} = f，\\qquad t = \\frac{\\tau}{2}\\ln\\frac{1}{f}。$$
+$$e^{-2t/\\tau} = f，\\qquad t = \\frac{\\tau}{2}\\ln\\frac{1}{f}$$
 能量减半用时 $\\frac{\\tau}{2}\\ln 2 \\approx 0.35\\tau$，电荷减半用时 $\\tau\\ln 2 \\approx 0.69\\tau$。储存的能量最终全部变为 $R$ 上的热量。
 
 > **注意。** $t = \\tau\\ln\\frac{1}{f}$ 是**电荷**减小到 $f$ 倍的时间；能量与电荷的平方成正比。`,
@@ -1973,7 +1973,7 @@ $$B = \\frac{\\mu_0 I}{4R} + \\frac{\\mu_0 I}{2\\pi R}.$$
 - 每根直导线的端点与 P 齐平，给出无限长直导线磁场的一半 $\\frac{\\mu_0 I}{4\\pi R}$。
 
 由右手定则，三者方向相同，都垂直纸面向外或向里，所以
-$$B = \\frac{\\mu_0 I}{4R} + \\frac{\\mu_0 I}{2\\pi R}。$$
+$$B = \\frac{\\mu_0 I}{4R} + \\frac{\\mu_0 I}{2\\pi R}$$
 
 > **注意。** 端点与该点齐平的导线只给出 $\\frac{\\mu_0 I}{2\\pi R}$ 的一半，因为毕奥–萨伐尔积分只覆盖一侧。`,
   ),
@@ -2082,7 +2082,7 @@ $$B = \\frac{\\mu_0 I}{4\\pi}\\cdot\\frac{\\theta}{r}，$$
 即整个圆环磁场 $\\frac{\\mu_0 I}{2r}$ 的 $\\frac{\\theta}{2\\pi}$。由以 P 为圆心的两段圆弧和径向线段组成的回路中：
 - 径向线段正对 P，$d\\vec\\ell \\times \\hat r = 0$，不产生磁场；
 - 电流在两段圆弧上绕行方向相反，所以磁场相减：
-$$B = \\frac{\\mu_0 I\\theta}{4\\pi}\\left(\\frac{1}{a} - \\frac{1}{b}\\right)。$$
+$$B = \\frac{\\mu_0 I\\theta}{4\\pi}\\left(\\frac{1}{a} - \\frac{1}{b}\\right)$$
 
 > **注意。** 两段圆弧中电流绕行方向相反，磁场方向也相反。$\\theta$ 要用弧度。`,
   ),
@@ -2181,7 +2181,7 @@ At the centre of a regular polygon, every side gives the same field in the same 
 
 > **Watch out.** The sides are not infinite wires: $\\frac{\\mu_0 I}{2\\pi d}$ per side is too big.`,
     `与 P 的垂直距离为 $d$ 的直导线段，从 P 看两端与垂线的夹角为 $\\alpha_1$ 和 $\\alpha_2$，其磁场为
-$$B = \\frac{\\mu_0 I}{4\\pi d}(\\sin\\alpha_1 + \\sin\\alpha_2)。$$
+$$B = \\frac{\\mu_0 I}{4\\pi d}(\\sin\\alpha_1 + \\sin\\alpha_2)$$
 在正多边形中心，每条边产生的磁场大小相同、方向相同，所以把一条边的磁场乘以边数。
 - 边长为 $a$ 的正方形：$d = \\frac{a}{2}$，$\\alpha = 45^\\circ$，所以 $B = 4 \\cdot \\frac{\\mu_0 I}{4\\pi (a/2)}\\cdot\\sqrt{2} = \\frac{2\\sqrt{2}\\,\\mu_0 I}{\\pi a}$。
 - 边长为 $a$ 的正三角形：$d = \\frac{a}{2\\sqrt{3}}$，$\\alpha = 60^\\circ$，所以 $B = \\frac{9\\mu_0 I}{2\\pi a}$。
@@ -2286,7 +2286,7 @@ For $J = Ar$, $I(r) = \\frac{2\\pi A r^{3}}{3}$; for $J = Ar^{2}$, $I(r) = \\fra
 
 > **Watch out.** $J$ times the whole area, $J(R)\\cdot\\pi R^{2}$, works only for a uniform density. The area of a ring is $2\\pi r\\,dr$, not $dr$.`,
     `圆导线中的电流密度 $J$ 随到轴线的距离 $r$ 变化时，把横截面分成面积为 $2\\pi r\\,dr$ 的细圆环：
-$$I(r) = \\int_0^r J(r')\\,2\\pi r'\\,dr'。$$
+$$I(r) = \\int_0^r J(r')\\,2\\pi r'\\,dr'$$
 $J = Ar$ 时 $I(r) = \\frac{2\\pi A r^{3}}{3}$；$J = Ar^{2}$ 时 $I(r) = \\frac{\\pi A r^{4}}{2}$。
 
 > **注意。** 用 $J(R)\\cdot\\pi R^{2}$ 即密度乘整个面积，只适用于均匀的电流密度。细圆环的面积是 $2\\pi r\\,dr$，不是 $dr$。`,
@@ -2358,7 +2358,7 @@ $$B\\cdot 2\\pi r = \\mu_0 I_{\\text{enc}}.$$
 
 > **Watch out.** The uniform-wire result $\\frac{\\mu_0 I r}{2\\pi R^{2}}$ assumes $I_{\\text{enc}} \\propto r^{2}$; here $I_{\\text{enc}} \\propto r^{3}$.`,
     `半径为 $R$ 的导线中电流为 $I$，电流密度 $J = Ar$。则 $I = \\frac{2\\pi AR^{3}}{3}$，半径 $r$ 以内的电流为 $I\\frac{r^{3}}{R^{3}}$。对半径为 $r$ 的圆周应用安培环路定理：
-$$B\\cdot 2\\pi r = \\mu_0 I_{\\text{内}}。$$
+$$B\\cdot 2\\pi r = \\mu_0 I_{\\text{内}}$$
 - 导线内 $r < R$：$B = \\frac{\\mu_0 I r^{2}}{2\\pi R^{3}}$。
 - 导线外 $r > R$：$B = \\frac{\\mu_0 I}{2\\pi r}$，与任何长直导线相同。
 
@@ -2453,7 +2453,7 @@ $$2B\\ell = \\mu_0 I_{\\text{enc}}.$$
 
 > **Watch out.** The loop has **two** long sides that both contribute $B\\ell$; forgetting one doubles the answer.`,
     `厚 $2d$ 的宽平板中沿板面有均匀电流密度 $J$。由对称性，$\\vec B$ 平行于平板、垂直于电流，在中面两侧方向相反。取长为 $\\ell$ 的矩形安培环路，对称地跨在中面两侧，长边各距中面 $y$：
-$$2B\\ell = \\mu_0 I_{\\text{内}}。$$
+$$2B\\ell = \\mu_0 I_{\\text{内}}$$
 - 板内 $y < d$：$I_{\\text{内}} = J\\cdot 2y\\ell$，所以 $B = \\mu_0 Jy$。
 - 板外 $y > d$：$I_{\\text{内}} = J\\cdot 2d\\ell$，所以 $B = \\mu_0 Jd$，与距离无关。
 
@@ -2767,7 +2767,7 @@ Every piece is pushed the same way, parallel to the wire.
 
 > **Watch out.** The field at the middle of the rod times its length is only an estimate: the near end, in the stronger field, counts for more.`,
     `通有电流 $I_2$ 的直棒在同一平面内从长直导线（电流 $I_1$）垂直伸出，从距离 $a$ 到距离 $b$。导线的磁场垂直于该平面，并沿棒变化，所以要把各小段 $dr$ 受的力相加：
-$$F = \\int_a^b I_2\\,\\frac{\\mu_0 I_1}{2\\pi r}\\,dr = \\frac{\\mu_0 I_1 I_2}{2\\pi}\\ln\\frac{b}{a}。$$
+$$F = \\int_a^b I_2\\,\\frac{\\mu_0 I_1}{2\\pi r}\\,dr = \\frac{\\mu_0 I_1 I_2}{2\\pi}\\ln\\frac{b}{a}$$
 各小段受力方向相同，都与导线平行。
 
 > **注意。** 用棒中点的磁场乘棒长只是估计：近端磁场更强，作用更大。`,
@@ -2861,7 +2861,7 @@ $$\\Phi = \\int_a^b \\frac{\\mu_0 I}{2\\pi r}L\\,dr = \\frac{\\mu_0 IL}{2\\pi}\\
 
 > **Watch out.** The field at the middle of the rectangle, times its area, is only an estimate. The near strips, in the stronger field, count for more.`,
     `通有电流 $I$ 的长直导线的磁场 $B = \\frac{\\mu_0 I}{2\\pi r}$ 随距离减弱，所以穿过它旁边矩形的磁通量要用积分求。矩形中长为 $L$ 的两边与导线平行，距离分别为 $a$ 和 $b$；把矩形分成宽 $dr$、面积 $L\\,dr$ 的窄条：
-$$\\Phi = \\int_a^b \\frac{\\mu_0 I}{2\\pi r}L\\,dr = \\frac{\\mu_0 IL}{2\\pi}\\ln\\frac{b}{a}。$$
+$$\\Phi = \\int_a^b \\frac{\\mu_0 I}{2\\pi r}L\\,dr = \\frac{\\mu_0 IL}{2\\pi}\\ln\\frac{b}{a}$$
 
 > **注意。** 用矩形中线处的磁场乘面积只是估计。近处的窄条磁场更强，作用更大。`,
   ),
@@ -2935,7 +2935,7 @@ The factor $\\frac{\\mu_0 NL}{2\\pi}\\ln\\frac{b}{a}$ is the mutual inductance o
 
 > **Watch out.** Every turn has the same flux, so multiply by $N$. And it is the **rate** $\\frac{dI}{dt}$ that matters, not the current itself.`,
     `长直导线旁矩形线圈每一匝的磁通量为 $\\Phi = \\frac{\\mu_0 IL}{2\\pi}\\ln\\frac{b}{a}$，与导线中的电流成正比。电流变化时，对 $N$ 匝线圈应用法拉第定律：
-$$|\\mathcal{E}| = N\\frac{d\\Phi}{dt} = \\frac{\\mu_0 NL}{2\\pi}\\ln\\frac{b}{a}\\cdot\\frac{dI}{dt}。$$
+$$|\\mathcal{E}| = N\\frac{d\\Phi}{dt} = \\frac{\\mu_0 NL}{2\\pi}\\ln\\frac{b}{a}\\cdot\\frac{dI}{dt}$$
 因子 $\\frac{\\mu_0 NL}{2\\pi}\\ln\\frac{b}{a}$ 就是导线与线圈的互感。
 
 > **注意。** 每一匝的磁通量相同，所以要乘以 $N$。起作用的是电流的**变化率** $\\frac{dI}{dt}$，而不是电流本身。`,
@@ -3121,7 +3121,7 @@ The same $M$ links the coils the other way: a current in the small coil induces 
 
 > **Watch out.** The flux goes through the **small** coil's area only; the solenoid's own radius does not enter.`,
     `两个线圈的互感 $M$ 是一个线圈中单位电流在另一个线圈中产生的磁链：$N_2\\Phi_2 = MI_1$，于是 $\\mathcal{E}_2 = -M\\frac{dI_1}{dt}$。$N_2$ 匝、半径 $r$ 的小线圈放在 $N_1$ 匝、长 $l$ 的长螺线管内，螺线管的磁场 $B = \\mu_0\\frac{N_1}{l}I_1$ 在小线圈范围内均匀，所以
-$$M = \\frac{N_2\\Phi_2}{I_1} = \\frac{\\mu_0 N_1 N_2\\,\\pi r^{2}}{l}。$$
+$$M = \\frac{N_2\\Phi_2}{I_1} = \\frac{\\mu_0 N_1 N_2\\,\\pi r^{2}}{l}$$
 反过来互感也相同：小线圈中的电流在螺线管中感应出 $M\\frac{dI_2}{dt}$。
 
 > **注意。** 磁通量只穿过**小**线圈的面积；螺线管自身的半径不出现在结果中。`,
@@ -3387,9 +3387,9 @@ $$\\Phi_2 = \\frac{MI_1}{N_2}.$$
 
 > **Watch out.** $MI_1$ is the flux linkage of all $N_2$ turns together; divide by $N_2$ for one turn.`,
     `互感 $M$ 可以由实验测出：让 $I_1$ 以已知的变化率变化，测量线圈 2 中的电动势，
-$$M = \\frac{|\\mathcal{E}_2|}{dI_1/dt}。$$
+$$M = \\frac{|\\mathcal{E}_2|}{dI_1/dt}$$
 知道 $M$ 后还可求磁通量：恒定电流 $I_1$ 在线圈 2 中产生的磁链为 $N_2\\Phi_2 = MI_1$，所以穿过**每一匝**的磁通量为
-$$\\Phi_2 = \\frac{MI_1}{N_2}。$$
+$$\\Phi_2 = \\frac{MI_1}{N_2}$$
 
 > **注意。** $MI_1$ 是全部 $N_2$ 匝的磁链；求一匝的磁通量要除以 $N_2$。`,
   ),
@@ -3488,7 +3488,7 @@ The rod slows quickly at first and more gently later, because the drag is propor
 
 > **Watch out.** The drag falls as the rod slows, so the speed does not fall linearly. And the force has $B^{2}L^{2}$: $B$ and $L$ appear once in the emf and again in the force.`,
     `质量为 $m$、长为 $L$ 的导体棒在接有电阻 $R$ 的光滑导轨上滑行，磁场 $B$ 垂直于导轨平面。速度为 $v$ 时电动势为 $BLv$，电流为 $\\frac{BLv}{R}$，磁场力 $\\frac{B^{2}L^{2}v}{R}$ 阻碍运动：
-$$m\\frac{dv}{dt} = -\\frac{B^{2}L^{2}}{R}v \\quad\\Longrightarrow\\quad v = v_0e^{-t/\\tau}，\\qquad \\tau = \\frac{mR}{B^{2}L^{2}}。$$
+$$m\\frac{dv}{dt} = -\\frac{B^{2}L^{2}}{R}v \\quad\\Longrightarrow\\quad v = v_0e^{-t/\\tau}，\\qquad \\tau = \\frac{mR}{B^{2}L^{2}}$$
 阻力与速度成正比，所以导体棒开始减速快，后来减速慢。
 
 > **注意。** 阻力随速度减小，所以速度不是线性减小的。力中含 $B^{2}L^{2}$：$B$ 和 $L$ 在电动势中出现一次，在力中又出现一次。`,
@@ -3554,7 +3554,7 @@ The same follows from momentum: the impulse of the drag is $\\int\\frac{B^{2}L^{
 
 > **Watch out.** The deceleration is not constant, so $x = \\frac{v_0^2}{2a_0}$ with the starting deceleration $a_0 = \\frac{v_0}{\\tau}$ gives only half the distance.`,
     `虽然速度 $v_0e^{-t/\\tau}$ 永远不会恰好为零，滑过的距离却是有限的：
-$$x = \\int_0^{\\infty} v_0e^{-t/\\tau}\\,dt = v_0\\tau = \\frac{mv_0R}{B^{2}L^{2}}。$$
+$$x = \\int_0^{\\infty} v_0e^{-t/\\tau}\\,dt = v_0\\tau = \\frac{mv_0R}{B^{2}L^{2}}$$
 用动量也能得到：阻力的冲量为 $\\int\\frac{B^{2}L^{2}v}{R}dt = \\frac{B^{2}L^{2}}{R}x$，它必须等于 $mv_0$。
 
 > **注意。** 减速度不是常量，所以用初始减速度 $a_0 = \\frac{v_0}{\\tau}$ 代入 $x = \\frac{v_0^2}{2a_0}$ 只得到一半距离。`,

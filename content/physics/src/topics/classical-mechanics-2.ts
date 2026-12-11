@@ -36,7 +36,7 @@ interface Worked {
 }
 
 /** apart tells whether two values differ by more than a thousandth, so that a mistake never equals the answer. */
-const apart = (a: number, b: number): boolean => Math.abs(a - b) > 1e-3 * Math.max(Math.abs(a), Math.abs(b), 1e-12);
+const apart = (a: number, b: number): boolean => Math.abs(a - b) > 1e-3 * Math.max(Math.abs(a), Math.abs(b));
 
 /** quantityKP makes a knowledge point that works the case the seed selects into a quantity problem. */
 const quantityKP = <C>(
@@ -138,11 +138,11 @@ For a cylinder rolling without slipping, $T = \\tfrac34m\\dot x^2$ includes the 
 > **Watch out.** Differentiate the whole of $T$ with respect to $\\dot q$: the factor $\\tfrac12$ cancels against the 2 from the square, and every term containing $\\dot q$ counts.`,
     `对每个广义坐标 $q$，拉格朗日量定义一个**共轭动量**
 
-$$p = \\frac{\\partial L}{\\partial \\dot q}。$$
+$$p = \\frac{\\partial L}{\\partial \\dot q}$$
 
 对笛卡儿坐标，它就是普通动量 $m\\dot x$。对角度，它是角动量：若 $L = \\tfrac12m(\\dot r^2 + r^2\\dot\\varphi^2) - U(r)$，则
 
-$$p_\\varphi = mr^2\\dot\\varphi。$$
+$$p_\\varphi = mr^2\\dot\\varphi$$
 
 对纯滚动的圆柱，$T = \\tfrac34m\\dot x^2$ 包含转动，所以 $p_x = \\tfrac32m\\dot x$，比 $m\\dot x$ 大。
 
@@ -733,7 +733,7 @@ A coordinate missing from $H$ has a conserved momentum: $\\dot p = 0$.
 > **Watch out.** The minus sign is on $\\dot p$, not on $\\dot q$. A quick test: the force must push the system toward lower $V$.`,
     `由 $H(q, p)$，运动遵循**哈密顿方程**，每个自由度两个一阶方程：
 
-$$\\dot q = \\frac{\\partial H}{\\partial p}, \\qquad \\dot p = -\\frac{\\partial H}{\\partial q}。$$
+$$\\dot q = \\frac{\\partial H}{\\partial p}, \\qquad \\dot p = -\\frac{\\partial H}{\\partial q}$$
 
 第一个给回速度与动量的关系；第二个就是牛顿定律，力等于动量的变化率。对 $H = \\dfrac{p^2}{2m} + V(x)$，得 $\\dot x = p/m$，$\\dot p = -V'(x)$。
 
@@ -1243,7 +1243,7 @@ So a quantity with no explicit time dependence is **conserved** exactly when its
 > **Watch out.** For a quantity that contains $t$ itself, add $\\partial F/\\partial t$: a nonzero bracket can be cancelled by it, and a zero bracket does not then suffice.`,
     `任何量 $F(q, p, t)$ 沿运动的变化率为
 
-$$\\frac{dF}{dt} = \\{F, H\\} + \\frac{\\partial F}{\\partial t}。$$
+$$\\frac{dF}{dt} = \\{F, H\\} + \\frac{\\partial F}{\\partial t}$$
 
 所以不显含时间的量，当且仅当它与 $H$ 的泊松括号为零时**守恒**，$\\{F, H\\} = 0$。特别地，只要 $H$ 不显含时间，$H$ 就守恒；$H$ 中不出现的坐标，其动量守恒。
 
@@ -1611,7 +1611,7 @@ It has the units of action, J·s, the same as angular momentum. In quantum mecha
 > **Watch out.** The area of an ellipse is $\\pi ab$ with the **semi**-axes, not the full widths $2a$ and $2b$.`,
     `能量为 $E$ 的振子画出半轴为 $x_{\\max} = \\sqrt{2E/k}$、$p_{\\max} = \\sqrt{2mE}$ 的椭圆。它的面积是
 
-$$A = \\pi x_{\\max}p_{\\max} = \\pi\\sqrt{\\frac{2E}{k}}\\sqrt{2mE} = \\frac{2\\pi E}{\\omega}, \\qquad \\omega = \\sqrt{\\frac{k}{m}}。$$
+$$A = \\pi x_{\\max}p_{\\max} = \\pi\\sqrt{\\frac{2E}{k}}\\sqrt{2mE} = \\frac{2\\pi E}{\\omega}, \\qquad \\omega = \\sqrt{\\frac{k}{m}}$$
 
 它具有作用量的单位 J·s，与角动量相同。在量子力学中，这一面积以普朗克常量 $h$ 为步长，由此得 $E = (n + \\tfrac12)\\hbar\\omega$。
 
@@ -1683,7 +1683,7 @@ Shortening a pendulum by pulling its string up through the pivot raises its ener
 > **Watch out.** The energy scales with the frequency, not with its square: halving the period doubles the energy.`,
     `若振子的某个参数，例如单摆的摆长或弹簧的劲度，相对于一个周期变化得很缓慢，则能量会变，但相空间面积 $2\\pi E/\\omega$ 不变。它是一个**浸渐不变量**：
 
-$$\\frac{E}{\\omega} = \\text{常量}, \\qquad E_2 = E_1\\frac{\\omega_2}{\\omega_1}。$$
+$$\\frac{E}{\\omega} = \\text{常量}, \\qquad E_2 = E_1\\frac{\\omega_2}{\\omega_1}$$
 
 对单摆 $\\omega = \\sqrt{g/l}$，所以 $E_2 = E_1\\sqrt{l_1/l_2}$；对弹簧 $\\omega = \\sqrt{k/m}$，所以 $E_2 = E_1\\sqrt{k_2/k_1}$。
 
@@ -1832,11 +1832,11 @@ In the slow mode the masses move together and the middle spring is never stretch
 > **Watch out.** The fast mode has $k + 2k'$, not $k + k'$: when the masses move apart by $x$ each, the middle spring stretches by $2x$.`,
     `两个相等的质量，各用劲度为 $k$ 的弹簧连到墙上，彼此用劲度为 $k'$ 的弹簧相连，满足
 
-$$m\\ddot x_1 = -kx_1 - k'(x_1 - x_2), \\qquad m\\ddot x_2 = -kx_2 - k'(x_2 - x_1)。$$
+$$m\\ddot x_1 = -kx_1 - k'(x_1 - x_2), \\qquad m\\ddot x_2 = -kx_2 - k'(x_2 - x_1)$$
 
 设 $x_1 = A_1\\cos\\omega t$，$x_2 = A_2\\cos\\omega t$，得两个**简正频率**：
 
-$$\\omega_1 = \\sqrt{\\frac{k}{m}}, \\qquad \\omega_2 = \\sqrt{\\frac{k + 2k'}{m}}。$$
+$$\\omega_1 = \\sqrt{\\frac{k}{m}}, \\qquad \\omega_2 = \\sqrt{\\frac{k + 2k'}{m}}$$
 
 慢模式中两质量一起运动，中间弹簧始终不被拉伸；快模式中两质量反向运动，中间弹簧的伸长是每个质量位移的两倍，所以是 $2k'$。
 
@@ -1916,7 +1916,7 @@ In the slow mode the pendulums swing together and the spring is idle; in the fas
 > **Watch out.** The coupling spring adds $2k'/m$ to $\\omega^2$, not to $\\omega$: add inside the square root.`,
     `两个相同的单摆，摆长 $l$、质量 $m$，摆球之间用劲度为 $k'$ 的轻弹簧相连，小角度摆动时与弹簧上的质量相同，只是用 $g/l$ 代替 $k/m$：
 
-$$\\omega_1 = \\sqrt{\\frac{g}{l}}, \\qquad \\omega_2 = \\sqrt{\\frac{g}{l} + \\frac{2k'}{m}}。$$
+$$\\omega_1 = \\sqrt{\\frac{g}{l}}, \\qquad \\omega_2 = \\sqrt{\\frac{g}{l} + \\frac{2k'}{m}}$$
 
 慢模式中两摆一起摆动，弹簧不起作用；快模式中两摆反向摆动，弹簧增加拉力。
 
@@ -2436,7 +2436,7 @@ This **dispersion relation** is not a straight line: waves of different waveleng
 > **Watch out.** The angle is $qa/2 = \\pi a/\\lambda$ in radians; and the factor in front is $2\\sqrt{k/m}$, not $\\sqrt{k/m}$.`,
     `一条长质量链，质量 $m$，间距 $a$，用劲度为 $k$ 的弹簧相连，满足 $m\\ddot x_n = k(x_{n+1} - 2x_n + x_{n-1})$。波 $x_n = A\\cos(qna - \\omega t)$（波数 $q = 2\\pi/\\lambda$）是它的解，条件是
 
-$$\\omega = 2\\sqrt{\\frac{k}{m}}\\left|\\sin\\frac{qa}{2}\\right|。$$
+$$\\omega = 2\\sqrt{\\frac{k}{m}}\\left|\\sin\\frac{qa}{2}\\right|$$
 
 这一**色散关系**不是直线：不同波长的波传播速度不同。对长波，$qa \\ll 1$，它近似为线性，$\\omega \\approx a\\sqrt{k/m}\\,q$，与连续的弦相同。
 
@@ -2571,7 +2571,7 @@ All long waves travel at this one speed, as on a continuous string: with mass pe
 > **Watch out.** $\\sqrt{k/m}$ is an angular frequency in rad/s; multiply by the spacing $a$ to get a speed in m/s.`,
     `当波长远大于间距时，$\\sin(qa/2) \\approx qa/2$，色散关系变为 $\\omega = vq$，其中
 
-$$v = a\\sqrt{\\frac{k}{m}}。$$
+$$v = a\\sqrt{\\frac{k}{m}}$$
 
 所有长波都以这一速度传播，与连续的弦相同：线密度 $\\mu = m/a$，类似张力的劲度为 $ka$，$v = \\sqrt{ka/\\mu}$ 是同一回事。较短的波传播得较慢，在截止频率处根本不传播。
 
@@ -2713,7 +2713,7 @@ and similarly for the other pairs. They vanish when the body is symmetric about 
 > **Watch out.** The product of inertia carries a minus sign: masses in the first and third quadrants make $I_{xy}$ negative.`,
     `绕非特殊轴转动时，角动量与 $\\boldsymbol\\omega$ 不平行：$\\mathbf L = \\mathsf I\\boldsymbol\\omega$，其中**惯性张量**为
 
-$$\\mathsf I = \\begin{pmatrix} I_{xx} & I_{xy} & I_{xz} \\\\ I_{yx} & I_{yy} & I_{yz} \\\\ I_{zx} & I_{zy} & I_{zz} \\end{pmatrix}。$$
+$$\\mathsf I = \\begin{pmatrix} I_{xx} & I_{xy} & I_{xz} \\\\ I_{yx} & I_{yy} & I_{yz} \\\\ I_{zx} & I_{zy} & I_{zz} \\end{pmatrix}$$
 
 对角元是转动惯量，例如 $I_{xx} = \\sum m(y^2 + z^2)$。非对角元是**惯性积**，
 
@@ -2783,7 +2783,7 @@ The third principal axis is the normal $z$, with $I_{zz} = I_{xx} + I_{yy}$.
 
 对 $xy$ 平面内的平板物体，平面内部分是一个 $2 \\times 2$ 矩阵，其本征值为
 
-$$I_{\\pm} = \\frac{I_{xx} + I_{yy}}{2} \\pm \\sqrt{\\left(\\frac{I_{xx} - I_{yy}}{2}\\right)^2 + I_{xy}^2}。$$
+$$I_{\\pm} = \\frac{I_{xx} + I_{yy}}{2} \\pm \\sqrt{\\left(\\frac{I_{xx} - I_{yy}}{2}\\right)^2 + I_{xy}^2}$$
 
 第三个主轴是法向 $z$，$I_{zz} = I_{xx} + I_{yy}$。
 
@@ -2862,7 +2862,7 @@ the cross term counted twice, once as $I_{xy}$ and once as $I_{yx}$.
 > **Watch out.** $I_{xy}$ here is the entry of the tensor, which already contains the minus sign of $-\\sum mxy$: put it in as given, and do not drop the cross term.`,
     `刚体的转动动能为
 
-$$T = \\tfrac12\\boldsymbol\\omega \\cdot \\mathsf I\\boldsymbol\\omega = \\tfrac12\\sum_{i,j} I_{ij}\\omega_i\\omega_j。$$
+$$T = \\tfrac12\\boldsymbol\\omega \\cdot \\mathsf I\\boldsymbol\\omega = \\tfrac12\\sum_{i,j} I_{ij}\\omega_i\\omega_j$$
 
 对 $\\boldsymbol\\omega = (\\omega_x, \\omega_y, 0)$，它为
 
@@ -3123,7 +3123,7 @@ Without torque, a body can still change how it spins relative to its own axes, w
 
 $$I_1\\dot\\omega_1 - (I_2 - I_3)\\omega_2\\omega_3 = N_1，$$
 $$I_2\\dot\\omega_2 - (I_3 - I_1)\\omega_3\\omega_1 = N_2，$$
-$$I_3\\dot\\omega_3 - (I_1 - I_2)\\omega_1\\omega_2 = N_3。$$
+$$I_3\\dot\\omega_3 - (I_1 - I_2)\\omega_1\\omega_2 = N_3$$
 
 即使没有力矩，物体相对于自身轴的转动方式仍可改变，而 $L^2$ 和动能保持不变。
 
@@ -3273,7 +3273,7 @@ If $I_1$ is the **largest** or the **smallest** moment, the factor is negative: 
 > **Watch out.** Only the order of the three moments matters, not which label the axis carries: sort them before deciding.`,
     `绕主轴（例如轴 1）旋转的物体会一直这样旋转：欧拉方程给出所有 $\\dot\\omega_i = 0$。但稍加扰动，出现小的 $\\omega_2$ 和 $\\omega_3$。于是
 
-$$\\ddot\\omega_2 = \\frac{(I_3 - I_1)(I_1 - I_2)}{I_2I_3}\\,\\omega_1^2\\,\\omega_2。$$
+$$\\ddot\\omega_2 = \\frac{(I_3 - I_1)(I_1 - I_2)}{I_2I_3}\\,\\omega_1^2\\,\\omega_2$$
 
 若 $I_1$ 是**最大**或**最小**的转动惯量，因子为负：$\\omega_2$ 振动并保持很小，转动**稳定**。若 $I_1$ 是**中间**的转动惯量，因子为正：摆动按指数增长，物体翻滚，转动**不稳定**。这就是网球拍定理。
 
@@ -3316,7 +3316,7 @@ Even with no torque, $\\dot\\omega_1$ is not zero when the body turns about two 
 > **Watch out.** The difference is $I_2 - I_3$, in that order, for $\\dot\\omega_1$; and divide by $I_1$, the moment about the axis whose rate you want.`,
     `由欧拉方程的第一个解出 $\\omega_1$ 的变化率：
 
-$$\\dot\\omega_1 = \\frac{(I_2 - I_3)\\omega_2\\omega_3 + N_1}{I_1}。$$
+$$\\dot\\omega_1 = \\frac{(I_2 - I_3)\\omega_2\\omega_3 + N_1}{I_1}$$
 
 即使没有力矩，当物体同时绕两根转动惯量不等的轴转动时，$\\dot\\omega_1$ 也不为零：转动在体轴之间重新分配。另两个方程按循环顺序得出。
 
@@ -3406,7 +3406,7 @@ Seen from the body, the angular velocity $\\boldsymbol\\omega$ circles the symme
 > **Watch out.** Divide by $I_1$, the moment about an axis at right angles to the symmetry axis, not by $I_3$. A rate is a size: report $|\\Omega|$.`,
     `对称物体 $I_1 = I_2$ 无力矩时，$\\omega_3$ 不变，欧拉方程化为 $\\dot\\omega_1 = -\\Omega\\omega_2$，$\\dot\\omega_2 = \\Omega\\omega_1$，其中
 
-$$\\Omega = \\frac{I_3 - I_1}{I_1}\\,\\omega_3。$$
+$$\\Omega = \\frac{I_3 - I_1}{I_1}\\,\\omega_3$$
 
 从物体上看，角速度 $\\boldsymbol\\omega$ 以速率 $\\Omega$ 绕对称轴转圈。扁平物体 $I_3 > I_1$ 时朝一个方向转；细长物体 $I_3 < I_1$ 时朝另一个方向转。
 
@@ -3455,7 +3455,7 @@ This is the wobble you see when a thrown plate or a frisbee spins slightly off i
 > **Watch out.** The space rate $\\dot\\varphi$ is not the body rate $\\Omega = (I_3 - I_1)\\omega_3/I_1$: the two describe the same motion from different frames.`,
     `从外面看，角动量 $\\mathbf L$ 固定，对称轴以恒定角 $\\theta$ 绕它扫出一个圆锥。由于 $\\mathbf L$ 沿对称轴的分量为 $L\\cos\\theta = I_3\\omega_3$，而对称轴以 $L/I_1$ 绕 $\\mathbf L$ 转动，
 
-$$\\dot\\varphi = \\frac{L}{I_1} = \\frac{I_3\\omega_3}{I_1\\cos\\theta}。$$
+$$\\dot\\varphi = \\frac{L}{I_1} = \\frac{I_3\\omega_3}{I_1\\cos\\theta}$$
 
 这就是抛出的盘子或飞盘稍微偏离自转轴旋转时看到的摆动。
 
@@ -3759,7 +3759,7 @@ The mass cancels: a heavier disc has more angular momentum and more torque in th
 > **Watch out.** A disc spinning about its axis has $I_3 = \\tfrac12MR^2$, not $MR^2$, and a period needs the $2\\pi$.`,
     `玩具陀螺仪是一个均匀圆盘，$I_3 = \\tfrac12MR^2$，装在一根轴上，轴的一端搁在支架上，离圆盘的距离为 $l$。快速自转时，它绕支架进动一周的时间为
 
-$$T = \\frac{2\\pi}{\\Omega} = \\frac{2\\pi I_3\\omega_3}{Mgl} = \\frac{\\pi R^2\\omega_3}{gl}。$$
+$$T = \\frac{2\\pi}{\\Omega} = \\frac{2\\pi I_3\\omega_3}{Mgl} = \\frac{\\pi R^2\\omega_3}{gl}$$
 
 质量消去了：圆盘越重，角动量和力矩按相同比例增大。
 
@@ -4202,7 +4202,7 @@ It is largest on the equator and zero at the poles. On the Earth it is $0.034\\ 
 > **Watch out.** Use the sidereal day for $T$ in seconds, and $\\cos^2\\lambda$: one $\\cos$ for the distance from the axis, one for the vertical part of the force.`,
     `在自转的行星上，静止的物体除重力外还受离心力 $m\\omega^2\\rho$，其中 $\\rho = R\\cos\\lambda$ 是纬度 $\\lambda$ 处离转轴的距离。只有它沿竖直方向的分量 $m\\omega^2R\\cos\\lambda \\cdot \\cos\\lambda$ 减小重量，所以视 $g$ 约减小
 
-$$\\Delta g = \\omega^2R\\cos^2\\lambda, \\qquad \\omega = \\frac{2\\pi}{T}。$$
+$$\\Delta g = \\omega^2R\\cos^2\\lambda, \\qquad \\omega = \\frac{2\\pi}{T}$$
 
 它在赤道上最大，在两极为零。在地球赤道上为 $0.034\\ \\mathrm{m/s^2}$，约千分之三。
 
@@ -4306,7 +4306,7 @@ At a pole it takes one sidereal day, as the Earth simply turns under the pendulu
 > **Watch out.** Divide by $\\sin\\lambda$, not $\\cos\\lambda$: the period grows longer toward the equator.`,
     `可以在任何平面内摆动的长摆，每次摆动都被科里奥利力稍稍侧推。结果它的摆动平面以地球自转的竖直分量 $\\omega\\sin\\lambda$ 缓慢转动。摆动平面转一圈用时
 
-$$T = \\frac{T_{\\text{恒星日}}}{\\sin\\lambda} = \\frac{23.93\\ \\mathrm{h}}{\\sin\\lambda}。$$
+$$T = \\frac{T_{\\text{恒星日}}}{\\sin\\lambda} = \\frac{23.93\\ \\mathrm{h}}{\\sin\\lambda}$$
 
 在极点上用时一个恒星日，因为地球只是在摆下面转动；在赤道上根本不转。傅科 1851 年在巴黎演示了这一点，这是不看天空而证明地球自转的第一个证据。
 
@@ -4372,7 +4372,7 @@ The top of a tower moves east a little faster than its foot, so the body, keepin
 > **Watch out.** The factor is $\\tfrac13$, from integrating $2\\omega g t\\cos\\lambda$ twice; and the falling body is deflected by the horizontal part $\\omega\\cos\\lambda$, not $\\omega\\sin\\lambda$.`,
     `从静止释放的物体以速度 $\\mathbf v = -gt\\,\\hat{\\mathbf z}$ 下落。于是科里奥利加速度 $-2\\boldsymbol\\omega \\times \\mathbf v$ 指向**东**，大小为 $2\\omega gt\\cos\\lambda$。积分两次，下落时间 $t$ 后物体偏到铅垂线以东
 
-$$d = \\tfrac13\\,\\omega g t^3\\cos\\lambda, \\qquad t = \\sqrt{\\frac{2h}{g}}。$$
+$$d = \\tfrac13\\,\\omega g t^3\\cos\\lambda, \\qquad t = \\sqrt{\\frac{2h}{g}}$$
 
 塔顶向东运动比塔底略快，物体保持这一较快的速度，所以落在塔底以东。这个效应在赤道上最大。
 
@@ -4557,11 +4557,11 @@ First find the minimum from $U' = 0$, then the curvature there.
 > **Watch out.** Take $U''$ at the **minimum**, not at $x = 0$ or anywhere else; at a maximum $U'' < 0$ and there is no oscillation.`,
     `在稳定平衡点 $x_0$ 附近，$U'(x_0) = 0$，$U''(x_0) > 0$，势能近似为抛物线：
 
-$$U(x) \\approx U(x_0) + \\tfrac12U''(x_0)(x - x_0)^2。$$
+$$U(x) \\approx U(x_0) + \\tfrac12U''(x_0)(x - x_0)^2$$
 
 所以质量为 $m$ 的物体在 $x_0$ 附近的振动，就像挂在劲度 $k = U''(x_0)$ 的弹簧上的质量：
 
-$$\\omega = \\sqrt{\\frac{U''(x_0)}{m}}。$$
+$$\\omega = \\sqrt{\\frac{U''(x_0)}{m}}$$
 
 先由 $U' = 0$ 求出极小值点，再求那里的曲率。
 
@@ -4699,7 +4699,7 @@ $$U \\approx U_0 + \\tfrac12\\left(k_{11}\\xi_1^2 + 2k_{12}\\xi_1\\xi_2 + k_{22}
 
 运动方程为 $m\\ddot{\\boldsymbol\\xi} = -\\mathsf K\\boldsymbol\\xi$。简正频率由矩阵 $\\mathsf K$（**黑塞矩阵**）的本征值给出：
 
-$$m\\omega^2 = \\frac{k_{11} + k_{22}}{2} \\pm \\sqrt{\\left(\\frac{k_{11} - k_{22}}{2}\\right)^2 + k_{12}^2}。$$
+$$m\\omega^2 = \\frac{k_{11} + k_{22}}{2} \\pm \\sqrt{\\left(\\frac{k_{11} - k_{22}}{2}\\right)^2 + k_{12}^2}$$
 
 本征矢量就是简正模式的形状。前面课中的两个耦合质量就是 $k_{11} = k_{22} = k + k'$、$k_{12} = -k'$ 的情形。
 

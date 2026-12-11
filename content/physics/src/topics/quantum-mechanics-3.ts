@@ -105,11 +105,11 @@ It is never zero: the particle tunnels. As $a \\to 0$ the barrier vanishes and $
 > **Watch out.** The function is the hyperbolic sine, not the sine: inside the barrier the wave does not oscillate. And $\\kappa$ uses $V_0 - E$, not $V_0$.`,
     `高为 $V_0$、宽为 $a$ 的势垒挡在能量 $E < V_0$ 的粒子前面。势垒内波函数是 $e^{\\kappa x}$ 与 $e^{-\\kappa x}$ 的组合，
 
-$$\\kappa = \\frac{\\sqrt{2m(V_0 - E)}}{\\hbar}。$$
+$$\\kappa = \\frac{\\sqrt{2m(V_0 - E)}}{\\hbar}$$
 
 在两侧边界上衔接 $\\psi$ 与 $\\psi'$，得到**透射系数**
 
-$$T = \\left[1 + \\frac{V_0^2 \\sinh^2(\\kappa a)}{4E(V_0 - E)}\\right]^{-1}。$$
+$$T = \\left[1 + \\frac{V_0^2 \\sinh^2(\\kappa a)}{4E(V_0 - E)}\\right]^{-1}$$
 
 它从不为零：粒子隧穿过去。当 $a \\to 0$ 时势垒消失，$T \\to 1$。
 
@@ -183,7 +183,7 @@ The exponential does almost all the work: adding a fraction of a nanometre to th
 > **Watch out.** The exponent is $2\\kappa a$, because $T$ goes as the square of the amplitude, which falls as $e^{-\\kappa a}$. Keep the prefactor $16\\,\\varepsilon(1 - \\varepsilon)$ with $\\varepsilon = E/V_0$.`,
     `当 $\\kappa a \\gg 1$ 时，双曲正弦近似为 $\\tfrac12 e^{\\kappa a}$，精确透射率变为
 
-$$T \\approx 16\\,\\frac{E}{V_0}\\left(1 - \\frac{E}{V_0}\\right) e^{-2\\kappa a}。$$
+$$T \\approx 16\\,\\frac{E}{V_0}\\left(1 - \\frac{E}{V_0}\\right) e^{-2\\kappa a}$$
 
 几乎全部作用来自指数：宽度增加零点几纳米就能让 $T$ 降低上千倍。这就是扫描隧道显微镜对间隙如此敏感的原因。
 
@@ -256,11 +256,11 @@ $$E_n = V_0 + n^2\\,\\frac{\\pi^2\\hbar^2}{2ma^2}.$$
 > **Watch out.** The resonances are the box energies measured from the top of the barrier, so add $V_0$. A well of depth $V_0$ has the same condition with $E_n = -V_0 + \\dots$.`,
     `当 $E > V_0$ 时，势垒内的波以 $k' = \\sqrt{2m(E - V_0)}/\\hbar$ 振荡，
 
-$$T = \\left[1 + \\frac{V_0^2 \\sin^2(k'a)}{4E(E - V_0)}\\right]^{-1}。$$
+$$T = \\left[1 + \\frac{V_0^2 \\sin^2(k'a)}{4E(E - V_0)}\\right]^{-1}$$
 
 经典粒子总能通过，量子粒子却会被部分反射。只有当势垒内恰好容纳整数个半波长，即 $k'a = n\\pi$ 时，反射才为零。这些**透射共振**位于
 
-$$E_n = V_0 + n^2\\,\\frac{\\pi^2\\hbar^2}{2ma^2}。$$
+$$E_n = V_0 + n^2\\,\\frac{\\pi^2\\hbar^2}{2ma^2}$$
 
 > **注意。** 共振能量是从势垒顶部量起的箱中能级，所以要加上 $V_0$。深为 $V_0$ 的势阱有同样的条件，只是 $E_n = -V_0 + \\dots$。`,
   ),
@@ -409,7 +409,7 @@ Without the middle magnet no atom could come out in $|{-z}\\rangle$; with it, as
 > **Watch out.** The middle magnet does not just pass atoms through: it prepares a new state and forgets the old one. Multiply the two probabilities; do not use $\\langle -z | +z\\rangle = 0$.`,
     `把三块磁铁排成一列：第一块只保留 $|{+z}\\rangle$，第二块倾斜 $\\theta$，只保留 $|{+n}\\rangle$，第三块再次测量 $S_z$。测量会让原子留在测得的态上，所以概率相乘：
 
-$$P(+z \\to +n \\to -z) = \\cos^2\\frac{\\theta}{2}\\,\\sin^2\\frac{\\theta}{2} = \\frac{\\sin^2\\theta}{4}。$$
+$$P(+z \\to +n \\to -z) = \\cos^2\\frac{\\theta}{2}\\,\\sin^2\\frac{\\theta}{2} = \\frac{\\sin^2\\theta}{4}$$
 
 没有中间那块磁铁，没有原子能以 $|{-z}\\rangle$ 出来；有了它，$\\theta = 90°$ 时多达四分之一的原子会这样出来。
 
@@ -473,7 +473,7 @@ $$N_{\\text{out}} = \\frac{N}{2}\\cos^2\\frac{\\theta}{2}.$$
 > **Watch out.** The first magnet loses half the atoms whatever its direction. An unpolarized beam is not a superposition of up and down; it is a mixture, and no direction is special.`,
     `从炉中出来的原子是**非偏振**的：自旋指向各个方向，无论磁铁的轴朝哪，都把一半送往上、一半送往下。一旦第一块磁铁只保留了 $|{+z}\\rangle$，束就被极化了，与之成 $\\theta$ 角的第二块磁铁保留其中 $\\cos^2(\\theta/2)$ 的比例：
 
-$$N_{\\text{out}} = \\frac{N}{2}\\cos^2\\frac{\\theta}{2}。$$
+$$N_{\\text{out}} = \\frac{N}{2}\\cos^2\\frac{\\theta}{2}$$
 
 > **注意。** 无论方向如何，第一块磁铁都会损失一半原子。非偏振束不是上与下的叠加，而是混合，没有哪个方向特殊。`,
   ),
@@ -559,7 +559,12 @@ const mixPrompt = (p: number, th: number): Text =>
   );
 
 /** bloch is the Bloch vector (x, z) of the mixture. */
-const bloch = (p: number, th: number): readonly [number, number] => [(1 - p) * Math.sin(rad(th)), p + (1 - p) * Math.cos(rad(th))];
+/** zeroed makes a rounding residue such as sin 180° exactly zero, so that a solution never shows 10⁻¹⁷. */
+const zeroed = (v: number): number => (Math.abs(v) < 1e-12 ? 0 : v);
+const bloch = (p: number, th: number): readonly [number, number] => [
+  zeroed((1 - p) * Math.sin(rad(th))),
+  zeroed(p + (1 - p) * Math.cos(rad(th))),
+];
 
 const purityKP = quantityKP(
   "purity-of-a-mixed-state",
@@ -576,11 +581,11 @@ $$\\operatorname{Tr}\\rho^2 = p_1^2 + p_2^2 + 2p_1p_2\\,|\\langle\\psi_1|\\psi_2
 > **Watch out.** The cross term counts the overlap of the two states: a mixture of two nearly equal states is nearly pure. Only for orthogonal states is the purity just $p_1^2 + p_2^2$.`,
     `当源以概率 $p_1$ 制备 $|\\psi_1\\rangle$、以 $p_2$ 制备 $|\\psi_2\\rangle$ 等等时，状态用**密度矩阵**描述：
 
-$$\\rho = \\sum_i p_i\\,|\\psi_i\\rangle\\langle\\psi_i|, \\qquad \\operatorname{Tr}\\rho = 1。$$
+$$\\rho = \\sum_i p_i\\,|\\psi_i\\rangle\\langle\\psi_i|, \\qquad \\operatorname{Tr}\\rho = 1$$
 
 它的**纯度** $\\operatorname{Tr}\\rho^2$ 对纯态为 1，对混合态小于 1；自旋 ½ 的纯度至少为 $\\tfrac12$。对两个态，
 
-$$\\operatorname{Tr}\\rho^2 = p_1^2 + p_2^2 + 2p_1p_2\\,|\\langle\\psi_1|\\psi_2\\rangle|^2。$$
+$$\\operatorname{Tr}\\rho^2 = p_1^2 + p_2^2 + 2p_1p_2\\,|\\langle\\psi_1|\\psi_2\\rangle|^2$$
 
 > **注意。** 交叉项计入了两个态的重叠：两个几乎相同的态混合后几乎是纯态。只有两个态正交时，纯度才恰好是 $p_1^2 + p_2^2$。`,
   ),
@@ -689,7 +694,7 @@ $$\\rho = \\tfrac12\\left(I + \\vec r \\cdot \\vec\\sigma\\right), \\qquad \\vec
 
 其中 $\\vec r$ 是**布洛赫矢量**。沿 $\\hat n$ 的纯态有 $\\vec r = \\hat n$，位于单位球面上；混合态的 $\\vec r$ 等于各成员矢量的加权平均，位于球内。它的长度表明态混合的程度：
 
-$$\\operatorname{Tr}\\rho^2 = \\tfrac12\\left(1 + |\\vec r|^2\\right)。$$
+$$\\operatorname{Tr}\\rho^2 = \\tfrac12\\left(1 + |\\vec r|^2\\right)$$
 
 > **注意。** 先把矢量相加，再取长度。平均矢量的长度小于平均长度 1，除非所有成员指向同一方向。`,
   ),
@@ -716,8 +721,8 @@ $$\\operatorname{Tr}\\rho^2 = \\tfrac12\\left(1 + |\\vec r|^2\\right)。$$
         miss(P, "That is the purity (1 + r²)/2, not r.", "这是纯度 (1 + r²)/2，不是 r。"),
       ],
       reason: t(
-        `$r_x = ${sh(1 - p)}\\sin ${th}° = ${sh(x)}$ and $r_z = ${p} + ${sh(1 - p)}\\cos ${th}° = ${sh(z)}$, so $|\\vec r| = \\sqrt{${sh(x)}^2 + ${sh(z)}^2} = ${sh(r)}$.`,
-        `$r_x = ${sh(1 - p)}\\sin ${th}° = ${sh(x)}$，$r_z = ${p} + ${sh(1 - p)}\\cos ${th}° = ${sh(z)}$，所以 $|\\vec r| = \\sqrt{${sh(x)}^2 + ${sh(z)}^2} = ${sh(r)}$。`,
+        `$r_x = ${sh(1 - p)}\\sin ${th}° = ${sh(x)}$ and $r_z = ${p} + ${sh(1 - p)}\\cos ${th}° = ${sh(z)}$, so $|\\vec r| = \\sqrt{(${sh(x)})^2 + (${sh(z)})^2} = ${sh(r)}$.`,
+        `$r_x = ${sh(1 - p)}\\sin ${th}° = ${sh(x)}$，$r_z = ${p} + ${sh(1 - p)}\\cos ${th}° = ${sh(z)}$，所以 $|\\vec r| = \\sqrt{(${sh(x)})^2 + (${sh(z)})^2} = ${sh(r)}$。`,
       ),
       check: t(
         `Then $\\tfrac12(1 + r^2) = ${sh((1 + r * r) / 2)}$ equals the purity $p^2 + (1-p)^2 + 2p(1-p)\\cos^2(\\theta/2) = ${sh(P)}$. ✓`,
@@ -787,7 +792,7 @@ For an electron $\\hbar e/m_e = 2\\mu_B$, so $\\hbar\\omega_c = 2\\mu_B B\\,(m_e
 > **Watch out.** The spacing is $2\\mu_B B$ for a free electron, twice the Zeeman energy $\\mu_B B$. A smaller mass makes the spacing larger, not smaller.`,
     `在垂直于匀强磁场 $B$ 的平面内运动的带电粒子以**回旋频率** $\\omega_c = eB/m$ 做圆周运动。在量子力学中，它在平面内的运动是以该频率振动的谐振子，所以能量为**朗道能级**
 
-$$E_n = \\hbar\\omega_c\\left(n + \\tfrac12\\right), \\qquad \\hbar\\omega_c = \\frac{\\hbar e B}{m}。$$
+$$E_n = \\hbar\\omega_c\\left(n + \\tfrac12\\right), \\qquad \\hbar\\omega_c = \\frac{\\hbar e B}{m}$$
 
 对电子，$\\hbar e/m_e = 2\\mu_B$，所以 $\\hbar\\omega_c = 2\\mu_B B\\,(m_e/m) = 0.1158\\ \\mathrm{meV/T} \\times B \\times m_e/m$。在半导体中电子的**有效质量** $m$ 可以远小于 $m_e$，能级间距也就大得多。
 
@@ -1029,11 +1034,11 @@ $$\\langle E\\rangle = \\hbar\\omega\\left(|\\alpha|^2 + \\tfrac12\\right).$$
 > **Watch out.** The mean number is $|\\alpha|^2$, not $|\\alpha|$. Keep the zero-point $\\tfrac12\\hbar\\omega$; the state $\\alpha = 0$ is the ground state.`,
     `**相干态** $|\\alpha\\rangle$ 是降算符的本征态：$a|\\alpha\\rangle = \\alpha|\\alpha\\rangle$。用粒子数态表示，
 
-$$|\\alpha\\rangle = e^{-|\\alpha|^2/2}\\sum_n \\frac{\\alpha^n}{\\sqrt{n!}}|n\\rangle。$$
+$$|\\alpha\\rangle = e^{-|\\alpha|^2/2}\\sum_n \\frac{\\alpha^n}{\\sqrt{n!}}|n\\rangle$$
 
 由于 $\\hat N = a^\\dagger a$，平均量子数为 $\\langle N\\rangle = |\\alpha|^2$，平均能量为
 
-$$\\langle E\\rangle = \\hbar\\omega\\left(|\\alpha|^2 + \\tfrac12\\right)。$$
+$$\\langle E\\rangle = \\hbar\\omega\\left(|\\alpha|^2 + \\tfrac12\\right)$$
 
 > **注意。** 平均量子数是 $|\\alpha|^2$，不是 $|\\alpha|$。别丢掉零点能 $\\tfrac12\\hbar\\omega$；$\\alpha = 0$ 的态就是基态。`,
   ),
@@ -1249,7 +1254,7 @@ When the three frequencies are equal the oscillator is **isotropic** and $E = \\
 > **Watch out.** Each direction contributes its own zero-point $\\tfrac12\\hbar\\omega_i$, even when $n_i = 0$: the ground state has $\\tfrac12\\hbar(\\omega_x + \\omega_y + \\omega_z)$.`,
     `势 $V = \\tfrac12 m(\\omega_x^2x^2 + \\omega_y^2y^2 + \\omega_z^2z^2)$ 在直角坐标中分离为三个独立的谐振子，能量相加：
 
-$$E = \\hbar\\omega_x\\left(n_x + \\tfrac12\\right) + \\hbar\\omega_y\\left(n_y + \\tfrac12\\right) + \\hbar\\omega_z\\left(n_z + \\tfrac12\\right)。$$
+$$E = \\hbar\\omega_x\\left(n_x + \\tfrac12\\right) + \\hbar\\omega_y\\left(n_y + \\tfrac12\\right) + \\hbar\\omega_z\\left(n_z + \\tfrac12\\right)$$
 
 三个频率相等时谐振子是**各向同性**的，$E = \\hbar\\omega(N + \\tfrac32)$，其中 $N = n_x + n_y + n_z$。光阱中的原子和量子点中的电子常被束缚在这样的势中。
 
@@ -1302,7 +1307,7 @@ Choose $n_x$ from 0 to $N$; then $n_y$ has $N - n_x + 1$ choices and $n_z$ is fi
 > **Watch out.** Count ordered triples: $(1, 0, 0)$, $(0, 1, 0)$ and $(0, 0, 1)$ are three different states. With spin ½ each state doubles.`,
     `在各向同性谐振子中，能量 $\\hbar\\omega(N + \\tfrac32)$ 只取决于 $N = n_x + n_y + n_z$。把 $N$ 个量子分到三个方向上的方式数为
 
-$$g_N = \\frac{(N+1)(N+2)}{2}。$$
+$$g_N = \\frac{(N+1)(N+2)}{2}$$
 
 $n_x$ 从 0 到 $N$ 任取；这时 $n_y$ 有 $N - n_x + 1$ 种取法，$n_z$ 随之确定。求和得 $1 + 2 + \\dots + (N+1)$。
 
