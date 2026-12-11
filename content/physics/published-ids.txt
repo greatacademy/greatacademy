@@ -54,6 +54,7 @@ topic average-energy-and-equipartition average-energy-of-a-quantum-oscillator av
 topic average-speed average-speed-over-two-legs distance-or-time-from-speed speed-from-distance-and-time
 topic average-speed-over-stages-middle average-speed-over-equal-distances average-speed-over-equal-times speed-needed-for-the-second-half
 topic average-velocity average-velocity-with-a-turn speed-and-velocity-of-a-round-trip velocity-from-positions
+topic balanced-forces-in-numbers-middle ballast-to-turn-a-balloon-around-middle drag-on-a-parachutist-falling-steadily-middle driving-force-of-a-car-at-a-steady-speed-middle
 topic balanced-forces-middle balanced-pair-or-interaction-pair conditions-for-balance force-from-balance
 topic ballistic-pendulum energy-lost-in-a-ballistic-pendulum height-of-a-ballistic-pendulum-swing speed-of-a-bullet-from-the-swing
 topic band-theory-of-solids band-gap-and-light conductors-insulators-and-semiconductors thermal-excitation-across-a-gap
@@ -328,10 +329,13 @@ topic fission-and-fusion energy-released-in-a-nuclear-reaction identifying-the-p
 topic fixed-points-and-linear-stability escape-time-from-a-saddle falling-from-an-unstable-equilibrium stability-from-the-jacobian
 topic floating-and-sinking float-or-sink fraction-submerged load-a-raft-can-carry
 topic floating-and-sinking-middle float-suspend-or-sink floating-body-buoyancy ships-submarines-and-balloons
+topic floating-bodies-in-containers-middle extra-pressure-on-the-base-from-a-floating-body-middle rise-of-water-when-a-body-floats-middle tension-in-a-string-holding-a-block-under-water-middle
+topic floating-fraction-and-density-middle density-from-the-part-above-the-surface-middle fraction-under-after-adding-a-load-middle fraction-under-the-surface-middle
 topic flux-from-a-long-wire-and-induction emf-from-a-changing-current-in-a-long-wire emf-of-a-loop-moving-away-from-a-wire flux-through-a-loop-beside-a-long-wire
 topic flux-of-nonuniform-fields charge-in-a-cube-from-a-varying-field flux-of-a-point-charge-through-a-disk flux-through-a-rectangle-in-a-varying-field
 topic flux-through-flat-and-curved-surfaces flux-of-a-charge-at-a-cube-corner flux-through-a-curved-open-surface flux-through-a-tilted-flat-surface
 topic force-and-its-effects elements-of-a-force forces-are-interactions what-the-force-changes
+topic force-and-speed-graphs-middle friction-while-the-box-is-at-rest-middle friction-while-the-box-speeds-up-middle resultant-force-while-the-box-speeds-up-middle
 topic force-on-a-current-carrying-wire a-rod-on-rails force-on-a-wire-at-an-angle the-left-hand-rule
 topic forces-and-changes-of-motion-middle balanced-or-unbalanced-forces how-the-motion-changes resultant-when-the-pull-changes
 topic forces-between-parallel-currents field-of-one-wire-at-the-other forces-between-currents-are-equal parallel-currents-attract
@@ -356,6 +360,7 @@ topic free-symmetric-top period-of-a-free-wobble precession-rate-in-space preces
 topic fresnel-equations-and-brewsters-angle brewsters-angle reflectance-for-p-polarization reflectance-for-s-polarization
 topic friction acceleration-against-friction sliding-friction static-friction
 topic friction-as-the-pull-grows direction-of-static-friction friction-for-a-given-pull friction-from-spring-scale-readings
+topic friction-calculations-middle friction-on-a-block-pressed-to-a-wall-middle pull-to-draw-a-clamped-block-down-middle static-or-sliding-friction-on-a-pushed-box-middle
 topic friction-middle friction-from-a-steady-pull increase-or-reduce-friction what-sliding-friction-depends-on
 topic fuel-cells-and-batteries efficiency-of-a-fuel-cell voltage-from-gibbs-free-energy voltage-of-a-cell-at-another-temperature
 topic fuel-value-experiment-middle heat-value-by-comparing-two-fuels heat-value-from-the-fuel-experiment setting-up-the-fuel-experiment
@@ -485,6 +490,7 @@ topic gravitational-forces-of-two-bodies net-gravitational-force-at-right-angles
 topic gravitational-potential-energy height-from-potential-energy potential-energy-and-the-path potential-energy-gained-when-lifted
 topic gravitational-redshift-and-black-holes clocks-in-orbit gravitational-redshift-near-the-earth schwarzschild-radius
 topic gravity-at-a-height field-strength-at-a-height height-for-a-field-strength weight-at-a-height
+topic gravity-calculations-middle heaviest-load-a-rope-can-lift-middle sand-a-lorry-may-carry-over-a-bridge-middle weight-on-the-moon-middle
 topic gravity-middle direction-and-centre-of-gravity mass-from-weight-middle weight-from-mass-middle
 topic grounded-conductors charge-on-a-grounded-sphere-inside-a-shell charge-that-flows-from-a-grounded-shell potential-of-a-shell-round-a-grounded-sphere
 topic gyroscopic-precession precession-rate-of-a-gyroscope spin-for-a-given-precession why-a-gyroscope-precesses
@@ -594,6 +600,7 @@ topic legendre-transform-and-the-hamiltonian hamiltonian-of-a-system momentum-co
 topic length-contraction length-contraction-calculations relativistic-space-and-time which-lengths-contract
 topic lens-data-and-graphs designing-the-lens-experiment focal-length-from-a-magnification-graph focal-length-from-a-reciprocal-graph
 topic lenzs-law direction-from-lenzs-law induced-currents-oppose-motion loop-beside-a-straight-wire
+topic lever-calculations-middle force-to-lift-one-end-of-a-log-middle weight-of-a-uniform-rod-from-its-balance-middle where-to-put-the-shoulder-under-a-carrying-pole-middle
 topic lever-experiment-middle setting-up-the-lever-experiment spring-balance-on-a-lever which-way-the-lever-tips
 topic levers-middle kinds-of-levers lever-balance-condition moment-arm-of-a-force
 topic light-in-optical-fibres largest-entry-angle-of-a-fibre longest-time-along-a-fibre smallest-index-of-a-fibre-core
@@ -637,12 +644,14 @@ topic maxwell-stress-tensor components-of-the-stress-tensor force-between-two-he
 topic maxwells-equations displacement-current magnetic-field-between-charging-plates maxwells-four-equations
 topic mean-free-path mean-free-path-of-a-gas-molecule pressure-for-a-given-mean-free-path time-between-collisions
 topic measurement-and-uncertainty mean-of-repeated-readings percentage-uncertainty reading-a-ruler
+topic measuring-and-using-air-pressure-middle air-pressure-with-a-suction-cup-middle air-pressure-with-a-syringe-middle pressure-inside-a-pressure-cooker-middle
 topic measuring-average-speed average-speed-down-a-ramp average-speed-from-a-timetable average-speed-with-a-stop
 topic measuring-density density-of-a-liquid density-of-a-solid errors-in-measuring-density
 topic measuring-emf-and-internal-resistance emf-from-a-graph-of-data emf-from-two-readings measuring-emf-method-and-errors
 topic measuring-free-fall g-from-a-dripping-tap g-from-a-strobe-photograph reaction-time-with-a-ruler
 topic measuring-lamp-power-middle lamp-power-from-an-i-u-curve lamp-power-from-meter-readings the-lamp-power-experiment
 topic measuring-length-and-time measuring-by-accumulation reading-a-stopwatch units-and-errors-of-measurement
+topic measuring-long-and-curved-lengths-middle distance-by-a-measuring-wheel-middle distance-by-pacing-middle length-of-a-curve-on-a-map-middle
 topic measuring-resistance-middle faults-in-a-measuring-circuit resistance-from-meter-readings the-voltmeter-ammeter-method
 topic measuring-the-wavelength-of-light fringe-spacing-from-readings the-double-slit-apparatus wavelength-from-fringe-readings
 topic measuring-volume measuring-cylinder-errors reading-a-measuring-cylinder volume-by-displacement
@@ -789,6 +798,7 @@ topic pressure-and-displacement-in-sound-waves displacement-amplitude-from-sound
 topic pressure-and-flow-speed flow-speed-and-pressure lift-and-safety where-the-pressure-is-lower
 topic pressure-experiments-middle effect-of-a-pressing-force-on-a-sponge reading-the-u-tube-pressure-gauge the-u-tube-pressure-gauge-experiment
 topic pressure-in-a-liquid depth-from-pressure pressure-at-a-depth total-pressure-at-a-depth
+topic pressure-of-columns-and-stacks-middle pressure-after-cutting-a-block-middle pressure-of-an-upright-column-middle pressure-under-a-stack-of-two-blocks-middle
 topic pressure-of-solids increase-or-reduce-pressure pressure-from-force-and-area-middle pressure-of-a-brick
 topic probability-current-and-continuity current-of-a-plane-wave energy-from-the-speed-of-probability-flow net-current-with-a-reflected-wave
 topic projectiles-launched-from-a-height landing-distance-from-a-height landing-speed-from-a-height time-of-flight-from-a-height
@@ -924,6 +934,7 @@ topic specific-heat-experiment-middle setting-up-the-heating-experiment specific
 topic specific-heat-middle comparing-heating-curves heat-from-specific-heat uses-of-specific-heat
 topic specular-and-diffuse-reflection seeing-by-reflected-light specular-or-diffuse
 topic speed-and-uniform-motion comparing-how-fast train-crossing-a-bridge uniform-or-variable
+topic speed-checks-on-roads-middle average-speed-in-a-checked-section-middle highest-speed-for-the-rest-of-a-checked-section-middle least-time-through-a-checked-section-middle
 topic speed-of-light laser-ranging the-light-year time-for-light-to-travel
 topic speed-of-sound-in-gases pitch-of-a-pipe-in-another-gas speed-of-sound-and-temperature speed-of-sound-from-temperature-and-molar-mass
 topic spherical-harmonics-and-angular-distributions angle-of-the-first-nodal-cone mean-cos-squared-in-a-state probability-within-a-cone
@@ -934,6 +945,7 @@ topic spin-one-half-and-pauli-matrices expectation-value-of-spin pauli-matrices 
 topic spin-orbit-coupling-and-doublets field-felt-by-the-electron splitting-behind-a-doublet wavelength-gap-of-a-doublet
 topic spin-precession-in-a-magnetic-field larmor-frequency probability-during-precession time-to-reverse-a-spin
 topic spring-balance-and-elastic-force reading-a-spring-balance stretch-of-a-spring-middle using-a-spring-balance
+topic spring-balance-calculations-middle mass-from-a-balance-not-set-to-zero-middle natural-length-from-two-readings-middle spring-balance-used-upside-down-middle
 topic springs-in-series-and-parallel period-on-a-pair-of-springs spring-constant-of-springs-in-series stretch-of-springs-in-parallel
 topic squeezed-states chance-of-finding-the-ground-state quanta-in-a-squeezed-vacuum spread-of-a-squeezed-state
 topic stability-of-circular-orbits apsidal-angle-of-a-nearly-circular-orbit radius-of-a-circular-orbit stability-of-a-circular-orbit
@@ -950,6 +962,7 @@ topic stopping-distance braking-distance thinking-distance total-stopping-distan
 topic stopping-voltage-and-photoelectric-graphs kinetic-energy-frequency-graph reading-photocurrent-curves stopping-voltage
 topic straight-line-propagation light-sources pinhole-image-size straight-reflection-or-refraction
 topic stress-strain-and-youngs-modulus extension-from-youngs-modulus stress-and-strain youngs-modulus-from-a-graph
+topic stroboscopic-photographs-middle average-speed-from-a-strobe-photo-middle real-speed-from-a-reduced-strobe-photo-middle speed-in-the-steady-stage-of-a-strobe-photo-middle
 topic sublimation-and-deposition sublimation-or-deposition uses-of-sublimation
 topic sudden-approximation box-that-suddenly-grows electron-after-a-sudden-change-of-nuclear-charge oscillator-with-a-suddenly-changed-spring
 topic superconductivity critical-magnetic-field flux-quantization-in-a-ring the-superconducting-energy-gap
@@ -1061,6 +1074,7 @@ topic widths-of-spectral-lines doppler-against-natural-width doppler-width-of-a-
 topic wkb-approximation field-emission-through-a-triangular-barrier wkb-energies-of-a-v-shaped-well wkb-quantization-with-hard-walls
 topic work-and-changes-of-energy air-resistance-from-a-height-reached mechanical-energy-gained-when-lifted mechanical-energy-lost-on-a-rough-slope
 topic work-and-power-of-a-torque power-delivered-by-a-torque work-done-by-a-steady-torque work-done-by-a-varying-torque
+topic work-and-power-of-vehicles-middle greatest-steady-speed-at-full-power-middle work-of-an-engine-at-a-steady-power-middle work-of-the-driving-force-on-a-trip-middle
 topic work-by-a-variable-force work-by-a-power-law-force work-from-a-force-graph work-stretching-a-spring
 topic work-by-a-varying-force work-by-friction-on-a-round-trip work-from-a-force-distance-graph work-to-stretch-a-spring-further
 topic work-by-external-forces-on-a-system distance-up-a-rough-slope speed-after-a-lifting-force work-to-drag-up-a-rough-slope

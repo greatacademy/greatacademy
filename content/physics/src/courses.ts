@@ -25,6 +25,7 @@ export const physicsCourses: readonly CourseDef[] = [
             topics: [
               "si-units-and-prefixes",
               "measuring-length-and-time",
+              "measuring-long-and-curved-lengths-middle",
               "motion-and-reference-objects",
               "errors-and-estimates-in-measuring-middle",
             ],
@@ -35,6 +36,8 @@ export const physicsCourses: readonly CourseDef[] = [
               "speed-and-uniform-motion",
               "graphs-of-uniform-motion",
               "measuring-average-speed",
+              "speed-checks-on-roads-middle",
+              "stroboscopic-photographs-middle",
               "relative-motion-middle",
               "average-speed-over-stages-middle",
               "meeting-and-catching-up-middle",
@@ -137,7 +140,14 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Force, elasticity and gravity", "力、弹力与重力"),
-            topics: ["force-and-its-effects", "spring-balance-and-elastic-force", "gravity-middle", "friction-middle"],
+            topics: [
+              "force-and-its-effects",
+              "spring-balance-and-elastic-force",
+              "gravity-middle",
+              "spring-balance-calculations-middle",
+              "gravity-calculations-middle",
+              "friction-middle",
+            ],
           },
         ],
       },
@@ -149,11 +159,14 @@ export const physicsCourses: readonly CourseDef[] = [
             topics: [
               "newtons-first-law-middle",
               "balanced-forces-middle",
+              "balanced-forces-in-numbers-middle",
+              "friction-calculations-middle",
               "analysing-forces-on-a-body-middle",
               "the-sliding-friction-experiment-middle",
               "resultant-of-forces-on-a-line-middle",
               "inertia-in-daily-life-middle",
               "forces-and-changes-of-motion-middle",
+              "force-and-speed-graphs-middle",
             ],
           },
         ],
@@ -165,6 +178,7 @@ export const physicsCourses: readonly CourseDef[] = [
             title: t("Pressure of solids and liquids", "固体和液体的压强"),
             topics: [
               "pressure-of-solids",
+              "pressure-of-columns-and-stacks-middle",
               "liquid-pressure-middle",
               "pressure-experiments-middle",
               "liquid-pressure-in-containers-middle",
@@ -173,7 +187,12 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Air pressure and flow", "大气压强与流体压强"),
-            topics: ["atmospheric-pressure-middle", "pressure-and-flow-speed", "air-pressure-and-altitude-middle"],
+            topics: [
+              "atmospheric-pressure-middle",
+              "measuring-and-using-air-pressure-middle",
+              "pressure-and-flow-speed",
+              "air-pressure-and-altitude-middle",
+            ],
           },
         ],
       },
@@ -187,6 +206,8 @@ export const physicsCourses: readonly CourseDef[] = [
               "buoyancy-experiment-middle",
               "archimedes-principle-middle",
               "floating-and-sinking-middle",
+              "floating-fraction-and-density-middle",
+              "floating-bodies-in-containers-middle",
               "density-by-weighing-in-liquids-middle",
               "the-hydrometer-middle",
               "ships-and-balloons-by-numbers-middle",
@@ -202,6 +223,7 @@ export const physicsCourses: readonly CourseDef[] = [
             topics: [
               "work-middle",
               "power-middle",
+              "work-and-power-of-vehicles-middle",
               "kinetic-and-potential-energy-middle",
               "mechanical-energy-middle",
               "power-of-people-and-machines-middle",
@@ -211,6 +233,7 @@ export const physicsCourses: readonly CourseDef[] = [
             title: t("Simple machines", "简单机械"),
             topics: [
               "levers-middle",
+              "lever-calculations-middle",
               "lever-experiment-middle",
               "pulleys-middle",
               "mechanical-efficiency-middle",
