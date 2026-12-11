@@ -138,6 +138,7 @@ topic compton-scattering compton-shift energy-of-a-compton-scattered-photon scat
 topic condensation condensation-in-daily-life which-side-the-mist-forms
 topic conditions-for-curvilinear-motion direction-of-velocity-in-a-combined-motion displacement-in-a-combined-motion path-and-speed-from-force-and-velocity
 topic conducting-sphere-in-a-uniform-field dipole-moment-of-a-sphere-in-a-field field-at-the-surface-of-the-sphere induced-charge-on-a-sphere-in-a-field
+topic conduction-through-pipes-and-shells heat-flow-through-a-spherical-shell heat-flow-through-pipe-insulation insulation-radius-for-a-heat-loss
 topic conductors-in-electrostatic-equilibrium charges-on-conducting-shells field-around-a-conducting-shell properties-of-conductors
 topic conical-pendulum period-of-a-conical-pendulum speed-of-a-conical-pendulum tension-in-a-conical-pendulum
 topic connected-bodies acceleration-of-a-pulley-system force-between-connected-bodies tension-in-a-pulley-string
@@ -163,6 +164,7 @@ topic current-and-magnetism-middle electromagnets-and-relays oersted-experiment 
 topic current-density-and-the-field-in-a-wire charge-from-a-varying-current current-from-a-changing-charge field-in-a-wire-from-its-current
 topic current-through-the-body-middle current-through-the-body residual-current-and-the-leakage-protector the-test-pens-resistor
 topic current-voltage-resistance-experiment-middle data-from-the-ohms-law-experiments limits-of-the-ohms-law-experiment rheostat-setting-for-the-preset-voltage
+topic cycles-with-an-isothermal-stage efficiency-of-a-cycle-with-an-isothermal-leg heat-taken-in-on-a-cycle-with-an-isothermal-leg net-work-of-a-cycle-with-an-isothermal-leg
 topic cyclic-coordinates-and-conserved-momenta angular-speed-from-a-conserved-momentum bead-on-a-freely-turning-rod finding-cyclic-coordinates
 topic cyclotron frequency-of-a-cyclotron maximum-energy-from-a-cyclotron turns-in-a-cyclotron
 topic damped-and-driven-oscillations amplitude-decay-with-damping damping-constant-from-a-graph resonance-and-the-q-factor
@@ -222,6 +224,7 @@ topic effusion-and-molecular-beams grahams-law-of-effusion half-life-of-a-leakin
 topic einstein-solid adding-a-unit-of-energy energy-of-an-einstein-solid multiplicity-of-an-einstein-solid
 topic einsteins-theory-of-gravity clocks-at-different-heights gravity-as-curved-spacetime the-schwarzschild-radius
 topic elastic-and-inelastic-collisions elastic-collision-with-a-body-at-rest elastic-or-inelastic kinetic-energy-lost-in-a-collision
+topic elastic-energy-and-self-weight elastic-energy-per-unit-volume energy-stored-in-a-stretched-wire stretch-of-a-rod-under-its-own-weight
 topic elastic-moduli-and-seismic-waves distance-to-an-earthquake shear-and-bulk-moduli speeds-of-p-and-s-waves
 topic elastic-potential-energy compression-from-stored-energy energy-stored-in-a-spring launch-speed-from-a-spring
 topic electric-charge number-of-elementary-charges sharing-charge-on-contact ways-of-charging
@@ -282,10 +285,12 @@ topic engine-power-middle fuel-used-on-a-trip power-from-the-flywheel-speed work
 topic entanglement-and-bells-inequality correlations-of-the-singlet entangled-or-product the-chsh-inequality
 topic entropy-as-k-ln-omega entropy-from-multiplicity entropy-of-a-large-einstein-solid stirlings-approximation
 topic entropy-changes entropy-change-of-an-expanding-gas entropy-change-on-heating entropy-change-when-heat-flows
+topic entropy-generated-in-irreversible-processes entropy-generated-cooling-a-block-in-a-lake entropy-generated-mixing-hot-and-cold-water entropy-generated-when-ice-melts-in-a-warm-room
 topic entropy-information-and-the-arrow-of-time chance-of-a-gas-gathering-in-half-a-box entropy-of-a-probability-distribution landauer-limit-for-erasing-bits
 topic entropy-of-an-ideal-gas entropy-of-mixing quantum-length-of-a-gas sackur-tetrode-equation
 topic equation-of-simple-harmonic-motion displacement-at-a-time initial-phase-from-a-graph reading-the-shm-equation
 topic equations-of-uniform-acceleration displacement-from-acceleration-and-time displacement-from-average-velocity velocity-from-displacement
+topic equilibrium-in-the-body-and-at-hinges force-at-the-elbow-joint horizontal-force-on-door-hinges muscle-force-holding-a-load
 topic equilibrium-of-forces balancing-two-perpendicular-forces normal-force-when-pulled-at-an-angle tension-in-two-supporting-strings
 topic equipotential-surfaces equipotential-facts field-from-equipotential-spacing work-between-equipotentials
 topic errors-and-estimates-in-measuring-middle estimating-everyday-quantities mean-of-repeated-readings reading-a-ruler-from-a-mark
@@ -331,6 +336,7 @@ topic forces-on-a-slope acceleration-down-a-smooth-slope components-of-weight-on
 topic forces-on-capacitor-plates force-between-plates-at-a-fixed-voltage work-to-pull-plates-apart work-to-pull-plates-apart-at-fixed-voltage
 topic forces-on-conductor-surfaces electrostatic-pressure field-just-outside-a-conductor force-between-capacitor-plates
 topic forces-on-curved-wires-and-in-nonuniform-fields force-on-a-curved-wire force-on-a-loop-beside-a-long-wire force-on-a-rod-perpendicular-to-a-long-wire
+topic forces-on-dams-by-integration force-of-water-on-a-dam force-on-a-submerged-vertical-gate torque-of-water-about-the-base-of-a-dam
 topic forces-on-submerged-bodies acceleration-of-a-released-float scale-reading-with-a-hung-body tension-holding-a-float-under-water
 topic foucault-pendulum-and-falling-bodies deflection-of-a-horizontal-projectile eastward-deflection-of-a-falling-body foucault-precession-period
 topic four-vectors-and-invariant-mass energy-in-the-centre-of-mass-frame invariant-mass-of-a-system invariant-mass-of-two-photons
@@ -668,6 +674,7 @@ topic negative-temperature entropy-of-a-two-state-system temperature-from-spin-p
 topic neutrino-oscillations energy-of-the-first-oscillation-maximum oscillation-length probability-of-a-flavour-change
 topic newtons-first-law forces-at-constant-velocity inertia resultant-force-and-motion
 topic newtons-first-law-middle explaining-with-inertia if-every-force-vanished the-slope-and-cart-experiment
+topic newtons-law-of-cooling temperature-after-cooling-for-a-time time-constant-from-two-readings time-to-cool-to-a-temperature
 topic newtons-rings newtons-rings-with-a-liquid radius-of-a-dark-newtons-ring radius-of-curvature-from-newtons-rings
 topic newtons-second-law acceleration-from-the-resultant-force driving-force-for-an-acceleration force-from-a-change-of-velocity
 topic newtons-second-law-for-rotation angular-acceleration-from-torque rope-pulled-round-a-pulley torque-to-spin-up-a-disc
@@ -696,6 +703,7 @@ topic operators-and-commutators commutators-of-position-and-momentum hermitian-o
 topic operators-as-matrices eigenvalues-of-a-hermitian-matrix expectation-value-from-a-matrix probability-of-a-matrix-eigenvalue
 topic orbital-angular-momentum algebra-of-angular-momentum angle-of-the-angular-momentum-vector spread-of-a-transverse-component
 topic oscillations-from-potential-energy falling-through-a-tunnel-in-a-planet liquid-oscillating-in-a-u-tube period-from-a-potential-energy-function
+topic oscillations-of-floating-bodies-and-liquid-columns mass-of-a-buoy-from-its-bobbing-period period-of-a-bobbing-cylinder period-of-liquid-in-a-u-tube
 topic oscillator-wave-functions classical-turning-points-of-a-level levels-of-a-half-oscillator probability-near-the-centre-of-the-ground-state
 topic otto-and-diesel-cycles diesel-cycle-efficiency otto-cycle-efficiency temperatures-in-an-otto-cycle
 topic pair-production-and-annihilation kinetic-energy-of-a-created-pair photons-from-annihilation-at-rest threshold-for-pair-production
@@ -758,6 +766,7 @@ topic power-transmission power-lost-in-transmission-lines raising-the-transmissi
 topic poynting-theorem-and-energy-flow energy-flow-into-a-charging-capacitor energy-flow-into-a-resistor the-poynting-vector
 topic pressure force-from-pressure pressure-from-force-and-area pressure-under-a-weight
 topic pressure-and-chemical-potential chemical-potential pressure-from-entropy thermodynamic-identity
+topic pressure-and-displacement-in-sound-waves displacement-amplitude-from-sound-level intensity-from-pressure-amplitude pressure-amplitude-from-displacement-amplitude
 topic pressure-and-flow-speed flow-speed-and-pressure lift-and-safety where-the-pressure-is-lower
 topic pressure-experiments-middle effect-of-a-pressing-force-on-a-sponge reading-the-u-tube-pressure-gauge the-u-tube-pressure-gauge-experiment
 topic pressure-in-a-liquid depth-from-pressure pressure-at-a-depth total-pressure-at-a-depth
@@ -960,6 +969,7 @@ topic the-time-evolution-operator revival-time-in-a-well survival-probability-of
 topic the-wave-equation speed-from-frequency-and-wavelength wavelength-from-a-count-of-oscillations wavelength-from-speed-and-frequency
 topic thermal-expansion linear-thermal-expansion overflow-from-a-heated-container volume-thermal-expansion
 topic thermal-fluctuations energy-fluctuations number-fluctuations thermal-motion-of-a-spring
+topic thermal-stress force-on-the-clamps-of-a-heated-rod stress-in-a-clamped-heated-rod temperature-rise-for-a-thermal-stress
 topic thermionic-emission change-of-emission-with-temperature current-from-a-hot-cathode work-function-from-emission
 topic thermodynamic-processes first-law-on-a-p-v-graph naming-gas-processes work-from-a-p-v-graph
 topic thin-film-interference air-wedge-fringes antireflection-coating thin-film-colours
@@ -972,12 +982,15 @@ topic timbre pitch-loudness-or-timbre timbre-from-waveforms
 topic time-dependent-perturbation-theory absorption-or-stimulated-emission first-order-transition-probability golden-rule-lifetime
 topic time-dependent-schrodinger-equation oscillation-of-a-superposition period-of-a-stationary-state what-stays-constant-in-a-stationary-state
 topic time-dilation muons-reaching-the-ground time-dilation-calculations whose-clock-runs-slow
+topic timing-in-simple-harmonic-motion fraction-of-a-period-beyond-a-displacement time-between-two-displacements-on-either-side time-from-equilibrium-to-a-displacement
+topic tipping-or-sliding angle-at-which-a-block-tips-or-slides highest-push-that-slides-a-crate-without-tipping push-to-tip-a-crate
 topic torque force-for-a-torque torque-at-an-angle torque-from-force-and-distance
 topic total-internal-reflection conditions-for-total-internal-reflection critical-angle optical-fibres-and-prisms
 topic transformer-with-a-load-in-the-primary identical-lamps-on-both-sides-of-a-transformer resistance-seen-through-a-transformer voltage-with-a-resistor-in-the-primary
 topic transformers changing-the-load currents-in-a-transformer voltage-and-turns
 topic transformers-with-several-coils primary-current-with-two-secondaries turns-from-the-volts-per-turn voltage-and-current-transformers
 topic translation-and-rotation-operators a-spinor-turned-through-a-full-circle overlap-with-a-displaced-state probability-of-no-recoil
+topic travelling-wave-functions phase-difference-between-two-points transverse-acceleration-at-a-point-and-time transverse-velocity-at-a-point-and-time
 topic twin-paradox age-difference-of-the-twins birthday-signals-between-the-twins time-on-the-travellers-clock
 topic two-body-problem-and-reduced-mass orbits-about-the-centre-of-mass period-of-a-binary-star reduced-mass
 topic two-dimensional-oscillators isotropic-oscillator-orbits repeat-time-of-an-anisotropic-oscillator shapes-of-equal-frequency-orbits
@@ -1030,6 +1043,7 @@ topic work-done-by-a-force positive-negative-and-zero-work work-along-the-motion
 topic work-energy-theorem braking-distance-from-energy speed-after-a-net-force-acts work-done-against-resistance
 topic work-energy-theorem-over-a-whole-journey distance-slid-on-a-rough-floor resisting-force-of-sand work-against-friction-on-a-curved-track
 topic work-heat-and-internal-energy internal-energy-change-without-heat temperature-rise-in-joules-experiment warming-of-a-bullet-that-stops
+topic work-in-quasi-static-processes volume-after-isothermal-work work-in-a-polytropic-process work-in-an-isothermal-expansion
 topic work-middle does-the-force-do-work work-against-gravity work-from-force-and-distance
 topic writing-lagrangians kinetic-energy-in-generalized-coordinates the-lagrangian-of-a-system value-of-a-lagrangian
 topic x-ray-diffraction highest-order-of-bragg-reflection plane-spacing-from-bragg-reflection the-bragg-angle

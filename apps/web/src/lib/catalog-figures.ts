@@ -5,8 +5,8 @@
 export const catalogFigures = {
   subjects: 4,
   courses: 131,
-  topics: 11326,
-  knowledgePoints: 32739,
+  topics: 11340,
+  knowledgePoints: 32781,
 } as const;
 
 /** subjectIds are the ids of the subjects served: a path of a subject with any other id is not found. */
