@@ -127,6 +127,17 @@ function input(spec: InputSpec): MessageInitShape<typeof InputSchema> {
           },
         },
       };
+    case "arrows":
+      return {
+        kind: {
+          case: "arrows",
+          value: {
+            origins: spec.origins.map(({ x, y }) => ({ x, y })),
+            labels: spec.labels.map((l) => ({ symbol: l.symbol, name: text(l.name) })),
+            length: spec.length,
+          },
+        },
+      };
     case "strokes":
       return { kind: { case: "strokes", value: { strokes: spec.strokes, trace: spec.trace ?? "" } } };
     case "speech":

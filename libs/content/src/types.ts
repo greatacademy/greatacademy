@@ -1,3 +1,4 @@
+import type { ArrowLabel, ArrowOrigin } from "./arrows.ts";
 import type { Figure } from "./figure.ts";
 import type { Rng } from "./rng.ts";
 import type { SpeechMode } from "./speech.ts";
@@ -24,6 +25,12 @@ export type InputSpec =
    * all of them are marked.
    */
   | { readonly kind: "plot"; readonly grid: PlotGrid; readonly points: number }
+  /**
+   * Arrows drawn on the problem's figure from its origins, such as the dot of a body, each named from labels, each label
+   * at most once; length is the length in the figure's viewBox of a new arrow. The response lists the arrows as
+   * writeArrows writes them: each its label, its origin, its direction and its length.
+   */
+  | { readonly kind: "arrows"; readonly origins: readonly ArrowOrigin[]; readonly labels: readonly ArrowLabel[]; readonly length: number }
   /**
    * A long text field for writing judged by a model; the response is the learner's text, of at least minWords words and
    * at most maxChars characters. spoken, a language such as "zh-CN", lets a learner who cannot write yet say the text

@@ -1,6 +1,7 @@
 import type { ProblemView } from "@ga/proto/learning/v1/learning_pb";
 
 import { useI18n } from "../lib/i18n.tsx";
+import { ArrowsAnswer } from "./ArrowsField.tsx";
 import { FigureView } from "./Figure.tsx";
 import { Illustration } from "./Illustration.tsx";
 import { Markdown, Tex } from "./Markdown.tsx";
@@ -18,8 +19,9 @@ const listenTo = (paths: readonly string[], label: string) =>
  */
 export function ProblemPrompt({ problem, answering, apart }: { problem?: ProblemView; answering?: boolean; apart?: boolean }) {
   const { tx, m } = useI18n();
-  // While a plot is being answered, its drawing is the input itself.
-  const figure = answering && problem?.input?.kind.case === "plot" ? undefined : problem?.figure;
+  // While a plot or arrows are being answered, the drawing is the input itself.
+  const drawnOn = problem?.input?.kind.case === "plot" || problem?.input?.kind.case === "arrows";
+  const figure = answering && drawnOn ? undefined : problem?.figure;
   // While an order is being answered, its sentences are the input itself.
   const input = problem?.input?.kind;
   const items = !answering && input?.case === "order" ? input.value.items : [];
@@ -94,6 +96,7 @@ export function AnswerText({ problem, answer }: { problem?: ProblemView; answer:
   if (input?.case === "math") return <Tex tex={[input.value.prefix, answer, input.value.suffix].filter(Boolean).join(" ")} />;
   if (input?.case === "plot") return <Tex tex={answer.replaceAll(";", ";\\;")} />;
   if (input?.case === "strokes") return <StrokesDrawing response={answer} />;
+  if (input?.case === "arrows") return <ArrowsAnswer input={input.value} response={answer} />;
   if (input?.case === "speech") return <span>“{heardText(answer)}”</span>;
   return <span>{answer}</span>;
 }

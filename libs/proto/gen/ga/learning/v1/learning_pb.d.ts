@@ -3022,6 +3022,12 @@ export declare type Input = Message<"ga.learning.v1.Input"> & {
      */
     value: StrokesInput;
     case: "strokes";
+  } | {
+    /**
+     * @generated from field: ga.learning.v1.ArrowsInput arrows = 9;
+     */
+    value: ArrowsInput;
+    case: "arrows";
   } | { case: undefined; value?: undefined };
 };
 
@@ -3030,6 +3036,85 @@ export declare type Input = Message<"ga.learning.v1.Input"> & {
  * Use `create(InputSchema)` to create a new message.
  */
 export declare const InputSchema: GenMessage<Input>;
+
+/**
+ * ArrowsInput: arrows are drawn on the problem's figure from its origins, such as the dot of a body, each named by one of
+ * the labels, each label at most once. The response lists the arrows joined by ";", each "label,origin,angle,length" in
+ * whole numbers: the index of its label and of its origin, its direction in degrees 0 to 359 counterclockwise from the
+ * right with y pointing up, and its length in the figure's viewBox.
+ *
+ * @generated from message ga.learning.v1.ArrowsInput
+ */
+export declare type ArrowsInput = Message<"ga.learning.v1.ArrowsInput"> & {
+  /**
+   * @generated from field: repeated ga.learning.v1.ArrowOrigin origins = 1;
+   */
+  origins: ArrowOrigin[];
+
+  /**
+   * @generated from field: repeated ga.learning.v1.ArrowLabel labels = 2;
+   */
+  labels: ArrowLabel[];
+
+  /**
+   * length is the length in the figure's viewBox of a new arrow.
+   *
+   * @generated from field: double length = 3;
+   */
+  length: number;
+};
+
+/**
+ * Describes the message ga.learning.v1.ArrowsInput.
+ * Use `create(ArrowsInputSchema)` to create a new message.
+ */
+export declare const ArrowsInputSchema: GenMessage<ArrowsInput>;
+
+/**
+ * ArrowOrigin is a point arrows are drawn from, in the figure's viewBox with y pointing down.
+ *
+ * @generated from message ga.learning.v1.ArrowOrigin
+ */
+export declare type ArrowOrigin = Message<"ga.learning.v1.ArrowOrigin"> & {
+  /**
+   * @generated from field: double x = 1;
+   */
+  x: number;
+
+  /**
+   * @generated from field: double y = 2;
+   */
+  y: number;
+};
+
+/**
+ * Describes the message ga.learning.v1.ArrowOrigin.
+ * Use `create(ArrowOriginSchema)` to create a new message.
+ */
+export declare const ArrowOriginSchema: GenMessage<ArrowOrigin>;
+
+/**
+ * ArrowLabel is a name an arrow may be given: its symbol, drawn beside the arrow, such as "N", and what it stands for.
+ *
+ * @generated from message ga.learning.v1.ArrowLabel
+ */
+export declare type ArrowLabel = Message<"ga.learning.v1.ArrowLabel"> & {
+  /**
+   * @generated from field: string symbol = 1;
+   */
+  symbol: string;
+
+  /**
+   * @generated from field: ga.common.v1.Text name = 2;
+   */
+  name?: Text | undefined;
+};
+
+/**
+ * Describes the message ga.learning.v1.ArrowLabel.
+ * Use `create(ArrowLabelSchema)` to create a new message.
+ */
+export declare const ArrowLabelSchema: GenMessage<ArrowLabel>;
 
 /**
  * StrokesInput: a character written by hand on a square pad of 1024 units a side, y pointing down. The response is

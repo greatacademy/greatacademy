@@ -359,6 +359,41 @@ describe("sampleGenerators", () => {
     expect(errors(plot("(0.5, 1)", 1, drawn))[0]).toMatch(/not a point of the grid/);
   });
 
+  it("checks that arrows can be drawn on a figure", () => {
+    const labels = [
+      { symbol: "W", name: t("weight", "重力") },
+      { symbol: "N", name: t("normal force", "支持力") },
+    ];
+    const arrows = (canonical: string, extra: { figure?: Figure; symbol?: string; origins?: number } = {}): Problem => ({
+      ...problem(1),
+      ...(extra.figure && { figure: extra.figure }),
+      answer: {
+        checker: "text",
+        expected: [canonical],
+        input: {
+          kind: "arrows",
+          origins: Array.from({ length: extra.origins ?? 1 }, () => ({ x: 10, y: 10 })),
+          labels: extra.symbol ? [labels[0] as (typeof labels)[0], { ...(labels[1] as (typeof labels)[0]), symbol: extra.symbol }] : labels,
+          length: 50,
+        },
+      },
+      canonical,
+      wrong: [],
+    });
+    const figure: Figure = { svg: '<svg viewBox="0 0 1 1"><line/></svg>', alt: same("a block") };
+    const errors = (p: Problem) =>
+      sampleGenerators(
+        withGenerator(() => p),
+        { samples: 1 },
+      ).map((i) => i.message);
+    expect(errors(arrows("0,0,270,50;1,0,90,50", { figure }))).toEqual([]);
+    expect(errors(arrows("0,0,270,50"))[0]).toMatch(/need a figure/);
+    expect(errors(arrows("0,0,270,50;0,0,90,50", { figure }))[0]).toMatch(/must draw arrows/);
+    expect(errors(arrows("2,0,270,50", { figure }))[0]).toMatch(/does not exist/);
+    expect(errors(arrows("0,0,270,50", { figure, symbol: "W" }))[0]).toMatch(/distinct/);
+    expect(errors(arrows("0,0,270,50", { figure, origins: 5 }))[0]).toMatch(/1 to 4 origins/);
+  });
+
   it("checks that a character to write draws its strokes", () => {
     const write = (canonical: string, strokes: number, trace?: string): Problem => ({
       ...problem(1),

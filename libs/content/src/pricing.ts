@@ -19,10 +19,17 @@ export const PRICING = {
   /** problemsPerPoint is the fewest practice problems a knowledge point passes with, unless a model judges them: then one. */
   problemsPerPoint: 2,
   /** entryMinutes is the time of giving an answer of each kind, once it is known. */
-  entryMinutes: { choice: 0.25, order: 0.5, text: 0.5, math: 0.75, plot: 1, strokes: 0.5, speech: 0.5, writing: 1 } satisfies Record<
-    InputSpec["kind"],
-    number
-  >,
+  entryMinutes: {
+    choice: 0.25,
+    order: 0.5,
+    text: 0.5,
+    math: 0.75,
+    plot: 1,
+    arrows: 1,
+    strokes: 0.5,
+    speech: 0.5,
+    writing: 1,
+  } satisfies Record<InputSpec["kind"], number>,
   /**
    * composeWordsPerMinute is the pace of writing a text a model judges: planning, drafting and checking it, as exams
    * allow about forty minutes for 250 words. A Chinese character counts as half a word, as in reading.

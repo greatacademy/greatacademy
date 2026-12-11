@@ -1,3 +1,4 @@
+import { MAX_ARROW_ORIGINS, MAX_ARROWS, parseArrows } from "./arrows.ts";
 import { MAX_WRITING_CHARS, orderIndexes } from "./checkers.ts";
 import type { CompiledSubject, Issue } from "./compile.ts";
 import { type Figure, figureIssue, placementIssue, plottedPoints } from "./figure.ts";
@@ -402,6 +403,21 @@ function problemIssue(subject: CompiledSubject, topic: TopicDef, a: Problem, tex
     if (!a.figure) return "a plot needs a figure to mark";
     const issue = plotIssue(answer.input.grid, answer.input.points, a.canonical);
     if (issue) return issue;
+  }
+  if (answer.input.kind === "arrows") {
+    if (!a.figure) return "arrows need a figure to draw on";
+    const { origins, labels, length } = answer.input;
+    if (origins.length < 1 || origins.length > MAX_ARROW_ORIGINS) return `arrows need 1 to ${MAX_ARROW_ORIGINS} origins`;
+    if (!origins.every((o) => Number.isFinite(o.x) && Number.isFinite(o.y))) return "the origins of arrows must be points";
+    if (labels.length < 2 || labels.length > MAX_ARROWS) return `arrows need 2 to ${MAX_ARROWS} labels`;
+    if (!labels.every((l) => /^\S{1,8}$/.test(l.symbol) && isText(l.name)))
+      return "every label of arrows needs a short symbol and a name in every locale";
+    if (new Set(labels.map((l) => l.symbol)).size !== labels.length) return "the symbols of arrows must be distinct";
+    if (!(length > 0)) return "the length of a new arrow must be positive";
+    const drawn = parseArrows(a.canonical);
+    if (!drawn) return "the canonical response must draw arrows";
+    if (drawn.some((d) => d.label >= labels.length || d.origin >= origins.length))
+      return "the canonical response names a label or origin that does not exist";
   }
   if (answer.input.kind === "strokes") {
     const { strokes, trace } = answer.input;

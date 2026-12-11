@@ -948,7 +948,31 @@ message Input {
     WritingInput writing = 6;
     SpeechInput speech = 7;
     StrokesInput strokes = 8;
+    ArrowsInput arrows = 9;
   }
+}
+
+// ArrowsInput: arrows are drawn on the problem's figure from its origins, such as the dot of a body, each named by one of
+// the labels, each label at most once. The response lists the arrows joined by ";", each "label,origin,angle,length" in
+// whole numbers: the index of its label and of its origin, its direction in degrees 0 to 359 counterclockwise from the
+// right with y pointing up, and its length in the figure's viewBox.
+message ArrowsInput {
+  repeated ArrowOrigin origins = 1;
+  repeated ArrowLabel labels = 2;
+  // length is the length in the figure's viewBox of a new arrow.
+  double length = 3;
+}
+
+// ArrowOrigin is a point arrows are drawn from, in the figure's viewBox with y pointing down.
+message ArrowOrigin {
+  double x = 1;
+  double y = 2;
+}
+
+// ArrowLabel is a name an arrow may be given: its symbol, drawn beside the arrow, such as "N", and what it stands for.
+message ArrowLabel {
+  string symbol = 1;
+  ga.common.v1.Text name = 2;
 }
 
 // StrokesInput: a character written by hand on a square pad of 1024 units a side, y pointing down. The response is

@@ -1,6 +1,8 @@
-import type { Problem, Rng, Text } from "@ga/content";
-import { t } from "@ga/content";
+import type { ArrowLabel, Figure, Problem, Rng, Text } from "@ga/content";
+import { t, writeArrows } from "@ga/content";
 import { Q, quantity, quantityChecker, quantityLatex, roundSignificant, unitLatex } from "@ga/subject-math";
+import { forces } from "./free-body.ts";
+import { type Scene, withForces } from "./mechanics.ts";
 
 /** Num is a number as a generator writes it: an exact Q, an integer, or a decimal string such as "2.5". */
 export type Num = Q | number | string;
@@ -201,3 +203,96 @@ export function choiceProblem(rng: Rng, p: ChoiceProblem): Problem {
 
 /** both writes a text whose two locales share one formula, such as a displayed equation. */
 export const both = (s: string): Text => t(s, s);
+
+/** FreeBodyForce is a force of a free-body diagram: its label, its direction in degrees counterclockwise from the right, and its size. */
+export interface FreeBodyForce extends ArrowLabel {
+  readonly angle: number;
+  /** size is the length of its arrow in the answer, relative to a new arrow's; 1 by default. */
+  readonly size?: number;
+  /** reversed marks a force learners often draw the opposite way, such as friction, for a wrong diagram. */
+  readonly reversed?: boolean;
+  /** turned is a direction learners often draw it in instead, such as a normal force drawn straight up on a slope. */
+  readonly turned?: number;
+}
+
+/** FreeBodyDistractor is a label that names no force on the body, with the direction learners draw it in and why it is no force. */
+export interface FreeBodyDistractor extends ArrowLabel {
+  readonly angle: number;
+  readonly why?: Text;
+}
+
+/** FreeBodyProblem describes a problem of drawing the forces on a body in a scene, checked by `forces`. */
+export interface FreeBodyProblem {
+  readonly prompt: Text;
+  readonly scene: Scene;
+  /** alt describes the scene in every locale. */
+  readonly alt: Text;
+  readonly forces: readonly FreeBodyForce[];
+  readonly distractors?: readonly FreeBodyDistractor[];
+  /** equal and longer name, by symbol, forces whose arrows must be as long as each other, or the first longer. */
+  readonly equal?: readonly (readonly [string, string])[];
+  readonly longer?: readonly (readonly [string, string])[];
+  /** length is the length of a new arrow in the scene's drawing; 55 by default. */
+  readonly length?: number;
+  readonly solution: Text;
+}
+
+/** SHORTEST_FORCE is the least length of a force's arrow in an answer, relative to a new arrow's. */
+const SHORTEST_FORCE = 0.7;
+
+/**
+ * freeBodyProblem builds a problem checked by `forces`: the learner draws the forces on the body of a scene from its dot,
+ * naming each from the labels of the forces and the distractors, listed by symbol so that their order tells nothing.
+ * Its canonical response draws each force at its size, though never shorter than SHORTEST_FORCE so that it clears the
+ * body, its solution shows the diagram, and its wrong diagrams leave out
+ * each force, add each distractor, and draw the forces marked reversed or turned the wrong way.
+ */
+export function freeBodyProblem(p: FreeBodyProblem): Problem {
+  const length = p.length ?? 55;
+  const sized = (f: FreeBodyForce) => length * Math.max(SHORTEST_FORCE, f.size ?? 1);
+  const labels: ArrowLabel[] = [...p.forces, ...(p.distractors ?? [])]
+    .map(({ symbol, name }) => ({ symbol, name }))
+    .sort((a, b) => (a.symbol < b.symbol ? -1 : a.symbol > b.symbol ? 1 : 0));
+  const index = (symbol: string) => {
+    const i = labels.findIndex((l) => l.symbol === symbol);
+    if (i < 0) throw new Error(`unknown force ${symbol}`);
+    return i;
+  };
+  const drawn = p.forces.map((f) => ({ label: index(f.symbol), origin: 0, angle: f.angle, length: sized(f) }));
+  const wrong = [
+    ...drawn.map((_, i) => writeArrows(drawn.filter((_, j) => j !== i))).filter((r) => r !== ""),
+    ...(p.distractors ?? []).map((d) => writeArrows([...drawn, { label: index(d.symbol), origin: 0, angle: d.angle, length }])),
+    ...p.forces.flatMap((f, i) => [
+      ...(f.reversed ? [writeArrows(drawn.map((d, j) => (j === i ? { ...d, angle: d.angle + 180 } : d)))] : []),
+      ...(f.turned !== undefined ? [writeArrows(drawn.map((d, j) => (j === i ? { ...d, angle: f.turned as number } : d)))] : []),
+    ]),
+  ];
+  const [ox, oy] = p.scene.origin;
+  const figure: Figure = { svg: p.scene.svg, alt: p.alt };
+  const solved = withForces(
+    p.scene.svg,
+    p.scene.origin,
+    p.forces.map((f) => ({ angle: f.angle, length: sized(f), label: f.symbol, tone: "result" as const })),
+  );
+  return {
+    prompt: p.prompt,
+    figure,
+    answer: {
+      checker: "forces",
+      expected: forces({
+        labels,
+        forces: drawn.map((d) => ({ label: d.label, angle: d.angle })),
+        ...(p.equal && { equal: p.equal.map(([a, b]) => [index(a), index(b)] as const) }),
+        ...(p.longer && { longer: p.longer.map(([a, b]) => [index(a), index(b)] as const) }),
+        ...(p.distractors?.some((d) => d.why) && {
+          wrong: p.distractors.flatMap((d) => (d.why ? [{ label: index(d.symbol), why: d.why }] : [])),
+        }),
+      }),
+      input: { kind: "arrows", origins: [{ x: ox, y: oy }], labels, length },
+    },
+    solution: p.solution,
+    solutionFigure: { svg: solved, alt: p.alt },
+    canonical: writeArrows(drawn),
+    wrong,
+  };
+}

@@ -1,3 +1,4 @@
+export * from "./arrows.ts";
 export * from "./checkers.ts";
 export * from "./compile.ts";
 export * from "./figure.ts";

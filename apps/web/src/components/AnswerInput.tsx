@@ -3,6 +3,7 @@ import { useEffect } from "react";
 
 import { useI18n } from "../lib/i18n.tsx";
 import { checkKey, checkKeyLabel } from "../lib/keys.ts";
+import { ArrowsField } from "./ArrowsField.tsx";
 import { FigureView } from "./Figure.tsx";
 import { Markdown, Tex } from "./Markdown.tsx";
 import { MathField } from "./MathField.tsx";
@@ -14,7 +15,7 @@ import { StrokesField } from "./StrokesField.tsx";
 /** checkedByKey tells whether a problem's answer is checked from the keyboard, Ctrl or ⌘ with Enter: not a drawing or an order. */
 export function checkedByKey(problem: ProblemView | undefined): boolean {
   const kind = problem?.input?.kind.case;
-  return kind === "choice" || kind === "math" || kind === "text" || kind === "plot";
+  return kind === "choice" || kind === "math" || kind === "text" || kind === "plot" || kind === "arrows";
 }
 
 /**
@@ -115,6 +116,19 @@ export function AnswerInput({
     case "plot":
       return (
         <PlotField
+          key={tx(problem?.prompt)}
+          input={input.value}
+          figure={problem?.figure}
+          value={value}
+          onChange={onChange}
+          onSubmit={onSubmit}
+          disabled={disabled}
+          answer={feedback && !feedback.correct ? feedback.answer : undefined}
+        />
+      );
+    case "arrows":
+      return (
+        <ArrowsField
           key={tx(problem?.prompt)}
           input={input.value}
           figure={problem?.figure}
