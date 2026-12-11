@@ -107,7 +107,7 @@ function input(spec: InputSpec): MessageInitShape<typeof InputSchema> {
     case "choice":
       return { kind: { case: "choice", value: { options: spec.options.map(text), figures: (spec.figures ?? []).map(figure) } } };
     case "math":
-      return { kind: { case: "math", value: { prefix: spec.prefix ?? "", suffix: spec.suffix ?? "" } } };
+      return { kind: { case: "math", value: { prefix: spec.prefix ?? "", suffix: spec.suffix ?? "", keyboard: spec.keyboard ?? "" } } };
     case "text":
       return { kind: { case: "text", value: spec.hint ? { hint: text(spec.hint) } : {} } };
     case "order":

@@ -621,6 +621,8 @@ const messages = {
     warningFailing: "More than one lesson in ten failed. A frequent cause is rushing or missing prerequisites.",
     warningRushing: "Some tasks were rushed. Encourage slowing down.",
     mathHint: "Type math with the keyboard: / for a fraction, ^ for a power, a space before the fraction of a mixed number, as in 2 1/4.",
+    unitHint:
+      "Type the number and its unit, as in 9.8 m/s^2 or 4 N*m, or pick the units on the on-screen keyboard: a prefix and a unit together make one unit, as in km.",
     moveUp: "Move up",
     moveDown: "Move down",
     navLearn: "Learn",
@@ -1379,6 +1381,7 @@ const messages = {
     warningFailing: "超过十分之一的课程没有通过，常见原因是太匆忙或先修薄弱。",
     warningRushing: "有些任务做得太匆忙，建议提醒放慢速度。",
     mathHint: "用键盘输入数学式：/ 输入分数，^ 输入乘方，带分数在整数后按空格，如 2 1/4。",
+    unitHint: "输入数值和单位，如 9.8 m/s^2 或 4 N*m，也可以在屏幕键盘上选单位：词头和单位连在一起是一个单位，如 km。",
     moveUp: "上移",
     moveDown: "下移",
     navLearn: "学习",

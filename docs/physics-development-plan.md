@@ -44,7 +44,7 @@ P0 core ─► PG0 ─► P1 mechanics ─► PG1 ─┬─► P2 middle school
 | P0.4 | The course page and the course picker list a course's requirements, linked to their subject | S | A course with requirements shows them on the web and in the apps |
 | P0.5 | References open beside a problem, on the web and in the apps | M | A session of a course that offers a reference opens it without leaving the problem |
 | P0.6 | `SubjectDef.calculator`, a scientific calculator beside a problem | M | The calculator opens from a physics session and stays closed in mathematics where its rules forbid it |
-| P0.7 | The unit keyboard of the math field: units with prefixes typed as `m/s^2` or chosen from a pad | M | A unit typed on the web and on a phone is read by `quantity` |
+| P0.7 | The unit keyboard of the math field: units with prefixes typed as `m/s^2` or chosen from a pad; done on the web, the apps to follow | M | A unit typed on the web and on a phone is read by `quantity` |
 | P0.8 | The `arrows` input and the `forces` checker | M | A free-body diagram is drawn on the web and on a phone, and judged as a set of named forces |
 
 **Gate PG0.** P0.1 to P0.3 and P0.7 are done; P0.8 is done before the first topic of forces, P0.4 to P0.6 before registration.

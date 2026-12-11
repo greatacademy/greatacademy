@@ -123,7 +123,7 @@ A generator is a function from a seeded `Rng` to a `Problem`:
 | :--- | :--- | :--- |
 | `choice` | The `options`, in order | The index of the chosen option |
 | `plot` | The problem's figure, its `grid` (the window, the distance between markable points, and where the window lies in the figure's view box) and how many `points` to mark | The points as `(x, y)`, joined by `; `, once all are marked |
-| `math` | A math field, with optional `prefix` and `suffix` (such as `x =` or `\text{cm}`) | The LaTeX the learner entered |
+| `math` | A math field, with optional `prefix` and `suffix` (such as `x =` or `\text{cm}`); `keyboard: "units"` opens its on-screen keyboard on the unit layer, for a number written with its unit | The LaTeX the learner entered |
 | `text` | A plain text field, with an optional `hint` under it that says how to type the answer, such as the tones of pinyin | The text |
 | `order` | The `items`, each with buttons to move it | The indexes of the items in the chosen order, joined by commas |
 | `writing` | A long text field that counts words against `minWords`, limited to `maxChars`; with `spoken`, a language, the text may be said instead, in a recording of at most 30 seconds, and a learner who does not speak types it; in a talk it is only said, for at most `maxSeconds` | The text, or what was heard |

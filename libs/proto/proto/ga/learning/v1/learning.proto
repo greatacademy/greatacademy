@@ -1001,6 +1001,9 @@ message MathInput {
   // prefix and suffix are LaTeX shown around the field, such as "x =".
   string prefix = 1;
   string suffix = 2;
+  // keyboard is "units" for a number written with its unit: the on-screen keyboard opens on its unit layer, of
+  // prefixes and units. It is empty for the math layers alone.
+  string keyboard = 3;
 }
 
 // TextInput: a plain text field. The response is the text typed.

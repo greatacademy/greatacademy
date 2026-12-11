@@ -3190,6 +3190,14 @@ export declare type MathInput = Message<"ga.learning.v1.MathInput"> & {
    * @generated from field: string suffix = 2;
    */
   suffix: string;
+
+  /**
+   * keyboard is "units" for a number written with its unit: the on-screen keyboard opens on its unit layer, of
+   * prefixes and units. It is empty for the math layers alone.
+   *
+   * @generated from field: string keyboard = 3;
+   */
+  keyboard: string;
 };
 
 /**

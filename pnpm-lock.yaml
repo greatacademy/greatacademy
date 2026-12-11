@@ -736,6 +736,9 @@ importers:
         specifier: workspace:*
         version: link:../subject-math
     devDependencies:
+      '@ga/design':
+        specifier: workspace:*
+        version: link:../design
       '@types/node':
         specifier: 26.6.3
         version: 26.6.3

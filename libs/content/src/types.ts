@@ -10,8 +10,11 @@ export type Json = null | boolean | number | string | readonly Json[] | { readon
 export type InputSpec =
   /** A multiple-choice question; the response is the index of the chosen option. When figures is given, each option is shown as the drawing at its index, and its text only names it. */
   | { readonly kind: "choice"; readonly options: readonly Text[]; readonly figures?: readonly Figure[] }
-  /** A math field; the response is the LaTeX the learner entered. */
-  | { readonly kind: "math"; readonly prefix?: string; readonly suffix?: string }
+  /**
+   * A math field; the response is the LaTeX the learner entered. keyboard "units" opens its on-screen keyboard on the
+   * unit layer, for a number written with its unit.
+   */
+  | { readonly kind: "math"; readonly prefix?: string; readonly suffix?: string; readonly keyboard?: "units" }
   /** A plain text field; hint, when given, says how to type the answer, such as tones in pinyin, and shows under it. */
   | { readonly kind: "text"; readonly hint?: Text }
   /** A list to put in order; the response is the indexes of the items in the chosen order, such as "2,0,1". */

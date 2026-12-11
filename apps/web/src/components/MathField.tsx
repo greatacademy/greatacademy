@@ -1,5 +1,5 @@
-import { MATH_KEYBOARD_LAYOUTS, MATH_MODE_SPACE } from "@ga/design";
-import type { MathfieldElement, VirtualKeyboardLayout } from "mathlive";
+import { MATH_KEYBOARD_LAYERS, MATH_MODE_SPACE, type MathKeyboard } from "@ga/design";
+import type { Keybinding, MathfieldElement, VirtualKeyboardLayout } from "mathlive";
 import { useEffect, useRef, useState } from "react";
 import { useI18n } from "../lib/i18n.tsx";
 import { pasteThroughClipboardApi, slideKeyboardAway } from "../lib/keyboard.ts";
@@ -18,17 +18,24 @@ declare module "react" {
 
 let loading: Promise<unknown> | undefined;
 
+/** layers is the keyboard whose layers the on-screen keyboard has, which the field last focused put in place. */
+let layers: MathKeyboard = "math";
+
+/** SOLIDUS is the key binding by which / writes a solidus, in a field for a number with its unit. */
+const SOLIDUS: Keybinding = { key: "/", ifMode: "math", command: ["insert", "/"] };
+const isSolidus = (b: Keybinding) => b.key === "/" && Array.isArray(b.command) && b.command[1] === "/";
+
 /**
  * loadMathLive registers <math-field> in the browser, once. MathLive's own
  * fonts and sounds are off: KaTeX's stylesheet already provides the fonts. Its
- * virtual keyboard has the app's layers (MATH_KEYBOARD_LAYOUTS), slides away as
+ * virtual keyboard has the app's layers (MATH_KEYBOARD_LAYERS), slides away as
  * it hides, as it slides in as it shows, and its paste key pastes. Ctrl or ⌘ with K shows or hides it (toggleKeyboard).
  */
 function loadMathLive() {
   loading ??= import("mathlive").then(({ MathfieldElement }) => {
     MathfieldElement.fontsDirectory = null;
     MathfieldElement.soundsDirectory = null;
-    window.mathVirtualKeyboard.layouts = MATH_KEYBOARD_LAYOUTS as unknown as VirtualKeyboardLayout[];
+    window.mathVirtualKeyboard.layouts = MATH_KEYBOARD_LAYERS[layers] as unknown as VirtualKeyboardLayout[];
     slideKeyboardAway(window.mathVirtualKeyboard as unknown as Parameters<typeof slideKeyboardAway>[0]);
     pasteThroughClipboardApi(document);
     window.addEventListener("keydown", toggleKeyboard, { capture: true });
@@ -59,7 +66,9 @@ function toggleKeyboard(e: KeyboardEvent) {
 /**
  * MathField is a math input that produces LaTeX, the response format of
  * math problems (docs/content.md §4). Ctrl or ⌘ with Enter submits; the space bar keeps a whole
- * number apart from a fraction after it, as in a mixed number (MATH_MODE_SPACE).
+ * number apart from a fraction after it, as in a mixed number (MATH_MODE_SPACE). A field for a number with its unit
+ * (keyboard "units") opens the on-screen keyboard on the unit layer, and its / writes a solidus, as in m/s, where
+ * other fields start a fraction.
  */
 export function MathField({
   value,
@@ -67,12 +76,14 @@ export function MathField({
   onSubmit,
   disabled,
   label,
+  keyboard = "math",
 }: {
   value: string;
   onChange(latex: string): void;
   onSubmit(): void;
   disabled?: boolean;
   label: string;
+  keyboard?: MathKeyboard;
 }) {
   const { m } = useI18n();
   const ref = useRef<MathfieldElement>(null);
@@ -94,6 +105,15 @@ export function MathField({
     mf.menuItems = [];
     mf.mathModeSpace = MATH_MODE_SPACE;
     mf.inlineShortcuts = { ...mf.inlineShortcuts, ">=": "\\ge", "<=": "\\le" };
+    const others = mf.keybindings.filter((b) => !isSolidus(b));
+    mf.keybindings = keyboard === "units" ? [...others, SOLIDUS] : others;
+    // The keyboard's layers are the page's, not the field's: each field puts its own in place as it takes the focus.
+    const onFocus = () => {
+      if (layers === keyboard) return;
+      layers = keyboard;
+      window.mathVirtualKeyboard.layouts = MATH_KEYBOARD_LAYERS[keyboard] as unknown as VirtualKeyboardLayout[];
+    };
+    if (mf.contains(document.activeElement) || mf === document.activeElement) onFocus();
     const onInput = () => handlers.current.onChange(mf.value);
     const onKey = (e: KeyboardEvent) => {
       // Enter alone does nothing in a math field; with Ctrl or ⌘ held it checks the answer.
@@ -102,13 +122,15 @@ export function MathField({
         if (checkKey(e)) handlers.current.onSubmit();
       }
     };
+    mf.addEventListener("focusin", onFocus);
     mf.addEventListener("input", onInput);
     mf.addEventListener("keydown", onKey, { capture: true });
     return () => {
+      mf.removeEventListener("focusin", onFocus);
       mf.removeEventListener("input", onInput);
       mf.removeEventListener("keydown", onKey, { capture: true });
     };
-  }, [ready]);
+  }, [ready, keyboard]);
 
   useEffect(() => {
     const mf = ref.current;

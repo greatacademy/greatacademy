@@ -142,11 +142,18 @@ export function AnswerInput({
           <div className="flex items-center gap-3">
             {input.value.prefix && <Tex tex={input.value.prefix} className="shrink-0 text-xl" />}
             <div className="flex-1">
-              <MathField value={value} onChange={onChange} onSubmit={onSubmit} disabled={disabled} label={m.yourAnswer} />
+              <MathField
+                value={value}
+                onChange={onChange}
+                onSubmit={onSubmit}
+                disabled={disabled}
+                label={m.yourAnswer}
+                keyboard={input.value.keyboard === "units" ? "units" : "math"}
+              />
             </div>
             {input.value.suffix && <Tex tex={input.value.suffix} className="shrink-0 text-xl" />}
           </div>
-          {!closed && <p className="text-xs text-muted">{m.mathHint}</p>}
+          {!closed && <p className="text-xs text-muted">{input.value.keyboard === "units" ? m.unitHint : m.mathHint}</p>}
         </div>
       );
     default:

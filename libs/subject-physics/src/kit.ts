@@ -129,7 +129,15 @@ export function quantityProblem(p: QuantityProblem): Problem {
   });
   return {
     prompt: p.prompt,
-    answer: { checker: "quantity", expected, input: { kind: "math", ...(p.shown && p.unit !== "" && { suffix: unitLatex(p.unit) }) } },
+    answer: {
+      checker: "quantity",
+      expected,
+      input: {
+        kind: "math",
+        ...(p.shown && p.unit !== "" && { suffix: unitLatex(p.unit) }),
+        ...(!p.shown && p.unit !== "" && { keyboard: "units" }),
+      },
+    },
     solution: p.solution,
     canonical,
     wrong: mistakes.map((m) => m.response),
