@@ -2350,7 +2350,13 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Flux and Gauss's law", "电通量与高斯定理"),
-            topics: ["gausss-law", "conductors-in-electrostatic-equilibrium"],
+            topics: [
+              "gausss-law",
+              "flux-through-flat-and-curved-surfaces",
+              "fields-of-charged-sheets-and-plates",
+              "fields-of-thick-shells-and-coaxial-cylinders",
+              "conductors-in-electrostatic-equilibrium",
+            ],
           },
         ],
       },
@@ -2363,7 +2369,13 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Potential with calculus", "用微积分求电势"),
-            topics: ["potential-by-integration", "connected-conducting-spheres", "motion-of-charged-particles"],
+            topics: [
+              "potential-by-integration",
+              "potentials-of-charged-spheres-and-shells",
+              "field-components-from-a-potential",
+              "connected-conducting-spheres",
+              "motion-of-charged-particles",
+            ],
           },
         ],
       },
@@ -2372,7 +2384,13 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Capacitors", "电容器"),
-            topics: ["capacitors", "capacitance-of-capacitors", "dielectrics"],
+            topics: [
+              "capacitors",
+              "capacitance-of-capacitors",
+              "dielectrics",
+              "dielectric-strength-and-breakdown",
+              "forces-on-capacitor-plates",
+            ],
           },
         ],
       },
@@ -2381,7 +2399,7 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Current and resistance", "电流与电阻"),
-            topics: ["electric-current", "resistance-and-ohms-law", "resistivity"],
+            topics: ["electric-current", "resistance-and-ohms-law", "resistivity", "temperature-dependence-of-resistance"],
           },
           {
             title: t("Resistor networks", "电阻网络"),
@@ -2412,6 +2430,7 @@ export const physicsCourses: readonly CourseDef[] = [
               "the-motor-effect",
               "lorentz-force",
               "circular-motion-in-a-magnetic-field",
+              "helical-motion-in-a-magnetic-field",
             ],
           },
           {
@@ -2425,7 +2444,15 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Fields of currents", "电流的磁场"),
-            topics: ["biot-savart-law", "amperes-law", "forces-between-parallel-currents", "magnetic-materials"],
+            topics: [
+              "biot-savart-law",
+              "helmholtz-coils",
+              "magnetic-field-of-a-moving-charge",
+              "amperes-law",
+              "field-of-a-finite-solenoid",
+              "forces-between-parallel-currents",
+              "magnetic-materials",
+            ],
           },
         ],
       },
@@ -2476,6 +2503,8 @@ export const physicsCourses: readonly CourseDef[] = [
             topics: [
               "snells-law",
               "refractive-index-and-speed",
+              "electromagnetic-waves-in-matter",
+              "standing-electromagnetic-waves",
               "huygens-principle",
               "total-internal-reflection",
               "rays-in-blocks-and-prisms",

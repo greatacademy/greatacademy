@@ -171,6 +171,7 @@ topic density-of-states electron-states-below-an-energy fraction-of-electrons-ne
 topic describing-alternating-current power-with-alternating-current reading-an-ac-graph rms-values
 topic detecting-and-using-radiation choosing-a-radiation-for-a-use count-rates-with-background gamma-count-rate-and-distance
 topic dielectric-sphere-in-a-uniform-field bound-charge-on-a-dielectric-sphere field-inside-a-dielectric-sphere polarization-of-a-dielectric-sphere
+topic dielectric-strength-and-breakdown largest-charge-on-a-sphere-in-air largest-voltage-on-a-capacitor most-energy-a-capacitor-can-store
 topic dielectrics capacitance-with-a-dielectric how-dielectrics-work partly-filled-capacitor
 topic diffraction-gratings angle-of-a-bright-line highest-order-seen wavelength-from-a-grating
 topic diffraction-of-light interference-or-diffraction-pattern single-slit-diffraction-pattern when-light-diffracts
@@ -231,6 +232,7 @@ topic electromagnet-and-spring-middle electromagnets-and-scales friction-on-a-bo
 topic electromagnet-strength-middle more-or-fewer-paper-clips the-paper-clip-experiment which-electromagnet-is-stronger
 topic electromagnetic-induction-middle the-generator when-is-a-current-induced which-electromagnetic-principle
 topic electromagnetic-waves-and-the-spectrum fields-made-by-changing-fields regions-of-the-spectrum-and-their-uses wavelength-and-frequency-across-the-spectrum
+topic electromagnetic-waves-in-matter fields-of-a-wave-in-an-insulator speed-of-a-wave-in-an-insulator wavelength-in-an-insulator
 topic electromagnetic-waves-middle electromagnetic-wave-facts sending-information wavelength-and-frequency
 topic electron-diffraction rings-of-electron-diffraction the-davisson-germer-experiment wavelength-of-fast-electrons
 topic electronic-heat-capacity-of-metals electrons-versus-lattice heat-capacity-of-conduction-electrons reading-a-c-over-t-plot
@@ -278,10 +280,14 @@ topic faradays-law-in-differential-form induced-electric-field-of-a-changing-fie
 topic faradays-law-with-calculus emf-from-a-changing-flux-by-calculus emf-of-a-rotating-coil-by-calculus induced-electric-fields
 topic ferromagnetism-and-hysteresis energy-lost-to-hysteresis saturation-magnetization the-curie-weiss-law
 topic field-and-potential-graphs field-from-a-potential-graph kinetic-energy-along-a-potential-graph potential-difference-from-a-field-graph
+topic field-components-from-a-potential a-component-of-the-field-from-v size-of-the-field-from-v uniform-field-from-three-potentials
 topic field-lines-at-a-dielectric-boundary angle-of-the-field-across-a-dielectric-boundary bound-charge-on-a-dielectric-boundary field-strength-across-a-dielectric-boundary
+topic field-of-a-finite-solenoid field-at-a-point-inside-a-solenoid field-at-the-centre-of-a-finite-solenoid field-at-the-end-of-a-solenoid
 topic field-of-a-uniformly-moving-charge field-ahead-of-a-moving-charge field-at-an-angle-from-a-moving-charge field-beside-a-moving-charge
 topic field-of-long-straight-wires current-from-a-b-against-1-over-r-graph field-between-two-wires field-of-a-long-wire
 topic fields-of-arcs-and-nonuniform-rods field-at-the-centre-of-a-charged-arc field-of-a-rod-with-varying-density field-on-the-bisector-of-a-rod
+topic fields-of-charged-sheets-and-plates field-beside-a-charged-conducting-plate field-of-two-parallel-sheets force-between-charged-sheets
+topic fields-of-thick-shells-and-coaxial-cylinders field-inside-a-thick-charged-shell field-inside-a-thick-charged-tube field-of-a-line-inside-a-charged-cylinder
 topic fine-structure-of-hydrogen fine-structure-shift fine-structure-splitting levels-that-stay-degenerate
 topic finite-spherical-well-and-the-deuteron least-depth-to-bind-in-three-dimensions probability-outside-the-range-of-the-force size-of-a-weakly-bound-pair
 topic finite-well-and-tunnelling finite-wells-and-tunnelling-facts penetration-depth tunnelling-probability
@@ -292,12 +298,14 @@ topic floating-and-sinking float-or-sink fraction-submerged load-a-raft-can-carr
 topic floating-and-sinking-middle float-suspend-or-sink floating-body-buoyancy ships-submarines-and-balloons
 topic flux-from-a-long-wire-and-induction emf-from-a-changing-current-in-a-long-wire emf-of-a-loop-moving-away-from-a-wire flux-through-a-loop-beside-a-long-wire
 topic flux-of-nonuniform-fields charge-in-a-cube-from-a-varying-field flux-of-a-point-charge-through-a-disk flux-through-a-rectangle-in-a-varying-field
+topic flux-through-flat-and-curved-surfaces flux-of-a-charge-at-a-cube-corner flux-through-a-curved-open-surface flux-through-a-tilted-flat-surface
 topic force-and-its-effects elements-of-a-force forces-are-interactions what-the-force-changes
 topic force-on-a-current-carrying-wire a-rod-on-rails force-on-a-wire-at-an-angle the-left-hand-rule
 topic forces-and-changes-of-motion-middle balanced-or-unbalanced-forces how-the-motion-changes resultant-when-the-pull-changes
 topic forces-between-parallel-currents field-of-one-wire-at-the-other forces-between-currents-are-equal parallel-currents-attract
 topic forces-from-several-charges direction-of-the-net-force net-force-from-two-charges where-the-forces-balance
 topic forces-on-a-slope acceleration-down-a-smooth-slope components-of-weight-on-a-slope force-to-hold-a-body-on-a-smooth-slope
+topic forces-on-capacitor-plates force-between-plates-at-a-fixed-voltage work-to-pull-plates-apart work-to-pull-plates-apart-at-fixed-voltage
 topic forces-on-conductor-surfaces electrostatic-pressure field-just-outside-a-conductor force-between-capacitor-plates
 topic forces-on-curved-wires-and-in-nonuniform-fields force-on-a-curved-wire force-on-a-loop-beside-a-long-wire force-on-a-rod-perpendicular-to-a-long-wire
 topic foucault-pendulum-and-falling-bodies deflection-of-a-horizontal-projectile eastward-deflection-of-a-falling-body foucault-precession-period
@@ -457,9 +465,11 @@ topic heater-calculations-middle energy-used-on-two-settings power-of-a-parallel
 topic heating-effect-and-motors joule-heating motor-held-still power-of-a-motor
 topic heavy-symmetric-top precession-period-of-a-gyroscope slow-precession-of-a-heavy-top spin-for-a-sleeping-top
 topic heisenberg-uncertainty-principle confinement-energy-estimate energy-time-uncertainty position-momentum-uncertainty
+topic helical-motion-in-a-magnetic-field angle-of-a-helix-from-its-shape pitch-of-a-helix radius-of-a-helix
 topic helium-and-two-electron-atoms first-order-electron-repulsion two-electron-energy-without-repulsion variational-estimate-for-helium
 topic hellmann-feynman-and-virial-theorems energies-from-the-virial-theorem energy-shift-when-a-potential-is-strengthened force-on-the-wall-of-a-box
 topic helmholtz-and-gibbs-free-energies free-energy-from-the-partition-function gibbs-free-energy-of-a-reaction helmholtz-free-energy-and-work
+topic helmholtz-coils current-for-a-helmholtz-field field-at-the-centre-of-one-helmholtz-coil field-midway-between-helmholtz-coils
 topic hill-sphere-and-lagrange-points hill-radius stability-of-the-triangular-points the-inner-lagrange-point
 topic hohmann-transfers duration-of-a-hohmann-transfer first-burn-of-a-hohmann-transfer second-burn-of-a-hohmann-transfer
 topic hookes-law length-of-a-loaded-spring spring-constant-from-a-load spring-force-from-extension
@@ -554,6 +564,7 @@ topic loudness-and-amplitude loudness-in-decibels reading-waveforms what-sets-th
 topic low-energy-scattering-and-resonances breit-wigner-resonance cross-section-from-the-scattering-length the-unitarity-limit
 topic magnetic-circuits-and-iron-boundaries current-for-a-field-in-a-gap field-in-the-gap-of-an-electromagnet field-lines-leaving-iron
 topic magnetic-dipoles-in-fields energy-of-a-magnetic-dipole force-on-a-dipole-in-a-gradient torque-on-a-current-loop
+topic magnetic-field-of-a-moving-charge field-of-a-moving-point-charge field-of-an-orbiting-electron magnetic-against-electric-force-between-moving-charges
 topic magnetic-fields-and-field-lines field-of-a-loop-and-a-solenoid field-of-a-straight-wire magnetic-field-lines
 topic magnetic-fields-of-composite-wires field-at-the-bend-of-a-hairpin field-at-the-centre-of-a-polygon-loop field-of-a-loop-of-two-arcs
 topic magnetic-flux-density-and-flux change-in-flux flux-density-from-force magnetic-flux
@@ -695,6 +706,7 @@ topic potential-energy-and-force finding-equilibrium-positions force-from-potent
 topic potential-of-continuous-distributions potential-of-a-rod-with-varying-density potential-on-the-axis-of-a-disk potential-on-the-axis-of-a-rod
 topic potential-of-point-charges potential-energy-of-a-pair-of-charges potential-from-point-charges speed-of-a-released-charge
 topic potentials-and-gauges fields-from-potentials gauge-transformations the-lorenz-gauge
+topic potentials-of-charged-spheres-and-shells potential-in-and-around-a-charged-shell potential-inside-a-charged-ball potentials-of-concentric-spheres
 topic power power-force-and-speed power-from-work-and-time power-of-lifting
 topic power-in-ac-circuits average-power-in-a-series-rlc-circuit bandwidth-of-a-resonance power-factor-of-a-series-rlc-circuit
 topic power-middle power-from-force-and-speed power-from-work-and-time what-power-means
@@ -844,6 +856,7 @@ topic spin-precession-in-a-magnetic-field larmor-frequency probability-during-pr
 topic spring-balance-and-elastic-force reading-a-spring-balance stretch-of-a-spring-middle using-a-spring-balance
 topic squeezed-states chance-of-finding-the-ground-state quanta-in-a-squeezed-vacuum spread-of-a-squeezed-state
 topic stability-of-circular-orbits apsidal-angle-of-a-nearly-circular-orbit radius-of-a-circular-orbit stability-of-a-circular-orbit
+topic standing-electromagnetic-waves mode-spacing-of-a-laser-cavity nodal-planes-of-a-standing-wave normal-modes-between-parallel-plates
 topic standing-waves frequency-of-a-harmonic nodes-and-antinodes wavelength-of-a-harmonic
 topic standing-waves-in-pipes fundamental-of-a-closed-pipe fundamental-of-an-open-pipe harmonics-of-pipes
 topic stars-as-black-bodies brightness-of-a-distant-star luminosity-of-a-star radius-of-a-star
@@ -868,6 +881,7 @@ topic tangential-and-centripetal-acceleration acceleration-when-speeding-up-roun
 topic telescopes angular-magnification-of-a-telescope focal-lengths-from-the-length-of-a-telescope size-of-the-image-made-by-an-objective
 topic temperature-and-internal-energy internal-energy-of-matter kelvin-and-celsius temperature-and-molecular-motion
 topic temperature-and-thermometers clinical-thermometer reading-a-thermometer using-a-thermometer
+topic temperature-dependence-of-resistance resistance-at-another-temperature resistance-of-a-cold-filament temperature-from-a-resistance
 topic temperature-from-entropy temperature-as-a-slope-of-entropy temperature-of-an-einstein-solid why-heat-flows-from-hot-to-cold
 topic tensor-products-and-composite-systems expectation-of-a-product-operator joint-probability-in-a-product-state probability-after-measuring-one-part
 topic the-dirac-delta-function divergence-of-r-hat-over-r-squared scaling-the-delta-function sifting-with-the-delta-function
