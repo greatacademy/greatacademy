@@ -2428,7 +2428,7 @@ const squareWave = (u: number, T: number, periods: number): Figure => {
         yStep: u / 2,
         yLabelEvery: 2,
         xName: "t/µs",
-        yName: "U_AB/V",
+        yName: 'U<tspan font-size="9" dy="3">AB</tspan><tspan dy="-3">/V</tspan>',
       },
       [{ kind: "line", points, accent: true }],
     ),

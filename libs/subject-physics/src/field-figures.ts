@@ -24,7 +24,7 @@ function head(tip: Point, dx: number, dy: number, size = 7): string {
   return `<polygon points="${round(tip[0])},${round(tip[1])} ${round(back[0] - uy * w)},${round(back[1] + ux * w)} ${round(back[0] + uy * w)},${round(back[1] - ux * w)}" fill="currentColor" stroke="none"/>`;
 }
 
-/** chargeMark draws a charge as a small circle with its sign inside and its label above it, or at its upper right between field lines with `corner`. */
+/** chargeMark draws a charge as a small circle with its sign inside and its label above it, or at its upper right between field lines with `corner`; with no sign the label goes inside instead. */
 function chargeMark(c: FieldCharge, r = 10, signs = true, corner = false): string {
   const [x, y] = c.at;
   const sign = !signs
@@ -32,7 +32,7 @@ function chargeMark(c: FieldCharge, r = 10, signs = true, corner = false): strin
     : c.q > 0
       ? `<line x1="${x - 5}" y1="${y}" x2="${x + 5}" y2="${y}"/><line x1="${x}" y1="${y - 5}" x2="${x}" y2="${y + 5}"/>`
       : `<line x1="${x - 5}" y1="${y}" x2="${x + 5}" y2="${y}"/>`;
-  return `<circle cx="${x}" cy="${y}" r="${r}"/>${sign}${!c.label ? "" : corner ? text([x + r - 1, y - r - 3], c.label, "start") : text([x, y - r - 5], c.label)}`;
+  return `<circle cx="${x}" cy="${y}" r="${r}"/>${sign}${!c.label ? "" : !signs ? text([x, y + 4.5], c.label) : corner ? text([x + r - 1, y - r - 3], c.label, "start") : text([x, y - r - 5], c.label)}`;
 }
 
 const width = 340;

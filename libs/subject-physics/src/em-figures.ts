@@ -66,20 +66,17 @@ export function gauss(view: GaussView): string {
       const R = 50;
       const r = at === "in" ? 30 : 82;
       body += circle(c, R, shade);
-      for (const [dx, dy] of [
-        [-20, -22],
-        [18, -28],
-        [-30, 10],
-        [25, 18],
-        [-5, 32],
-      ] as const)
-        body += text([c[0] + dx, c[1] + dy + 4], "+");
+      // The charges sit between the inner surface and the sphere's edge, clear of the radii and their labels.
+      for (const deg of [-95, -150, 100, 50, 18]) {
+        const a = (deg * Math.PI) / 180;
+        body += text([c[0] + 40 * Math.cos(a), c[1] + 40 * Math.sin(a) + 4], "+");
+      }
       body += accent(circle(c, r));
       const P: Point = [c[0] + r * Math.cos(-Math.PI / 6), c[1] + r * Math.sin(-Math.PI / 6)];
-      body += dot(c, 2) + dot(P) + text([P[0] + 10, P[1] - 6], "P", "start");
+      body += dot(c, 2) + dot(P) + (at === "in" ? text([P[0] + 7, P[1] + 2], "P", "start") : text([P[0] + 10, P[1] - 6], "P", "start"));
       body += `<g stroke-width="1">${line(c, P)}${line(c, [c[0] - R * 0.8, c[1] + R * 0.6])}</g>`;
       body += text([(c[0] + P[0]) / 2 - 2, (c[1] + P[1]) / 2 - 6], "r");
-      body += text([c[0] - R * 0.4 - 8, c[1] + R * 0.3 + 14], "R");
+      body += text([c[0] - R * 0.64 - 5, c[1] + R * 0.48 - 3], "R");
       break;
     }
     case "shell": {
@@ -89,7 +86,7 @@ export function gauss(view: GaussView): string {
       body += dot(c, 3) + (view.charge ? text([c[0], c[1] - 9], view.charge) : "");
       body += `<g stroke-width="1">${line(c, [c[0] - a * 0.71, c[1] + a * 0.71])}${line(c, [c[0] + b * 0.87, c[1] + b * 0.5])}</g>`;
       body += text([c[0] - a * 0.36 - 9, c[1] + a * 0.36 + 10], "a");
-      body += text([c[0] + b * 0.44, c[1] + b * 0.25 + 15], "b");
+      body += text([c[0] + b * 0.44 + 5, c[1] + b * 0.25 - 5], "b");
       break;
     }
     case "line": {
@@ -127,10 +124,10 @@ export function gauss(view: GaussView): string {
       }
       const r = at === "in" ? 14 : at === "between" ? 40 : 88;
       body += accent(circle(c, r));
-      body += `<g stroke-width="1">${line(c, [c[0] + r, c[1]])}${line(c, [c[0], c[1] - a])}${line(c, [c[0] - b * 0.71, c[1] + b * 0.71])}${line(c, [c[0] - cc, c[1]])}</g>`;
-      body += text([c[0] + r - 5, c[1] - 5], "r", "end");
-      body += text([c[0] + 8, c[1] - a + 9], "a", "start");
-      body += text([c[0] - b * 0.4 + 8, c[1] + b * 0.4 + 6], "b", "start");
+      body += `<g stroke-width="1">${line(c, [c[0] + r, c[1]])}${line(c, [c[0], c[1] - a])}${line(c, [c[0] + b * Math.cos(2.79), c[1] + b * Math.sin(2.79)])}${line(c, [c[0] - cc, c[1]])}</g>`;
+      body += at === "in" ? text([c[0] + r + 3, c[1] + 4], "r", "start") : text([c[0] + r - 5, c[1] - 5], "r", "end");
+      body += text([c[0] + 5, c[1] - a - 4], "a", "start");
+      body += text([c[0] - 24, c[1] + 23], "b");
       body += text([c[0] - cc + 6, c[1] - 5], "c", "start");
       break;
     }
@@ -177,7 +174,7 @@ export function source(view: SourceView): string {
       if (view.kind === "loop") body += head([c[0] + 22, c[1] + 4], 0, -1, 10) + text([c[0] + 32, c[1] - 10], "I", "start");
       if (view.kind === "ring") body += text([c[0] - 34, c[1] - 52], "Q");
       if (view.kind === "disk") body += text([c[0] - 34, c[1] - 52], "σ");
-      body += `<g stroke-width="1">${line(c, [c[0], c[1] - 64])}</g>${text([c[0] - 8, c[1] - 30], "R", "end")}`;
+      body += `<g stroke-width="1">${line(c, [c[0], c[1] - 64])}</g>${text([c[0] + 6, c[1] - 26], "R", "start")}`;
       const P: Point = [240, 110];
       body += dot(c, 2) + dot(P) + text([P[0], P[1] - 10], "P");
       body += span([c[0], 190], [P[0], 190], "x", [0, 16]);
@@ -185,8 +182,9 @@ export function source(view: SourceView): string {
     }
     case "arc": {
       const th = ((view.angle ?? 90) * Math.PI) / 180;
-      const P: Point = [150, 170];
-      const R = 110;
+      // An arc of more than a half turn reaches below its centre, so it is drawn smaller about a higher centre.
+      const P: Point = th > Math.PI ? [150, 112] : [150, 170];
+      const R = th > Math.PI ? 88 : 110;
       const a0 = -Math.PI / 2 - th / 2;
       const a1 = -Math.PI / 2 + th / 2;
       const at = (a: number): Point => [P[0] + R * Math.cos(a), P[1] + R * Math.sin(a)];
@@ -195,7 +193,7 @@ export function source(view: SourceView): string {
       const m = at(-Math.PI / 2);
       body += head([m[0] + 5, m[1]], 1, 0, 10) + text([m[0], m[1] - 10], "I");
       body += `<g stroke-width="1"${dashed}>${line(P, s)}${line(P, e)}</g>`;
-      body += text([(P[0] + e[0]) / 2 + 10, (P[1] + e[1]) / 2 + 4], "R", "start");
+      body += text([(P[0] + e[0]) / 2 - 12 * Math.sin(a1), (P[1] + e[1]) / 2 + 12 * Math.cos(a1) + 4], "R");
       const r = 22;
       const [q0, q1] = [
         [P[0] + r * Math.cos(a0), P[1] + r * Math.sin(a0)] as Point,

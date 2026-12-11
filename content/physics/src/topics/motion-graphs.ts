@@ -37,13 +37,23 @@ const figure = (view: GraphView, marks: readonly GraphMark[], en: string, zh: st
 function corners(view: GraphView, points: readonly Point[]): GraphMark[] {
   const marks: GraphMark[] = [];
   const done = new Set<number>();
-  for (const p of points) {
+  // A value within about 11 units of a numbered grid line is written beside its point instead: above it, below it at a dip.
+  const numbered = view.yStep * (view.yLabelEvery ?? 1);
+  const crowded = (y: number) => (Math.abs(y - Math.round(y / numbered) * numbered) * 170) / (view.yMax - view.yMin) < 11;
+  points.forEach((p, i) => {
     marks.push({ kind: "point", at: p });
-    if (Math.abs(p[1] / view.yStep - Math.round(p[1] / view.yStep)) < 1e-9 || done.has(p[1])) continue;
+    if (Math.abs(p[1] / view.yStep - Math.round(p[1] / view.yStep)) < 1e-9 || done.has(p[1])) return;
     done.add(p[1]);
     if (p[0] > 0) marks.push({ kind: "guide", at: p });
-    marks.push({ kind: "label", at: [0, p[1]], text: String(p[1]), dir: "w" });
-  }
+    const dip = [points[i - 1], points[i + 1]].every((q) => !q || q[1] > p[1]);
+    // On the axis itself the value goes to the right of its point, on the side the graph leaves from.
+    const side = p[0] > 0 ? (dip ? "s" : "n") : (points[i + 1]?.[1] ?? p[1]) > p[1] ? "se" : "ne";
+    marks.push(
+      crowded(p[1])
+        ? { kind: "label", at: p, text: String(p[1]), dir: side }
+        : { kind: "label", at: [0, p[1]], text: String(p[1]), dir: "w" },
+    );
+  });
   return marks;
 }
 

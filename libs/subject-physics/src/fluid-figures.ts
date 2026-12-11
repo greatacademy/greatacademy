@@ -58,7 +58,9 @@ export function weighedInLiquid(reading: string, blockLabel: string): string {
     [100, 190],
   ]);
   const tank = `<path d="M100,80 V190 H240 V80"/>`;
-  const block = `<rect x="146" y="128" width="48" height="36" fill="currentColor" fill-opacity="0.15"/>${text([170, 151], blockLabel)}`;
+  // The block is wide enough for its label, at about 7 units a character.
+  const w = Math.max(48, 7 * [...blockLabel].length + 12);
+  const block = `<rect x="${170 - w / 2}" y="128" width="${w}" height="36" fill="currentColor" fill-opacity="0.15"/>${text([170, 151], blockLabel)}`;
   return svg(340, 200, `${fill}${tank}${support}${balance}${string}${block}`);
 }
 

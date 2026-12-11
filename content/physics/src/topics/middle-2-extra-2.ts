@@ -2453,7 +2453,10 @@ Set the two expressions for $U$ equal to find $R_1 = \\dfrac{U_2}{I_{\\max} - I_
           accent: true,
         },
         { kind: "point", at: [Number(c.imax), 0] },
-        { kind: "label", at: [Number(c.imax), 0], text: c.imax, dir: "n" },
+        // The axis numbers every 0.1 A already, so only a current between them is written at the end of the segment.
+        ...(Number.isInteger(Math.round(Number(c.imax) * 1000) / 100)
+          ? []
+          : [{ kind: "label" as const, at: [Number(c.imax), 0] as const, text: c.imax, dir: "n" as const }]),
         { kind: "guide", at: [Number(c.pi), pU.toNumber()] },
         { kind: "point", at: [Number(c.pi), pU.toNumber()] },
         { kind: "label", at: [Number(c.pi), pU.toNumber()], text: `(${c.pi} A, ${show(pU)} V)`, dir: "ne" },

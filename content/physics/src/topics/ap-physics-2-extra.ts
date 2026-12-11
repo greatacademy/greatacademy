@@ -92,7 +92,8 @@ const drawCircuit = (
 };
 
 const lineMark = (points: readonly Point[], accent = true): GraphMark => ({ kind: "line", points, accent });
-const pointMark = (at: Point, text?: string): GraphMark => (text ? { kind: "point", at, label: text, dir: "ne" } : { kind: "point", at });
+const pointMark = (at: Point, text?: string, dir: "ne" | "se" = "ne"): GraphMark =>
+  text ? { kind: "point", at, label: text, dir } : { kind: "point", at };
 const plot = (view: GraphView, marks: readonly GraphMark[]) => graph(view, marks);
 
 // Gas cycles on p–V graphs
@@ -3102,7 +3103,8 @@ const crossFigure = (c: CrossCase) => {
     label(x0 + fw / 2, top - 8, "B"),
     `<path d="M${r2(x0)} ${r2(top + h + 6)} H${r2(x0 + fw)}" stroke-width="1"/>`,
     label(x0 + fw / 2, top + h + 22, `${c.w} m`),
-    label(x0 - side / 2, ly - 8, `${c.L} m`),
+    // Centred over the loop, but kept clear of the edge of the field when the loop is narrower than its label.
+    label(Math.min(x0 - side / 2 + 3.5 * `${c.L} m`.length, x0 - 6), ly - 8, `${c.L} m`, "end"),
   ].join("");
   return fig(
     svg(310, top + h + 44, body),
@@ -4362,8 +4364,8 @@ $$\\frac{d_i}{d_o} + 1 = \\frac{d_i}{f}\\quad\\Longrightarrow\\quad m = \\frac{1
             [c.f, 0],
             [c.f * 5, 4],
           ]),
-          pointMark([xa.toNumber(), ma.toNumber()], `(${show(xa)}, ${show(ma)})`),
-          pointMark([xb.toNumber(), mb.toNumber()], `(${show(xb)}, ${show(mb)})`),
+          pointMark([xa.toNumber(), ma.toNumber()], `(${show(xa)}, ${show(ma)})`, "se"),
+          pointMark([xb.toNumber(), mb.toNumber()], `(${show(xb)}, ${show(mb)})`, "se"),
         ]),
         `A graph of the magnification m against the image distance dᵢ in cm: a straight line through (${show(xa)} cm, ${show(ma)}) and (${show(xb)} cm, ${show(mb)}).`,
         `放大率 m 随像距 dᵢ（cm）变化的图像：一条经过（${show(xa)} cm，${show(ma)}）和（${show(xb)} cm，${show(mb)}）的直线。`,
@@ -4964,8 +4966,11 @@ const screenCases: readonly { readonly N: number; readonly L: number; readonly y
 ];
 
 const gratingFigure = (L: number, y: number, m: number) => {
-  const [gx, sx, cy] = [40, 300, 110];
-  const h = Math.min(90, (y / (L * 100)) * 260 * 1.6);
+  // y/L is drawn to scale: the screen stands 260 across unless the line would rise above 90, when it comes nearer.
+  const ratio = y / (L * 100);
+  const [gx, cy] = [40, 110];
+  const h = Math.max(36, Math.min(90, ratio * 260));
+  const sx = Math.round(gx + Math.min(260, 90 / ratio));
   const body = [
     `<path d="M${gx} 30 V190" stroke-width="2.5" stroke-dasharray="2 2"/>`,
     `<path d="M${sx} 20 V200" stroke-width="2"/>`,
@@ -5154,7 +5159,7 @@ A line through $(0.6,\\ 0.9)$ on the first graph: $n = 0.9/0.6 = 1.5$.
             [Math.min(1, 1 / slope.toNumber()), Math.min(1, slope.toNumber())],
           ]),
           ...[0.25, 0.5, 0.75].map((k) => pointMark([px * k, py * k])),
-          pointMark([px, py], `(${show(n(px))}, ${show(n(py))})`),
+          pointMark([px, py], `(${show(n(px))}, ${show(n(py))})`, "se"),
         ]),
         `A graph of ${yn} against ${xn}: measured points on a straight line through the origin and (${show(n(px))}, ${show(n(py))}).`,
         `${yn}–${xn} 图像：测量点落在过原点和（${show(n(px))}，${show(n(py))}）的直线上。`,
@@ -5788,7 +5793,7 @@ A closed tube giving a slope of $85\\ \\mathrm{m/s}$: $v = 4 \\times 85 = 340\\ 
             [x * 1.25, fx.toNumber() * 1.25],
           ]),
           ...[0.25, 0.5, 0.75].map((k) => pointMark([x * k, fx.toNumber() * k])),
-          pointMark([x, fx.toNumber()], `(${x}, ${show(fx)})`),
+          pointMark([x, fx.toNumber()], `(${x}, ${show(fx)})`, "se"),
         ]),
         `A graph of the fundamental frequency f in Hz against 1/L in m⁻¹: measured points on a straight line through the origin and (${x} m⁻¹, ${show(fx)} Hz).`,
         `基频 f（Hz）随 1/L（m⁻¹）变化的图像：测量点落在经过原点和（${x} m⁻¹，${show(fx)} Hz）的直线上。`,
@@ -5814,7 +5819,7 @@ const tubeCases: readonly { readonly f: number; readonly L1: number; readonly L2
 
 const tubeFigure = (L1: number, L2: number) => {
   const s = 2;
-  const [x1, x2, top] = [80, 200, 24];
+  const [x1, x2, top] = [80, 224, 24];
   const tube = (x: number, L: number, tag: string) =>
     [
       `<path d="M${x - 16} ${top} V${top + 210} H${x + 16} V${top}" stroke-width="1.5"/>`,
@@ -5826,7 +5831,7 @@ const tubeFigure = (L1: number, L2: number) => {
     ].join("");
   return fig(
     svg(
-      340,
+      364,
       250,
       [
         tube(x1, L1, "L₁"),
@@ -5958,7 +5963,7 @@ $$v^2 = \\frac{1}{\\mu}\\,F ，$$
             [10, slope.toNumber() * 10],
           ]),
           ...[2, 4, 6].map((x) => pointMark([x, slope.toNumber() * x])),
-          pointMark([8, y8.toNumber()], `(8, ${show(y8)})`),
+          pointMark([8, y8.toNumber()], `(8, ${show(y8)})`, "se"),
         ]),
         `A graph of v² in m²/s² against the tension F in N: measured points on a straight line through the origin and (8 N, ${show(y8)} m²/s²).`,
         `v²（m²/s²）随张力 F（N）变化的图像：测量点落在经过原点和（8 N，${show(y8)} m²/s²）的直线上。`,

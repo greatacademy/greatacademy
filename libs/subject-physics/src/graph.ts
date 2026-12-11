@@ -71,7 +71,7 @@ export function graph(view: GraphView, marks: readonly GraphMark[]): string {
   let grid = `<g stroke-width="0.6" stroke-opacity="0.2">`;
   let numbers = `<g stroke="none" fill="currentColor" font-size="10">`;
   const y0 = Math.min(Math.max(0, yMin), yMax);
-  const xs = Math.round(xMax / xStep);
+  const xs = Math.floor(xMax / xStep + 1e-9);
   // An axis in the middle is crossed by the curves right at its ticks, so its numbers go along the bottom of the grid.
   const xNumbersAt = (yMin < 0 ? sy(yMin) : sy(y0)) + 13;
   for (let i = 1; i <= xs; i++) {

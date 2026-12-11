@@ -296,16 +296,19 @@ export function boundedPath(view: BoundedPathView): string {
   const S = (p: Point): Point => [10 + (p[0] - x0) * scale, 10 + (y1 - p[1]) * scale];
   const parts: string[] = [];
   const into = view.field === "in";
+  // No field mark is drawn over the centre O or its label.
+  const oc = view.centre ? S(centre) : undefined;
+  const clear = (p: Point) => !oc || Math.hypot(p[0] - oc[0] - 8, p[1] - oc[1] - 7) > 17;
   if (reg.kind === "circle") {
     const c = S([0, 0]);
     const R = reg.radius * scale;
     parts.push(`<circle cx="${round(c[0])}" cy="${round(c[1])}" r="${round(R)}"/>`);
-    parts.push(marks(c[0] - R, c[1] - R, c[0] + R, c[1] + R, into, 24, (p) => Math.hypot(p[0] - c[0], p[1] - c[1]) < R - 6));
+    parts.push(marks(c[0] - R, c[1] - R, c[0] + R, c[1] + R, into, 24, (p) => Math.hypot(p[0] - c[0], p[1] - c[1]) < R - 6 && clear(p)));
   } else {
     const left = S([0, 0])[0];
     const right = reg.kind === "strip" ? S([reg.width, 0])[0] : W - 4;
     const below = reg.kind === "strip" && view.labels?.width ? H - 28 : H;
-    parts.push(marks(left + 2, 6, right - 2, H - 6, into, 24, (p) => p[1] < below));
+    parts.push(marks(left + 2, 6, right - 2, H - 6, into, 24, (p) => p[1] < below && clear(p)));
     parts.push(line([left, 4], [left, H - 4]));
     if (reg.kind === "strip") parts.push(line([right, 4], [right, H - 4]));
     if (reg.kind === "strip" && view.labels?.width) {

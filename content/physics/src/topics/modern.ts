@@ -1209,7 +1209,7 @@ function ekGraph(nuc: number, nu1: number, ek1: Q): Figure {
         accent: true,
       },
       { kind: "guide", at: [nu1, ek1.toNumber()] },
-      { kind: "point", at: [nu1, ek1.toNumber()], label: `(${nu1}, ${show(ek1)})`, dir: "nw" },
+      { kind: "point", at: [nu1, ek1.toNumber()], label: `(${nu1}, ${show(ek1)})`, dir: "se" },
       { kind: "point", at: [nuc, 0], label: String(nuc), dir: "se" },
     ]),
     alt: t(
@@ -4985,9 +4985,11 @@ const curve: Figure = {
       ],
       accent: true,
     },
-    { kind: "point", at: [4, 7.07], label: "⁴He", dir: "e" },
+    // The curve climbs steeply on both sides of the spike, so its label stands a little to the right, below the curve.
+    { kind: "point", at: [4, 7.07] },
+    { kind: "label", at: [14, 6.2], text: "⁴He", dir: "e" },
     { kind: "point", at: [56, 8.79], label: "⁵⁶Fe", dir: "n" },
-    { kind: "point", at: [238, 7.57], label: "²³⁸U", dir: "nw" },
+    { kind: "point", at: [238, 7.57], label: "²³⁸U", dir: "sw" },
     { kind: "point", at: [2, 1.1], label: "²H", dir: "e" },
   ]),
   alt: t(

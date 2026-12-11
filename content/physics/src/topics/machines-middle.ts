@@ -2496,7 +2496,7 @@ $$\\eta = \\frac{G h}{F s} \\times 100\\%。$$
         ),
       }),
       figure: fig(
-        ramp({ length: `s = ${c.s} m`, height: `h = ${c.h} m`, force: "F" }),
+        ramp({ length: `s = ${c.s} m`, height: `h = ${c.h} m`, force: "F", rise: Number(c.h) / Number(c.s) }),
         `A crate pulled up a slope ${c.s} m long and ${c.h} m high by a force F along the slope.`,
         `沿斜面方向用力 F 把木箱拉上长 ${c.s} m、高 ${c.h} m 的斜面。`,
       ),

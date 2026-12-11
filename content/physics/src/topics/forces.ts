@@ -438,7 +438,7 @@ $$F = \\sqrt{F_1^{2} + F_2^{2}}.$$
     const r = decimal(Math.hypot(a, b));
     const sum = a * a + b * b;
     const body = rng.pick(pushed);
-    const scale = 62 / Math.max(a, b);
+    const scale = 75 / Math.max(a, b);
     return {
       ...quantityProblem({
         prompt: t(
@@ -473,8 +473,8 @@ $$F = \\sqrt{${a}^{2} + ${b}^{2}} = \\sqrt{${sum}} ${approx(r)} ${qty(r, "N")}.$
       }),
       figure: fig(
         forceDiagram([
-          { angle: 0, length: 20 + a * scale, label: `${a} N` },
-          { angle: 90, length: 20 + b * scale * 0.75, label: `${b} N` },
+          { angle: 0, length: a * scale, label: `${a} N` },
+          { angle: 90, length: b * scale, label: `${b} N` },
         ]),
         `Two forces on a body: ${a} N to the east and ${b} N to the north.`,
         `物体受到两个力：向东 ${a} N，向北 ${b} N。`,
@@ -1226,7 +1226,7 @@ $$k = \\frac{mg}{x} = \\frac{${show(m.mul(g))}}{${show(x)}} ${approx(k)} ${qty(k
         ),
       }),
       figure: fig(
-        spring(`${show(m)} kg`, `${show(stretch)} cm`),
+        spring(`${show(m)} kg`, `${show(stretch)} cm`, 11 * stretch.toNumber()),
         `A ${show(m)} kg mass stretching a spring by ${show(stretch)} cm.`,
         `${show(m)} kg 的物体使弹簧伸长 ${show(stretch)} cm。`,
       ),

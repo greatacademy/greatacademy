@@ -80,9 +80,13 @@ export function energyLevels(levels: readonly Level[], transitions: readonly Tra
   for (const l of levels) out += line([x0, y(l.energy)], [x1, y(l.energy)], l.n === "∞" ? ' stroke-dasharray="5 4"' : "");
   out += "</g>";
   out += text([x0 - 8, 14], "n", "end", 12) + text([x1 + 8, 14], "E/eV", "start", 12);
-  for (const l of levels) {
-    out += text([x0 - 8, y(l.energy) + 4], String(l.n), "end", 12);
-    out += text([x1 + 8, y(l.energy) + 4], l.text, "start", 12);
+  // Close levels near the top keep their labels at least 14 apart, moved up from the bottom.
+  let room = Infinity;
+  for (const l of [...levels].sort((p, q) => p.energy - q.energy)) {
+    const ly = Math.min(y(l.energy), room - 14);
+    room = ly;
+    out += text([x0 - 8, ly + 4], String(l.n), "end", 12);
+    out += text([x1 + 8, ly + 4], l.text, "start", 12);
   }
   const at = (n: number | "∞") => levels.find((l) => l.n === n)?.energy ?? 0;
   const step = transitions.length > 1 ? Math.min(34, (x1 - x0 - 40) / (transitions.length - 1)) : 0;
@@ -146,6 +150,10 @@ export function photocurrent(
   const left = ox - (w * Math.max(...curves.map((c) => c.stop)) * 1.3) / uMax;
   let out = arrow([left, oy], [ox + w + 16, oy]) + arrow([ox, oy + 10], [ox, oy - h - 16]);
   out += text([ox + w + 20, oy + 4], "U", "start") + text([ox + 8, oy - h - 10], "I", "start") + text([ox + 8, oy + 16], "O", "start", 12);
+  // A name such as −U_a is written with its subscript lowered.
+  const sub = (name: string) => name.replace(/_(\w+)/, '<tspan font-size="9" dy="3">$1</tspan>');
+  // Curves that level off together have their labels one above and one below the line.
+  const labelled: number[] = [];
   curves.forEach((c, k) => {
     const pts: Point[] = [];
     const knee = c.stop * 1.2;
@@ -157,15 +165,17 @@ export function photocurrent(
     out += polyline(pts, `${k === 0 ? ' class="accent"' : ""} stroke-width="1.8"`);
     if (c.label) {
       const last = pts[pts.length - 1] as Point;
-      out += text([last[0] + 4, last[1] - 6], c.label, "start", 12);
+      const clash = labelled.some((y) => Math.abs(y - last[1]) < 12);
+      labelled.push(last[1]);
+      out += text([last[0] + 4, clash ? last[1] + 16 : last[1] - 6], c.label, "start", 12);
     }
     const stop = names.stops?.[k];
-    if (stop) out += text([sx(-c.stop), oy + 17 + 14 * (k % 2)], stop, "middle", 12);
+    if (stop) out += text([sx(-c.stop), oy + 17 + 14 * (k % 2)], sub(stop), "middle", 12);
     const level = names.levels?.[k];
     if (level)
       out +=
         line([ox, sy(c.saturation)], [sx(knee), sy(c.saturation)], ' stroke-dasharray="4 3" stroke-width="1"') +
-        text([ox - 6, sy(c.saturation) + 4], level, "end", 12);
+        text([ox - 6, sy(c.saturation) + 4], sub(level), "end", 12);
   });
   return svg(340, 236, out);
 }
@@ -253,10 +263,17 @@ export function decayCircles(view: CirclesView): string {
   const P: Point = [160, 130];
   const big = 90;
   const small = Math.max(big / view.ratio, 12);
-  let out = field(10, 10, 310, 250, view.field === "in");
   // The tracks touch at P, where both products start moving along the vertical, in opposite directions.
   const bigC: Point = [P[0] - big, P[1]];
   const smallC: Point = view.kind === "alpha" ? [P[0] + small, P[1]] : [P[0] - small, P[1]];
+  // No field mark is drawn over the names written above the tracks.
+  const names: Point[] = [
+    [bigC[0], bigC[1] - big - 10],
+    [smallC[0], smallC[1] - small - 10],
+  ];
+  let out = field(10, 10, 310, 250, view.field === "in", (p) =>
+    names.some((q) => Math.abs(p[0] - q[0]) < 14 && Math.abs(p[1] - q[1]) < 13),
+  );
   const circle = (c: Point, r: number) => `<circle cx="${round(c[0])}" cy="${round(c[1])}" r="${round(r)}"/>`;
   out += `<g class="accent" stroke-width="1.6">${circle(bigC, big)}${circle(smallC, small)}</g>`;
   out += dot(P, 3) + (view.kind === "alpha" ? text([P[0] - 6, P[1] + 16], "P", "end", 12) : text([P[0] + 6, P[1] + 16], "P", "start", 12));

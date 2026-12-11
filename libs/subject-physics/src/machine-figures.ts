@@ -169,18 +169,23 @@ export function pulleyBlock(view: PulleyBlockView): string {
   return svg(340, 250, parts.join(""));
 }
 
-/** RampView labels a slope: its length along the slope, its height and the pull up it. */
+/** RampView labels a slope: its length along the slope, its height and the pull up it, and gives its height over its length to draw it to. */
 export interface RampView {
   readonly length: string;
   readonly height: string;
   readonly force: string;
+  readonly rise?: number;
 }
 
 /** ramp draws a block pulled up a slope by a force along it, with the slope's length written under it and its height marked at its top. */
 export function ramp(view: RampView): string {
-  const a: Point = [40, 180];
+  // The slope is drawn with its height over its length as given, between about 7° and 55°, and 260 across at most.
+  const rise = Math.min(0.82, Math.max(0.12, view.rise ?? 110 / Math.hypot(260, 110)));
+  const steep = rise / Math.sqrt(1 - rise * rise);
+  const across = Math.min(260, 130 / steep);
+  const a: Point = [300 - across, 180];
   const b: Point = [300, 180];
-  const c: Point = [300, 70];
+  const c: Point = [300, 180 - across * steep];
   const parts: string[] = [];
   parts.push(`<polygon points="${poly([a, b, c])}" fill="currentColor" fill-opacity="0.06"/>`);
   parts.push(
@@ -210,8 +215,8 @@ export function ramp(view: RampView): string {
   parts.push(text([to[0] + nx * 4 - 4, to[1] + ny * 14], view.force, "end"));
   const m: Point = [a[0] + ux * len * 0.72, a[1] + uy * len * 0.72];
   parts.push(text([m[0] - nx * 16, m[1] - ny * 16 + 4.5], view.length));
-  parts.push(`<g stroke-width="1">${line([316, 70], [316, 180])}${line([311, 70], [321, 70])}${line([311, 180], [321, 180])}</g>`);
-  parts.push(text([326, 130], view.height, "start"));
+  parts.push(`<g stroke-width="1">${line([316, c[1]], [316, 180])}${line([311, c[1]], [321, c[1]])}${line([311, 180], [321, 180])}</g>`);
+  parts.push(text([326, (c[1] + 180) / 2 + 4.5], view.height, "start"));
   return svg(390, 200, parts.join(""));
 }
 

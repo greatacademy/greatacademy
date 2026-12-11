@@ -750,9 +750,10 @@ $$F_3 = \\sqrt{${a}^{2} + ${b}^{2}} = \\sqrt{${sum}} ${approx(f)} ${qty(f, "N")}
       }),
       figure: fig(
         forceDiagram([
-          { angle: 0, length: 20 + (50 * a) / Math.max(a, b), label: `${a} N` },
-          { angle: 90, length: 15 + (45 * b) / Math.max(a, b), label: `${b} N` },
-          { angle: 180 + (Math.atan2(b, a) * 180) / Math.PI, length: 55, label: "?", tone: "action" },
+          // Drawn to scale, the balancing force the longest.
+          { angle: 0, length: (75 * a) / Math.hypot(a, b), label: `${a} N` },
+          { angle: 90, length: (75 * b) / Math.hypot(a, b), label: `${b} N` },
+          { angle: 180 + (Math.atan2(b, a) * 180) / Math.PI, length: 75, label: "?", tone: "action" },
         ]),
         `A ring pulled by ${a} N east, ${b} N north and an unknown third force pointing south-west.`,
         `圆环受到向东 ${a} N、向北 ${b} N 的拉力和指向西南的未知的第三个力。`,

@@ -67,7 +67,11 @@ export function slope(angle: number, angleLabel: string, forces: readonly SlopeF
   const r = 34;
   const arc = `<path d="M${foot[0] + r},175 A${r},${r} 0 0 0 ${round(foot[0] + r * Math.cos(rad(angle)))},${round(175 - r * Math.sin(rad(angle)))}" stroke-width="1.2"/>`;
   const mid = rad(angle / 2);
-  const angleText = text([foot[0] + (r + 16) * Math.cos(mid) + 4, 175 - (r + 16) * Math.sin(mid) + 5], angleLabel);
+  // A small angle leaves no room beside its arc, so its label moves out along the ground to where the wedge is tall enough.
+  const angleText =
+    angle >= 28
+      ? text([foot[0] + (r + 16) * Math.cos(mid) + 4, 175 - (r + 16) * Math.sin(mid) + 5], angleLabel)
+      : text([foot[0] + Math.max(r + 16, 14 / Math.tan(rad(angle)) + 12), 172], angleLabel);
   const u: Point = [Math.cos(rad(angle)), -Math.sin(rad(angle))];
   const n: Point = [-Math.sin(rad(angle)), -Math.cos(rad(angle))];
   const along = 0.55 * Math.hypot(top[0] - foot[0], top[1] - foot[1]);
@@ -83,7 +87,13 @@ export function slope(angle: number, angleLabel: string, forces: readonly SlopeF
   const block = `<polygon points="${poly(corners)}" fill="currentColor" fill-opacity="0.12"/>${blockLabel ? text([p0[0] + n[0] * (h + 12) - u[0] * 8, p0[1] + n[1] * (h + 12) - u[1] * 8 + 4.5], blockLabel, "end") : ""}`;
   const directions = { weight: 270, normal: 90 + angle, up: angle, down: 180 + angle };
   const arrows = forces
-    .map((f) => arrow(c, { angle: directions[f.along], length: f.length ?? 55, label: f.label, ...(f.tone && { tone: f.tone }) }))
+    .map((f) => {
+      const length = f.length ?? 55;
+      // The label under the weight's arrow would sit on the ground line, so it goes beside the arrowhead instead.
+      const beside = f.along === "weight" && c[1] + length + 16.5 > 170 && c[1] + length + 16.5 < 187;
+      const drawn = arrow(c, { angle: directions[f.along], length, label: beside ? "" : f.label, ...(f.tone && { tone: f.tone }) });
+      return beside ? drawn + text([c[0] + 8, c[1] + length + 2], f.label, "start") : drawn;
+    })
     .join("");
   return svg(320, 200, `${ground}${wedge}${arc}${angleText}${block}${arrows}`);
 }
@@ -98,11 +108,14 @@ export function pulley(tableLabel: string, hangingLabel: string): string {
   return svg(330, 200, `${table}${block}${wheel}${string}${hanging}`);
 }
 
-/** spring draws a spring hanging from a support with a block on its end; with `extension`, its natural end is marked by a dashed line and the stretch by a labelled double arrow. */
-export function spring(blockLabel: string, extension?: string): string {
+/**
+ * spring draws a spring hanging from a support with a block on its end; with `extension`, its natural end is marked by a
+ * dashed line and the stretch, `drawn` units long, by a labelled double arrow.
+ */
+export function spring(blockLabel: string, extension?: string, drawn = 35): string {
   const support = `<line x1="100" y1="20" x2="200" y2="20" stroke-width="2"/>${[0, 1, 2, 3, 4, 5, 6, 7, 8, 9].map((i) => `<line x1="${105 + i * 10}" y1="20" x2="${97 + i * 10}" y2="12" stroke-width="1"/>`).join("")}`;
   const natural = 105;
-  const end = extension ? 140 : natural;
+  const end = extension ? natural + drawn : natural;
   const turns = 8;
   const top = 34;
   const zig: Point[] = [
@@ -116,5 +129,5 @@ export function spring(blockLabel: string, extension?: string): string {
   const mark = extension
     ? `<line x1="96" y1="${natural}" x2="128" y2="${natural}" stroke-dasharray="4 3" stroke-width="1"/><g class="result" stroke-width="1.6"><line x1="105" y1="${natural + 7}" x2="105" y2="${end - 7}"/><polygon points="105,${natural} 101,${natural + 8} 109,${natural + 8}" fill="currentColor" stroke="none"/><polygon points="105,${end} 101,${end - 8} 109,${end - 8}" fill="currentColor" stroke="none"/></g><line x1="96" y1="${end}" x2="128" y2="${end}" stroke-dasharray="4 3" stroke-width="1"/>${text([92, (natural + end) / 2 + 4.5], extension, "end")}`
     : "";
-  return svg(300, 200, `${support}${coil}${block}${mark}`);
+  return svg(300, Math.max(200, end + 44), `${support}${coil}${block}${mark}`);
 }
