@@ -154,6 +154,9 @@ export function buildLevel(plan: LevelPlan): Level {
   const taught = new Set(spec.earlierCharacters.keys());
   const grammar = spec.grammar ?? [];
   if (grammar.some((g) => g.unit < 1 || g.unit > spec.units.length)) throw new Error(`${where}: a grammar topic names no unit`);
+  // Every word topic's earlier words are a prefix of this one list.
+  const everyWord = [...spec.earlierWordList, ...words.flat()];
+  let before = spec.earlierWordList.length;
   let c = 0;
   let w = 0;
   let g = 1;
@@ -180,7 +183,8 @@ export function buildLevel(plan: LevelPlan): Level {
     const wordIds: string[] = [];
     for (let k = 0; k < unit.words; k++) {
       const batch = words[w]!;
-      const earlier = [...spec.earlierWordList, ...words.slice(0, w).flat()];
+      const upTo = before;
+      before += batch.length;
       const { theme } = spec.wordBatches[w]!;
       w++;
       const id = levelWordId(level, w);
@@ -203,7 +207,7 @@ export function buildLevel(plan: LevelPlan): Level {
           batch,
           chars: characters,
           level,
-          earlier,
+          earlier: () => everyWord.slice(0, upTo),
         }),
       );
       wordIds.push(id);

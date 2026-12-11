@@ -170,8 +170,11 @@ export interface LevelOneWordSpec {
   readonly chars: ReadonlyMap<string, LevelOneCharacter>;
   /** level names the level in errors; it is 1 when left out. */
   readonly level?: number;
-  /** earlier are the words of the level's batches before this one, offered where a meaning holds a character of its word. */
-  readonly earlier?: readonly LevelOneWord[];
+  /**
+   * earlier are the words of the level's batches before this one, offered where a meaning holds a character of its word:
+   * a function, so that a slim topic holds no list of its own of every word before it.
+   */
+  readonly earlier?: () => readonly LevelOneWord[];
 }
 
 /** syllablesOf names each character of a word with its syllable and tone, in a locale. */
@@ -275,7 +278,7 @@ function buildLevelOneWordTopic(spec: LevelOneWordSpec): TopicDef {
   };
   const pinyin = (w: LevelOneWord): string => w.written;
   const byWord = new Map(batch.map((w) => [w.word, w]));
-  const earlier = spec.earlier ?? [];
+  const earlier = spec.earlier?.() ?? [];
   const known = new Map([...earlier, ...batch].map((w) => [w.word, w]));
   const whole = (w: LevelOneWord, put: string = w.word): string => w.sentence.replace(GAP, put);
   const inSentence = (w: LevelOneWord): Text =>

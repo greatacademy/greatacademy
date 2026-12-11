@@ -10,7 +10,7 @@ import { withPinyin } from "@ga/subject-chinese";
 
 import { readAloud } from "./aloud.ts";
 import { askAloud } from "./audio.ts";
-import { readRun, taughtBy } from "./reach.ts";
+import { readRun, type Taught, taughtBy } from "./reach.ts";
 
 /** CHILD_COURSES are the courses of a child learning to read: grades 1 and 2. */
 export const CHILD_COURSES: readonly string[] = ["chinese-grade-1", "chinese-grade-2"];
@@ -109,7 +109,7 @@ function bounded(generate: Generate): Generate {
 }
 
 /** childTopic writes pinyin over a topic's untaught Chinese and has it read aloud. */
-function childTopic(topic: TopicDef, taught: ReadonlySet<string>): TopicDef {
+function childTopic(topic: TopicDef, taught: Taught): TopicDef {
   const known: Known = (c) => taught.has(c);
   return {
     ...topic,

@@ -195,7 +195,7 @@ API 服务器（`apps/server`）用 `src/handler.ts` 应答 `/api` 和 `/voice/v
 
 ### 6.1 各自进程中的学科
 
-生成器是代码，所以内容不能当作数据加载：学科的内容包在进程启动时编译。在集群中，每个学科有自己的进程和 Pod：`node server.mjs subject <id>` 编译一个学科（`apps/server/src/main.ts` 中的 `SUBJECTS`），之后才开始监听，并通过 HTTP 提供它的网关，因此没有哪个 Pod 装着所有学科的内容。单独编译时，物理约占 0.3 GB、用时一秒，数学 0.65 GB，英语 0.85 GB，中文 1.1 GB、用时十五秒；`deploy/k8s/subjects.yaml` 按学科确定每个 Pod 的大小。API 服务器通过 `SUBJECT_URLS`（`deploy/k8s/api.env`）找到它们，只持有它们的 manifest，约 0.6 GB。开发时没有 `SUBJECT_URLS`，API 服务器在自己的进程中编译所有学科，测试也是如此。
+生成器是代码，所以内容不能当作数据加载：学科的内容包在进程启动时编译。在集群中，每个学科有自己的进程和 Pod：`node server.mjs subject <id>` 编译一个学科（`apps/server/src/main.ts` 中的 `SUBJECTS`），之后才开始监听，并通过 HTTP 提供它的网关，因此没有哪个 Pod 装着所有学科的内容。单独编译时，物理约占 0.3 GB、用时一秒，数学 0.6 GB，英语 0.7 GB，中文 0.9 GB、用时十五秒；`deploy/k8s/subjects.yaml` 按学科确定每个 Pod 的大小。API 服务器通过 `SUBJECT_URLS`（`deploy/k8s/api.env`）找到它们，只持有它们的 manifest，约 0.6 GB。开发时没有 `SUBJECT_URLS`，API 服务器在自己的进程中编译所有学科，测试也是如此。
 
 ```text
 客户端 ──► API 服务器：Registry ──► 每个学科一个远程网关 ──HTTP──► 学科的进程：本地网关 ──► topic 定义

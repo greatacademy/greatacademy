@@ -62,21 +62,57 @@ function earlierGrades(id: string): readonly string[] {
   return recognitionByGrade.filter((g) => g.grade < grade).flatMap((g) => g.batches.flatMap((b) => b.entries.map((e) => e.char)));
 }
 
-/** taughtBy gives the characters taught by a topic and every topic before it in the graph. */
-export function taughtBy(topics: readonly TopicDef[]): (id: string) => ReadonlySet<string> {
+/** Taught says whether a character is taught by a topic and every topic before it. */
+export interface Taught {
+  /** has says whether a character is taught. */
+  has(char: string): boolean;
+}
+
+/**
+ * taughtBy gives the characters taught by a topic and every topic before it in the graph. Each topic's characters
+ * include every earlier topic's, so they are kept as bits over the characters taught anywhere, a few hundred bytes a
+ * topic, not a set of thousands of strings each.
+ */
+export function taughtBy(topics: readonly TopicDef[]): (id: string) => Taught {
   const defs = new Map(topics.map((t) => [t.id, t]));
-  const memo = new Map<string, ReadonlySet<string>>();
-  const of = (id: string): ReadonlySet<string> => {
+  const index = new Map<string, number>();
+  const numbered = (c: string): number => {
+    const i = index.get(c);
+    if (i !== undefined) return i;
+    index.set(c, index.size);
+    return index.size - 1;
+  };
+  for (const chars of ownCharacters.values()) for (const c of chars) numbered(c);
+  for (const g of recognitionByGrade) for (const b of g.batches) for (const e of b.entries) numbered(e.char);
+  const words = (index.size >>> 5) + 1;
+  const memo = new Map<string, Uint32Array>();
+  const bitsOf = (id: string): Uint32Array => {
     const done = memo.get(id);
     if (done) return done;
-    const out = new Set(ownCharacters.get(id) ?? []);
+    const out = new Uint32Array(words);
     memo.set(id, out);
-    for (const p of defs.get(id)?.prerequisites ?? []) for (const c of of(p)) out.add(c);
+    const add = (c: string) => {
+      const i = index.get(c)!;
+      out[i >>> 5]! |= 1 << (i & 31);
+    };
+    for (const c of ownCharacters.get(id) ?? []) add(c);
+    for (const p of defs.get(id)?.prerequisites ?? []) {
+      const above = bitsOf(p);
+      for (let w = 0; w < words; w++) out[w]! |= above[w]!;
+    }
     // A grade's first set of characters builds on every set of the grades before it, which a child has learned.
-    for (const c of earlierGrades(id)) out.add(c);
+    for (const c of earlierGrades(id)) add(c);
     return out;
   };
-  return of;
+  return (id) => {
+    const bits = bitsOf(id);
+    return {
+      has: (c) => {
+        const i = index.get(c);
+        return i !== undefined && (bits[i >>> 5]! & (1 << (i & 31))) !== 0;
+      },
+    };
+  };
 }
 
 /** wordReadings are the syllables of every word of the levels, each character's in order. */

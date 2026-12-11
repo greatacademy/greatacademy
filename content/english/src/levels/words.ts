@@ -10,6 +10,7 @@ import {
   type Rng,
   type Sound,
   same,
+  slimTopics,
   type Text,
   type TopicDef,
   t,
@@ -402,8 +403,22 @@ function distinct<T>(items: readonly T[], key: (item: T) => string): readonly T[
   });
 }
 
-/** vocabularyTopic builds a vocabulary topic of a level and its batch from the words' data. */
+/**
+ * vocabularyTopic builds a vocabulary topic of a level and its batch from the words' data. Its problems, every word in
+ * every sentence with its solution, are built again when asked rather than kept (slimTopics).
+ */
 export function vocabularyTopic(spec: VocabularySpec): VocabularyTopic {
+  let batch: WordBatch | undefined;
+  const [topic] = slimTopics(() => {
+    const built = buildVocabulary(spec);
+    batch ??= built.batch;
+    return [built.topic];
+  });
+  return { topic: topic!, batch: batch! };
+}
+
+/** buildVocabulary builds a vocabulary topic with every problem of its bank. */
+function buildVocabulary(spec: VocabularySpec): VocabularyTopic {
   const { id, words } = spec;
   const heads = words.map((w) => w.head);
   if (new Set(heads.map((h) => h.toLowerCase())).size !== heads.length) throw new Error(`${id}: a headword twice`);
