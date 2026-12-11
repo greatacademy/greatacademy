@@ -698,8 +698,8 @@ $$m_1u_1 + m_2u_2 = m_1v_1 + m_2v_2.$$
               {
                 value: M1.mul(U1.add(V1)).div(M2),
                 why: t(
-                  "A moves backwards, so its velocity afterwards is negative: $v_1 = " + show(V1) + "\\ \\mathrm{m/s}$.",
-                  "A 向后运动，碰撞后速度为负：$v_1 = " + show(V1) + "\\ \\mathrm{m/s}$。",
+                  `A moves backwards, so its velocity afterwards is negative: $v_1 = ${show(V1)}\\ \\mathrm{m/s}$.`,
+                  `A 向后运动，碰撞后速度为负：$v_1 = ${show(V1)}\\ \\mathrm{m/s}$。`,
                 ),
               },
             ]
