@@ -22,6 +22,7 @@ topic addition-of-angular-momenta allowed-total-angular-momenta dot-product-of-t
 topic adiabatic-approximation-and-berrys-phase adiabatic-or-sudden berry-phase-of-a-spin slowly-expanding-well
 topic adiabatic-invariants ball-between-slowly-moving-walls magnetic-mirrors slowly-lengthened-pendulum
 topic adiabatic-processes pressure-after-an-adiabatic-change temperature-after-an-adiabatic-change work-in-an-adiabatic-process
+topic aharonov-bohm-effect aharonov-bohm-phase energy-levels-of-a-ring-with-flux fringe-shift-from-enclosed-flux
 topic air-pressure-and-altitude-middle height-from-a-pressure-drop height-of-a-column-of-other-liquid mountain-height-from-mercury-columns
 topic ammeters-and-voltmeters galvanometer-to-ammeter galvanometer-to-voltmeter how-meters-are-made
 topic ampere-force-in-practice effective-length-of-a-bent-wire measuring-b-with-a-current-balance rod-hanging-in-a-field
@@ -252,6 +253,7 @@ topic friction-as-the-pull-grows direction-of-static-friction friction-for-a-giv
 topic friction-middle friction-from-a-steady-pull increase-or-reduce-friction what-sliding-friction-depends-on
 topic fuel-cells-and-batteries efficiency-of-a-fuel-cell voltage-from-gibbs-free-energy voltage-of-a-cell-at-another-temperature
 topic fuses-and-overload-middle choosing-a-fuse most-power-a-circuit-takes
+topic gamow-theory-of-alpha-decay lifetimes-of-two-alpha-emitters probability-of-escape-per-collision the-gamow-factor
 topic gaokao-ac-generator exam-question harder-exam-question
 topic gaokao-accelerate-then-deflect exam-question harder-exam-question
 topic gaokao-ball-bouncing-off-the-floor exam-question harder-exam-question
@@ -398,10 +400,13 @@ topic household-faults-middle faults-found-with-a-test-pen when-the-fuse-blows w
 topic how-sound-is-produced making-small-vibrations-visible the-vibrating-part when-vibration-stops
 topic how-sound-travels sound-needs-a-medium time-for-sound-to-travel two-sounds-through-a-pipe
 topic hubbles-law-and-the-expanding-universe age-of-the-universe hubbles-law redshift-and-recession-speed
+topic hunds-rules-and-the-periodic-table orbital-angular-momentum-of-a-ground-state spin-multiplicity-of-a-ground-state total-angular-momentum-of-a-ground-state
 topic hydraulic-systems distance-moved-by-the-pistons effort-to-lift-a-load force-on-the-large-piston
+topic hydrogen-molecule-ion binding-of-the-hydrogen-molecule-ion energy-of-the-hydrogen-molecule-ion overlap-of-two-atomic-orbitals
 topic hydrogen-quantum-numbers allowed-quantum-numbers counting-states-and-angular-momentum selection-rules
 topic hydrogen-radial-wave-functions mean-radius-of-a-hydrogen-state potential-and-kinetic-energy-in-hydrogen radial-nodes-of-hydrogen-states
 topic hydrogen-spectrum-and-the-balmer-series kinds-of-spectra lines-of-other-series the-balmer-formula
+topic hyperfine-structure-and-the-21-cm-line hyperfine-splitting-of-an-s-state populations-of-the-hyperfine-levels velocities-from-the-21-cm-line
 topic ideal-gas-law combined-gas-law ideal-gas-equation number-of-molecules-in-a-gas
 topic identical-particles-and-exchange exchange-force-in-a-box identical-particles-in-a-box symmetry-under-exchange
 topic images-by-a-convex-lens focal-length-from-an-equal-image nature-of-the-image where-the-real-image-forms
@@ -510,6 +515,7 @@ topic multiple-slit-interference angular-width-of-a-principal-maximum intensity-
 topic multiple-solutions-of-waves direction-from-the-wave-speed wave-speed-from-two-snapshots wavelength-from-two-points
 topic multipole-expansion field-of-a-dipole potential-of-a-dipole the-dipole-moment
 topic mutual-inductance-of-coils emf-from-a-current-graph mutual-inductance-from-a-measurement mutual-inductance-of-coaxial-coils
+topic neutrino-oscillations energy-of-the-first-oscillation-maximum oscillation-length probability-of-a-flavour-change
 topic newtons-first-law forces-at-constant-velocity inertia resultant-force-and-motion
 topic newtons-first-law-middle explaining-with-inertia if-every-force-vanished the-slope-and-cart-experiment
 topic newtons-rings newtons-rings-with-a-liquid radius-of-a-dark-newtons-ring radius-of-curvature-from-newtons-rings
@@ -545,6 +551,7 @@ topic particles-in-a-bounded-field aimed-at-a-circular-field crossing-a-strip le
 topic pauli-principle-and-x-ray-spectra cutoff-wavelength-of-x-rays electron-configurations moseleys-law
 topic pendulums-in-other-conditions pendulum-clock-fast-or-slow pendulum-in-an-accelerating-lift pendulum-on-another-planet
 topic period-doubling-and-bifurcation-diagrams feigenbaums-constant period-of-an-attractor repeat-time-of-a-periodic-attractor
+topic periodic-potentials-and-energy-bands allowed-or-forbidden-energies bottom-of-the-lowest-band width-of-the-lowest-band
 topic person-and-boat block-sliding-down-a-free-wedge boat-moved-by-a-walker climbing-a-rope-ladder-from-a-balloon
 topic phase-portraits-and-poincare-sections amplitude-from-the-speed-at-the-bottom motion-on-the-separatrix reading-a-poincare-section
 topic phase-space-and-liouvilles-theorem energy-after-a-slow-change liouvilles-theorem phase-space-area-of-an-oscillator
@@ -563,6 +570,7 @@ topic polarization-and-bound-charges bound-surface-charge bound-volume-charge po
 topic polarization-and-lasers light-through-polarizers polarization-of-light properties-and-uses-of-lasers
 topic polarization-of-electromagnetic-waves malus-law polarizers-in-series wave-plates
 topic position-time-graphs distance-and-displacement-from-a-position-time-graph reading-a-position-time-graph velocity-from-a-position-time-graph
+topic positronium-and-exotic-atoms ground-state-energy-of-an-exotic-atom lyman-alpha-of-an-exotic-atom size-of-an-exotic-atom
 topic postulates-of-special-relativity relativity-of-simultaneity speed-of-light-in-every-frame two-postulates
 topic potential-by-integration field-from-potential potential-difference-from-a-field potential-of-a-ring-and-a-sphere
 topic potential-energy-and-force finding-equilibrium-positions force-from-potential-energy stability-from-a-potential-energy-graph
@@ -582,9 +590,11 @@ topic pressure-in-a-liquid depth-from-pressure pressure-at-a-depth total-pressur
 topic pressure-of-solids increase-or-reduce-pressure pressure-from-force-and-area-middle pressure-of-a-brick
 topic projectiles-onto-a-slope distance-along-a-slope hitting-a-slope-at-right-angles time-to-land-on-a-slope
 topic pulleys-middle fixed-and-movable-pulleys pull-on-a-pulley-block rope-and-load-distance
+topic quadratic-stark-effect dipole-induced-in-an-atom stark-shift-of-a-hydrogen-like-ion stark-shift-of-hydrogens-ground-state
 topic quantum-harmonic-oscillator oscillator-energy-levels oscillator-from-its-spectrum photons-from-an-oscillator
 topic quantum-measurement-and-generalized-uncertainty ehrenfests-theorem generalized-uncertainty-bound probability-of-an-energy-measurement
 topic quantum-statistics bose-einstein-distribution fermi-dirac-distribution photons-in-a-mode
+topic quantum-zeno-effect measurements-freezing-a-rabi-flip survival-at-short-times turning-polarization-in-steps
 topic quarks-and-the-standard-model charges-of-quark-combinations quarks-leptons-and-force-carriers range-of-a-force-from-its-carrier
 topic radiation-from-relativistic-charges energy-lost-per-turn lienards-generalization-of-larmor power-radiated-by-a-circulating-electron
 topic radiation-reaction quality-factor-of-a-classical-atom radiative-damping-of-an-oscillator the-radiation-reaction-time

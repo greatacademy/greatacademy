@@ -2917,6 +2917,7 @@ export const physicsCourses: readonly CourseDef[] = [
               "schrodinger-equation-in-three-dimensions",
               "orbital-angular-momentum",
               "hydrogen-radial-wave-functions",
+              "positronium-and-exotic-atoms",
               "three-dimensional-oscillator",
             ],
           },
@@ -2936,7 +2937,13 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Exchange and the electron gas", "交换与电子气"),
-            topics: ["pauli-principle-and-x-ray-spectra", "identical-particles-and-exchange", "free-electron-gas-and-fermi-energy"],
+            topics: [
+              "pauli-principle-and-x-ray-spectra",
+              "identical-particles-and-exchange",
+              "hunds-rules-and-the-periodic-table",
+              "free-electron-gas-and-fermi-energy",
+              "periodic-potentials-and-energy-bands",
+            ],
           },
         ],
       },
@@ -2945,11 +2952,11 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Perturbation theory", "微扰论"),
-            topics: ["nondegenerate-perturbation-theory", "degenerate-perturbation-theory"],
+            topics: ["nondegenerate-perturbation-theory", "degenerate-perturbation-theory", "quadratic-stark-effect"],
           },
           {
             title: t("Fine structure and the Zeeman effect", "精细结构与塞曼效应"),
-            topics: ["fine-structure-of-hydrogen", "zeeman-effect-in-hydrogen"],
+            topics: ["fine-structure-of-hydrogen", "zeeman-effect-in-hydrogen", "hyperfine-structure-and-the-21-cm-line"],
           },
         ],
       },
@@ -2958,11 +2965,11 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("The variational principle", "变分原理"),
-            topics: ["variational-principle", "helium-and-two-electron-atoms"],
+            topics: ["variational-principle", "helium-and-two-electron-atoms", "hydrogen-molecule-ion"],
           },
           {
             title: t("The WKB approximation", "WKB 近似"),
-            topics: ["wkb-approximation"],
+            topics: ["wkb-approximation", "gamow-theory-of-alpha-decay"],
           },
         ],
       },
@@ -2974,13 +2981,15 @@ export const physicsCourses: readonly CourseDef[] = [
             topics: [
               "lasers-and-stimulated-emission",
               "two-level-systems-and-rabi-oscillations",
+              "neutrino-oscillations",
+              "quantum-zeno-effect",
               "time-dependent-perturbation-theory",
               "emission-absorption-and-selection-rules",
             ],
           },
           {
             title: t("Slow changes", "缓慢的变化"),
-            topics: ["adiabatic-approximation-and-berrys-phase"],
+            topics: ["adiabatic-approximation-and-berrys-phase", "aharonov-bohm-effect"],
           },
         ],
       },
