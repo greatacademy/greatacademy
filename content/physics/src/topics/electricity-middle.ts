@@ -542,7 +542,7 @@ Wires use both: a metal core to carry the current, a plastic coat to keep it in.
 /** electricChargeMiddle teaches the two kinds of charge, the electroscope, and conductors and insulators. */
 export const electricChargeMiddle: TopicDef = {
   id: "electric-charge-middle",
-  title: t("Electric Charge", "电荷"),
+  title: t("Two Kinds of Charge, Electroscopes and Conductors", "两种电荷、验电器与导体"),
   summary: t(
     "Decide whether charged bodies attract or repel, explain the electroscope, and sort conductors from insulators.",
     "判断带电体相互吸引还是排斥，解释验电器的原理，区分导体和绝缘体。",

@@ -1667,7 +1667,7 @@ In this lesson we find the kinetic energy of spinning and rolling bodies and the
 
 滚动的物体同时具有两种动能：平动的和转动的。让一个球和一个圆环从同一斜面滚下，不论质量如何，总是球先到底：圆环把更多的能量用于转动，留给平动的就少了。
 
-这节课求转动和滚动物体的动能，以及沿斜面滚下的物体的速度。`,
+这节课计算转动和滚动的物体具有的动能，并求物体沿斜面滚下时的速度。`,
   ),
   knowledgePoints: [flywheelEnergy, rollingEnergy, rollingDown],
 };

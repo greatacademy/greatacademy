@@ -409,10 +409,32 @@ const timeCases = [
   [1680, "1.6", 25, 75],
 ] as const;
 
+/** kettleTimeExplanation teaches working backwards from the heat the water needs to the time, without repeating the list of the first point. */
+const kettleTimeExplanation = t(
+  `To find how long a kettle takes, work backwards from the water. First the heat it needs, $Q = cm\\Delta t$. Only the fraction $\\eta$ of the electrical energy reaches the water, $Q = \\eta W$, so the kettle must use more than that:
+
+$$W = \\frac{Q}{\\eta}.$$
+
+At power $P$ it uses $W$ in the time
+
+$$t = \\frac{W}{P} = \\frac{Q}{\\eta P}.$$
+
+> **Watch out.** Divide by $\\eta$, not multiply: a less efficient kettle wastes more, so it takes **longer**, not less.`,
+  `求电水壶加热所需的时间，要从水倒着推。先求水需要吸收的热量 $Q = cm\\Delta t$。电能只有 $\\eta$ 被水吸收，$Q = \\eta W$，所以电水壶消耗的电能要更多：
+
+$$W = \\frac{Q}{\\eta}.$$
+
+功率为 $P$ 时，消耗这些电能所需的时间为
+
+$$t = \\frac{W}{P} = \\frac{Q}{\\eta P}.$$
+
+> **注意。** 要除以 $\\eta$，不是乘以 $\\eta$：效率越低，浪费越多，所需时间越**长**。`,
+);
+
 const kettleTime: KnowledgePointDef = {
   id: "time-to-heat-water",
   title: t("The time to heat water", "加热所需的时间"),
-  explanation: kettleExplanation,
+  explanation: kettleTimeExplanation,
   generate(rng) {
     const [P, m, t1, eta] = rng.cycle(timeCases);
     const Qw = n(C_WATER)

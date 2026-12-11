@@ -2116,6 +2116,9 @@ const focusFromSun: KnowledgePointDef = {
   ),
   generate(rng) {
     const f = Q.of(rng.cycle([10, 15, 8, 12, 20, 5, 25, 6, 18, 30]));
+    // The paper lies on a box below the lens, so the prompt gives heights and never the focal length itself.
+    const box = Q.of(rng.pick([3, 4, 7, 9, 11]));
+    const height = f.add(box);
     const lens = rng.cycle([
       t("a magnifying glass", "一个放大镜"),
       t("a convex lens", "一个凸透镜"),
@@ -2123,12 +2126,23 @@ const focusFromSun: KnowledgePointDef = {
     ]);
     return quantityProblem({
       prompt: t(
-        `${cap(lens.en)} is held facing the Sun squarely. The spot of light on a sheet of paper below is smallest and brightest when the paper is $${qty(f, "cm")}$ from the lens. What is the focal length of the lens?`,
-        `把${lens["zh-CN"]}正对着太阳光，当白纸离透镜 $${qty(f, "cm")}$ 时，纸上的光斑最小、最亮。透镜的焦距是多少？`,
+        `${cap(lens.en)} is held facing the Sun squarely, $${qty(height, "cm")}$ above a desk. The spot of light on a sheet of paper is smallest and brightest when the paper lies on a box $${qty(box, "cm")}$ tall standing on the desk. What is the focal length of the lens?`,
+        `把${lens["zh-CN"]}正对着太阳光，放在桌面上方 $${qty(height, "cm")}$ 处。把白纸放在桌上一个高 $${qty(box, "cm")}$ 的盒子上时，纸上的光斑最小、最亮。透镜的焦距是多少？`,
       ),
       answer: f,
       unit: "cm",
       mistakes: [
+        {
+          value: height,
+          why: t(
+            "The smallest spot is on the paper, so measure from the lens to the paper, not to the desk.",
+            "最小的光斑在白纸上，所以要量透镜到白纸的距离，而不是到桌面的距离。",
+          ),
+        },
+        {
+          value: height.add(box),
+          why: t("The box lifts the paper towards the lens, so take its height away.", "盒子把白纸垫高、靠近透镜，所以要减去盒子的高度。"),
+        },
         {
           value: f.mul(two),
           why: t(
@@ -2136,19 +2150,15 @@ const focusFromSun: KnowledgePointDef = {
             "最小的光斑就在焦点处：这个距离就是焦距，而不是焦距的两倍。",
           ),
         },
-        {
-          value: f.div(two),
-          why: t("The smallest, brightest spot is at the focus, one focal length away.", "最小最亮的光斑在焦点处，距离透镜一倍焦距。"),
-        },
       ],
       solution: withCheck(
         t(
-          `Sunlight is parallel to the axis, and a convex lens brings parallel light together at its focus. The smallest, brightest spot is at the focus, so the focal length is
+          `Sunlight is parallel to the axis, and a convex lens brings parallel light together at its focus. The smallest, brightest spot is at the focus, so the focal length is the distance from the lens to the paper:
 
-$$f = ${qty(f, "cm")}.$$`,
-          `太阳光平行于主光轴，凸透镜把平行光会聚于焦点。最小最亮的光斑就在焦点处，所以焦距为
+$$f = ${show(height)} - ${show(box)} = ${qty(f, "cm")}.$$`,
+          `太阳光平行于主光轴，凸透镜把平行光会聚于焦点。最小最亮的光斑就在焦点处，所以焦距就是透镜到白纸的距离：
 
-$$f = ${qty(f, "cm")}.$$`,
+$$f = ${show(height)} - ${show(box)} = ${qty(f, "cm")}.$$`,
         ),
         t(
           "Moving the paper either way from there makes the spot larger, as it should beyond or before the focus. ✓",

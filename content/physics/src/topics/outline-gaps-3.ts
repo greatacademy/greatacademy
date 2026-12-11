@@ -1,7 +1,7 @@
-import type { KnowledgePointDef, Problem, Text, TopicDef } from "@ga/content";
+import type { Figure, KnowledgePointDef, Problem, Text, TopicDef } from "@ga/content";
 import { t } from "@ga/content";
 import type { Q } from "@ga/subject-math";
-import { qty, quantityProblem, show, toQ } from "@ga/subject-physics";
+import { graph, qty, quantityProblem, show, toQ } from "@ga/subject-physics";
 import type { Case, Category } from "./sound.ts";
 import { classify, withCheck } from "./sound.ts";
 
@@ -48,7 +48,7 @@ interface Worked {
 }
 
 /** apart tells whether two values differ by more than a thousandth, so that a mistake never equals the answer. */
-const apart = (a: number, b: number): boolean => Math.abs(a - b) > 1e-3 * Math.max(Math.abs(a), Math.abs(b), 1e-12);
+const apart = (a: number, b: number): boolean => Math.abs(a - b) > 1e-3 * Math.max(Math.abs(a), Math.abs(b));
 
 /** quantityKP makes a knowledge point that works the case the seed selects into a quantity problem. */
 const quantityKP = <C>(id: string, title: Text, explanation: Text, cases: readonly C[], build: (c: C) => Worked): KnowledgePointDef => ({
@@ -1425,11 +1425,67 @@ const eutecticCases = [
 const eutecticSecond = (name: string): [string, string] =>
   name.startsWith("lead") ? ["Sn", "Sn"] : name.startsWith("aluminium") ? ["Si", "Si"] : ["Cu", "Cu"];
 
-const eutecticKP = quantityKP(
-  "solidifying-through-a-eutectic",
-  t("Solidifying through a eutectic", "经过共晶点的凝固"),
-  t(
-    `Many alloys, such as lead–tin solder, have a **eutectic** phase diagram: two solid phases, $\\alpha$ and $\\beta$, each with little of the other element, and a liquid that stays liquid down to the lowest temperature, the **eutectic point**, at composition $x_E$.
+/** curve samples a function of x from a to b at n + 1 points, for a line of a graph. */
+const curve = (f: (x: number) => number, a: number, b: number, n = 24): [number, number][] =>
+  Array.from({ length: n + 1 }, (_, i) => {
+    const x = a + ((b - a) * i) / n;
+    return [x, f(x)];
+  });
+
+/**
+ * eutecticFigure draws the lead–tin phase diagram above 150 °C: lead melts at 327 °C and tin at 232 °C, the liquidus
+ * lines meet at the eutectic E, 61.9 % tin and 183 °C, and the eutectic line runs from α at 18.3 % to β at 97.8 %.
+ */
+const eutecticFigure: Figure = {
+  svg: graph({ xMax: 100, xStep: 20, yMin: 150, yMax: 350, yStep: 50, xName: "w(Sn)/%", yName: "T/°C" }, [
+    { kind: "line", points: curve((x) => 327 - 144 * (x / 61.9) ** 1.15, 0, 61.9), accent: true },
+    { kind: "line", points: curve((x) => 232 - 49 * ((100 - x) / 38.1) ** 1.15, 61.9, 100), accent: true },
+    { kind: "line", points: curve((x) => 327 - 144 * (x / 18.3), 0, 18.3, 4) },
+    { kind: "line", points: curve((x) => 232 - 49 * ((100 - x) / 2.2), 97.8, 100, 4) },
+    {
+      kind: "line",
+      points: [
+        [18.3, 183],
+        [97.8, 183],
+      ],
+    },
+    {
+      kind: "line",
+      points: [
+        [18.3, 183],
+        [16.5, 165],
+        [14.5, 150],
+      ],
+    },
+    {
+      kind: "line",
+      points: [
+        [97.8, 183],
+        [98.3, 165],
+        [98.6, 150],
+      ],
+    },
+    { kind: "point", at: [61.9, 183], label: "E", dir: "n", accent: true },
+    { kind: "label", at: [48, 290], text: "L", dir: "e" },
+    { kind: "label", at: [19, 228], text: "α + L", dir: "e" },
+    { kind: "label", at: [78, 197], text: "β + L", dir: "e" },
+    { kind: "label", at: [1, 200], text: "α", dir: "e" },
+    { kind: "label", at: [45, 162], text: "α + β", dir: "e" },
+  ]),
+  alt: t(
+    "The phase diagram of lead–tin, temperature T in °C against the mass percent of tin. Lead melts at 327 °C and tin at 232 °C; the two liquidus lines fall from there to meet at the eutectic point E, 61.9 % tin and 183 °C. Above them is liquid L; between each liquidus line and the solid phase beside it are α + L and β + L; the horizontal eutectic line at 183 °C runs from α at 18.3 % to β at 97.8 %, and below it is α + β.",
+    "铅锡相图：温度 T（°C）随锡的质量分数的变化。铅在 327 °C 熔化，锡在 232 °C 熔化；两条液相线从这两点下降，交于共晶点 E（含锡 61.9 %，183 °C）。液相线上方是液相 L；液相线与两侧固相之间分别是 α + L 和 β + L；183 °C 处的水平共晶线从含锡 18.3 % 的 α 延伸到 97.8 % 的 β，其下方是 α + β。",
+  ),
+};
+
+const eutecticKP: KnowledgePointDef = {
+  ...quantityKP(
+    "solidifying-through-a-eutectic",
+    t("Solidifying through a eutectic", "经过共晶点的凝固"),
+    t(
+      `Many alloys, such as lead–tin solder, have a **eutectic** phase diagram: two solid phases, $\\alpha$ and $\\beta$, each with little of the other element, and a liquid that stays liquid down to the lowest temperature, the **eutectic point**, at composition $x_E$.
+
+{{figure 0}}
 
 Cooling an alloy with $x_\\alpha < x_0 < x_E$, crystals of $\\alpha$ form first, and the remaining liquid grows richer in the second element until, just above the eutectic temperature, it reaches $x_E$. By the lever rule the liquid left is
 
@@ -1438,7 +1494,9 @@ $$m_L = m\\,\\frac{x_0 - x_\\alpha}{x_E - x_\\alpha},$$
 and all of it then freezes at once, at constant temperature, into a fine mixture of $\\alpha$ and $\\beta$: the eutectic. For $x_E < x_0 < x_\\beta$, $\\beta$ forms first and $m_L = m\\,(x_\\beta - x_0)/(x_\\beta - x_E)$. An alloy of exactly the eutectic composition melts sharply at the lowest temperature, which is why it makes the best solder.
 
 > **Watch out.** Decide first which side of the eutectic the alloy lies on: it tells which solid forms first and which arm of the lever to use.`,
-    `许多合金（例如铅锡焊料）具有**共晶**相图：两种固相 $\\alpha$ 和 $\\beta$ 各自只含很少的另一种元素；液相在组成 $x_E$ 处一直保持液态，直到最低的温度，即**共晶点**。
+      `许多合金（例如铅锡焊料）具有**共晶**相图：两种固相 $\\alpha$ 和 $\\beta$ 各自只含很少的另一种元素；液相在组成 $x_E$ 处一直保持液态，直到最低的温度，即**共晶点**。
+
+{{figure 0}}
 
 冷却 $x_\\alpha < x_0 < x_E$ 的合金时，先析出 $\\alpha$ 晶体，剩余液体中第二种元素越来越多，直到刚高于共晶温度时达到 $x_E$。由杠杆定则，剩下的液体为
 
@@ -1447,50 +1505,52 @@ $$m_L = m\\,\\frac{x_0 - x_\\alpha}{x_E - x_\\alpha},$$
 然后它在恒温下一下子全部凝固成 $\\alpha$ 与 $\\beta$ 的细密混合物：共晶体。若 $x_E < x_0 < x_\\beta$，先析出 $\\beta$，$m_L = m\\,(x_\\beta - x_0)/(x_\\beta - x_E)$。恰为共晶组成的合金在最低温度下突然熔化，所以是最好的焊料。
 
 > **注意。** 先判断合金在共晶点的哪一侧：这决定先析出哪种固相，以及用杠杆的哪一段。`,
+    ),
+    eutecticCases,
+    ([en, zh, m, x0, xa, xe, xb]) => {
+      const [el] = eutecticSecond(en);
+      const left = x0 < xe;
+      const ml = left ? (m * (x0 - xa)) / (xe - xa) : (m * (xb - x0)) / (xb - xe);
+      const first = left ? "α" : "β";
+      return {
+        prompt: t(
+          `A $${qv(m, "g")}$ ${en} with $${x0}\\%$ ${el} by mass cools slowly from the melt. At the eutectic temperature the α phase holds $${xa}\\%$ ${el}, the eutectic liquid $${xe}\\%$ and the β phase $${xb}\\%$. What mass of liquid is left just above the eutectic temperature, to freeze as eutectic?`,
+          `$${qv(m, "g")}$ 含 ${el} $${x0}\\%$（质量分数）的${zh}从熔融状态缓慢冷却。共晶温度下 α 相含 ${el} $${xa}\\%$，共晶液体含 $${xe}\\%$，β 相含 $${xb}\\%$。刚高于共晶温度时还剩多少液体，将凝固为共晶体？`,
+        ),
+        answer: ml,
+        unit: "g",
+        mistakes: [
+          miss(
+            m - ml,
+            "That is the mass of the first solid; the liquid's share uses the other arm of the lever.",
+            "这是先析出固相的质量；液相份额用杠杆的另一段。",
+          ),
+          miss(
+            (m * x0) / xe,
+            "Use the lever rule between the solid and the eutectic, not a simple ratio of compositions.",
+            "要在固相与共晶组成之间用杠杆定则，而不是简单的组成之比。",
+          ),
+          miss(
+            left ? (m * (xb - x0)) / (xb - xe) : (m * (x0 - xa)) / (xe - xa),
+            `This alloy lies on the ${left ? "α" : "β"} side of the eutectic, so ${first} forms first.`,
+            `该合金在共晶点的 ${left ? "α" : "β"} 一侧，所以先析出 ${first}。`,
+          ),
+        ],
+        reason: t(
+          `$${x0}\\%$ is ${left ? "below" : "above"} the eutectic $${xe}\\%$, so ${first} crystals form first. Just above the eutectic temperature,
+$$m_L = ${sh(m)} \\times \\frac{${left ? `${x0} - ${xa}` : `${xb} - ${x0}`}}{${left ? `${xe} - ${xa}` : `${xb} - ${xe}`}} = ${qv(ml, "g")}.$$`,
+          `$${x0}\\%$ ${left ? "低于" : "高于"}共晶组成 $${xe}\\%$，所以先析出 ${first} 晶体。刚高于共晶温度时
+$$m_L = ${sh(m)} \\times \\frac{${left ? `${x0} - ${xa}` : `${xb} - ${x0}`}}{${left ? `${xe} - ${xa}` : `${xb} - ${xe}`}} = ${qv(ml, "g")}.$$`,
+        ),
+        check: t(
+          `${el} balances: $${sh(m - ml)}\\ \\mathrm{g}$ of ${first} at $${left ? xa : xb}\\%$ and $${sh(ml)}\\ \\mathrm{g}$ of liquid at $${xe}\\%$ hold $${sh(((m - ml) * (left ? xa : xb) + ml * xe) / 100)}\\ \\mathrm{g}$, the same as $${x0}\\%$ of $${sh(m)}\\ \\mathrm{g}$. ✓`,
+          `${el} 守恒：$${sh(m - ml)}\\ \\mathrm{g}$ 含 $${left ? xa : xb}\\%$ 的 ${first} 与 $${sh(ml)}\\ \\mathrm{g}$ 含 $${xe}\\%$ 的液体共含 $${sh(((m - ml) * (left ? xa : xb) + ml * xe) / 100)}\\ \\mathrm{g}$，等于 $${sh(m)}\\ \\mathrm{g}$ 的 $${x0}\\%$。✓`,
+        ),
+      };
+    },
   ),
-  eutecticCases,
-  ([en, zh, m, x0, xa, xe, xb]) => {
-    const [el] = eutecticSecond(en);
-    const left = x0 < xe;
-    const ml = left ? (m * (x0 - xa)) / (xe - xa) : (m * (xb - x0)) / (xb - xe);
-    const first = left ? "α" : "β";
-    return {
-      prompt: t(
-        `A $${qv(m, "g")}$ ${en} with $${x0}\\%$ ${el} by mass cools slowly from the melt. At the eutectic temperature the α phase holds $${xa}\\%$ ${el}, the eutectic liquid $${xe}\\%$ and the β phase $${xb}\\%$. What mass of liquid is left just above the eutectic temperature, to freeze as eutectic?`,
-        `$${qv(m, "g")}$ 含 ${el} $${x0}\\%$（质量分数）的${zh}从熔融状态缓慢冷却。共晶温度下 α 相含 ${el} $${xa}\\%$，共晶液体含 $${xe}\\%$，β 相含 $${xb}\\%$。刚高于共晶温度时还剩多少液体，将凝固为共晶体？`,
-      ),
-      answer: ml,
-      unit: "g",
-      mistakes: [
-        miss(
-          m - ml,
-          "That is the mass of the first solid; the liquid's share uses the other arm of the lever.",
-          "这是先析出固相的质量；液相份额用杠杆的另一段。",
-        ),
-        miss(
-          (m * x0) / xe,
-          "Use the lever rule between the solid and the eutectic, not a simple ratio of compositions.",
-          "要在固相与共晶组成之间用杠杆定则，而不是简单的组成之比。",
-        ),
-        miss(
-          left ? (m * (xb - x0)) / (xb - xe) : (m * (x0 - xa)) / (xe - xa),
-          `This alloy lies on the ${left ? "α" : "β"} side of the eutectic, so ${first} forms first.`,
-          `该合金在共晶点的 ${left ? "α" : "β"} 一侧，所以先析出 ${first}。`,
-        ),
-      ],
-      reason: t(
-        `$${x0}\\%$ is ${left ? "below" : "above"} the eutectic $${xe}\\%$, so ${first} crystals form first. Just above the eutectic temperature,
-$$m_L = ${sh(m)} \\times \\frac{${left ? `${x0} - ${xa}` : `${xb} - ${x0}`}}{${left ? `${xe} - ${xa}` : `${xb} - ${xe}`}} = ${qv(ml, "g")}.$$`,
-        `$${x0}\\%$ ${left ? "低于" : "高于"}共晶组成 $${xe}\\%$，所以先析出 ${first} 晶体。刚高于共晶温度时
-$$m_L = ${sh(m)} \\times \\frac{${left ? `${x0} - ${xa}` : `${xb} - ${x0}`}}{${left ? `${xe} - ${xa}` : `${xb} - ${xe}`}} = ${qv(ml, "g")}.$$`,
-      ),
-      check: t(
-        `${el} balances: $${sh(m - ml)}\\ \\mathrm{g}$ of ${first} at $${left ? xa : xb}\\%$ and $${sh(ml)}\\ \\mathrm{g}$ of liquid at $${xe}\\%$ hold $${sh(((m - ml) * (left ? xa : xb) + ml * xe) / 100)}\\ \\mathrm{g}$, the same as $${x0}\\%$ of $${sh(m)}\\ \\mathrm{g}$. ✓`,
-        `${el} 守恒：$${sh(m - ml)}\\ \\mathrm{g}$ 含 $${left ? xa : xb}\\%$ 的 ${first} 与 $${sh(ml)}\\ \\mathrm{g}$ 含 $${xe}\\%$ 的液体共含 $${sh(((m - ml) * (left ? xa : xb) + ml * xe) / 100)}\\ \\mathrm{g}$，等于 $${sh(m)}\\ \\mathrm{g}$ 的 $${x0}\\%$。✓`,
-      ),
-    };
-  },
-);
+  figures: [eutecticFigure],
+};
 
 export const phaseDiagramsOfMixtures: TopicDef = {
   id: "phase-diagrams-of-mixtures",

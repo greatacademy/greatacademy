@@ -2138,7 +2138,7 @@ In this lesson we use Bernoulli's equation to find pressures in narrowing pipes,
 
 $$p + \\tfrac{1}{2}\\rho v^{2} + \\rho g h = \\text{常量}.$$
 
-这节课用伯努利方程求管子变细处的压强、水箱小孔流出的速度，以及机翼的升力。`,
+这节课用伯努利方程求变细的管子中的压强、从水箱中射出的水流的速度和机翼受到的升力。`,
   ),
   knowledgePoints: [narrowPressure, efflux, wingLift],
 };

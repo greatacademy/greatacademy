@@ -352,7 +352,7 @@ In this lesson we sort quantities into scalars and vectors, and add vectors alon
 
 矢量在同一直线上时，箭头重叠在一起，相加就是带符号的数相加。矢量互相垂直时，箭头构成直角三角形，合矢量是斜边。
 
-这节课学习区分标量和矢量，求同一直线上和互相垂直的矢量的合矢量。`,
+这节课先把物理量分成标量和矢量，再把同一直线上和互相垂直的矢量相加。`,
   ),
   knowledgePoints: [scalarOrVector, alongALine, perpendicular],
 };

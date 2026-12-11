@@ -52,7 +52,7 @@ interface Worked {
 }
 
 /** apart tells whether two values differ by more than a thousandth, so that a mistake never equals the answer. */
-const apart = (a: number, b: number): boolean => Math.abs(a - b) > 1e-3 * Math.max(Math.abs(a), Math.abs(b), 1e-12);
+const apart = (a: number, b: number): boolean => Math.abs(a - b) > 1e-3 * Math.max(Math.abs(a), Math.abs(b));
 
 /** quantityKP makes a knowledge point that works the case the seed selects into a quantity problem. */
 const quantityKP = <C>(

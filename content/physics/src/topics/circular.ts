@@ -1,4 +1,4 @@
-import type { KnowledgePointDef, Text, TopicDef } from "@ga/content";
+import type { Figure, KnowledgePointDef, Text, TopicDef } from "@ga/content";
 import { t } from "@ga/content";
 import { Q } from "@ga/subject-math";
 import { approx, choiceProblem, decimal, qty, quantityProblem, show } from "@ga/subject-physics";
@@ -762,13 +762,28 @@ In this lesson we find the centripetal force a motion needs, say what provides i
   knowledgePoints: [forceFromSpeed, providedBy, flatBend],
 };
 
+/**
+ * bottomFigure draws a ball at the lowest point of a vertical circle with the tension and the weight on it, to scale for
+ * the example of the explanation: $14.9\ \mathrm{N}$ up and $4.9\ \mathrm{N}$ down, 4 units to the newton.
+ */
+const bottomFigure: Figure = {
+  svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 200" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" font-size="13" text-anchor="middle"><circle cx="130" cy="90" r="70" stroke-dasharray="4 4"/><line x1="130" y1="90" x2="80.5" y2="40.5"/><circle cx="130" cy="90" r="2.5" fill="currentColor" stroke="none"/><text x="117" y="86" stroke="none" fill="currentColor">O</text><text x="96" y="74" stroke="none" fill="currentColor" font-style="italic">r</text><g class="action" stroke-width="2"><line x1="130" y1="160" x2="130" y2="109.4"/><polygon points="130,100.4 126,109.4 134,109.4" fill="currentColor" stroke="none"/><line x1="130" y1="160" x2="130" y2="170.6"/><polygon points="130,179.6 126,170.6 134,170.6" fill="currentColor" stroke="none"/></g><g stroke-width="2"><line x1="137" y1="160" x2="168" y2="160"/><polygon points="177,160 168,156 168,164" fill="currentColor" stroke="none"/></g><circle class="accent" cx="130" cy="160" r="6" fill="currentColor" stroke="none"/><text x="140" y="114" stroke="none" fill="currentColor" font-style="italic" text-anchor="start">T</text><text x="140" y="184" stroke="none" fill="currentColor" font-style="italic" text-anchor="start">mg</text><text x="183" y="164" stroke="none" fill="currentColor" font-style="italic" text-anchor="start">v</text></svg>`,
+  alt: t(
+    "A ball on a string moves in a vertical circle of radius r about the centre O. At the lowest point the tension T points up, towards O, and the weight mg points down; T is drawn three times as long as mg, as in the example of 14.9 N and 4.9 N. The velocity v is horizontal, along the circle.",
+    "小球系在绳上，绕圆心 O 在竖直平面内做半径为 r 的圆周运动。在最低点，拉力 T 向上指向 O，重力 mg 向下；T 画得是 mg 的三倍长，与例子中的 14.9 N 和 4.9 N 相符。速度 v 沿水平方向，与圆相切。",
+  ),
+};
+
 const swingBottom: KnowledgePointDef = {
   id: "tension-at-the-bottom",
   title: t("Tension at the bottom of a vertical circle", "竖直圆周最低点的拉力"),
+  figures: [bottomFigure],
   explanation: t(
     `At the bottom of a vertical circle, the string pulls up with tension $T$ and gravity pulls down with $mg$. Their resultant, upwards towards the centre, gives the centripetal force:
 
 $$T - mg = \\frac{mv^{2}}{r}, \\qquad T = mg + \\frac{mv^{2}}{r}.$$
+
+{{figure 0}}
 
 A ball of $0.5\\ \\mathrm{kg}$ moving at $4\\ \\mathrm{m/s}$ on a string of $0.8\\ \\mathrm{m}$ has $T = 0.5 \\times 9.8 + \\frac{0.5 \\times 16}{0.8} = 14.9\\ \\mathrm{N}$ at the bottom, three times its weight. That is why a swing feels heaviest at the bottom.
 
@@ -776,6 +791,8 @@ A ball of $0.5\\ \\mathrm{kg}$ moving at $4\\ \\mathrm{m/s}$ on a string of $0.8
     `在竖直圆周的最低点，绳子以拉力 $T$ 向上拉，重力 $mg$ 向下。两者的合力向上，指向圆心，提供向心力：
 
 $$T - mg = \\frac{mv^{2}}{r}, \\qquad T = mg + \\frac{mv^{2}}{r}.$$
+
+{{figure 0}}
 
 质量为 $0.5\\ \\mathrm{kg}$ 的小球系在 $0.8\\ \\mathrm{m}$ 长的绳上，以 $4\\ \\mathrm{m/s}$ 经过最低点时，$T = 0.5 \\times 9.8 + \\frac{0.5 \\times 16}{0.8} = 14.9\\ \\mathrm{N}$，约为重力的三倍。所以荡秋千时在最低点感觉最"重"。
 

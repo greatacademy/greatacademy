@@ -3324,7 +3324,7 @@ const increaseOrReduceFriction: KnowledgePointDef = {
 /** frictionMiddle teaches sliding friction, what it depends on, and increasing or reducing it. */
 export const frictionMiddle: TopicDef = {
   id: "friction-middle",
-  title: t("Friction", "摩擦力"),
+  title: t("Friction: Measuring It and Changing It", "摩擦力的测量与增减"),
   summary: t(
     "Find sliding friction from a steady pull, name what it depends on, and tell ways of increasing friction from ways of reducing it.",
     "由匀速拉动求滑动摩擦力，说出影响它的因素，区分增大和减小摩擦的方法。",
@@ -7232,7 +7232,7 @@ const floatingUses: KnowledgePointDef = {
 /** floatingSinkingMiddle teaches the conditions of floating and sinking and their uses. */
 export const floatingSinkingMiddle: TopicDef = {
   id: "floating-and-sinking-middle",
-  title: t("Floating and Sinking", "物体的浮沉条件及应用"),
+  title: t("Floating and Sinking: Conditions and Uses", "物体的浮沉条件及应用"),
   summary: t(
     "Decide whether a body floats, is suspended or sinks, find the buoyant force on and the volume under of a floating body, and explain ships, submarines, balloons and hydrometers.",
     "判断物体上浮、悬浮还是下沉，求漂浮物体受到的浮力和浸入的体积，解释轮船、潜水艇、气球和密度计。",

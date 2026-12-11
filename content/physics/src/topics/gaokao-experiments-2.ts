@@ -119,10 +119,28 @@ $$v_0 = \\frac{x}{T} = \\frac{${show(n(across).mul(l))}}{${show(T)}} ${approx(v0
   },
 };
 
+/** gridLaunchExplanation teaches finding the launch point from the middle image, without repeating the first part's method. */
+const gridLaunchExplanation = t(
+  `Once $\\Delta y = gT^2$ has given the interval $T$, the middle image tells where the fall began. In uniformly accelerated motion the speed at the middle moment equals the average speed over the whole interval, so the vertical speed at $B$ is
+
+$$v_{By} = \\frac{y_{AC}}{2T}.$$
+
+The ball started its fall from rest vertically, so it had already dropped $h_B = \\frac{v_{By}^2}{2g}$ when it reached $B$. Taking away the drop $y_{AB}$ from $A$ to $B$ leaves how far above $A$ it was launched.
+
+> **Watch out.** $\\frac{y_{AB}}{T}$ is the average speed between $A$ and $B$, the speed half an interval **before** $B$, not at $B$.`,
+  `由 $\\Delta y = gT^2$ 求出时间间隔 $T$ 后，中间位置就能告诉我们小球从哪里开始下落。匀变速运动中，中间时刻的速度等于整段的平均速度，所以 $B$ 点的竖直分速度为
+
+$$v_{By} = \\frac{y_{AC}}{2T}.$$
+
+竖直方向小球从静止开始下落，到 $B$ 时已下落 $h_B = \\frac{v_{By}^2}{2g}$。减去 $A$ 到 $B$ 的下落高度 $y_{AB}$，就得到抛出点在 $A$ 上方多高。
+
+> **注意。** $\\frac{y_{AB}}{T}$ 是 $A$、$B$ 之间的平均速度，即 $B$ **之前**半个间隔时刻的速度，不是 $B$ 点的速度。`,
+);
+
 const gridHarderKp: KnowledgePointDef = {
   id: "harder-exam-question",
   title: t("The vertical speed at the middle image and where the launch was", "中间位置的竖直分速度与抛出点的位置"),
-  explanation: gridExplanation,
+  explanation: gridLaunchExplanation,
   generate(rng) {
     const [L, a, b] = rng.cycle(gridCases);
     const across = rng.pick([2, 3, 4]);
@@ -550,6 +568,20 @@ const meterHarderKp: KnowledgePointDef = {
           unit: "Ω",
           mistakes: [
             { value: Ug.div(n(I)), why: t("The shunt carries $I - I_g$, not all of $I$.", "分流电阻通过的是 $I - I_g$，不是全部的 $I$。") },
+            {
+              value: n(Rg).mul(n(I).sub(ig)).div(ig),
+              why: t(
+                "The shunt carries the larger current, so it is the smaller resistance: $R = \\frac{I_gR_g}{I - I_g}$, not the ratio turned over.",
+                "分流电阻通过的电流较大，所以它的电阻较小：$R = \\frac{I_gR_g}{I - I_g}$，不能把比值颠倒。",
+              ),
+            },
+            {
+              value: n(Rg),
+              why: t(
+                "A shunt equal to $R_g$ would only double the range; it must be much smaller to carry most of the current.",
+                "与 $R_g$ 相等的分流电阻只能使量程加倍；它必须小得多，才能分走大部分电流。",
+              ),
+            },
           ],
           solution: t(
             `At full scale the galvanometer has $U_g = I_gR_g = ${show(Ug)}\\ \\mathrm{V}$ across it and carries $I_g$; the shunt, beside it, has the same voltage and carries the rest, $I - I_g = ${show(n(I).sub(ig))}\\ \\mathrm{A}$:

@@ -320,60 +320,78 @@ If it is not shaken down, it can only rise: it shows the old reading if the new 
 > **注意。** 没甩过的体温计示数不会下降。比较原示数和被测温度，取**较高**的一个。`,
   ),
   generate(rng) {
-    const [old, real] = rng.cycle([
-      ["38.5", "37.2"],
-      ["37.8", "38.6"],
-      ["39.1", "36.8"],
-      ["36.5", "37.4"],
-      ["38.2", "38.9"],
-      ["38.0", "36.9"],
-      ["37.6", "39.2"],
-      ["39.4", "37.0"],
-      ["36.9", "38.1"],
-      ["38.8", "37.5"],
+    // Two patients in turn, the second cooler than what the thermometer then shows; the question asks how far its
+    // reading is off, so the prompt never states the answer.
+    const [old, first, second] = rng.cycle([
+      ["38.5", "37.2", "36.8"],
+      ["37.8", "38.6", "37.1"],
+      ["39.1", "36.8", "37.9"],
+      ["36.5", "37.4", "36.9"],
+      ["38.2", "38.9", "37.6"],
+      ["38.0", "36.9", "37.3"],
+      ["37.6", "39.2", "38.4"],
+      ["39.4", "37.0", "38.5"],
+      ["36.9", "38.1", "37.2"],
+      ["38.8", "37.5", "36.6"],
     ] as const);
     const O = Q.parse(old);
-    const R = Q.parse(real);
-    const shows = O.cmp(R) > 0 ? O : R;
+    const R1 = Q.parse(first);
+    const R2 = Q.parse(second);
+    const rose = R1.cmp(O) > 0;
+    const shows = rose ? R1 : O;
+    const over = shows.sub(R2);
     return quantityProblem({
       prompt: t(
-        `A clinical thermometer shows $${deg(O)}$. Without shaking it down, a nurse uses it on a patient whose temperature is $${deg(R)}$. What does it show afterwards?`,
-        `一支体温计的示数是 $${deg(O)}$。护士没有甩就用它给一位体温为 $${deg(R)}$ 的病人测体温。测完后它的示数是多少？`,
+        `A clinical thermometer shows $${deg(O)}$. Without shaking it down, a nurse uses it on a patient whose temperature is $${deg(R1)}$, and then, still without shaking it, on a second patient whose temperature is $${deg(R2)}$. By how much is its reading for the second patient higher than that patient's temperature?`,
+        `一支体温计的示数是 $${deg(O)}$。护士没有甩就用它给一位体温为 $${deg(R1)}$ 的病人测体温，接着仍没有甩，又给第二位体温为 $${deg(R2)}$ 的病人测体温。它给第二位病人测出的示数比这位病人的体温高多少？`,
       ),
-      answer: shows,
+      answer: over,
       unit: "°C",
-      sigFigs: 3,
-      mistakes:
-        O.cmp(R) > 0
-          ? [
-              {
-                value: R,
-                why: t(
-                  "The mercury above the constriction cannot fall back: an unshaken thermometer never goes down.",
-                  "缩口上方的水银不能退回：没甩过的体温计示数不会下降。",
-                ),
-              },
-            ]
-          : [
-              {
-                value: O,
-                why: t(
-                  "The patient is warmer than the old reading, so the mercury rises past it.",
-                  "病人的体温比原示数高，水银会继续上升。",
-                ),
-              },
-            ],
+      mistakes: [
+        {
+          value: 0,
+          why: t(
+            "The mercury above the constriction cannot fall back: an unshaken thermometer never goes down to a cooler patient's temperature.",
+            "缩口上方的水银不能退回：没甩过的体温计示数不会降到体温较低的病人的体温。",
+          ),
+        },
+        rose
+          ? {
+              value: O.sub(R2),
+              why: t(
+                "The first patient was warmer than the old reading, so the mercury rose past it.",
+                "第一位病人的体温比原示数高，水银已经上升超过了原示数。",
+              ),
+            }
+          : {
+              value: R1.sub(R2),
+              why: t(
+                "The first patient was cooler than the old reading, so the thermometer still showed the old reading.",
+                "第一位病人的体温比原示数低，体温计仍显示原示数。",
+              ),
+            },
+      ],
       solution: withCheck(
-        O.cmp(R) > 0
-          ? t(
-              `The patient's $${deg(R)}$ is below the old $${deg(O)}$. The mercury cannot fall back through the constriction, so it still shows **$${deg(O)}$**.`,
-              `病人的体温 $${deg(R)}$ 低于原示数 $${deg(O)}$。水银不能通过缩口退回，所以示数仍为 **$${deg(O)}$**。`,
-            )
-          : t(
-              `The patient's $${deg(R)}$ is above the old $${deg(O)}$, so the mercury rises to **$${deg(R)}$**.`,
-              `病人的体温 $${deg(R)}$ 高于原示数 $${deg(O)}$，水银上升到 **$${deg(R)}$**。`,
-            ),
-        t("The answer is the higher of the two temperatures. ✓", "结果是两个温度中较高的一个。✓"),
+        t(
+          `${
+            rose
+              ? `The first patient's $${deg(R1)}$ is above the old $${deg(O)}$, so the mercury rises to $${deg(R1)}$.`
+              : `The first patient's $${deg(R1)}$ is below the old $${deg(O)}$. The mercury cannot fall back through the constriction, so it still shows $${deg(O)}$.`
+          } The second patient's $${deg(R2)}$ is below that, so it keeps showing $${deg(shows)}$, which is too high by
+
+$$${show(shows)} - ${show(R2)} = ${deg(over)}.$$`,
+          `${
+            rose
+              ? `第一位病人的体温 $${deg(R1)}$ 高于原示数 $${deg(O)}$，水银上升到 $${deg(R1)}$。`
+              : `第一位病人的体温 $${deg(R1)}$ 低于原示数 $${deg(O)}$。水银不能通过缩口退回，所以示数仍为 $${deg(O)}$。`
+          }第二位病人的体温 $${deg(R2)}$ 低于这个示数，示数仍为 $${deg(shows)}$，比实际体温高
+
+$$${show(shows)} - ${show(R2)} = ${deg(over)}.$$`,
+        ),
+        t(
+          "An unshaken thermometer shows the highest temperature it has reached since it was last shaken down. ✓",
+          "没甩过的体温计显示的是上次甩过以后达到过的最高温度。✓",
+        ),
       ),
     });
   },

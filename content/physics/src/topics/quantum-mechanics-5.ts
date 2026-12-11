@@ -1,7 +1,7 @@
-import type { KnowledgePointDef, Problem, Text, TopicDef } from "@ga/content";
+import type { Figure, KnowledgePointDef, Problem, Text, TopicDef } from "@ga/content";
 import { t } from "@ga/content";
 import type { Q } from "@ga/subject-math";
-import { qty, quantityProblem, show, toQ } from "@ga/subject-physics";
+import { graph, qty, quantityProblem, show, toQ } from "@ga/subject-physics";
 import { withCheck } from "./sound.ts";
 
 /** num reads a floating-point result as an exact Q to eight significant figures, so that tiny and huge values survive. */
@@ -47,7 +47,7 @@ interface Worked {
 }
 
 /** apart tells whether two values differ by more than a thousandth, so that a mistake never equals the answer. */
-const apart = (a: number, b: number): boolean => Math.abs(a - b) > 1e-3 * Math.max(Math.abs(a), Math.abs(b), 1e-12);
+const apart = (a: number, b: number): boolean => Math.abs(a - b) > 1e-3 * Math.max(Math.abs(a), Math.abs(b));
 
 /** quantityKP makes a knowledge point that works the case the seed selects into a quantity problem. */
 const quantityKP = <C>(id: string, title: Text, explanation: Text, cases: readonly C[], build: (c: C) => Worked): KnowledgePointDef => ({
@@ -1405,67 +1405,140 @@ const squeezeCases: readonly (readonly [number, number, number, number])[] = [
   [3, 10, 3, 4],
 ];
 
-const squeezeKP = quantityKP(
-  "spread-of-an-oscillator-in-the-heisenberg-picture",
-  t("The spread of an oscillator in the Heisenberg picture", "海森堡绘景中谐振子的分布宽度"),
-  both(
-    heisenbergIntro,
-    `Square $\\hat x(t) - \\langle x\\rangle(t)$ and average. If at $t = 0$ position and momentum are uncorrelated, the cross term drops out:
+/** sampled samples a function of x from a to b at n + 1 points, for a line of a graph. */
+const sampled = (f: (x: number) => number, a: number, b: number, n = 48): [number, number][] =>
+  Array.from({ length: n + 1 }, (_, i) => {
+    const x = a + ((b - a) * i) / n;
+    return [x, f(x)];
+  });
+
+/**
+ * squeezeFigure draws the width of a squeezed oscillator over one period, σₓ(0) = 1 and σₚ(0)/(mω) = 0.5: it breathes
+ * between the two twice a period, while a coherent state of the same width stays flat.
+ */
+const squeezeFigure: Figure = {
+  svg: graph({ xMax: 1, xStep: 0.25, yMin: 0, yMax: 1.25, yStep: 0.25, xName: "t/T", yName: "σₓ" }, [
+    {
+      kind: "line",
+      points: [
+        [0, 1],
+        [1, 1],
+      ],
+      dashed: true,
+    },
+    {
+      kind: "line",
+      points: sampled((x) => Math.sqrt(Math.cos(2 * Math.PI * x) ** 2 + 0.25 * Math.sin(2 * Math.PI * x) ** 2), 0, 1),
+      accent: true,
+    },
+    { kind: "point", at: [0.25, 0.5], label: "σₚ(0)/mω", dir: "se", accent: true },
+    { kind: "point", at: [0, 1], label: "σₓ(0)", dir: "ne" },
+  ]),
+  alt: t(
+    "The width σₓ of a squeezed oscillator over one period T, starting at σₓ(0) = 1 with σₚ(0)/mω = 0.5. It falls to 0.5 at T/4, rises back to 1 at T/2, and does so again in the second half: it breathes twice a period. The dashed line at 1 is a coherent state of the same width, which never changes.",
+    "压缩态谐振子的分布宽度 σₓ 在一个周期 T 内的变化，起始 σₓ(0) = 1，σₚ(0)/mω = 0.5。它在 T/4 时降到 0.5，T/2 时回到 1，后半个周期又重复一次：每个周期“呼吸”两次。虚线是同样宽度的相干态，宽度始终不变。",
+  ),
+};
+
+/**
+ * resonanceFigure draws a Breit–Wigner peak at E_R = 5 MeV with Γ = 2 MeV: the cross section falls to half the peak at
+ * 4 and 6 MeV, a full width Γ apart.
+ */
+const resonanceFigure: Figure = {
+  svg: graph({ xMax: 10, xStep: 1, yMin: 0, yMax: 1.25, yStep: 0.25, xName: "E/MeV", yName: "σ/σₚₑₐₖ", xLabelEvery: 1 }, [
+    {
+      kind: "line",
+      points: [
+        [5, 0],
+        [5, 1],
+      ],
+      dashed: true,
+    },
+    { kind: "line", points: sampled((x) => 1 / ((x - 5) ** 2 + 1), 0, 10, 80), accent: true },
+    {
+      kind: "line",
+      points: [
+        [4, 0.5],
+        [6, 0.5],
+      ],
+      tone: "action",
+    },
+    { kind: "label", at: [6, 0.5], text: "Γ", dir: "e" },
+  ]),
+  alt: t(
+    "A Breit–Wigner resonance: the cross section σ, as a fraction of its peak, against the energy E in MeV. It peaks at E_R = 5 MeV, marked by a dashed line, and falls to half the peak at 4 MeV and 6 MeV; the segment between them, 2 MeV long, is the full width Γ.",
+    "布雷特–维格纳共振：截面 σ 与峰值之比随能量 E（MeV）的变化。它在 E_R = 5 MeV 处达到峰值（虚线），在 4 MeV 和 6 MeV 处降到峰值的一半；两点之间长 2 MeV 的线段就是全宽 Γ。",
+  ),
+};
+
+const squeezeKP: KnowledgePointDef = {
+  ...quantityKP(
+    "spread-of-an-oscillator-in-the-heisenberg-picture",
+    t("The spread of an oscillator in the Heisenberg picture", "海森堡绘景中谐振子的分布宽度"),
+    both(
+      heisenbergIntro,
+      `Square $\\hat x(t) - \\langle x\\rangle(t)$ and average. If at $t = 0$ position and momentum are uncorrelated, the cross term drops out:
 
 $$\\sigma_x(t)^{2} = \\sigma_x(0)^{2}\\cos^{2}\\omega t + \\left(\\frac{\\sigma_p(0)}{m\\omega}\\right)^{2}\\sin^{2}\\omega t.$$
 
 A squeezed state breathes: its width swings between $\\sigma_x(0)$ and $\\frac{\\sigma_p(0)}{m\\omega}$ twice per period. Only the coherent state, with the two equal, keeps its width.
 
+{{figure 0}}
+
 > **Watch out.** Square the cosine and sine: the spreads add as **squares**, like independent errors.`,
-    `把 $\\hat x(t) - \\langle x\\rangle(t)$ 平方再求平均。若 $t = 0$ 时位置和动量不相关，交叉项消失：
+      `把 $\\hat x(t) - \\langle x\\rangle(t)$ 平方再求平均。若 $t = 0$ 时位置和动量不相关，交叉项消失：
 
 $$\\sigma_x(t)^{2} = \\sigma_x(0)^{2}\\cos^{2}\\omega t + \\left(\\frac{\\sigma_p(0)}{m\\omega}\\right)^{2}\\sin^{2}\\omega t.$$
 
 压缩态会"呼吸"：它的宽度每个周期两次在 $\\sigma_x(0)$ 与 $\\frac{\\sigma_p(0)}{m\\omega}$ 之间摆动。只有两者相等的相干态宽度不变。
 
+{{figure 0}}
+
 > **注意。** 余弦和正弦都要平方：分布宽度按**平方**相加，就像独立误差一样。`,
+    ),
+    squeezeCases,
+    ([sx, b, p, q]) => {
+      const ph = (2 * Math.PI * p) / q;
+      const c = Math.cos(ph);
+      const s = Math.sin(ph);
+      const S = Math.sqrt(sx * sx * c * c + b * b * s * s);
+      return {
+        prompt: t(
+          `An oscillator is in a squeezed state with $\\sigma_x(0) = ${sx}\\ \\mathrm{pm}$ and $\\frac{\\sigma_p(0)}{m\\omega} = ${b}\\ \\mathrm{pm}$, position and momentum uncorrelated. What is $\\sigma_x$ after $\\frac{${p}}{${q}}$ of a period?`,
+          `谐振子处于压缩态，$\\sigma_x(0) = ${sx}\\ \\mathrm{pm}$，$\\frac{\\sigma_p(0)}{m\\omega} = ${b}\\ \\mathrm{pm}$，位置与动量不相关。经过 $\\frac{${p}}{${q}}$ 个周期后，$\\sigma_x$ 是多少？`,
+        ),
+        answer: S,
+        unit: "pm",
+        mistakes: [
+          miss(
+            Math.abs(sx * c) + Math.abs(b * s),
+            "The spreads add as squares: σ² = σ₀²cos² + b²sin².",
+            "分布宽度按平方相加：σ² = σ₀²cos² + b²sin²。",
+          ),
+          miss(
+            Math.sqrt(sx * sx * Math.cos(ph / 2) ** 2 + b * b * Math.sin(ph / 2) ** 2),
+            "ωt = 2π × the fraction of a period.",
+            "ωt = 2π × 周期的份数。",
+          ),
+          miss(sx, "Only a coherent state keeps its width; this one breathes.", "只有相干态宽度不变；这个态会呼吸。"),
+        ],
+        reason: t(
+          `$\\omega t = 2\\pi \\times \\frac{${p}}{${q}}$, so $\\cos^{2}\\omega t = ${sh(c * c)}$ and $\\sin^{2}\\omega t = ${sh(s * s)}$.
+
+$$\\sigma_x = \\sqrt{${sx}^{2} \\times ${sh(c * c)} + ${b}^{2} \\times ${sh(s * s)}} \\approx ${qv(S, "pm")}.$$`,
+          `$\\omega t = 2\\pi \\times \\frac{${p}}{${q}}$，所以 $\\cos^{2}\\omega t = ${sh(c * c)}$，$\\sin^{2}\\omega t = ${sh(s * s)}$。
+
+$$\\sigma_x = \\sqrt{${sx}^{2} \\times ${sh(c * c)} + ${b}^{2} \\times ${sh(s * s)}} \\approx ${qv(S, "pm")}.$$`,
+        ),
+        check: t(
+          `It lies between $${Math.min(sx, b)}$ and $${Math.max(sx, b)}\\ \\mathrm{pm}$, the two extremes of the breathing. ✓`,
+          `它在 $${Math.min(sx, b)}$ 与 $${Math.max(sx, b)}\\ \\mathrm{pm}$ 之间，即呼吸的两个极值之间。✓`,
+        ),
+      };
+    },
   ),
-  squeezeCases,
-  ([sx, b, p, q]) => {
-    const ph = (2 * Math.PI * p) / q;
-    const c = Math.cos(ph);
-    const s = Math.sin(ph);
-    const S = Math.sqrt(sx * sx * c * c + b * b * s * s);
-    return {
-      prompt: t(
-        `An oscillator is in a squeezed state with $\\sigma_x(0) = ${sx}\\ \\mathrm{pm}$ and $\\frac{\\sigma_p(0)}{m\\omega} = ${b}\\ \\mathrm{pm}$, position and momentum uncorrelated. What is $\\sigma_x$ after $\\frac{${p}}{${q}}$ of a period?`,
-        `谐振子处于压缩态，$\\sigma_x(0) = ${sx}\\ \\mathrm{pm}$，$\\frac{\\sigma_p(0)}{m\\omega} = ${b}\\ \\mathrm{pm}$，位置与动量不相关。经过 $\\frac{${p}}{${q}}$ 个周期后，$\\sigma_x$ 是多少？`,
-      ),
-      answer: S,
-      unit: "pm",
-      mistakes: [
-        miss(
-          Math.abs(sx * c) + Math.abs(b * s),
-          "The spreads add as squares: σ² = σ₀²cos² + b²sin².",
-          "分布宽度按平方相加：σ² = σ₀²cos² + b²sin²。",
-        ),
-        miss(
-          Math.sqrt(sx * sx * Math.cos(ph / 2) ** 2 + b * b * Math.sin(ph / 2) ** 2),
-          "ωt = 2π × the fraction of a period.",
-          "ωt = 2π × 周期的份数。",
-        ),
-        miss(sx, "Only a coherent state keeps its width; this one breathes.", "只有相干态宽度不变；这个态会呼吸。"),
-      ],
-      reason: t(
-        `$\\omega t = 2\\pi \\times \\frac{${p}}{${q}}$, so $\\cos^{2}\\omega t = ${sh(c * c)}$ and $\\sin^{2}\\omega t = ${sh(s * s)}$.
-
-$$\\sigma_x = \\sqrt{${sx}^{2} \\times ${sh(c * c)} + ${b}^{2} \\times ${sh(s * s)}} \\approx ${qv(S, "pm")}.$$`,
-        `$\\omega t = 2\\pi \\times \\frac{${p}}{${q}}$，所以 $\\cos^{2}\\omega t = ${sh(c * c)}$，$\\sin^{2}\\omega t = ${sh(s * s)}$。
-
-$$\\sigma_x = \\sqrt{${sx}^{2} \\times ${sh(c * c)} + ${b}^{2} \\times ${sh(s * s)}} \\approx ${qv(S, "pm")}.$$`,
-      ),
-      check: t(
-        `It lies between $${Math.min(sx, b)}$ and $${Math.max(sx, b)}\\ \\mathrm{pm}$, the two extremes of the breathing. ✓`,
-        `它在 $${Math.min(sx, b)}$ 与 $${Math.max(sx, b)}\\ \\mathrm{pm}$ 之间，即呼吸的两个极值之间。✓`,
-      ),
-    };
-  },
-);
+  figures: [squeezeFigure],
+};
 
 /** laterCases are the particle (electron or proton), its spread now in nm and the time later in fs. */
 const laterCases: readonly (readonly [boolean, number, number])[] = [
@@ -3650,60 +3723,71 @@ const resonanceCases: readonly (readonly [string, string, number, number])[] = [
   ["the 20.9 eV neutron resonance of uranium-238", "铀-238 的 20.9 eV 中子共振", 34, 0.02],
 ];
 
-const resonanceKP = quantityKP(
-  "breit-wigner-resonance",
-  t("The Breit–Wigner resonance", "布雷特–维格纳共振"),
-  both(
-    lowIntro,
-    `Near a resonance at energy $E_R$ with width $\\Gamma$, the phase shift sweeps through $90^{\\circ}$ as $\\tan\\delta = \\frac{\\Gamma/2}{E_R - E}$, and the cross section follows the **Breit–Wigner** shape
+const resonanceKP: KnowledgePointDef = {
+  ...quantityKP(
+    "breit-wigner-resonance",
+    t("The Breit–Wigner resonance", "布雷特–维格纳共振"),
+    both(
+      lowIntro,
+      `Near a resonance at energy $E_R$ with width $\\Gamma$, the phase shift sweeps through $90^{\\circ}$ as $\\tan\\delta = \\frac{\\Gamma/2}{E_R - E}$, and the cross section follows the **Breit–Wigner** shape
 
 $$\\sigma(E) = \\sigma_{\\text{peak}}\\,\\frac{(\\Gamma/2)^{2}}{(E - E_R)^{2} + (\\Gamma/2)^{2}}.$$
 
-It falls to half the peak at $E = E_R \\pm \\frac{\\Gamma}{2}$, so $\\Gamma$ is the full width at half maximum, and the state lives for $\\tau = \\frac{\\hbar}{\\Gamma}$. Solving for the energy at which $\\sigma$ is a fraction $f$ of the peak,
+It falls to half the peak at $E = E_R \\pm \\frac{\\Gamma}{2}$, so $\\Gamma$ is the full width at half maximum, and the state lives for $\\tau = \\frac{\\hbar}{\\Gamma}$.
+
+{{figure 0}}
+
+Solving for the energy at which $\\sigma$ is a fraction $f$ of the peak,
 
 $$E - E_R = \\pm\\frac{\\Gamma}{2}\\sqrt{\\frac{1}{f} - 1}.$$
 
 > **Watch out.** $\\Gamma$ is the **full** width: half-maximum lies $\\frac{\\Gamma}{2}$ from the peak, not $\\Gamma$.`,
-    `在能量为 $E_R$、宽度为 $\\Gamma$ 的共振附近，相移按 $\\tan\\delta = \\frac{\\Gamma/2}{E_R - E}$ 扫过 $90^{\\circ}$，截面呈**布雷特–维格纳**形状
+      `在能量为 $E_R$、宽度为 $\\Gamma$ 的共振附近，相移按 $\\tan\\delta = \\frac{\\Gamma/2}{E_R - E}$ 扫过 $90^{\\circ}$，截面呈**布雷特–维格纳**形状
 
 $$\\sigma(E) = \\sigma_{\\text{peak}}\\,\\frac{(\\Gamma/2)^{2}}{(E - E_R)^{2} + (\\Gamma/2)^{2}}.$$
 
-在 $E = E_R \\pm \\frac{\\Gamma}{2}$ 处它降到峰值的一半，所以 $\\Gamma$ 是半高全宽，这个态的寿命为 $\\tau = \\frac{\\hbar}{\\Gamma}$。解出截面为峰值的 $f$ 倍时的能量，
+在 $E = E_R \\pm \\frac{\\Gamma}{2}$ 处它降到峰值的一半，所以 $\\Gamma$ 是半高全宽，这个态的寿命为 $\\tau = \\frac{\\hbar}{\\Gamma}$。
+
+{{figure 0}}
+
+解出截面为峰值的 $f$ 倍时的能量，
 
 $$E - E_R = \\pm\\frac{\\Gamma}{2}\\sqrt{\\frac{1}{f} - 1}.$$
 
 > **注意。** $\\Gamma$ 是**全**宽：半高处离峰 $\\frac{\\Gamma}{2}$，不是 $\\Gamma$。`,
-  ),
-  resonanceCases,
-  ([en, zh, G, f]) => {
-    const d = (G / 2) * Math.sqrt(1 / f - 1);
-    return {
-      prompt: t(
-        `For ${en}, take the width $\\Gamma = ${G}\\ \\mathrm{meV}$ and a Breit–Wigner shape. How far above the peak energy has the cross section fallen to $${f}$ of its peak value?`,
-        `对${zh}，取宽度 $\\Gamma = ${G}\\ \\mathrm{meV}$，形状为布雷特–维格纳形。在峰值能量之上多远处，截面降到峰值的 $${f}$？`,
-      ),
-      answer: d,
-      unit: "meV",
-      mistakes: [
-        miss(G * Math.sqrt(1 / f - 1), "Γ is the full width; use Γ/2.", "Γ 是全宽；要用 Γ/2。"),
-        miss((G / 2) * (1 / f - 1), "Take the square root: (E − E_R)² = (Γ/2)²(1/f − 1).", "要开平方：(E − E_R)² = (Γ/2)²(1/f − 1)。"),
-        miss(
-          (G / 2) * Math.sqrt(1 / f),
-          "σ/σ_peak = f gives 1/f − 1 under the root, not 1/f.",
-          "σ/σ_peak = f 给出根号下 1/f − 1，不是 1/f。",
+    ),
+    resonanceCases,
+    ([en, zh, G, f]) => {
+      const d = (G / 2) * Math.sqrt(1 / f - 1);
+      return {
+        prompt: t(
+          `For ${en}, take the width $\\Gamma = ${G}\\ \\mathrm{meV}$ and a Breit–Wigner shape. How far above the peak energy has the cross section fallen to $${f}$ of its peak value?`,
+          `对${zh}，取宽度 $\\Gamma = ${G}\\ \\mathrm{meV}$，形状为布雷特–维格纳形。在峰值能量之上多远处，截面降到峰值的 $${f}$？`,
         ),
-      ],
-      reason: t(
-        `$$E - E_R = \\frac{\\Gamma}{2}\\sqrt{\\frac{1}{f} - 1} = ${sh(G / 2)} \\times \\sqrt{\\frac{1}{${f}} - 1}\\ \\mathrm{meV} \\approx ${qv(d, "meV")}.$$`,
-        `$$E - E_R = \\frac{\\Gamma}{2}\\sqrt{\\frac{1}{f} - 1} = ${sh(G / 2)} \\times \\sqrt{\\frac{1}{${f}} - 1}\\ \\mathrm{meV} \\approx ${qv(d, "meV")}.$$`,
-      ),
-      check: t(
-        `Back: $\\frac{(\\Gamma/2)^{2}}{(E - E_R)^{2} + (\\Gamma/2)^{2}} = \\frac{${sh((G / 2) ** 2)}}{${sh(d * d)} + ${sh((G / 2) ** 2)}} \\approx ${sh((G / 2) ** 2 / (d * d + (G / 2) ** 2))}$. ✓`,
-        `回代：$\\frac{(\\Gamma/2)^{2}}{(E - E_R)^{2} + (\\Gamma/2)^{2}} = \\frac{${sh((G / 2) ** 2)}}{${sh(d * d)} + ${sh((G / 2) ** 2)}} \\approx ${sh((G / 2) ** 2 / (d * d + (G / 2) ** 2))}$。✓`,
-      ),
-    };
-  },
-);
+        answer: d,
+        unit: "meV",
+        mistakes: [
+          miss(G * Math.sqrt(1 / f - 1), "Γ is the full width; use Γ/2.", "Γ 是全宽；要用 Γ/2。"),
+          miss((G / 2) * (1 / f - 1), "Take the square root: (E − E_R)² = (Γ/2)²(1/f − 1).", "要开平方：(E − E_R)² = (Γ/2)²(1/f − 1)。"),
+          miss(
+            (G / 2) * Math.sqrt(1 / f),
+            "σ/σ_peak = f gives 1/f − 1 under the root, not 1/f.",
+            "σ/σ_peak = f 给出根号下 1/f − 1，不是 1/f。",
+          ),
+        ],
+        reason: t(
+          `$$E - E_R = \\frac{\\Gamma}{2}\\sqrt{\\frac{1}{f} - 1} = ${sh(G / 2)} \\times \\sqrt{\\frac{1}{${f}} - 1}\\ \\mathrm{meV} \\approx ${qv(d, "meV")}.$$`,
+          `$$E - E_R = \\frac{\\Gamma}{2}\\sqrt{\\frac{1}{f} - 1} = ${sh(G / 2)} \\times \\sqrt{\\frac{1}{${f}} - 1}\\ \\mathrm{meV} \\approx ${qv(d, "meV")}.$$`,
+        ),
+        check: t(
+          `Back: $\\frac{(\\Gamma/2)^{2}}{(E - E_R)^{2} + (\\Gamma/2)^{2}} = \\frac{${sh((G / 2) ** 2)}}{${sh(d * d)} + ${sh((G / 2) ** 2)}} \\approx ${sh((G / 2) ** 2 / (d * d + (G / 2) ** 2))}$. ✓`,
+          `回代：$\\frac{(\\Gamma/2)^{2}}{(E - E_R)^{2} + (\\Gamma/2)^{2}} = \\frac{${sh((G / 2) ** 2)}}{${sh(d * d)} + ${sh((G / 2) ** 2)}} \\approx ${sh((G / 2) ** 2 / (d * d + (G / 2) ** 2))}$。✓`,
+        ),
+      };
+    },
+  ),
+  figures: [resonanceFigure],
+};
 
 /** lowEnergyScatteringAndResonances teaches low-energy scattering: the scattering length, the unitarity limit and Breit–Wigner resonances. */
 export const lowEnergyScatteringAndResonances: TopicDef = {

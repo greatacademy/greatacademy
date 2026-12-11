@@ -39,8 +39,11 @@ interface Worked {
   readonly figure?: Figure;
 }
 
-/** apart tells whether two values differ by more than a thousandth, so that a mistake never equals the answer. */
-const apart = (a: number, b: number): boolean => Math.abs(a - b) > 1e-3 * Math.max(Math.abs(a), Math.abs(b), 1e-12);
+/**
+ * apart tells whether two values differ by more than a thousandth of the larger, so that a mistake never equals the
+ * answer; it is relative at every scale, so that values as small as a molecule's polarizability are told apart too.
+ */
+const apart = (a: number, b: number): boolean => Math.abs(a - b) > 1e-3 * Math.max(Math.abs(a), Math.abs(b));
 
 /** quantityKP makes a knowledge point that works the case the seed selects into a quantity problem. */
 const quantityKP = <C>(id: string, title: Text, explanation: Text, cases: readonly C[], build: (c: C) => Worked): KnowledgePointDef => ({

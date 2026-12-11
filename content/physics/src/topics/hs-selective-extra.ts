@@ -1081,41 +1081,51 @@ $$v_A + v_B = v_A' + v_B', \\qquad v_A^{2} + v_B^{2} = v_A'^{2} + v_B'^{2}.$$
   generate(rng) {
     const [an, bn, ask] = rng.cycle(swaps);
     const [vA, vB] = [n(an), n(bn)];
-    const ans = ask === "A" ? vB : vA;
+    const after = ask === "A" ? vB : vA;
     const own = ask === "A" ? vA : vB;
+    // The change of velocity is asked, so the prompt never states the answer.
+    const ans = after.sub(own);
     const dir = (v: Q) => (v.cmp(Q.zero) > 0 ? t("to the right", "向右") : t("to the left", "向左"));
     return quantityProblem({
       prompt: t(
-        `Two identical steel balls A and B move along a straight line on a smooth surface, A at $${qty(vA, "m/s")}$ and B at $${qty(vB, "m/s")}$ (right positive). They collide head-on and elastically. What is ball ${ask}'s velocity afterwards, right positive?`,
-        `两个完全相同的钢球 A、B 在光滑水平面上沿同一直线运动，A 的速度为 $${qty(vA, "m/s")}$，B 为 $${qty(vB, "m/s")}$（向右为正）。它们发生弹性正碰。碰后 ${ask} 球的速度是多少（向右为正）？`,
+        `Two identical steel balls A and B move along a straight line on a smooth surface, A at $${qty(vA, "m/s")}$ and B at $${qty(vB, "m/s")}$ (right positive). They collide head-on and elastically. By how much does ball ${ask}'s velocity change in the collision, final minus initial, right positive?`,
+        `两个完全相同的钢球 A、B 在光滑水平面上沿同一直线运动，A 的速度为 $${qty(vA, "m/s")}$，B 为 $${qty(vB, "m/s")}$（向右为正）。它们发生弹性正碰。碰撞中 ${ask} 球的速度变化量（末速度减初速度，向右为正）是多少？`,
       ),
       answer: ans,
       unit: "m/s",
       mistakes: [
         {
-          value: vA.add(vB).div(n(2)),
+          value: vA.add(vB).div(n(2)).sub(own),
           why: t(
-            "That is the speed if they stuck together; an elastic collision loses no energy.",
-            "那是粘在一起时的速度，弹性碰撞不损失动能。",
+            "That is the change if they stuck together; an elastic collision loses no energy.",
+            "那是粘在一起时的速度变化，弹性碰撞不损失动能。",
           ),
         },
         {
-          value: own.neg(),
+          value: own.neg().sub(own),
           why: t(
             "Each ball does not simply reverse its own velocity; equal masses swap velocities.",
             "不是各自把速度反向，等质量弹性碰撞是交换速度。",
           ),
         },
-        { value: own, why: t("The collision changes the velocity: the balls exchange them.", "碰撞改变了速度：两球交换速度。") },
+        {
+          value: own.sub(after),
+          why: t("The change is final minus initial, not the other way round.", "速度变化量是末速度减初速度，不能反过来。"),
+        },
+        { value: after, why: t("That is the velocity afterwards; subtract the velocity before.", "那是碰后的速度，还要减去碰前的速度。") },
       ],
       solution: withCheck(
         t(
           `Equal masses in an elastic head-on collision exchange velocities: $v_A' = v_B = ${show(vB)}\\ \\mathrm{m/s}$ and $v_B' = v_A = ${show(vA)}\\ \\mathrm{m/s}$.
 
-So ball ${ask} moves at $${qty(ans, "m/s")}$, that is ${dir(ans).en}.`,
+So ball ${ask} ends at $${qty(after, "m/s")}$, ${dir(after).en}, and its velocity changes by
+
+$$\\Delta v = ${show(after)} - (${show(own)}) = ${qty(ans, "m/s")}.$$`,
           `等质量弹性正碰交换速度：$v_A' = v_B = ${show(vB)}\\ \\mathrm{m/s}$，$v_B' = v_A = ${show(vA)}\\ \\mathrm{m/s}$。
 
-所以 ${ask} 球的速度为 $${qty(ans, "m/s")}$，即${dir(ans)["zh-CN"]}。`,
+所以 ${ask} 球碰后的速度为 $${qty(after, "m/s")}$，${dir(after)["zh-CN"]}，速度变化量为
+
+$$\\Delta v = ${show(after)} - (${show(own)}) = ${qty(ans, "m/s")}.$$`,
         ),
         t(
           `Momentum: $${show(vA)} + (${show(vB)}) = ${show(vA.add(vB))}$ before and after; kinetic energy: $${show(vA.mul(vA))} + ${show(vB.mul(vB))}$ before and after (per $\\frac{m}{2}$). ✓`,

@@ -1350,10 +1350,28 @@ const graphCases = [
   ["0.50", "1.10", "4.04", "0.012"],
 ] as const;
 
+/** pendulumGraphExplanation teaches the shifted $T^2$–$L$ line, without repeating the method of the first part. */
+const pendulumGraphExplanation = t(
+  `When the length is measured only to the **top** of the bob, every recorded $L$ is short by the bob's radius $r$, and the true relation is
+
+$$T^2 = \\frac{4\\pi^2}{g}(L + r).$$
+
+The $T^2$–$L$ graph is still a straight line of slope $k = \\frac{4\\pi^2}{g}$, only shifted sideways: it meets the $L$ axis at $L = -r$ instead of passing through the origin. So take $g = \\frac{4\\pi^2}{k}$ from the slope of two points, and find the radius from where the line would cross the axis, or from one point: $r = \\frac{T_1^2}{k} - L_1$.
+
+> **Watch out.** $g = \\frac{4\\pi^2L}{T^2}$ from a single point is wrong here, because that $L$ is short by $r$; only the slope is untouched.`,
+  `如果只量到摆球**上端**，记录的每个 $L$ 都比真实摆长少一个摆球半径 $r$，真实关系为
+
+$$T^2 = \\frac{4\\pi^2}{g}(L + r).$$
+
+$T^2$–$L$ 图像仍是斜率为 $k = \\frac{4\\pi^2}{g}$ 的直线，只是左右平移了：它与 $L$ 轴交于 $L = -r$，不再过原点。所以用两点求斜率得 $g = \\frac{4\\pi^2}{k}$；半径由图线与横轴的交点求，或由一个点求：$r = \\frac{T_1^2}{k} - L_1$。
+
+> **注意。** 这里用单个点算 $g = \\frac{4\\pi^2L}{T^2}$ 是错的，因为这个 $L$ 少了 $r$；只有斜率不受影响。`,
+);
+
 const pendulumHarderKp: KnowledgePointDef = {
   id: "harder-exam-question",
   title: t("$g$ and the bob's radius from a $T^2$–$L$ graph", "由 T²–L 图像求 g 和摆球半径"),
-  explanation: pendulumExplanation,
+  explanation: pendulumGraphExplanation,
   generate(rng) {
     const [L1, L2, slope, radius] = rng.cycle(graphCases);
     const T1 = show(n(slope).mul(n(L1).add(n(radius))), 6);

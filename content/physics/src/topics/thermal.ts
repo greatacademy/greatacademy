@@ -4101,7 +4101,10 @@ const uCases: readonly Case<Change>[] = [
       "打气筒内的空气被迅速压缩，来不及散热，它的内能怎样变化？",
     ),
     k: "up",
-    reason: t("W > 0, Q = 0: **it increases**.", "W > 0，Q = 0：**增加**。"),
+    reason: t(
+      "The air is compressed, so work is done on it, $W > 0$, and no heat leaves, $Q = 0$. Then $\\Delta U = W + Q > 0$: **it increases**, and the pump gets warm.",
+      "空气被压缩，外界对它做功，$W > 0$；来不及散热，$Q = 0$。所以 $\\Delta U = W + Q > 0$：**增加**，打气筒会发热。",
+    ),
   },
   {
     q: t(
@@ -4109,12 +4112,18 @@ const uCases: readonly Case<Change>[] = [
       "绝热气缸中的气体膨胀推动活塞，它的内能怎样变化？",
     ),
     k: "down",
-    reason: t("W < 0, Q = 0: **it decreases**.", "W < 0，Q = 0：**减少**。"),
+    reason: t(
+      "The gas does work pushing the piston, $W < 0$, and the insulation lets no heat in, $Q = 0$. Then $\\Delta U = W + Q < 0$: **it decreases**, and the gas cools.",
+      "气体推动活塞对外做功，$W < 0$；绝热，$Q = 0$。所以 $\\Delta U = W + Q < 0$：**减少**，气体降温。",
+    ),
   },
   {
     q: t("A gas in a rigid container is heated. What happens to its internal energy?", "刚性容器中的气体被加热，它的内能怎样变化？"),
     k: "up",
-    reason: t("W = 0, Q > 0: **it increases**.", "W = 0，Q > 0：**增加**。"),
+    reason: t(
+      "A rigid container cannot change its volume, so no work is done, $W = 0$, while the gas absorbs heat, $Q > 0$. Then $\\Delta U = Q > 0$: **it increases**.",
+      "刚性容器体积不变，没有做功，$W = 0$；气体吸热，$Q > 0$。所以 $\\Delta U = Q > 0$：**增加**。",
+    ),
   },
   {
     q: t(
@@ -4130,7 +4139,10 @@ const uCases: readonly Case<Change>[] = [
   {
     q: t("A gas in a rigid container cools down. What happens to its internal energy?", "刚性容器中的气体冷却，它的内能怎样变化？"),
     k: "down",
-    reason: t("W = 0, Q < 0: **it decreases**.", "W = 0，Q < 0：**减少**。"),
+    reason: t(
+      "A rigid container means no work, $W = 0$, and cooling means the gas gives out heat, $Q < 0$. Then $\\Delta U = Q < 0$: **it decreases**.",
+      "刚性容器没有做功，$W = 0$；冷却说明气体放热，$Q < 0$。所以 $\\Delta U = Q < 0$：**减少**。",
+    ),
   },
   {
     q: t(
@@ -4138,7 +4150,10 @@ const uCases: readonly Case<Change>[] = [
       "气体吸收 300 J 热量，同时对外做功 300 J，内能怎样变化？",
     ),
     k: "same",
-    reason: t("ΔU = −300 + 300 = 0: **it stays the same**.", "ΔU = −300 + 300 = 0：**不变**。"),
+    reason: t(
+      "Doing work on the surroundings means $W = -300\\ \\mathrm{J}$, and absorbing heat $Q = +300\\ \\mathrm{J}$, so $\\Delta U = W + Q = -300 + 300 = 0$: **it stays the same**.",
+      "气体对外做功，$W = -300\\ \\mathrm{J}$；吸热，$Q = +300\\ \\mathrm{J}$。所以 $\\Delta U = W + Q = -300 + 300 = 0$：**不变**。",
+    ),
   },
   {
     q: t(
@@ -4154,7 +4169,10 @@ const uCases: readonly Case<Change>[] = [
       "气体吸收 500 J 热量，对外做功 200 J，内能怎样变化？",
     ),
     k: "up",
-    reason: t("ΔU = −200 + 500 = 300 J: **it increases**.", "ΔU = −200 + 500 = 300 J：**增加**。"),
+    reason: t(
+      "Doing work on the surroundings means $W = -200\\ \\mathrm{J}$, and absorbing heat $Q = +500\\ \\mathrm{J}$, so $\\Delta U = W + Q = -200 + 500 = 300\\ \\mathrm{J}$: **it increases**.",
+      "气体对外做功，$W = -200\\ \\mathrm{J}$；吸热，$Q = +500\\ \\mathrm{J}$。所以 $\\Delta U = W + Q = -200 + 500 = 300\\ \\mathrm{J}$：**增加**。",
+    ),
   },
   {
     q: t(
@@ -4170,7 +4188,10 @@ const uCases: readonly Case<Change>[] = [
       "外界对气体做功 400 J，气体放热 600 J，内能怎样变化？",
     ),
     k: "down",
-    reason: t("ΔU = 400 − 600 = −200 J: **it decreases**.", "ΔU = 400 − 600 = −200 J：**减少**。"),
+    reason: t(
+      "Work done on the gas means $W = +400\\ \\mathrm{J}$, and giving out heat $Q = -600\\ \\mathrm{J}$, so $\\Delta U = W + Q = 400 - 600 = -200\\ \\mathrm{J}$: **it decreases**.",
+      "外界对气体做功，$W = +400\\ \\mathrm{J}$；气体放热，$Q = -600\\ \\mathrm{J}$。所以 $\\Delta U = W + Q = 400 - 600 = -200\\ \\mathrm{J}$：**减少**。",
+    ),
   },
   {
     q: t(

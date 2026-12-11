@@ -576,7 +576,7 @@ Its unit is the watt: $1\\ \\mathrm{W} = 1\\ \\mathrm{J/s}$. For a vehicle at st
 /** powerMiddle teaches P = W/t, P = Fv and the meaning of power. */
 export const powerMiddle: TopicDef = {
   id: "power-middle",
-  title: t("Power", "功率"),
+  title: t("Power: How Fast Work Is Done", "功率：做功的快慢"),
   summary: t(
     "Find power from work and time and from force and speed, and explain what power measures.",
     "由功和时间、由力和速度求功率，说明功率的意义。",

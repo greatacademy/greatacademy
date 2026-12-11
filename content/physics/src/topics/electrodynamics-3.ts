@@ -1019,10 +1019,32 @@ const turnCases: readonly (readonly [number, number, number, number])[] = [
   [5, 50, 37, 143],
 ];
 
+/** turnExplanation teaches the energy of a dipole and the work to turn it, without repeating the list of the first point. */
+const turnExplanation = t(
+  `The torque $mB\\sin\\theta$ always turns a dipole towards the field, so turning it away takes work, stored as energy of orientation:
+
+$$U = -\\vec m \\cdot \\vec B = -mB\\cos\\theta.$$
+
+It is least, $-mB$, when $\\vec m$ is along $\\vec B$, and greatest, $+mB$, when it points against it. Turning the dipole slowly from $\\theta_1$ to $\\theta_2$ takes the work
+
+$$W = U_2 - U_1 = mB(\\cos\\theta_1 - \\cos\\theta_2).$$
+
+> **Watch out.** Turning towards the field gives back energy: the work is negative when $\\theta_2 < \\theta_1$.`,
+  `力矩 $mB\\sin\\theta$ 总使偶极子转向磁场方向，所以把它转离磁场需要做功，这些功储存为取向能：
+
+$$U = -\\vec m \\cdot \\vec B = -mB\\cos\\theta.$$
+
+$\\vec m$ 沿 $\\vec B$ 时能量最小，为 $-mB$；与 $\\vec B$ 反向时最大，为 $+mB$。把偶极子从 $\\theta_1$ 缓慢转到 $\\theta_2$，所需的功为
+
+$$W = U_2 - U_1 = mB(\\cos\\theta_1 - \\cos\\theta_2).$$
+
+> **注意。** 转向磁场方向时能量释放出来：$\\theta_2 < \\theta_1$ 时功为负。`,
+);
+
 const turnKP: KnowledgePointDef = {
   id: "energy-of-a-magnetic-dipole",
   title: t("Turning a dipole in a field", "在磁场中转动偶极子"),
-  explanation: momentExplanation,
+  explanation: turnExplanation,
   generate(rng) {
     const [m, B, a1, a2] = rng.cycle(turnCases);
     const W = m * B * (Math.cos(rad(a1)) - Math.cos(rad(a2)));
@@ -1077,10 +1099,28 @@ const gradientCases: readonly (readonly [number, number])[] = [
   [0.4, 30],
 ];
 
+/** gradientExplanation teaches the force on a dipole in a non-uniform field, without repeating the list of the first point. */
+const gradientExplanation = t(
+  `In a uniform field the forces on opposite sides of a loop cancel, and a dipole only turns. Where the field is **stronger on one side**, they no longer cancel, and there is a net force. Since the force is the downhill slope of the energy $U = -\\vec m \\cdot \\vec B$, a dipole along $z$ in a field whose $z$-component changes along $z$ feels
+
+$$F_z = m_z\\frac{\\partial B_z}{\\partial z}.$$
+
+A dipole aligned with the field is pulled **towards stronger field**; one pointing against it is pushed away. This is how a magnet picks up a nail, and how the Stern–Gerlach magnet splits a beam of atoms.
+
+> **Watch out.** $\\mathrm{A\\cdot m^2}\\times\\mathrm{T/m}$ gives newtons: turn them into millinewtons only at the end.`,
+  `在匀强磁场中，线圈两侧受的力相互抵消，偶极子只会转动。若磁场**一侧较强**，这些力不再抵消，便有合力。力等于能量 $U = -\\vec m \\cdot \\vec B$ 沿位置下降的快慢，所以沿 $z$ 方向的偶极子处在 $z$ 分量沿 $z$ 变化的磁场中，受力
+
+$$F_z = m_z\\frac{\\partial B_z}{\\partial z}.$$
+
+顺着磁场的偶极子被拉向**磁场较强处**，逆着磁场的被推开。磁铁吸起铁钉、施特恩–格拉赫磁铁把原子束分开，都是这个道理。
+
+> **注意。** $\\mathrm{A\\cdot m^2}\\times\\mathrm{T/m}$ 得到的单位是牛顿，最后再换算成毫牛。`,
+);
+
 const gradientKP: KnowledgePointDef = {
   id: "force-on-a-dipole-in-a-gradient",
   title: t("The force in a non-uniform field", "非匀强场中的力"),
-  explanation: momentExplanation,
+  explanation: gradientExplanation,
   generate(rng) {
     const [m, g] = rng.cycle(gradientCases);
     const F = m * g * 1000;

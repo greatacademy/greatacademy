@@ -2487,7 +2487,7 @@ const nuclearBank: readonly Situation[] = [
 /** energySourcesMiddle teaches kinds of energy sources, nuclear and solar energy, and sustainable development. */
 export const energySourcesMiddle: TopicDef = {
   id: "energy-sources-middle",
-  title: t("Energy Sources and Sustainable Development", "能源与可持续发展"),
+  title: t("Kinds of Energy Sources and Saving Energy", "能源的分类与节约"),
   summary: t(
     "Sort energy sources into renewable and non-renewable, primary and secondary, and describe nuclear and solar energy and why energy must be saved.",
     "把能源分为可再生与不可再生、一次与二次能源，了解核能和太阳能，理解为什么要节约能源。",

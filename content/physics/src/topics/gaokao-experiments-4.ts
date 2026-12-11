@@ -1,4 +1,4 @@
-import type { KnowledgePointDef } from "@ga/content";
+import type { KnowledgePointDef, Text } from "@ga/content";
 import { multistep, t } from "@ga/content";
 import type { Q } from "@ga/subject-math";
 import { approx, qty, quantityProblem, show, toQ } from "@ga/subject-physics";
@@ -16,6 +16,8 @@ const halfExplanation = t(
 - **Galvanometer.** With a large rheostat in series, set the galvanometer to full scale $I_g$. Then connect a resistance box in parallel with it and adjust the box until the needle reads **half** scale. The box now carries the other half of the current, so $r_g = R_{\\text{box}}$. Connecting the box lowers the total resistance a little, so the total current rises and the box really carries more than half: the measured $r_g$ is slightly **too small**. A rheostat much larger than $r_g$ keeps the error small.
 - **Voltmeter.** On a divider that holds a nearly constant voltage, put a resistance box in series with the voltmeter. With the box at zero the voltmeter reads full scale; when it reads half, $R_V = R_{\\text{box}}$, slightly **too large**.
 
+A resistance box reads the sum of each dial's number times the factor of its dial: $0$, $5$, $2$ and $0$ on the $\\times 1000$, $\\times 100$, $\\times 10$ and $\\times 1$ dials make $520\\ \\Omega$.
+
 Once the meter's resistance is known, it can be converted: a series resistor $R = \\dfrac{U}{I_g} - r_g$ makes a voltmeter of range $U$, and a voltmeter's range grows $n$-fold with $(n - 1)R_V$ in series.
 
 > **Watch out.** The series resistor for a voltmeter is $\\dfrac{U}{I_g} - r_g$, not $\\dfrac{U}{I_g}$: the meter's own resistance is part of the total.`,
@@ -24,10 +26,26 @@ Once the meter's resistance is known, it can be converted: a series resistor $R 
 - **电流表（表头）。** 与大阻值滑动变阻器串联，调到满偏 $I_g$；再把电阻箱与表头并联，调节电阻箱使表头**半偏**。此时电阻箱分去另一半电流，$r_g = R_{\\text{箱}}$。并联电阻箱后总电阻略减小，总电流略增大，电阻箱实际分得的电流多于一半，所以测量值略**偏小**。滑动变阻器的阻值远大于 $r_g$ 时误差小。
 - **电压表。** 在输出电压几乎不变的分压电路中，把电阻箱与电压表串联。电阻箱为零时电压表满偏，调到半偏时 $R_V = R_{\\text{箱}}$，测量值略**偏大**。
 
+电阻箱的读数是各旋钮示数乘以所在挡的倍率之和：$\\times 1000$、$\\times 100$、$\\times 10$、$\\times 1$ 挡分别指 $0$、$5$、$2$、$0$，读数为 $520\\ \\Omega$。
+
 测出内阻后就能改装电表：串联 $R = \\dfrac{U}{I_g} - r_g$ 得到量程为 $U$ 的电压表；电压表串联 $(n - 1)R_V$，量程扩大为 $n$ 倍。
 
 > **注意。** 改装电压表时串联的电阻是 $\\dfrac{U}{I_g} - r_g$，不是 $\\dfrac{U}{I_g}$：表头自身的电阻也计在总电阻中。`,
 );
+
+/** factors are the factors of a resistance box's four dials, the largest first. */
+const factors = [1000, 100, 10, 1] as const;
+
+/** dials says where a resistance box's four dials point to give r ohms, as an exam paper shows the box. */
+const dials = (r: number): Text => {
+  const d = factors.map((f) => Math.floor(r / f) % 10);
+  const en = factors.map((f, i) => `$${d[i]}$ on the $\\times ${f}$ dial`);
+  const zh = factors.map((f, i) => `$\\times ${f}$ 挡指 $${d[i]}$`);
+  return t(`${en.slice(0, 3).join(", ")} and ${en[3]}`, zh.join("、"));
+};
+
+/** dialSum is the sum of the dials' numbers, the resistance of a box read without the factors. */
+const dialSum = (r: number) => factors.reduce((s, f) => s + (Math.floor(r / f) % 10), 0);
 
 const halfCases = [
   [100, 500, 3],
@@ -56,8 +74,8 @@ const halfKp: KnowledgePointDef = {
     return multistep(
       {
         prompt: t(
-          `A galvanometer of full-scale current $${qty(Ig, "µA")}$ is set to full scale through a large rheostat. A resistance box is then connected in parallel with it, and the needle falls to half scale when the box reads $${qty(Rbox, "Ω")}$. The galvanometer is then to be made into a voltmeter of range $${qty(U, "V")}$.`,
-          `满偏电流为 $${qty(Ig, "µA")}$ 的表头通过大阻值滑动变阻器调到满偏。再把电阻箱与表头并联，电阻箱读数为 $${qty(Rbox, "Ω")}$ 时指针恰好半偏。之后要把这个表头改装成量程为 $${qty(U, "V")}$ 的电压表。`,
+          `A galvanometer of full-scale current $${qty(Ig, "µA")}$ is set to full scale through a large rheostat. A resistance box is then connected in parallel with it, and the needle falls to half scale when the box is set to ${dials(Rbox).en}. The galvanometer is then to be made into a voltmeter of range $${qty(U, "V")}$.`,
+          `满偏电流为 $${qty(Ig, "µA")}$ 的表头通过大阻值滑动变阻器调到满偏。再把电阻箱与表头并联，电阻箱的 ${dials(Rbox)["zh-CN"]} 时指针恰好半偏。之后要把这个表头改装成量程为 $${qty(U, "V")}$ 的电压表。`,
         ),
       },
       [
@@ -74,14 +92,18 @@ const halfKp: KnowledgePointDef = {
                   "半偏时电阻箱与表头的电流相等，二者电阻相等。",
                 ),
               },
+              {
+                value: dialSum(Rbox),
+                why: t("Multiply each dial's number by the factor of its dial, then add.", "每个旋钮的示数要乘以所在挡的倍率，再相加。"),
+              },
             ],
             solution: t(
-              `With the rheostat large, the total current stays nearly $I_g$. Half goes through the galvanometer and half through the box, which share the same voltage, so
+              `The box reads the sum of each dial's number times its factor: $${qty(Rbox, "Ω")}$. With the rheostat large, the total current stays nearly $I_g$. Half goes through the galvanometer and half through the box, which share the same voltage, so
 
 $$r_g = R_{\\text{box}} = ${qty(Rbox, "Ω")}.$$
 
 **Check.** The true value is slightly larger, since connecting the box raises the total current a little. ✓`,
-              `滑动变阻器阻值很大，总电流几乎仍为 $I_g$。表头与电阻箱各分一半电流，两端电压相同，所以
+              `电阻箱的读数是各旋钮示数乘以倍率之和：$${qty(Rbox, "Ω")}$。滑动变阻器阻值很大，总电流几乎仍为 $I_g$。表头与电阻箱各分一半电流，两端电压相同，所以
 
 $$r_g = R_{\\text{箱}} = ${qty(Rbox, "Ω")}.$$
 
@@ -144,8 +166,8 @@ const halfHarderKp: KnowledgePointDef = {
     return multistep(
       {
         prompt: t(
-          `A voltmeter of range $${qty(Uv, "V")}$ is in series with a resistance box across a divider that holds a nearly constant voltage. With the box at zero the voltmeter reads full scale; it reads half scale when the box is at $${qty(Rbox, "Ω")}$. The voltmeter's range is then to be made $${k}$ times larger.`,
-          `量程为 $${qty(Uv, "V")}$ 的电压表与电阻箱串联，接在输出电压几乎不变的分压电路上。电阻箱为零时电压表满偏；电阻箱调到 $${qty(Rbox, "Ω")}$ 时电压表半偏。之后要把电压表的量程扩大为原来的 $${k}$ 倍。`,
+          `A voltmeter of range $${qty(Uv, "V")}$ is in series with a resistance box across a divider that holds a nearly constant voltage. With the box at zero the voltmeter reads full scale; it reads half scale when the box is set to ${dials(Rbox).en}. The voltmeter's range is then to be made $${k}$ times larger.`,
+          `量程为 $${qty(Uv, "V")}$ 的电压表与电阻箱串联，接在输出电压几乎不变的分压电路上。电阻箱为零时电压表满偏；电阻箱调到 ${dials(Rbox)["zh-CN"]} 时电压表半偏。之后要把电压表的量程扩大为原来的 $${k}$ 倍。`,
         ),
       },
       [
@@ -162,14 +184,18 @@ const halfHarderKp: KnowledgePointDef = {
                   "半偏时电阻箱与电压表分得的电压相等，二者电阻相等。",
                 ),
               },
+              {
+                value: dialSum(Rbox),
+                why: t("Multiply each dial's number by the factor of its dial, then add.", "每个旋钮的示数要乘以所在挡的倍率，再相加。"),
+              },
             ],
             solution: t(
-              `The divider's voltage stays $${Uv}\\ \\mathrm{V}$. At half scale the voltmeter takes $${show(n(Uv).div(n(2)))}\\ \\mathrm{V}$ and the box the same, with the same current through both, so
+              `The box reads the sum of each dial's number times its factor: $${qty(Rbox, "Ω")}$. The divider's voltage stays $${Uv}\\ \\mathrm{V}$. At half scale the voltmeter takes $${show(n(Uv).div(n(2)))}\\ \\mathrm{V}$ and the box the same, with the same current through both, so
 
 $$R_V = R_{\\text{box}} = ${qty(Rbox, "Ω")}.$$
 
 **Check.** In fact the divider's voltage rises a little when the box is added, so the box takes slightly more than half, and the measurement is slightly too large. ✓`,
-              `分压电路的输出电压保持 $${Uv}\\ \\mathrm{V}$。半偏时电压表分得 $${show(n(Uv).div(n(2)))}\\ \\mathrm{V}$，电阻箱也分得同样多，电流相同，所以
+              `电阻箱的读数是各旋钮示数乘以倍率之和：$${qty(Rbox, "Ω")}$。分压电路的输出电压保持 $${Uv}\\ \\mathrm{V}$。半偏时电压表分得 $${show(n(Uv).div(n(2)))}\\ \\mathrm{V}$，电阻箱也分得同样多，电流相同，所以
 
 $$R_V = R_{\\text{箱}} = ${qty(Rbox, "Ω")}.$$
 

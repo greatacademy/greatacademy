@@ -269,36 +269,52 @@ const sizeOfThePair: KnowledgePointDef = {
   generate(rng) {
     const p = rng.cycle(pushPairs);
     const [m1, m2] = rng.pick(p.m);
-    const f = rng.pick([60, 90, 120, 150, 180, 240]);
+    // The push is given by the acceleration it gives the pushed body, so the prompt never states the force asked for.
+    const ab = Q.parse(rng.pick(["0.2", "0.3", "0.4", "0.5", "0.6", "0.8"]));
     const lightFirst = rng.bool();
     const [a, b] = lightFirst ? [0, 1] : [1, 0];
     const [ma, mb] = lightFirst ? [m1, m2] : [m2, m1];
+    const f = Q.of(mb).mul(ab);
     return quantityProblem({
       prompt: t(
-        `On smooth ice, ${p.en[a]} of mass $${qty(ma, "kg")}$ pushes ${p.en[b]} of mass $${qty(mb, "kg")}$ with a force of $${qty(f, "N")}$. How large is the force on ${p.en[a]}?`,
-        `在光滑的冰面上，质量为 $${qty(ma, "kg")}$ 的${p.zh[a]}用 $${qty(f, "N")}$ 的力推质量为 $${qty(mb, "kg")}$ 的${p.zh[b]}。${p.zh[a]}受到的力有多大？`,
+        `On smooth ice, ${p.en[a]} of mass $${qty(ma, "kg")}$ pushes ${p.en[b]} of mass $${qty(mb, "kg")}$, which accelerates at $${qty(ab, "m/s^2")}$ while they push. How large is the force on ${p.en[a]}?`,
+        `在光滑的冰面上，质量为 $${qty(ma, "kg")}$ 的${p.zh[a]}推质量为 $${qty(mb, "kg")}$ 的${p.zh[b]}，推的过程中${p.zh[b]}的加速度为 $${qty(ab, "m/s^2")}$。${p.zh[a]}受到的力有多大？`,
       ),
       answer: f,
       unit: "N",
       mistakes: [
-        { value: Q.of(f).mul(Q.of(ma)).div(Q.of(mb)), why: smaller },
-        { value: Q.of(f).mul(Q.of(mb)).div(Q.of(ma)), why: smaller },
+        {
+          value: Q.of(ma).mul(ab),
+          why: t(
+            `The push gives ${p.en[b]} its acceleration, so it is ${p.en[b]}'s mass times it; the force on ${p.en[a]} is its partner, equal in size.`,
+            `推力使${p.zh[b]}产生加速度，所以等于${p.zh[b]}的质量乘以加速度；${p.zh[a]}受到的力是它的反作用力，大小相等。`,
+          ),
+        },
+        {
+          value: Q.of(ma + mb).mul(ab),
+          why: t(
+            `Only the push acts on ${p.en[b]} along the ice, so use ${p.en[b]}'s own mass, not the total.`,
+            `沿冰面方向只有推力作用在${p.zh[b]}上，所以要用${p.zh[b]}自己的质量，而不是总质量。`,
+          ),
+        },
         {
           value: 0,
           why: t("Pushing always brings a push back: the forces come in pairs.", "推别人时自己也一定受到推力：力总是成对出现。"),
         },
       ],
       solution: t(
-        `By the third law, the force on the one who pushes is the partner of the push: equal in size and opposite in direction, whatever the masses.
+        `The push is the only horizontal force on ${p.en[b]}, so by the second law it is
+$$F = m a = ${show(mb)} \\times ${show(ab)} = ${qty(f, "N")}.$$
 
-$$F = ${qty(f, "N")}.$$
+By the third law, the force on ${p.en[a]} is the partner of this push: equal in size and opposite in direction, whatever the masses, so it is $${qty(f, "N")}$.
 
-**Check.** The masses only change the effects: each accelerates at $\\frac{F}{m}$, so the lighter one moves off faster, but the forces are the same. ✓`,
-        `由牛顿第三定律，施力者受到的力是推力的反作用力：无论质量如何，大小相等、方向相反。
+**Check.** ${smaller.en} The masses only change the effects: each body accelerates at $\\frac{F}{m}$ with its own mass, but the forces are the same. ✓`,
+        `推力是${p.zh[b]}在水平方向上受到的唯一的力，由牛顿第二定律，
+$$F = m a = ${show(mb)} \\times ${show(ab)} = ${qty(f, "N")}.$$
 
-$$F = ${qty(f, "N")}.$$
+由牛顿第三定律，${p.zh[a]}受到的力是这个推力的反作用力：无论质量如何，大小相等、方向相反，所以是 $${qty(f, "N")}$。
 
-**检验。** 质量只影响效果：两者的加速度都是 $\\frac{F}{m}$，较轻的那个运动得更快，但两个力相等。✓`,
+**检验。** ${smaller["zh-CN"]}质量只影响效果：两者的加速度都用各自的质量算，是 $\\frac{F}{m}$，但两个力相等。✓`,
       ),
     });
   },
@@ -525,15 +541,23 @@ $$f_{\\text{静}} = \\text{推力}.$$
     const mus = Q.parse(rng.pick(["0.4", "0.5", "0.6"]));
     const n = m.mul(g);
     const max = mus.mul(n);
-    const push = Q.of(Math.floor((max.toNumber() * rng.pick([0.3, 0.5, 0.6, 0.75])) / 10) * 10);
+    const total = Math.floor((max.toNumber() * rng.pick([0.3, 0.5, 0.6, 0.75])) / 10) * 10;
+    // Two pushes the same way, so the prompt never states the friction asked for.
+    const p1 = Math.ceil((total * 0.6) / 10) * 10;
+    const p2 = total - p1;
+    const push = Q.of(total);
     return quantityProblem({
       prompt: t(
-        `A crate of mass $${qty(m, "kg")}$ rests on a level floor; the coefficient of static friction between them is $${show(mus)}$. The crate is pushed horizontally with $${qty(push, "N")}$ and does not move. Taking $g = ${qty(g, "N/kg")}$, what is the friction on it?`,
-        `质量为 $${qty(m, "kg")}$ 的木箱静止在水平地面上，它们之间的静摩擦因数为 $${show(mus)}$。用 $${qty(push, "N")}$ 的力水平推木箱，木箱没有动。取 $g = ${qty(g, "N/kg")}$，木箱受到的摩擦力是多少？`,
+        `A crate of mass $${qty(m, "kg")}$ rests on a level floor; the coefficient of static friction between them is $${show(mus)}$. Two children push it horizontally in the same direction, one with $${qty(p1, "N")}$ and the other with $${qty(p2, "N")}$, and it does not move. Taking $g = ${qty(g, "N/kg")}$, what is the friction on it?`,
+        `质量为 $${qty(m, "kg")}$ 的木箱静止在水平地面上，它们之间的静摩擦因数为 $${show(mus)}$。两个孩子沿同一方向水平推木箱，一个用 $${qty(p1, "N")}$ 的力，另一个用 $${qty(p2, "N")}$ 的力，木箱没有动。取 $g = ${qty(g, "N/kg")}$，木箱受到的摩擦力是多少？`,
       ),
       answer: push,
       unit: "N",
       mistakes: [
+        {
+          value: p1 - p2,
+          why: t("The two pushes act the same way, so together they push with their sum.", "两个推力方向相同，合起来的推力是它们的和。"),
+        },
         {
           value: max,
           why: t(
@@ -550,12 +574,12 @@ $$f_{\\text{静}} = \\text{推力}.$$
         },
       ],
       solution: t(
-        `The crate stays at rest, so the resultant force on it is zero, and static friction balances the push:
+        `The two pushes act the same way, so together they push with $${show(p1)} + ${show(p2)} = ${qty(push, "N")}$. The crate stays at rest, so the resultant force on it is zero, and static friction balances the push:
 
 $$f = ${qty(push, "N")}.$$
 
 **Check.** The greatest static friction is $\\mu_s mg = ${show(mus)} \\times ${show(m)} \\times ${show(g)} ${approx(max)} ${show(max)}\\ \\mathrm{N}$, more than the push, so the crate indeed stays put. ✓`,
-        `木箱保持静止，所受合力为零，静摩擦力与推力平衡：
+        `两个推力方向相同，合起来为 $${show(p1)} + ${show(p2)} = ${qty(push, "N")}$。木箱保持静止，所受合力为零，静摩擦力与推力平衡：
 
 $$f = ${qty(push, "N")}.$$
 

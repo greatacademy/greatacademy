@@ -2266,6 +2266,41 @@ const comptonConsts = t(
   "（取 $h = 6.63 \\times 10^{-34}\\ \\mathrm{J \\cdot s}$，$m_e = 9.11 \\times 10^{-31}\\ \\mathrm{kg}$，$c = 3.0 \\times 10^{8}\\ \\mathrm{m/s}$。）",
 );
 
+/** r2 rounds a coordinate of a drawing to hundredths. */
+const r2 = (x: number) => Math.round(x * 100) / 100;
+
+/**
+ * photonPath draws a photon as a wave from a point in a direction (degrees counterclockwise from the right, y up), of
+ * the given length, wavelength and amplitude in drawing units, ending in an arrowhead.
+ */
+function photonPath(x0: number, y0: number, angle: number, length: number, wavelength: number, cls: string): string {
+  const [dx, dy] = [Math.cos(rad(angle)), -Math.sin(rad(angle))];
+  const [nx, ny] = [-dy, dx];
+  const wave = length - 12;
+  const points: string[] = [];
+  for (let s = 0; s <= wave; s += 1) {
+    const a = 5 * Math.sin((2 * Math.PI * s) / wavelength);
+    points.push(`${r2(x0 + dx * s + nx * a)},${r2(y0 + dy * s + ny * a)}`);
+  }
+  const tip: [number, number] = [x0 + dx * length, y0 + dy * length];
+  const back: [number, number] = [tip[0] - dx * 9, tip[1] - dy * 9];
+  const head = [tip, [back[0] + nx * 4, back[1] + ny * 4], [back[0] - nx * 4, back[1] - ny * 4]].map(
+    ([x, y]) => `${r2(x ?? 0)},${r2(y ?? 0)}`,
+  );
+  return `<g class="${cls}"><polyline points="${points.join(" ")}"/><line x1="${points.at(-1)?.split(",")[0]}" y1="${points.at(-1)?.split(",")[1]}" x2="${r2(back[0])}" y2="${r2(back[1])}"/><polygon points="${head.join(" ")}" fill="currentColor" stroke="none"/></g>`;
+}
+
+/**
+ * comptonFigure draws Compton scattering: a photon of wavelength λ strikes an electron at rest, leaves at θ = 55° with a
+ * visibly longer wavelength λ′, and the electron recoils below the axis at φ ≈ 62°, the angle momentum gives when the
+ * shift is small.
+ */
+const comptonFigure: Figure = fig(
+  `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 190" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" font-size="13" text-anchor="middle">${photonPath(25, 110, 0, 117, 14, "accent")}<line x1="160" y1="110" x2="275" y2="110" stroke-dasharray="4 4"/>${photonPath(150 + 8 * Math.cos(rad(55)), 110 - 8 * Math.sin(rad(55)), 55, 112, 20, "result")}<g class="action" stroke-width="2"><line x1="150" y1="110" x2="${r2(150 + 56 * Math.cos(rad(62)))}" y2="${r2(110 + 56 * Math.sin(rad(62)))}"/><polygon points="${r2(150 + 65 * Math.cos(rad(62)))},${r2(110 + 65 * Math.sin(rad(62)))} ${r2(150 + 56 * Math.cos(rad(62)) - 4 * Math.sin(rad(62)))},${r2(110 + 56 * Math.sin(rad(62)) + 4 * Math.cos(rad(62)))} ${r2(150 + 56 * Math.cos(rad(62)) + 4 * Math.sin(rad(62)))},${r2(110 + 56 * Math.sin(rad(62)) - 4 * Math.cos(rad(62)))}" fill="currentColor" stroke="none"/></g><path d="M 186 110 A 36 36 0 0 0 ${r2(150 + 36 * Math.cos(rad(55)))} ${r2(110 - 36 * Math.sin(rad(55)))}"/><path d="M 178 110 A 28 28 0 0 1 ${r2(150 + 28 * Math.cos(rad(62)))} ${r2(110 + 28 * Math.sin(rad(62)))}"/><circle cx="150" cy="110" r="4" fill="currentColor" stroke="none"/><g stroke="none" fill="currentColor" font-style="italic"><text x="75" y="96">λ</text><text x="${r2(150 + 70 * Math.cos(rad(55)) - 16 * Math.sin(rad(55)))}" y="${r2(110 - 70 * Math.sin(rad(55)) - 16 * Math.cos(rad(55)))}">λ′</text><text x="${r2(150 + 47 * Math.cos(rad(27)))}" y="${r2(110 - 47 * Math.sin(rad(27)) + 4)}">θ</text><text x="${r2(150 + 40 * Math.cos(rad(31)))}" y="${r2(110 + 40 * Math.sin(rad(31)) + 5)}">φ</text></g><text x="134" y="128" stroke="none" fill="currentColor">e⁻</text></svg>`,
+  "Compton scattering: a photon of wavelength λ comes in from the left and strikes an electron e⁻ at rest. The photon leaves at the scattering angle θ above its first direction with a longer wavelength λ′, and the electron recoils at an angle φ below it.",
+  "康普顿散射：波长为 λ 的光子从左方射来，撞上静止的电子 e⁻。光子以散射角 θ 偏离原方向向上射出，波长变长为 λ′；电子以角 φ 向下反冲。",
+);
+
 /** shiftCases are an incident wavelength in pm (0: only the shift asked) and a scattering angle in degrees. */
 const comptonShiftCases: readonly (readonly [number, number])[] = [
   [0, 90],
@@ -2285,15 +2320,24 @@ const comptonShiftCases: readonly (readonly [number, number])[] = [
 const comptonShift: KnowledgePointDef = {
   id: "compton-shift",
   title: t("The Compton shift", "康普顿位移"),
+  figures: [comptonFigure],
   explanation: t(
-    `When an X-ray photon scatters off a free electron, it gives the electron some energy and momentum, so it leaves with a **longer** wavelength. Conservation of relativistic energy and momentum gives the **Compton shift**
+    `When an X-ray photon scatters off a free electron, it gives the electron some energy and momentum, so it leaves with a **longer** wavelength.
+
+{{figure 0}}
+
+Conservation of relativistic energy and momentum gives the **Compton shift**
 
 $$\\Delta\\lambda = \\lambda' - \\lambda = \\frac{h}{m_e c}(1 - \\cos\\theta),$$
 
 where $\\theta$ is the photon's scattering angle. The constant $\\frac{h}{m_e c} \\approx 2.43\\ \\mathrm{pm}$ is the electron's **Compton wavelength**. The shift does not depend on the incident wavelength: it is $0$ straight ahead, $2.43\\ \\mathrm{pm}$ at $90^{\\circ}$, and the largest, $4.85\\ \\mathrm{pm}$, straight back.
 
 > **Watch out.** The shift is tiny, so it shows only for short wavelengths such as X-rays; for visible light it is lost.`,
-    `X 射线光子被自由电子散射时，把一部分能量和动量交给电子，所以离开时波长**变长**。由相对论能量和动量守恒得**康普顿位移**
+    `X 射线光子被自由电子散射时，把一部分能量和动量交给电子，所以离开时波长**变长**。
+
+{{figure 0}}
+
+由相对论能量和动量守恒得**康普顿位移**
 
 $$\\Delta\\lambda = \\lambda' - \\lambda = \\frac{h}{m_e c}(1 - \\cos\\theta),$$
 

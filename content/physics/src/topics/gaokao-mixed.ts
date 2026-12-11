@@ -1047,10 +1047,28 @@ $$I = I_L = \\frac{U}{R_L} = \\frac{${show(U)}}{${RL}} ${approx(IL)} ${qty(IL, "
   },
 };
 
+/** selfOnExplanation teaches the two moments of switching on, without repeating the first part's list. */
+const selfOnExplanation = t(
+  `When the switch is **closed**, a coil in parallel with a lamp sets up two different circuits, one after the other.
+
+At the **first instant** the coil's current is still zero, since it cannot jump, so the coil is like a break in the circuit: the source drives its current through the lamp alone, $I_0 = \\frac{E}{R + r}$, and the lamp lights brightly.
+
+Once the current is **steady**, the coil is just its resistance $R_L$ in parallel with the lamp. The pair has a smaller resistance $R_{\\parallel}$, the voltage across it falls to $U = \\frac{ER_{\\parallel}}{R_{\\parallel} + r}$, and the lamp's current falls to $\\frac{U}{R}$: the lamp dims.
+
+> **Watch out.** At the first instant the coil is an open circuit, not a short circuit: it carries no current, however small $R_L$ is.`,
+  `**闭合**开关时，与灯泡并联的线圈先后形成两种不同的电路。
+
+**闭合瞬间**线圈电流不能突变，仍为零，线圈相当于断路：电源的电流全部通过灯泡，$I_0 = \\frac{E}{R + r}$，灯泡很亮。
+
+电流**稳定后**，线圈只相当于与灯泡并联的电阻 $R_L$。并联电阻 $R_{\\text{并}}$ 更小，并联部分的电压降为 $U = \\frac{ER_{\\text{并}}}{R_{\\text{并}} + r}$，灯泡电流降为 $\\frac{U}{R}$：灯泡变暗。
+
+> **注意。** 闭合瞬间线圈相当于断路而不是短路：不论 $R_L$ 多小，它都没有电流。`,
+);
+
 const selfHarderKp: KnowledgePointDef = {
   id: "harder-exam-question",
   title: t("Switching on", "闭合开关时"),
-  explanation: selfExplanation,
+  explanation: selfOnExplanation,
   generate(rng) {
     const [E, r, RL, R] = rng.cycle(selfCases);
     const I0 = n(E).div(n(R).add(n(r)));

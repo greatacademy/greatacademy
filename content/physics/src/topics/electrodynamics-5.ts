@@ -1,7 +1,7 @@
-import type { KnowledgePointDef, Problem, Text, TopicDef } from "@ga/content";
+import type { Figure, KnowledgePointDef, Problem, Text, TopicDef } from "@ga/content";
 import { t } from "@ga/content";
 import type { Q } from "@ga/subject-math";
-import { qty, quantityProblem, show, toQ } from "@ga/subject-physics";
+import { graph, qty, quantityProblem, show, toQ } from "@ga/subject-physics";
 import { withCheck } from "./sound.ts";
 
 /** num reads a floating-point result as an exact Q to eight significant figures, so that tiny and huge values survive. */
@@ -50,7 +50,7 @@ interface Worked {
 }
 
 /** apart tells whether two values differ by more than a thousandth, so that a mistake never equals the answer. */
-const apart = (a: number, b: number): boolean => Math.abs(a - b) > 1e-3 * Math.max(Math.abs(a), Math.abs(b), 1e-30);
+const apart = (a: number, b: number): boolean => Math.abs(a - b) > 1e-3 * Math.max(Math.abs(a), Math.abs(b));
 
 /** quantityKP makes a knowledge point that works the case the seed selects into a quantity problem. */
 const quantityKP = <C>(id: string, title: Text, explanation: Text, cases: readonly C[], build: (c: C) => Worked): KnowledgePointDef => ({
@@ -3000,53 +3000,83 @@ const rayleighCases: readonly (readonly [number, number])[] = [
   [400, 500],
 ];
 
-const rayleighKP = quantityKP(
-  "rayleigh-scattering-between-two-wavelengths",
-  t("Rayleigh scattering at two wavelengths", "两种波长的瑞利散射"),
-  both(
-    scatterIntro,
-    `A bound electron driven well below its resonance moves with an amplitude nearly independent of frequency, so its acceleration, and the field it radiates, grow as $\\omega^{2}$. The scattered power grows as $\\omega^{4}$:
+/**
+ * rayleighFigure draws Rayleigh scattering across the visible: the scattered power, relative to red light of 700 nm,
+ * against frequency, growing as ω⁴ to about 9.4 times as much at violet light of 400 nm.
+ */
+const rayleighFigure: Figure = {
+  svg: graph({ xMax: 8, xStep: 1, yMin: 0, yMax: 10, yStep: 2, xName: "f/(10¹⁴ Hz)", yName: "P/P₇₀₀" }, [
+    {
+      kind: "line",
+      points: Array.from({ length: 41 }, (_, i): [number, number] => {
+        const f = (7.49 * i) / 40;
+        return [f, (f / 4.28) ** 4];
+      }),
+      accent: true,
+    },
+    { kind: "point", at: [4.28, 1], label: "700 nm", dir: "se" },
+    { kind: "point", at: [7.49, (7.49 / 4.28) ** 4], label: "400 nm", dir: "w" },
+  ]),
+  alt: t(
+    "The power a bound electron scatters, relative to red light of 700 nm, against the frequency f in units of 10¹⁴ Hz. The curve rises as f⁴: 1 at 700 nm (4.28 × 10¹⁴ Hz) and about 9.4 at violet light of 400 nm (7.49 × 10¹⁴ Hz).",
+    "束缚电子散射的功率（以 700 nm 红光为 1）随频率 f（单位 10¹⁴ Hz）的变化。曲线按 f⁴ 上升：700 nm（4.28 × 10¹⁴ Hz）处为 1，400 nm 紫光（7.49 × 10¹⁴ Hz）处约为 9.4。",
+  ),
+};
+
+const rayleighKP: KnowledgePointDef = {
+  ...quantityKP(
+    "rayleigh-scattering-between-two-wavelengths",
+    t("Rayleigh scattering at two wavelengths", "两种波长的瑞利散射"),
+    both(
+      scatterIntro,
+      `A bound electron driven well below its resonance moves with an amplitude nearly independent of frequency, so its acceleration, and the field it radiates, grow as $\\omega^{2}$. The scattered power grows as $\\omega^{4}$:
 
 $$\\frac{P_1}{P_2} = \\left(\\frac{\\omega_1}{\\omega_2}\\right)^{4} = \\left(\\frac{\\lambda_2}{\\lambda_1}\\right)^{4}.$$
 
 That is why the sky is blue and the setting Sun red: blue light is scattered several times more strongly than red.
 
+{{figure 0}}
+
 > **Watch out.** The power goes as the **fourth** power, and shorter wavelengths scatter **more**.`,
-    `在远低于共振频率处被驱动的束缚电子，振幅几乎与频率无关，所以它的加速度以及辐射的场按 $\\omega^{2}$ 增大，散射功率按 $\\omega^{4}$ 增大：
+      `在远低于共振频率处被驱动的束缚电子，振幅几乎与频率无关，所以它的加速度以及辐射的场按 $\\omega^{2}$ 增大，散射功率按 $\\omega^{4}$ 增大：
 
 $$\\frac{P_1}{P_2} = \\left(\\frac{\\omega_1}{\\omega_2}\\right)^{4} = \\left(\\frac{\\lambda_2}{\\lambda_1}\\right)^{4}。$$
 
 所以天空是蓝的，落日是红的：蓝光被散射的强度是红光的好几倍。
 
+{{figure 0}}
+
 > **注意。** 功率按**四**次方变化，波长越短散射越**强**。`,
+    ),
+    rayleighCases,
+    ([l1, l2]) => {
+      const value = (l2 / l1) ** 4;
+      return {
+        prompt: t(
+          `Air molecules scatter sunlight by Rayleigh scattering. How many times more strongly is light of $${l1}\\ \\mathrm{nm}$ scattered than light of $${l2}\\ \\mathrm{nm}$, at the same intensity?`,
+          `空气分子以瑞利散射散射阳光。强度相同时，$${l1}\\ \\mathrm{nm}$ 的光被散射的强度是 $${l2}\\ \\mathrm{nm}$ 的光的几倍？`,
+        ),
+        answer: value,
+        unit: "",
+        mistakes: [
+          miss((l2 / l1) ** 2, "The field goes as ω², so the power goes as ω⁴.", "场按 ω² 变化，功率按 ω⁴ 变化。"),
+          miss(l2 / l1, "Rayleigh scattering goes as the fourth power of frequency.", "瑞利散射按频率的四次方变化。"),
+          miss((l1 / l2) ** 4, "Shorter wavelengths scatter more, so the ratio is above 1.", "波长越短散射越强，比值大于 1。"),
+          miss((l2 / l1) ** 3, "The power goes as ω⁴, not ω³.", "功率按 ω⁴ 变化，不是 ω³。"),
+        ],
+        reason: t(
+          `$$\\frac{P_{${l1}}}{P_{${l2}}} = \\left(\\frac{${l2}}{${l1}}\\right)^{4} = (${sh(l2 / l1, 4)})^{4} = ${sh(value)}.$$`,
+          `$$\\frac{P_{${l1}}}{P_{${l2}}} = \\left(\\frac{${l2}}{${l1}}\\right)^{4} = (${sh(l2 / l1, 4)})^{4} = ${sh(value)}。$$`,
+        ),
+        check: t(
+          `The two wavelengths differ by a factor $${sh(l2 / l1)}$; raising it to the fourth power gives the larger ratio $${sh(value)}$, and the shorter wavelength wins. ✓`,
+          `两波长相差 $${sh(l2 / l1)}$ 倍，四次方后得到更大的比值 $${sh(value)}$，较短的波长散射更强。✓`,
+        ),
+      };
+    },
   ),
-  rayleighCases,
-  ([l1, l2]) => {
-    const value = (l2 / l1) ** 4;
-    return {
-      prompt: t(
-        `Air molecules scatter sunlight by Rayleigh scattering. How many times more strongly is light of $${l1}\\ \\mathrm{nm}$ scattered than light of $${l2}\\ \\mathrm{nm}$, at the same intensity?`,
-        `空气分子以瑞利散射散射阳光。强度相同时，$${l1}\\ \\mathrm{nm}$ 的光被散射的强度是 $${l2}\\ \\mathrm{nm}$ 的光的几倍？`,
-      ),
-      answer: value,
-      unit: "",
-      mistakes: [
-        miss((l2 / l1) ** 2, "The field goes as ω², so the power goes as ω⁴.", "场按 ω² 变化，功率按 ω⁴ 变化。"),
-        miss(l2 / l1, "Rayleigh scattering goes as the fourth power of frequency.", "瑞利散射按频率的四次方变化。"),
-        miss((l1 / l2) ** 4, "Shorter wavelengths scatter more, so the ratio is above 1.", "波长越短散射越强，比值大于 1。"),
-        miss((l2 / l1) ** 3, "The power goes as ω⁴, not ω³.", "功率按 ω⁴ 变化，不是 ω³。"),
-      ],
-      reason: t(
-        `$$\\frac{P_{${l1}}}{P_{${l2}}} = \\left(\\frac{${l2}}{${l1}}\\right)^{4} = (${sh(l2 / l1, 4)})^{4} = ${sh(value)}.$$`,
-        `$$\\frac{P_{${l1}}}{P_{${l2}}} = \\left(\\frac{${l2}}{${l1}}\\right)^{4} = (${sh(l2 / l1, 4)})^{4} = ${sh(value)}。$$`,
-      ),
-      check: t(
-        `The two wavelengths differ by a factor $${sh(l2 / l1)}$; raising it to the fourth power gives the larger ratio $${sh(value)}$, and the shorter wavelength wins. ✓`,
-        `两波长相差 $${sh(l2 / l1)}$ 倍，四次方后得到更大的比值 $${sh(value)}$，较短的波长散射更强。✓`,
-      ),
-    };
-  },
-);
+  figures: [rayleighFigure],
+};
 
 /** scatteringOfRadiationByCharges teaches Thomson scattering by free charges and Rayleigh scattering by molecules. */
 export const scatteringOfRadiationByCharges: TopicDef = {
