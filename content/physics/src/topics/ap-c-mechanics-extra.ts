@@ -963,11 +963,16 @@ const curveFigure = (at_: number, ac: number) => {
   const [px, py] = [cx + R * Math.cos(deg(50)), cy - R * Math.sin(deg(50))];
   const tx = -Math.sin(deg(50));
   const ty = -Math.cos(deg(50));
-  const s = 55 / Math.max(at_, ac);
+  const s = 55 / Math.max(Math.abs(at_), ac);
   const [ux, uy] = [(cx - px) / R, (cy - py) / R];
-  const tipT: Point = [px + tx * at_ * s, py + ty * at_ * s];
-  const tipC: Point = [px + ux * ac * s, py + uy * ac * s];
-  const tipA: Point = [px + tx * at_ * s + ux * ac * s, py + ty * at_ * s + uy * ac * s];
+  const lt = Math.sign(at_) * Math.max(34, Math.abs(at_) * s);
+  const lc = Math.max(34, ac * s);
+  const tipT: Point = [px + tx * lt, py + ty * lt];
+  const tipC: Point = [px + ux * lc, py + uy * lc];
+  const tipA: Point = [px + tx * lt + ux * lc, py + ty * lt + uy * lc];
+  const sg = Math.sign(at_);
+  const la = Math.hypot(lt, lc);
+  const put = (dx: number, dy: number, text: string) => label(px + dx, py + dy + 4, text);
   const arrow = (to: Point, w: number, dash = "") =>
     `<path d="M${r2(px)} ${r2(py)} L${r2(to[0])} ${r2(to[1])}" stroke-width="${w}"${dash}/>${arrowHead(to[0], to[1], to[0] - px, to[1] - py)}`;
   const body = [
@@ -978,15 +983,15 @@ const curveFigure = (at_: number, ac: number) => {
     label(r2(cx + 0.3 * (px - cx) + 10), r2(cy + 0.3 * (py - cy) + 8), "r"),
     `<circle cx="${r2(px)}" cy="${r2(py)}" r="5" fill="currentColor" stroke="none"/>`,
     arrow(tipT, 1.5),
-    label(tipT[0] - 8, tipT[1] - 6, 'a<tspan dy="3" font-size="10">t</tspan>'),
+    put(sg * tx * (Math.abs(lt) + 10) - ux * 12, sg * ty * (Math.abs(lt) + 10) - uy * 12, 'a<tspan dy="3" font-size="10">t</tspan>'),
     arrow(tipC, 1.5),
-    label(tipC[0] + 4, tipC[1] + 16, 'a<tspan dy="3" font-size="10">c</tspan>'),
+    put(ux * (lc + 6) - sg * tx * 16, uy * (lc + 6) - sg * ty * 16, 'a<tspan dy="3" font-size="10">c</tspan>'),
     `<path d="M${r2(tipT[0])} ${r2(tipT[1])} L${r2(tipA[0])} ${r2(tipA[1])} M${r2(tipC[0])} ${r2(tipC[1])} L${r2(tipA[0])} ${r2(tipA[1])}" stroke-width="1" stroke-dasharray="3 3"/>`,
     arrow(tipA, 2.5),
-    label(tipA[0] - 10, tipA[1] - 4, "a", "end"),
-    label(px - ux * 16 + 34 * tx - ux * 10, py - uy * 16 + 34 * ty - uy * 10 + 4, "v"),
-    `<path d="M${r2(px - ux * 16)} ${r2(py - uy * 16)} L${r2(px - ux * 16 + 30 * tx)} ${r2(py - uy * 16 + 30 * ty)}" stroke-width="1"/>`,
-    arrowHead(px - ux * 16 + 30 * tx, py - uy * 16 + 30 * ty, tx, ty),
+    put((tipA[0] - px) * (1 + 12 / la), (tipA[1] - py) * (1 + 12 / la), "a"),
+    put(-ux * 28 + 36 * tx, -uy * 28 + 36 * ty, "v"),
+    `<path d="M${r2(px - ux * 26)} ${r2(py - uy * 26)} L${r2(px - ux * 26 + 26 * tx)} ${r2(py - uy * 26 + 26 * ty)}" stroke-width="1"/>`,
+    arrowHead(px - ux * 26 + 26 * tx, py - uy * 26 + 26 * ty, tx, ty),
   ].join("");
   return fig(
     svg(230, 175, body),
@@ -1084,7 +1089,7 @@ $$a = \\sqrt{a_t^2 + a_c^2}。$$
           ),
         ),
       }),
-      figure: curveFigure(Math.abs(c.at), ac),
+      figure: curveFigure(c.at, ac),
     };
   },
 };
@@ -1273,7 +1278,7 @@ $$\\tan\\varphi = \\frac{a_c}{|a_t|} = \\frac{v^2}{r|a_t|}；$$
           ),
         ),
       }),
-      figure: curveFigure(Math.abs(c.at), ac),
+      figure: curveFigure(c.at, ac),
     };
   },
 };
@@ -1495,14 +1500,14 @@ const shellFigure = (R: number, x2: number, back: boolean) => {
     `<circle cx="${r2(top[0])}" cy="${r2(top[1])}" r="5" fill="currentColor" stroke="none"/>`,
     back ? label(X(R / 4) + 14, y0 - H * 0.75 + 22, "1") : label(top[0] - 10, y0 - 20, "1"),
     label(X(x2) - 4, y0 - 24, "2"),
-    label(X(R), y0 + 16, "cm"),
+    label(X(R), y0 + 16, "C"),
     `<circle cx="${r2(X(R))}" cy="${y0}" r="2.5" fill="currentColor" stroke="none"/>`,
     label(X(0), y0 + 16, "O"),
   ].join("");
   return fig(
     svg(340, 170, body),
-    `A shell fired from O bursts at the top of its path into two pieces: piece 1 ${back ? "flies back along the path to O" : "falls straight down"}, and piece 2 lands beyond the point marked cm, where the unburst shell would have landed.`,
-    `从 O 点射出的炮弹在最高点炸成两块：碎片 1 ${back ? "沿原路飞回 O 点" : "竖直落下"}，碎片 2 落在 cm 点之外；cm 点是炮弹不爆炸时的落点。`,
+    `A shell fired from O bursts at the top of its path into two pieces: piece 1 ${back ? "flies back along the path to O" : "falls straight down"}, and piece 2 lands beyond C, the landing point of the centre of mass, where the unburst shell would have landed.`,
+    `从 O 点射出的炮弹在最高点炸成两块：碎片 1 ${back ? "沿原路飞回 O 点" : "竖直落下"}，碎片 2 落在 C 点之外；C 点是质心的落点，也就是炮弹不爆炸时的落点。`,
   );
 };
 
@@ -1552,8 +1557,8 @@ $$MR = m_1x_1 + m_2x_2 \\quad\\Rightarrow\\quad x_2 = \\frac{MR - m_1x_1}{m_2}�
     return {
       ...quantityProblem({
         prompt: t(
-          `A shell is fired at $${c.v0}\\ \\mathrm{m/s}$ at $${c.th}^\\circ$ above level ground. At the top of its path it bursts into two pieces; one, with $${pct}\\%$ of the mass, ${what.en}. How far from the gun does the other piece land? Ignore air resistance. ${takeG.en}`,
-          `炮弹以 $${c.v0}\\ \\mathrm{m/s}$、仰角 $${c.th}^\\circ$ 从水平地面射出。它在最高点炸成两块；其中质量占 $${pct}\\%$ 的一块${what["zh-CN"]}。另一块落在离炮多远处？不计空气阻力。${takeG["zh-CN"]}`,
+          `A shell is fired at $${c.v0}\\ \\mathrm{m/s}$ at $${c.th}^\\circ$ above level ground. At the top of its path it bursts into two pieces; one, with $${pct}\\%$ of the mass, ${what.en}. How far from the gun does the other piece land? In the figure, C marks the centre of mass of the pieces when they land. Ignore air resistance. ${takeG.en}`,
+          `炮弹以 $${c.v0}\\ \\mathrm{m/s}$、仰角 $${c.th}^\\circ$ 从水平地面射出。它在最高点炸成两块；其中质量占 $${pct}\\%$ 的一块${what["zh-CN"]}。另一块落在离炮多远处？图中 C 标出碎片落地时的质心。不计空气阻力。${takeG["zh-CN"]}`,
         ),
         answer: fq(x2),
         unit: "m",

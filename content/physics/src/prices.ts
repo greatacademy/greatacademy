@@ -740,7 +740,7 @@ export const PRICES: Readonly<Record<string, number>> = {
   "acceleration-depending-on-position-or-speed": 11,
   "motion-in-a-plane-with-calculus": 10,
   "tangential-and-centripetal-acceleration": 12,
-  "motion-of-the-centre-of-mass": 13,
+  "motion-of-the-centre-of-mass": 14,
   "systems-with-mass-flow": 12,
   "rotation-with-varying-angular-acceleration": 11,
   "work-and-power-of-a-torque": 10,
