@@ -904,6 +904,14 @@ import {
   timeDilation,
 } from "./topics/relativity-and-energy.ts";
 import {
+  buoyancyExperimentMiddle,
+  convexLensExperimentMiddle,
+  inducedCurrentDirectionExperiment,
+  linearizingExperimentalData,
+  seriesAndParallelExperimentMiddle,
+  solenoidFieldExperimentMiddle,
+} from "./topics/required-experiments.ts";
+import {
   angularMomentum,
   centreOfMass,
   momentOfInertia,
@@ -2051,6 +2059,12 @@ export const physics: SubjectDef = {
     thePoleAndBarnParadox,
     criticalDensityAndTheFateOfTheUniverse,
     interferenceOneParticleAtATime,
+    convexLensExperimentMiddle,
+    seriesAndParallelExperimentMiddle,
+    inducedCurrentDirectionExperiment,
+    linearizingExperimentalData,
+    buoyancyExperimentMiddle,
+    solenoidFieldExperimentMiddle,
     freeBodyDiagrams,
   ],
   courses: physicsCourses,

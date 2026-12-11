@@ -103,6 +103,7 @@ export const physicsCourses: readonly CourseDef[] = [
             topics: [
               "convex-and-concave-lenses",
               "images-by-a-convex-lens",
+              "convex-lens-experiment-middle",
               "cameras-projectors-and-magnifiers",
               "the-eye-and-correcting-sight",
               "microscopes-and-telescopes-middle",
@@ -183,6 +184,7 @@ export const physicsCourses: readonly CourseDef[] = [
             title: t("Buoyancy and floating", "浮力与物体的浮沉"),
             topics: [
               "buoyancy-by-weighing",
+              "buoyancy-experiment-middle",
               "archimedes-principle-middle",
               "floating-and-sinking-middle",
               "density-by-weighing-in-liquids-middle",
@@ -271,6 +273,7 @@ export const physicsCourses: readonly CourseDef[] = [
             topics: [
               "current-and-ammeter-middle",
               "voltage-middle",
+              "series-and-parallel-experiment-middle",
               "resistance-middle",
               "properties-of-materials-middle",
               "reading-circuit-diagrams-middle",
@@ -341,6 +344,7 @@ export const physicsCourses: readonly CourseDef[] = [
             topics: [
               "magnets-middle",
               "current-and-magnetism-middle",
+              "solenoid-field-experiment-middle",
               "electric-motors-middle",
               "electromagnetic-induction-middle",
               "electromagnet-strength-middle",
@@ -1037,7 +1041,15 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Induction", "电磁感应"),
-            topics: ["faradays-law", "lenzs-law", "motional-emf", "rods-on-rails", "rotating-rod-emf", "voltages-in-induction-circuits"],
+            topics: [
+              "faradays-law",
+              "lenzs-law",
+              "induced-current-direction-experiment",
+              "motional-emf",
+              "rods-on-rails",
+              "rotating-rod-emf",
+              "voltages-in-induction-circuits",
+            ],
           },
           {
             title: t("Induction effects", "自感、互感与涡流"),
@@ -1489,7 +1501,10 @@ export const physicsCourses: readonly CourseDef[] = [
       {
         title: t("Oscillations", "振动"),
         modules: [
-          { title: t("Simple harmonic motion", "简谐运动"), topics: ["simple-harmonic-motion", "mass-on-a-spring", "simple-pendulum"] },
+          {
+            title: t("Simple harmonic motion", "简谐运动"),
+            topics: ["simple-harmonic-motion", "mass-on-a-spring", "simple-pendulum", "linearizing-experimental-data"],
+          },
           {
             title: t("Energy, graphs and resonance", "能量、图像与共振"),
             topics: ["energy-in-shm", "displacement-time-graphs-of-shm", "damping-and-resonance"],
@@ -1876,7 +1891,14 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Simple harmonic motion", "简谐运动"),
-            topics: ["simple-harmonic-motion", "mass-on-a-spring", "simple-pendulum", "energy-in-shm", "vertical-spring-oscillator"],
+            topics: [
+              "simple-harmonic-motion",
+              "mass-on-a-spring",
+              "simple-pendulum",
+              "linearizing-experimental-data",
+              "energy-in-shm",
+              "vertical-spring-oscillator",
+            ],
           },
           {
             title: t("Oscillators with calculus", "用微积分描述振动"),

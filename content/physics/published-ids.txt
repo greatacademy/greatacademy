@@ -77,6 +77,7 @@ topic brownian-motion-and-the-einstein-relation avogadros-number-from-brownian-m
 topic bulk-and-shear-moduli compression-by-pressure shear-strain-under-a-sideways-force youngs-shear-or-bulk-modulus
 topic buoyancy density-from-weighing-in-water spring-balance-reading-in-a-liquid upthrust-on-a-submerged-body
 topic buoyancy-by-weighing buoyant-force-by-weighing buoyant-force-from-pressures what-buoyancy-depends-on
+topic buoyancy-experiment-middle buoyant-force-from-two-readings conclusions-of-the-buoyancy-experiment controlled-variables-in-the-buoyancy-experiment
 topic calculus-kinematics acceleration-as-a-second-derivative displacement-as-an-integral velocity-as-a-derivative
 topic calculus-of-variations shortest-path-on-a-cylinder the-euler-lagrange-equation time-down-a-brachistochrone
 topic cameras-projectors-and-magnifiers camera-projector-or-magnifier making-the-image-larger-or-smaller
@@ -137,6 +138,7 @@ topic continuity-equation speed-in-a-narrower-pipe time-to-fill-a-tank volume-fl
 topic convection-and-radiation conduction-convection-or-radiation convection-and-radiation-in-everyday-life radiated-power-and-temperature
 topic converting-speed-units comparing-speeds-in-different-units kilometres-per-hour-to-metres-per-second metres-per-second-to-kilometres-per-hour
 topic convex-and-concave-lenses converging-or-diverging focal-length-from-the-sun three-special-rays
+topic convex-lens-experiment-middle focal-length-from-the-optical-bench reading-the-data-of-the-lens-experiment setting-up-the-lens-experiment
 topic cosmic-microwave-background cooling-of-the-universe evidence-for-the-big-bang wiens-displacement-law
 topic cosmic-velocities cosmic-velocities-and-geostationary-satellites first-cosmic-velocity height-of-a-synchronous-orbit
 topic coulombs-law changing-the-charges-or-distance distance-for-a-coulomb-force force-between-two-charges
@@ -487,6 +489,7 @@ topic impulse average-force-from-change-of-momentum impulse-from-a-force-time-gr
 topic impulse-by-integration impulse-from-a-force-time-graph impulse-of-a-varying-force speed-from-a-varying-force
 topic inaccurate-thermometers-middle reading-of-a-faulty-thermometer-middle true-temperature-from-a-faulty-thermometer-middle where-a-faulty-thermometer-is-right-middle
 topic inclined-planes-middle force-on-a-smooth-slope-middle friction-on-a-slope-middle uses-of-inclined-planes-middle
+topic induced-current-direction-experiment conclusions-of-the-induced-current-experiment field-of-the-induced-current preparing-the-induced-current-experiment
 topic inductance-and-rl-circuits current-in-an-rl-circuit energy-in-an-inductor inductance-of-a-solenoid
 topic induction-experiment-middle conclusions-from-the-induction-experiment deflection-direction-in-the-induction-experiment deflection-size-in-the-induction-experiment
 topic induction-graphs direction-of-the-induced-current emf-from-a-flux-time-graph emf-while-a-loop-crosses-a-field
@@ -540,6 +543,7 @@ topic levers-middle kinds-of-levers lever-balance-condition moment-arm-of-a-forc
 topic limits-of-newtonian-mechanics range-of-newtonian-mechanics tiny-relativistic-effects which-theory-applies
 topic line-integrals-and-the-curl-of-e constant-that-makes-a-field-curl-free curl-of-a-trial-field potential-difference-along-any-path
 topic linear-and-quadratic-drag drag-on-a-projectile speed-at-a-time-with-linear-drag terminal-speed-with-quadratic-drag
+topic linearizing-experimental-data a-quantity-from-the-slope choosing-what-to-plot intercepts-and-errors-in-a-linear-graph
 topic liquefying-gases-middle cooling-or-compressing-middle how-a-refrigerator-works-middle separating-liquid-air-middle
 topic liquid-pressure-in-containers-middle force-of-a-liquid-on-the-base pressure-on-the-table turning-a-closed-container-over
 topic liquid-pressure-middle connected-vessels features-of-liquid-pressure liquid-pressure-at-a-depth
@@ -800,6 +804,7 @@ topic sensors a-sensor-in-a-potential-divider sensing-elements sensors-in-circui
 topic separation-of-variables fourier-series-for-the-boundary how-far-a-mode-reaches separable-solutions-in-a-slot
 topic separation-of-variables-in-cylindrical-coordinates charge-on-a-cylinder-in-a-uniform-field field-beside-a-cylinder-in-a-uniform-field field-inside-a-dielectric-cylinder
 topic sequential-stern-gerlach-experiments a-spin-sent-through-a-tilted-magnet an-unpolarized-beam-through-two-magnets three-magnets-in-a-row
+topic series-and-parallel-experiment-middle currents-in-the-parallel-circuit-experiment method-of-the-circuit-experiments voltages-in-the-series-circuit-experiment
 topic series-circuits resistors-in-series series-circuit-from-a-reading voltage-divider
 topic shadows-and-eclipses-middle how-a-shadow-changes-middle shadow-length-from-a-lamp-middle solar-or-lunar-eclipse-middle
 topic ship-locks-and-connected-vessels-middle how-a-ship-lock-works pressure-difference-on-a-lock-gate two-liquids-in-a-u-tube
@@ -817,6 +822,7 @@ topic small-oscillations-about-equilibrium frequency-of-small-oscillations kinds
 topic snells-law angle-of-refraction refractive-index-from-angles towards-or-away-from-the-normal
 topic soap-film-between-two-rings area-of-a-soap-film neck-radius-of-a-soap-film widest-gap-for-a-soap-film
 topic solar-energy-middle fuel-saved-by-solar-heating output-of-a-solar-panel solar-water-heater
+topic solenoid-field-experiment-middle compass-needles-round-a-solenoid conclusions-of-the-solenoid-field-experiment filings-and-compasses-round-a-solenoid
 topic solids-and-liquids crystals-and-amorphous-solids surface-tension wetting-capillarity-and-liquid-crystals
 topic sound-intensity-level adding-sources-and-changing-levels sound-level-at-a-distance-from-a-source sound-level-from-intensity
 topic spacetime-interval-and-proper-time proper-time-from-the-interval spacetime-diagrams spacetime-interval

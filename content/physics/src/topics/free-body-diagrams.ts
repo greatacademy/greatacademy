@@ -347,8 +347,8 @@ const tableCases: readonly Case[] = [
     ],
     equal: [["N", "W"]],
     solution: t(
-      `${weightAndNormal.en} The push $P$ acts to the right, and the ice is smooth, so there is no friction: the push is the resultant, and it speeds the sledge up.`,
-      `${weightAndNormal["zh-CN"]}推力 $P$ 向右；冰面光滑，没有摩擦力：推力就是合力，使雪橇加速。`,
+      `The Earth pulls the sledge down with its weight $W$; the ice pushes it up with the normal force $N$, at right angles to the ice. The push $P$ acts to the right, and the ice is smooth, so there is no friction: the push is the resultant, and it speeds the sledge up.`,
+      `地球以重力 $W$ 把雪橇向下拉；冰面以支持力 $N$ 把它向上推，方向垂直于冰面。推力 $P$ 向右；冰面光滑，没有摩擦力：推力就是合力，使雪橇加速。`,
     ),
   },
 ];

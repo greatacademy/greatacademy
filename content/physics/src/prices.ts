@@ -943,5 +943,11 @@ export const PRICES: Readonly<Record<string, number>> = {
   "the-pole-and-barn-paradox": 10,
   "critical-density-and-the-fate-of-the-universe": 12,
   "interference-one-particle-at-a-time": 13,
+  "convex-lens-experiment-middle": 10,
+  "series-and-parallel-experiment-middle": 11,
+  "induced-current-direction-experiment": 9,
+  "linearizing-experimental-data": 10,
+  "buoyancy-experiment-middle": 10,
+  "solenoid-field-experiment-middle": 10,
   "free-body-diagrams": 24,
 };
