@@ -3103,7 +3103,7 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Entropy", "熵"),
-            topics: ["entropy-as-k-ln-omega"],
+            topics: ["entropy-as-k-ln-omega", "entropy-information-and-the-arrow-of-time"],
           },
         ],
       },
@@ -3116,7 +3116,7 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Paramagnetism", "顺磁性"),
-            topics: ["paramagnetism-from-statistics"],
+            topics: ["paramagnetism-from-statistics", "negative-temperature"],
           },
         ],
       },
@@ -3129,6 +3129,7 @@ export const physicsCourses: readonly CourseDef[] = [
               "boltzmann-factor-and-partition-function",
               "average-energy-and-equipartition",
               "thermal-fluctuations",
+              "johnson-nyquist-noise",
               "exponential-atmosphere",
               "heat-capacity-of-diatomic-gases",
             ],
@@ -3171,11 +3172,24 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Bosons and fermions", "玻色子与费米子"),
-            topics: ["gibbs-factor-and-adsorption", "quantum-statistics", "degenerate-fermi-gas", "bose-einstein-condensation"],
+            topics: [
+              "gibbs-factor-and-adsorption",
+              "quantum-statistics",
+              "degenerate-fermi-gas",
+              "white-dwarfs-and-the-chandrasekhar-limit",
+              "intrinsic-semiconductors",
+              "bose-einstein-condensation",
+              "bose-gas-below-the-condensation-temperature",
+            ],
           },
           {
             title: t("Photons and phonons", "光子与声子"),
-            topics: ["blackbody-radiation-from-statistics", "debye-theory-of-solids", "electronic-heat-capacity-of-metals"],
+            topics: [
+              "blackbody-radiation-from-statistics",
+              "photon-gas-pressure-and-entropy",
+              "debye-theory-of-solids",
+              "electronic-heat-capacity-of-metals",
+            ],
           },
         ],
       },
@@ -3184,7 +3198,7 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("The Ising model", "伊辛模型"),
-            topics: ["ising-model-mean-field"],
+            topics: ["ising-model-mean-field", "ising-chain-exact-solution", "critical-exponents"],
           },
         ],
       },
@@ -3193,7 +3207,13 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Collisions and transport", "碰撞与输运"),
-            topics: ["heat-conduction", "mean-free-path", "viscosity-and-thermal-conductivity", "diffusion-and-random-walks"],
+            topics: [
+              "heat-conduction",
+              "mean-free-path",
+              "viscosity-and-thermal-conductivity",
+              "diffusion-and-random-walks",
+              "brownian-motion-and-the-einstein-relation",
+            ],
           },
         ],
       },
