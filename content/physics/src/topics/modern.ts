@@ -3833,7 +3833,7 @@ const nuclearComposition: KnowledgePointDef = {
   id: "composition-of-a-nucleus",
   title: t("Protons and neutrons in a nucleus", "原子核的组成"),
   explanation: t(
-    `A nucleus is made of **protons** (charge $+e$) and **neutrons** (no charge), together called **nucleons**. Rutherford found the proton in 1919, Chadwick the neutron in 1932. A nucleus is written $${"{}^{A}_{Z}\\mathrm{X}"}$:
+    `A nucleus is made of **protons** (charge $+e$) and **neutrons** (no charge), together called **nucleons**. Rutherford found the proton in 1919, Chadwick the neutron in 1932. A nucleus is written $\${}^{A}_{Z}\\mathrm{X}$:
 
 - the **charge number** $Z$ is the number of protons, which fixes the element; the nucleus's charge is $Ze$;
 - the **mass number** $A$ is the number of nucleons;
@@ -3842,7 +3842,7 @@ const nuclearComposition: KnowledgePointDef = {
 So $${nuc(238, 92, "U")}$ has 92 protons and $238 - 92 = 146$ neutrons. **Isotopes** have the same $Z$ but different $A$, such as $${nuc(235, 92, "U")}$ and $${nuc(238, 92, "U")}$.
 
 > **Watch out.** The top number counts all the nucleons, not just the neutrons.`,
-    `原子核由**质子**（电荷量 $+e$）和**中子**（不带电）组成，二者统称**核子**。卢瑟福于 1919 年发现质子，查德威克于 1932 年发现中子。原子核记作 $${"{}^{A}_{Z}\\mathrm{X}"}$：
+    `原子核由**质子**（电荷量 $+e$）和**中子**（不带电）组成，二者统称**核子**。卢瑟福于 1919 年发现质子，查德威克于 1932 年发现中子。原子核记作 $\${}^{A}_{Z}\\mathrm{X}$：
 
 - **电荷数** $Z$ 等于质子数，决定元素种类，原子核的电荷量为 $Ze$；
 - **质量数** $A$ 等于核子数；
@@ -5143,8 +5143,8 @@ The binding energy divided by the number of nucleons, the **binding energy per n
 
 {{figure 0}}
 
-- it rises steeply for light nuclei, with a peak at $${"{}^{4}\\mathrm{He}"}$;
-- it is largest, about $8.8\\ \\mathrm{MeV}$, near $${"{}^{56}\\mathrm{Fe}"}$: medium nuclei are the most stable;
+- it rises steeply for light nuclei, with a peak at $\${}^{4}\\mathrm{He}$;
+- it is largest, about $8.8\\ \\mathrm{MeV}$, near $\${}^{56}\\mathrm{Fe}$: medium nuclei are the most stable;
 - it falls slowly for heavy nuclei.
 
 So energy is released by splitting heavy nuclei (**fission**) or joining light ones (**fusion**): both move towards the top of the curve.
@@ -5156,8 +5156,8 @@ So energy is released by splitting heavy nuclei (**fission**) or joining light o
 
 {{figure 0}}
 
-- 轻核的比结合能随质量数增大而急剧增大，$${"{}^{4}\\mathrm{He}"}$ 处有一个尖峰；
-- $${"{}^{56}\\mathrm{Fe}"}$ 附近最大，约 $8.8\\ \\mathrm{MeV}$：中等大小的核最稳定；
+- 轻核的比结合能随质量数增大而急剧增大，$\${}^{4}\\mathrm{He}$ 处有一个尖峰；
+- $\${}^{56}\\mathrm{Fe}$ 附近最大，约 $8.8\\ \\mathrm{MeV}$：中等大小的核最稳定；
 - 重核的比结合能缓慢减小。
 
 所以重核分裂（**裂变**）或轻核结合（**聚变**）都能释放能量：两者都向曲线的顶部移动。
@@ -5353,7 +5353,7 @@ const particles: Readonly<Record<ParticleKey, Text>> = {
   n: t(`neutron $${nn}$`, `中子 $${nn}$`),
   p: t(`proton $${pp}$`, `质子 $${pp}$`),
   e: t(`electron $${el}$`, `电子 $${el}$`),
-  pos: t(`positron $${"{}^{0}_{1}\\mathrm{e}"}$`, `正电子 $${"{}^{0}_{1}\\mathrm{e}"}$`),
+  pos: t(`positron $\${}^{0}_{1}\\mathrm{e}$`, `正电子 $\${}^{0}_{1}\\mathrm{e}$`),
   a: t(`α particle $${nuc(4, 2, "He")}$`, `α 粒子 $${nuc(4, 2, "He")}$`),
   d: t(`deuteron $${nuc(2, 1, "H")}$`, `氘核 $${nuc(2, 1, "H")}$`),
 };
@@ -5394,8 +5394,8 @@ const identifyingParticles: KnowledgePointDef = {
 | :--- | :--- | :--- | :--- |
 | neutron | $${nn}$ | 1 | 0 |
 | proton | $${pp}$ | 1 | 1 |
-| electron | $${"{}^{0}_{-1}\\mathrm{e}"}$ | 0 | −1 |
-| positron | $${"{}^{0}_{1}\\mathrm{e}"}$ | 0 | 1 |
+| electron | $\${}^{0}_{-1}\\mathrm{e}$ | 0 | −1 |
+| positron | $\${}^{0}_{1}\\mathrm{e}$ | 0 | 1 |
 | α particle | $${nuc(4, 2, "He")}$ | 4 | 2 |
 
 In $${nuc(14, 7, "N")} + ${nuc(4, 2, "He")} \\to ${nuc(17, 8, "O")} + \\mathrm{X}$, X has $A = 18 - 17 = 1$ and $Z = 9 - 8 = 1$: a **proton**, found this way by Rutherford in 1919.
@@ -5407,8 +5407,8 @@ In $${nuc(14, 7, "N")} + ${nuc(4, 2, "He")} \\to ${nuc(17, 8, "O")} + \\mathrm{X
 | :--- | :--- | :--- | :--- |
 | 中子 | $${nn}$ | 1 | 0 |
 | 质子 | $${pp}$ | 1 | 1 |
-| 电子 | $${"{}^{0}_{-1}\\mathrm{e}"}$ | 0 | −1 |
-| 正电子 | $${"{}^{0}_{1}\\mathrm{e}"}$ | 0 | 1 |
+| 电子 | $\${}^{0}_{-1}\\mathrm{e}$ | 0 | −1 |
+| 正电子 | $\${}^{0}_{1}\\mathrm{e}$ | 0 | 1 |
 | α 粒子 | $${nuc(4, 2, "He")}$ | 4 | 2 |
 
 在 $${nuc(14, 7, "N")} + ${nuc(4, 2, "He")} \\to ${nuc(17, 8, "O")} + \\mathrm{X}$ 中，X 的 $A = 18 - 17 = 1$，$Z = 9 - 8 = 1$：是**质子**，卢瑟福于 1919 年用这个反应发现了质子。
