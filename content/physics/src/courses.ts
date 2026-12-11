@@ -1420,7 +1420,14 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Motion in two dimensions", "平面运动"),
-            topics: ["scalars-and-vectors", "vector-components", "relative-velocity", "horizontal-launch", "angled-launch"],
+            topics: [
+              "scalars-and-vectors",
+              "vector-components",
+              "relative-velocity",
+              "horizontal-launch",
+              "angled-launch",
+              "projectiles-launched-from-a-height",
+            ],
           },
         ],
       },
@@ -1443,6 +1450,8 @@ export const physicsCourses: readonly CourseDef[] = [
               "slopes-with-friction",
               "free-body-diagrams",
               "connected-bodies",
+              "bodies-linked-across-a-slope",
+              "stacked-blocks-with-friction",
             ],
           },
           {
@@ -1458,7 +1467,7 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Gravitation", "万有引力"),
-            topics: ["universal-gravitation", "gravity-at-a-height", "satellite-orbits"],
+            topics: ["universal-gravitation", "gravitational-forces-of-two-bodies", "gravity-at-a-height", "satellite-orbits"],
           },
         ],
       },
@@ -1477,7 +1486,13 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Conservation of energy and power", "能量守恒与功率"),
-            topics: ["conservation-of-mechanical-energy", "power", "efficiency"],
+            topics: [
+              "conservation-of-mechanical-energy",
+              "energy-in-vertical-loops",
+              "work-by-external-forces-on-a-system",
+              "power",
+              "efficiency",
+            ],
           },
         ],
       },
@@ -1487,7 +1502,13 @@ export const physicsCourses: readonly CourseDef[] = [
           { title: t("Momentum and impulse", "动量与冲量"), topics: ["momentum", "impulse"] },
           {
             title: t("Conservation of momentum", "动量守恒"),
-            topics: ["conservation-of-momentum", "elastic-and-inelastic-collisions", "explosions-and-recoil"],
+            topics: [
+              "conservation-of-momentum",
+              "elastic-and-inelastic-collisions",
+              "collisions-through-a-spring",
+              "ballistic-pendulum",
+              "explosions-and-recoil",
+            ],
           },
         ],
       },
@@ -1514,7 +1535,14 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Rotational energy and angular momentum", "转动动能与角动量"),
-            topics: ["rotational-kinetic-energy", "angular-momentum", "rolling-without-slipping", "energy-of-circular-orbits"],
+            topics: [
+              "rotational-kinetic-energy",
+              "rods-swinging-on-a-pivot",
+              "angular-momentum",
+              "energy-when-angular-momentum-is-conserved",
+              "rolling-without-slipping",
+              "energy-of-circular-orbits",
+            ],
           },
           { title: t("Orbits", "轨道运动"), topics: ["comparing-orbits", "keplers-laws", "mass-of-a-planet"] },
         ],
@@ -1524,7 +1552,13 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Simple harmonic motion", "简谐运动"),
-            topics: ["simple-harmonic-motion", "mass-on-a-spring", "simple-pendulum", "linearizing-experimental-data"],
+            topics: [
+              "simple-harmonic-motion",
+              "mass-on-a-spring",
+              "springs-in-series-and-parallel",
+              "simple-pendulum",
+              "linearizing-experimental-data",
+            ],
           },
           {
             title: t("Energy, graphs and resonance", "能量、图像与共振"),
@@ -1535,9 +1569,12 @@ export const physicsCourses: readonly CourseDef[] = [
       {
         title: t("Fluids", "流体"),
         modules: [
-          { title: t("Density and pressure", "密度与压强"), topics: ["density", "pressure", "pressure-in-a-liquid", "hydraulic-systems"] },
-          { title: t("Buoyancy", "浮力"), topics: ["buoyancy", "floating-and-sinking"] },
-          { title: t("Fluids in motion", "流体的运动"), topics: ["continuity-equation", "bernoullis-equation"] },
+          {
+            title: t("Density and pressure", "密度与压强"),
+            topics: ["density", "pressure", "pressure-in-a-liquid", "gauge-pressure-and-manometers", "hydraulic-systems"],
+          },
+          { title: t("Buoyancy", "浮力"), topics: ["buoyancy", "forces-on-submerged-bodies", "floating-and-sinking"] },
+          { title: t("Fluids in motion", "流体的运动"), topics: ["continuity-equation", "bernoullis-equation", "jets-from-a-tank"] },
         ],
       },
     ],

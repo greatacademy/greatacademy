@@ -53,6 +53,7 @@ topic average-speed average-speed-over-two-legs distance-or-time-from-speed spee
 topic average-speed-over-stages-middle average-speed-over-equal-distances average-speed-over-equal-times speed-needed-for-the-second-half
 topic average-velocity average-velocity-with-a-turn speed-and-velocity-of-a-round-trip velocity-from-positions
 topic balanced-forces-middle balanced-pair-or-interaction-pair conditions-for-balance force-from-balance
+topic ballistic-pendulum energy-lost-in-a-ballistic-pendulum height-of-a-ballistic-pendulum-swing speed-of-a-bullet-from-the-swing
 topic band-theory-of-solids band-gap-and-light conductors-insulators-and-semiconductors thermal-excitation-across-a-gap
 topic banked-curves angle-of-banking friction-on-a-banked-curve speed-for-a-banked-curve
 topic beats beat-frequency beats-after-changing-the-tension unknown-frequency-from-beats
@@ -62,6 +63,7 @@ topic binding-energy-and-the-liquid-drop-model binding-energy-from-masses liquid
 topic biot-savart-law field-at-the-centre-of-a-loop-or-arc field-of-a-finite-wire field-on-the-axis-of-a-loop
 topic blackbody-radiation-and-energy-quanta blackbody-radiation energy-of-a-quantum quanta-given-out-per-second
 topic blackbody-radiation-from-statistics number-of-photons-in-blackbody-radiation peak-of-the-planck-spectrum stefan-boltzmann-law-derived
+topic bodies-linked-across-a-slope acceleration-across-a-smooth-slope hanging-mass-to-start-a-block-up-a-rough-slope tension-across-a-smooth-slope
 topic bohr-model counting-spectral-lines energy-levels-of-hydrogen photons-from-transitions
 topic boltzmann-factor-and-partition-function boltzmann-factor-with-degeneracy partition-function-and-probabilities rotational-level-populations
 topic born-approximation-for-central-potentials born-cross-section-of-a-square-well falloff-of-gaussian-scattering first-diffraction-minimum-of-a-nucleus
@@ -117,6 +119,7 @@ topic coherence-of-laser-light coherence-length-from-a-linewidth coherence-lengt
 topic coherent-states energy-of-a-coherent-state number-distribution-of-a-coherent-state swing-of-a-coherent-state
 topic collisions-in-the-centre-of-mass-frame energy-available-in-a-collision from-cm-to-lab-angles largest-deflection-of-a-heavy-projectile
 topic collisions-in-two-dimensions bodies-that-stick-after-a-glancing-collision elastic-glancing-collision-of-equal-masses momentum-components-in-a-glancing-collision
+topic collisions-through-a-spring energy-in-the-spring-partway-through energy-stored-at-greatest-compression greatest-compression-in-a-spring-collision
 topic colour-and-refractive-index angle-between-red-and-violet-rays critical-angle-and-speed-of-each-colour red-or-violet
 topic combinations-of-capacitors charge-on-a-capacitor-in-a-network energy-stored-in-a-network equivalent-capacitance
 topic combinations-of-resistors current-in-a-combination resistance-of-a-combination voltage-in-a-combination
@@ -257,6 +260,7 @@ topic energy-dissipation-and-direction efficiency-of-an-energy-chain energy-diss
 topic energy-in-electromagnetic-fields energy-density-of-electric-and-magnetic-fields energy-of-a-charged-sphere magnetic-energy-of-a-solenoid
 topic energy-in-rc-circuits energy-falling-in-a-discharge energy-stored-while-charging heat-in-charging-a-capacitor
 topic energy-in-shm maximum-speed-in-shm speed-at-a-displacement total-energy-of-an-oscillator
+topic energy-in-vertical-loops least-starting-speed-for-a-loop push-of-the-track-at-the-bottom-of-a-loop push-of-the-track-at-the-top-of-a-loop
 topic energy-level-diagrams absorbed-passes-or-ionizes excitation-by-electron-collision wavelength-of-an-emitted-photon
 topic energy-of-circular-orbits energy-of-a-circular-orbit energy-to-raise-an-orbit escape-speed-from-a-planet-or-orbit
 topic energy-of-connected-bodies block-on-a-table-pulled-by-a-hanging-mass chain-sliding-off-a-table speed-of-an-atwood-machine
@@ -264,6 +268,7 @@ topic energy-of-elliptical-orbits energy-of-an-elliptical-orbit speed-anywhere-o
 topic energy-sources-and-sustainability energy-and-the-environment pumped-storage solar-panel-output wind-turbine-power
 topic energy-sources-middle nuclear-and-solar-energy primary-or-secondary-source renewable-or-not
 topic energy-stored-in-a-region-of-field energy-in-a-cylindrical-region energy-in-a-shell-around-a-charge energy-inside-and-outside-a-charged-ball
+topic energy-when-angular-momentum-is-conserved energy-lost-when-spinning-discs-join kinetic-energy-after-pulling-in work-done-pulling-in-while-spinning
 topic engine-efficiency-middle efficiency-of-an-engine efficiency-of-heating-water raising-engine-efficiency
 topic engine-power-middle fuel-used-on-a-trip power-from-the-flywheel-speed work-in-a-power-stroke
 topic entanglement-and-bells-inequality correlations-of-the-singlet entangled-or-product the-chsh-inequality
@@ -318,6 +323,7 @@ topic forces-on-a-slope acceleration-down-a-smooth-slope components-of-weight-on
 topic forces-on-capacitor-plates force-between-plates-at-a-fixed-voltage work-to-pull-plates-apart work-to-pull-plates-apart-at-fixed-voltage
 topic forces-on-conductor-surfaces electrostatic-pressure field-just-outside-a-conductor force-between-capacitor-plates
 topic forces-on-curved-wires-and-in-nonuniform-fields force-on-a-curved-wire force-on-a-loop-beside-a-long-wire force-on-a-rod-perpendicular-to-a-long-wire
+topic forces-on-submerged-bodies acceleration-of-a-released-float scale-reading-with-a-hung-body tension-holding-a-float-under-water
 topic foucault-pendulum-and-falling-bodies deflection-of-a-horizontal-projectile eastward-deflection-of-a-falling-body foucault-precession-period
 topic four-vectors-and-invariant-mass energy-in-the-centre-of-mass-frame invariant-mass-of-a-system invariant-mass-of-two-photons
 topic fourier-series-and-periodic-driving fourier-coefficients-of-a-periodic-force resonance-with-a-harmonic response-to-each-harmonic
@@ -444,6 +450,7 @@ topic gas-columns-and-pistons gas-in-a-piston-cylinder pressure-of-trapped-gas t
 topic gas-cycles-on-p-v-graphs efficiency-of-a-gas-cycle net-work-of-a-cycle signs-of-q-on-each-stage
 topic gas-pressure-from-molecules molecular-speed-distribution what-gas-pressure-depends-on why-gases-exert-pressure
 topic gases-of-changing-mass filling-bottles-from-a-cylinder fraction-of-gas-that-escapes pumping-air-into-a-tank
+topic gauge-pressure-and-manometers gas-pressure-from-an-open-manometer net-force-on-a-window-under-water pressure-under-layered-liquids
 topic gausss-law electric-flux-and-gausss-law field-of-a-charged-sphere field-of-a-line-and-a-plane
 topic gausss-law-in-differential-form charge-density-from-a-field field-inside-a-uniformly-charged-ball field-of-a-charged-slab
 topic gausss-law-with-nonuniform-density charge-in-a-ball-of-varying-density field-inside-a-ball-of-varying-density field-of-a-cylinder-of-varying-density
@@ -453,6 +460,7 @@ topic generators-and-back-emf current-in-a-motor-with-back-emf generators-motors
 topic gibbs-factor-and-adsorption competing-molecules-at-a-site langmuir-adsorption-isotherm occupancy-from-gibbs-factors
 topic graphs-of-uniform-motion distance-from-a-v-t-graph faster-on-an-s-t-graph speed-from-an-s-t-graph
 topic gravitation-with-calculus energy-of-an-orbit escape-speed field-inside-a-uniform-sphere
+topic gravitational-forces-of-two-bodies net-gravitational-force-at-right-angles net-gravitational-force-between-two-bodies where-two-gravitational-pulls-balance
 topic gravitational-potential-energy height-from-potential-energy potential-energy-and-the-path potential-energy-gained-when-lifted
 topic gravitational-redshift-and-black-holes clocks-in-orbit gravitational-redshift-near-the-earth schwarzschild-radius
 topic gravity-at-a-height field-strength-at-a-height height-for-a-field-strength weight-at-a-height
@@ -532,6 +540,7 @@ topic ising-chain-exact-solution correlation-length-of-an-ising-chain energy-of-
 topic ising-model-in-two-dimensions coupling-from-the-critical-temperature critical-temperature-of-the-square-lattice spontaneous-magnetization-of-the-square-lattice
 topic ising-model-mean-field energy-of-an-ising-chain mean-field-critical-temperature mean-field-magnetization
 topic isoperimetric-problems largest-area-against-a-wall largest-area-in-a-corner largest-area-inside-a-loop
+topic jets-from-a-tank depth-of-a-hole-from-its-jet range-of-a-jet-from-a-tank water-flowing-from-a-hole
 topic johnson-nyquist-noise noise-power-into-a-matched-load noise-voltage-of-a-resistor temperature-from-johnson-noise
 topic joining-charged-capacitors capacitors-joined-positive-to-negative common-voltage-of-joined-capacitors energy-lost-when-capacitors-are-joined
 topic joule-thomson-effect cooling-or-warming-on-throttling inversion-temperature temperature-change-on-throttling
@@ -743,6 +752,7 @@ topic pressure-experiments-middle effect-of-a-pressing-force-on-a-sponge reading
 topic pressure-in-a-liquid depth-from-pressure pressure-at-a-depth total-pressure-at-a-depth
 topic pressure-of-solids increase-or-reduce-pressure pressure-from-force-and-area-middle pressure-of-a-brick
 topic probability-current-and-continuity current-of-a-plane-wave energy-from-the-speed-of-probability-flow net-current-with-a-reflected-wave
+topic projectiles-launched-from-a-height landing-distance-from-a-height landing-speed-from-a-height time-of-flight-from-a-height
 topic projectiles-onto-a-slope distance-along-a-slope hitting-a-slope-at-right-angles time-to-land-on-a-slope
 topic properties-of-materials-middle conductors-semiconductors-insulators-and-superconductors semiconductors-superconductors-and-nanomaterials which-property-of-a-material-is-used
 topic pulleys-middle fixed-and-movable-pulleys pull-on-a-pulley-block rope-and-load-distance
@@ -810,6 +820,7 @@ topic rockets-and-variable-mass fuel-for-a-speed-change the-rocket-equation thru
 topic rod-on-rails-with-calculus distance-of-a-coasting-rod speed-of-a-coasting-rod speed-of-a-falling-rod
 topic rods-driven-by-a-force-or-a-battery current-in-a-battery-driven-rod speed-of-a-pulled-rod-at-a-time terminal-speed-of-a-battery-driven-rod
 topic rods-on-rails charge-through-a-rod-circuit heat-from-a-moving-rod terminal-speed-of-a-rod
+topic rods-swinging-on-a-pivot angular-acceleration-of-a-released-rod rod-with-a-mass-on-its-end speed-of-the-tip-of-a-swinging-rod
 topic rolling-in-a-curved-trough period-of-a-body-rocking-in-a-trough push-of-the-trough-at-the-bottom speed-at-the-bottom-of-a-trough
 topic rolling-with-slipping energy-lost-before-rolling speed-when-rolling-begins time-and-distance-before-rolling
 topic rolling-without-slipping acceleration-of-a-rolling-body energy-of-a-rolling-body friction-on-a-rolling-body which-rolls-down-first
@@ -880,8 +891,10 @@ topic spin-one-half-and-pauli-matrices expectation-value-of-spin pauli-matrices 
 topic spin-orbit-coupling-and-doublets field-felt-by-the-electron splitting-behind-a-doublet wavelength-gap-of-a-doublet
 topic spin-precession-in-a-magnetic-field larmor-frequency probability-during-precession time-to-reverse-a-spin
 topic spring-balance-and-elastic-force reading-a-spring-balance stretch-of-a-spring-middle using-a-spring-balance
+topic springs-in-series-and-parallel period-on-a-pair-of-springs spring-constant-of-springs-in-series stretch-of-springs-in-parallel
 topic squeezed-states chance-of-finding-the-ground-state quanta-in-a-squeezed-vacuum spread-of-a-squeezed-state
 topic stability-of-circular-orbits apsidal-angle-of-a-nearly-circular-orbit radius-of-a-circular-orbit stability-of-a-circular-orbit
+topic stacked-blocks-with-friction accelerations-when-the-blocks-slip friction-on-the-top-block largest-pull-to-move-together
 topic standing-electromagnetic-waves mode-spacing-of-a-laser-cavity nodal-planes-of-a-standing-wave normal-modes-between-parallel-plates
 topic standing-waves frequency-of-a-harmonic nodes-and-antinodes wavelength-of-a-harmonic
 topic standing-waves-in-pipes fundamental-of-a-closed-pipe fundamental-of-an-open-pipe harmonics-of-pipes
@@ -999,6 +1012,7 @@ topic widths-of-spectral-lines doppler-against-natural-width doppler-width-of-a-
 topic wkb-approximation field-emission-through-a-triangular-barrier wkb-energies-of-a-v-shaped-well wkb-quantization-with-hard-walls
 topic work-and-power-of-a-torque power-delivered-by-a-torque work-done-by-a-steady-torque work-done-by-a-varying-torque
 topic work-by-a-variable-force work-by-a-power-law-force work-from-a-force-graph work-stretching-a-spring
+topic work-by-external-forces-on-a-system distance-up-a-rough-slope speed-after-a-lifting-force work-to-drag-up-a-rough-slope
 topic work-done-by-a-force positive-negative-and-zero-work work-along-the-motion work-at-an-angle
 topic work-energy-theorem braking-distance-from-energy speed-after-a-net-force-acts work-done-against-resistance
 topic work-heat-and-internal-energy internal-energy-change-without-heat temperature-rise-in-joules-experiment warming-of-a-bullet-that-stops
