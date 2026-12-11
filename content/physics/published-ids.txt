@@ -26,6 +26,7 @@ topic ammeters-and-voltmeters galvanometer-to-ammeter galvanometer-to-voltmeter 
 topic ampere-force-in-practice effective-length-of-a-bent-wire measuring-b-with-a-current-balance rod-hanging-in-a-field
 topic amperes-law field-in-a-coaxial-cable field-inside-and-outside-a-long-wire field-of-a-solenoid-and-a-toroid
 topic amperes-law-in-differential-form current-density-from-the-curl-of-b field-inside-a-thick-wire field-of-a-current-sheet
+topic amperes-law-with-nonuniform-current current-in-a-wire-of-varying-density field-of-a-thick-current-slab field-of-a-wire-of-varying-density
 topic analysing-forces-on-a-body-middle direction-of-friction forces-on-a-body length-of-a-force-arrow
 topic angled-launch greatest-height-at-an-angle range-on-level-ground time-of-flight-at-an-angle
 topic angular-momentum angular-momentum-of-a-spinning-body conservation-of-angular-momentum discs-that-join-while-turning
@@ -183,6 +184,7 @@ topic energy-conversion-efficiency efficiency-of-a-motor-lifting-a-load efficien
 topic energy-decay-and-the-q-factor energy-decay-of-a-damped-oscillator energy-lost-per-cycle q-factor-of-an-oscillator
 topic energy-dissipation-and-direction efficiency-of-an-energy-chain energy-dissipated-as-heat energy-is-conserved-but-degraded
 topic energy-in-electromagnetic-fields energy-density-of-electric-and-magnetic-fields energy-of-a-charged-sphere magnetic-energy-of-a-solenoid
+topic energy-in-rc-circuits energy-falling-in-a-discharge energy-stored-while-charging heat-in-charging-a-capacitor
 topic energy-in-shm maximum-speed-in-shm speed-at-a-displacement total-energy-of-an-oscillator
 topic energy-level-diagrams absorbed-passes-or-ionizes excitation-by-electron-collision wavelength-of-an-emitted-photon
 topic energy-of-connected-bodies block-on-a-table-pulled-by-a-hanging-mass chain-sliding-off-a-table speed-of-an-atwood-machine
@@ -210,6 +212,7 @@ topic faradays-law-in-differential-form induced-electric-field-of-a-changing-fie
 topic faradays-law-with-calculus emf-from-a-changing-flux-by-calculus emf-of-a-rotating-coil-by-calculus induced-electric-fields
 topic field-and-potential-graphs field-from-a-potential-graph kinetic-energy-along-a-potential-graph potential-difference-from-a-field-graph
 topic field-of-long-straight-wires current-from-a-b-against-1-over-r-graph field-between-two-wires field-of-a-long-wire
+topic fields-of-arcs-and-nonuniform-rods field-at-the-centre-of-a-charged-arc field-of-a-rod-with-varying-density field-on-the-bisector-of-a-rod
 topic fine-structure-of-hydrogen fine-structure-shift fine-structure-splitting levels-that-stay-degenerate
 topic finite-well-and-tunnelling finite-wells-and-tunnelling-facts penetration-depth tunnelling-probability
 topic first-law-of-thermodynamics energy-conservation-and-perpetual-motion first-law-calculations predicting-internal-energy-changes
@@ -217,6 +220,8 @@ topic fission-and-fusion energy-released-in-a-nuclear-reaction identifying-the-p
 topic fixed-points-and-linear-stability escape-time-from-a-saddle falling-from-an-unstable-equilibrium stability-from-the-jacobian
 topic floating-and-sinking float-or-sink fraction-submerged load-a-raft-can-carry
 topic floating-and-sinking-middle float-suspend-or-sink floating-body-buoyancy ships-submarines-and-balloons
+topic flux-from-a-long-wire-and-induction emf-from-a-changing-current-in-a-long-wire emf-of-a-loop-moving-away-from-a-wire flux-through-a-loop-beside-a-long-wire
+topic flux-of-nonuniform-fields charge-in-a-cube-from-a-varying-field flux-of-a-point-charge-through-a-disk flux-through-a-rectangle-in-a-varying-field
 topic force-and-its-effects elements-of-a-force forces-are-interactions what-the-force-changes
 topic force-on-a-current-carrying-wire a-rod-on-rails force-on-a-wire-at-an-angle the-left-hand-rule
 topic forces-and-changes-of-motion-middle balanced-or-unbalanced-forces how-the-motion-changes resultant-when-the-pull-changes
@@ -224,6 +229,7 @@ topic forces-between-parallel-currents field-of-one-wire-at-the-other forces-bet
 topic forces-from-several-charges direction-of-the-net-force net-force-from-two-charges where-the-forces-balance
 topic forces-on-a-slope acceleration-down-a-smooth-slope components-of-weight-on-a-slope force-to-hold-a-body-on-a-smooth-slope
 topic forces-on-conductor-surfaces electrostatic-pressure field-just-outside-a-conductor force-between-capacitor-plates
+topic forces-on-curved-wires-and-in-nonuniform-fields force-on-a-curved-wire force-on-a-loop-beside-a-long-wire force-on-a-rod-perpendicular-to-a-long-wire
 topic foucault-pendulum-and-falling-bodies deflection-of-a-horizontal-projectile eastward-deflection-of-a-falling-body foucault-precession-period
 topic four-vectors-and-invariant-mass energy-in-the-centre-of-mass-frame invariant-mass-of-a-system invariant-mass-of-two-photons
 topic free-electron-gas-and-fermi-energy energy-and-pressure-of-an-electron-gas fermi-energy-of-a-metal fermi-velocity-and-fermi-temperature
@@ -346,6 +352,7 @@ topic gas-pressure-from-molecules molecular-speed-distribution what-gas-pressure
 topic gases-of-changing-mass filling-bottles-from-a-cylinder fraction-of-gas-that-escapes pumping-air-into-a-tank
 topic gausss-law electric-flux-and-gausss-law field-of-a-charged-sphere field-of-a-line-and-a-plane
 topic gausss-law-in-differential-form charge-density-from-a-field field-inside-a-uniformly-charged-ball field-of-a-charged-slab
+topic gausss-law-with-nonuniform-density charge-in-a-ball-of-varying-density field-inside-a-ball-of-varying-density field-of-a-cylinder-of-varying-density
 topic generalized-coordinates choosing-generalized-coordinates counting-degrees-of-freedom holonomic-and-nonholonomic-constraints
 topic generating-alternating-current instantaneous-emf peak-emf-of-a-rotating-coil the-neutral-plane
 topic gibbs-factor-and-adsorption competing-molecules-at-a-site langmuir-adsorption-isotherm occupancy-from-gibbs-factors
@@ -393,6 +400,7 @@ topic inaccurate-thermometers-middle reading-of-a-faulty-thermometer-middle true
 topic inclined-planes-middle force-on-a-smooth-slope-middle friction-on-a-slope-middle uses-of-inclined-planes-middle
 topic inductance-and-rl-circuits current-in-an-rl-circuit energy-in-an-inductor inductance-of-a-solenoid
 topic induction-graphs direction-of-the-induced-current emf-from-a-flux-time-graph emf-while-a-loop-crosses-a-field
+topic inductors-just-after-switching current-in-an-inductor-long-after-closing currents-just-after-closing-an-rl-circuit emf-of-an-inductor-when-the-switch-opens
 topic inertia-in-daily-life-middle inertia-at-work where-a-dropped-body-lands which-way-it-lurches
 topic instantaneous-acceleration cutting-a-support-in-a-hanging-pair cutting-the-horizontal-string which-forces-change-at-once
 topic intensity-of-a-wave intensity-and-amplitude intensity-at-another-distance intensity-from-power-and-distance
@@ -436,6 +444,7 @@ topic lorentz-transformations lorentz-factor lorentz-transformation-of-an-event 
 topic loudness-and-amplitude loudness-in-decibels reading-waveforms what-sets-the-loudness
 topic magnetic-dipoles-in-fields energy-of-a-magnetic-dipole force-on-a-dipole-in-a-gradient torque-on-a-current-loop
 topic magnetic-fields-and-field-lines field-of-a-loop-and-a-solenoid field-of-a-straight-wire magnetic-field-lines
+topic magnetic-fields-of-composite-wires field-at-the-bend-of-a-hairpin field-at-the-centre-of-a-polygon-loop field-of-a-loop-of-two-arcs
 topic magnetic-flux-density-and-flux change-in-flux flux-density-from-force magnetic-flux
 topic magnetic-materials ferro-para-and-diamagnetism magnetic-dipole-in-a-uniform-field magnetic-domains
 topic magnetic-moment-of-spinning-charges current-of-a-spinning-charge gyromagnetic-ratio moment-of-spinning-charge
@@ -483,6 +492,7 @@ topic motion-with-drag acceleration-with-linear-drag terminal-speed-with-linear-
 topic motional-emf current-and-force-on-a-moving-rod emf-of-a-moving-rod right-hand-rule-for-a-moving-rod
 topic multiple-solutions-of-waves direction-from-the-wave-speed wave-speed-from-two-snapshots wavelength-from-two-points
 topic multipole-expansion field-of-a-dipole potential-of-a-dipole the-dipole-moment
+topic mutual-inductance-of-coils emf-from-a-current-graph mutual-inductance-from-a-measurement mutual-inductance-of-coaxial-coils
 topic newtons-first-law forces-at-constant-velocity inertia resultant-force-and-motion
 topic newtons-first-law-middle explaining-with-inertia if-every-force-vanished the-slope-and-cart-experiment
 topic newtons-second-law acceleration-from-the-resultant-force driving-force-for-an-acceleration force-from-a-change-of-velocity
@@ -534,6 +544,7 @@ topic position-time-graphs distance-and-displacement-from-a-position-time-graph 
 topic postulates-of-special-relativity relativity-of-simultaneity speed-of-light-in-every-frame two-postulates
 topic potential-by-integration field-from-potential potential-difference-from-a-field potential-of-a-ring-and-a-sphere
 topic potential-energy-and-force finding-equilibrium-positions force-from-potential-energy stability-from-a-potential-energy-graph
+topic potential-of-continuous-distributions potential-of-a-rod-with-varying-density potential-on-the-axis-of-a-disk potential-on-the-axis-of-a-rod
 topic potential-of-point-charges potential-energy-of-a-pair-of-charges potential-from-point-charges speed-of-a-released-charge
 topic potentials-and-gauges fields-from-potentials gauge-transformations the-lorenz-gauge
 topic power power-force-and-speed power-from-work-and-time power-of-lifting
@@ -559,6 +570,7 @@ topic ratios-in-series-and-parallel-middle dividing-current-in-parallel dividing
 topic ratios-in-uniform-acceleration acceleration-from-successive-intervals distance-in-the-nth-second distances-in-successive-intervals
 topic rays-in-blocks-and-prisms refraction-through-a-prism semicircular-glass-block total-reflection-in-a-prism
 topic rc-circuits charging-a-capacitor discharging-a-capacitor time-constant-of-an-rc-circuit
+topic rc-circuits-with-several-resistors charge-long-after-closing-an-rc-circuit currents-just-after-closing-an-rc-circuit time-constant-of-an-rc-network
 topic reading-circuit-diagrams-middle switches-for-series-or-parallel what-a-voltmeter-measures what-an-ammeter-measures
 topic rectangular-barrier resonant-transmission-over-a-barrier transmission-through-a-rectangular-barrier tunnelling-through-a-thick-barrier
 topic rectangular-waveguides cutoff-frequency-of-a-waveguide-mode group-velocity-and-guide-wavelength single-mode-operation-of-a-waveguide
@@ -577,6 +589,7 @@ topic relativistic-transformation-of-fields electric-field-seen-from-a-moving-fr
 topic relativistic-velocity-addition adding-relativistic-velocities relative-velocity-of-two-spacecraft velocity-in-the-moving-frame
 topic relay-circuits-middle moving-the-switching-point switching-resistance-of-a-thermistor which-device-works
 topic resistance-and-ohms-law ohms-law reading-characteristic-graphs resistance-from-an-i-u-graph
+topic resistance-by-integration resistance-between-coaxial-cylinders resistance-between-concentric-spheres resistance-of-a-tapered-conductor
 topic resistance-experiment-middle choosing-wires-to-compare conclusions-from-the-wire-data stretched-and-folded-wires
 topic resistance-middle rheostat-connections units-of-resistance what-resistance-depends-on
 topic resistivity resistance-from-resistivity resistivity-from-measurements stretching-a-wire
@@ -586,6 +599,7 @@ topic retarded-potentials lienard-wiechert-potentials potential-of-a-changing-ch
 topic rheostat-as-limiter-or-divider choosing-limiter-or-divider loaded-potential-divider voltage-range-with-a-current-limiter
 topic rheostat-range-middle least-resistance-of-the-rheostat most-resistance-with-a-voltmeter-across-it range-of-current-over-the-slider
 topic rockets-and-variable-mass fuel-for-a-speed-change the-rocket-equation thrust-and-launch-acceleration
+topic rod-on-rails-with-calculus distance-of-a-coasting-rod speed-of-a-coasting-rod speed-of-a-falling-rod
 topic rods-on-rails charge-through-a-rod-circuit heat-from-a-moving-rod terminal-speed-of-a-rod
 topic rolling-without-slipping acceleration-of-a-rolling-body energy-of-a-rolling-body friction-on-a-rolling-body which-rolls-down-first
 topic rotating-rod-emf current-from-a-faraday-disc emf-of-a-rod-turning-about-one-end which-end-of-a-turning-rod-is-higher

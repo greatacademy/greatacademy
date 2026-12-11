@@ -1792,11 +1792,16 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Electric fields", "电场"),
-            topics: ["electric-field-strength", "electric-field-lines", "electric-field-of-continuous-charge-distributions"],
+            topics: [
+              "electric-field-strength",
+              "electric-field-lines",
+              "electric-field-of-continuous-charge-distributions",
+              "fields-of-arcs-and-nonuniform-rods",
+            ],
           },
           {
             title: t("Gauss's law", "高斯定理"),
-            topics: ["gausss-law"],
+            topics: ["gausss-law", "gausss-law-with-nonuniform-density", "flux-of-nonuniform-fields"],
           },
         ],
       },
@@ -1809,7 +1814,12 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Potential with calculus", "用积分求电势"),
-            topics: ["potential-by-integration", "motion-of-charged-particles", "electrostatic-energy-of-charges"],
+            topics: [
+              "potential-by-integration",
+              "motion-of-charged-particles",
+              "electrostatic-energy-of-charges",
+              "potential-of-continuous-distributions",
+            ],
           },
         ],
       },
@@ -1831,7 +1841,7 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Current and resistance", "电流与电阻"),
-            topics: ["electric-current", "resistance-and-ohms-law", "resistivity"],
+            topics: ["electric-current", "resistance-and-ohms-law", "resistivity", "resistance-by-integration"],
           },
           {
             title: t("Resistor networks", "电阻网络"),
@@ -1845,6 +1855,8 @@ export const physicsCourses: readonly CourseDef[] = [
               "rc-circuits",
               "measuring-emf-and-internal-resistance",
               "dynamic-circuit-analysis",
+              "energy-in-rc-circuits",
+              "rc-circuits-with-several-resistors",
             ],
           },
         ],
@@ -1861,11 +1873,12 @@ export const physicsCourses: readonly CourseDef[] = [
               "forces-between-parallel-currents",
               "lorentz-force",
               "circular-motion-in-a-magnetic-field",
+              "forces-on-curved-wires-and-in-nonuniform-fields",
             ],
           },
           {
             title: t("Sources of magnetic field", "磁场的来源"),
-            topics: ["biot-savart-law", "amperes-law"],
+            topics: ["biot-savart-law", "amperes-law", "magnetic-fields-of-composite-wires", "amperes-law-with-nonuniform-current"],
           },
         ],
       },
@@ -1874,11 +1887,24 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Faraday's and Lenz's laws", "法拉第定律与楞次定律"),
-            topics: ["faradays-law", "lenzs-law", "motional-emf", "faradays-law-with-calculus"],
+            topics: [
+              "faradays-law",
+              "lenzs-law",
+              "motional-emf",
+              "faradays-law-with-calculus",
+              "flux-from-a-long-wire-and-induction",
+              "rod-on-rails-with-calculus",
+            ],
           },
           {
             title: t("Inductance", "电感"),
-            topics: ["self-and-mutual-induction", "inductance-and-rl-circuits", "lc-and-rlc-circuits"],
+            topics: [
+              "self-and-mutual-induction",
+              "inductance-and-rl-circuits",
+              "lc-and-rlc-circuits",
+              "mutual-inductance-of-coils",
+              "inductors-just-after-switching",
+            ],
           },
         ],
       },
