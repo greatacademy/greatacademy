@@ -84,6 +84,7 @@ topic centripetal-force centripetal-force-from-speed speed-on-a-flat-bend what-p
 topic chain-of-masses frequency-of-a-wave-on-a-chain highest-frequency-of-a-chain speed-of-long-waves-on-a-chain
 topic chain-reactions-and-reactors collisions-to-slow-a-neutron fuel-used-by-a-reactor growth-of-a-chain-reaction
 topic changes-of-state-in-daily-life absorbs-or-gives-out-heat name-the-change-of-state the-water-cycle
+topic charged-particles-in-combined-fields circling-when-electric-force-balances-gravity straight-line-through-combined-fields time-on-an-arc-in-combined-fields
 topic charles-and-gay-lussacs-laws constant-pressure-gas constant-volume-gas v-t-and-p-t-graphs
 topic chasing-and-meeting braking-to-avoid-a-collision greatest-separation-before-catching-up time-to-catch-up
 topic chemical-equilibrium-and-equilibrium-constant degree-of-dissociation equilibrium-constant-from-gibbs-free-energy van-t-hoff-equation
@@ -105,6 +106,7 @@ topic comparing-s-t-and-v-t-graphs-middle average-speed-from-a-v-t-graph motion-
 topic composition-and-resolution-of-forces range-of-a-resultant resultant-of-two-forces-at-an-angle tension-in-two-ropes-holding-a-load
 topic compton-scattering compton-shift energy-of-a-compton-scattered-photon scattering-angle-from-the-compton-shift
 topic condensation condensation-in-daily-life which-side-the-mist-forms
+topic conditions-for-curvilinear-motion direction-of-velocity-in-a-combined-motion displacement-in-a-combined-motion path-and-speed-from-force-and-velocity
 topic conducting-sphere-in-a-uniform-field dipole-moment-of-a-sphere-in-a-field field-at-the-surface-of-the-sphere induced-charge-on-a-sphere-in-a-field
 topic conductors-in-electrostatic-equilibrium charges-on-conducting-shells field-around-a-conducting-shell properties-of-conductors
 topic conical-pendulum period-of-a-conical-pendulum speed-of-a-conical-pendulum tension-in-a-conical-pendulum
@@ -142,6 +144,7 @@ topic density-from-graphs-middle comparing-densities-on-a-graph-middle container
 topic density-matrices-and-mixed-states expectation-value-from-a-density-matrix length-of-the-bloch-vector purity-of-a-mixed-state
 topic density-of-mixtures-middle density-of-an-alloy-middle equal-volumes-or-equal-masses-middle mass-of-each-metal-middle
 topic describing-alternating-current power-with-alternating-current reading-an-ac-graph rms-values
+topic detecting-and-using-radiation choosing-a-radiation-for-a-use count-rates-with-background gamma-count-rate-and-distance
 topic dielectric-sphere-in-a-uniform-field bound-charge-on-a-dielectric-sphere field-inside-a-dielectric-sphere polarization-of-a-dielectric-sphere
 topic dielectrics capacitance-with-a-dielectric how-dielectrics-work partly-filled-capacitor
 topic diffraction-gratings angle-of-a-bright-line highest-order-seen wavelength-from-a-grating
@@ -193,6 +196,7 @@ topic electricity-costs-middle cost-of-running-appliances energy-saved-by-led st
 topic electromagnet-and-spring-middle electromagnets-and-scales friction-on-a-body-near-an-electromagnet spring-above-an-electromagnet
 topic electromagnet-strength-middle more-or-fewer-paper-clips the-paper-clip-experiment which-electromagnet-is-stronger
 topic electromagnetic-induction-middle the-generator when-is-a-current-induced which-electromagnetic-principle
+topic electromagnetic-waves-and-the-spectrum fields-made-by-changing-fields regions-of-the-spectrum-and-their-uses wavelength-and-frequency-across-the-spectrum
 topic electromagnetic-waves-middle electromagnetic-wave-facts sending-information wavelength-and-frequency
 topic electron-diffraction rings-of-electron-diffraction the-davisson-germer-experiment wavelength-of-fast-electrons
 topic electronic-heat-capacity-of-metals electrons-versus-lattice heat-capacity-of-conduction-electrons reading-a-c-over-t-plot
@@ -211,6 +215,7 @@ topic energy-in-electromagnetic-fields energy-density-of-electric-and-magnetic-f
 topic energy-in-rc-circuits energy-falling-in-a-discharge energy-stored-while-charging heat-in-charging-a-capacitor
 topic energy-in-shm maximum-speed-in-shm speed-at-a-displacement total-energy-of-an-oscillator
 topic energy-level-diagrams absorbed-passes-or-ionizes excitation-by-electron-collision wavelength-of-an-emitted-photon
+topic energy-of-circular-orbits energy-of-a-circular-orbit energy-to-raise-an-orbit escape-speed-from-a-planet-or-orbit
 topic energy-of-connected-bodies block-on-a-table-pulled-by-a-hanging-mass chain-sliding-off-a-table speed-of-an-atwood-machine
 topic energy-of-elliptical-orbits energy-of-an-elliptical-orbit speed-anywhere-on-an-elliptical-orbit speed-boost-to-raise-an-orbit
 topic energy-sources-and-sustainability energy-and-the-environment pumped-storage solar-panel-output wind-turbine-power
@@ -581,6 +586,7 @@ topic particle-tracks kinetic-energy-from-a-track momentum-from-a-track radius-o
 topic particles-and-conservation-laws conservation-of-baryon-and-lepton-number families-of-particles strangeness-and-the-weak-force
 topic particles-and-frames-of-reference moments-and-intervals motion-depends-on-the-frame when-a-body-is-a-particle
 topic particles-in-a-bounded-field aimed-at-a-circular-field crossing-a-strip leaving-a-straight-boundary
+topic particles-in-alternating-electric-fields distance-in-whole-periods-of-a-square-wave release-a-quarter-period-late speed-at-a-moment-in-a-square-wave
 topic pauli-principle-and-x-ray-spectra cutoff-wavelength-of-x-rays electron-configurations moseleys-law
 topic pendulums-in-other-conditions pendulum-clock-fast-or-slow pendulum-in-an-accelerating-lift pendulum-on-another-planet
 topic period-doubling-and-bifurcation-diagrams feigenbaums-constant period-of-an-attractor repeat-time-of-a-periodic-attractor
@@ -686,6 +692,7 @@ topic rotational-kinetic-energy kinetic-energy-of-a-rolling-body kinetic-energy-
 topic rutherford-scattering closest-approach-to-a-nucleus counts-at-two-angles impact-parameter-for-a-deflection
 topic saha-equation quantum-concentration saha-equation-for-hydrogen temperature-of-half-ionization
 topic satellite-orbits keplers-third-law orbital-period orbital-speed
+topic satellites-lining-up-again time-between-passes-over-a-place time-until-two-satellites-are-closest-again time-until-two-satellites-are-farthest-apart
 topic saturated-vapour-and-humidity humidity-when-the-air-cools relative-humidity saturated-vapour-pressure
 topic scalars-and-vectors adding-perpendicular-vectors adding-vectors-along-a-line scalar-or-vector
 topic scattering-at-a-step reflection-at-a-step-up transmission-at-a-step-down when-a-step-reflects-everything
@@ -694,6 +701,7 @@ topic schrodinger-equation-in-three-dimensions degeneracy-in-a-cubical-box energ
 topic schrodinger-hydrogen-atom most-probable-radius probability-beyond-a-radius radial-probability-density
 topic second-law-and-heat-engines entropy-and-irreversibility heat-engine-efficiency second-law-statements
 topic self-and-mutual-induction mutual-induction self-induced-emf self-induction-in-circuits
+topic sending-and-receiving-radio-waves capacitance-to-tune-a-station modulation-tuning-and-demodulation wavelengths-a-receiver-can-tune
 topic sensitivity-and-lyapunov-exponents growth-of-a-small-separation lyapunov-exponent-from-data prediction-horizon
 topic sensor-circuits-middle meter-reading-with-a-sensor sensor-resistance-from-a-meter
 topic sensors a-sensor-in-a-potential-divider sensing-elements sensors-in-circuits
@@ -778,6 +786,7 @@ topic twin-paradox age-difference-of-the-twins birthday-signals-between-the-twin
 topic two-body-problem-and-reduced-mass orbits-about-the-centre-of-mass period-of-a-binary-star reduced-mass
 topic two-dimensional-oscillators isotropic-oscillator-orbits repeat-time-of-an-anisotropic-oscillator shapes-of-equal-frequency-orbits
 topic two-level-systems-and-rabi-oscillations pi-pulses-and-detuning rabi-oscillation-on-resonance tunnelling-in-a-double-well
+topic two-rods-on-rails charge-through-two-rods common-speed-of-two-rods heat-in-one-of-two-rods
 topic two-state-systems-and-multiplicity multiplicity-of-a-two-state-system probability-of-a-macrostate width-of-the-multiplicity-peak
 topic uniform-field-and-potential-difference distance-along-the-field field-between-plates potential-difference-in-a-uniform-field
 topic uniformly-magnetized-sphere field-inside-a-magnetized-sphere field-outside-a-magnetized-sphere linear-magnetic-sphere-in-a-uniform-field
@@ -793,6 +802,7 @@ topic vector-potential b-from-a-vector-potential flux-from-the-vector-potential 
 topic velocities-at-the-ends-of-a-rope boat-pulled-in-by-a-rope load-raised-by-a-moving-car rod-sliding-down-a-wall
 topic velocity-selector speed-a-selector-passes what-a-selector-selects which-way-a-particle-bends
 topic velocity-time-graphs acceleration-from-a-velocity-time-graph displacement-from-a-velocity-time-graph reading-a-velocity-time-graph
+topic vernier-callipers-and-micrometers choosing-an-instrument-for-a-length reading-a-micrometer reading-a-vernier-calliper
 topic vertical-circles over-a-hump slowest-speed-at-the-top tension-at-the-bottom
 topic vertical-spring-oscillator block-on-an-oscillating-platform is-it-simple-harmonic spring-force-at-the-ends
 topic virial-theorem losing-energy-and-speeding-up mass-of-a-cluster-from-the-virial-theorem virial-theorem-for-a-power-law

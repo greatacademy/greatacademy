@@ -696,6 +696,7 @@ export const physicsCourses: readonly CourseDef[] = [
               "significant-figures",
               "measurement-and-uncertainty",
               "errors-in-measurement",
+              "vernier-callipers-and-micrometers",
             ],
           },
           {
@@ -709,6 +710,8 @@ export const physicsCourses: readonly CourseDef[] = [
               "position-time-graphs",
               "velocity-time-graphs",
               "ratios-in-uniform-acceleration",
+              "gaokao-lab-ticker-tape",
+              "gaokao-lab-photogates",
               "free-fall",
               "thrown-upwards",
               "stopping-distance",
@@ -732,6 +735,8 @@ export const physicsCourses: readonly CourseDef[] = [
               "hookes-law",
               "resultant-force",
               "composition-and-resolution-of-forces",
+              "gaokao-lab-spring-constant",
+              "gaokao-lab-parallelogram-of-forces",
             ],
           },
           {
@@ -743,6 +748,7 @@ export const physicsCourses: readonly CourseDef[] = [
               "friction",
               "friction-as-the-pull-grows",
               "units-in-mechanics",
+              "gaokao-lab-newtons-second-law",
             ],
           },
           {
@@ -770,6 +776,8 @@ export const physicsCourses: readonly CourseDef[] = [
               "angled-launch",
               "velocities-at-the-ends-of-a-rope",
               "projectiles-onto-a-slope",
+              "conditions-for-curvilinear-motion",
+              "gaokao-lab-projectile-motion",
             ],
           },
           {
@@ -783,6 +791,7 @@ export const physicsCourses: readonly CourseDef[] = [
               "conical-pendulum",
               "belts-and-gears",
               "centrifugal-motion",
+              "gaokao-lab-centripetal-force",
             ],
           },
           {
@@ -807,7 +816,7 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Conservation of mechanical energy", "机械能守恒定律"),
-            topics: ["conservation-of-mechanical-energy", "energy-of-connected-bodies"],
+            topics: ["conservation-of-mechanical-energy", "energy-of-connected-bodies", "gaokao-lab-mechanical-energy"],
           },
           { title: t("Power and efficiency", "功率与效率"), topics: ["power", "efficiency", "starting-a-vehicle"] },
         ],
@@ -838,7 +847,7 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Capacitors and charged particles", "电容器与带电粒子的运动"),
-            topics: ["capacitors", "motion-of-charged-particles"],
+            topics: ["capacitors", "motion-of-charged-particles", "gaokao-lab-capacitor-discharge"],
           },
         ],
       },
@@ -856,6 +865,7 @@ export const physicsCourses: readonly CourseDef[] = [
               "parallel-circuits",
               "combinations-of-resistors",
               "ammeters-and-voltmeters",
+              "gaokao-lab-resistivity",
               "rheostat-as-limiter-or-divider",
             ],
           },
@@ -874,7 +884,13 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Magnetic fields and flux", "磁场与磁通量"),
-            topics: ["magnetic-fields-and-field-lines", "magnetic-flux-density-and-flux"],
+            topics: [
+              "magnetic-fields-and-field-lines",
+              "magnetic-flux-density-and-flux",
+              "electromagnetic-waves-and-the-spectrum",
+              "electromagnetic-induction-middle",
+              "blackbody-radiation-and-energy-quanta",
+            ],
           },
         ],
       },
@@ -914,6 +930,7 @@ export const physicsCourses: readonly CourseDef[] = [
               "explosions-and-recoil",
               "person-and-boat",
               "judging-collisions",
+              "gaokao-lab-momentum-conservation",
             ],
           },
         ],
@@ -929,6 +946,7 @@ export const physicsCourses: readonly CourseDef[] = [
               "simple-pendulum",
               "vertical-spring-oscillator",
               "pendulums-in-other-conditions",
+              "gaokao-lab-pendulum",
             ],
           },
           {
@@ -960,7 +978,13 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Refraction and total internal reflection", "光的折射与全反射"),
-            topics: ["snells-law", "refractive-index-and-speed", "total-internal-reflection", "rays-in-blocks-and-prisms"],
+            topics: [
+              "snells-law",
+              "refractive-index-and-speed",
+              "total-internal-reflection",
+              "rays-in-blocks-and-prisms",
+              "gaokao-lab-refractive-index-of-glass",
+            ],
           },
           {
             title: t("Interference, diffraction and polarization", "光的干涉、衍射和偏振"),
@@ -1021,11 +1045,17 @@ export const physicsCourses: readonly CourseDef[] = [
               "transformers",
               "power-transmission",
               "transformers-with-several-coils",
+              "gaokao-lab-transformer",
             ],
           },
           {
             title: t("Electromagnetic waves and sensors", "电磁振荡、电磁波与传感器"),
-            topics: ["lc-oscillation-and-electromagnetic-waves", "sensors"],
+            topics: [
+              "lc-oscillation-and-electromagnetic-waves",
+              "sensors",
+              "sending-and-receiving-radio-waves",
+              "gaokao-lab-thermistor-alarm",
+            ],
           },
         ],
       },
@@ -1039,11 +1069,19 @@ export const physicsCourses: readonly CourseDef[] = [
               "brownian-motion-and-molecular-forces",
               "temperature-and-internal-energy",
               "gas-pressure-from-molecules",
+              "gaokao-lab-oil-film",
             ],
           },
           {
             title: t("Gas laws", "气体实验定律"),
-            topics: ["boyles-law", "charles-and-gay-lussacs-laws", "ideal-gas-law", "gas-columns-and-pistons", "gases-of-changing-mass"],
+            topics: [
+              "boyles-law",
+              "charles-and-gay-lussacs-laws",
+              "ideal-gas-law",
+              "gas-columns-and-pistons",
+              "gases-of-changing-mass",
+              "gaokao-lab-boyles-law",
+            ],
           },
           {
             title: t("Solids and liquids", "固体和液体"),
@@ -1071,6 +1109,7 @@ export const physicsCourses: readonly CourseDef[] = [
               "stopping-voltage-and-photoelectric-graphs",
               "photon-momentum",
               "matter-waves",
+              "heisenberg-uncertainty-principle",
             ],
           },
         ],
@@ -1084,7 +1123,15 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Nuclei", "原子核"),
-            topics: ["radioactivity", "nuclear-decay", "half-life", "nuclear-binding-energy", "fission-and-fusion"],
+            topics: [
+              "radioactivity",
+              "nuclear-decay",
+              "half-life",
+              "nuclear-binding-energy",
+              "fission-and-fusion",
+              "detecting-and-using-radiation",
+              "quarks-and-the-standard-model",
+            ],
           },
         ],
       },
@@ -1109,7 +1156,7 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Circular motion and gravitation", "圆周运动与万有引力"),
-            topics: ["gaokao-vertical-loop", "gaokao-gravitation-and-orbits"],
+            topics: ["gaokao-vertical-loop", "gaokao-gravitation-and-orbits", "satellites-lining-up-again"],
           },
           {
             title: t("Momentum and energy", "动量与能量"),
@@ -1155,11 +1202,16 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Charged particles in fields", "带电粒子在场中的运动"),
-            topics: ["gaokao-accelerate-then-deflect", "gaokao-particles-in-magnetic-fields", "gaokao-selector-and-spectrometer"],
+            topics: [
+              "gaokao-accelerate-then-deflect",
+              "gaokao-particles-in-magnetic-fields",
+              "gaokao-selector-and-spectrometer",
+              "particles-in-alternating-electric-fields",
+            ],
           },
           {
             title: t("Electromagnetic induction and alternating current", "电磁感应与交变电流"),
-            topics: ["gaokao-rods-on-rails", "gaokao-power-transmission"],
+            topics: ["gaokao-rods-on-rails", "gaokao-power-transmission", "two-rods-on-rails"],
           },
           {
             title: t("More exam models of fields and induction", "更多电场与电磁感应的高考模型"),
@@ -1189,6 +1241,7 @@ export const physicsCourses: readonly CourseDef[] = [
               "gaokao-rotating-rod-and-disc",
               "gaokao-lc-oscillation",
               "gaokao-self-induction",
+              "charged-particles-in-combined-fields",
             ],
           },
         ],
@@ -1396,7 +1449,14 @@ export const physicsCourses: readonly CourseDef[] = [
           { title: t("Rotational kinematics", "转动运动学"), topics: ["rotational-kinematics"] },
           {
             title: t("Torque and equilibrium", "力矩与平衡"),
-            topics: ["torque", "rotational-equilibrium", "centre-of-mass", "static-equilibrium-of-extended-bodies"],
+            topics: [
+              "torque",
+              "rotational-equilibrium",
+              "centre-of-mass",
+              "motion-of-the-centre-of-mass",
+              "static-equilibrium-of-extended-bodies",
+              "tangential-and-centripetal-acceleration",
+            ],
           },
           { title: t("Rotational dynamics", "转动动力学"), topics: ["moment-of-inertia", "newtons-second-law-for-rotation"] },
         ],
@@ -1406,7 +1466,7 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Rotational energy and angular momentum", "转动动能与角动量"),
-            topics: ["rotational-kinetic-energy", "angular-momentum", "rolling-without-slipping"],
+            topics: ["rotational-kinetic-energy", "angular-momentum", "rolling-without-slipping", "energy-of-circular-orbits"],
           },
           { title: t("Orbits", "轨道运动"), topics: ["comparing-orbits", "keplers-laws", "mass-of-a-planet"] },
         ],
@@ -1457,6 +1517,8 @@ export const physicsCourses: readonly CourseDef[] = [
               "charles-and-gay-lussacs-laws",
               "ideal-gas-law",
               "heat-conduction",
+              "specific-heat-middle",
+              "heat-exchange-middle",
             ],
           },
           {
@@ -1474,7 +1536,7 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("The electric field", "电场"),
-            topics: ["electric-field-strength", "electric-field-lines"],
+            topics: ["electric-field-strength", "electrostatic-induction-and-shielding", "electric-field-lines"],
           },
           {
             title: t("Potential", "电势"),
@@ -1558,7 +1620,7 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Lenses and mirrors", "透镜与面镜"),
-            topics: ["thin-lens-equation", "spherical-mirrors", "lens-data-and-graphs"],
+            topics: ["thin-lens-equation", "spherical-mirrors", "lens-data-and-graphs", "plane-mirror-images"],
           },
         ],
       },
@@ -1590,6 +1652,8 @@ export const physicsCourses: readonly CourseDef[] = [
               "diffraction-of-light",
               "measuring-the-wavelength-of-light",
               "diffraction-gratings",
+              "electromagnetic-waves-and-the-spectrum",
+              "polarization-and-lasers",
             ],
           },
         ],
