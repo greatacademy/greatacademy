@@ -2153,7 +2153,12 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Electric fields", "电场"),
-            topics: ["electric-field-strength", "electric-field-lines", "electric-field-of-continuous-charge-distributions"],
+            topics: [
+              "electric-field-strength",
+              "electric-field-lines",
+              "electric-field-of-continuous-charge-distributions",
+              "electric-dipoles-in-uniform-fields",
+            ],
           },
         ],
       },
@@ -2201,7 +2206,14 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Power, sources and RC circuits", "功率、电源与 RC 电路"),
-            topics: ["electrical-power", "emf-and-internal-resistance", "dynamic-circuit-analysis", "rc-circuits"],
+            topics: [
+              "electrical-power",
+              "emf-and-internal-resistance",
+              "dynamic-circuit-analysis",
+              "kirchhoffs-rules",
+              "combinations-of-capacitors",
+              "rc-circuits",
+            ],
           },
         ],
       },
@@ -2230,7 +2242,7 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Fields of currents", "电流的磁场"),
-            topics: ["biot-savart-law", "amperes-law", "forces-between-parallel-currents"],
+            topics: ["biot-savart-law", "amperes-law", "forces-between-parallel-currents", "magnetic-materials"],
           },
         ],
       },
@@ -2258,6 +2270,10 @@ export const physicsCourses: readonly CourseDef[] = [
             title: t("Oscillating circuits", "振荡电路"),
             topics: ["lc-oscillation-and-electromagnetic-waves", "lc-and-rlc-circuits"],
           },
+          {
+            title: t("AC circuits", "交流电路"),
+            topics: ["reactance-of-capacitors-and-inductors", "phasors-in-series-rlc-circuits", "power-in-ac-circuits"],
+          },
         ],
       },
       {
@@ -2274,12 +2290,19 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Reflection and refraction", "反射与折射"),
-            topics: ["snells-law", "refractive-index-and-speed", "total-internal-reflection", "rays-in-blocks-and-prisms"],
+            topics: [
+              "snells-law",
+              "refractive-index-and-speed",
+              "total-internal-reflection",
+              "rays-in-blocks-and-prisms",
+              "dispersion-in-prisms",
+            ],
           },
           {
             title: t("Mirrors and lenses", "面镜与透镜"),
-            topics: ["thin-lens-equation", "spherical-mirrors"],
+            topics: ["thin-lens-equation", "spherical-mirrors", "refraction-at-spherical-surfaces", "combinations-of-thin-lenses"],
           },
+          { title: t("Optical instruments", "光学仪器"), topics: ["magnifiers-and-microscopes", "telescopes"] },
         ],
       },
       {
@@ -2287,11 +2310,24 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Interference", "干涉"),
-            topics: ["double-slit-interference", "measuring-the-wavelength-of-light", "thin-film-interference"],
+            topics: [
+              "double-slit-interference",
+              "measuring-the-wavelength-of-light",
+              "thin-film-interference",
+              "michelson-interferometer",
+              "newtons-rings",
+            ],
           },
           {
             title: t("Diffraction and polarization", "衍射与偏振"),
-            topics: ["diffraction-of-light", "polarization-and-lasers"],
+            topics: [
+              "diffraction-of-light",
+              "polarization-and-lasers",
+              "single-slit-diffraction-minima",
+              "multiple-slit-interference",
+              "diffraction-gratings",
+              "resolution-and-the-rayleigh-criterion",
+            ],
           },
         ],
       },

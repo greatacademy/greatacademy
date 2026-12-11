@@ -91,6 +91,7 @@ topic collisions-in-the-centre-of-mass-frame energy-available-in-a-collision fro
 topic colour-and-refractive-index angle-between-red-and-violet-rays critical-angle-and-speed-of-each-colour red-or-violet
 topic combinations-of-capacitors charge-on-a-capacitor-in-a-network energy-stored-in-a-network equivalent-capacitance
 topic combinations-of-resistors current-in-a-combination resistance-of-a-combination voltage-in-a-combination
+topic combinations-of-thin-lenses final-image-of-two-lenses overall-magnification-of-two-lenses thin-lenses-in-contact
 topic comparing-orbits higher-and-lower-orbits ratio-of-orbital-speeds same-orbit-different-masses
 topic comparing-s-t-and-v-t-graphs-middle average-speed-from-a-v-t-graph motion-from-the-shape-of-a-graph speed-of-a-stage-from-an-s-t-graph
 topic composition-and-resolution-of-forces range-of-a-resultant resultant-of-two-forces-at-an-angle tension-in-two-ropes-holding-a-load
@@ -138,6 +139,7 @@ topic dirac-notation-and-hilbert-space normalizing-a-state-vector probability-fr
 topic dispersion-and-colour colour-of-an-object-in-coloured-light dispersion-and-primary-colours
 topic dispersion-and-the-plasma-frequency electron-density-from-reflection phase-and-group-velocity-in-a-plasma plasma-frequency
 topic dispersion-in-dielectrics dispersion-by-cauchys-formula lorentz-model-of-the-index the-abbe-number
+topic dispersion-in-prisms angle-of-minimum-deviation-from-the-index index-from-the-angle-of-minimum-deviation spread-of-colours-through-a-thin-prism
 topic displacement-current-and-maxwells-equations conduction-and-displacement-current displacement-current-density displacement-current-in-a-capacitor
 topic displacement-field-and-linear-dielectrics boundary-conditions-for-d-and-e linear-dielectrics the-displacement-field
 topic displacement-on-a-plane average-speed-and-velocity-on-a-plane displacement-of-a-two-leg-trip distance-and-displacement-on-a-circle
@@ -164,6 +166,7 @@ topic electric-charge-middle conductor-or-insulator how-an-electroscope-works li
 topic electric-circuits-middle open-short-or-closed parts-of-a-circuit series-or-parallel
 topic electric-current current-from-charge-and-time electrons-through-a-wire the-picture-of-a-current
 topic electric-dipole-radiation dipole-radiation-pattern larmor-formula power-of-an-oscillating-dipole
+topic electric-dipoles-in-uniform-fields oscillation-of-an-electric-dipole torque-on-an-electric-dipole work-to-turn-an-electric-dipole
 topic electric-field-lines field-line-facts force-on-a-charge-in-a-field reading-field-lines
 topic electric-field-of-continuous-charge-distributions field-of-a-charged-rod field-on-the-axis-of-a-disk field-on-the-axis-of-a-ring
 topic electric-field-strength field-of-a-point-charge field-strength-from-force superposing-fields
@@ -460,6 +463,7 @@ topic magnetic-materials ferro-para-and-diamagnetism magnetic-dipole-in-a-unifor
 topic magnetic-moment-of-spinning-charges current-of-a-spinning-charge gyromagnetic-ratio moment-of-spinning-charge
 topic magnetization-and-bound-currents bound-currents field-of-a-uniformly-magnetized-rod magnetic-dipole-moment
 topic magnets-middle earths-magnetic-field field-lines-of-magnets magnetic-poles
+topic magnifiers-and-microscopes angular-magnification-of-a-magnifier magnification-of-a-compound-microscope placing-the-specimen-under-a-microscope
 topic mass-and-the-balance mass-as-a-property reading-a-balance using-a-balance
 topic mass-energy-in-reactions-and-decays energy-released-in-a-particle-decay threshold-energy two-body-decay-at-rest
 topic mass-of-a-planet density-from-a-low-orbit mass-from-an-orbit mass-from-surface-gravity
@@ -488,6 +492,7 @@ topic meeting-and-catching-up-middle time-to-catch-up time-to-meet where-they-me
 topic melting-and-solidifying crystal-or-amorphous melting-absorbs-solidifying-releases reading-a-melting-curve
 topic melting-experiment-middle ice-and-water-together-middle melting-experiment-setup-middle state-at-a-given-temperature-middle
 topic method-of-images a-charge-near-a-grounded-plane charge-induced-on-a-grounded-plane image-in-a-grounded-sphere
+topic michelson-interferometer index-of-a-gas-from-fringes mirror-displacement-from-fringes wavelength-from-counted-fringes
 topic microscopes-and-telescopes-middle magnification-of-a-microscope-middle objective-and-eyepiece-middle telescope-focal-lengths-middle
 topic models-of-the-atom alpha-particle-scattering closest-approach-of-an-alpha-particle discovery-of-the-electron
 topic molecular-bonds-and-rotational-spectra bond-length-from-rotational-lines kinds-of-molecular-bond rotational-energy-levels
@@ -501,11 +506,13 @@ topic motion-and-reference-objects moving-or-at-rest relative-rest which-referen
 topic motion-of-charged-particles accelerated-through-a-potential-difference sideways-displacement time-and-acceleration-between-plates
 topic motion-with-drag acceleration-with-linear-drag terminal-speed-with-linear-drag the-shape-of-motion-with-drag
 topic motional-emf current-and-force-on-a-moving-rod emf-of-a-moving-rod right-hand-rule-for-a-moving-rod
+topic multiple-slit-interference angular-width-of-a-principal-maximum intensity-of-a-principal-maximum minima-and-secondary-maxima-of-many-slits
 topic multiple-solutions-of-waves direction-from-the-wave-speed wave-speed-from-two-snapshots wavelength-from-two-points
 topic multipole-expansion field-of-a-dipole potential-of-a-dipole the-dipole-moment
 topic mutual-inductance-of-coils emf-from-a-current-graph mutual-inductance-from-a-measurement mutual-inductance-of-coaxial-coils
 topic newtons-first-law forces-at-constant-velocity inertia resultant-force-and-motion
 topic newtons-first-law-middle explaining-with-inertia if-every-force-vanished the-slope-and-cart-experiment
+topic newtons-rings newtons-rings-with-a-liquid radius-of-a-dark-newtons-ring radius-of-curvature-from-newtons-rings
 topic newtons-second-law acceleration-from-the-resultant-force driving-force-for-an-acceleration force-from-a-change-of-velocity
 topic newtons-second-law-for-rotation angular-acceleration-from-torque rope-pulled-round-a-pulley torque-to-spin-up-a-disc
 topic newtons-third-law accelerations-of-a-pair action-and-reaction-pairs force-of-the-partner
@@ -542,6 +549,7 @@ topic person-and-boat block-sliding-down-a-free-wedge boat-moved-by-a-walker cli
 topic phase-portraits-and-poincare-sections amplitude-from-the-speed-at-the-bottom motion-on-the-separatrix reading-a-poincare-section
 topic phase-space-and-liouvilles-theorem energy-after-a-slow-change liouvilles-theorem phase-space-area-of-an-oscillator
 topic phase-stability-and-free-energy gibbs-free-energy-and-pressure graphite-and-diamond temperature-where-two-phases-swap
+topic phasors-in-series-rlc-circuits phase-angle-of-a-series-rlc-circuit supply-voltage-from-the-voltages-of-the-parts voltage-across-each-part-of-a-series-rlc-circuit
 topic photoelectric-effect cutoff-frequency einsteins-photoelectric-equation laws-of-the-photoelectric-effect
 topic photon-momentum compton-effect force-of-light momentum-of-a-photon
 topic physical-and-torsion-pendulums period-of-a-physical-pendulum period-of-a-torsion-pendulum torsion-constant-from-a-period
@@ -562,6 +570,7 @@ topic potential-of-continuous-distributions potential-of-a-rod-with-varying-dens
 topic potential-of-point-charges potential-energy-of-a-pair-of-charges potential-from-point-charges speed-of-a-released-charge
 topic potentials-and-gauges fields-from-potentials gauge-transformations the-lorenz-gauge
 topic power power-force-and-speed power-from-work-and-time power-of-lifting
+topic power-in-ac-circuits average-power-in-a-series-rlc-circuit bandwidth-of-a-resonance power-factor-of-a-series-rlc-circuit
 topic power-middle power-from-force-and-speed power-from-work-and-time what-power-means
 topic power-of-people-and-machines-middle estimating-power-middle power-climbing-floors-middle pump-time-from-power-middle
 topic power-transmission power-lost-in-transmission-lines raising-the-transmission-voltage step-up-and-step-down
@@ -587,11 +596,13 @@ topic ratios-in-uniform-acceleration acceleration-from-successive-intervals dist
 topic rays-in-blocks-and-prisms refraction-through-a-prism semicircular-glass-block total-reflection-in-a-prism
 topic rc-circuits charging-a-capacitor discharging-a-capacitor time-constant-of-an-rc-circuit
 topic rc-circuits-with-several-resistors charge-long-after-closing-an-rc-circuit currents-just-after-closing-an-rc-circuit time-constant-of-an-rc-network
+topic reactance-of-capacitors-and-inductors current-through-a-capacitor-in-an-ac-circuit current-through-an-inductor-in-an-ac-circuit reactance-at-another-frequency
 topic reading-circuit-diagrams-middle switches-for-series-or-parallel what-a-voltmeter-measures what-an-ammeter-measures
 topic rectangular-barrier resonant-transmission-over-a-barrier transmission-through-a-rectangular-barrier tunnelling-through-a-thick-barrier
 topic rectangular-waveguides cutoff-frequency-of-a-waveguide-mode group-velocity-and-guide-wavelength single-mode-operation-of-a-waveguide
 topic reflection-refraction-and-diffraction-of-waves diffraction-through-a-gap wavelength-after-refraction what-changes-at-a-boundary
 topic refraction things-raised-by-refraction which-way-light-bends
+topic refraction-at-spherical-surfaces a-lens-in-a-liquid image-formed-by-a-refracting-surface lensmakers-equation
 topic refraction-experiments-and-graphs apparent-depth index-from-a-graph-of-sines light-through-parallel-layers
 topic refractive-index-and-speed speed-of-light-in-a-medium wavelength-in-a-medium what-changes-on-refraction
 topic refrigeration-cycles cop-from-enthalpies real-and-ideal-heat-pumps throttling-keeps-enthalpy
@@ -609,6 +620,7 @@ topic resistance-by-integration resistance-between-coaxial-cylinders resistance-
 topic resistance-experiment-middle choosing-wires-to-compare conclusions-from-the-wire-data stretched-and-folded-wires
 topic resistance-middle rheostat-connections units-of-resistance what-resistance-depends-on
 topic resistivity resistance-from-resistivity resistivity-from-measurements stretching-a-wire
+topic resolution-and-the-rayleigh-criterion aperture-needed-to-resolve-detail smallest-angle-resolved-by-an-aperture smallest-separation-resolved-at-a-distance
 topic resultant-force force-for-a-given-resultant resultant-along-a-line resultant-of-perpendicular-forces
 topic resultant-of-forces-on-a-line-middle direction-of-the-resultant resultant-of-two-forces-on-a-line resultant-on-a-rising-or-falling-body
 topic retarded-potentials lienard-wiechert-potentials potential-of-a-changing-charge retarded-time
@@ -649,6 +661,7 @@ topic signal-timing-middle delay-of-a-signal distance-from-a-radar-echo lightnin
 topic significant-figures counting-significant-figures rounding-to-significant-figures significant-figures-in-calculations
 topic simple-harmonic-motion acceleration-in-shm maximum-acceleration-in-shm where-in-the-oscillation
 topic simple-pendulum length-of-a-pendulum-for-a-period measuring-g-with-a-pendulum period-of-a-pendulum
+topic single-slit-diffraction-minima angle-of-a-dark-fringe-of-a-single-slit interference-fringes-inside-the-central-maximum width-of-the-central-maximum
 topic slopes-with-friction acceleration-down-a-rough-slope friction-on-a-body-at-rest-on-a-slope sliding-down-a-slope-at-constant-speed
 topic small-oscillations-about-equilibrium frequency-of-small-oscillations kinds-of-equilibrium-in-two-dimensions normal-frequencies-from-a-hessian
 topic snells-law angle-of-refraction refractive-index-from-angles towards-or-away-from-the-normal
@@ -679,6 +692,7 @@ topic stress-strain-and-youngs-modulus extension-from-youngs-modulus stress-and-
 topic sublimation-and-deposition sublimation-or-deposition uses-of-sublimation
 topic superposition-and-interference constructive-or-destructive frequency-for-interference overlapping-pulses
 topic switches-in-circuits-middle adding-a-parallel-branch meters-when-a-switch-closes shorting-a-resistor-with-a-switch
+topic telescopes angular-magnification-of-a-telescope focal-lengths-from-the-length-of-a-telescope size-of-the-image-made-by-an-objective
 topic temperature-and-internal-energy internal-energy-of-matter kelvin-and-celsius temperature-and-molecular-motion
 topic temperature-and-thermometers clinical-thermometer reading-a-thermometer using-a-thermometer
 topic temperature-from-entropy temperature-as-a-slope-of-entropy temperature-of-an-einstein-solid why-heat-flows-from-hot-to-cold
