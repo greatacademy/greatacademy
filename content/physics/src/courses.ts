@@ -1131,6 +1131,7 @@ export const physicsCourses: readonly CourseDef[] = [
               "radioactivity",
               "nuclear-decay",
               "half-life",
+              "attenuation-of-gamma-rays",
               "nuclear-binding-energy",
               "fission-and-fusion",
               "detecting-and-using-radiation",
@@ -2552,7 +2553,12 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Solids", "固体"),
-            topics: ["band-theory-of-solids", "doped-semiconductors-and-the-p-n-junction"],
+            topics: [
+              "classical-and-quantum-distributions",
+              "band-theory-of-solids",
+              "doped-semiconductors-and-the-p-n-junction",
+              "superconductivity",
+            ],
           },
         ],
       },
@@ -2565,6 +2571,7 @@ export const physicsCourses: readonly CourseDef[] = [
               "radioactivity",
               "nuclear-decay",
               "half-life",
+              "detecting-and-using-radiation",
               "nuclear-binding-energy",
               "nuclear-radius-and-density",
               "radioactive-decay-law",
@@ -2576,8 +2583,10 @@ export const physicsCourses: readonly CourseDef[] = [
             title: t("Nuclear energy", "核能"),
             topics: [
               "binding-energy-and-the-liquid-drop-model",
+              "nuclear-shell-model-and-nuclear-spin",
               "mass-energy-in-reactions-and-decays",
               "nuclear-reactions-and-q-values",
+              "nuclear-cross-sections-and-neutron-activation",
               "fission-and-fusion",
               "energetics-of-fission-and-fusion",
               "chain-reactions-and-reactors",
@@ -2596,6 +2605,7 @@ export const physicsCourses: readonly CourseDef[] = [
           {
             title: t("Cosmology", "宇宙学"),
             topics: [
+              "gravitational-redshift-and-black-holes",
               "hubbles-law-and-the-expanding-universe",
               "dark-matter-and-galaxy-rotation",
               "cosmic-microwave-background",
@@ -2627,6 +2637,7 @@ export const physicsCourses: readonly CourseDef[] = [
             title: t("Drag and variable mass", "阻力与变质量"),
             topics: [
               "calculus-kinematics",
+              "newtons-second-law-in-polar-coordinates",
               "work-by-a-variable-force",
               "potential-energy-and-force",
               "moment-of-inertia-by-integration",
@@ -2691,6 +2702,7 @@ export const physicsCourses: readonly CourseDef[] = [
             title: t("Orbits", "轨道"),
             topics: [
               "gravitation-with-calculus",
+              "oscillations-from-potential-energy",
               "effective-potential",
               "stability-of-circular-orbits",
               "kepler-orbits",
@@ -2834,7 +2846,7 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Divergence and curl", "散度与旋度"),
-            topics: ["vector-calculus-for-fields"],
+            topics: ["vector-calculus-for-fields", "the-dirac-delta-function"],
           },
         ],
       },
@@ -2982,7 +2994,7 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Transforming the fields", "场的变换"),
-            topics: ["relativistic-transformation-of-fields"],
+            topics: ["relativistic-transformation-of-fields", "the-field-tensor-and-the-four-current"],
           },
         ],
       },
@@ -3079,6 +3091,7 @@ export const physicsCourses: readonly CourseDef[] = [
               "identical-particles-and-exchange",
               "hunds-rules-and-the-periodic-table",
               "free-electron-gas-and-fermi-energy",
+              "symmetries-and-conservation-laws-in-quantum-mechanics",
               "periodic-potentials-and-energy-bands",
             ],
           },
@@ -3250,11 +3263,12 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Real gases", "实际气体"),
-            topics: ["van-der-waals-gas", "maxwell-construction", "joule-thomson-effect"],
+            topics: ["van-der-waals-gas", "the-second-virial-coefficient", "maxwell-construction", "joule-thomson-effect"],
           },
           {
             title: t("Mixtures and reactions", "混合物与化学反应"),
             topics: [
+              "phase-diagrams-of-mixtures",
               "dilute-solutions-and-osmotic-pressure",
               "chemical-equilibrium-and-equilibrium-constant",
               "fuel-cells-and-batteries",
@@ -3294,7 +3308,12 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("The Ising model", "伊辛模型"),
-            topics: ["ising-model-mean-field", "ising-chain-exact-solution", "critical-exponents"],
+            topics: [
+              "ising-model-mean-field",
+              "ising-chain-exact-solution",
+              "monte-carlo-and-the-metropolis-algorithm",
+              "critical-exponents",
+            ],
           },
         ],
       },
