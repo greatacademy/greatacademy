@@ -1,8 +1,9 @@
-import { readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 
 import { compileChinese } from "@ga/content-chinese";
 import { compileEnglish } from "@ga/content-english";
 import { compileMath } from "@ga/content-math";
+import { compilePhysics } from "@ga/content-physics";
 
 import { audit, type Outline, parseOutline, renderReport } from "./audit.ts";
 
@@ -11,10 +12,12 @@ import { audit, type Outline, parseOutline, renderReport } from "./audit.ts";
 const subjectId = process.argv[3] ?? "math";
 const outlineDir = new URL(`../../../docs/${subjectId}-courses/`, import.meta.url);
 const outlines = new Map<string, Outline>();
-for (const file of readdirSync(outlineDir).filter((f) => f.endsWith(".md") && !f.endsWith(".zh-CN.md"))) {
+// A subject without outlines yet, as physics, is audited without comparing its courses with any.
+const files = existsSync(outlineDir) ? readdirSync(outlineDir) : [];
+for (const file of files.filter((f) => f.endsWith(".md") && !f.endsWith(".zh-CN.md"))) {
   outlines.set(file.replace(/\.md$/, ""), parseOutline(readFileSync(new URL(file, outlineDir), "utf8")));
 }
-const compile = { chinese: compileChinese, english: compileEnglish }[subjectId] ?? compileMath;
+const compile = { chinese: compileChinese, english: compileEnglish, physics: compilePhysics }[subjectId] ?? compileMath;
 const report = audit(compile(), outlines);
 const out = process.argv[2];
 if (out) {

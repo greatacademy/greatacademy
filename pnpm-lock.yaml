@@ -893,6 +893,9 @@ importers:
       '@ga/content-math':
         specifier: workspace:*
         version: link:../../content/math
+      '@ga/content-physics':
+        specifier: workspace:*
+        version: link:../../content/physics
       '@ga/engine':
         specifier: workspace:*
         version: link:../../libs/engine

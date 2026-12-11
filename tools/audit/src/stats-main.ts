@@ -3,6 +3,7 @@ import { writeFileSync } from "node:fs";
 import { compileChinese } from "@ga/content-chinese";
 import { compileEnglish } from "@ga/content-english";
 import { compileMath } from "@ga/content-math";
+import { compilePhysics } from "@ga/content-physics";
 
 import { renderStats, subjectStats } from "./stats.ts";
 
@@ -14,7 +15,7 @@ const subjectId = process.argv[2] ?? "english";
 const out = process.argv[3];
 const samples = Number(process.argv[4] ?? 200);
 const report = renderStats(
-  subjectStats(subjectId === "math" ? compileMath() : subjectId === "chinese" ? compileChinese() : compileEnglish(), {
+  subjectStats(({ math: compileMath, chinese: compileChinese, physics: compilePhysics }[subjectId] ?? compileEnglish)(), {
     samples,
     minRuledByStrand: { vocabulary: 25, recitation: 6 },
   }),
