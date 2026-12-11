@@ -1629,11 +1629,17 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Graphs and calculus", "图像与微积分"),
-            topics: ["position-time-graphs", "velocity-time-graphs", "acceleration-time-graphs", "calculus-kinematics"],
+            topics: [
+              "position-time-graphs",
+              "velocity-time-graphs",
+              "acceleration-time-graphs",
+              "calculus-kinematics",
+              "acceleration-depending-on-position-or-speed",
+            ],
           },
           {
             title: t("Motion in two dimensions", "平面运动"),
-            topics: ["vector-components", "relative-velocity", "horizontal-launch", "angled-launch"],
+            topics: ["vector-components", "relative-velocity", "horizontal-launch", "angled-launch", "motion-in-a-plane-with-calculus"],
           },
         ],
       },
@@ -1658,7 +1664,7 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Resistive forces", "阻力"),
-            topics: ["motion-with-drag"],
+            topics: ["motion-with-drag", "linear-and-quadratic-drag"],
           },
           {
             title: t("Circular motion", "圆周运动"),
@@ -1669,6 +1675,7 @@ export const physicsCourses: readonly CourseDef[] = [
               "vertical-circles",
               "banked-curves",
               "conical-pendulum",
+              "tangential-and-centripetal-acceleration",
             ],
           },
         ],
@@ -1705,7 +1712,13 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Conservation of momentum", "动量守恒"),
-            topics: ["conservation-of-momentum", "elastic-and-inelastic-collisions", "explosions-and-recoil"],
+            topics: [
+              "conservation-of-momentum",
+              "elastic-and-inelastic-collisions",
+              "explosions-and-recoil",
+              "systems-with-mass-flow",
+              "rockets-and-variable-mass",
+            ],
           },
         ],
       },
@@ -1714,7 +1727,7 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Rotational kinematics", "转动运动学"),
-            topics: ["rotational-kinematics"],
+            topics: ["rotational-kinematics", "rotation-with-varying-angular-acceleration"],
           },
           {
             title: t("Torque and centre of mass", "力矩与质心"),
@@ -1725,6 +1738,7 @@ export const physicsCourses: readonly CourseDef[] = [
               "centre-of-mass",
               "centre-of-mass-by-integration",
               "static-equilibrium-of-extended-bodies",
+              "motion-of-the-centre-of-mass",
             ],
           },
           {
@@ -1738,15 +1752,22 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Rotational energy and rolling", "转动动能与滚动"),
-            topics: ["rotational-kinetic-energy", "rolling-without-slipping"],
+            topics: ["rotational-kinetic-energy", "rolling-without-slipping", "work-and-power-of-a-torque", "pulleys-with-mass"],
           },
           {
             title: t("Angular momentum", "角动量"),
-            topics: ["angular-momentum", "angular-momentum-as-a-vector"],
+            topics: ["angular-momentum", "angular-momentum-as-a-vector", "rolling-with-slipping", "angular-impulse"],
           },
           {
             title: t("Orbits", "轨道运动"),
-            topics: ["universal-gravitation", "satellite-orbits", "keplers-laws", "gravitation-with-calculus", "gravity-at-a-height"],
+            topics: [
+              "universal-gravitation",
+              "satellite-orbits",
+              "keplers-laws",
+              "gravitation-with-calculus",
+              "gravity-at-a-height",
+              "energy-of-elliptical-orbits",
+            ],
           },
         ],
       },
@@ -1755,7 +1776,7 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Simple harmonic motion", "简谐运动"),
-            topics: ["simple-harmonic-motion", "mass-on-a-spring", "simple-pendulum", "energy-in-shm"],
+            topics: ["simple-harmonic-motion", "mass-on-a-spring", "simple-pendulum", "energy-in-shm", "vertical-spring-oscillator"],
           },
           {
             title: t("Oscillators with calculus", "用微积分描述振动"),
@@ -1764,6 +1785,7 @@ export const physicsCourses: readonly CourseDef[] = [
               "physical-and-torsion-pendulums",
               "damping-and-resonance",
               "damped-and-driven-oscillations",
+              "oscillations-from-potential-energy",
             ],
           },
         ],

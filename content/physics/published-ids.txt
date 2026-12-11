@@ -16,6 +16,7 @@ course thermal-and-statistical-physics
 course university-physics-1
 course university-physics-2
 topic acceleration acceleration-from-velocities final-velocity-from-acceleration speeding-up-or-slowing-down
+topic acceleration-depending-on-position-or-speed slowing-with-deceleration-proportional-to-speed slowing-with-deceleration-proportional-to-speed-squared speed-from-an-acceleration-depending-on-position
 topic acceleration-time-graphs change-of-velocity-from-an-acceleration-time-graph motion-from-an-acceleration-time-graph
 topic actual-power-middle power-on-another-voltage two-lamps-in-series
 topic addition-of-angular-momenta allowed-total-angular-momenta dot-product-of-two-angular-momenta spin-probability-in-a-coupled-state
@@ -31,6 +32,7 @@ topic amperes-law-in-differential-form current-density-from-the-curl-of-b field-
 topic amperes-law-with-nonuniform-current current-in-a-wire-of-varying-density field-of-a-thick-current-slab field-of-a-wire-of-varying-density
 topic analysing-forces-on-a-body-middle direction-of-friction forces-on-a-body length-of-a-force-arrow
 topic angled-launch greatest-height-at-an-angle range-on-level-ground time-of-flight-at-an-angle
+topic angular-impulse angular-impulse-from-a-torque-graph angular-impulse-of-a-steady-torque angular-impulse-of-a-varying-torque
 topic angular-momentum angular-momentum-of-a-spinning-body conservation-of-angular-momentum discs-that-join-while-turning
 topic angular-momentum-as-a-vector angular-momentum-of-a-particle bullet-into-a-rod child-on-a-turntable
 topic angular-velocity angular-velocity-from-period period-and-frequency speed-in-a-circle
@@ -198,6 +200,7 @@ topic energy-in-rc-circuits energy-falling-in-a-discharge energy-stored-while-ch
 topic energy-in-shm maximum-speed-in-shm speed-at-a-displacement total-energy-of-an-oscillator
 topic energy-level-diagrams absorbed-passes-or-ionizes excitation-by-electron-collision wavelength-of-an-emitted-photon
 topic energy-of-connected-bodies block-on-a-table-pulled-by-a-hanging-mass chain-sliding-off-a-table speed-of-an-atwood-machine
+topic energy-of-elliptical-orbits energy-of-an-elliptical-orbit speed-anywhere-on-an-elliptical-orbit speed-boost-to-raise-an-orbit
 topic energy-sources-and-sustainability energy-and-the-environment pumped-storage solar-panel-output wind-turbine-power
 topic energy-sources-middle nuclear-and-solar-energy primary-or-secondary-source renewable-or-not
 topic engine-efficiency-middle efficiency-of-an-engine efficiency-of-heating-water raising-engine-efficiency
@@ -508,7 +511,9 @@ topic moment-of-inertia-by-integration moment-of-inertia-of-a-rod-of-varying-den
 topic momentum change-of-momentum-on-rebound comparing-momenta momentum-from-mass-and-velocity
 topic momentum-in-fields-and-radiation-pressure momentum-delivered-by-a-beam pressure-at-oblique-incidence solar-sail
 topic motion-and-reference-objects moving-or-at-rest relative-rest which-reference-object
+topic motion-in-a-plane-with-calculus acceleration-from-a-position-vector displacement-from-a-velocity-vector velocity-from-a-position-vector
 topic motion-of-charged-particles accelerated-through-a-potential-difference sideways-displacement time-and-acceleration-between-plates
+topic motion-of-the-centre-of-mass acceleration-of-the-centre-of-mass velocity-of-the-centre-of-mass where-the-pieces-of-a-shell-land
 topic motion-with-drag acceleration-with-linear-drag terminal-speed-with-linear-drag the-shape-of-motion-with-drag
 topic motional-emf current-and-force-on-a-moving-rod emf-of-a-moving-rod right-hand-rule-for-a-moving-rod
 topic multiple-slit-interference angular-width-of-a-principal-maximum intensity-of-a-principal-maximum minima-and-secondary-maxima-of-many-slits
@@ -539,6 +544,7 @@ topic ohms-law-in-circuits-middle meters-when-the-slider-moves parallel-circuit-
 topic ohms-law-middle meaning-of-ohms-law resistance-from-an-i-u-graph using-ohms-law
 topic operators-and-commutators commutators-of-position-and-momentum hermitian-operators kinetic-energy-of-a-gaussian-packet
 topic orbital-angular-momentum algebra-of-angular-momentum angle-of-the-angular-momentum-vector spread-of-a-transverse-component
+topic oscillations-from-potential-energy falling-through-a-tunnel-in-a-planet liquid-oscillating-in-a-u-tube period-from-a-potential-energy-function
 topic otto-and-diesel-cycles diesel-cycle-efficiency otto-cycle-efficiency temperatures-in-an-otto-cycle
 topic parallel-circuits current-divider parallel-circuit-currents resistors-in-parallel
 topic paramagnetism-from-statistics curies-law fraction-of-dipoles-aligned magnetization-of-a-two-state-paramagnet
@@ -590,6 +596,7 @@ topic pressure-in-a-liquid depth-from-pressure pressure-at-a-depth total-pressur
 topic pressure-of-solids increase-or-reduce-pressure pressure-from-force-and-area-middle pressure-of-a-brick
 topic projectiles-onto-a-slope distance-along-a-slope hitting-a-slope-at-right-angles time-to-land-on-a-slope
 topic pulleys-middle fixed-and-movable-pulleys pull-on-a-pulley-block rope-and-load-distance
+topic pulleys-with-mass atwood-machine-with-a-wheel-of-mass mass-hanging-from-a-wheel speed-of-a-mass-unwinding-a-wheel
 topic quadratic-stark-effect dipole-induced-in-an-atom stark-shift-of-a-hydrogen-like-ion stark-shift-of-hydrogens-ground-state
 topic quantum-harmonic-oscillator oscillator-energy-levels oscillator-from-its-spectrum photons-from-an-oscillator
 topic quantum-measurement-and-generalized-uncertainty ehrenfests-theorem generalized-uncertainty-bound probability-of-an-energy-measurement
@@ -639,9 +646,11 @@ topic rheostat-range-middle least-resistance-of-the-rheostat most-resistance-wit
 topic rockets-and-variable-mass fuel-for-a-speed-change the-rocket-equation thrust-and-launch-acceleration
 topic rod-on-rails-with-calculus distance-of-a-coasting-rod speed-of-a-coasting-rod speed-of-a-falling-rod
 topic rods-on-rails charge-through-a-rod-circuit heat-from-a-moving-rod terminal-speed-of-a-rod
+topic rolling-with-slipping energy-lost-before-rolling speed-when-rolling-begins time-and-distance-before-rolling
 topic rolling-without-slipping acceleration-of-a-rolling-body energy-of-a-rolling-body friction-on-a-rolling-body which-rolls-down-first
 topic rotating-fluids-and-the-shape-of-the-earth equatorial-bulge-of-a-spinning-planet liquid-mirror-telescopes surface-of-a-spinning-liquid
 topic rotating-rod-emf current-from-a-faraday-disc emf-of-a-rod-turning-about-one-end which-end-of-a-turning-rod-is-higher
+topic rotation-with-varying-angular-acceleration angular-acceleration-from-an-angular-velocity-function angular-velocity-from-an-angle-function turns-made-with-a-varying-angular-velocity
 topic rotational-equilibrium balancing-a-see-saw force-to-balance-a-lever weight-of-a-uniform-beam
 topic rotational-kinematics angle-turned-while-accelerating angular-acceleration-from-angular-velocities turns-before-stopping
 topic rotational-kinetic-energy kinetic-energy-of-a-rolling-body kinetic-energy-of-a-spinning-body speed-after-rolling-down-a-slope
@@ -702,6 +711,8 @@ topic stress-strain-and-youngs-modulus extension-from-youngs-modulus stress-and-
 topic sublimation-and-deposition sublimation-or-deposition uses-of-sublimation
 topic superposition-and-interference constructive-or-destructive frequency-for-interference overlapping-pulses
 topic switches-in-circuits-middle adding-a-parallel-branch meters-when-a-switch-closes shorting-a-resistor-with-a-switch
+topic systems-with-mass-flow cart-gaining-or-losing-mass force-to-keep-a-conveyor-moving power-to-load-a-conveyor
+topic tangential-and-centripetal-acceleration acceleration-when-speeding-up-round-a-circle angle-between-acceleration-and-velocity total-acceleration-on-a-curve
 topic telescopes angular-magnification-of-a-telescope focal-lengths-from-the-length-of-a-telescope size-of-the-image-made-by-an-objective
 topic temperature-and-internal-energy internal-energy-of-matter kelvin-and-celsius temperature-and-molecular-motion
 topic temperature-and-thermometers clinical-thermometer reading-a-thermometer using-a-thermometer
@@ -765,6 +776,7 @@ topic waves-in-linear-media-and-normal-incidence reflectance-at-normal-incidence
 topic weight-and-mass mass-and-weight-elsewhere mass-from-weight weight-from-mass
 topic wheel-and-axle-middle distance-on-a-wheel-and-axle-middle force-on-a-wheel-and-axle-middle wheel-or-axle-middle
 topic wkb-approximation field-emission-through-a-triangular-barrier wkb-energies-of-a-v-shaped-well wkb-quantization-with-hard-walls
+topic work-and-power-of-a-torque power-delivered-by-a-torque work-done-by-a-steady-torque work-done-by-a-varying-torque
 topic work-by-a-variable-force work-by-a-power-law-force work-from-a-force-graph work-stretching-a-spring
 topic work-done-by-a-force positive-negative-and-zero-work work-along-the-motion work-at-an-angle
 topic work-energy-theorem braking-distance-from-energy speed-after-a-net-force-acts work-done-against-resistance
