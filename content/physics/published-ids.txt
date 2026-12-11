@@ -84,6 +84,8 @@ topic chemical-equilibrium-and-equilibrium-constant degree-of-dissociation equil
 topic circuit-faults-middle faults-of-two-lamps-in-parallel faults-of-two-lamps-in-series finding-a-break-with-a-voltmeter
 topic circular-motion-in-a-magnetic-field how-radius-and-period-change period-of-the-circle radius-of-the-circle
 topic clausius-clapeyron-and-phase-diagrams boiling-point-at-another-pressure slope-of-a-phase-boundary vapor-pressure-and-temperature
+topic clausius-mossotti-equation clausius-mossotti-for-a-dense-medium polarizability-from-the-dielectric-constant susceptibility-of-a-dilute-gas
+topic coaxial-transmission-lines characteristic-impedance-of-a-coaxial-line delay-along-a-coaxial-line power-carried-by-a-coaxial-line
 topic coherent-states energy-of-a-coherent-state number-distribution-of-a-coherent-state swing-of-a-coherent-state
 topic collisions-in-the-centre-of-mass-frame energy-available-in-a-collision from-cm-to-lab-angles largest-deflection-of-a-heavy-projectile
 topic colour-and-refractive-index angle-between-red-and-violet-rays critical-angle-and-speed-of-each-colour red-or-violet
@@ -135,6 +137,7 @@ topic dilute-solutions-and-osmotic-pressure boiling-and-freezing-point-shifts os
 topic dirac-notation-and-hilbert-space normalizing-a-state-vector probability-from-an-inner-product rules-of-dirac-notation
 topic dispersion-and-colour colour-of-an-object-in-coloured-light dispersion-and-primary-colours
 topic dispersion-and-the-plasma-frequency electron-density-from-reflection phase-and-group-velocity-in-a-plasma plasma-frequency
+topic dispersion-in-dielectrics dispersion-by-cauchys-formula lorentz-model-of-the-index the-abbe-number
 topic displacement-current-and-maxwells-equations conduction-and-displacement-current displacement-current-density displacement-current-in-a-capacitor
 topic displacement-field-and-linear-dielectrics boundary-conditions-for-d-and-e linear-dielectrics the-displacement-field
 topic displacement-on-a-plane average-speed-and-velocity-on-a-plane displacement-of-a-two-leg-trip distance-and-displacement-on-a-circle
@@ -180,6 +183,7 @@ topic electrostatic-induction-and-shielding charges-induced-on-a-conductor condu
 topic emf-and-internal-resistance current-and-terminal-voltage short-circuit-and-internal-resistance u-i-graph-of-a-source
 topic emission-absorption-and-selection-rules electric-dipole-selection-rules lifetime-of-an-excited-state spontaneous-and-stimulated-emission
 topic energetics-of-fission-and-fusion coulomb-barrier-for-fusion energy-from-fission energy-from-fusion
+topic energy-and-forces-in-dielectrics energy-of-a-capacitor-with-a-dielectric force-on-a-dielectric-slab-at-fixed-charge force-on-a-dielectric-slab-at-fixed-voltage
 topic energy-and-momentum-of-em-waves intensity-of-an-em-wave momentum-and-energy-density-of-em-waves radiation-pressure
 topic energy-and-power-of-a-wave-on-a-string amplitude-for-a-wave-power how-wave-power-scales power-of-a-wave-on-a-string
 topic energy-conversion-efficiency efficiency-of-a-motor-lifting-a-load efficiency-of-an-electric-heater efficiency-of-an-electric-motor
@@ -429,6 +433,7 @@ topic lagrange-multipliers-and-constraint-forces leaving-a-smooth-hemisphere ten
 topic lagrangian-equations-of-motion atwood-machine-with-a-heavy-pulley bead-on-a-rotating-hoop equation-of-motion-from-a-lagrangian
 topic lagrangian-of-a-charged-particle canonical-momentum-of-a-charge kick-from-a-collapsing-field velocity-from-the-conserved-canonical-momentum
 topic landau-levels energy-of-a-landau-level filling-factor-of-landau-levels spacing-of-landau-levels
+topic laplaces-equation-in-spherical-coordinates legendre-polynomials potential-inside-a-sphere-from-its-surface potential-outside-a-sphere-from-its-surface
 topic lasers-and-stimulated-emission laser-photons-and-power populations-in-thermal-equilibrium stimulated-emission-and-population-inversion
 topic law-of-reflection angle-between-the-rays angle-of-reflection
 topic lc-and-rlc-circuits angular-frequency-of-an-lc-circuit energy-in-an-lc-circuit resonance-of-an-rlc-circuit
@@ -464,6 +469,7 @@ topic matter-waves de-broglie-wavelength wave-particle-duality wavelength-of-acc
 topic maxwell-construction lever-rule-on-a-flat-isotherm reduced-van-der-waals-equation vapor-pressure-from-equal-areas
 topic maxwell-relations cp-minus-cv-for-any-substance entropy-change-on-isothermal-compression the-four-maxwell-relations
 topic maxwell-speed-distribution fraction-of-molecules-in-a-speed-range most-probable-speed three-characteristic-speeds
+topic maxwell-stress-tensor components-of-the-stress-tensor force-between-two-hemispheres magnetic-pressure-on-a-solenoid
 topic maxwells-equations displacement-current magnetic-field-between-charging-plates maxwells-four-equations
 topic mean-free-path mean-free-path-of-a-gas-molecule pressure-for-a-given-mean-free-path time-between-collisions
 topic measurement-and-uncertainty mean-of-repeated-readings percentage-uncertainty reading-a-ruler
@@ -515,6 +521,7 @@ topic nuclear-decay counting-alpha-and-beta-decays decay-equations decay-in-a-ma
 topic nuclear-radius-and-density nuclear-density nuclear-force-and-stability nuclear-radius
 topic nuclear-reactions-and-q-values conservation-in-nuclear-reactions q-value-from-masses threshold-of-an-endothermic-reaction
 topic observing-water-boil-middle before-during-after-boiling-middle boiling-point-from-data-middle heating-time-or-boiling-point-middle
+topic ohms-law-and-charge-relaxation charge-relaxation-time conductor-or-insulator-by-frequency resistance-from-capacitance
 topic ohms-law-in-circuits-middle meters-when-the-slider-moves parallel-circuit-calculations series-circuit-calculations
 topic ohms-law-middle meaning-of-ohms-law resistance-from-an-i-u-graph using-ohms-law
 topic operators-and-commutators commutators-of-position-and-momentum hermitian-operators kinetic-energy-of-a-gaussian-packet
@@ -570,6 +577,8 @@ topic quantum-harmonic-oscillator oscillator-energy-levels oscillator-from-its-s
 topic quantum-measurement-and-generalized-uncertainty ehrenfests-theorem generalized-uncertainty-bound probability-of-an-energy-measurement
 topic quantum-statistics bose-einstein-distribution fermi-dirac-distribution photons-in-a-mode
 topic quarks-and-the-standard-model charges-of-quark-combinations quarks-leptons-and-force-carriers range-of-a-force-from-its-carrier
+topic radiation-from-relativistic-charges energy-lost-per-turn lienards-generalization-of-larmor power-radiated-by-a-circulating-electron
+topic radiation-reaction quality-factor-of-a-classical-atom radiative-damping-of-an-oscillator the-radiation-reaction-time
 topic radioactive-decay-law activity decay-constant-and-mean-life radioactive-dating
 topic radioactivity alpha-beta-and-gamma-rays composition-of-a-nucleus rays-in-fields
 topic rankine-cycle-and-steam-engines efficiency-of-a-rankine-cycle enthalpy-and-heat-at-constant-pressure power-of-a-steam-turbine
@@ -703,6 +712,7 @@ topic two-dimensional-oscillators isotropic-oscillator-orbits repeat-time-of-an-
 topic two-level-systems-and-rabi-oscillations pi-pulses-and-detuning rabi-oscillation-on-resonance tunnelling-in-a-double-well
 topic two-state-systems-and-multiplicity multiplicity-of-a-two-state-system probability-of-a-macrostate width-of-the-multiplicity-peak
 topic uniform-field-and-potential-difference distance-along-the-field field-between-plates potential-difference-in-a-uniform-field
+topic uniformly-magnetized-sphere field-inside-a-magnetized-sphere field-outside-a-magnetized-sphere linear-magnetic-sphere-in-a-uniform-field
 topic units-in-mechanics base-and-derived-units checking-a-formula-by-units units-in-base-units
 topic universal-gravitation gravitational-force-between-masses inverse-square-law surface-gravity-from-mass-and-radius
 topic uses-of-density hollow-ball identify-the-substance mass-or-volume-by-density

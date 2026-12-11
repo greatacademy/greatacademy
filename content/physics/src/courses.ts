@@ -2683,6 +2683,7 @@ export const physicsCourses: readonly CourseDef[] = [
               "poissons-and-laplaces-equations",
               "method-of-images",
               "separation-of-variables",
+              "laplaces-equation-in-spherical-coordinates",
               "multipole-expansion",
               "conducting-sphere-in-a-uniform-field",
             ],
@@ -2694,7 +2695,13 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Dielectrics", "电介质"),
-            topics: ["polarization-and-bound-charges", "displacement-field-and-linear-dielectrics", "dielectric-sphere-in-a-uniform-field"],
+            topics: [
+              "polarization-and-bound-charges",
+              "displacement-field-and-linear-dielectrics",
+              "dielectric-sphere-in-a-uniform-field",
+              "clausius-mossotti-equation",
+              "energy-and-forces-in-dielectrics",
+            ],
           },
         ],
       },
@@ -2722,7 +2729,7 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Magnetization", "磁化"),
-            topics: ["magnetization-and-bound-currents", "h-field-and-linear-magnetic-materials"],
+            topics: ["magnetization-and-bound-currents", "h-field-and-linear-magnetic-materials", "uniformly-magnetized-sphere"],
           },
         ],
       },
@@ -2732,6 +2739,7 @@ export const physicsCourses: readonly CourseDef[] = [
           {
             title: t("Induction and the displacement current", "感应与位移电流"),
             topics: [
+              "ohms-law-and-charge-relaxation",
               "faradays-law-with-calculus",
               "self-and-mutual-induction",
               "inductance-and-rl-circuits",
@@ -2747,7 +2755,12 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Energy and momentum in fields", "场的能量与动量"),
-            topics: ["energy-in-electromagnetic-fields", "poynting-theorem-and-energy-flow", "momentum-in-fields-and-radiation-pressure"],
+            topics: [
+              "energy-in-electromagnetic-fields",
+              "poynting-theorem-and-energy-flow",
+              "momentum-in-fields-and-radiation-pressure",
+              "maxwell-stress-tensor",
+            ],
           },
         ],
       },
@@ -2765,7 +2778,13 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Conductors, dispersion and guides", "导体、色散与波导"),
-            topics: ["waves-in-conductors-and-skin-depth", "dispersion-and-the-plasma-frequency", "rectangular-waveguides"],
+            topics: [
+              "waves-in-conductors-and-skin-depth",
+              "dispersion-in-dielectrics",
+              "dispersion-and-the-plasma-frequency",
+              "rectangular-waveguides",
+              "coaxial-transmission-lines",
+            ],
           },
         ],
       },
@@ -2774,7 +2793,14 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Retarded potentials and radiation", "推迟势与辐射"),
-            topics: ["potentials-and-gauges", "retarded-potentials", "electric-dipole-radiation", "antennas-and-magnetic-dipole-radiation"],
+            topics: [
+              "potentials-and-gauges",
+              "retarded-potentials",
+              "electric-dipole-radiation",
+              "radiation-from-relativistic-charges",
+              "antennas-and-magnetic-dipole-radiation",
+              "radiation-reaction",
+            ],
           },
         ],
       },
