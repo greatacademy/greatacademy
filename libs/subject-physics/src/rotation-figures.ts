@@ -78,7 +78,11 @@ export function beam(view: BeamView): string {
     parts.push(
       `<g stroke-width="1"><line x1="${round(a)}" y1="${y}" x2="${round(b)}" y2="${y}"/><line x1="${round(a)}" y1="${y - 5}" x2="${round(a)}" y2="${y + 5}"/><line x1="${round(b)}" y1="${y - 5}" x2="${round(b)}" y2="${y + 5}"/></g>`,
     );
-    parts.push(text([(a + b) / 2, y - 4], s.label));
+    // A label wider than its span goes beside it, clear of the end marks: right of it, or left where the right runs out.
+    const w = s.label.length * 7;
+    const [lo, hi] = [Math.min(a, b), Math.max(a, b)];
+    const beside = hi + 5 + w <= 376 ? text([hi + 5, y + 4], s.label, "start") : text([lo - 5, y + 4], s.label, "end");
+    parts.push(w + 8 > hi - lo ? beside : text([(a + b) / 2, y - 4], s.label));
   });
   const h = beamY + (view.centre === undefined ? 60 : 80) + (view.spans?.length ?? 0) * 24;
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 ${h}" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" font-size="13" text-anchor="middle">${parts.join("")}</svg>`;
