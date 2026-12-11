@@ -108,9 +108,11 @@ topic chain-reactions-and-reactors collisions-to-slow-a-neutron fuel-used-by-a-r
 topic change-of-basis-and-unitary-transformations angle-that-diagonalizes-an-operator diagonal-element-in-a-new-basis off-diagonal-element-in-a-new-basis
 topic changes-of-state-in-daily-life absorbs-or-gives-out-heat name-the-change-of-state the-water-cycle
 topic changes-of-voltage-and-current-middle change-in-the-power-of-a-fixed-resistor change-in-the-voltage-across-a-rheostat resistance-from-changes-of-voltage-and-current
+topic charged-balls-on-threads charge-from-the-angle-of-the-threads charged-ball-held-aside-by-a-field tension-in-a-thread-holding-a-charged-ball
 topic charged-bodies-under-gravity-and-a-field acceleration-of-a-charged-ball-in-a-vertical-field drop-before-hitting-a-plate speed-at-the-bottom-of-a-track-in-a-field
 topic charged-particle-in-a-magnetic-field diamagnetic-shift-of-an-s-state magnetic-length orbit-centre-in-the-landau-gauge
 topic charged-particles-in-combined-fields circling-when-electric-force-balances-gravity straight-line-through-combined-fields time-on-an-arc-in-combined-fields
+topic charges-moving-beside-a-current current-for-a-given-force-on-a-moving-proton force-on-an-electron-moving-beside-a-wire force-on-an-ion-between-two-wires
 topic charles-and-gay-lussacs-laws constant-pressure-gas constant-volume-gas v-t-and-p-t-graphs
 topic chasing-and-meeting braking-to-avoid-a-collision greatest-separation-before-catching-up time-to-catch-up
 topic chemical-equilibrium-and-equilibrium-constant degree-of-dissociation equilibrium-constant-from-gibbs-free-energy van-t-hoff-equation
@@ -474,6 +476,7 @@ topic gaokao-work-and-potential exam-question harder-exam-question
 topic gas-columns-and-pistons gas-in-a-piston-cylinder pressure-of-trapped-gas turning-a-tube-of-mercury
 topic gas-cycles-on-p-v-graphs efficiency-of-a-gas-cycle net-work-of-a-cycle signs-of-q-on-each-stage
 topic gas-pressure-from-molecules molecular-speed-distribution what-gas-pressure-depends-on why-gases-exert-pressure
+topic gases-joined-by-a-valve gas-that-flows-through-a-valve pressure-after-a-valve-opens temperature-after-two-gases-mix
 topic gases-of-changing-mass filling-bottles-from-a-cylinder fraction-of-gas-that-escapes pumping-air-into-a-tank
 topic gauge-pressure-and-manometers gas-pressure-from-an-open-manometer net-force-on-a-window-under-water pressure-under-layered-liquids
 topic gausss-law electric-flux-and-gausss-law field-of-a-charged-sphere field-of-a-line-and-a-plane
@@ -555,11 +558,13 @@ topic induction-graphs direction-of-the-induced-current emf-from-a-flux-time-gra
 topic inductors-just-after-switching current-in-an-inductor-long-after-closing currents-just-after-closing-an-rl-circuit emf-of-an-inductor-when-the-switch-opens
 topic inertia-in-daily-life-middle inertia-at-work where-a-dropped-body-lands which-way-it-lurches
 topic inertial-oscillations-and-geostrophic-wind geostrophic-wind-speed period-of-an-inertial-circle radius-of-an-inertial-circle
+topic inserting-a-dielectric charge-that-flows-when-a-dielectric-goes-in energy-gained-with-the-battery-joined energy-of-an-isolated-capacitor-after-a-dielectric-goes-in
 topic instantaneous-acceleration cutting-a-support-in-a-hanging-pair cutting-the-horizontal-string which-forces-change-at-once
 topic intensity-of-a-wave intensity-and-amplitude intensity-at-another-distance intensity-from-power-and-distance
 topic interacting-systems-and-equilibrium most-probable-energy-split multiplicity-of-two-solids probability-of-an-energy-split
 topic interference-one-particle-at-a-time fringes-built-from-single-particles photons-in-the-apparatus-at-once spacing-of-electrons-in-a-faint-beam
 topic internal-energy-middle heat-temperature-and-internal-energy what-internal-energy-is work-or-heat-transfer
+topic internal-energy-of-a-monatomic-gas change-in-internal-energy-between-two-states internal-energy-from-the-temperature temperature-rise-from-work-on-an-insulated-gas
 topic interpreting-motion-graphs direction-and-speeding-on-a-velocity-time-graph meeting-on-a-position-time-graph turning-back-on-a-velocity-time-graph
 topic intrinsic-semiconductors band-gap-from-conductivity carriers-at-another-temperature intrinsic-carrier-density
 topic invisible-light infrared-or-ultraviolet properties-of-invisible-light
@@ -598,11 +603,13 @@ topic lc-circuits-in-time charge-on-an-lc-capacitor-at-a-time current-in-an-lc-c
 topic lc-oscillation-and-electromagnetic-waves lc-oscillation-and-em-waves period-of-an-lc-circuit wavelength-of-electromagnetic-waves
 topic legendre-transform-and-the-hamiltonian hamiltonian-of-a-system momentum-conjugate-to-a-coordinate value-of-a-hamiltonian
 topic length-contraction length-contraction-calculations relativistic-space-and-time which-lengths-contract
+topic lens-between-object-and-screen focal-length-from-the-two-lens-positions height-of-the-enlarged-image lens-position-for-an-enlarged-image
 topic lens-data-and-graphs designing-the-lens-experiment focal-length-from-a-magnification-graph focal-length-from-a-reciprocal-graph
 topic lenzs-law direction-from-lenzs-law induced-currents-oppose-motion loop-beside-a-straight-wire
 topic lever-calculations-middle force-to-lift-one-end-of-a-log-middle weight-of-a-uniform-rod-from-its-balance-middle where-to-put-the-shoulder-under-a-carrying-pole-middle
 topic lever-experiment-middle setting-up-the-lever-experiment spring-balance-on-a-lever which-way-the-lever-tips
 topic levers-middle kinds-of-levers lever-balance-condition moment-arm-of-a-force
+topic light-escaping-from-under-water deepest-lamp-hidden-by-a-floating-disc radius-of-the-lit-circle-on-the-surface refractive-index-from-the-lit-circle
 topic light-in-optical-fibres largest-entry-angle-of-a-fibre longest-time-along-a-fibre smallest-index-of-a-fibre-core
 topic light-through-a-parallel-sided-block mark-seen-through-a-glass-slab sideways-shift-through-a-block time-to-cross-a-block
 topic limits-of-newtonian-mechanics range-of-newtonian-mechanics tiny-relativistic-effects which-theory-applies
@@ -623,6 +630,7 @@ topic magnetic-dipoles-in-fields energy-of-a-magnetic-dipole force-on-a-dipole-i
 topic magnetic-field-of-a-moving-charge field-of-a-moving-point-charge field-of-an-orbiting-electron magnetic-against-electric-force-between-moving-charges
 topic magnetic-fields-and-field-lines field-of-a-loop-and-a-solenoid field-of-a-straight-wire magnetic-field-lines
 topic magnetic-fields-of-composite-wires field-at-the-bend-of-a-hairpin field-at-the-centre-of-a-polygon-loop field-of-a-loop-of-two-arcs
+topic magnetic-fields-of-several-wires field-beside-a-pair-of-wires field-from-two-wires-at-right-angles where-a-wire-cancels-the-earths-field
 topic magnetic-flux-density-and-flux change-in-flux flux-density-from-force magnetic-flux
 topic magnetic-materials ferro-para-and-diamagnetism magnetic-dipole-in-a-uniform-field magnetic-domains
 topic magnetic-moment-and-torque-on-a-coil magnetic-moment-of-a-coil torque-on-a-coil-in-a-field work-to-turn-a-coil-in-a-field
@@ -630,6 +638,7 @@ topic magnetic-moment-of-spinning-charges current-of-a-spinning-charge gyromagne
 topic magnetization-and-bound-currents bound-currents field-of-a-uniformly-magnetized-rod magnetic-dipole-moment
 topic magnetohydrodynamic-generator current-from-a-magnetohydrodynamic-generator emf-of-a-magnetohydrodynamic-generator power-delivered-by-a-magnetohydrodynamic-generator
 topic magnets-middle earths-magnetic-field field-lines-of-magnets magnetic-poles
+topic magnification-by-curved-mirrors image-distance-in-a-convex-mirror image-height-in-a-concave-mirror object-distance-for-a-given-magnification
 topic magnifiers-and-microscopes angular-magnification-of-a-magnifier magnification-of-a-compound-microscope placing-the-specimen-under-a-microscope
 topic mass-and-the-balance mass-as-a-property reading-a-balance using-a-balance
 topic mass-energy-in-reactions-and-decays energy-released-in-a-particle-decay threshold-energy two-body-decay-at-rest
@@ -688,6 +697,7 @@ topic motion-with-drag acceleration-with-linear-drag terminal-speed-with-linear-
 topic motional-emf current-and-force-on-a-moving-rod emf-of-a-moving-rod right-hand-rule-for-a-moving-rod
 topic motors-lifting-loads-middle lifting-efficiency-of-an-electric-motor motor-output-from-a-stalled-test speed-at-which-a-motor-lifts-a-load
 topic movable-pulleys acceleration-of-a-load-on-a-movable-pulley acceleration-of-a-mass-balanced-against-a-movable-pulley tension-with-a-movable-pulley
+topic moving-an-object-near-a-lens average-speed-of-a-moving-image how-far-the-image-moves how-much-the-image-grows
 topic multiple-slit-interference angular-width-of-a-principal-maximum intensity-of-a-principal-maximum minima-and-secondary-maxima-of-many-slits
 topic multiple-solutions-of-waves direction-from-the-wave-speed wave-speed-from-two-snapshots wavelength-from-two-points
 topic multipole-expansion field-of-a-dipole potential-of-a-dipole the-dipole-moment
@@ -758,6 +768,7 @@ topic photocells-and-saturation-current electrons-per-second-from-a-saturation-c
 topic photoelectric-effect cutoff-frequency einsteins-photoelectric-equation laws-of-the-photoelectric-effect
 topic photon-gas-pressure-and-entropy cooling-of-expanding-radiation entropy-of-a-photon-gas pressure-of-a-photon-gas
 topic photon-momentum compton-effect force-of-light momentum-of-a-photon
+topic photons-and-electrons-of-the-same-wavelength energy-of-a-photon-and-an-electron-of-the-same-wavelength speed-of-an-electron-with-a-photons-momentum voltage-that-gives-an-electron-a-photons-wavelength
 topic physical-and-torsion-pendulums period-of-a-physical-pendulum period-of-a-torsion-pendulum torsion-constant-from-a-period
 topic pitch-and-frequency comparing-pitches frequency-of-a-vibration what-sets-the-pitch
 topic pivot-forces-on-swinging-rods force-at-the-pivot-at-the-bottom-of-a-swing force-at-the-pivot-of-a-loaded-rod-at-release force-at-the-pivot-when-a-rod-is-released
@@ -776,6 +787,7 @@ topic postulates-of-special-relativity relativity-of-simultaneity speed-of-light
 topic potential-by-integration field-from-potential potential-difference-from-a-field potential-of-a-ring-and-a-sphere
 topic potential-energy-and-force finding-equilibrium-positions force-from-potential-energy stability-from-a-potential-energy-graph
 topic potential-energy-from-a-force potential-energy-of-a-stiffening-spring speed-from-the-potential-energy-of-a-stiffening-spring turning-point-under-a-cubic-force
+topic potential-energy-of-systems-of-charges potential-energy-of-charges-at-the-corners-of-a-square potential-energy-of-three-charges-on-a-line work-to-assemble-charges-at-the-corners-of-a-triangle
 topic potential-of-continuous-distributions potential-of-a-rod-with-varying-density potential-on-the-axis-of-a-disk potential-on-the-axis-of-a-rod
 topic potential-of-point-charges potential-energy-of-a-pair-of-charges potential-from-point-charges speed-of-a-released-charge
 topic potentials-and-gauges fields-from-potentials gauge-transformations the-lorenz-gauge
@@ -876,6 +888,7 @@ topic rods-swinging-on-a-pivot angular-acceleration-of-a-released-rod rod-with-a
 topic rolling-in-a-curved-trough period-of-a-body-rocking-in-a-trough push-of-the-trough-at-the-bottom speed-at-the-bottom-of-a-trough
 topic rolling-with-slipping energy-lost-before-rolling speed-when-rolling-begins time-and-distance-before-rolling
 topic rolling-without-slipping acceleration-of-a-rolling-body energy-of-a-rolling-body friction-on-a-rolling-body which-rolls-down-first
+topic rotating-and-angled-mirrors angle-of-incidence-at-the-second-mirror speed-of-a-spot-from-a-spinning-mirror turning-a-mirror-turns-the-ray-twice
 topic rotating-fluids-and-the-shape-of-the-earth equatorial-bulge-of-a-spinning-planet liquid-mirror-telescopes surface-of-a-spinning-liquid
 topic rotating-rod-emf current-from-a-faraday-disc emf-of-a-rod-turning-about-one-end which-end-of-a-turning-rod-is-higher
 topic rotation-with-varying-angular-acceleration angular-acceleration-from-an-angular-velocity-function angular-velocity-from-an-angle-function turns-made-with-a-varying-angular-velocity
@@ -1069,6 +1082,7 @@ topic waves-in-conductors-and-skin-depth attenuation-in-a-conductor skin-depth w
 topic waves-in-linear-media-and-normal-incidence reflectance-at-normal-incidence reflected-and-transmitted-amplitudes speed-in-a-linear-medium
 topic weight-and-mass mass-and-weight-elsewhere mass-from-weight weight-from-mass
 topic wheel-and-axle-middle distance-on-a-wheel-and-axle-middle force-on-a-wheel-and-axle-middle wheel-or-axle-middle
+topic where-the-potential-is-zero field-at-a-point-of-zero-potential zero-potential-between-two-unlike-charges zero-potential-outside-two-unlike-charges
 topic white-dwarfs-and-the-chandrasekhar-limit chandrasekhar-mass fermi-momentum-in-a-white-dwarf radius-of-a-white-dwarf
 topic widths-of-spectral-lines doppler-against-natural-width doppler-width-of-a-line temperature-from-a-doppler-width
 topic wkb-approximation field-emission-through-a-triangular-barrier wkb-energies-of-a-v-shaped-well wkb-quantization-with-hard-walls
