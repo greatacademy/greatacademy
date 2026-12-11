@@ -106,6 +106,7 @@ topic chain-of-masses frequency-of-a-wave-on-a-chain highest-frequency-of-a-chai
 topic chain-reactions-and-reactors collisions-to-slow-a-neutron fuel-used-by-a-reactor growth-of-a-chain-reaction
 topic change-of-basis-and-unitary-transformations angle-that-diagonalizes-an-operator diagonal-element-in-a-new-basis off-diagonal-element-in-a-new-basis
 topic changes-of-state-in-daily-life absorbs-or-gives-out-heat name-the-change-of-state the-water-cycle
+topic changes-of-voltage-and-current-middle change-in-the-power-of-a-fixed-resistor change-in-the-voltage-across-a-rheostat resistance-from-changes-of-voltage-and-current
 topic charged-bodies-under-gravity-and-a-field acceleration-of-a-charged-ball-in-a-vertical-field drop-before-hitting-a-plate speed-at-the-bottom-of-a-track-in-a-field
 topic charged-particle-in-a-magnetic-field diamagnetic-shift-of-an-s-state magnetic-length orbit-centre-in-the-landau-gauge
 topic charged-particles-in-combined-fields circling-when-electric-force-balances-gravity straight-line-through-combined-fields time-on-an-arc-in-combined-fields
@@ -471,6 +472,7 @@ topic gausss-law-with-nonuniform-density charge-in-a-ball-of-varying-density fie
 topic generalized-coordinates choosing-generalized-coordinates counting-degrees-of-freedom holonomic-and-nonholonomic-constraints
 topic generating-alternating-current instantaneous-emf peak-emf-of-a-rotating-coil the-neutral-plane
 topic generators-and-back-emf current-in-a-motor-with-back-emf generators-motors-and-back-emf power-and-efficiency-of-a-motor
+topic generators-and-their-efficiency-middle current-from-a-generator efficiency-of-a-generator-driven-by-a-falling-weight extra-force-to-drive-a-bicycle-dynamo
 topic gibbs-factor-and-adsorption competing-molecules-at-a-site langmuir-adsorption-isotherm occupancy-from-gibbs-factors
 topic graphs-of-uniform-motion distance-from-a-v-t-graph faster-on-an-s-t-graph speed-from-an-s-t-graph
 topic gravitation-with-calculus energy-of-an-orbit escape-speed field-inside-a-uniform-sphere
@@ -496,6 +498,7 @@ topic heat-transfer-middle conductors-and-insulators-of-heat keeping-heat-in-and
 topic heat-value-middle fuel-needed-for-heat heat-from-burning-fuel meaning-of-heat-value
 topic heater-calculations-middle energy-used-on-two-settings power-of-a-parallel-heater resistance-from-the-settings
 topic heating-effect-and-motors joule-heating motor-held-still power-of-a-motor
+topic heating-times-with-two-coils-middle heating-time-with-two-coils-in-parallel heating-time-with-two-coils-in-series one-coils-heating-time-from-the-parallel-time
 topic heavy-symmetric-top precession-period-of-a-gyroscope slow-precession-of-a-heavy-top spin-for-a-sleeping-top
 topic heisenberg-uncertainty-principle confinement-energy-estimate energy-time-uncertainty position-momentum-uncertainty
 topic helical-motion-in-a-magnetic-field angle-of-a-helix-from-its-shape pitch-of-a-helix radius-of-a-helix
@@ -597,6 +600,7 @@ topic linearizing-experimental-data a-quantity-from-the-slope choosing-what-to-p
 topic liquefying-gases-middle cooling-or-compressing-middle how-a-refrigerator-works-middle separating-liquid-air-middle
 topic liquid-pressure-in-containers-middle force-of-a-liquid-on-the-base pressure-on-the-table turning-a-closed-container-over
 topic liquid-pressure-middle connected-vessels features-of-liquid-pressure liquid-pressure-at-a-depth
+topic locating-a-short-circuit-middle current-through-a-shorted-line distance-to-a-short-circuit short-circuit-found-from-both-ends
 topic lorentz-force direction-of-the-lorentz-force size-of-the-lorentz-force the-lorentz-force-does-no-work
 topic lorentz-force-and-current-density crossed-electric-and-magnetic-fields current-density the-continuity-equation
 topic lorentz-transformations lorentz-factor lorentz-transformation-of-an-event simultaneity-by-lorentz-transformation
@@ -666,6 +670,7 @@ topic motion-of-charged-particles accelerated-through-a-potential-difference sid
 topic motion-of-the-centre-of-mass acceleration-of-the-centre-of-mass velocity-of-the-centre-of-mass where-the-pieces-of-a-shell-land
 topic motion-with-drag acceleration-with-linear-drag terminal-speed-with-linear-drag the-shape-of-motion-with-drag
 topic motional-emf current-and-force-on-a-moving-rod emf-of-a-moving-rod right-hand-rule-for-a-moving-rod
+topic motors-lifting-loads-middle lifting-efficiency-of-an-electric-motor motor-output-from-a-stalled-test speed-at-which-a-motor-lifts-a-load
 topic multiple-slit-interference angular-width-of-a-principal-maximum intensity-of-a-principal-maximum minima-and-secondary-maxima-of-many-slits
 topic multiple-solutions-of-waves direction-from-the-wave-speed wave-speed-from-two-snapshots wavelength-from-two-points
 topic multipole-expansion field-of-a-dipole potential-of-a-dipole the-dipole-moment
@@ -706,6 +711,7 @@ topic oscillations-from-potential-energy falling-through-a-tunnel-in-a-planet li
 topic oscillations-of-floating-bodies-and-liquid-columns mass-of-a-buoy-from-its-bobbing-period period-of-a-bobbing-cylinder period-of-liquid-in-a-u-tube
 topic oscillator-wave-functions classical-turning-points-of-a-level levels-of-a-half-oscillator probability-near-the-centre-of-the-ground-state
 topic otto-and-diesel-cycles diesel-cycle-efficiency otto-cycle-efficiency temperatures-in-an-otto-cycle
+topic overlapping-meters-middle end-lamp-from-overlapping-ammeters middle-lamp-from-overlapping-ammeters middle-lamp-from-overlapping-voltmeters
 topic pair-production-and-annihilation kinetic-energy-of-a-created-pair photons-from-annihilation-at-rest threshold-for-pair-production
 topic parallel-circuits current-divider parallel-circuit-currents resistors-in-parallel
 topic paramagnetism-from-statistics curies-law fraction-of-dipoles-aligned magnetization-of-a-two-state-paramagnet
@@ -719,6 +725,7 @@ topic particles-in-a-bounded-field aimed-at-a-circular-field crossing-a-strip le
 topic particles-in-alternating-electric-fields distance-in-whole-periods-of-a-square-wave release-a-quarter-period-late speed-at-a-moment-in-a-square-wave
 topic path-integrals action-of-a-thrown-neutron phase-of-a-free-path width-of-the-tube-of-paths
 topic pauli-principle-and-x-ray-spectra cutoff-wavelength-of-x-rays electron-configurations moseleys-law
+topic peak-and-off-peak-electricity-middle bill-from-a-two-rate-meter bill-with-peak-and-off-peak-prices money-saved-by-moving-use-to-off-peak
 topic pendulum-on-a-sliding-support period-of-a-pendulum-on-a-free-cart speed-of-the-cart-under-a-pendulum sway-of-the-cart-under-a-pendulum
 topic pendulums-in-other-conditions pendulum-clock-fast-or-slow pendulum-in-an-accelerating-lift pendulum-on-another-planet
 topic period-doubling-and-bifurcation-diagrams feigenbaums-constant period-of-an-attractor repeat-time-of-a-periodic-attractor
@@ -757,6 +764,7 @@ topic potentials-in-a-circuit potential-of-a-point-in-a-series-circuit potential
 topic potentials-in-a-uniform-field field-strength-from-potentials-at-three-points potential-at-a-point-on-a-line potential-at-the-fourth-corner
 topic potentials-of-charged-spheres-and-shells potential-in-and-around-a-charged-shell potential-inside-a-charged-ball potentials-of-concentric-spheres
 topic power power-force-and-speed power-from-work-and-time power-of-lifting
+topic power-from-water-and-wind-middle electrical-power-of-a-small-hydroelectric-station homes-supplied-by-a-wind-turbine overall-efficiency-of-pumped-storage
 topic power-in-ac-circuits average-power-in-a-series-rlc-circuit bandwidth-of-a-resonance power-factor-of-a-series-rlc-circuit
 topic power-middle power-from-force-and-speed power-from-work-and-time what-power-means
 topic power-of-people-and-machines-middle estimating-power-middle power-climbing-floors-middle pump-time-from-power-middle
@@ -823,10 +831,12 @@ topic relativistic-transformation-of-fields electric-field-seen-from-a-moving-fr
 topic relativistic-velocity-addition adding-relativistic-velocities relative-velocity-of-two-spacecraft velocity-in-the-moving-frame
 topic relay-circuits-middle moving-the-switching-point switching-resistance-of-a-thermistor which-device-works
 topic resistance-and-ohms-law ohms-law reading-characteristic-graphs resistance-from-an-i-u-graph
+topic resistance-boxes-middle greatest-resistance-of-a-dial-box reading-a-dial-resistance-box reading-a-plug-resistance-box
 topic resistance-by-integration resistance-between-coaxial-cylinders resistance-between-concentric-spheres resistance-of-a-tapered-conductor
 topic resistance-experiment-middle choosing-wires-to-compare conclusions-from-the-wire-data stretched-and-folded-wires
 topic resistance-middle rheostat-connections units-of-resistance what-resistance-depends-on
 topic resistivity resistance-from-resistivity resistivity-from-measurements stretching-a-wire
+topic resistors-with-ratings-middle greatest-current-for-rated-resistors-in-parallel greatest-power-of-rated-resistors-in-series greatest-voltage-for-rated-resistors-in-series
 topic resolution-and-the-rayleigh-criterion aperture-needed-to-resolve-detail smallest-angle-resolved-by-an-aperture smallest-separation-resolved-at-a-distance
 topic resultant-force force-for-a-given-resultant resultant-along-a-line resultant-of-perpendicular-forces
 topic resultant-of-forces-on-a-line-middle direction-of-the-resultant resultant-of-two-forces-on-a-line resultant-on-a-rising-or-falling-body
@@ -857,6 +867,7 @@ topic saha-equation quantum-concentration saha-equation-for-hydrogen temperature
 topic satellite-orbits keplers-third-law orbital-period orbital-speed
 topic satellites-lining-up-again time-between-passes-over-a-place time-until-two-satellites-are-closest-again time-until-two-satellites-are-farthest-apart
 topic saturated-vapour-and-humidity humidity-when-the-air-cools relative-humidity saturated-vapour-pressure
+topic saving-energy-in-numbers-middle carbon-dioxide-avoided-by-saving-electricity days-to-recover-the-price-of-an-efficient-appliance efficiency-of-a-chain-of-conversions
 topic scalars-and-vectors adding-perpendicular-vectors adding-vectors-along-a-line scalar-or-vector
 topic scattering-at-a-step reflection-at-a-step-up transmission-at-a-step-down when-a-step-reflects-everything
 topic scattering-cross-sections fraction-of-a-beam-scattered hard-sphere-cross-section mean-free-path-from-a-cross-section
@@ -975,6 +986,7 @@ topic thermodynamic-processes first-law-on-a-p-v-graph naming-gas-processes work
 topic thin-film-interference air-wedge-fringes antireflection-coating thin-film-colours
 topic thin-lens-equation images-in-a-diverging-lens magnification-of-a-lens the-thin-lens-equation
 topic three-dimensional-oscillator angular-momenta-in-an-oscillator-level degeneracy-of-the-isotropic-oscillator energy-of-a-three-dimensional-oscillator
+topic three-setting-heaters-middle low-setting-from-the-other-two power-of-a-three-setting-heater second-coil-from-the-low-and-middle-settings
 topic thrown-upwards greatest-height time-to-the-top velocity-of-a-body-thrown-up
 topic tidal-forces comparing-two-tides roche-limit tidal-acceleration
 topic tides-and-tidal-forces spring-tides-neap-tides-and-tidal-locking tidal-stretch-across-a-body tides-from-the-moon-and-the-sun
@@ -1019,6 +1031,7 @@ topic vertical-spring-oscillator block-on-an-oscillating-platform is-it-simple-h
 topic virial-theorem losing-energy-and-speeding-up mass-of-a-cluster-from-the-virial-theorem virial-theorem-for-a-power-law
 topic viscosity-and-poiseuilles-law poiseuilles-law-scaling reynolds-number-and-turbulence viscous-force-between-plates
 topic viscosity-and-thermal-conductivity thermal-conductivity-of-a-gas viscosity-at-another-temperature viscosity-of-a-gas
+topic voltage-drop-on-long-leads-middle actual-power-at-the-end-of-long-leads power-lost-in-long-leads voltage-at-the-end-of-long-leads
 topic voltage-middle reading-a-voltmeter using-a-voltmeter voltage-in-series-and-parallel
 topic voltages-in-induction-circuits voltage-across-a-moving-rod voltage-across-a-side-of-a-loop which-end-of-a-moving-conductor-is-higher
 topic wave-experiments-and-graphs linear-density-from-a-graph-of-v-squared-against-tension speed-of-sound-from-a-resonance-tube wave-speed-from-a-graph-of-f-against-1-over-l
@@ -1045,6 +1058,7 @@ topic work-energy-theorem-over-a-whole-journey distance-slid-on-a-rough-floor re
 topic work-heat-and-internal-energy internal-energy-change-without-heat temperature-rise-in-joules-experiment warming-of-a-bullet-that-stops
 topic work-in-quasi-static-processes volume-after-isothermal-work work-in-a-polytropic-process work-in-an-isothermal-expansion
 topic work-middle does-the-force-do-work work-against-gravity work-from-force-and-distance
+topic work-turned-into-internal-energy-middle warming-of-a-steel-part-by-filing warming-of-water-at-the-foot-of-a-waterfall warming-water-by-stirring
 topic writing-lagrangians kinetic-energy-in-generalized-coordinates the-lagrangian-of-a-system value-of-a-lagrangian
 topic x-ray-diffraction highest-order-of-bragg-reflection plane-spacing-from-bragg-reflection the-bragg-angle
 topic x-ray-diffraction-by-crystals bragg-angle-for-crystal-planes crystal-plane-spacing-and-x-ray-wavelength what-x-ray-crystallography-reveals
