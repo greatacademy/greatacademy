@@ -238,6 +238,7 @@ export const physicsCourses: readonly CourseDef[] = [
             topics: [
               "molecular-motion-middle",
               "internal-energy-middle",
+              "heat-transfer-middle",
               "specific-heat-middle",
               "heat-exchange-middle",
               "specific-heat-experiment-middle",
@@ -1903,6 +1904,7 @@ export const physicsCourses: readonly CourseDef[] = [
             title: t("Electric fields", "电场"),
             topics: [
               "electric-field-strength",
+              "electric-dipoles-in-uniform-fields",
               "electric-field-lines",
               "electric-field-of-continuous-charge-distributions",
               "fields-of-arcs-and-nonuniform-rods",
@@ -1981,6 +1983,7 @@ export const physicsCourses: readonly CourseDef[] = [
               "magnetic-fields-and-field-lines",
               "magnetic-flux-density-and-flux",
               "force-on-a-current-carrying-wire",
+              "the-motor-effect",
               "forces-between-parallel-currents",
               "lorentz-force",
               "circular-motion-in-a-magnetic-field",
@@ -2084,7 +2087,7 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Variable forces and potential energy", "变力与势能"),
-            topics: ["work-by-a-variable-force", "potential-energy-and-force"],
+            topics: ["work-by-a-variable-force", "potential-energy-and-force", "conservative-and-nonconservative-forces"],
           },
           {
             title: t("Conservation of energy and power", "能量守恒与功率"),
@@ -2131,7 +2134,7 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Angular momentum", "角动量"),
-            topics: ["angular-momentum", "angular-momentum-as-a-vector"],
+            topics: ["angular-momentum", "angular-momentum-as-a-vector", "gyroscopic-precession"],
           },
         ],
       },
@@ -2144,7 +2147,7 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Elasticity", "弹性"),
-            topics: ["stress-strain-and-youngs-modulus"],
+            topics: ["stress-strain-and-youngs-modulus", "bulk-and-shear-moduli"],
           },
         ],
       },
@@ -2153,7 +2156,15 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Gravitation and orbits", "万有引力与轨道"),
-            topics: ["universal-gravitation", "gravity-at-a-height", "satellite-orbits", "keplers-laws", "gravitation-with-calculus"],
+            topics: [
+              "universal-gravitation",
+              "gravity-at-a-height",
+              "satellite-orbits",
+              "keplers-laws",
+              "gravitation-with-calculus",
+              "tides-and-tidal-forces",
+              "einsteins-theory-of-gravity",
+            ],
           },
         ],
       },
@@ -2209,7 +2220,9 @@ export const physicsCourses: readonly CourseDef[] = [
               "beats",
               "standing-waves-in-pipes",
               "doppler-effect",
+              "shock-waves-and-sonic-booms",
               "intensity-of-a-wave",
+              "sound-intensity-level",
             ],
           },
         ],
@@ -2240,7 +2253,13 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("The first law", "热力学第一定律"),
-            topics: ["first-law-of-thermodynamics", "thermodynamic-processes", "kinetic-theory-and-equipartition", "adiabatic-processes"],
+            topics: [
+              "first-law-of-thermodynamics",
+              "thermodynamic-processes",
+              "kinetic-theory-and-equipartition",
+              "adiabatic-processes",
+              "speed-of-sound-in-gases",
+            ],
           },
           {
             title: t("The second law", "热力学第二定律"),
@@ -2400,7 +2419,7 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Electromagnetic waves", "电磁波"),
-            topics: ["maxwells-equations", "energy-and-momentum-of-em-waves"],
+            topics: ["maxwells-equations", "energy-and-momentum-of-em-waves", "the-electromagnetic-spectrum"],
           },
         ],
       },
@@ -2412,6 +2431,7 @@ export const physicsCourses: readonly CourseDef[] = [
             topics: [
               "snells-law",
               "refractive-index-and-speed",
+              "huygens-principle",
               "total-internal-reflection",
               "rays-in-blocks-and-prisms",
               "dispersion-in-prisms",
@@ -2445,6 +2465,7 @@ export const physicsCourses: readonly CourseDef[] = [
               "single-slit-diffraction-minima",
               "multiple-slit-interference",
               "diffraction-gratings",
+              "x-ray-diffraction-by-crystals",
               "resolution-and-the-rayleigh-criterion",
             ],
           },
@@ -2467,7 +2488,13 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Postulates, time and length", "基本假设、时间与长度"),
-            topics: ["postulates-of-special-relativity", "time-dilation", "length-contraction", "limits-of-newtonian-mechanics"],
+            topics: [
+              "postulates-of-special-relativity",
+              "the-michelson-morley-experiment",
+              "time-dilation",
+              "length-contraction",
+              "limits-of-newtonian-mechanics",
+            ],
           },
           {
             title: t("Spacetime", "时空"),
@@ -2504,6 +2531,7 @@ export const physicsCourses: readonly CourseDef[] = [
             topics: [
               "matter-waves",
               "heisenberg-uncertainty-principle",
+              "wave-packets-and-group-velocity",
               "models-of-the-atom",
               "bohr-model",
               "franck-hertz-experiment",
@@ -2522,6 +2550,7 @@ export const physicsCourses: readonly CourseDef[] = [
               "wave-function-and-probability",
               "particle-in-an-infinite-well",
               "finite-well-and-tunnelling",
+              "reflection-at-potential-steps",
               "quantum-harmonic-oscillator",
             ],
           },
@@ -2555,6 +2584,7 @@ export const physicsCourses: readonly CourseDef[] = [
             title: t("Solids", "固体"),
             topics: [
               "classical-and-quantum-distributions",
+              "heat-capacity-of-solids",
               "band-theory-of-solids",
               "doped-semiconductors-and-the-p-n-junction",
               "superconductivity",
@@ -2609,6 +2639,7 @@ export const physicsCourses: readonly CourseDef[] = [
               "hubbles-law-and-the-expanding-universe",
               "dark-matter-and-galaxy-rotation",
               "cosmic-microwave-background",
+              "the-early-universe-and-nucleosynthesis",
               "stars-as-black-bodies",
             ],
           },
@@ -2807,7 +2838,7 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Four-vectors", "四维矢量"),
-            topics: ["four-vectors-and-invariant-mass"],
+            topics: ["four-vectors-and-invariant-mass", "relativistic-force-and-hyperbolic-motion"],
           },
           {
             title: t("Stress and elastic waves", "应力与弹性波"),
@@ -2846,7 +2877,7 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Divergence and curl", "散度与旋度"),
-            topics: ["vector-calculus-for-fields", "the-dirac-delta-function"],
+            topics: ["vector-calculus-for-fields", "divergence-and-curl-in-curvilinear-coordinates", "the-dirac-delta-function"],
           },
         ],
       },
@@ -2914,7 +2945,12 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Magnetization", "磁化"),
-            topics: ["magnetization-and-bound-currents", "h-field-and-linear-magnetic-materials", "uniformly-magnetized-sphere"],
+            topics: [
+              "magnetization-and-bound-currents",
+              "h-field-and-linear-magnetic-materials",
+              "uniformly-magnetized-sphere",
+              "ferromagnetism-and-hysteresis",
+            ],
           },
         ],
       },
@@ -3076,6 +3112,7 @@ export const physicsCourses: readonly CourseDef[] = [
               "spin-one-half-and-pauli-matrices",
               "sequential-stern-gerlach-experiments",
               "spin-precession-in-a-magnetic-field",
+              "spin-one-and-higher-spins",
               "addition-of-angular-momenta",
             ],
           },
@@ -3157,7 +3194,7 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Bell's inequality", "贝尔不等式"),
-            topics: ["density-matrices-and-mixed-states", "entanglement-and-bells-inequality"],
+            topics: ["density-matrices-and-mixed-states", "entanglement-and-bells-inequality", "no-cloning-and-quantum-teleportation"],
           },
         ],
       },

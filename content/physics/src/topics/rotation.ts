@@ -1905,6 +1905,200 @@ $$I_1\\omega_1 = (I_1 + I_2)\\omega \\quad\\Rightarrow\\quad \\omega = \\frac{${
   },
 };
 
+/** AngularImpulseCase is one steady torque on a turning body: what is asked, the body in both languages, I in kg·m², ω₀ in rad/s, τ in N·m (negative when it slows the body) and Δt in s. */
+interface AngularImpulseCase {
+  readonly ask: "change" | "speed" | "time";
+  readonly en: string;
+  readonly zh: string;
+  readonly I: string;
+  readonly w0: string;
+  readonly tau: string;
+  readonly dt: string;
+}
+
+/** angularImpulseCases are the bodies turned by a steady torque. */
+const angularImpulseCases: readonly AngularImpulseCase[] = [
+  { ask: "change", en: "A drill motor turns its chuck with", zh: "电钻的电动机以", I: "0", w0: "0", tau: "2.5", dt: "0.8" },
+  { ask: "speed", en: "A potter's wheel", zh: "陶轮", I: "1.2", w0: "0", tau: "3", dt: "4" },
+  { ask: "time", en: "A ceiling fan", zh: "吊扇", I: "0.3", w0: "20", tau: "-0.4", dt: "0" },
+  { ask: "change", en: "A child pushes a roundabout with", zh: "孩子以", I: "0", w0: "0", tau: "60", dt: "3" },
+  { ask: "speed", en: "A grindstone", zh: "砂轮", I: "0.6", w0: "5", tau: "1.8", dt: "5" },
+  { ask: "time", en: "A bicycle wheel on a stand", zh: "架在支架上的自行车轮", I: "0.5", w0: "12", tau: "-0.25", dt: "0" },
+  {
+    ask: "change",
+    en: "A starter motor turns an engine's flywheel with",
+    zh: "起动机带动发动机飞轮，以",
+    I: "0",
+    w0: "0",
+    tau: "40",
+    dt: "1.5",
+  },
+  { ask: "speed", en: "A playground roundabout", zh: "游乐场转盘", I: "150", w0: "0", tau: "75", dt: "4" },
+  { ask: "time", en: "A spinning top", zh: "陀螺", I: "0.0002", w0: "100", tau: "-0.004", dt: "0" },
+  { ask: "change", en: "Friction in a wheel's bearing acts with", zh: "车轮轴承中的摩擦以", I: "0", w0: "0", tau: "0.05", dt: "40" },
+  { ask: "speed", en: "A flywheel", zh: "飞轮", I: "2", w0: "30", tau: "-8", dt: "5" },
+  { ask: "time", en: "A record turntable", zh: "唱片转盘", I: "0.02", w0: "3.5", tau: "-0.007", dt: "0" },
+];
+
+const angularImpulseKP: KnowledgePointDef = {
+  id: "torque-and-change-of-angular-momentum",
+  title: t("Torque and the change of angular momentum", "力矩与角动量的变化"),
+  explanation: t(
+    `A force acting for a time changes momentum, $F\\Delta t = \\Delta p$. In the same way a torque acting for a time changes angular momentum:
+
+$$\\tau\\Delta t = \\Delta L.$$
+
+The product $\\tau\\Delta t$ is the **angular impulse**, in $\\mathrm{N\\,m\\,s}$, the same unit as $\\mathrm{kg\\,m^{2}/s}$. For a body of fixed moment of inertia, $\\Delta L = I\\,\\Delta\\omega$, so
+
+$$\\omega = \\omega_0 + \\frac{\\tau\\Delta t}{I}.$$
+
+A torque that turns the body the way it spins speeds it up; one against the spin, such as friction, slows it down, and it stops when $\\tau\\Delta t$ has taken away all of $I\\omega_0$. A torque of $3\\ \\mathrm{N\\,m}$ for $4\\ \\mathrm{s}$ gives any body $12\\ \\mathrm{kg\\,m^{2}/s}$ of angular momentum; a wheel with $I = 1.2\\ \\mathrm{kg\\,m^{2}}$ starting from rest then turns at $10\\ \\mathrm{rad/s}$.
+
+> **Watch out.** $\\tau\\Delta t$ is the change of angular momentum, not of angular velocity: divide by $I$ to get $\\Delta\\omega$.`,
+    `力作用一段时间会改变动量，$F\\Delta t = \\Delta p$。同样，力矩作用一段时间会改变角动量：
+
+$$\\tau\\Delta t = \\Delta L.$$
+
+乘积 $\\tau\\Delta t$ 叫**角冲量**，单位是 $\\mathrm{N\\,m\\,s}$，与 $\\mathrm{kg\\,m^{2}/s}$ 相同。转动惯量不变的物体，$\\Delta L = I\\,\\Delta\\omega$，所以
+
+$$\\omega = \\omega_0 + \\frac{\\tau\\Delta t}{I}.$$
+
+与转动方向相同的力矩使物体转得更快；与转动方向相反的力矩（如摩擦）使它变慢，当 $\\tau\\Delta t$ 抵消了全部 $I\\omega_0$ 时，物体停止转动。$3\\ \\mathrm{N\\,m}$ 的力矩作用 $4\\ \\mathrm{s}$，使任何物体获得 $12\\ \\mathrm{kg\\,m^{2}/s}$ 的角动量；$I = 1.2\\ \\mathrm{kg\\,m^{2}}$ 的轮子从静止开始，就以 $10\\ \\mathrm{rad/s}$ 转动。
+
+> **注意。** $\\tau\\Delta t$ 是角动量的变化，不是角速度的变化：要除以 $I$ 才得到 $\\Delta\\omega$。`,
+  ),
+  generate(rng) {
+    const c = rng.cycle(angularImpulseCases);
+    const I = Q.parse(c.I);
+    const w0 = Q.parse(c.w0);
+    const tau = Q.parse(c.tau);
+    const dt = Q.parse(c.dt);
+    const size = tau.abs();
+    if (c.ask === "change") {
+      const dL = tau.mul(dt);
+      return quantityProblem({
+        prompt: t(
+          `${c.en} a steady torque of $${qty(tau, "N·m")}$ for $${qty(dt, "s")}$. By how much does the angular momentum change?`,
+          `${c.zh} $${qty(tau, "N·m")}$ 的恒定力矩作用 $${qty(dt, "s")}$。角动量改变了多少？`,
+        ),
+        answer: dL,
+        unit: "kg·m^2/s",
+        mistakes: [
+          {
+            value: tau.div(dt),
+            why: t("Multiply the torque by the time: $\\Delta L = \\tau\\Delta t$.", "力矩要乘以时间：$\\Delta L = \\tau\\Delta t$。"),
+          },
+          {
+            value: half.mul(dL),
+            why: t(
+              "A steady torque gives $\\Delta L = \\tau\\Delta t$, with no factor ½.",
+              "恒定力矩给出 $\\Delta L = \\tau\\Delta t$，没有因子 ½。",
+            ),
+          },
+        ],
+        solution: t(
+          `The angular impulse equals the change of angular momentum:
+
+$$\\Delta L = \\tau\\Delta t = ${show(tau)} \\times ${show(dt)} = ${qty(dL, "kg·m^2/s")}.$$
+
+**Check.** Dividing by the time gives back the torque: $${show(dL)} \\div ${show(dt)} = ${show(tau)}\\ \\mathrm{N\\,m}$. ✓`,
+          `角冲量等于角动量的变化：
+
+$$\\Delta L = \\tau\\Delta t = ${show(tau)} \\times ${show(dt)} = ${qty(dL, "kg·m^2/s")}.$$
+
+**检验。** 除以时间得回力矩：$${show(dL)} \\div ${show(dt)} = ${show(tau)}\\ \\mathrm{N\\,m}$。✓`,
+        ),
+      });
+    }
+    if (c.ask === "speed") {
+      const dL = tau.mul(dt);
+      const w = w0.add(dL.div(I));
+      const slowing = tau.toNumber() < 0;
+      return quantityProblem({
+        prompt: t(
+          `${c.en} with moment of inertia $${qty(I, "kg·m^2")}$ ${w0.toNumber() === 0 ? "starts from rest" : `turns at $${qty(w0, "rad/s")}$`}. A steady torque of $${qty(size, "N·m")}$ ${slowing ? "against" : "in the direction of"} its turning acts for $${qty(dt, "s")}$. What is its angular velocity then?`,
+          `转动惯量为 $${qty(I, "kg·m^2")}$ 的${c.zh}${w0.toNumber() === 0 ? "从静止开始" : `以 $${qty(w0, "rad/s")}$ 转动`}。$${qty(size, "N·m")}$ 的恒定力矩${slowing ? "逆着" : "顺着"}它的转动方向作用 $${qty(dt, "s")}$。此时它的角速度是多少？`,
+        ),
+        answer: w,
+        unit: "rad/s",
+        mistakes: [
+          ...(w0.toNumber() === 0
+            ? []
+            : [
+                {
+                  value: dL.div(I),
+                  why: t(
+                    "That is the change of angular velocity; add it to the starting $\\omega_0$.",
+                    "这是角速度的变化；要与初始的 $\\omega_0$ 相加。",
+                  ),
+                },
+              ]),
+          {
+            value: w0.add(dL),
+            why: t(
+              "$\\tau\\Delta t$ is the change of angular momentum: divide by $I$ for the change of $\\omega$.",
+              "$\\tau\\Delta t$ 是角动量的变化：除以 $I$ 才是 $\\omega$ 的变化。",
+            ),
+          },
+          ...(slowing
+            ? [{ value: w0.sub(dL.div(I)), why: t("A torque against the turning slows the body down.", "逆着转动方向的力矩使物体转慢。") }]
+            : []),
+        ],
+        solution: t(
+          `The angular impulse is $\\tau\\Delta t = ${show(tau)} \\times ${show(dt)} = ${qty(dL, "kg·m^2/s")}$${slowing ? ", negative because the torque opposes the turning" : ""}. So
+
+$$\\omega = \\omega_0 + \\frac{\\tau\\Delta t}{I} = ${show(w0)} + \\frac{${show(dL)}}{${show(I)}} = ${qty(w, "rad/s")}.$$
+
+**Check.** The angular momentum went from $${qty(I.mul(w0), "kg·m^2/s")}$ to $${qty(I.mul(w), "kg·m^2/s")}$, a change of $${show(dL)}$. ✓`,
+          `角冲量为 $\\tau\\Delta t = ${show(tau)} \\times ${show(dt)} = ${qty(dL, "kg·m^2/s")}$${slowing ? "，因为力矩与转动方向相反，所以为负" : ""}。所以
+
+$$\\omega = \\omega_0 + \\frac{\\tau\\Delta t}{I} = ${show(w0)} + \\frac{${show(dL)}}{${show(I)}} = ${qty(w, "rad/s")}.$$
+
+**检验。** 角动量从 $${qty(I.mul(w0), "kg·m^2/s")}$ 变为 $${qty(I.mul(w), "kg·m^2/s")}$，变化了 $${show(dL)}$。✓`,
+        ),
+      });
+    }
+    const L0 = I.mul(w0);
+    const time = L0.div(size);
+    return quantityProblem({
+      prompt: t(
+        `${c.en} with moment of inertia $${qty(I, "kg·m^2")}$ turns at $${qty(w0, "rad/s")}$. A steady friction torque of $${qty(size, "N·m")}$ slows it. How long does it take to stop?`,
+        `转动惯量为 $${qty(I, "kg·m^2")}$ 的${c.zh}以 $${qty(w0, "rad/s")}$ 转动。$${qty(size, "N·m")}$ 的恒定摩擦力矩使它变慢。它要多长时间才停下？`,
+      ),
+      answer: time,
+      unit: "s",
+      mistakes: [
+        {
+          value: w0.div(size),
+          why: t(
+            "The torque must remove the angular momentum $I\\omega_0$, not just $\\omega_0$.",
+            "力矩要抵消的是角动量 $I\\omega_0$，而不只是 $\\omega_0$。",
+          ),
+        },
+        {
+          value: L0.mul(size),
+          why: t(
+            "Divide the angular momentum by the torque: $\\Delta t = I\\omega_0/\\tau$.",
+            "要用角动量除以力矩：$\\Delta t = I\\omega_0/\\tau$。",
+          ),
+        },
+      ],
+      solution: t(
+        `The body starts with $L_0 = I\\omega_0 = ${show(I)} \\times ${show(w0)} = ${qty(L0, "kg·m^2/s")}$ and stops when the friction's angular impulse has removed all of it:
+
+$$\\Delta t = \\frac{I\\omega_0}{\\tau} = \\frac{${show(L0)}}{${show(size)}} = ${qty(time, "s")}.$$
+
+**Check.** $${show(size)}\\ \\mathrm{N\\,m} \\times ${show(time)}\\ \\mathrm{s} = ${show(L0)}\\ \\mathrm{kg\\,m^{2}/s}$, the angular momentum it had. ✓`,
+        `物体开始时 $L_0 = I\\omega_0 = ${show(I)} \\times ${show(w0)} = ${qty(L0, "kg·m^2/s")}$，当摩擦的角冲量把它全部抵消时停下：
+
+$$\\Delta t = \\frac{I\\omega_0}{\\tau} = \\frac{${show(L0)}}{${show(size)}} = ${qty(time, "s")}.$$
+
+**检验。** $${show(size)}\\ \\mathrm{N\\,m} \\times ${show(time)}\\ \\mathrm{s} = ${show(L0)}\\ \\mathrm{kg\\,m^{2}/s}$，正是它原有的角动量。✓`,
+      ),
+    });
+  },
+};
+
 /** angularMomentum teaches angular momentum and its conservation. */
 export const angularMomentum: TopicDef = {
   id: "angular-momentum",
@@ -1928,5 +2122,5 @@ In this lesson we find the angular momentum of spinning bodies and use its conse
 
 这节课求转动物体的角动量，并运用角动量守恒。`,
   ),
-  knowledgePoints: [angularMomentumBasic, skater, turntableDrop],
+  knowledgePoints: [angularMomentumBasic, skater, turntableDrop, angularImpulseKP],
 };
