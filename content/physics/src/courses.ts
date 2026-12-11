@@ -1444,7 +1444,7 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Laws of thermodynamics", "热力学定律"),
-            topics: ["first-law-of-thermodynamics", "thermodynamic-processes", "second-law-and-heat-engines"],
+            topics: ["first-law-of-thermodynamics", "thermodynamic-processes", "second-law-and-heat-engines", "gas-cycles-on-p-v-graphs"],
           },
         ],
       },
@@ -1461,7 +1461,13 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Potential", "电势"),
-            topics: ["electric-potential", "uniform-field-and-potential-difference", "equipotential-surfaces"],
+            topics: [
+              "electric-potential",
+              "uniform-field-and-potential-difference",
+              "equipotential-surfaces",
+              "potential-of-point-charges",
+              "field-and-potential-graphs",
+            ],
           },
           {
             title: t("Capacitors and charged particles", "电容器与带电粒子的运动"),
@@ -1487,7 +1493,11 @@ export const physicsCourses: readonly CourseDef[] = [
               "emf-and-internal-resistance",
               "measuring-emf-and-internal-resistance",
               "dynamic-circuit-analysis",
+              "brightness-of-bulbs",
+              "kirchhoffs-rules",
+              "combinations-of-capacitors",
               "rc-circuits",
+              "capacitors-in-dc-circuits",
             ],
           },
         ],
@@ -1497,7 +1507,12 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Magnetic fields", "磁场"),
-            topics: ["magnetic-fields-and-field-lines", "magnetic-flux-density-and-flux"],
+            topics: [
+              "magnetic-fields-and-field-lines",
+              "magnetic-flux-density-and-flux",
+              "field-of-long-straight-wires",
+              "magnetic-materials",
+            ],
           },
           {
             title: t("Magnetic forces", "磁场力"),
@@ -1513,7 +1528,7 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Induction", "电磁感应"),
-            topics: ["faradays-law", "lenzs-law", "motional-emf", "rods-on-rails"],
+            topics: ["faradays-law", "lenzs-law", "motional-emf", "rods-on-rails", "induction-graphs"],
           },
         ],
       },
@@ -1522,11 +1537,11 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Refraction", "折射"),
-            topics: ["snells-law", "total-internal-reflection", "rays-in-blocks-and-prisms"],
+            topics: ["snells-law", "total-internal-reflection", "rays-in-blocks-and-prisms", "refraction-experiments-and-graphs"],
           },
           {
             title: t("Lenses and mirrors", "透镜与面镜"),
-            topics: ["thin-lens-equation", "spherical-mirrors"],
+            topics: ["thin-lens-equation", "spherical-mirrors", "lens-data-and-graphs"],
           },
         ],
       },
@@ -1545,6 +1560,8 @@ export const physicsCourses: readonly CourseDef[] = [
               "standing-waves-in-pipes",
               "doppler-effect",
               "intensity-of-a-wave",
+              "beats",
+              "wave-experiments-and-graphs",
             ],
           },
           {
@@ -1555,6 +1572,7 @@ export const physicsCourses: readonly CourseDef[] = [
               "thin-film-interference",
               "diffraction-of-light",
               "measuring-the-wavelength-of-light",
+              "diffraction-gratings",
             ],
           },
         ],
@@ -1574,7 +1592,7 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Atoms", "原子"),
-            topics: ["models-of-the-atom", "bohr-model"],
+            topics: ["models-of-the-atom", "bohr-model", "energy-level-diagrams"],
           },
           {
             title: t("Nuclei", "原子核"),

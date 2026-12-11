@@ -44,6 +44,7 @@ topic average-velocity average-velocity-with-a-turn speed-and-velocity-of-a-roun
 topic balanced-forces-middle balanced-pair-or-interaction-pair conditions-for-balance force-from-balance
 topic band-theory-of-solids band-gap-and-light conductors-insulators-and-semiconductors thermal-excitation-across-a-gap
 topic banked-curves angle-of-banking friction-on-a-banked-curve speed-for-a-banked-curve
+topic beats beat-frequency beats-after-changing-the-tension unknown-frequency-from-beats
 topic belts-and-gears comparing-points-on-linked-wheels speed-of-a-bicycle wheels-joined-by-a-belt
 topic bernoullis-equation lift-on-a-wing pressure-in-a-narrowing speed-of-efflux
 topic binding-energy-and-the-liquid-drop-model binding-energy-from-masses liquid-drop-model reading-the-binding-energy-curve
@@ -55,6 +56,7 @@ topic boltzmann-factor-and-partition-function boltzmann-factor-with-degeneracy p
 topic bose-einstein-condensation condensate-fraction condensation-temperature density-for-condensation
 topic boundary-conditions-in-electrodynamics field-across-a-dielectric-boundary surface-charge-from-a-jump-in-e surface-current-from-a-jump-in-b
 topic boyles-law boyles-law-calculations isotherms-on-a-p-v-graph p-against-1-over-v
+topic brightness-of-bulbs comparing-the-brightness-of-bulbs power-of-each-bulb removing-a-bulb
 topic brownian-motion-and-molecular-forces brownian-motion force-between-molecules potential-energy-between-molecules
 topic buoyancy density-from-weighing-in-water spring-balance-reading-in-a-liquid upthrust-on-a-submerged-body
 topic buoyancy-by-weighing buoyant-force-by-weighing buoyant-force-from-pressures what-buoyancy-depends-on
@@ -63,6 +65,7 @@ topic calculus-of-variations shortest-path-on-a-cylinder the-euler-lagrange-equa
 topic cameras-projectors-and-magnifiers camera-projector-or-magnifier making-the-image-larger-or-smaller
 topic capacitance-of-capacitors capacitance-of-parallel-plates-from-gauss energy-density-of-an-electric-field spherical-and-cylindrical-capacitors
 topic capacitors capacitance-of-parallel-plates charge-on-a-capacitor energy-in-a-capacitor parallel-plate-changes
+topic capacitors-in-dc-circuits capacitor-voltage-in-the-steady-state charge-stored-in-the-steady-state current-just-after-the-switch-closes
 topic carnot-cycles-and-refrigerators carnot-cycle-on-a-p-v-graph refrigerators-and-heat-pumps work-of-a-carnot-engine
 topic centre-of-mass centre-of-mass-of-three-masses centre-of-mass-of-two-masses mass-to-place-the-centre-of-mass
 topic centre-of-mass-by-integration centre-of-mass-of-a-rod-by-integration centre-of-mass-of-a-tapered-rod mass-of-a-rod-of-varying-density
@@ -81,6 +84,7 @@ topic clausius-clapeyron-and-phase-diagrams boiling-point-at-another-pressure sl
 topic coherent-states energy-of-a-coherent-state number-distribution-of-a-coherent-state swing-of-a-coherent-state
 topic collisions-in-the-centre-of-mass-frame energy-available-in-a-collision from-cm-to-lab-angles largest-deflection-of-a-heavy-projectile
 topic colour-and-refractive-index angle-between-red-and-violet-rays critical-angle-and-speed-of-each-colour red-or-violet
+topic combinations-of-capacitors charge-on-a-capacitor-in-a-network energy-stored-in-a-network equivalent-capacitance
 topic combinations-of-resistors current-in-a-combination resistance-of-a-combination voltage-in-a-combination
 topic comparing-orbits higher-and-lower-orbits ratio-of-orbital-speeds same-orbit-different-masses
 topic comparing-s-t-and-v-t-graphs-middle average-speed-from-a-v-t-graph motion-from-the-shape-of-a-graph speed-of-a-stage-from-an-s-t-graph
@@ -121,6 +125,7 @@ topic density-of-mixtures-middle density-of-an-alloy-middle equal-volumes-or-equ
 topic describing-alternating-current power-with-alternating-current reading-an-ac-graph rms-values
 topic dielectric-sphere-in-a-uniform-field bound-charge-on-a-dielectric-sphere field-inside-a-dielectric-sphere polarization-of-a-dielectric-sphere
 topic dielectrics capacitance-with-a-dielectric how-dielectrics-work partly-filled-capacitor
+topic diffraction-gratings angle-of-a-bright-line highest-order-seen wavelength-from-a-grating
 topic diffraction-of-light interference-or-diffraction-pattern single-slit-diffraction-pattern when-light-diffracts
 topic diffusion-and-random-walks diffusion-coefficient-of-a-gas ficks-law random-walk-spreading
 topic dilute-solutions-and-osmotic-pressure boiling-and-freezing-point-shifts osmotic-pressure vapor-pressure-of-a-solution
@@ -178,6 +183,7 @@ topic energy-decay-and-the-q-factor energy-decay-of-a-damped-oscillator energy-l
 topic energy-dissipation-and-direction efficiency-of-an-energy-chain energy-dissipated-as-heat energy-is-conserved-but-degraded
 topic energy-in-electromagnetic-fields energy-density-of-electric-and-magnetic-fields energy-of-a-charged-sphere magnetic-energy-of-a-solenoid
 topic energy-in-shm maximum-speed-in-shm speed-at-a-displacement total-energy-of-an-oscillator
+topic energy-level-diagrams absorbed-passes-or-ionizes excitation-by-electron-collision wavelength-of-an-emitted-photon
 topic energy-of-connected-bodies block-on-a-table-pulled-by-a-hanging-mass chain-sliding-off-a-table speed-of-an-atwood-machine
 topic energy-sources-and-sustainability energy-and-the-environment pumped-storage solar-panel-output wind-turbine-power
 topic energy-sources-middle nuclear-and-solar-energy primary-or-secondary-source renewable-or-not
@@ -200,6 +206,8 @@ topic explosions-and-recoil a-moving-body-that-splits bodies-pushed-apart recoil
 topic faradays-law emf-from-a-change-of-flux emf-from-a-changing-field when-a-current-is-induced
 topic faradays-law-in-differential-form induced-electric-field-of-a-changing-field the-betatron the-faraday-disc
 topic faradays-law-with-calculus emf-from-a-changing-flux-by-calculus emf-of-a-rotating-coil-by-calculus induced-electric-fields
+topic field-and-potential-graphs field-from-a-potential-graph kinetic-energy-along-a-potential-graph potential-difference-from-a-field-graph
+topic field-of-long-straight-wires current-from-a-b-against-1-over-r-graph field-between-two-wires field-of-a-long-wire
 topic fine-structure-of-hydrogen fine-structure-shift fine-structure-splitting levels-that-stay-degenerate
 topic finite-well-and-tunnelling finite-wells-and-tunnelling-facts penetration-depth tunnelling-probability
 topic first-law-of-thermodynamics energy-conservation-and-perpetual-motion first-law-calculations predicting-internal-energy-changes
@@ -330,6 +338,7 @@ topic gaokao-vertical-loop exam-question harder-exam-question
 topic gaokao-wave-graphs exam-question harder-exam-question
 topic gaokao-work-and-potential exam-question harder-exam-question
 topic gas-columns-and-pistons gas-in-a-piston-cylinder pressure-of-trapped-gas turning-a-tube-of-mercury
+topic gas-cycles-on-p-v-graphs efficiency-of-a-gas-cycle net-work-of-a-cycle signs-of-q-on-each-stage
 topic gas-pressure-from-molecules molecular-speed-distribution what-gas-pressure-depends-on why-gases-exert-pressure
 topic gases-of-changing-mass filling-bottles-from-a-cylinder fraction-of-gas-that-escapes pumping-air-into-a-tank
 topic gausss-law electric-flux-and-gausss-law field-of-a-charged-sphere field-of-a-line-and-a-plane
@@ -378,6 +387,7 @@ topic impulse-by-integration impulse-from-a-force-time-graph impulse-of-a-varyin
 topic inaccurate-thermometers-middle reading-of-a-faulty-thermometer-middle true-temperature-from-a-faulty-thermometer-middle where-a-faulty-thermometer-is-right-middle
 topic inclined-planes-middle force-on-a-smooth-slope-middle friction-on-a-slope-middle uses-of-inclined-planes-middle
 topic inductance-and-rl-circuits current-in-an-rl-circuit energy-in-an-inductor inductance-of-a-solenoid
+topic induction-graphs direction-of-the-induced-current emf-from-a-flux-time-graph emf-while-a-loop-crosses-a-field
 topic inertia-in-daily-life-middle inertia-at-work where-a-dropped-body-lands which-way-it-lurches
 topic instantaneous-acceleration cutting-a-support-in-a-hanging-pair cutting-the-horizontal-string which-forces-change-at-once
 topic intensity-of-a-wave intensity-and-amplitude intensity-at-another-distance intensity-from-power-and-distance
@@ -395,6 +405,7 @@ topic kettle-efficiency-middle efficiency-of-a-kettle time-to-heat-water
 topic kinetic-and-potential-energy-middle what-kinetic-energy-depends-on what-potential-energy-depends-on which-mechanical-energy
 topic kinetic-energy kinetic-energy-and-speed kinetic-energy-of-a-moving-body speed-from-kinetic-energy
 topic kinetic-theory-and-equipartition average-kinetic-energy-of-a-molecule molar-heat-capacities-of-gases rms-speed-of-gas-molecules
+topic kirchhoffs-rules junction-rule loop-rule-in-a-single-loop two-loop-circuit
 topic ladder-operators ladder-operator-algebra spread-of-an-oscillator-state swing-of-an-oscillator-superposition
 topic lagrange-multipliers-and-constraint-forces leaving-a-smooth-hemisphere tension-from-a-multiplier tension-in-an-atwood-machine
 topic lagrangian-equations-of-motion atwood-machine-with-a-heavy-pulley bead-on-a-rotating-hoop equation-of-motion-from-a-lagrangian
@@ -405,6 +416,7 @@ topic lc-and-rlc-circuits angular-frequency-of-an-lc-circuit energy-in-an-lc-cir
 topic lc-oscillation-and-electromagnetic-waves lc-oscillation-and-em-waves period-of-an-lc-circuit wavelength-of-electromagnetic-waves
 topic legendre-transform-and-the-hamiltonian hamiltonian-of-a-system momentum-conjugate-to-a-coordinate value-of-a-hamiltonian
 topic length-contraction length-contraction-calculations relativistic-space-and-time which-lengths-contract
+topic lens-data-and-graphs designing-the-lens-experiment focal-length-from-a-magnification-graph focal-length-from-a-reciprocal-graph
 topic lenzs-law direction-from-lenzs-law induced-currents-oppose-motion loop-beside-a-straight-wire
 topic levers-middle kinds-of-levers lever-balance-condition moment-arm-of-a-force
 topic limits-of-newtonian-mechanics range-of-newtonian-mechanics tiny-relativistic-effects which-theory-applies
@@ -419,6 +431,7 @@ topic loudness-and-amplitude loudness-in-decibels reading-waveforms what-sets-th
 topic magnetic-dipoles-in-fields energy-of-a-magnetic-dipole force-on-a-dipole-in-a-gradient torque-on-a-current-loop
 topic magnetic-fields-and-field-lines field-of-a-loop-and-a-solenoid field-of-a-straight-wire magnetic-field-lines
 topic magnetic-flux-density-and-flux change-in-flux flux-density-from-force magnetic-flux
+topic magnetic-materials ferro-para-and-diamagnetism magnetic-dipole-in-a-uniform-field magnetic-domains
 topic magnetic-moment-of-spinning-charges current-of-a-spinning-charge gyromagnetic-ratio moment-of-spinning-charge
 topic magnetization-and-bound-currents bound-currents field-of-a-uniformly-magnetized-rod magnetic-dipole-moment
 topic magnets-middle earths-magnetic-field field-lines-of-magnets magnetic-poles
@@ -514,6 +527,7 @@ topic position-time-graphs distance-and-displacement-from-a-position-time-graph 
 topic postulates-of-special-relativity relativity-of-simultaneity speed-of-light-in-every-frame two-postulates
 topic potential-by-integration field-from-potential potential-difference-from-a-field potential-of-a-ring-and-a-sphere
 topic potential-energy-and-force finding-equilibrium-positions force-from-potential-energy stability-from-a-potential-energy-graph
+topic potential-of-point-charges potential-energy-of-a-pair-of-charges potential-from-point-charges speed-of-a-released-charge
 topic potentials-and-gauges fields-from-potentials gauge-transformations the-lorenz-gauge
 topic power power-force-and-speed power-from-work-and-time power-of-lifting
 topic power-middle power-from-force-and-speed power-from-work-and-time what-power-means
@@ -543,6 +557,7 @@ topic rectangular-barrier resonant-transmission-over-a-barrier transmission-thro
 topic rectangular-waveguides cutoff-frequency-of-a-waveguide-mode group-velocity-and-guide-wavelength single-mode-operation-of-a-waveguide
 topic reflection-refraction-and-diffraction-of-waves diffraction-through-a-gap wavelength-after-refraction what-changes-at-a-boundary
 topic refraction things-raised-by-refraction which-way-light-bends
+topic refraction-experiments-and-graphs apparent-depth index-from-a-graph-of-sines light-through-parallel-layers
 topic refractive-index-and-speed speed-of-light-in-a-medium wavelength-in-a-medium what-changes-on-refraction
 topic refrigeration-cycles cop-from-enthalpies real-and-ideal-heat-pumps throttling-keeps-enthalpy
 topic regimes-of-damping classifying-damping critical-damping-constant frequency-of-a-damped-oscillator
@@ -674,6 +689,7 @@ topic vertical-spring-oscillator block-on-an-oscillating-platform is-it-simple-h
 topic viscosity-and-thermal-conductivity thermal-conductivity-of-a-gas viscosity-at-another-temperature viscosity-of-a-gas
 topic voltage-middle reading-a-voltmeter using-a-voltmeter voltage-in-series-and-parallel
 topic voltages-in-induction-circuits voltage-across-a-moving-rod voltage-across-a-side-of-a-loop which-end-of-a-moving-conductor-is-higher
+topic wave-experiments-and-graphs linear-density-from-a-graph-of-v-squared-against-tension speed-of-sound-from-a-resonance-tube wave-speed-from-a-graph-of-f-against-1-over-l
 topic wave-function-and-probability meaning-of-the-wave-function normalizing-a-wave-function probability-in-a-region
 topic wave-graphs direction-of-particle-motion reading-a-wave-graph speed-from-a-wave-graph
 topic wave-properties transverse-or-longitudinal wavelength-from-a-distance what-a-wave-carries
