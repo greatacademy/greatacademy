@@ -943,6 +943,7 @@ export const physicsCourses: readonly CourseDef[] = [
               "conservation-of-momentum",
               "elastic-and-inelastic-collisions",
               "explosions-and-recoil",
+              "rocket-propulsion",
               "person-and-boat",
               "judging-collisions",
               "gaokao-lab-momentum-conservation",
@@ -996,7 +997,9 @@ export const physicsCourses: readonly CourseDef[] = [
             topics: [
               "snells-law",
               "refractive-index-and-speed",
+              "light-through-a-parallel-sided-block",
               "total-internal-reflection",
+              "light-in-optical-fibres",
               "rays-in-blocks-and-prisms",
               "gaokao-lab-refractive-index-of-glass",
             ],
@@ -1024,15 +1027,21 @@ export const physicsCourses: readonly CourseDef[] = [
               "forces-between-parallel-currents",
               "the-motor-effect",
               "ampere-force-in-practice",
+              "electromagnetic-rail-launcher",
             ],
           },
           {
             title: t("Forces on moving charges", "洛伦兹力"),
-            topics: ["lorentz-force", "circular-motion-in-a-magnetic-field", "particles-in-a-bounded-field"],
+            topics: [
+              "lorentz-force",
+              "circular-motion-in-a-magnetic-field",
+              "particles-in-a-bounded-field",
+              "particles-from-a-point-source",
+            ],
           },
           {
             title: t("Applications", "洛伦兹力的应用"),
-            topics: ["velocity-selector", "mass-spectrometer", "cyclotron", "hall-effect"],
+            topics: ["velocity-selector", "mass-spectrometer", "cyclotron", "hall-effect", "magnetohydrodynamic-generator"],
           },
         ],
       },
@@ -1043,6 +1052,7 @@ export const physicsCourses: readonly CourseDef[] = [
             title: t("Induction", "电磁感应"),
             topics: [
               "faradays-law",
+              "induced-electric-fields-and-the-betatron",
               "lenzs-law",
               "induced-current-direction-experiment",
               "motional-emf",
@@ -1065,9 +1075,11 @@ export const physicsCourses: readonly CourseDef[] = [
             topics: [
               "generating-alternating-current",
               "describing-alternating-current",
+              "average-and-effective-values-of-ac",
               "transformers",
               "power-transmission",
               "transformers-with-several-coils",
+              "transformer-with-a-load-in-the-primary",
               "gaokao-lab-transformer",
             ],
           },
@@ -1117,7 +1129,14 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("The first and second laws", "热力学第一定律和第二定律"),
-            topics: ["first-law-of-thermodynamics", "thermodynamic-processes", "second-law-and-heat-engines"],
+            topics: [
+              "work-heat-and-internal-energy",
+              "first-law-of-thermodynamics",
+              "thermodynamic-processes",
+              "first-law-with-the-gas-laws",
+              "second-law-and-heat-engines",
+              "refrigerators-and-air-conditioners",
+            ],
           },
         ],
       },
@@ -1130,6 +1149,7 @@ export const physicsCourses: readonly CourseDef[] = [
               "blackbody-radiation-and-energy-quanta",
               "photoelectric-effect",
               "stopping-voltage-and-photoelectric-graphs",
+              "photocells-and-saturation-current",
               "photon-momentum",
               "matter-waves",
               "heisenberg-uncertainty-principle",
@@ -1152,6 +1172,7 @@ export const physicsCourses: readonly CourseDef[] = [
               "half-life",
               "attenuation-of-gamma-rays",
               "nuclear-binding-energy",
+              "artificial-transmutation-and-the-neutron",
               "fission-and-fusion",
               "detecting-and-using-radiation",
               "quarks-and-the-standard-model",
@@ -1947,7 +1968,7 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Gauss's law", "高斯定理"),
-            topics: ["gausss-law", "gausss-law-with-nonuniform-density", "flux-of-nonuniform-fields"],
+            topics: ["gausss-law", "gausss-law-with-nonuniform-density", "fields-of-charged-slabs", "flux-of-nonuniform-fields"],
           },
         ],
       },
@@ -1956,7 +1977,12 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Potential", "电势与电势差"),
-            topics: ["electric-potential", "uniform-field-and-potential-difference", "equipotential-surfaces"],
+            topics: [
+              "electric-potential",
+              "electric-fields-of-dipoles",
+              "uniform-field-and-potential-difference",
+              "equipotential-surfaces",
+            ],
           },
           {
             title: t("Potential with calculus", "用积分求电势"),
@@ -1964,6 +1990,7 @@ export const physicsCourses: readonly CourseDef[] = [
               "potential-by-integration",
               "motion-of-charged-particles",
               "electrostatic-energy-of-charges",
+              "energy-conservation-with-point-charges",
               "potential-of-continuous-distributions",
             ],
           },
@@ -1974,11 +2001,16 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Conductors", "静电平衡的导体"),
-            topics: ["conductors-in-electrostatic-equilibrium", "connected-conducting-spheres", "electrostatic-induction-and-shielding"],
+            topics: [
+              "conductors-in-electrostatic-equilibrium",
+              "connected-conducting-spheres",
+              "electrostatic-induction-and-shielding",
+              "grounded-conductors",
+            ],
           },
           {
             title: t("Capacitors", "电容器"),
-            topics: ["capacitors", "capacitance-of-capacitors", "dielectrics"],
+            topics: ["capacitors", "capacitance-of-capacitors", "dielectrics", "fields-and-bound-charge-in-dielectrics"],
           },
         ],
       },
@@ -1987,7 +2019,13 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Current and resistance", "电流与电阻"),
-            topics: ["electric-current", "resistance-and-ohms-law", "resistivity", "resistance-by-integration"],
+            topics: [
+              "electric-current",
+              "resistance-and-ohms-law",
+              "resistivity",
+              "current-density-and-the-field-in-a-wire",
+              "resistance-by-integration",
+            ],
           },
           {
             title: t("Resistor networks", "电阻网络"),
@@ -1999,7 +2037,10 @@ export const physicsCourses: readonly CourseDef[] = [
               "electrical-power",
               "emf-and-internal-resistance",
               "kirchhoffs-rules",
+              "potentials-around-a-circuit",
               "combinations-of-capacitors",
+              "joining-charged-capacitors",
+              "capacitors-with-changing-voltage",
               "rc-circuits",
               "measuring-emf-and-internal-resistance",
               "dynamic-circuit-analysis",
@@ -2019,6 +2060,7 @@ export const physicsCourses: readonly CourseDef[] = [
               "magnetic-flux-density-and-flux",
               "force-on-a-current-carrying-wire",
               "the-motor-effect",
+              "magnetic-moment-and-torque-on-a-coil",
               "forces-between-parallel-currents",
               "lorentz-force",
               "circular-motion-in-a-magnetic-field",
@@ -2043,6 +2085,7 @@ export const physicsCourses: readonly CourseDef[] = [
               "faradays-law-with-calculus",
               "flux-from-a-long-wire-and-induction",
               "rod-on-rails-with-calculus",
+              "rods-driven-by-a-force-or-a-battery",
             ],
           },
           {
@@ -2050,9 +2093,12 @@ export const physicsCourses: readonly CourseDef[] = [
             topics: [
               "self-and-mutual-induction",
               "inductance-and-rl-circuits",
+              "inductance-of-toroids-and-coaxial-cables",
               "lc-and-rlc-circuits",
+              "lc-circuits-in-time",
               "mutual-inductance-of-coils",
               "inductors-just-after-switching",
+              "rl-circuits-in-time",
             ],
           },
         ],

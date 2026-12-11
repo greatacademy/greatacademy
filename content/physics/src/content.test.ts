@@ -30,7 +30,7 @@ describe("physics content", () => {
   it("passes the generator samples", () => {
     const issues = sampleGenerators(compilePhysics(), { samples: 120, minDistinct: 10, maxPositionShare: 0.6 });
     expect(issues.map(formatIssue)).toEqual([]);
-  }, 120_000);
+  }, 480_000);
 
   it("never repeats a problem between consecutive seeds", () => {
     for (const topic of compilePhysics().topics.values()) {
