@@ -452,7 +452,7 @@ For $\\rho = Ar$, $Q(r) = \\pi A r^{4}$ and $E = \\frac{Ar^{2}}{4\\varepsilon_0}
 
 > **Watch out.** Use the charge **inside $r$**, not the whole ball's. And the uniform-ball formula $E = \\frac{\\rho r}{3\\varepsilon_0}$ does not hold when $\\rho$ varies.`,
     `在球内取半径为 $r$ 的球面应用高斯定理，只计入 $r$ 以内的电荷；外面的球壳在此处不产生电场：
-$$E\\cdot 4\\pi r^{2} = \\frac{Q(r)}{\\varepsilon_0}，\\qquad Q(r) = \\int_0^r \\rho\\,4\\pi r'^{2}\\,dr'$$
+$$E\\cdot 4\\pi r^{2} = \\frac{Q(r)}{\\varepsilon_0},\\qquad Q(r) = \\int_0^r \\rho\\,4\\pi r'^{2}\\,dr'$$
 $\\rho = Ar$ 时 $Q(r) = \\pi A r^{4}$，$E = \\frac{Ar^{2}}{4\\varepsilon_0}$。$\\rho = Ar^{2}$ 时 $E = \\frac{Ar^{3}}{5\\varepsilon_0}$。只要 $r < R$，球的半径不出现在结果中。
 
 > **注意。** 要用 **$r$ 以内** 的电荷，而不是整个球的电荷。密度变化时，均匀带电球的公式 $E = \\frac{\\rho r}{3\\varepsilon_0}$ 不成立。`,
@@ -705,7 +705,7 @@ For $E = bx$ this is $bs^{3}$ wherever the cube is; for $E = bx^{2}$ it depends 
 
 > **Watch out.** Flux comes **in** through the near face: subtract it. Only the field's change across the cube matters, not its size.`,
     `沿 $x$ 方向且随 $x$ 增大的电场，从立方体远端面穿出的通量多于从近端面穿入的，所以立方体内必有电荷。设 $\\vec E = E(x)\\,\\hat x$，边长为 $s$ 的立方体两个端面位于 $x_1$ 和 $x_1 + s$，四个侧面没有通量，
-$$\\Phi_{\\text{净}} = \\left[E(x_1 + s) - E(x_1)\\right]s^{2}，\\qquad q = \\varepsilon_0\\,\\Phi_{\\text{净}}$$
+$$\\Phi_{\\text{净}} = \\left[E(x_1 + s) - E(x_1)\\right]s^{2},\\qquad q = \\varepsilon_0\\,\\Phi_{\\text{净}}$$
 $E = bx$ 时结果为 $bs^{3}$，与立方体的位置无关；$E = bx^{2}$ 时则与 $x_1$ 有关。
 
 > **注意。** 近端面上通量是**穿入**的，要减去。起作用的只是电场在立方体两端的变化，而不是电场本身的大小。`,
@@ -870,7 +870,7 @@ taking $V = 0$ far away. Far from the rod, $\\ln(1 + L/d) \\approx L/d$ and $V \
 
 > **Watch out.** Putting all of $Q$ at the near end gives too much, at the far end too little: the pieces lie at every distance from $d$ to $d + L$.`,
     `电势作为数相加，所以棒最容易积分。长为 $L$、电荷为 $Q$ 的棒，$\\lambda = \\frac{Q}{L}$，在其轴线上距一端 $d$ 的点：
-$$V = \\int_d^{d+L} \\frac{k\\lambda\\,dx}{x} = \\frac{kQ}{L}\\ln\\frac{d + L}{d}，$$
+$$V = \\int_d^{d+L} \\frac{k\\lambda\\,dx}{x} = \\frac{kQ}{L}\\ln\\frac{d + L}{d}$$
 取无穷远处 $V = 0$。离棒很远时 $\\ln(1 + L/d) \\approx L/d$，$V \\to \\frac{kQ}{d}$。
 
 > **注意。** 把全部 $Q$ 放在近端会偏大，放在远端会偏小：各小段到该点的距离分布在 $d$ 到 $d + L$ 之间。`,
@@ -1515,7 +1515,7 @@ The energy halves in $\\frac{\\tau}{2}\\ln 2 \\approx 0.35\\tau$, the charge in 
 
 > **Watch out.** $t = \\tau\\ln\\frac{1}{f}$ is the time for the **charge** to fall to $f$; the energy goes as the square of the charge.`,
     `电容器经 $R$ 放电时，电荷和电压按 $e^{-t/\\tau}$ 减小，$\\tau = RC$，所以能量 $\\frac{1}{2}CV^{2}$ 按 $e^{-2t/\\tau}$ 减小，快一倍。能量减小到初值的 $f$ 倍时，
-$$e^{-2t/\\tau} = f，\\qquad t = \\frac{\\tau}{2}\\ln\\frac{1}{f}$$
+$$e^{-2t/\\tau} = f,\\qquad t = \\frac{\\tau}{2}\\ln\\frac{1}{f}$$
 能量减半用时 $\\frac{\\tau}{2}\\ln 2 \\approx 0.35\\tau$，电荷减半用时 $\\tau\\ln 2 \\approx 0.69\\tau$。储存的能量最终全部变为 $R$ 上的热量。
 
 > **注意。** $t = \\tau\\ln\\frac{1}{f}$ 是**电荷**减小到 $f$ 倍的时间；能量与电荷的平方成正比。`,
@@ -2078,7 +2078,7 @@ $$B = \\frac{\\mu_0 I\\theta}{4\\pi}\\left(\\frac{1}{a} - \\frac{1}{b}\\right).$
 
 > **Watch out.** The two arcs carry the current in opposite senses, so their fields point opposite ways. And use $\\theta$ in radians.`,
     `半径为 $r$、圆心角为 $\\theta$（弧度）的圆弧在圆心处的磁场为
-$$B = \\frac{\\mu_0 I}{4\\pi}\\cdot\\frac{\\theta}{r}，$$
+$$B = \\frac{\\mu_0 I}{4\\pi}\\cdot\\frac{\\theta}{r}$$
 即整个圆环磁场 $\\frac{\\mu_0 I}{2r}$ 的 $\\frac{\\theta}{2\\pi}$。由以 P 为圆心的两段圆弧和径向线段组成的回路中：
 - 径向线段正对 P，$d\\vec\\ell \\times \\hat r = 0$，不产生磁场；
 - 电流在两段圆弧上绕行方向相反，所以磁场相减：
@@ -2560,7 +2560,7 @@ where $\\vec L$ is the straight line from the start of the wire to its end. So a
 
 > **Watch out.** Use the straight distance between the ends, not the length along the wire. A closed loop in a uniform field feels no net force.`,
     `一小段导线受的力为 $d\\vec F = I\\,d\\vec\\ell \\times \\vec B$。在**匀强**磁场中 $\\vec B$ 可以提到积分外：
-$$\\vec F = I\\left(\\int d\\vec\\ell\\right) \\times \\vec B = I\\,\\vec L \\times \\vec B，$$
+$$\\vec F = I\\left(\\int d\\vec\\ell\\right) \\times \\vec B = I\\,\\vec L \\times \\vec B$$
 其中 $\\vec L$ 是从导线起点到终点的直线段。所以在垂直于导线平面的匀强磁场中，任何形状的导线受力都是 $F = BIL_{\\text{弦}}$。半径为 $R$、圆心角为 $\\theta$ 的圆弧，弦长为 $2R\\sin\\frac{\\theta}{2}$；半圆为 $2R$。
 
 > **注意。** 要用两端之间的直线距离，而不是沿导线的长度。匀强磁场中的闭合线圈所受合力为零。`,
@@ -2672,7 +2672,7 @@ towards the wire when the near side's current is parallel to $I_1$.
 - 与导线垂直的两边电流相反、所处磁场相同，受力抵消；
 - 近边电流与 $I_1$ 同向，受吸引力 $\\frac{\\mu_0 I_1 I_2 L}{2\\pi a}$；远边电流反向，受排斥力 $\\frac{\\mu_0 I_1 I_2 L}{2\\pi b}$。
 
-$$F = \\frac{\\mu_0 I_1 I_2 L}{2\\pi}\\left(\\frac{1}{a} - \\frac{1}{b}\\right)，$$
+$$F = \\frac{\\mu_0 I_1 I_2 L}{2\\pi}\\left(\\frac{1}{a} - \\frac{1}{b}\\right)$$
 近边电流与 $I_1$ 同向时指向导线。
 
 > **注意。** 远边受力与近边相反：要相减。`,
@@ -3029,7 +3029,7 @@ where $a$ and $b$ are the sides' distances at that moment. The same result comes
 
 > **Watch out.** The far side's emf is not added: it pushes the current the other way round the loop.`,
     `矩形线圈以速度 $v$ 沿垂直于长直导线的方向远离导线。与导线平行的两边切割磁感线，各有动生电动势 $BLv$，但近边处磁场更强。沿线圈一周两个电动势方向相反，所以
-$$\\mathcal{E} = \\frac{\\mu_0 ILv}{2\\pi}\\left(\\frac{1}{a} - \\frac{1}{b}\\right)，$$
+$$\\mathcal{E} = \\frac{\\mu_0 ILv}{2\\pi}\\left(\\frac{1}{a} - \\frac{1}{b}\\right)$$
 其中 $a$ 和 $b$ 是该时刻两边到导线的距离。由 $-\\frac{d\\Phi}{dt}$ 也得到同样结果，其中 $\\Phi = \\frac{\\mu_0 IL}{2\\pi}\\ln\\frac{b}{a}$，$\\frac{da}{dt} = \\frac{db}{dt} = v$。
 
 > **注意。** 远边的电动势不能相加：它沿线圈推动电流的方向相反。`,
@@ -3308,7 +3308,7 @@ the mutual inductance times the **slope** of the graph of $I_1$ against $t$. On 
 
 > **Watch out.** Read the slope of the piece of the graph at that time, not the current there and not the current divided by the time since zero.`,
     `与第一个线圈之间互感为 $M$ 的第二个线圈中，感应电动势为
-$$|\\mathcal{E}_2| = M\\left|\\frac{dI_1}{dt}\\right|，$$
+$$|\\mathcal{E}_2| = M\\left|\\frac{dI_1}{dt}\\right|$$
 即互感乘以 $I_1$–$t$ 图像的**斜率**。在图像的直线段上电动势不变；电流不变时，无论多大，电动势都为零；斜率变号时，电动势也变号。
 
 > **注意。** 要读该时刻所在线段的斜率，而不是该时刻的电流，也不是电流除以从零开始的时间。`,
@@ -3488,7 +3488,7 @@ The rod slows quickly at first and more gently later, because the drag is propor
 
 > **Watch out.** The drag falls as the rod slows, so the speed does not fall linearly. And the force has $B^{2}L^{2}$: $B$ and $L$ appear once in the emf and again in the force.`,
     `质量为 $m$、长为 $L$ 的导体棒在接有电阻 $R$ 的光滑导轨上滑行，磁场 $B$ 垂直于导轨平面。速度为 $v$ 时电动势为 $BLv$，电流为 $\\frac{BLv}{R}$，磁场力 $\\frac{B^{2}L^{2}v}{R}$ 阻碍运动：
-$$m\\frac{dv}{dt} = -\\frac{B^{2}L^{2}}{R}v \\quad\\Longrightarrow\\quad v = v_0e^{-t/\\tau}，\\qquad \\tau = \\frac{mR}{B^{2}L^{2}}$$
+$$m\\frac{dv}{dt} = -\\frac{B^{2}L^{2}}{R}v \\quad\\Longrightarrow\\quad v = v_0e^{-t/\\tau},\\qquad \\tau = \\frac{mR}{B^{2}L^{2}}$$
 阻力与速度成正比，所以导体棒开始减速快，后来减速慢。
 
 > **注意。** 阻力随速度减小，所以速度不是线性减小的。力中含 $B^{2}L^{2}$：$B$ 和 $L$ 在电动势中出现一次，在力中又出现一次。`,
@@ -3625,7 +3625,7 @@ with the terminal speed $v_T = \\frac{mgR}{B^{2}L^{2}}$ and the time constant $\
 
 > **Watch out.** Free fall, $v = gt$, holds only at the very start; the rod never exceeds $v_T$.`,
     `质量为 $m$ 的导体棒从静止开始沿接有电阻 $R$ 的光滑竖直导轨下落，处在水平磁场 $B$ 中。重力为 $mg$，磁场阻力 $\\frac{B^{2}L^{2}v}{R}$ 随速度增大：
-$$m\\frac{dv}{dt} = mg - \\frac{B^{2}L^{2}}{R}v \\quad\\Longrightarrow\\quad v = v_T\\left(1 - e^{-t/\\tau}\\right)，$$
+$$m\\frac{dv}{dt} = mg - \\frac{B^{2}L^{2}}{R}v \\quad\\Longrightarrow\\quad v = v_T\\left(1 - e^{-t/\\tau}\\right)$$
 其中收尾速度 $v_T = \\frac{mgR}{B^{2}L^{2}}$，时间常数 $\\tau = \\frac{mR}{B^{2}L^{2}} = \\frac{v_T}{g}$。
 
 > **注意。** 自由落体 $v = gt$ 只在刚开始时成立；导体棒的速度永远不会超过 $v_T$。`,
@@ -3938,7 +3938,7 @@ and then the current decays as $I_0e^{-t/\\tau}$ with $\\tau = \\frac{L}{R_{\\te
 
 > **Watch out.** The battery is no longer in the loop. The inductor's emf is set by its current and the resistance it must now drive that current through.`,
     `开关闭合很久后再断开，电感中的电流 $I_0$ 不能立即消失。它继续流动，此时流经剩下的含电感的回路。设该回路的电阻为 $R_{\\text{回路}}$，断开瞬间
-$$|\\mathcal{E}_L| = I_0R_{\\text{回路}}，$$
+$$|\\mathcal{E}_L| = I_0R_{\\text{回路}}$$
 随后电流按 $I_0e^{-t/\\tau}$ 衰减，$\\tau = \\frac{L}{R_{\\text{回路}}}$。$R_{\\text{回路}}$ 很大时，这个电动势可以远大于电池的电动势：这就是开关处的火花。
 
 > **注意。** 电池已不在回路中。电感的电动势由它的电流以及它此时必须驱动电流通过的电阻决定。`,

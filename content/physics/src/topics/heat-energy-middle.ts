@@ -1011,7 +1011,7 @@ with $\\Delta t$ the **change** in temperature. Warming $2\\ \\mathrm{kg}$ of wa
 
 > **Watch out.** Use the mass in kilograms and the temperature change, not the final temperature. "Rises **by**" gives $\\Delta t$; "rises **to**" gives the final temperature.`,
     `一定质量的某种物质，温度升高时吸收的热量与它的质量和升高的温度乘积之比，叫做这种物质的**比热容** $c$，在数值上等于 $1\\ \\mathrm{kg}$ 该物质温度升高 $1\\ ^{\\circ}\\mathrm{C}$ 吸收的热量。水的比热容是 $4.2 \\times 10^{3}\\ \\mathrm{J/(kg \\cdot ^{\\circ}C)}$，在常见物质中很大。吸收或放出的热量为
-$$Q = c m \\Delta t，$$
+$$Q = c m \\Delta t$$
 $\\Delta t$ 是温度的**变化量**。把 $2\\ \\mathrm{kg}$ 水从 $20\\ ^{\\circ}\\mathrm{C}$ 加热到 $70\\ ^{\\circ}\\mathrm{C}$，吸热 $4.2 \\times 10^{3} \\times 2 \\times 50 = 4.2 \\times 10^{5}\\ \\mathrm{J}$。
 
 > **注意。** 质量要用千克，用温度的变化量，而不是末温。"升高了"给的是 $\\Delta t$，"升高到"给的是末温。`,
@@ -1957,7 +1957,7 @@ To give $6.8 \\times 10^{6}\\ \\mathrm{J}$ with coal of $q = 3.4 \\times 10^{7}\
 
 > **Watch out.** Divide the heat by the heat value, not the other way round.`,
     `由 $Q = m q$ 变形，要完全燃烧放出热量 $Q$ 所需燃料的质量为
-$$m = \\frac{Q}{q}，\\quad \\text{气体为} \\quad V = \\frac{Q}{q}$$
+$$m = \\frac{Q}{q},\\quad \\text{气体为} \\quad V = \\frac{Q}{q}$$
 用热值 $q = 3.4 \\times 10^{7}\\ \\mathrm{J/kg}$ 的无烟煤放出 $6.8 \\times 10^{6}\\ \\mathrm{J}$ 的热量，需要 $m = \\frac{6.8 \\times 10^{6}}{3.4 \\times 10^{7}} = 0.2\\ \\mathrm{kg}$。
 
 > **注意。** 用热量除以热值，不要颠倒。`,

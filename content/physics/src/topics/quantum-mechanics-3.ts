@@ -357,7 +357,7 @@ and down with $\\sin^2(\\theta/2)$. Out of $N$ atoms, about $N\\cos^2(\\theta/2)
 > **Watch out.** The angle is halved: spin states turn half as fast as the axis. At $\\theta = 90°$ the split is even, and only at $\\theta = 180°$ do all the atoms go down.`,
     `磁场梯度沿单位矢量 $\\hat n$ 的施特恩–格拉赫磁铁测量 $S_n$，把自旋 ½ 原子束分成两束。处于 $|{+z}\\rangle$ 的原子进入与 $z$ 轴夹角为 $\\theta$ 的磁铁，沿 $\\hat n$ 测得向上的概率为
 
-$$P_+ = |\\langle +n | +z\\rangle|^2 = \\cos^2\\frac{\\theta}{2}，$$
+$$P_+ = |\\langle +n | +z\\rangle|^2 = \\cos^2\\frac{\\theta}{2}$$
 
 向下的概率为 $\\sin^2(\\theta/2)$。$N$ 个原子中约有 $N\\cos^2(\\theta/2)$ 个进入上束。
 
@@ -638,7 +638,7 @@ the average over the mixture of the averages in each pure state. For spin ½ alo
 > **Watch out.** Average the expectation values, not the amplitudes: in a mixture there is no interference between the members. And $\\langle\\sigma_z\\rangle = \\cos\\theta$ uses the full angle, while the probability of $+z$ uses $\\cos^2(\\theta/2)$.`,
     `可观测量 $A$ 在态 $\\rho$ 中的期望值为
 
-$$\\langle A\\rangle = \\operatorname{Tr}(\\rho A) = \\sum_i p_i\\,\\langle\\psi_i|A|\\psi_i\\rangle，$$
+$$\\langle A\\rangle = \\operatorname{Tr}(\\rho A) = \\sum_i p_i\\,\\langle\\psi_i|A|\\psi_i\\rangle$$
 
 即对各纯态中的平均值再按混合比例求平均。对沿与 $z$ 轴成 $\\theta$ 角的 $\\hat n$ 方向的自旋 ½，$\\langle +n|\\sigma_z|+n\\rangle = \\cos\\theta$。
 
@@ -690,7 +690,7 @@ $$\\operatorname{Tr}\\rho^2 = \\tfrac12\\left(1 + |\\vec r|^2\\right).$$
 > **Watch out.** Add the vectors, then take the length. The length of the average is smaller than the average length, 1, unless all members point the same way.`,
     `任何自旋 ½ 的密度矩阵都可写成
 
-$$\\rho = \\tfrac12\\left(I + \\vec r \\cdot \\vec\\sigma\\right), \\qquad \\vec r = \\langle\\vec\\sigma\\rangle，$$
+$$\\rho = \\tfrac12\\left(I + \\vec r \\cdot \\vec\\sigma\\right), \\qquad \\vec r = \\langle\\vec\\sigma\\rangle$$
 
 其中 $\\vec r$ 是**布洛赫矢量**。沿 $\\hat n$ 的纯态有 $\\vec r = \\hat n$，位于单位球面上；混合态的 $\\vec r$ 等于各成员矢量的加权平均，位于球内。它的长度表明态混合的程度：
 
@@ -1099,7 +1099,7 @@ a **Poisson distribution** with mean $|\\alpha|^2$ and standard deviation $|\\al
 > **Watch out.** The power is $|\\alpha|^{2n}$, the mean $|\\alpha|^2$ raised to $n$. Do not drop $e^{-|\\alpha|^2}$, which makes the probabilities add up to 1.`,
     `在 $|\\alpha\\rangle$ 中测量量子数，得到 $n$ 的概率为
 
-$$P(n) = |\\langle n|\\alpha\\rangle|^2 = e^{-|\\alpha|^2}\\,\\frac{|\\alpha|^{2n}}{n!}，$$
+$$P(n) = |\\langle n|\\alpha\\rangle|^2 = e^{-|\\alpha|^2}\\,\\frac{|\\alpha|^{2n}}{n!}$$
 
 这是平均值为 $|\\alpha|^2$、标准差为 $|\\alpha|$ 的**泊松分布**。激光很接近相干态，所以它在固定时间内送出的光子数服从泊松分布。
 
@@ -1160,7 +1160,7 @@ where $\\alpha = |\\alpha|e^{i\\varphi}$. The width of the packet stays $\\Delta
 > **Watch out.** The amplitude is $\\sqrt2\\,x_0|\\alpha|$, from $x = x_0(a + a^\\dagger)/\\sqrt2$. Use $|\\alpha|$, not $|\\alpha|^2$, and convert $\\hbar\\omega$ to eV before taking the root.`,
     `相干态是最像经典粒子的量子谐振子。它的波包保持基态的形状，像经典粒子一样来回摆动：
 
-$$\\langle x\\rangle(t) = \\sqrt{2}\\,x_0\\,|\\alpha|\\cos(\\omega t - \\varphi), \\qquad x_0 = \\sqrt{\\frac{\\hbar}{m\\omega}}，$$
+$$\\langle x\\rangle(t) = \\sqrt{2}\\,x_0\\,|\\alpha|\\cos(\\omega t - \\varphi), \\qquad x_0 = \\sqrt{\\frac{\\hbar}{m\\omega}}$$
 
 其中 $\\alpha = |\\alpha|e^{i\\varphi}$。波包宽度保持 $\\Delta x = x_0/\\sqrt2$，所以 $|\\alpha|$ 很大时摆幅远大于弥散。对电子，$x_0 = \\sqrt{2 \\times 0.0381\\ \\mathrm{eV{\\cdot}nm^2}/\\hbar\\omega}$。
 
@@ -1353,7 +1353,7 @@ each with its $2l + 1$ values of $m$. All the $l$ in a level have the parity of 
 > **Watch out.** $l$ steps down by 2, not by 1: unlike hydrogen, a level of the oscillator never mixes even and odd $l$. The $2l + 1$ states of each $l$ add up to $(N+1)(N+2)/2$.`,
     `各向同性谐振子是球对称的，所以它的态也可以用 $l$ 与 $m$ 标记。第 $N$ 能级包含
 
-$$l = N,\\ N - 2,\\ N - 4,\\ \\dots,\\ \\text{直到 } 1 \\text{ 或 } 0，$$
+$$l = N,\\ N - 2,\\ N - 4,\\ \\dots,\\ \\text{直到 } 1 \\text{ 或 } 0$$
 
 每个 $l$ 有 $2l + 1$ 个 $m$ 值。同一能级中所有 $l$ 的奇偶性与 $N$ 相同，所以该能级有 $\\lfloor N/2\\rfloor + 1$ 个不同的 $l$ 值。
 

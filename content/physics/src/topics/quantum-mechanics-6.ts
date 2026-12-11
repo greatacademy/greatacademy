@@ -319,7 +319,7 @@ $$\\tan 2\\theta = \\frac{2H_{12}}{H_{11} - H_{22}}$$
       ],
       reason: t(
         `$$\\tan 2\\theta = \\frac{2(${b})}{${a} - (${d})} = ${sh((2 * b) / (a - d))}, \\qquad 2\\theta \\approx ${sh(2 * value)}^{\\circ}, \\qquad \\theta \\approx ${sh(value)}^{\\circ}.$$`,
-        `$$\\tan 2\\theta = \\frac{2(${b})}{${a} - (${d})} = ${sh((2 * b) / (a - d))}，\\qquad 2\\theta \\approx ${sh(2 * value)}^{\\circ}，\\qquad \\theta \\approx ${sh(value)}^{\\circ}$$`,
+        `$$\\tan 2\\theta = \\frac{2(${b})}{${a} - (${d})} = ${sh((2 * b) / (a - d))},\\qquad 2\\theta \\approx ${sh(2 * value)}^{\\circ},\\qquad \\theta \\approx ${sh(value)}^{\\circ}$$`,
       ),
       check: t(
         `At this angle $H'_{11} = ${a}\\cos^{2}\\theta + 2(${b})\\sin\\theta\\cos\\theta + ${d}\\sin^{2}\\theta \\approx ${sh(h11)}\\ \\mathrm{meV}$, which is the upper eigenvalue $\\frac{${a} + ${d}}{2} + \\sqrt{${sh(((a - d) / 2) ** 2)} + ${b * b}} \\approx ${sh(top)}\\ \\mathrm{meV}$. ✓`,
@@ -617,11 +617,11 @@ $$\\langle\\psi|U(t)|\\psi\\rangle = \\sum_n p_n e^{-iE_nt/\\hbar}, \\qquad p_n 
 and the survival probability is its squared magnitude. Here $\\hbar = 0.6582\\ \\mathrm{meV \\cdot ps}$.`,
   `**时间演化算符**把态向前推进：$|\\psi(t)\\rangle = U(t)|\\psi(0)\\rangle$，$U(t) = e^{-iHt/\\hbar}$。它是幺正的，所以概率守恒。按谱定理用能量本征态写出，
 
-$$U(t) = \\sum_n e^{-iE_nt/\\hbar}|n\\rangle\\langle n|：$$
+$$U(t) = \\sum_n e^{-iE_nt/\\hbar}|n\\rangle\\langle n|$$
 
 每个能量分量只是转动自己的相位。态 $|\\psi\\rangle = \\sum_n c_n|n\\rangle$ 回到自身的**存活振幅**为
 
-$$\\langle\\psi|U(t)|\\psi\\rangle = \\sum_n p_n e^{-iE_nt/\\hbar}, \\qquad p_n = |c_n|^{2}，$$
+$$\\langle\\psi|U(t)|\\psi\\rangle = \\sum_n p_n e^{-iE_nt/\\hbar}, \\qquad p_n = |c_n|^{2}$$
 
 存活概率是它的模的平方。这里 $\\hbar = 0.6582\\ \\mathrm{meV \\cdot ps}$。`,
 );
@@ -877,7 +877,7 @@ $$T(d) = e^{-i\\hat p d/\\hbar}, \\quad T(d)\\psi(x) = \\psi(x - d); \\qquad R_{
 In the same way $e^{iq\\hat x/\\hbar}$ shifts momentum by $q$: it is the kick a particle gets on absorbing or emitting momentum. A Gaussian state $\\psi \\propto e^{-x^{2}/4\\sigma^{2}}$, such as an oscillator's ground state, with $\\sigma = \\Delta x$, has overlaps with its shifted copies that are Gaussian too.`,
   `对称操作通过由可观测量生成的幺正算符作用于态。动量生成平移，角动量生成转动：
 
-$$T(d) = e^{-i\\hat p d/\\hbar}, \\quad T(d)\\psi(x) = \\psi(x - d)；\\qquad R_{\\hat n}(\\alpha) = e^{-i\\alpha\\,\\hat n\\cdot\\mathbf J/\\hbar}$$
+$$T(d) = e^{-i\\hat p d/\\hbar}, \\quad T(d)\\psi(x) = \\psi(x - d),\\qquad R_{\\hat n}(\\alpha) = e^{-i\\alpha\\,\\hat n\\cdot\\mathbf J/\\hbar}$$
 
 同样，$e^{iq\\hat x/\\hbar}$ 使动量移动 $q$：这就是粒子吸收或发射动量时受到的冲击。高斯态 $\\psi \\propto e^{-x^{2}/4\\sigma^{2}}$（例如谐振子的基态，$\\sigma = \\Delta x$）与它移动后的副本的重叠也是高斯形的。`,
 );
@@ -979,7 +979,7 @@ with $\\sigma^{2} = \\langle x^{2}\\rangle$. This **recoil-free fraction** makes
 > **Watch out.** $k$ uses $\\hbar$: $k = \\frac{E}{\\hbar c}$, not $\\frac{E}{hc}$. The amplitude is $e^{-k^{2}\\sigma^{2}/2}$; the probability is its square.`,
     `束缚在晶体中的原子核发射波数为 $k = \\frac{E_\\gamma}{\\hbar c}$ 的 γ 射线时，受到冲击 $e^{ik\\hat x}$，$x$ 沿射线方向。晶格仍留在基态、因而由整个晶体承受反冲、γ 射线保留全部能量的机会为
 
-$$f = |\\langle 0|e^{ik\\hat x}|0\\rangle|^{2} = e^{-k^{2}\\sigma^{2}}，$$
+$$f = |\\langle 0|e^{ik\\hat x}|0\\rangle|^{2} = e^{-k^{2}\\sigma^{2}}$$
 
 其中 $\\sigma^{2} = \\langle x^{2}\\rangle$。这个**无反冲分数**使穆斯堡尔效应成为可能；同一个因子——德拜–沃勒因子——使 X 射线衍射峰变暗，对囚禁离子它就是兰姆–迪克因子。取 $\\hbar c = 0.1973\\ \\mathrm{keV \\cdot nm}$。
 
@@ -1132,7 +1132,7 @@ $$|\\psi\\rangle = a|00\\rangle + b|01\\rangle + c|10\\rangle + d|11\\rangle,$$
 and $|a|^{2}$ is the probability of finding part 1 in $|0\\rangle$ **and** part 2 in $|0\\rangle$. An operator on one part alone acts as $A \\otimes 1$, and inner products factor: $\\langle ij|kl\\rangle = \\langle i|k\\rangle\\langle j|l\\rangle$. A **product state** $|\\phi\\rangle \\otimes |\\chi\\rangle$ has $ad = bc$; any other state is **entangled**.`,
   `由两部分组成的系统，其态处在两个空间的**张量积**中。若第 1 部分的基为 $|0\\rangle, |1\\rangle$，第 2 部分也一样，整体就有四个基态 $|00\\rangle, |01\\rangle, |10\\rangle, |11\\rangle$，其中 $|ij\\rangle = |i\\rangle \\otimes |j\\rangle$；维数相乘。一般的态为
 
-$$|\\psi\\rangle = a|00\\rangle + b|01\\rangle + c|10\\rangle + d|11\\rangle，$$
+$$|\\psi\\rangle = a|00\\rangle + b|01\\rangle + c|10\\rangle + d|11\\rangle$$
 
 $|a|^{2}$ 是发现第 1 部分处于 $|0\\rangle$ **并且**第 2 部分处于 $|0\\rangle$ 的概率。只作用于一部分的算符写作 $A \\otimes 1$，内积可以分解：$\\langle ij|kl\\rangle = \\langle i|k\\rangle\\langle j|l\\rangle$。**积态** $|\\phi\\rangle \\otimes |\\chi\\rangle$ 满足 $ad = bc$；其他的态都是**纠缠**的。`,
 );
@@ -1690,7 +1690,7 @@ $$-\\frac{\\hbar^{2}}{2m}\\frac{d^{2}u}{dr^{2}} + V_{\\text{eff}}(r)\\,u = Eu, \
 with $u(0) = 0$. The added term is the **centrifugal barrier**, the quantum form of $\\frac{L^{2}}{2mr^{2}}$ with $L^{2} = l(l + 1)\\hbar^{2}$. The probability of finding the particle between $r$ and $r + dr$ is $|u|^{2}dr$. Useful values: $\\frac{\\hbar^{2}}{2m_e} = 0.0381\\ \\mathrm{eV \\cdot nm^{2}}$, $\\frac{\\hbar^{2}}{2m_n} = 20.72\\ \\mathrm{MeV \\cdot fm^{2}}$, $a_0 = 0.0529\\ \\mathrm{nm}$.`,
   `在中心势 $V(r)$ 中，波函数分离为 $\\psi = R(r)Y_l^m(\\theta, \\phi)$，而 $u(r) = rR(r)$ 满足一维方程：
 
-$$-\\frac{\\hbar^{2}}{2m}\\frac{d^{2}u}{dr^{2}} + V_{\\text{eff}}(r)\\,u = Eu, \\qquad V_{\\text{eff}}(r) = V(r) + \\frac{\\hbar^{2}}{2m}\\frac{l(l + 1)}{r^{2}}，$$
+$$-\\frac{\\hbar^{2}}{2m}\\frac{d^{2}u}{dr^{2}} + V_{\\text{eff}}(r)\\,u = Eu, \\qquad V_{\\text{eff}}(r) = V(r) + \\frac{\\hbar^{2}}{2m}\\frac{l(l + 1)}{r^{2}}$$
 
 且 $u(0) = 0$。多出的一项是**离心势垒**，即 $\\frac{L^{2}}{2mr^{2}}$ 的量子形式，$L^{2} = l(l + 1)\\hbar^{2}$。在 $r$ 与 $r + dr$ 之间找到粒子的概率为 $|u|^{2}dr$。常用数值：$\\frac{\\hbar^{2}}{2m_e} = 0.0381\\ \\mathrm{eV \\cdot nm^{2}}$，$\\frac{\\hbar^{2}}{2m_n} = 20.72\\ \\mathrm{MeV \\cdot fm^{2}}$，$a_0 = 0.0529\\ \\mathrm{nm}$。`,
 );
@@ -1952,7 +1952,7 @@ with $k = \\frac{\\sqrt{2\\mu(V_0 - B)}}{\\hbar}$ and $\\kappa = \\frac{\\sqrt{2
 The **deuteron**, a neutron and a proton bound by $B = 2.224\\ \\mathrm{MeV}$, is the classic case; its reduced mass is $\\mu = \\frac{m_N}{2}$, so $\\frac{\\hbar^{2}}{2\\mu} = \\frac{\\hbar^{2}}{m_N} = 41.44\\ \\mathrm{MeV \\cdot fm^{2}}$.`,
   `对 $l = 0$，$u = rR$ 的径向方程恰好就是一维薛定谔方程，外加条件 $u(0) = 0$。在球形势阱中，$r < R$ 时 $V = -V_0$，阱外为 $0$，束缚态为
 
-$$u = A\\sin kr \\ (r < R), \\qquad u = A\\sin kR\\; e^{-\\kappa(r - R)} \\ (r > R), \\qquad k\\cot kR = -\\kappa，$$
+$$u = A\\sin kr \\ (r < R), \\qquad u = A\\sin kR\\; e^{-\\kappa(r - R)} \\ (r > R), \\qquad k\\cot kR = -\\kappa$$
 
 结合能为 $B$ 时 $k = \\frac{\\sqrt{2\\mu(V_0 - B)}}{\\hbar}$，$\\kappa = \\frac{\\sqrt{2\\mu B}}{\\hbar}$。这些正是半宽为 $R$ 的一维势阱的**奇**态，所以三维势阱只有足够强才能束缚粒子：$z_0 = \\frac{R}{\\hbar}\\sqrt{2\\mu V_0} > \\frac{\\pi}{2}$。
 
@@ -2175,7 +2175,7 @@ and the probability of finding the pair farther apart than $R$ is the second ove
 > **Watch out.** The outside part is not $e^{-2\\kappa R}$: that would be the answer for a force of zero range, with the whole wave function an exponential from $r = 0$.`,
     `阱内 $u = A\\sin kr$，阱外 $u = A\\sin kR\\,e^{-\\kappa(r - R)}$，归一化积分的两部分为
 
-$$\\int_0^{R}\\sin^{2}kr\\,dr = \\frac{R}{2} - \\frac{\\sin 2kR}{4k}, \\qquad \\int_R^{\\infty}\\sin^{2}kR\\,e^{-2\\kappa(r - R)}\\,dr = \\frac{\\sin^{2}kR}{2\\kappa}，$$
+$$\\int_0^{R}\\sin^{2}kr\\,dr = \\frac{R}{2} - \\frac{\\sin 2kR}{4k}, \\qquad \\int_R^{\\infty}\\sin^{2}kR\\,e^{-2\\kappa(r - R)}\\,dr = \\frac{\\sin^{2}kR}{2\\kappa}$$
 
 两粒子相距大于 $R$ 的概率是第二部分除以两者之和。对氘核它约为三分之二：这对粒子靠一种它大部分时间感受不到的力结合在一起。
 
@@ -2261,7 +2261,7 @@ $$\\left\\langle\\frac{1}{r^{2}}\\right\\rangle = \\frac{1}{n^{3}\\left(l + \\tf
 Inverse powers are weighted towards small $r$ and depend on $l$ strongly; positive powers are weighted outwards. Here $a_0 = 0.0529\\ \\mathrm{nm}$.`,
   `类氢离子的径向波函数给出 $r$ 各次幂平均值的解析式，记 $a = \\frac{a_0}{Z}$：
 
-$$\\langle r\\rangle = \\frac{a}{2}\\left[3n^{2} - l(l + 1)\\right], \\qquad \\langle r^{2}\\rangle = \\frac{a^{2}n^{2}}{2}\\left[5n^{2} + 1 - 3l(l + 1)\\right]，$$
+$$\\langle r\\rangle = \\frac{a}{2}\\left[3n^{2} - l(l + 1)\\right], \\qquad \\langle r^{2}\\rangle = \\frac{a^{2}n^{2}}{2}\\left[5n^{2} + 1 - 3l(l + 1)\\right]$$
 
 $$\\left\\langle\\frac{1}{r^{2}}\\right\\rangle = \\frac{1}{n^{3}\\left(l + \\tfrac12\\right)a^{2}}, \\qquad \\left\\langle\\frac{1}{r^{3}}\\right\\rangle = \\frac{1}{n^{3}l\\left(l + \\tfrac12\\right)(l + 1)a^{3}} \\quad (l > 0)$$
 
@@ -2547,7 +2547,7 @@ $$E_n = -\\frac{\\mathrm{Ry}}{n^{2}}, \\qquad \\mathrm{Ry} = 13.6\\ \\mathrm{eV}
 and the properties scale as powers of $n$: the size as $n^{2}$, the binding as $n^{-2}$, the spacing of neighbouring levels as $n^{-3}$. At $n = 100$ the atom is about a micrometre across and is bound by only $1.4\\ \\mathrm{meV}$. Rydberg atoms respond hugely to fields and to each other, which makes them sensors of microwaves and building blocks of quantum computers.`,
   `**里德伯原子**有一个电子被激发到很高的主量子数 $n$，通常为 $20$ 到 $100$。从这么远处看，原子核和其余电子就像单个电荷 $+e$，所以能级就是氢原子的，
 
-$$E_n = -\\frac{\\mathrm{Ry}}{n^{2}}, \\qquad \\mathrm{Ry} = 13.6\\ \\mathrm{eV}, \\qquad \\langle r\\rangle \\approx \\frac{3}{2}n^{2}a_0，$$
+$$E_n = -\\frac{\\mathrm{Ry}}{n^{2}}, \\qquad \\mathrm{Ry} = 13.6\\ \\mathrm{eV}, \\qquad \\langle r\\rangle \\approx \\frac{3}{2}n^{2}a_0$$
 
 各种性质按 $n$ 的幂变化：尺度按 $n^{2}$，结合能按 $n^{-2}$，相邻能级间隔按 $n^{-3}$。在 $n = 100$ 时原子约一微米大，结合能只有 $1.4\\ \\mathrm{meV}$。里德伯原子对外场和彼此之间的作用反应极大，因而可以用作微波传感器和量子计算机的构件。`,
 );
@@ -2572,7 +2572,7 @@ which for large $n$ is close to $\\frac{2\\,\\mathrm{Ry}}{hn^{3}}$. Between $n =
 > **Watch out.** Take the exact difference: the approximation $\\frac{2}{n^{3}}$ is off by about $\\frac{3}{2n}$, more than a percent below $n = 150$.`,
     `从 $n$ 跃迁到 $n - 1$ 的频率为
 
-$$f = \\frac{\\mathrm{Ry}}{h}\\left[\\frac{1}{(n - 1)^{2}} - \\frac{1}{n^{2}}\\right], \\qquad \\frac{\\mathrm{Ry}}{h} = 3.288 \\times 10^{15}\\ \\mathrm{Hz}，$$
+$$f = \\frac{\\mathrm{Ry}}{h}\\left[\\frac{1}{(n - 1)^{2}} - \\frac{1}{n^{2}}\\right], \\qquad \\frac{\\mathrm{Ry}}{h} = 3.288 \\times 10^{15}\\ \\mathrm{Hz}$$
 
 $n$ 很大时接近 $\\frac{2\\,\\mathrm{Ry}}{hn^{3}}$。在 $n = 20$ 到 $n = 100$ 之间，它从几百吉赫降到几吉赫：里德伯原子发射和吸收的是**微波**，单个原子就能通过一个谐振腔的辐射被探测到。
 
@@ -2691,7 +2691,7 @@ which is Kepler's third law: $T \\propto a^{3/2}$ with $a \\propto n^{2}$. Such 
 > **Watch out.** Use $h$, not $\\hbar$: the frequency of the transitions is $f = \\frac{\\Delta E}{h}$, and the period is $\\frac{1}{f}$.`,
     `$n$ 很大时，量子力学过渡到经典力学：由相邻能级组成的波包像行星一样绕原子核运动，其频率就是它们之间跃迁的频率。由于 $\\frac{dE_n}{dn} = \\frac{2\\,\\mathrm{Ry}}{n^{3}}$，轨道周期为
 
-$$T = \\frac{h}{dE_n/dn} = \\frac{hn^{3}}{2\\,\\mathrm{Ry}} = n^{3} \\times 0.152\\ \\mathrm{fs}，$$
+$$T = \\frac{h}{dE_n/dn} = \\frac{hn^{3}}{2\\,\\mathrm{Ry}} = n^{3} \\times 0.152\\ \\mathrm{fs}$$
 
 这就是开普勒第三定律：$T \\propto a^{3/2}$，而 $a \\propto n^{2}$。这样的波包用短激光脉冲制备，可以看到它每个周期回到原子核一次。
 
@@ -2760,7 +2760,7 @@ $$E_{nl} = -\\frac{13.6\\ \\mathrm{eV}}{(n - \\delta_l)^{2}} = -\\frac{13.6\\ \\
 with a **quantum defect** $\\delta_l$ that depends on $l$ but hardly on $n$, and the **effective quantum number** $n^{*} = n - \\delta_l$. Penetration falls quickly with $l$ (the centrifugal barrier keeps the electron out), so $\\delta_s > \\delta_p > \\delta_d \\approx 0$, and the defects grow down the column: lithium's $s$ defect is $0.40$, caesium's is $4.13$.`,
   `碱金属原子在闭壳层之外有一个价电子。在远处它看到的电荷是 $+e$，和氢原子一样；但低 $l$ 的电子还会钻入原子实，在那里看到更多的核电荷，束缚得更紧。能级写作
 
-$$E_{nl} = -\\frac{13.6\\ \\mathrm{eV}}{(n - \\delta_l)^{2}} = -\\frac{13.6\\ \\mathrm{eV}}{n^{*2}}，$$
+$$E_{nl} = -\\frac{13.6\\ \\mathrm{eV}}{(n - \\delta_l)^{2}} = -\\frac{13.6\\ \\mathrm{eV}}{n^{*2}}$$
 
 其中**量子亏损** $\\delta_l$ 依赖于 $l$，几乎不依赖于 $n$；$n^{*} = n - \\delta_l$ 称为**有效量子数**。钻穿随 $l$ 迅速减弱（离心势垒把电子挡在外面），所以 $\\delta_s > \\delta_p > \\delta_d \\approx 0$；量子亏损沿族向下增大：锂的 $s$ 亏损为 $0.40$，铯的为 $4.13$。`,
 );
@@ -2868,7 +2868,7 @@ with each level's own defect. In hydrogen $3p$ and $3s$ have the same energy; in
 > **Watch out.** Use each level's own defect: a $p$ level and an $s$ level with the same $n$ have different $n^{*}$.`,
     `两个能级之间的谱线，其光子能量为
 
-$$\\Delta E = 13.6\\ \\mathrm{eV}\\left[\\frac{1}{(n_1 - \\delta_1)^{2}} - \\frac{1}{(n_2 - \\delta_2)^{2}}\\right], \\qquad \\lambda = \\frac{hc}{\\Delta E} = \\frac{1239.8\\ \\mathrm{eV \\cdot nm}}{\\Delta E}，$$
+$$\\Delta E = 13.6\\ \\mathrm{eV}\\left[\\frac{1}{(n_1 - \\delta_1)^{2}} - \\frac{1}{(n_2 - \\delta_2)^{2}}\\right], \\qquad \\lambda = \\frac{hc}{\\Delta E} = \\frac{1239.8\\ \\mathrm{eV \\cdot nm}}{\\Delta E}$$
 
 每个能级用它自己的量子亏损。氢原子中 $3p$ 与 $3s$ 能量相同；钠原子中两者相差 $2.1\\ \\mathrm{eV}$，它们之间的跃迁就是路灯的黄色 **D 线**。只有 $\\Delta l = \\pm 1$ 的谱线是强的。
 
@@ -3023,7 +3023,7 @@ $$x_0 = k_y\\ell_B^{2}.$$
 The energy, $\\left(n + \\frac12\\right)\\hbar\\omega_c$, does not depend on $x_0$: that is the huge degeneracy of each Landau level.`,
   `在均匀磁场 $\\mathbf B = B\\hat z$ 中，电荷 $-e$ 的哈密顿量要用矢势写出，$H = \\frac{(\\mathbf p + e\\mathbf A)^{2}}{2m}$。磁场确定了一个长度，即**磁长度**
 
-$$\\ell_B = \\sqrt{\\frac{\\hbar}{eB}} = \\frac{25.66\\ \\mathrm{nm}}{\\sqrt{B/\\mathrm{T}}}，$$
+$$\\ell_B = \\sqrt{\\frac{\\hbar}{eB}} = \\frac{25.66\\ \\mathrm{nm}}{\\sqrt{B/\\mathrm{T}}}$$
 
 和一个频率 $\\omega_c = \\frac{eB}{m}$。在**朗道规范** $\\mathbf A = Bx\\,\\hat y$ 中，$p_y$ 与 $H$ 对易，所以本征态是沿 $y$ 的平面波 $e^{ik_yy}$ 乘以沿 $x$ 的谐振子函数，中心在
 
@@ -3262,7 +3262,7 @@ $$E_{JK} = BJ(J + 1) + (A - B)K^{2}, \\qquad K = -J, \\ldots, J,$$
 where $K\\hbar$ is the angular momentum about the symmetry axis and $A = \\frac{\\hbar^{2}}{2I_\\parallel}$. For a flat, oblate top such as ammonia, $A$ is written $C$. The simplest rotor of all is a particle on a ring of radius $R$, with $E_m = \\frac{\\hbar^{2}m^{2}}{2mR^{2}}$, $m = 0, \\pm1, \\pm2, \\ldots$`,
   `转动时形状不变的物体是**刚性转子**。它的能量全是转动能，对各主轴为 $\\frac{L_a^{2}}{2I_a} + \\frac{L_b^{2}}{2I_b} + \\frac{L_c^{2}}{2I_c}$，量子力学使角动量量子化。对线形分子，$E_J = BJ(J + 1)$，**转动常数** $B = \\frac{\\hbar^{2}}{2I}$。**对称陀螺**有两个主转动惯量相等，能级为
 
-$$E_{JK} = BJ(J + 1) + (A - B)K^{2}, \\qquad K = -J, \\ldots, J，$$
+$$E_{JK} = BJ(J + 1) + (A - B)K^{2}, \\qquad K = -J, \\ldots, J$$
 
 其中 $K\\hbar$ 是绕对称轴的角动量，$A = \\frac{\\hbar^{2}}{2I_\\parallel}$。对氨这样扁平的扁对称陀螺，$A$ 记作 $C$。最简单的转子是半径为 $R$ 的圆环上的粒子，$E_m = \\frac{\\hbar^{2}m^{2}}{2mR^{2}}$，$m = 0, \\pm1, \\pm2, \\ldots$`,
 );
@@ -3432,7 +3432,7 @@ with $\\frac{\\hbar^{2}}{2m_e} = 0.0381\\ \\mathrm{eV \\cdot nm^{2}}$. Larger ri
 > **Watch out.** Count the degeneracy: four electrons for each $|m| \\ge 1$, so six electrons fill $m = 0$ and $|m| = 1$, not $m = 0, 1, 2$.`,
     `环状分子的 $\\pi$ 电子几乎自由地绕环运动：这是圆环上的粒子。每个 $|m| > 0$ 的能级容纳四个电子（$\\pm m$，两种自旋），$m = 0$ 容纳两个，所以 $N = 4k + 2$ 个电子填到 $m_{\\text{H}} = \\frac{N - 2}{4}$，即休克尔规则。最低的吸收把一个电子从 $m_{\\text{H}}$ 提到 $m_{\\text{H}} + 1$：
 
-$$\\Delta E = \\frac{\\hbar^{2}}{2m_eR^{2}}(2m_{\\text{H}} + 1), \\qquad \\lambda = \\frac{hc}{\\Delta E}，$$
+$$\\Delta E = \\frac{\\hbar^{2}}{2m_eR^{2}}(2m_{\\text{H}} + 1), \\qquad \\lambda = \\frac{hc}{\\Delta E}$$
 
 其中 $\\frac{\\hbar^{2}}{2m_e} = 0.0381\\ \\mathrm{eV \\cdot nm^{2}}$。环越大，吸收的波长越长，从苯的紫外移向卟啉的可见颜色。
 

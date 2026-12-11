@@ -33,7 +33,7 @@ Pushing a cart with $50\\ \\mathrm{N}$ for $20\\ \\mathrm{m}$ along level ground
 
 > **Watch out.** Use the force that moves the body and the distance along that force; the weight of a body moved along level ground does no work.`,
     `作用在物体上的力，使物体在**力的方向上**移动了一段距离，这个力就对物体**做了功**：
-$$W = F s，\\qquad 1\\ \\mathrm{J} = 1\\ \\mathrm{N \\cdot m}$$
+$$W = F s,\\qquad 1\\ \\mathrm{J} = 1\\ \\mathrm{N \\cdot m}$$
 用 $50\\ \\mathrm{N}$ 的力沿水平地面推车前进 $20\\ \\mathrm{m}$，做功 $W = 50 \\times 20 = 1000\\ \\mathrm{J}$。
 
 > **注意。** 要用推动物体的力和沿这个力方向移动的距离；沿水平地面移动时，重力不做功。`,
@@ -322,7 +322,7 @@ A $50\\ \\mathrm{kg}$ student running up $9\\ \\mathrm{m}$ of stairs in $15\\ \\
 
 > **Watch out.** First find the work, then divide by the time in seconds.`,
     `**功率**表示做功的快慢，等于单位时间内做的功：
-$$P = \\frac{W}{t}，\\qquad 1\\ \\mathrm{W} = 1\\ \\mathrm{J/s}，\\quad 1\\ \\mathrm{kW} = 1000\\ \\mathrm{W}$$
+$$P = \\frac{W}{t},\\qquad 1\\ \\mathrm{W} = 1\\ \\mathrm{J/s},\\quad 1\\ \\mathrm{kW} = 1000\\ \\mathrm{W}$$
 $50\\ \\mathrm{kg}$ 的学生用 $15\\ \\mathrm{s}$ 跑上 $9\\ \\mathrm{m}$ 高的楼梯，做功 $W = mgh = 4500\\ \\mathrm{J}$，功率 $P = \\frac{4500}{15} = 300\\ \\mathrm{W}$。
 
 > **注意。** 先求功，再除以以秒为单位的时间。`,
@@ -379,7 +379,7 @@ with $v$ in $\\mathrm{m/s}$: $1\\ \\mathrm{m/s} = 3.6\\ \\mathrm{km/h}$. A car d
 
 > **Watch out.** Turn km/h into m/s by dividing by $3.6$ before multiplying. At a given power, a lower speed gives a larger force: that is why drivers change down to climb a hill.`,
     `力 $F$ 使物体沿力的方向以速度 $v$ 匀速运动时，时间 $t$ 内做功 $W = F s = F v t$，所以
-$$P = \\frac{W}{t} = F v，$$
+$$P = \\frac{W}{t} = F v$$
 $v$ 以 $\\mathrm{m/s}$ 为单位：$1\\ \\mathrm{m/s} = 3.6\\ \\mathrm{km/h}$。汽车牵引力 $2000\\ \\mathrm{N}$、速度 $72\\ \\mathrm{km/h} = 20\\ \\mathrm{m/s}$ 时，功率 $P = 2000 \\times 20 = 4 \\times 10^{4}\\ \\mathrm{W}$。
 
 > **注意。** 相乘前先把 km/h 除以 $3.6$ 化成 m/s。功率一定时，速度越小牵引力越大，所以汽车上坡要换低速挡。`,
@@ -1759,7 +1759,7 @@ effort times effort arm equals load times load arm. Any one of the four can be f
 
 > **Watch out.** The arms must be in the same unit on both sides; they need not be metres, since only their ratio counts.`,
     `杠杆静止或匀速转动时处于**平衡状态**。实验表明，此时
-$$F_1 L_1 = F_2 L_2，$$
+$$F_1 L_1 = F_2 L_2$$
 即动力 × 动力臂 = 阻力 × 阻力臂。已知其中三个量，就能求出第四个：若 $F_1 = 20\\ \\mathrm{N}$、$L_1 = 60\\ \\mathrm{cm}$、$L_2 = 20\\ \\mathrm{cm}$，则 $F_2 = \\frac{20 \\times 60}{20} = 60\\ \\mathrm{N}$。
 
 > **注意。** 两边的力臂单位要相同，不一定要化成米，因为只与它们的比值有关。`,
@@ -2247,7 +2247,7 @@ and moves $n$ times as fast as the load. With $n = 3$, lifting a load $2\\ \\mat
 
 > **Watch out.** The force is divided by $n$ but the distance is multiplied by $n$: a block and tackle saves force, never work.`,
     `物体上升 $h$ 时，承担下面滑轮框的 $n$ 段绳子都要缩短 $h$，所以绳子自由端移动的距离为
-$$s = n h，$$
+$$s = n h$$
 自由端的速度也是物体的 $n$ 倍。$n = 3$ 时，把物体提高 $2\\ \\mathrm{m}$ 要拉 $6\\ \\mathrm{m}$ 绳子。
 
 > **注意。** 力变为 $\\frac{1}{n}$，距离却变为 $n$ 倍：滑轮组省力，但不省功。`,

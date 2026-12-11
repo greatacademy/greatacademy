@@ -80,7 +80,7 @@ Each factor of 10 in intensity adds $10\\ \\mathrm{dB}$. Back from a level: $I =
 
 > **Watch out.** Divide by $I_0$ before taking the logarithm: $10\\log_{10}I$ alone gives a negative number for every sound you can hear.`,
     `人耳能感受的声强约从 $10^{-12}$ 到 $1\\ \\mathrm{W/m^2}$，所以响度用对数标度来量度，即**声强级**
-$$\\beta = 10\\lg\\frac{I}{I_0}\\ \\text{dB}，\\qquad I_0 = 10^{-12}\\ \\mathrm{W/m^2}$$
+$$\\beta = 10\\lg\\frac{I}{I_0}\\ \\text{dB},\\qquad I_0 = 10^{-12}\\ \\mathrm{W/m^2}$$
 声强每增大到 10 倍，声强级增加 $10\\ \\mathrm{dB}$。由声强级求声强：$I = I_0 \\times 10^{\\beta/10}$。$10^{-5}\\ \\mathrm{W/m^2}$ 的声音为 $10\\lg 10^{7} = 70\\ \\mathrm{dB}$。
 
 > **注意。** 取对数前要先除以 $I_0$：只算 $10\\lg I$，听得见的声音都会得到负数。`,
@@ -290,7 +290,7 @@ Moving from $r_1$ to $r_2$ multiplies the intensity by $(r_1/r_2)^2$, so the lev
 
 > **Watch out.** The intensity falls with the **square** of the distance, which is why the level changes by $20\\log$ of the distance ratio, not $10\\log$.`,
     `功率为 $P$ 的小声源，声音向四周球面传播，距离 $r$ 处
-$$I = \\frac{P}{4\\pi r^{2}}，\\qquad \\beta = 10\\lg\\frac{I}{I_0}$$
+$$I = \\frac{P}{4\\pi r^{2}},\\qquad \\beta = 10\\lg\\frac{I}{I_0}$$
 从 $r_1$ 移到 $r_2$，声强变为原来的 $(r_1/r_2)^2$，声强级降低 $20\\lg(r_2/r_1)$：距离每加倍约降低 $6\\ \\mathrm{dB}$。
 
 > **注意。** 声强与距离的**平方**成反比，所以声强级变化是距离比的 $20\\lg$，不是 $10\\lg$。`,
@@ -431,7 +431,7 @@ with $\\gamma$ the ratio of heat capacities ($1.40$ for air and other diatomic g
 
 > **Watch out.** Use $T$ in kelvin and $M$ in kilograms per mole: $29\\ \\mathrm{g/mol}$ is $0.029\\ \\mathrm{kg/mol}$.`,
     `气体中的声音是一连串迅速的压缩，来不及传热，所以气体被**绝热**压缩。声速为
-$$v = \\sqrt{\\frac{\\gamma RT}{M}}，$$
+$$v = \\sqrt{\\frac{\\gamma RT}{M}}$$
 其中 $\\gamma$ 为比热容之比（空气等双原子气体为 $1.40$，单原子气体为 $1.67$），$R = 8.31\\ \\mathrm{J/(mol \\cdot K)}$，$T$ 用**开尔文**，$M$ 为摩尔质量，单位 $\\mathrm{kg/mol}$。$20\\ ^{\\circ}\\mathrm{C}$ 的空气：$\\sqrt{1.40 \\times 8.31 \\times 293/0.029} \\approx 343\\ \\mathrm{m/s}$。
 
 > **注意。** $T$ 用开尔文，$M$ 用千克每摩尔：$29\\ \\mathrm{g/mol}$ 是 $0.029\\ \\mathrm{kg/mol}$。`,
@@ -498,7 +498,7 @@ with both temperatures in kelvin. Air at $0\\ ^{\\circ}\\mathrm{C}$ carries soun
 
 > **Watch out.** The speed goes as the square root of the **kelvin** temperature: doubling the Celsius temperature does not double anything.`,
     `对同一种气体，$\\gamma$、$R$、$M$ 都不变，所以 $v \\propto \\sqrt{T}$：
-$$\\frac{v_2}{v_1} = \\sqrt{\\frac{T_2}{T_1}}，\\qquad T_2 = T_1\\left(\\frac{v_2}{v_1}\\right)^{2}，$$
+$$\\frac{v_2}{v_1} = \\sqrt{\\frac{T_2}{T_1}},\\qquad T_2 = T_1\\left(\\frac{v_2}{v_1}\\right)^{2}$$
 两个温度都用开尔文。$0\\ ^{\\circ}\\mathrm{C}$ 空气中声速为 $331\\ \\mathrm{m/s}$；$273\\ ^{\\circ}\\mathrm{C}$ 时热力学温度加倍，声速为 $331\\sqrt2 \\approx 468\\ \\mathrm{m/s}$。声速与压强无关。
 
 > **注意。** 声速与**热力学**温度的平方根成正比：摄氏温度加倍，什么都不会加倍。`,
@@ -714,7 +714,7 @@ At Mach 2 the cone's half-angle is $30^{\\circ}$; the faster the source, the nar
 
 > **Watch out.** $\\sin\\theta$ is the wave speed over the **source** speed, always less than 1; a source slower than the waves makes no cone.`,
     `波源速度 $v$ 大于波速 $v_s$ 时，波源跑到自己发出的波面前面。在时间 $t$ 内，波源前进 $vt$，而它留下的波面扩展到半径 $v_s t$；波面叠在一个锥面上，形成**激波**，半顶角 $\\theta$ 满足
-$$\\sin\\theta = \\frac{v_s}{v} = \\frac{1}{M}，\\qquad M = \\frac{v}{v_s}\\ \\text{（马赫数）}$$
+$$\\sin\\theta = \\frac{v_s}{v} = \\frac{1}{M},\\qquad M = \\frac{v}{v_s}\\ \\text{（马赫数）}$$
 马赫数为 2 时半顶角为 $30^{\\circ}$；波源越快，锥越窄。
 
 > **注意。** $\\sin\\theta$ 是波速与**波源**速度之比，总小于 1；波源比波慢时不形成锥面。`,
@@ -846,7 +846,7 @@ that is, a time $x/v$ after it was directly overhead. The boom is heard by every
 
 > **Watch out.** The listener hears nothing while the plane is overhead: the plane's own sound has not arrived yet.`,
     `超声速飞机在高度 $h$ 水平飞行，激波锥拖在后面。地面上的人在锥面扫过时听到**声爆**，此时飞机已越过头顶，水平距离为
-$$x = \\frac{h}{\\tan\\theta}，\\qquad \\sin\\theta = \\frac{1}{M}，$$
+$$x = \\frac{h}{\\tan\\theta},\\qquad \\sin\\theta = \\frac{1}{M}$$
 即飞机经过头顶后 $x/v$ 的时间。沿航线的人都会听到声爆，不只是飞机突破声障的地方。
 
 > **注意。** 飞机在头顶时，人什么也听不到：飞机发出的声音还没传到。`,
@@ -1211,7 +1211,7 @@ For a uniform disc of radius $R$, $I = \\tfrac12 mR^2$. Convert revolutions per 
 
 > **Watch out.** The faster the spin, the **slower** the precession: $\\Omega \\propto 1/\\omega$.`,
     `高速转动的圆盘，角动量 $L = I\\omega$，轴的一端支在支点上，它不会倒下。重力对支点的力矩 $\\tau = mgr$ 沿水平方向且垂直于 $\\vec L$，所以它使 $\\vec L$ 转向而不使它变小。在 $dt$ 时间内轴转过 $d\\phi = \\tau\\,dt/L$：
-$$\\Omega = \\frac{d\\phi}{dt} = \\frac{mgr}{I\\omega}，\\qquad T = \\frac{2\\pi}{\\Omega}$$
+$$\\Omega = \\frac{d\\phi}{dt} = \\frac{mgr}{I\\omega},\\qquad T = \\frac{2\\pi}{\\Omega}$$
 半径为 $R$ 的均匀圆盘 $I = \\tfrac12 mR^2$。转速换算成角速度：$\\omega = 2\\pi f$。
 
 > **注意。** 自转越快，进动越**慢**：$\\Omega \\propto 1/\\omega$。`,
@@ -1723,7 +1723,7 @@ The Sun pulls on the Earth about 180 times harder than the Moon, yet the Moon ra
 
 > **Watch out.** Compare tides with $M/r^3$, not with the gravitational pull $M/r^2$.`,
     `潮汐加速度为 $2GMd/r^3$，所以比较两个天体要比较 $M/r^3$：
-$$\\frac{\\Delta a_{月}}{\\Delta a_{日}} = \\frac{M_{月}}{M_{日}}\\left(\\frac{r_{日}}{r_{月}}\\right)^{3} \\approx 2.2$$
+$$\\frac{\\Delta a_{\\text{月}}}{\\Delta a_{\\text{日}}} = \\frac{M_{\\text{月}}}{M_{\\text{日}}}\\left(\\frac{r_{\\text{日}}}{r_{\\text{月}}}\\right)^{3} \\approx 2.2$$
 太阳对地球的引力约为月球的 180 倍，但引起的潮汐却比月球小，因为月球**近**得多。天体距离缩小为原来的 $1/k$，潮汐效应变为 $k^3$ 倍。
 
 > **注意。** 比较潮汐要用 $M/r^3$，不是引力的 $M/r^2$。`,
@@ -1789,7 +1789,7 @@ $$\\frac{\\Delta a_{月}}{\\Delta a_{日}} = \\frac{M_{月}}{M_{日}}\\left(\\fr
         solution: withCheck(
           t(
             `$\\dfrac{M_{\\text{Moon}}}{M_{\\text{Sun}}}\\left(\\dfrac{r_{\\text{Sun}}}{r_{\\text{Moon}}}\\right)^3 = ${show(Mm.div(Ms), 3)} \\times ${show(rs.div(rm), 4)}^3 = ${show(tidal, 3)}$.`,
-            `$\\dfrac{M_{月}}{M_{日}}\\left(\\dfrac{r_{日}}{r_{月}}\\right)^3 = ${show(Mm.div(Ms), 3)} \\times ${show(rs.div(rm), 4)}^3 = ${show(tidal, 3)}$。`,
+            `$\\dfrac{M_{\\text{月}}}{M_{\\text{日}}}\\left(\\dfrac{r_{\\text{日}}}{r_{\\text{月}}}\\right)^3 = ${show(Mm.div(Ms), 3)} \\times ${show(rs.div(rm), 4)}^3 = ${show(tidal, 3)}$。`,
           ),
           t(
             `The Moon's tides are larger, though the Sun's pull is $${show(pull, 3)}$ times the Moon's. ✓`,
@@ -1815,7 +1815,7 @@ $$\\frac{\\Delta a_{月}}{\\Delta a_{日}} = \\frac{M_{月}}{M_{日}}\\left(\\fr
       solution: withCheck(
         t(
           `$\\dfrac{M_{\\text{Sun}}}{M_{\\text{Moon}}}\\left(\\dfrac{r_{\\text{Moon}}}{r_{\\text{Sun}}}\\right)^2 = ${show(Ms.div(Mm), 4)} \\times ${show(rm.div(rs), 3)}^2 = ${show(pull, 3)}$.`,
-          `$\\dfrac{M_{日}}{M_{月}}\\left(\\dfrac{r_{月}}{r_{日}}\\right)^2 = ${show(Ms.div(Mm), 4)} \\times ${show(rm.div(rs), 3)}^2 = ${show(pull, 3)}$。`,
+          `$\\dfrac{M_{\\text{日}}}{M_{\\text{月}}}\\left(\\dfrac{r_{\\text{月}}}{r_{\\text{日}}}\\right)^2 = ${show(Ms.div(Mm), 4)} \\times ${show(rm.div(rs), 3)}^2 = ${show(pull, 3)}$。`,
         ),
         t(
           `Yet the tides compare the other way, $${show(tidal, 3)}$ to 1 for the Moon, because of the extra $1/r$. ✓`,
@@ -2394,7 +2394,7 @@ the difference in gravitational potential divided by $c^2$. Over a time $t$ the 
 
 > **Watch out.** The **higher** clock runs **faster**; time runs slower deeper in the gravitational field.`,
     `在地面附近，比另一只钟高 $h$ 的钟走得快，快的比例为
-$$\\frac{\\Delta t}{t} \\approx \\frac{gh}{c^{2}}，$$
+$$\\frac{\\Delta t}{t} \\approx \\frac{gh}{c^{2}}$$
 即引力势之差除以 $c^2$。经过时间 $t$，高处的钟多走 $\\Delta t = ght/c^2$。$h = 100\\ \\mathrm{m}$ 时，$gh/c^2 = 9.8 \\times 100/(9 \\times 10^{16}) \\approx 1.1 \\times 10^{-14}$。
 
 > **注意。** **高处**的钟走得**快**；在引力场中越深，时间越慢。`,
@@ -2516,7 +2516,7 @@ with $S$ the **shear modulus**, about $8 \\times 10^{10}\\ \\mathrm{Pa}$ for ste
 
 > **Watch out.** $A$ is the area the force lies **along**, and $L$ is the distance between the two faces, perpendicular to the force.`,
     `力 $F$ 平行于面积为 $A$ 的面作用，对面被固定，这个面相对对面侧移 $\\Delta x$，两面间距为 $L$。**切应力** $F/A$ 与**切应变** $\\Delta x/L$ 成正比：
-$$\\frac{F}{A} = S\\,\\frac{\\Delta x}{L}，$$
+$$\\frac{F}{A} = S\\,\\frac{\\Delta x}{L}$$
 $S$ 为**切变模量**，钢约为 $8 \\times 10^{10}\\ \\mathrm{Pa}$，橡胶约为 $10^{6}\\ \\mathrm{Pa}$。$40\\ \\mathrm{kN}$ 的力作用在边长 $10\\ \\mathrm{cm}$ 的钢立方体上，$\\Delta x = FL/(SA) = 40\\,000 \\times 0.1/(8 \\times 10^{10} \\times 0.01) = 5 \\times 10^{-6}\\ \\mathrm{m}$。
 
 > **注意。** $A$ 是力**所沿**的那个面的面积，$L$ 是两个面之间垂直于力的距离。`,
@@ -2641,7 +2641,7 @@ with $B$ the **bulk modulus**: $2.2 \\times 10^{9}\\ \\mathrm{Pa}$ for water, $1
 
 > **Watch out.** $\\Delta V$ is negative for a rise in pressure; give the **decrease** in volume as a positive amount when asked how much it shrinks.`,
     `四面八方的压强使物体体积缩小。压强增加 $\\Delta p$，体积的相对变化为
-$$\\frac{\\Delta V}{V} = -\\frac{\\Delta p}{B}，$$
+$$\\frac{\\Delta V}{V} = -\\frac{\\Delta p}{B}$$
 $B$ 为**体积模量**：水为 $2.2 \\times 10^{9}\\ \\mathrm{Pa}$，钢为 $1.6 \\times 10^{11}\\ \\mathrm{Pa}$。即使是海面下一千米处的 $10^{7}\\ \\mathrm{Pa}$，也只使水缩小 $0.45\\%$。
 
 > **注意。** 压强增大时 $\\Delta V$ 为负；问体积缩小多少时，答缩小量的正值。`,
@@ -3029,7 +3029,7 @@ Round a closed path, gravity does no work, while friction does $-\\mu mg L_{\\te
     `比较同样两点之间的两条路径。
 - **重力**：无论走哪条路径，质量为 $m$ 的物体下降高度 $h$，重力对它做功 $mgh$；路径的长度无关紧要。
 - 水平地面上的**滑动摩擦力**大小为 $\\mu mg$，一路阻碍运动，所以它做的功为 $-\\mu mg L$，$L$ 是**路径的长度**。路径越长，损失的能量越多。
-沿闭合路径，重力不做功，而摩擦力做功 $-\\mu mg L_{总}$。
+沿闭合路径，重力不做功，而摩擦力做功 $-\\mu mg L_{\\text{总}}$。
 
 > **注意。** 计算摩擦力的功要用实际走过的路程（往返都算），不是位移；沿闭合路径位移为零。`,
   ),
@@ -3164,8 +3164,8 @@ The energy lost to friction is $mgh - \\tfrac12 mv^2 = fL$.
 
 > **Watch out.** Friction acts along the whole slope, so its work uses the slope's length $L$, while gravity's uses the height $h$.`,
     `有非保守力时，机械能不守恒；非保守力做的功改变机械能：
-$$K_1 + U_1 + W_{非保守} = K_2 + U_2$$
-物体从静止沿高 $h$、长 $L$ 的斜面下滑，受摩擦力 $f$，$W_{非保守} = -fL$，所以
+$$K_1 + U_1 + W_{\\text{非保守}} = K_2 + U_2$$
+物体从静止沿高 $h$、长 $L$ 的斜面下滑，受摩擦力 $f$，$W_{\\text{非保守}} = -fL$，所以
 $$\\tfrac12 mv^2 = mgh - fL$$
 因摩擦损失的能量为 $mgh - \\tfrac12 mv^2 = fL$。
 
@@ -4087,7 +4087,7 @@ with wave number $k = 2\\pi/\\lambda$, angular frequency $\\omega = 2\\pi f = ck
 
 > **Watch out.** $k$ and $\\omega$ are in radians: divide by $2\\pi$ to get $1/\\lambda$ and $f$.`,
     `沿 $x$ 方向传播的平面波为
-$$E_y = E_0\\sin(kx - \\omega t)，\\qquad B_z = B_0\\sin(kx - \\omega t)，$$
+$$E_y = E_0\\sin(kx - \\omega t),\\qquad B_z = B_0\\sin(kx - \\omega t)$$
 波数 $k = 2\\pi/\\lambda$，角频率 $\\omega = 2\\pi f = ck$，振幅关系为 $B_0 = E_0/c$。由波长 $\\lambda = 2\\pi/k$ 可以确定它在电磁波谱中的位置：$k = 1.2 \\times 10^{7}\\ \\mathrm{rad/m}$ 给出 $\\lambda = 524\\ \\mathrm{nm}$，是绿光。
 
 > **注意。** $k$ 和 $\\omega$ 以弧度为单位：除以 $2\\pi$ 才得到 $1/\\lambda$ 和 $f$。`,
@@ -4259,7 +4259,7 @@ For rock salt, $d = 0.282\\ \\mathrm{nm}$, and X-rays of $0.154\\ \\mathrm{nm}$,
 
 > **Watch out.** $\\theta$ is measured from the **planes**, not from the normal as in refraction; the beam is turned through $2\\theta$.`,
     `晶体是一层层规则排列的原子平面，间距 $d$ 约为 $0.1$～$0.5\\ \\mathrm{nm}$，与 X 射线的波长相当。X 射线以**掠射角** $\\theta$（从晶面量起）射到晶面上，被每一层晶面散射；下一层晶面反射的射线多走 $2d\\sin\\theta$。当它等于波长的整数倍时，反射强烈叠加，这就是**布拉格定律**：
-$$2d\\sin\\theta = m\\lambda，\\qquad m = 1, 2, 3, \\ldots$$
+$$2d\\sin\\theta = m\\lambda,\\qquad m = 1, 2, 3, \\ldots$$
 岩盐的 $d = 0.282\\ \\mathrm{nm}$，用 $0.154\\ \\mathrm{nm}$ 的 X 射线，一级反射在 $\\sin\\theta = 0.154/0.564$ 处，$\\theta = 15.8^\\circ$。
 
 > **注意。** $\\theta$ 从**晶面**量起，不像折射那样从法线量起；射线共偏转 $2\\theta$。`,
@@ -4327,7 +4327,7 @@ with a crystal of known spacing, it gives the wavelength, $\\lambda = 2d\\sin\\t
 
 > **Watch out.** Use the order $m$ given: a second-order reflection at the same angle means planes twice as far apart.`,
     `布拉格定律 $2d\\sin\\theta = m\\lambda$ 可以双向使用。用已知波长的 X 射线，由反射角求晶面间距：
-$$d = \\frac{m\\lambda}{2\\sin\\theta}；$$
+$$d = \\frac{m\\lambda}{2\\sin\\theta}$$
 用已知间距的晶体，可以求波长 $\\lambda = 2d\\sin\\theta/m$，X 射线谱仪就是这样测波长的。$0.154\\ \\mathrm{nm}$ 的 X 射线在 $20^\\circ$ 处的一级反射给出 $d = 0.154/(2\\sin 20^\\circ) = 0.225\\ \\mathrm{nm}$。
 
 > **注意。** 要用所给的级次 $m$：同样角度的二级反射意味着晶面间距大一倍。`,

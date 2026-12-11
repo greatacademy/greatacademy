@@ -4164,7 +4164,7 @@ With radii in the ratio $45 : 1$ in an α decay, the new nucleus has charge $45 
 > **Watch out.** The ratio of the radii gives the **new** nucleus's charge; add back the particle's charge for the parent.`,
     `静止的原子核在匀强磁场中衰变。由**动量守恒**，放出的粒子与新核的动量**大小相等、方向相反**，两条径迹圆在衰变处相切。由 $r = \\frac{mv}{qB} = \\frac{p}{qB}$，$p$ 相同：
 
-$$\\frac{r_1}{r_2} = \\frac{q_2}{q_1}：$$
+$$\\frac{r_1}{r_2} = \\frac{q_2}{q_1}$$
 
 **小圆**是电荷量大的**新核**的径迹。
 
@@ -4762,7 +4762,7 @@ so $\\Delta E = 0.030377 \\times 931.5 \\approx 28.3\\ \\mathrm{MeV}$, about $7.
 > **Watch out.** Use $Z$ hydrogen masses and $A - Z$ neutron masses, and subtract the nucleus.`,
     `原子核的质量**小于**组成它的质子和中子的质量之和，差值叫**质量亏损** $\\Delta m$。由爱因斯坦质能方程 $E = mc^2$，它对应原子核的**结合能**，即把原子核分成单个核子所需的能量：
 
-$$\\Delta E = \\Delta m c^2, \\qquad 1\\ \\mathrm{u}\\ 相当于\\ 931.5\\ \\mathrm{MeV}.$$
+$$\\Delta E = \\Delta m c^2, \\qquad 1\\ \\mathrm{u}\\ \\text{相当于}\\ 931.5\\ \\mathrm{MeV}.$$
 
 用原子质量计算时，质子用氢原子的质量（$m_\\mathrm{H} = 1.007825\\ \\mathrm{u}$，$m_n = 1.008665\\ \\mathrm{u}$），电子的质量正好抵消。例如氦 4（$4.002603\\ \\mathrm{u}$）：
 

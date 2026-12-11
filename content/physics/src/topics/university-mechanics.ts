@@ -234,7 +234,7 @@ A positive $\\tau_z$ turns the body anticlockwise seen from the $+z$ side.
 > **Watch out.** The order matters: $\\vec F \\times \\vec r = -\\vec r \\times \\vec F$. Keep the minus sign between the two products.`,
     `**叉积** $\\vec A \\times \\vec B$ 是一个同时垂直于两者的矢量，大小为 $AB\\sin\\theta$，方向由**右手定则**确定。力对某点的力矩为
 
-$$\\vec \\tau = \\vec r \\times \\vec F，$$
+$$\\vec \\tau = \\vec r \\times \\vec F$$
 
 其中 $\\vec r$ 从该点指向力的作用点。$\\vec r$ 与 $\\vec F$ 都在 $xy$ 平面内时，力矩沿 $z$ 轴：
 
@@ -665,7 +665,7 @@ $$L_z = m(xv_y - yv_x).$$
 > **Watch out.** A particle moving straight towards or away from the point has $L = 0$, however fast it goes.`,
     `质点对某点的**角动量**是矢量
 
-$$\\vec L = \\vec r \\times \\vec p = m\\,\\vec r \\times \\vec v，$$
+$$\\vec L = \\vec r \\times \\vec p = m\\,\\vec r \\times \\vec v$$
 
 $\\vec r$ 从该点指向质点。质点不必做圆周运动也有角动量：沿直线经过该点附近的质点有 $L = mvd$，$d$ 是运动直线到该点的垂直距离。在 $xy$ 平面内运动时：
 
@@ -892,7 +892,7 @@ Its solutions are $x = A\\cos(\\omega t + \\varphi)$: differentiating twice brin
 > **Watch out.** The number in front of $x$ is $\\omega^2$, not $\\omega$: take its square root before finding $T$.`,
     `弹簧振子的牛顿第二定律 $m\\dfrac{d^2x}{dt^2} = -kx$ 是一个**微分方程**：
 
-$$\\frac{d^2x}{dt^2} = -\\omega^2 x，\\qquad \\omega = \\sqrt{\\frac{k}{m}}$$
+$$\\frac{d^2x}{dt^2} = -\\omega^2 x,\\qquad \\omega = \\sqrt{\\frac{k}{m}}$$
 
 它的解是 $x = A\\cos(\\omega t + \\varphi)$：求两次导数得到 $-\\omega^2$。任何形如 $a\\ddot x + bx = 0$（$a, b > 0$）的方程都描述简谐运动，$\\omega = \\sqrt{b/a}$，周期 $T = 2\\pi/\\omega$。
 
@@ -959,11 +959,11 @@ Take $\\varphi$ between $-\\pi$ and $\\pi$, in the quadrant the signs of $\\cos\
 > **Watch out.** $x_0$ is the amplitude only if the body starts at rest. And $\\sin\\varphi$ has the opposite sign to $v_0$: a body moving up through $x = 0$ has $\\varphi = -\\pi/2$.`,
     `在 $x = A\\cos(\\omega t + \\varphi)$ 中，振幅 $A$ 和**初相** $\\varphi$ 由物体开始时的位置和速度决定。$t = 0$ 时：
 
-$$x_0 = A\\cos\\varphi，\\qquad v_0 = -A\\omega\\sin\\varphi$$
+$$x_0 = A\\cos\\varphi,\\qquad v_0 = -A\\omega\\sin\\varphi$$
 
 所以
 
-$$A = \\sqrt{x_0^2 + \\left(\\frac{v_0}{\\omega}\\right)^2}，\\qquad \\cos\\varphi = \\frac{x_0}{A}，\\ \\sin\\varphi = -\\frac{v_0}{A\\omega}$$
+$$A = \\sqrt{x_0^2 + \\left(\\frac{v_0}{\\omega}\\right)^2},\\qquad \\cos\\varphi = \\frac{x_0}{A},\\ \\sin\\varphi = -\\frac{v_0}{A\\omega}$$
 
 $\\varphi$ 取在 $-\\pi$ 与 $\\pi$ 之间，所在象限由 $\\cos\\varphi$ 和 $\\sin\\varphi$ 的正负决定。
 
@@ -1057,7 +1057,7 @@ Work out the phase $\\omega t + \\varphi$ first, in **radians**, then take its s
 > **Watch out.** The phase is in radians: set the calculator to radians. And do not drop the minus signs; they say which way the body moves and is pushed.`,
     `对 $x = A\\cos(\\omega t + \\varphi)$ 求一阶和二阶导数：
 
-$$v = \\frac{dx}{dt} = -A\\omega\\sin(\\omega t + \\varphi)，\\qquad a = \\frac{dv}{dt} = -A\\omega^2\\cos(\\omega t + \\varphi) = -\\omega^2 x$$
+$$v = \\frac{dx}{dt} = -A\\omega\\sin(\\omega t + \\varphi),\\qquad a = \\frac{dv}{dt} = -A\\omega^2\\cos(\\omega t + \\varphi) = -\\omega^2 x$$
 
 先算出相位 $\\omega t + \\varphi$（用**弧度**），再求它的正弦或余弦。
 
@@ -1207,7 +1207,7 @@ with $I$ the moment of inertia **about the pivot**, by the parallel axis theorem
 > **Watch out.** Use $I$ about the pivot, not about the centre of mass, and $d$ to the centre of mass, not to the bottom of the body.`,
     `**复摆**是绕转轴摆动的任意刚体。它的质心在转轴下方 $d$ 处。偏离一个小角度 $\\theta$ 时，重力对转轴的力矩为 $-mgd\\sin\\theta \\approx -mgd\\,\\theta$，所以
 
-$$I\\frac{d^2\\theta}{dt^2} = -mgd\\,\\theta，\\qquad T = 2\\pi\\sqrt{\\frac{I}{mgd}}，$$
+$$I\\frac{d^2\\theta}{dt^2} = -mgd\\,\\theta,\\qquad T = 2\\pi\\sqrt{\\frac{I}{mgd}}$$
 
 其中 $I$ 是**对转轴**的转动惯量，由平行轴定理 $I = I_{\\text{cm}} + md^2$。质点单摆的 $I = md^2$，代回得 $T = 2\\pi\\sqrt{d/g}$。
 
@@ -1295,7 +1295,7 @@ Unlike a swinging pendulum, the restoring torque is exactly proportional to $\\t
 > **Watch out.** $I$ is the moment of inertia about the wire: $\\tfrac12 mR^2$ for a disc hanging from its centre, $\\tfrac{1}{12}mL^2$ for a rod hanging from its middle.`,
   `**扭摆**是悬挂在金属丝下、绕金属丝来回转动的物体。转过角度 $\\theta$ 时，金属丝产生回复力矩 $\\tau = -\\kappa\\theta$，$\\kappa$ 是它的**扭转常量**，单位 N·m/rad。所以
 
-$$I\\frac{d^2\\theta}{dt^2} = -\\kappa\\theta，\\qquad T = 2\\pi\\sqrt{\\frac{I}{\\kappa}}$$
+$$I\\frac{d^2\\theta}{dt^2} = -\\kappa\\theta,\\qquad T = 2\\pi\\sqrt{\\frac{I}{\\kappa}}$$
 
 与摆动的摆不同，回复力矩严格与 $\\theta$ 成正比，所以即使扭转角很大，周期也不变。扭秤就用这种方法测量极小的力，卡文迪什就这样测出了引力。
 
@@ -1452,7 +1452,7 @@ $$m\\frac{d^2x}{dt^2} = -kx - b\\frac{dx}{dt}$$
 
 阻尼较小时，解是振幅按指数衰减的振动：
 
-$$x = A_0e^{-bt/2m}\\cos(\\omega' t + \\varphi)，\\qquad A(t) = A_0e^{-bt/2m}$$
+$$x = A_0e^{-bt/2m}\\cos(\\omega' t + \\varphi),\\qquad A(t) = A_0e^{-bt/2m}$$
 
 振幅在每段相等的时间内按相同的比例减小，减半所需的时间为 $t_{1/2} = \\dfrac{2m\\ln 2}{b}$。
 
@@ -1866,7 +1866,7 @@ The field rises in a straight line from zero at the centre to $g_s$ at the surfa
 
 对半径为 $R$、表面场强为 $g_s$ 的均匀球体，在离球心 $r$ 处只有 $r$ 以内的质量产生引力，占总质量的 $(r/R)^3$。所以
 
-$$g = g_s\\frac{r}{R}\\ \\ (r \\le R)，\\qquad g = g_s\\frac{R^2}{r^2}\\ \\ (r \\ge R)$$
+$$g = g_s\\frac{r}{R}\\ \\ (r \\le R),\\qquad g = g_s\\frac{R^2}{r^2}\\ \\ (r \\ge R)$$
 
 场强从球心的零沿直线增大到表面的 $g_s$，再按 $1/r^2$ 减小。
 
@@ -1941,11 +1941,11 @@ using $g_s = GM/R^2$. The escape speed does not depend on the mass of the body o
 > **Watch out.** $\\sqrt{GM/R}$ is the speed of a low circular orbit; escape needs $\\sqrt2$ times as much.`,
     `把质量 $m$ 从距离 $R$ 处移到无穷远所需的功是平方反比力的积分：
 
-$$W = \\int_R^{\\infty}\\frac{GMm}{r^2}\\,dr = \\frac{GMm}{R}，$$
+$$W = \\int_R^{\\infty}\\frac{GMm}{r^2}\\,dr = \\frac{GMm}{R}$$
 
 所以势能为 $U = -\\dfrac{GMm}{r}$，无穷远处为零。以至少 $GMm/R$ 的动能抛出的物体再也不会回来：
 
-$$v_{\\text{逃}} = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2g_sR}，$$
+$$v_{\\text{逃}} = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2g_sR}$$
 
 其中用了 $g_s = GM/R^2$。逃逸速度与物体的质量和抛出方向都无关。
 
@@ -2168,7 +2168,7 @@ with a person of weight $Mg$ a distance $d$ up the ladder. The ladder stays only
 
 由力的平衡：$N_g$ 等于总重力，$f = N_w$。**对梯脚**取力矩可以消去 $N_g$ 和 $f$：重力使梯子倒向地面，$N_w$ 使它转回，
 
-$$N_w L\\sin\\theta = \\left(mg\\tfrac{L}{2} + Mg\\,d\\right)\\cos\\theta，$$
+$$N_w L\\sin\\theta = \\left(mg\\tfrac{L}{2} + Mg\\,d\\right)\\cos\\theta$$
 
 其中重力为 $Mg$ 的人站在沿梯子 $d$ 处。只有 $f \\le \\mu N_g$ 时梯子才不滑动。
 
@@ -2387,7 +2387,7 @@ with distances measured from the left end. Then $F_A + F_B = W + P$ gives the ot
 > **Watch out.** Measure each lever arm from the support you take torques about, not from the end of the plank, and give it a sign: a weight on the far side of that support turns the other way.`,
     `木板架在两个支点 A、B 上，上面站着一个人。每个支点都向上推木板。要求其中一个力，**对另一个支点**取力矩，就能消去那个支点的力：
 
-$$F_B\\,(b - a) = W\\left(\\tfrac{L}{2} - a\\right) + P\\,(x - a)，$$
+$$F_B\\,(b - a) = W\\left(\\tfrac{L}{2} - a\\right) + P\\,(x - a)$$
 
 距离都从左端量起。再由 $F_A + F_B = W + P$ 求另一个力。站在支点外侧悬伸部分上的人，力矩方向相反；当 $F_A$ 或 $F_B$ 减到零时木板就会翻倒。
 
@@ -2509,7 +2509,7 @@ The power grows as the **square** of the amplitude and the square of the frequen
 > **Watch out.** Put $\\mu$ in kg/m and $A$ in metres: 5 g/m is 0.005 kg/m, 4 mm is 0.004 m. And $\\omega = 2\\pi f$, not $f$.`,
   `传播正弦波的绳子上每一小段都做简谐运动，单位长度的能量为 $\\tfrac12\\mu\\omega^2A^2$，$\\mu$ 是单位长度的质量。波以速度 $v = \\sqrt{T/\\mu}$ 把能量向前输送，所以它输送的**功率**为
 
-$$P = \\tfrac12\\mu\\omega^2A^2v，\\qquad \\omega = 2\\pi f$$
+$$P = \\tfrac12\\mu\\omega^2A^2v,\\qquad \\omega = 2\\pi f$$
 
 功率与振幅的**平方**、频率的平方成正比。
 

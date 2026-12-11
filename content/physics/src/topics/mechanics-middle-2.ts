@@ -43,7 +43,7 @@ Each reading goes to the smallest division, here $1\\ \\mathrm{mm}$, and **one e
 
 > **Watch out.** The reading at the far end is not the length unless the object starts at zero: subtract the starting mark.`,
     `刻度尺不一定要从零刻度线量起：零刻度线磨损时，可以让物体的一端对准某一条**清晰的整刻度线**，再相减：
-$$L = 末端读数 - 始端读数$$
+$$L = \\text{末端读数} - \\text{始端读数}$$
 每个读数都要读到分度值（这里是 $1\\ \\mathrm{mm}$），并**估读到下一位**。末端在 $5.3\\ \\mathrm{cm}$ 和 $5.4\\ \\mathrm{cm}$ 两条刻度线正中间，读作 $5.35\\ \\mathrm{cm}$；始端正对 $2\\ \\mathrm{cm}$ 刻度线，读作 $2.00\\ \\mathrm{cm}$。
 
 > **注意。** 物体不从零刻度线开始时，末端读数并不是长度，要减去始端所对的刻度。`,
@@ -852,7 +852,7 @@ Half a journey at $4\\ \\mathrm{m/s}$ and half at $6\\ \\mathrm{m/s}$ averages $
 
 > **Watch out.** $\\frac{v_1 + v_2}{2}$ is wrong here: the body spends more time at the lower speed.`,
     `平均速度等于**总路程除以总时间**，而不是速度的平均值。物体以 $v_1$ 通过路程 $s$ 的前一半，以 $v_2$ 通过后一半：
-$$t = \\frac{s/2}{v_1} + \\frac{s/2}{v_2}，\\qquad v = \\frac{s}{t} = \\frac{2 v_1 v_2}{v_1 + v_2}$$
+$$t = \\frac{s/2}{v_1} + \\frac{s/2}{v_2},\\qquad v = \\frac{s}{t} = \\frac{2 v_1 v_2}{v_1 + v_2}$$
 前一半路程 $4\\ \\mathrm{m/s}$、后一半 $6\\ \\mathrm{m/s}$，平均速度为 $\\frac{2 \\times 4 \\times 6}{10} = 4.8\\ \\mathrm{m/s}$，小于 $5\\ \\mathrm{m/s}$：慢的那一半用时更长。
 
 > **注意。** 这里不能用 $\\frac{v_1 + v_2}{2}$：物体以较小速度运动的时间更长。`,
@@ -2153,7 +2153,7 @@ An arrow four lengths long, with each length standing for $10\\ \\mathrm{N}$, sh
 
 > **Watch out.** Count the **lengths**, not the tick marks between them: an arrow of four lengths has only three marks inside it.`,
     `按**标度**画的力的图示中，用一小段线段表示一定大小的力。读一个力时，数出它的线段（从作用点的起点到箭头尖端）含有几段标度：
-$$F = 段数 \\times 每段表示的力$$
+$$F = \\text{段数} \\times \\text{每段表示的力}$$
 线段长四段，每段表示 $10\\ \\mathrm{N}$，力就是 $40\\ \\mathrm{N}$。
 
 > **注意。** 要数**段数**，不是数中间的分隔点：四段的线段中间只有三个分隔点。`,
@@ -3188,7 +3188,7 @@ $$F = f_1 + f_2, \\qquad f_2 = F - f_1.$$
     `改进后的装置中，木块放在木板上，用固定在墙上的弹簧测力计拉住。用力 $F$ 把木板从木块下面拉出。木块静止，测力计的示数等于**木块与木板之间的摩擦力**，与木板运动的快慢无关。
 
 木板受到两个摩擦力，方向都与它的运动方向相反：木块对它的摩擦力 $f_1$（等于示数），地面对它的摩擦力 $f_2$。木板匀速运动时
-$$F = f_1 + f_2，\\qquad f_2 = F - f_1$$
+$$F = f_1 + f_2,\\qquad f_2 = F - f_1$$
 
 > **注意。** 测力计只测出木块受到的摩擦力；拉木板的力还要克服地面的摩擦。`,
   ),
@@ -4159,7 +4159,7 @@ forwards if the pull grew (it speeds up), backwards if the pull shrank (it slows
 
 > **Watch out.** Sliding friction does not follow the pull: it is fixed by the pressing force and the surface.`,
     `物体在水平地面上被**匀速**拉动时，拉力等于滑动摩擦力：$f = F_0$。之后拉力变为 $F$，物体仍在滑动，由于压力和接触面不变，摩擦力**仍为** $f$，所以合力为
-$$F_{\\text{合}} = |F - f|，$$
+$$F_{\\text{合}} = |F - f|$$
 拉力增大时合力向前（物体加速），拉力减小时合力向后（物体减速）。
 
 > **注意。** 滑动摩擦力不随拉力改变：它只由压力和接触面决定。`,
@@ -4572,7 +4572,7 @@ where $h_1$ is the height of the lighter column above the interface and $h_2$ th
 
 > **Watch out.** Measure both heights from the **interface level**, not from the bottom of the tube; the lighter liquid always stands higher.`,
     `在装有较重液体的 U 形管一侧倒入与它不相溶的较轻液体，静止后两侧液面**不再相平**。取两种液体分界面所在的水平面：在这一高度，两管内的压强相等，所以
-$$\\rho_1 g h_1 = \\rho_2 g h_2，\\qquad \\rho_1 h_1 = \\rho_2 h_2，$$
+$$\\rho_1 g h_1 = \\rho_2 g h_2,\\qquad \\rho_1 h_1 = \\rho_2 h_2$$
 $h_1$ 是分界面以上较轻液柱的高度，$h_2$ 是另一管中较重液体高出这一水平面的高度。$10\\ \\mathrm{cm}$ 高的油柱（$800\\ \\mathrm{kg/m^3}$）与 $8\\ \\mathrm{cm}$ 高的水柱平衡。
 
 > **注意。** 两个高度都要从**分界面所在的水平面**量起，不是从管底量起；较轻的液体液面总是较高。`,
@@ -4844,7 +4844,7 @@ with $\\Delta h$ in metres, and with the rule of about $100\\ \\mathrm{Pa}$ per 
 
 > **Watch out.** Turn millimetres into metres before multiplying; a $1\\ \\mathrm{mm}$ fall is $136\\ \\mathrm{Pa}$, about $14\\ \\mathrm{m}$ of climb.`,
     `水银气压计用水银柱的高度表示大气压：$p = \\rho_{\\text{水银}} g h$。把它带上山，水银柱变短。大气压的减小量为
-$$\\Delta p = \\rho_{\\text{水银}} g\\, \\Delta h，$$
+$$\\Delta p = \\rho_{\\text{水银}} g\\, \\Delta h$$
 $\\Delta h$ 以米为单位。再用每升高 $10\\ \\mathrm{m}$ 约减小 $100\\ \\mathrm{Pa}$ 的规律，就能求出升高的高度。水银柱从 $760\\ \\mathrm{mm}$ 降到 $750\\ \\mathrm{mm}$：$\\Delta p = 13.6 \\times 10^3 \\times 10 \\times 0.010 = 1360\\ \\mathrm{Pa}$，约升高 $136\\ \\mathrm{m}$。
 
 > **注意。** 先把毫米换算成米再相乘；水银柱降低 $1\\ \\mathrm{mm}$ 相当于 $136\\ \\mathrm{Pa}$，约升高 $14\\ \\mathrm{m}$。`,
@@ -4909,7 +4909,7 @@ Mercury, very dense, needs only about $0.76\\ \\mathrm{m}$; water at $p_0 = 1.0 
 
 > **Watch out.** The lighter the liquid, the **taller** its column: the height goes as $1/\\rho$.`,
     `大气压能支持任何液体的液柱，直到液柱产生的压强等于大气压：
-$$\\rho g h = p_0，\\qquad h = \\frac{p_0}{\\rho g}$$
+$$\\rho g h = p_0,\\qquad h = \\frac{p_0}{\\rho g}$$
 水银密度很大，只要约 $0.76\\ \\mathrm{m}$；在 $p_0 = 1.0 \\times 10^5\\ \\mathrm{Pa}$ 时，水柱要 $h = \\frac{10^5}{1000 \\times 10} = 10\\ \\mathrm{m}$。所以抽水机最多只能把水抽高约 $10\\ \\mathrm{m}$，托里拆利也因此选用水银。
 
 > **注意。** 液体越轻，液柱越**高**：高度与 $\\rho$ 成反比。`,
@@ -5022,7 +5022,7 @@ Only in a **straight-sided** container does this force equal the liquid's weight
 
 > **Watch out.** Do not take the liquid's weight as the force on the base; use $\\rho g h$ with $h$ the depth, then $F = pS$, all in metres and square metres.`,
     `求液体对容器底的压力，要**先求压强**，再求压力：
-$$p = \\rho g h，\\qquad F = pS$$
+$$p = \\rho g h,\\qquad F = pS$$
 只有在**直壁**容器中，这个压力才等于液体的重力。**上口大**的容器所装液体比底面上方的液柱多，多出的部分由倾斜的侧壁承担：$F < G$；**上口小**的容器，侧壁向下压液体：$F > G$。
 
 > **注意。** 不能直接把液体的重力当作对容器底的压力；要先用 $\\rho g h$（$h$ 是深度）求压强，再用 $F = pS$，单位都用米和平方米。`,
@@ -5104,7 +5104,7 @@ This is a different question from the pressure of the liquid on the base, which 
 
 > **Watch out.** For the table, start from the **forces** and then divide by the area; for the base, start from the **pressure** $\\rho g h$ and then multiply by the area.`,
     `容器和液体作为一个整体，像**固体**一样压在桌面上：压力等于它们的总重，作用在底面上，
-$$F = G_{\\text{容器}} + G_{\\text{液体}}，\\qquad p = \\frac{F}{S}$$
+$$F = G_{\\text{容器}} + G_{\\text{液体}},\\qquad p = \\frac{F}{S}$$
 这与液体对容器底的压强不同，后者是 $\\rho g h$，与容器重多少无关。
 
 > **注意。** 求对桌面的压强，**先求压力**再除以面积；求液体对容器底的压力，**先求压强** $\\rho g h$ 再乘以面积。`,
@@ -5529,7 +5529,7 @@ A $5\\ \\mathrm{N}$ body of $200\\ \\mathrm{cm^3}$, half under water: $F_{\\text
 
 > **Watch out.** Use the volume **under the surface**, and the density of the liquid it is in.`,
     `物体只有一部分浸在液体中时，只有这一部分排开液体：
-$$F_{\\text{浮}} = \\rho_{\\text{液}} g V_{\\text{浸}}，\\qquad F' = G - F_{\\text{浮}}$$
+$$F_{\\text{浮}} = \\rho_{\\text{液}} g V_{\\text{浸}},\\qquad F' = G - F_{\\text{浮}}$$
 重 $5\\ \\mathrm{N}$、体积 $200\\ \\mathrm{cm^3}$ 的物体一半浸入水中：$F_{\\text{浮}} = 1000 \\times 10 \\times 1 \\times 10^{-4} = 1\\ \\mathrm{N}$，测力计示数为 $4\\ \\mathrm{N}$。继续下放，示数减小，直到物体完全浸没；此后无论多深，示数都不变。
 
 > **注意。** 要用**浸在液面下**的体积，以及物体所在液体的密度。`,
@@ -5627,7 +5627,7 @@ where $S$ is its cross-section and $h$ the depth it sinks to. In grams, $\\mathr
 
 > **Watch out.** Turn the density into $\\mathrm{g/cm^3}$ ($1000\\ \\mathrm{kg/m^3} = 1\\ \\mathrm{g/cm^3}$) to keep the units together; the denser the liquid, the **less** it sinks.`,
     `**密度计**竖直漂浮在液体中；自制的密度计可以用一根下端封有少量配重的吸管做成。漂浮时受力平衡，它排开液体的重力等于自身的重力：
-$$\\rho_{\\text{液}} g S h = m g，\\qquad h = \\frac{m}{\\rho_{\\text{液}} S}，$$
+$$\\rho_{\\text{液}} g S h = m g,\\qquad h = \\frac{m}{\\rho_{\\text{液}} S}$$
 $S$ 是它的横截面积，$h$ 是浸入的深度。用克、$\\mathrm{g/cm^3}$ 和 $\\mathrm{cm^2}$ 计算，$h$ 的单位是厘米：$4\\ \\mathrm{g}$、横截面积 $0.5\\ \\mathrm{cm^2}$ 的吸管在水（$1\\ \\mathrm{g/cm^3}$）中浸入 $8\\ \\mathrm{cm}$。
 
 > **注意。** 把密度换算成 $\\mathrm{g/cm^3}$（$1000\\ \\mathrm{kg/m^3} = 1\\ \\mathrm{g/cm^3}$），单位才统一；液体密度越大，浸入得越**浅**。`,
@@ -5709,7 +5709,7 @@ Sinking $8\\ \\mathrm{cm}$ in water and $10\\ \\mathrm{cm}$ in a liquid gives $\
 
 > **Watch out.** The depth is **inversely** proportional to the density: deeper means less dense.`,
     `同一支密度计漂浮在任何液体中，受到的**浮力都相同**，等于它的重力。横截面积 $S$ 均匀时，排开液体的体积为 $Sh$，所以
-$$\\rho_{\\text{水}} g S h_{\\text{水}} = \\rho_x g S h_x，\\qquad \\rho_x = \\frac{h_{\\text{水}}}{h_x}\\, \\rho_{\\text{水}}$$
+$$\\rho_{\\text{水}} g S h_{\\text{水}} = \\rho_x g S h_x,\\qquad \\rho_x = \\frac{h_{\\text{水}}}{h_x}\\, \\rho_{\\text{水}}$$
 在水中浸入 $8\\ \\mathrm{cm}$，在某液体中浸入 $10\\ \\mathrm{cm}$：$\\rho_x = \\frac{8}{10} \\times 1000 = 800\\ \\mathrm{kg/m^3}$。
 
 > **注意。** 浸入深度与液体密度成**反比**：浸得越深，密度越小。`,

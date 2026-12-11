@@ -401,13 +401,13 @@ the energy, written in coordinates and momenta.
 > **Watch out.** $H$ must be a function of $q$ and $p$, never of $\\dot q$. And when a constraint is driven, as with a bead on a rod turned at a fixed rate, $H$ is not the energy: work it out from $p\\dot q - L$.`,
     `**哈密顿量**通过**勒让德变换**把速度换成动量：
 
-$$H(q, p) = \\sum_i p_i\\dot q_i - L，$$
+$$H(q, p) = \\sum_i p_i\\dot q_i - L$$
 
 然后把每个 $\\dot q_i$ 都用 $p_i$ 表示。
 
 当 $T$ 是速度的二次型、系统中没有自行运动的部分时，$\\sum p_i\\dot q_i = 2T$，所以
 
-$$H = 2T - (T - V) = T + V，$$
+$$H = 2T - (T - V) = T + V$$
 
 即用坐标和动量写出的能量。
 
@@ -925,7 +925,7 @@ traversed clockwise once per period. Larger energies give larger ellipses, neste
 
 对振子，$\\dfrac{p^2}{2m} + \\tfrac12kx^2 = E$ 是一个椭圆，半轴为
 
-$$x_{\\max} = \\sqrt{\\frac{2E}{k}}, \\qquad p_{\\max} = \\sqrt{2mE}，$$
+$$x_{\\max} = \\sqrt{\\frac{2E}{k}}, \\qquad p_{\\max} = \\sqrt{2mE}$$
 
 每个周期顺时针转一圈。能量越大椭圆越大，一个套一个；两条相轨道永不相交，因为状态决定了它自己的未来。
 
@@ -1050,7 +1050,7 @@ To evaluate it at a state, take the four partial derivatives, put in the numbers
 > **Watch out.** The order matters: the first term is $\\partial f/\\partial q$ times $\\partial g/\\partial p$. Swapping $f$ and $g$ flips the sign.`,
     `两个函数 $f(q, p)$ 与 $g(q, p)$ 的**泊松括号**是
 
-$$\\{f, g\\} = \\frac{\\partial f}{\\partial q}\\frac{\\partial g}{\\partial p} - \\frac{\\partial f}{\\partial p}\\frac{\\partial g}{\\partial q}，$$
+$$\\{f, g\\} = \\frac{\\partial f}{\\partial q}\\frac{\\partial g}{\\partial p} - \\frac{\\partial f}{\\partial p}\\frac{\\partial g}{\\partial q}$$
 
 有多对 $(q_i, p_i)$ 时对所有对求和。它是反对称的，$\\{g, f\\} = -\\{f, g\\}$，并且 $\\{q, p\\} = 1$。
 
@@ -2181,7 +2181,7 @@ ${en}
 {{figure 0}}`,
     `把两个耦合单摆中的第一个拉开再释放，第二个静止。这个初始状态是对称模式的一半加反对称模式的一半，所以
 
-$$x_1 = A\\cos\\frac{\\Delta\\omega\\,t}{2}\\cos\\bar\\omega t, \\qquad x_2 = A\\sin\\frac{\\Delta\\omega\\,t}{2}\\sin\\bar\\omega t，$$
+$$x_1 = A\\cos\\frac{\\Delta\\omega\\,t}{2}\\cos\\bar\\omega t, \\qquad x_2 = A\\sin\\frac{\\Delta\\omega\\,t}{2}\\sin\\bar\\omega t$$
 
 其中 $\\Delta\\omega = \\omega_2 - \\omega_1$，$\\bar\\omega = \\tfrac12(\\omega_1 + \\omega_2)$。每个单摆以 $\\bar\\omega$ 在缓慢变化的包络内摆动：两者发生**拍**，能量在它们之间来回传递。
 
@@ -2257,7 +2257,7 @@ half a beat period.
 > **Watch out.** The transfer takes half a beat period: by the full beat period the energy has come back.`,
     `当 $\\cos(\\Delta\\omega\\,t/2) = 0$ 时，第一个单摆静止，能量全部在第二个中，第一次发生在
 
-$$t = \\frac{\\pi}{\\omega_2 - \\omega_1}，$$
+$$t = \\frac{\\pi}{\\omega_2 - \\omega_1}$$
 
 即半个拍周期。
 
@@ -2323,7 +2323,7 @@ and since $A_1^2 + A_2^2 = A^2$ the total energy stays the same.
 > **Watch out.** The pendulum that was pulled aside follows the cosine and starts at full size; the one that started at rest follows the sine. Work the angle $\\Delta\\omega\\,t/2$ in radians.`,
     `在时刻 $t$，两个摆动的振幅就是包络
 
-$$A_1 = A\\left|\\cos\\frac{\\Delta\\omega\\,t}{2}\\right|, \\qquad A_2 = A\\left|\\sin\\frac{\\Delta\\omega\\,t}{2}\\right|，$$
+$$A_1 = A\\left|\\cos\\frac{\\Delta\\omega\\,t}{2}\\right|, \\qquad A_2 = A\\left|\\sin\\frac{\\Delta\\omega\\,t}{2}\\right|$$
 
 由于 $A_1^2 + A_2^2 = A^2$，总能量保持不变。
 
@@ -2506,7 +2506,7 @@ reached at $qa = \\pi$, wavelength $\\lambda = 2a$, where neighbouring masses mo
 > **Watch out.** Convert carefully: $f = \\omega/2\\pi$, so $f_{\\max} = \\sqrt{k/m}/\\pi$, not $\\sqrt{k/m}/2\\pi$.`,
     `由于 $|\\sin(qa/2)| \\le 1$，质量链只能传播频率不超过**截止频率**的波：
 
-$$\\omega_{\\max} = 2\\sqrt{\\frac{k}{m}}, \\qquad f_{\\max} = \\frac{\\omega_{\\max}}{2\\pi} = \\frac{1}{\\pi}\\sqrt{\\frac{k}{m}}，$$
+$$\\omega_{\\max} = 2\\sqrt{\\frac{k}{m}}, \\qquad f_{\\max} = \\frac{\\omega_{\\max}}{2\\pi} = \\frac{1}{\\pi}\\sqrt{\\frac{k}{m}}$$
 
 在 $qa = \\pi$、即波长 $\\lambda = 2a$ 处达到，此时相邻质量恰好反向运动。驱动得更快时，链不能传播波：运动在几个质量之内就衰减了。
 
@@ -2717,7 +2717,7 @@ $$\\mathsf I = \\begin{pmatrix} I_{xx} & I_{xy} & I_{xz} \\\\ I_{yx} & I_{yy} & 
 
 对角元是转动惯量，例如 $I_{xx} = \\sum m(y^2 + z^2)$。非对角元是**惯性积**，
 
-$$I_{xy} = I_{yx} = -\\sum m\\,xy，$$
+$$I_{xy} = I_{yx} = -\\sum m\\,xy$$
 
 其余各对类似。物体关于坐标轴对称时它们为零。
 
@@ -2866,7 +2866,7 @@ $$T = \\tfrac12\\boldsymbol\\omega \\cdot \\mathsf I\\boldsymbol\\omega = \\tfra
 
 对 $\\boldsymbol\\omega = (\\omega_x, \\omega_y, 0)$，它为
 
-$$T = \\tfrac12\\left(I_{xx}\\omega_x^2 + 2I_{xy}\\omega_x\\omega_y + I_{yy}\\omega_y^2\\right)，$$
+$$T = \\tfrac12\\left(I_{xx}\\omega_x^2 + 2I_{xy}\\omega_x\\omega_y + I_{yy}\\omega_y^2\\right)$$
 
 交叉项计两次，一次是 $I_{xy}$，一次是 $I_{yx}$。
 
@@ -3121,8 +3121,8 @@ Without torque, a body can still change how it spins relative to its own axes, w
 > **Watch out.** The indices go round in cyclic order $1 \\to 2 \\to 3 \\to 1$; getting one difference backwards flips the sign of the whole effect.`,
     `把转动的牛顿定律 $d\\mathbf L/dt = \\mathbf N$ 写在固连于物体的主轴中。由于这些轴随物体转动，$\\left(d\\mathbf L/dt\\right)_{\\text{体}} + \\boldsymbol\\omega \\times \\mathbf L = \\mathbf N$，由此得**欧拉方程**：
 
-$$I_1\\dot\\omega_1 - (I_2 - I_3)\\omega_2\\omega_3 = N_1，$$
-$$I_2\\dot\\omega_2 - (I_3 - I_1)\\omega_3\\omega_1 = N_2，$$
+$$I_1\\dot\\omega_1 - (I_2 - I_3)\\omega_2\\omega_3 = N_1$$
+$$I_2\\dot\\omega_2 - (I_3 - I_1)\\omega_3\\omega_1 = N_2$$
 $$I_3\\dot\\omega_3 - (I_1 - I_2)\\omega_1\\omega_2 = N_3$$
 
 即使没有力矩，物体相对于自身轴的转动方式仍可改变，而 $L^2$ 和动能保持不变。
@@ -3604,7 +3604,7 @@ many turns of the planet. For the Earth, $(I_3 - I_1)/I_1 \\approx 1/305$, Euler
 > **Watch out.** The ratio is $I_1/(I_3 - I_1)$, so a small flattening gives a long wobble: divide by the small number, do not multiply by it. Convert hours to days at the end.`,
     `自转的行星是一个略扁的对称陀螺。若它的自转轴稍微偏离对称轴，自转轴以 $\\Omega = \\dfrac{I_3 - I_1}{I_1}\\omega_3$ 绕对称轴转圈，所以摆动一周用时
 
-$$T_{\\text{摆动}} = \\frac{2\\pi}{\\Omega} = \\frac{I_1}{I_3 - I_1}\\,T_{\\text{自转}}，$$
+$$T_{\\text{摆动}} = \\frac{2\\pi}{\\Omega} = \\frac{I_1}{I_3 - I_1}\\,T_{\\text{自转}}$$
 
 即行星转许多圈。对地球，$(I_3 - I_1)/I_1 \\approx 1/305$，欧拉预言约 305 天。观测到的**钱德勒摆动**约为 433 天，更长，因为地球不是完全刚性的。
 
@@ -3823,7 +3823,7 @@ where $I_1$ is the moment about a horizontal axis through the point of the top. 
 > **Watch out.** $I_1$ is measured about the **point** of the top, not the centre of mass, and the factor is $2\\sqrt{\\ }$, not $\\sqrt{\\ }$.`,
     `轴竖直、直立旋转的陀螺称为**睡陀螺**。只有自转足够快，它才能保持直立：此时小的倾斜只引起小的进动，而不是倒下。由倾角的有效势得到的条件是
 
-$$I_3\\omega_3 > 2\\sqrt{I_1Mgl}, \\qquad \\omega_3 > \\frac{2\\sqrt{I_1Mgl}}{I_3}，$$
+$$I_3\\omega_3 > 2\\sqrt{I_1Mgl}, \\qquad \\omega_3 > \\frac{2\\sqrt{I_1Mgl}}{I_3}$$
 
 其中 $I_1$ 是绕通过陀螺尖端的水平轴的转动惯量。摩擦使自转慢到低于这个值时，陀螺开始摇晃，然后倒下。
 
@@ -3925,7 +3925,7 @@ which acts only on bodies that move in the turning frame, at right angles to the
 > **Watch out.** The factor is $2$, not $1$; and on the Earth use $\\sin\\lambda$ of the latitude, which makes the sideways force vanish at the equator.`,
     `在以角速度 $\\boldsymbol\\omega$ 转动的参考系中，必须加上两个惯性力，牛顿定律才成立：**离心力** $-m\\boldsymbol\\omega \\times (\\boldsymbol\\omega \\times \\mathbf r)$，大小为 $m\\omega^2\\rho$，背离转轴；以及**科里奥利力**
 
-$$\\mathbf F_{\\text{科}} = -2m\\,\\boldsymbol\\omega \\times \\mathbf v，$$
+$$\\mathbf F_{\\text{科}} = -2m\\,\\boldsymbol\\omega \\times \\mathbf v$$
 
 它只作用于在转动参考系中运动的物体，方向垂直于速度。
 
@@ -4451,7 +4451,7 @@ to the right in the northern hemisphere and to the left in the southern. Long-ra
 > **Watch out.** The $\\tfrac12$ of $\\tfrac12at^2$ cancels the $2$ of $2\\omega v$; and for horizontal motion it is the vertical part, $\\sin\\lambda$, that counts.`,
     `在纬度 $\\lambda$ 处以速率 $v$ 水平运动的物体，有恒定的侧向科里奥利加速度 $a = 2\\omega v\\sin\\lambda$。飞行时间 $t$ 内它侧向漂移
 
-$$d = \\tfrac12at^2 = \\omega v t^2\\sin\\lambda，$$
+$$d = \\tfrac12at^2 = \\omega v t^2\\sin\\lambda$$
 
 北半球向右，南半球向左。远程炮手必须修正它：飞行一分钟的炮弹可能偏离几百米。
 
@@ -4695,7 +4695,7 @@ The eigenvectors are the shapes of the normal modes. The two coupled masses of t
 > **Watch out.** The diagonal entries alone are not the normal frequencies unless $k_{12} = 0$; and remember the square root, $\\omega = \\sqrt{\\lambda/m}$.`,
     `对质量都为 $m$ 的两个坐标，在极小值附近势能为
 
-$$U \\approx U_0 + \\tfrac12\\left(k_{11}\\xi_1^2 + 2k_{12}\\xi_1\\xi_2 + k_{22}\\xi_2^2\\right), \\qquad k_{ij} = \\frac{\\partial^2U}{\\partial q_i\\,\\partial q_j}，$$
+$$U \\approx U_0 + \\tfrac12\\left(k_{11}\\xi_1^2 + 2k_{12}\\xi_1\\xi_2 + k_{22}\\xi_2^2\\right), \\qquad k_{ij} = \\frac{\\partial^2U}{\\partial q_i\\,\\partial q_j}$$
 
 运动方程为 $m\\ddot{\\boldsymbol\\xi} = -\\mathsf K\\boldsymbol\\xi$。简正频率由矩阵 $\\mathsf K$（**黑塞矩阵**）的本征值给出：
 

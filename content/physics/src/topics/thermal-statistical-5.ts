@@ -135,7 +135,7 @@ $$W = nR(T_h - T_c)\\ln r.$$
 > **Watch out.** The logarithm is **natural**, and it is of the volume ratio $r$, the same on both isotherms.`,
     `两个等容过程不做功，所以净功是两个等温过程之差：
 
-$$W = nR(T_h - T_c)\\ln r。$$
+$$W = nR(T_h - T_c)\\ln r$$
 
 > **注意。** 对数是**自然**对数，取的是体积比 $r$，两条等温线上相同。`,
   ),
@@ -164,7 +164,7 @@ $$W = nR(T_h - T_c)\\ln r。$$
       ],
       reason: t(
         `$$W = nR(T_h - T_c)\\ln r = ${n} \\times 8.314 \\times ${th - tc} \\times \\ln ${r} = ${qv(work, "J")}.$$`,
-        `$$W = nR(T_h - T_c)\\ln r = ${n} \\times 8.314 \\times ${th - tc} \\times \\ln ${r} = ${qv(work, "J")}。$$`,
+        `$$W = nR(T_h - T_c)\\ln r = ${n} \\times 8.314 \\times ${th - tc} \\times \\ln ${r} = ${qv(work, "J")}$$`,
       ),
       check: t(
         `The hot isotherm takes in $${sh(qIso)}\\ \\mathrm{J}$ and the cold one gives out $${sh(qIso - work)}\\ \\mathrm{J}$; their difference is the work. ✓`,
@@ -186,7 +186,7 @@ $$\\eta = \\frac{nR(T_h - T_c)\\ln r}{nRT_h\\ln r + \\frac{3}{2}nR(T_h - T_c)}.$
 > **Watch out.** The warming is at constant **volume**, so it takes $C_V$, not $C_P$.`,
     `有理想回热器时，高温热源只提供 $nRT_h\\ln r$，效率等于卡诺效率 $1 - \\frac{T_c}{T_h}$。没有回热器时，高温热源还要在过程 4 中加热气体，需 $nC_V(T_h - T_c)$，氦气 $C_V = \\frac{3}{2}R$：
 
-$$\\eta = \\frac{nR(T_h - T_c)\\ln r}{nRT_h\\ln r + \\frac{3}{2}nR(T_h - T_c)}。$$
+$$\\eta = \\frac{nR(T_h - T_c)\\ln r}{nRT_h\\ln r + \\frac{3}{2}nR(T_h - T_c)}$$
 
 > **注意。** 加热是在**等容**下进行的，所以用 $C_V$，不是 $C_P$。`,
   ),
@@ -224,7 +224,7 @@ $$\\eta = \\frac{nR(T_h - T_c)\\ln r}{nRT_h\\ln r + \\frac{3}{2}nR(T_h - T_c)}�
 $$\\eta = \\frac{${sh(work)}}{${sh(qIso)} + ${sh(regen)}} = ${qv(value, "%")}.$$`,
         `$W = ${sh(work)}\\ \\mathrm{J}$；高温热源提供 $nRT_h\\ln r = ${sh(qIso)}\\ \\mathrm{J}$ 和 $\\frac{3}{2}nR(T_h - T_c) = ${sh(regen)}\\ \\mathrm{J}$，所以
 
-$$\\eta = \\frac{${sh(work)}}{${sh(qIso)} + ${sh(regen)}} = ${qv(value, "%")}。$$`,
+$$\\eta = \\frac{${sh(work)}}{${sh(qIso)} + ${sh(regen)}} = ${qv(value, "%")}$$`,
       ),
       check: t(
         `It is below the Carnot efficiency $1 - \\frac{${tc}}{${th}} = ${sh((1 - tc / th) * 100)}\\%$, which a perfect regenerator would reach. ✓`,
@@ -275,7 +275,7 @@ $$Q_{\\mathrm{reg}} = nC_V(T_h - T_c) = \\frac{3}{2}nR(T_h - T_c)$$
       ],
       reason: t(
         `$$Q_{\\mathrm{reg}} = \\frac{3}{2}nR(T_h - T_c) = 1.5 \\times ${n} \\times 8.314 \\times ${th - tc} = ${qv(regen, "J")}.$$`,
-        `$$Q_{\\mathrm{reg}} = \\frac{3}{2}nR(T_h - T_c) = 1.5 \\times ${n} \\times 8.314 \\times ${th - tc} = ${qv(regen, "J")}。$$`,
+        `$$Q_{\\mathrm{reg}} = \\frac{3}{2}nR(T_h - T_c) = 1.5 \\times ${n} \\times 8.314 \\times ${th - tc} = ${qv(regen, "J")}$$`,
       ),
       check: t(
         `It is $${sh(regen / work)}$ times the work of a cycle: without the regenerator this much more heat would have to come from the hot side every cycle. ✓`,
@@ -321,7 +321,7 @@ $$x = r_p^{(\\gamma - 1)/\\gamma},$$
 with $\\gamma = 1.4$ for air. The turbine drives the compressor and what is left over is the useful work.`,
   `**燃气轮机**按**布雷顿循环**工作：空气被绝热压缩，在燃烧室中等压加热，在涡轮中绝热膨胀，再等压冷却（喷气发动机中是排入大气）。设压比 $r_p = \\frac{P_2}{P_1}$，每个绝热过程使温度改变的倍数为
 
-$$x = r_p^{(\\gamma - 1)/\\gamma}，$$
+$$x = r_p^{(\\gamma - 1)/\\gamma}$$
 
 空气 $\\gamma = 1.4$。涡轮带动压气机，余下的才是有用功。`,
 );
@@ -359,7 +359,7 @@ It depends only on the pressure ratio, which is why engines push $r_p$ ever high
 > **Watch out.** The exponent is $\\frac{\\gamma - 1}{\\gamma}$ for a pressure ratio, not $\\gamma - 1$, which belongs to a volume ratio.`,
     `热量以 $c_P(T_3 - T_2)$ 进入，以 $c_P(T_4 - T_1)$ 离开，两条绝热线使温度改变同样的倍数 $x$，所以 $T_4 - T_1 = \\frac{T_3 - T_2}{x}$：
 
-$$\\eta = 1 - \\frac{1}{x} = 1 - r_p^{-(\\gamma - 1)/\\gamma}。$$
+$$\\eta = 1 - \\frac{1}{x} = 1 - r_p^{-(\\gamma - 1)/\\gamma}$$
 
 它只取决于压比，所以发动机不断提高 $r_p$。
 
@@ -391,7 +391,7 @@ $$\\eta = 1 - \\frac{1}{x} = 1 - r_p^{-(\\gamma - 1)/\\gamma}。$$
 $$\\eta = 1 - \\frac{1}{${sh(x, 4)}} = ${qv(value, "%")}.$$`,
         `$x = ${rp}^{0.4/1.4} = ${sh(x, 4)}$，所以
 
-$$\\eta = 1 - \\frac{1}{${sh(x, 4)}} = ${qv(value, "%")}。$$`,
+$$\\eta = 1 - \\frac{1}{${sh(x, 4)}} = ${qv(value, "%")}$$`,
       ),
       check: t(
         `It is below Carnot's $1 - \\frac{${t1}}{${t3}} = ${sh((1 - t1 / t3) * 100)}\\%$, as it must be. ✓`,
@@ -415,7 +415,7 @@ Fuel then heats it from $T_2$, not from $T_1$.
 > **Watch out.** Use kelvins, and the exponent $\\frac{\\gamma - 1}{\\gamma} = 0.286$.`,
     `对绝热压缩，$TP^{(1 - \\gamma)/\\gamma}$ 保持不变，所以空气离开压气机时
 
-$$T_2 = T_1\\,r_p^{(\\gamma - 1)/\\gamma}。$$
+$$T_2 = T_1\\,r_p^{(\\gamma - 1)/\\gamma}$$
 
 燃料再从 $T_2$ 而不是 $T_1$ 开始加热它。
 
@@ -439,7 +439,7 @@ $$T_2 = T_1\\,r_p^{(\\gamma - 1)/\\gamma}。$$
       ],
       reason: t(
         `$$T_2 = T_1\\,r_p^{0.4/1.4} = ${t1} \\times ${rp}^{0.286} = ${t1} \\times ${sh(x, 4)} = ${qv(value, "K")}.$$`,
-        `$$T_2 = T_1\\,r_p^{0.4/1.4} = ${t1} \\times ${rp}^{0.286} = ${t1} \\times ${sh(x, 4)} = ${qv(value, "K")}。$$`,
+        `$$T_2 = T_1\\,r_p^{0.4/1.4} = ${t1} \\times ${rp}^{0.286} = ${t1} \\times ${sh(x, 4)} = ${qv(value, "K")}$$`,
       ),
       check: t(
         `The pressure rises $${rp}$-fold, so the volume falls by $\\frac{${rp}}{${sh(x, 4)}} = ${sh(rp / x)}$, and $PV \\propto T$ grows by $${sh(x, 4)}$. ✓`,
@@ -463,7 +463,7 @@ Often close to half the turbine's work goes back into the compressor; that is wh
 > **Watch out.** The compressor works between $T_1$ and $T_2$, the turbine between $T_3$ and $T_4$: the ratio is not simply $\\frac{T_1}{T_3}$.`,
     `每千克空气，压气机耗功 $c_P(T_2 - T_1) = c_PT_1(x - 1)$，涡轮做功 $c_P(T_3 - T_4) = c_PT_3\\left(1 - \\frac{1}{x}\\right)$。二者之比即**回功比**：
 
-$$\\frac{W_{\\mathrm{comp}}}{W_{\\mathrm{turb}}} = \\frac{T_1\\,x}{T_3}。$$
+$$\\frac{W_{\\mathrm{comp}}}{W_{\\mathrm{turb}}} = \\frac{T_1\\,x}{T_3}$$
 
 涡轮的功常有近一半回到压气机；所以燃气轮机要等到有了耐高温、高效率的涡轮才能运转。
 
@@ -495,7 +495,7 @@ $$\\frac{W_{\\mathrm{comp}}}{W_{\\mathrm{turb}}} = \\frac{T_1\\,x}{T_3}。$$
 $$\\frac{W_{\\mathrm{comp}}}{W_{\\mathrm{turb}}} = \\frac{${t1} \\times ${sh(x, 4)}}{${t3}} = ${qv(value, "%")}.$$`,
         `$x = ${rp}^{0.4/1.4} = ${sh(x, 4)}$，所以
 
-$$\\frac{W_{\\mathrm{comp}}}{W_{\\mathrm{turb}}} = \\frac{${t1} \\times ${sh(x, 4)}}{${t3}} = ${qv(value, "%")}。$$`,
+$$\\frac{W_{\\mathrm{comp}}}{W_{\\mathrm{turb}}} = \\frac{${t1} \\times ${sh(x, 4)}}{${t3}} = ${qv(value, "%")}$$`,
       ),
       check: t(
         `Per unit $c_P$: the compressor takes $${sh(t1 * (x - 1))}\\ \\mathrm{K}$ of temperature rise, the turbine gives $${sh(t3 * (1 - 1 / x))}\\ \\mathrm{K}$ of temperature drop; their ratio is the same. ✓`,
@@ -574,7 +574,7 @@ For carbon monoxide $w = 2$ gives $R\\ln 2 = 5.76\\ \\mathrm{J/(mol \\cdot K)}$,
 > **Watch out.** The logarithm of $w^{N}$ is $N\\ln w$: entropy is **proportional** to the amount, with $\\ln w$, not $w$.`,
     `如果 $N$ 个分子中每一个都能独立地冻结成 $w$ 种排列之一，则 $\\Omega_0 = w^{N}$，
 
-$$S_0 = k\\ln w^{N} = Nk\\ln w = nR\\ln w。$$
+$$S_0 = k\\ln w^{N} = Nk\\ln w = nR\\ln w$$
 
 对一氧化碳，$w = 2$ 给出 $R\\ln 2 = 5.76\\ \\mathrm{J/(mol \\cdot K)}$，与测得的 $4.6$ 接近。对冰，氢键的规则使 $w \\approx \\frac{3}{2}$，这是鲍林证明的。
 
@@ -602,7 +602,7 @@ $$S_0 = k\\ln w^{N} = Nk\\ln w = nR\\ln w。$$
       ].filter((m) => m.why.en !== ""),
       reason: t(
         `$$S_0 = nR\\ln w = ${n} \\times 8.314 \\times \\ln ${w} = ${qv(value, "J/K")}.$$`,
-        `$$S_0 = nR\\ln w = ${n} \\times 8.314 \\times \\ln ${w} = ${qv(value, "J/K")}。$$`,
+        `$$S_0 = nR\\ln w = ${n} \\times 8.314 \\times \\ln ${w} = ${qv(value, "J/K")}$$`,
       ),
       check: t(
         `Per mole it is $R\\ln ${w} = ${sh(R_GAS * Math.log(w))}\\ \\mathrm{J/(mol \\cdot K)}$, a few joules per kelvin, the size residual entropies have when they are measured. ✓`,
@@ -644,11 +644,11 @@ $$\\Delta S = \\frac{a}{3}\\left(T_2^{3} - T_1^{3}\\right).$$
 > **Watch out.** $C$ is not constant here: do not use $C\\ln\\frac{T_2}{T_1}$.`,
     `低温下绝缘固体的 $C = aT^{3}$（德拜）。从 $T = 0$ 时的 $S = 0$ 出发，
 
-$$S(T) = \\int_0^{T}\\frac{aT'^{3}}{T'}\\,dT' = \\frac{aT^{3}}{3} = \\frac{C(T)}{3}，$$
+$$S(T) = \\int_0^{T}\\frac{aT'^{3}}{T'}\\,dT' = \\frac{aT^{3}}{3} = \\frac{C(T)}{3}$$
 
 从 $T_1$ 加热到 $T_2$ 增加
 
-$$\\Delta S = \\frac{a}{3}\\left(T_2^{3} - T_1^{3}\\right)。$$
+$$\\Delta S = \\frac{a}{3}\\left(T_2^{3} - T_1^{3}\\right)$$
 
 > **注意。** 这里 $C$ 不是常数：不能用 $C\\ln\\frac{T_2}{T_1}$。`,
   ),
@@ -678,7 +678,7 @@ $$\\Delta S = \\frac{a}{3}\\left(T_2^{3} - T_1^{3}\\right)。$$
 $$\\Delta S = \\frac{${sh(a)}}{3}\\left(${t2}^{3} - ${t1}^{3}\\right) = ${qv(value, "J/(mol·K)")}.$$`,
         `$a = \\frac{${c1}}{${t1}^{3}} = ${sh(a)}\\ \\mathrm{J/(mol \\cdot K^4)}$，所以
 
-$$\\Delta S = \\frac{${sh(a)}}{3}\\left(${t2}^{3} - ${t1}^{3}\\right) = ${qv(value, "J/(mol·K)")}。$$`,
+$$\\Delta S = \\frac{${sh(a)}}{3}\\left(${t2}^{3} - ${t1}^{3}\\right) = ${qv(value, "J/(mol·K)")}$$`,
       ),
       check: t(
         `At $${t2}\\ \\mathrm{K}$ the heat capacity has grown to $${sh(a * t2 ** 3)}\\ \\mathrm{J/(mol \\cdot K)}$; the rise is a third of the change in $C$, $\\frac{${sh(a * t2 ** 3)} - ${c1}}{3}$. ✓`,
@@ -718,7 +718,7 @@ The third law demands that this entropy be removed as $T \\to 0$: the spins must
 > **Watch out.** There are $2J + 1$ states, not $2J$ or $J$: a spin-$\\frac{1}{2}$ has two.`,
     `在远高于有序化温度的顺磁盐中，每个离子的磁矩可以几乎等概率地取 $2J + 1$ 种取向之一，所以自旋带有
 
-$$S = nR\\ln(2J + 1)。$$
+$$S = nR\\ln(2J + 1)$$
 
 第三定律要求这部分熵在 $T \\to 0$ 时被消除：自旋必须有序化，它们确实会在由微弱相互作用决定的温度下有序化。**绝热去磁**正是消耗这部分熵把样品冷却到 $1\\ \\mathrm{K}$ 以下。
 
@@ -746,7 +746,7 @@ $$S = nR\\ln(2J + 1)。$$
       ].filter((m) => m.why.en !== ""),
       reason: t(
         `$$S = nR\\ln(2J + 1) = ${n} \\times 8.314 \\times \\ln ${2 * j + 1} = ${qv(value, "J/K")}.$$`,
-        `$$S = nR\\ln(2J + 1) = ${n} \\times 8.314 \\times \\ln ${2 * j + 1} = ${qv(value, "J/K")}。$$`,
+        `$$S = nR\\ln(2J + 1) = ${n} \\times 8.314 \\times \\ln ${2 * j + 1} = ${qv(value, "J/K")}$$`,
       ),
       check: t(
         `Per mole that is $${sh(R_GAS * Math.log(2 * j + 1))}\\ \\mathrm{J/(mol \\cdot K)}$, far more than the lattice holds at a few kelvin, which is why the spins dominate a demagnetization refrigerator. ✓`,
@@ -795,7 +795,7 @@ $$C = R\\,\\frac{x^{2}e^{x}}{\\left(e^{x} + 1\\right)^{2}}.$$
 It is small at low $T$, when hardly any system can be excited, and small at high $T$, when the two levels are already equally filled. In between it has a peak, the **Schottky anomaly**, seen in salts with split levels and in nuclear spins.`,
   `能级为 $0$ 和 $\\varepsilon$ 的二能级系统，平均能量为 $\\bar E = \\frac{\\varepsilon}{e^{\\varepsilon/kT} + 1}$。对 $T$ 求导，记 $x = \\frac{\\varepsilon}{kT}$，得摩尔热容
 
-$$C = R\\,\\frac{x^{2}e^{x}}{\\left(e^{x} + 1\\right)^{2}}。$$
+$$C = R\\,\\frac{x^{2}e^{x}}{\\left(e^{x} + 1\\right)^{2}}$$
 
 低温时几乎没有系统能被激发，它很小；高温时两个能级已经填充得一样多，它也很小。两者之间有一个峰，即**肖特基反常**，在能级劈裂的盐和核自旋中都能看到。`,
 );
@@ -855,7 +855,7 @@ const schottkyHeatKP = quantityKP(
 $$C = 8.314 \\times \\frac{${sh(x, 4)}^{2} \\times e^{${sh(x, 4)}}}{\\left(e^{${sh(x, 4)}} + 1\\right)^{2}} = ${qv(value, "J/(mol·K)")}.$$`,
         `$x = \\frac{${eps} \\times 10^{-3}}{8.617 \\times 10^{-5} \\times ${temp}} = ${sh(x, 4)}$，所以
 
-$$C = 8.314 \\times \\frac{${sh(x, 4)}^{2} \\times e^{${sh(x, 4)}}}{\\left(e^{${sh(x, 4)}} + 1\\right)^{2}} = ${qv(value, "J/(mol·K)")}。$$`,
+$$C = 8.314 \\times \\frac{${sh(x, 4)}^{2} \\times e^{${sh(x, 4)}}}{\\left(e^{${sh(x, 4)}} + 1\\right)^{2}} = ${qv(value, "J/(mol·K)")}$$`,
       ),
       check: t(
         `The greatest possible value, at the peak, is $0.439R = 3.65\\ \\mathrm{J/(mol \\cdot K)}$; here $x = ${sh(x, 3)}$ ${Math.abs(x - X_PEAK) < 0.5 ? "is near the peak's 2.40" : x > X_PEAK ? "is above the peak's 2.40, on the cold side" : "is below the peak's 2.40, on the warm side"}. ✓`,
@@ -879,7 +879,7 @@ where $C = 0.439R$. Measuring where the peak lies gives the splitting $\\varepsi
 > **Watch out.** The peak is not at $kT = \\varepsilon$: it comes at well under half that temperature.`,
     `令 $\\frac{dC}{dx} = 0$ 得 $x\\tanh\\frac{x}{2} = 2$，其根为 $x = 2.40$。所以峰值出现在
 
-$$T_{\\mathrm{peak}} = \\frac{\\varepsilon}{2.40\\,k} = 0.417\\,\\frac{\\varepsilon}{k}，$$
+$$T_{\\mathrm{peak}} = \\frac{\\varepsilon}{2.40\\,k} = 0.417\\,\\frac{\\varepsilon}{k}$$
 
 此时 $C = 0.439R$。测出峰的位置就得到劈裂 $\\varepsilon$。
 
@@ -911,7 +911,7 @@ $$T_{\\mathrm{peak}} = \\frac{\\varepsilon}{2.40\\,k} = 0.417\\,\\frac{\\varepsi
 $$T_{\\mathrm{peak}} = \\frac{${sh(scale, 4)}}{2.40} = ${qv(value, "K")}.$$`,
         `$\\frac{\\varepsilon}{k} = \\frac{${eps} \\times 10^{-3}}{8.617 \\times 10^{-5}} = ${sh(scale, 4)}\\ \\mathrm{K}$，所以
 
-$$T_{\\mathrm{peak}} = \\frac{${sh(scale, 4)}}{2.40} = ${qv(value, "K")}。$$`,
+$$T_{\\mathrm{peak}} = \\frac{${sh(scale, 4)}}{2.40} = ${qv(value, "K")}$$`,
       ),
       check: t(
         `At $x = 2.40$: $x\\tanh\\frac{x}{2} = 2.40 \\times ${sh(Math.tanh(X_PEAK / 2), 4)} = ${sh(X_PEAK * Math.tanh(X_PEAK / 2), 4)}$. ✓`,
@@ -951,7 +951,7 @@ For two single levels that is $R\\ln 2$ per mole. Measuring the area under $\\fr
 > **Watch out.** The lower level's states are already open at low temperature: divide by $g_0$.`,
     `远低于峰值时，每个离子都处在有 $g_0$ 个态的下能级；远高于峰值时，全部 $g_0 + g_1$ 个态等概率。所以经过反常增加
 
-$$\\Delta S = \\int\\frac{C}{T}\\,dT = nR\\ln\\frac{g_0 + g_1}{g_0}。$$
+$$\\Delta S = \\int\\frac{C}{T}\\,dT = nR\\ln\\frac{g_0 + g_1}{g_0}$$
 
 对两个非简并能级，每摩尔为 $R\\ln 2$。测量 $\\frac{C}{T}$ 曲线下的面积就能数出态数。
 
@@ -983,7 +983,7 @@ $$\\Delta S = \\int\\frac{C}{T}\\,dT = nR\\ln\\frac{g_0 + g_1}{g_0}。$$
       ],
       reason: t(
         `$$\\Delta S = nR\\ln\\frac{g_0 + g_1}{g_0} = ${n} \\times 8.314 \\times \\ln\\frac{${g0 + g1}}{${g0}} = ${qv(value, "J/K")}.$$`,
-        `$$\\Delta S = nR\\ln\\frac{g_0 + g_1}{g_0} = ${n} \\times 8.314 \\times \\ln\\frac{${g0 + g1}}{${g0}} = ${qv(value, "J/K")}。$$`,
+        `$$\\Delta S = nR\\ln\\frac{g_0 + g_1}{g_0} = ${n} \\times 8.314 \\times \\ln\\frac{${g0 + g1}}{${g0}} = ${qv(value, "J/K")}$$`,
       ),
       check: t(
         `The states open to each ion grow from $${g0}$ to $${g0 + g1}$, a factor of $${sh((g0 + g1) / g0)}$; the entropy grows by $k$ times its logarithm per ion. ✓`,
@@ -1031,11 +1031,11 @@ with $E_a$ per mole and $A$ nearly independent of temperature. Comparing two tem
 $$\\frac{k_2}{k_1} = \\exp\\left[\\frac{E_a}{R}\\left(\\frac{1}{T_1} - \\frac{1}{T_2}\\right)\\right].$$`,
   `只有当碰撞的分子之间至少具有**活化能** $E_a$ 时，反应才会发生。玻尔兹曼因子给出这样的分子所占的比例，所以速率常数服从**阿伦尼乌斯定律**
 
-$$k = A\\,e^{-E_a/RT}，$$
+$$k = A\\,e^{-E_a/RT}$$
 
 $E_a$ 按每摩尔计，$A$ 几乎与温度无关。比较两个温度可消去 $A$：
 
-$$\\frac{k_2}{k_1} = \\exp\\left[\\frac{E_a}{R}\\left(\\frac{1}{T_1} - \\frac{1}{T_2}\\right)\\right]。$$`,
+$$\\frac{k_2}{k_1} = \\exp\\left[\\frac{E_a}{R}\\left(\\frac{1}{T_1} - \\frac{1}{T_2}\\right)\\right]$$`,
 );
 
 /** rateCases are an activation energy in kJ/mol and two temperatures in °C. */
@@ -1101,7 +1101,7 @@ const rateRatioKP = quantityKP(
 $$\\frac{k_2}{k_1} = \\exp\\left[\\frac{${ea * 1000}}{8.314}\\left(\\frac{1}{${sh(kelvin(c1), 5)}} - \\frac{1}{${sh(kelvin(c2), 5)}}\\right)\\right] = e^{${sh(Math.log(value), 4)}} = ${qv(value, "")}.$$`,
         `$T_1 = ${sh(kelvin(c1), 5)}\\ \\mathrm{K}$，$T_2 = ${sh(kelvin(c2), 5)}\\ \\mathrm{K}$，所以
 
-$$\\frac{k_2}{k_1} = \\exp\\left[\\frac{${ea * 1000}}{8.314}\\left(\\frac{1}{${sh(kelvin(c1), 5)}} - \\frac{1}{${sh(kelvin(c2), 5)}}\\right)\\right] = e^{${sh(Math.log(value), 4)}} = ${qv(value, "")}。$$`,
+$$\\frac{k_2}{k_1} = \\exp\\left[\\frac{${ea * 1000}}{8.314}\\left(\\frac{1}{${sh(kelvin(c1), 5)}} - \\frac{1}{${sh(kelvin(c2), 5)}}\\right)\\right] = e^{${sh(Math.log(value), 4)}} = ${qv(value, "")}$$`,
       ),
       check: t(
         `A larger activation energy makes the rate more sensitive: at $${ea / 2}\\ \\mathrm{kJ/mol}$ the same warming would give only $${sh(arrhenius(ea / 2, c1, c2))}$, the square root. ✓`,
@@ -1141,7 +1141,7 @@ On an **Arrhenius plot** of $\\ln k$ against $\\frac{1}{T}$ the points fall on a
 > **Watch out.** Natural logarithm, and kelvins in $\\frac{1}{T}$.`,
     `对比值取对数并解出 $E_a$：
 
-$$E_a = \\frac{R\\ln\\frac{k_2}{k_1}}{\\frac{1}{T_1} - \\frac{1}{T_2}}。$$
+$$E_a = \\frac{R\\ln\\frac{k_2}{k_1}}{\\frac{1}{T_1} - \\frac{1}{T_2}}$$
 
 在 $\\ln k$ 对 $\\frac{1}{T}$ 的**阿伦尼乌斯图**上，各点落在斜率为 $-\\frac{E_a}{R}$ 的直线上；这是两点的版本。
 
@@ -1169,7 +1169,7 @@ $$E_a = \\frac{R\\ln\\frac{k_2}{k_1}}{\\frac{1}{T_1} - \\frac{1}{T_2}}。$$
 $$E_a = \\frac{8.314 \\times \\ln ${f}}{${sh(inv)}} = ${sh(value * 1000)}\\ \\mathrm{J/mol} = ${qv(value, "kJ/mol")}.$$`,
         `$\\frac{1}{T_1} - \\frac{1}{T_2} = \\frac{1}{${sh(kelvin(c1), 5)}} - \\frac{1}{${sh(kelvin(c2), 5)}} = ${sh(inv)}\\ \\mathrm{K^{-1}}$，所以
 
-$$E_a = \\frac{8.314 \\times \\ln ${f}}{${sh(inv)}} = ${sh(value * 1000)}\\ \\mathrm{J/mol} = ${qv(value, "kJ/mol")}。$$`,
+$$E_a = \\frac{8.314 \\times \\ln ${f}}{${sh(inv)}} = ${sh(value * 1000)}\\ \\mathrm{J/mol} = ${qv(value, "kJ/mol")}$$`,
       ),
       check: t(
         `Put back: $\\exp\\left[\\frac{${sh(value * 1000)}}{8.314} \\times ${sh(inv)}\\right] = ${sh(Math.exp(((value * 1000) / R_GAS) * inv))}$, the given ratio. ✓`,
@@ -1209,7 +1209,7 @@ This is why refrigeration works, and why drug makers test stability at raised te
 > **Watch out.** A faster rate means a **shorter** time: divide by the rate ratio, do not multiply.`,
     `需要时间 $t$ 才达到某一固定程度（如变质）的过程，其速率与 $\\frac{1}{t}$ 成正比。所以
 
-$$\\frac{t_2}{t_1} = \\frac{k_1}{k_2} = \\exp\\left[-\\frac{E_a}{R}\\left(\\frac{1}{T_1} - \\frac{1}{T_2}\\right)\\right]。$$
+$$\\frac{t_2}{t_1} = \\frac{k_1}{k_2} = \\exp\\left[-\\frac{E_a}{R}\\left(\\frac{1}{T_1} - \\frac{1}{T_2}\\right)\\right]$$
 
 这就是冷藏有效的原因，也是药厂用升温测试稳定性来预测保质期的依据。
 
@@ -1241,7 +1241,7 @@ $$\\frac{t_2}{t_1} = \\frac{k_1}{k_2} = \\exp\\left[-\\frac{E_a}{R}\\left(\\frac
 $$t_2 = \\frac{${life}}{${sh(ratio)}} = ${qv(value, "h")}.$$`,
         `速率变为原来的 $\\exp\\left[\\frac{${ea * 1000}}{8.314}\\left(\\frac{1}{${sh(kelvin(c1), 5)}} - \\frac{1}{${sh(kelvin(c2), 5)}}\\right)\\right] = ${sh(ratio)}$ 倍，所以
 
-$$t_2 = \\frac{${life}}{${sh(ratio)}} = ${qv(value, "h")}。$$`,
+$$t_2 = \\frac{${life}}{${sh(ratio)}} = ${qv(value, "h")}$$`,
       ),
       check: t(
         `${c2 > c1 ? "Warmer, so it spoils sooner" : "Colder, so it keeps longer"}: $${sh(value)}\\ \\mathrm{h}$ against $${life}\\ \\mathrm{h}$. ✓`,
@@ -1323,7 +1323,7 @@ Perrin measured such heights in 1908 for resin spheres in water, and from them g
 > **Watch out.** Use the density **difference**: buoyancy cancels most of the weight. And cube the radius, not the diameter.`,
     `对半径为 $a$ 的小球，
 
-$$h = \\frac{kT}{\\frac{4}{3}\\pi a^{3}(\\rho_p - \\rho_f)g}。$$
+$$h = \\frac{kT}{\\frac{4}{3}\\pi a^{3}(\\rho_p - \\rho_f)g}$$
 
 佩兰在 1908 年测量了水中树脂小球的这一高度，并由此得到玻尔兹曼常量和阿伏伽德罗常数。
 
@@ -1359,7 +1359,7 @@ $$h = \\frac{kT}{\\frac{4}{3}\\pi a^{3}(\\rho_p - \\rho_f)g}。$$
 $$h = \\frac{1.381 \\times 10^{-23} \\times ${temp}}{${sh(vol * (rho - 1000))} \\times 9.8} = ${sh(value * 1e-6)}\\ \\mathrm{m} = ${qv(value, "µm")}.$$`,
         `$m_{\\mathrm{eff}} = \\frac{4}{3}\\pi(${a} \\times 10^{-6})^{3} \\times ${rho - 1000} = ${sh(vol * (rho - 1000))}\\ \\mathrm{kg}$，所以
 
-$$h = \\frac{1.381 \\times 10^{-23} \\times ${temp}}{${sh(vol * (rho - 1000))} \\times 9.8} = ${sh(value * 1e-6)}\\ \\mathrm{m} = ${qv(value, "µm")}。$$`,
+$$h = \\frac{1.381 \\times 10^{-23} \\times ${temp}}{${sh(vol * (rho - 1000))} \\times 9.8} = ${sh(value * 1e-6)}\\ \\mathrm{m} = ${qv(value, "µm")}$$`,
       ),
       check: t(
         `Lifting one sphere through $h$ against its effective weight takes $m_{\\mathrm{eff}}gh = ${sh(vol * (rho - 1000) * G_SED * value * 1e-6)}\\ \\mathrm{J}$, which is $kT$. Large or dense particles settle in a thin layer; small ones stay spread. ✓`,
@@ -1399,7 +1399,7 @@ The exponent is the molecule's kinetic energy at the wall's speed over $kT$.
 > **Watch out.** The centrifugal potential is $\\frac{1}{2}m\\omega^{2}r^{2}$, with the $\\frac{1}{2}$, and $M$ is in kg/mol.`,
     `器壁处 $\\omega r = v$ 即器壁的速率，所以器壁处与轴线处的压强之比为
 
-$$\\frac{P_{\\mathrm{wall}}}{P_{\\mathrm{axis}}} = \\exp\\frac{Mv^{2}}{2RT}。$$
+$$\\frac{P_{\\mathrm{wall}}}{P_{\\mathrm{axis}}} = \\exp\\frac{Mv^{2}}{2RT}$$
 
 指数是分子以器壁速率运动的动能与 $kT$ 之比。
 
@@ -1425,7 +1425,7 @@ $$\\frac{P_{\\mathrm{wall}}}{P_{\\mathrm{axis}}} = \\exp\\frac{Mv^{2}}{2RT}。$$
         `$$\\frac{Mv^{2}}{2RT} = \\frac{${molar} \\times ${v}^{2}}{2 \\times 8.314 \\times ${temp}} = ${sh(expo, 4)},$$
 
 so the ratio is $e^{${sh(expo, 4)}} = ${qv(value, "")}$.`,
-        `$$\\frac{Mv^{2}}{2RT} = \\frac{${molar} \\times ${v}^{2}}{2 \\times 8.314 \\times ${temp}} = ${sh(expo, 4)}，$$
+        `$$\\frac{Mv^{2}}{2RT} = \\frac{${molar} \\times ${v}^{2}}{2 \\times 8.314 \\times ${temp}} = ${sh(expo, 4)}$$
 
 所以比值为 $e^{${sh(expo, 4)}} = ${qv(value, "")}$。`,
       ),
@@ -1467,7 +1467,7 @@ For uranium hexafluoride, $^{235}\\mathrm{UF_6}$ and $^{238}\\mathrm{UF_6}$ diff
 > **Watch out.** Only the **difference** of molar masses enters.`,
     `摩尔质量为 $M_1 < M_2$ 的两种同位素各自服从玻尔兹曼规律，所以轴线处轻、重同位素之比与器壁处相比，提高了**分离因子**
 
-$$\\alpha = \\exp\\frac{(M_2 - M_1)v^{2}}{2RT}。$$
+$$\\alpha = \\exp\\frac{(M_2 - M_1)v^{2}}{2RT}$$
 
 对六氟化铀，$^{235}\\mathrm{UF_6}$ 与 $^{238}\\mathrm{UF_6}$ 的摩尔质量相差 $0.003\\ \\mathrm{kg/mol}$。与因子固定为 $\\sqrt{\\frac{352}{349}} = 1.0043$ 的泻流法不同，离心机转得越快分离越好。
 
@@ -1501,7 +1501,7 @@ $$\\alpha = \\exp\\frac{(M_2 - M_1)v^{2}}{2RT}。$$
         `$$\\frac{\\Delta M\\,v^{2}}{2RT} = \\frac{0.003 \\times ${v}^{2}}{2 \\times 8.314 \\times ${temp}} = ${sh(expo, 4)},$$
 
 so $\\alpha = e^{${sh(expo, 4)}} = ${qv(value, "", 4)}$.`,
-        `$$\\frac{\\Delta M\\,v^{2}}{2RT} = \\frac{0.003 \\times ${v}^{2}}{2 \\times 8.314 \\times ${temp}} = ${sh(expo, 4)}，$$
+        `$$\\frac{\\Delta M\\,v^{2}}{2RT} = \\frac{0.003 \\times ${v}^{2}}{2 \\times 8.314 \\times ${temp}} = ${sh(expo, 4)}$$
 
 所以 $\\alpha = e^{${sh(expo, 4)}} = ${qv(value, "", 4)}$。`,
       ),
@@ -1549,7 +1549,7 @@ $$\\Phi = \\frac{1}{4}n\\bar v, \\qquad \\bar v = \\sqrt{\\frac{8RT}{\\pi M}}.$$
 If the wall has a hole smaller than the mean free path, molecules leave through it one by one without any flow of the gas as a whole: **effusion**. Faster molecules hit the hole more often, so effusing gas favours light molecules and fast ones.`,
   `数密度为 $n$ 的气体分子撞击器壁单位面积的速率为
 
-$$\\Phi = \\frac{1}{4}n\\bar v, \\qquad \\bar v = \\sqrt{\\frac{8RT}{\\pi M}}。$$
+$$\\Phi = \\frac{1}{4}n\\bar v, \\qquad \\bar v = \\sqrt{\\frac{8RT}{\\pi M}}$$
 
 如果器壁上有比平均自由程还小的孔，分子就一个个地从孔中跑出，气体并没有整体流动：这就是**泻流**。速率快的分子更常撞到孔上，所以泻出的气体偏向轻分子和快分子。`,
 );
@@ -1584,7 +1584,7 @@ and fall to half in $t_{1/2} = \\tau\\ln 2$.
 > **Watch out.** The factor $\\frac{1}{4}$ in the flux: not every molecule moves towards the wall, and those that do strike it at a slant.`,
     `体积为 $V$、开有面积为 $A$ 的小孔的容器，$\\frac{dN}{dt} = -\\frac{1}{4}\\frac{N}{V}\\bar vA$，所以分子数和压强随时间指数衰减，时间常数为
 
-$$\\tau = \\frac{4V}{A\\bar v}，$$
+$$\\tau = \\frac{4V}{A\\bar v}$$
 
 在 $t_{1/2} = \\tau\\ln 2$ 内减半。
 
@@ -1619,7 +1619,7 @@ $$\\tau = \\frac{4 \\times ${litres} \\times 10^{-3}}{${mm2} \\times 10^{-6} \\t
 and $t_{1/2} = \\tau\\ln 2 = ${sh(tau * Math.LN2)}\\ \\mathrm{s} = ${qv(value, "min")}$.`,
         `$\\bar v = \\sqrt{\\frac{8 \\times 8.314 \\times ${temp}}{\\pi \\times ${molar}}} = ${sh(vbar)}\\ \\mathrm{m/s}$，所以
 
-$$\\tau = \\frac{4 \\times ${litres} \\times 10^{-3}}{${mm2} \\times 10^{-6} \\times ${sh(vbar)}} = ${sh(tau)}\\ \\mathrm{s}，$$
+$$\\tau = \\frac{4 \\times ${litres} \\times 10^{-3}}{${mm2} \\times 10^{-6} \\times ${sh(vbar)}} = ${sh(tau)}\\ \\mathrm{s}$$
 
 $t_{1/2} = \\tau\\ln 2 = ${sh(tau * Math.LN2)}\\ \\mathrm{s} = ${qv(value, "min")}$。`,
       ),
@@ -1661,7 +1661,7 @@ Graham found this by experiment in 1846. It enriched uranium for decades: each s
 > **Watch out.** The **lighter** gas effuses faster: its molar mass goes in the denominator of the square root.`,
     `在相同温度和数密度下，两种气体的泻流速率与平均速率成正比，所以
 
-$$\\frac{\\Phi_1}{\\Phi_2} = \\sqrt{\\frac{M_2}{M_1}}。$$
+$$\\frac{\\Phi_1}{\\Phi_2} = \\sqrt{\\frac{M_2}{M_1}}$$
 
 格雷厄姆在 1846 年由实验发现了这一点。它曾用于浓缩铀数十年：通过多孔膜的每一级泻流只能使 $^{235}\\mathrm{UF_6}$ 富集 $0.43\\%$，所以需要成千上万级。
 
@@ -1688,7 +1688,7 @@ $$\\frac{\\Phi_1}{\\Phi_2} = \\sqrt{\\frac{M_2}{M_1}}。$$
       ],
       reason: t(
         `$$\\frac{\\Phi_1}{\\Phi_2} = \\sqrt{\\frac{${m2}}{${m1}}} = ${qv(value, "", 4)}.$$`,
-        `$$\\frac{\\Phi_1}{\\Phi_2} = \\sqrt{\\frac{${m2}}{${m1}}} = ${qv(value, "", 4)}。$$`,
+        `$$\\frac{\\Phi_1}{\\Phi_2} = \\sqrt{\\frac{${m2}}{${m1}}} = ${qv(value, "", 4)}$$`,
       ),
       check: t(
         `${m1 < m2 ? "The lighter gas escapes faster, so the ratio is above 1." : "The first gas is the heavier, so the ratio is below 1."} ✓`,
@@ -1715,7 +1715,7 @@ more than the $\\frac{3}{2}kT$ of the gas inside, which therefore cools as it le
 > **Watch out.** It is $2kT$, not $\\frac{3}{2}kT$: the beam is not a fair sample of the gas.`,
     `快分子到达孔的机会更多，与速率成正比，所以从孔中出来的束流多了一个因子 $v$ 的权重。它的平均动能为
 
-$$\\bar E_{\\mathrm{beam}} = 2kT，$$
+$$\\bar E_{\\mathrm{beam}} = 2kT$$
 
 大于容器内气体的 $\\frac{3}{2}kT$，所以容器内的气体在漏气时会冷却。光谱学和原子钟用的原子束就来自这样的炉子。
 
@@ -1742,7 +1742,7 @@ $$\\bar E_{\\mathrm{beam}} = 2kT，$$
       ],
       reason: t(
         `$$\\bar E_{\\mathrm{beam}} = 2kT = 2 \\times 8.617 \\times 10^{-5} \\times ${temp} = ${sh(value / 1000)}\\ \\mathrm{eV} = ${qv(value, "meV")}.$$`,
-        `$$\\bar E_{\\mathrm{beam}} = 2kT = 2 \\times 8.617 \\times 10^{-5} \\times ${temp} = ${sh(value / 1000)}\\ \\mathrm{eV} = ${qv(value, "meV")}。$$`,
+        `$$\\bar E_{\\mathrm{beam}} = 2kT = 2 \\times 8.617 \\times 10^{-5} \\times ${temp} = ${sh(value / 1000)}\\ \\mathrm{eV} = ${qv(value, "meV")}$$`,
       ),
       check: t(
         `It is $\\frac{4}{3}$ of the oven's mean, $\\frac{3}{2}kT = ${sh(1.5 * K_EV * temp * 1000)}\\ \\mathrm{meV}$. ✓`,
@@ -1794,7 +1794,7 @@ $$(1 - A)S\\pi R^{2} = 4\\pi R^{2}\\sigma T_{\\mathrm{eq}}^{4} \\quad\\Rightarro
 The planet's size cancels. For the Sun, $S = \\frac{1361\\ \\mathrm{W/m^2}}{d^{2}}$ with $d$ in AU.`,
   `距恒星 $d$ 的行星以面积为 $\\pi R^{2}$ 的圆盘吸收阳光，在稳态下又以整个表面 $4\\pi R^{2}$ 像黑体一样辐射出相同的功率。设反照率（被反射的比例）为 $A$，行星处的恒星辐射通量为 $S$，
 
-$$(1 - A)S\\pi R^{2} = 4\\pi R^{2}\\sigma T_{\\mathrm{eq}}^{4} \\quad\\Rightarrow\\quad T_{\\mathrm{eq}} = \\left[\\frac{(1 - A)S}{4\\sigma}\\right]^{1/4}。$$
+$$(1 - A)S\\pi R^{2} = 4\\pi R^{2}\\sigma T_{\\mathrm{eq}}^{4} \\quad\\Rightarrow\\quad T_{\\mathrm{eq}} = \\left[\\frac{(1 - A)S}{4\\sigma}\\right]^{1/4}$$
 
 行星的大小消去了。对太阳，$S = \\frac{1361\\ \\mathrm{W/m^2}}{d^{2}}$，$d$ 以 AU 计。`,
 );
@@ -1861,7 +1861,7 @@ const planetTempKP = quantityKP(
 $$T_{\\mathrm{eq}} = \\left[\\frac{(1 - ${a}) \\times ${sh(s)}}{4 \\times 5.67 \\times 10^{-8}}\\right]^{1/4} = ${qv(value, "K")}.$$`,
         `$S = \\frac{1361}{${d}^{2}} = ${sh(s)}\\ \\mathrm{W/m^2}$，所以
 
-$$T_{\\mathrm{eq}} = \\left[\\frac{(1 - ${a}) \\times ${sh(s)}}{4 \\times 5.67 \\times 10^{-8}}\\right]^{1/4} = ${qv(value, "K")}。$$`,
+$$T_{\\mathrm{eq}} = \\left[\\frac{(1 - ${a}) \\times ${sh(s)}}{4 \\times 5.67 \\times 10^{-8}}\\right]^{1/4} = ${qv(value, "K")}$$`,
       ),
       check: t(
         `It scales as $\\frac{1}{\\sqrt d}$: a dark body at $1\\ \\mathrm{AU}$ would be at $278\\ \\mathrm{K}$, and $\\frac{278 \\times (1 - ${a})^{1/4}}{\\sqrt{${d}}} = ${sh((278.3 * (1 - a) ** 0.25) / Math.sqrt(d))}\\ \\mathrm{K}$. ✓`,
@@ -1901,7 +1901,7 @@ For Earth one layer gives $303\\ \\mathrm{K}$, a little too warm because the rea
 > **Watch out.** Powers add, not temperatures: take the fourth root of $n + 1$.`,
     `最简单的模型中，大气是一层对阳光透明、对红外不透明的气层。它向太空辐射 $\\sigma T_{\\mathrm{eq}}^{4}$，又向地面辐射同样多，所以地面必须辐射 $2\\sigma T_{\\mathrm{eq}}^{4}$。叠放 $n$ 层时，地面辐射 $(n + 1)\\sigma T_{\\mathrm{eq}}^{4}$：
 
-$$T_s = (n + 1)^{1/4}\\,T_{\\mathrm{eq}}。$$
+$$T_s = (n + 1)^{1/4}\\,T_{\\mathrm{eq}}$$
 
 对地球，一层给出 $303\\ \\mathrm{K}$，偏暖了一些，因为真实大气会漏掉部分红外；金星的厚大气相当于几十层。
 
@@ -1942,7 +1942,7 @@ $$T_s = (n + 1)^{1/4}\\,T_{\\mathrm{eq}}。$$
 $$T_s = ${n + 1}^{1/4} \\times ${sh(te)} = ${qv(value, "K")}.$$`,
         `$T_{\\mathrm{eq}} = \\left[\\frac{(1 - ${a}) \\times 1361 / ${d}^{2}}{4\\sigma}\\right]^{1/4} = ${sh(te)}\\ \\mathrm{K}$，所以
 
-$$T_s = ${n + 1}^{1/4} \\times ${sh(te)} = ${qv(value, "K")}。$$`,
+$$T_s = ${n + 1}^{1/4} \\times ${sh(te)} = ${qv(value, "K")}$$`,
       ),
       check: t(
         `The top layer still radiates $\\sigma T_{\\mathrm{eq}}^{4}$ to space, balancing the absorbed sunlight; each layer below is warmer by the same step in $T^{4}$. ✓`,
@@ -1986,7 +1986,7 @@ Astronomers use it to judge whether a planet lies in its star's habitable zone.
 > **Watch out.** $R_*$ and $d$ must be in the same unit: a solar radius is $6.96 \\times 10^{8}\\ \\mathrm{m}$ and an AU $1.496 \\times 10^{11}\\ \\mathrm{m}$.`,
     `对其他恒星，距离 $d$ 处的辐射通量为 $S = \\sigma T_*^{4}\\frac{R_*^{2}}{d^{2}}$，$\\sigma$ 消去：
 
-$$T_{\\mathrm{eq}} = T_*\\sqrt{\\frac{R_*}{2d}}\\,(1 - A)^{1/4}。$$
+$$T_{\\mathrm{eq}} = T_*\\sqrt{\\frac{R_*}{2d}}\\,(1 - A)^{1/4}$$
 
 天文学家用它判断行星是否位于恒星的宜居带内。
 
@@ -2018,7 +2018,7 @@ $$T_{\\mathrm{eq}} = T_*\\sqrt{\\frac{R_*}{2d}}\\,(1 - A)^{1/4}。$$
 $$T_{\\mathrm{eq}} = ${ts}\\sqrt{\\frac{${sh(ratio)}}{2}} \\times (1 - ${a})^{1/4} = ${qv(value, "K")}.$$`,
         `$\\frac{R_*}{d} = \\frac{${rs} \\times 6.96 \\times 10^{8}}{${d} \\times 1.496 \\times 10^{11}} = ${sh(ratio)}$，所以
 
-$$T_{\\mathrm{eq}} = ${ts}\\sqrt{\\frac{${sh(ratio)}}{2}} \\times (1 - ${a})^{1/4} = ${qv(value, "K")}。$$`,
+$$T_{\\mathrm{eq}} = ${ts}\\sqrt{\\frac{${sh(ratio)}}{2}} \\times (1 - ${a})^{1/4} = ${qv(value, "K")}$$`,
       ),
       check: t(
         `For the Sun and Earth the same formula gives $5772\\sqrt{\\frac{0.004652}{2}} \\times 0.7^{1/4} = 255\\ \\mathrm{K}$, as before. ✓`,
@@ -2128,7 +2128,7 @@ const stateCountKP = quantityKP(
 $$N = \\frac{V}{3\\pi^{2}}k^{3} = \\frac{${um3} \\times 10^{-18}}{3\\pi^{2}} \\times (${sh(k2)})^{3/2} = ${qv(value, "")}.$$`,
         `$k^{2} = \\frac{2mE}{\\hbar^{2}} = \\frac{2 \\times 9.109 \\times 10^{-31} \\times ${ev} \\times 1.602 \\times 10^{-19}}{(1.0546 \\times 10^{-34})^{2}} = ${sh(k2)}\\ \\mathrm{m^{-2}}$，所以
 
-$$N = \\frac{V}{3\\pi^{2}}k^{3} = \\frac{${um3} \\times 10^{-18}}{3\\pi^{2}} \\times (${sh(k2)})^{3/2} = ${qv(value, "")}。$$`,
+$$N = \\frac{V}{3\\pi^{2}}k^{3} = \\frac{${um3} \\times 10^{-18}}{3\\pi^{2}} \\times (${sh(k2)})^{3/2} = ${qv(value, "")}$$`,
       ),
       check: t(
         `Per cubic metre that is $${sh(value / vol)}\\ \\mathrm{m^{-3}}$; metals, with $E_F$ of a few eV, hold about $10^{28}$–$10^{29}$ electrons per cubic metre. ✓`,
@@ -2168,7 +2168,7 @@ This tiny fraction is why the electrons of a metal add so little to its heat cap
 > **Watch out.** $g(E_F)$ is $\\frac{3N}{2E_F}$, the slope of $N(E)$, not $\\frac{N}{E_F}$.`,
     `由于 $N \\propto E^{3/2}$，费米能级处的态密度为 $g(E_F) = \\frac{3N}{2E_F}$。只有在 $E_F$ 附近约 $kT$ 范围内的电子能被激发，所以参与的比例为
 
-$$\\frac{g(E_F)\\,kT}{N} = \\frac{3kT}{2E_F}。$$
+$$\\frac{g(E_F)\\,kT}{N} = \\frac{3kT}{2E_F}$$
 
 这个极小的比例说明了为什么金属中的电子对热容贡献如此之小。
 
@@ -2200,7 +2200,7 @@ $$\\frac{g(E_F)\\,kT}{N} = \\frac{3kT}{2E_F}。$$
 $$\\frac{3kT}{2E_F} = \\frac{3 \\times ${sh(kt)}}{2 \\times ${ef}} = ${qv(value, "%")}.$$`,
         `$kT = 8.617 \\times 10^{-5} \\times ${temp} = ${sh(kt)}\\ \\mathrm{eV}$，所以
 
-$$\\frac{3kT}{2E_F} = \\frac{3 \\times ${sh(kt)}}{2 \\times ${ef}} = ${qv(value, "%")}。$$`,
+$$\\frac{3kT}{2E_F} = \\frac{3 \\times ${sh(kt)}}{2 \\times ${ef}} = ${qv(value, "%")}$$`,
       ),
       check: t(
         `The Fermi temperature is $\\frac{E_F}{k} = ${sh(ef / K_EV)}\\ \\mathrm{K}$, far above $${temp}\\ \\mathrm{K}$, so only a small sliver of electrons is thermally active. ✓`,
@@ -2240,7 +2240,7 @@ This count, times the mean energy of each mode, gives Planck's law; laser design
 > **Watch out.** Two polarizations, and $\\nu^{2}$: the number of modes grows steeply with frequency.`,
     `$k$ 到 $k + dk$ 之间的球壳内有 $\\frac{4\\pi k^{2}dk}{(2\\pi)^{3}/V}$ 个格点，两种偏振使之加倍。由 $k = \\frac{2\\pi\\nu}{c}$，
 
-$$dN = \\frac{8\\pi\\nu^{2}V}{c^{3}}\\,d\\nu。$$
+$$dN = \\frac{8\\pi\\nu^{2}V}{c^{3}}\\,d\\nu$$
 
 这个模式数乘以每个模式的平均能量就得到普朗克定律；激光设计者用它判断增益介质能为多少个模式提供能量。
 
@@ -2267,7 +2267,7 @@ $$dN = \\frac{8\\pi\\nu^{2}V}{c^{3}}\\,d\\nu。$$
       ],
       reason: t(
         `$$dN = \\frac{8\\pi\\nu^{2}V\\,d\\nu}{c^{3}} = \\frac{8\\pi \\times (${sh(nu)})^{2} \\times ${sh(vol)} \\times ${sh(dnu)}}{(2.998 \\times 10^{8})^{3}} = ${qv(value, "")}.$$`,
-        `$$dN = \\frac{8\\pi\\nu^{2}V\\,d\\nu}{c^{3}} = \\frac{8\\pi \\times (${sh(nu)})^{2} \\times ${sh(vol)} \\times ${sh(dnu)}}{(2.998 \\times 10^{8})^{3}} = ${qv(value, "")}。$$`,
+        `$$dN = \\frac{8\\pi\\nu^{2}V\\,d\\nu}{c^{3}} = \\frac{8\\pi \\times (${sh(nu)})^{2} \\times ${sh(vol)} \\times ${sh(dnu)}}{(2.998 \\times 10^{8})^{3}} = ${qv(value, "")}$$`,
       ),
       check: t(
         `The wavelength is $${sh(C_LIGHT / nu)}\\ \\mathrm{m}$; ${value < 100 ? "a cavity only a few wavelengths across holds few modes in the band, so they can be told apart" : "a cavity many wavelengths across holds many modes in the band"}. ✓`,
@@ -2313,7 +2313,7 @@ $$kT_c = \\left[\\frac{N}{\\zeta(3)}\\right]^{1/3}\\hbar\\bar\\omega = 0.94\\,\\
 Below $T_c$ the fraction of atoms in the ground state is $1 - \\left(\\frac{T}{T_c}\\right)^{3}$, not $1 - \\left(\\frac{T}{T_c}\\right)^{3/2}$ as in a box.`,
   `磁阱或光阱中的原子处于频率为 $\\omega_x, \\omega_y, \\omega_z$ 的谐振势中，几何平均频率为 $\\bar\\omega = (\\omega_x\\omega_y\\omega_z)^{1/3}$。能级间距为 $\\hbar\\omega$，而不像盒子中那样密集，态密度按 $E^{2}$ 增长，凝聚温度变为
 
-$$kT_c = \\left[\\frac{N}{\\zeta(3)}\\right]^{1/3}\\hbar\\bar\\omega = 0.94\\,\\hbar\\bar\\omega\\,N^{1/3}。$$
+$$kT_c = \\left[\\frac{N}{\\zeta(3)}\\right]^{1/3}\\hbar\\bar\\omega = 0.94\\,\\hbar\\bar\\omega\\,N^{1/3}$$
 
 在 $T_c$ 以下，处于基态的原子比例为 $1 - \\left(\\frac{T}{T_c}\\right)^{3}$，而不是盒子中的 $1 - \\left(\\frac{T}{T_c}\\right)^{3/2}$。`,
 );
@@ -2352,7 +2352,7 @@ The atoms' mass does not appear: the trap sets the level spacing.
 > **Watch out.** $\\hbar\\omega$, not $h f$ times something else: $\\hbar\\bar\\omega = h\\bar f$, and only the cube root of $N$ enters.`,
     `把以赫兹计的频率换成角频率 $\\bar\\omega = 2\\pi\\bar f$，于是
 
-$$T_c = \\frac{0.94\\,\\hbar\\bar\\omega\\,N^{1/3}}{k}。$$
+$$T_c = \\frac{0.94\\,\\hbar\\bar\\omega\\,N^{1/3}}{k}$$
 
 原子质量不出现：能级间距由阱决定。
 
@@ -2384,7 +2384,7 @@ $$T_c = \\frac{0.94\\,\\hbar\\bar\\omega\\,N^{1/3}}{k}。$$
 $$T_c = \\frac{0.94 \\times ${sh(level)} \\times ${sh(Math.cbrt(n))}}{1.381 \\times 10^{-23}} = ${sh(value * 1e-9)}\\ \\mathrm{K} = ${qv(value, "nK")}.$$`,
         `$\\hbar\\bar\\omega = 1.0546 \\times 10^{-34} \\times 2\\pi \\times ${f} = ${sh(level)}\\ \\mathrm{J}$，$N^{1/3} = ${sh(Math.cbrt(n))}$，所以
 
-$$T_c = \\frac{0.94 \\times ${sh(level)} \\times ${sh(Math.cbrt(n))}}{1.381 \\times 10^{-23}} = ${sh(value * 1e-9)}\\ \\mathrm{K} = ${qv(value, "nK")}。$$`,
+$$T_c = \\frac{0.94 \\times ${sh(level)} \\times ${sh(Math.cbrt(n))}}{1.381 \\times 10^{-23}} = ${sh(value * 1e-9)}\\ \\mathrm{K} = ${qv(value, "nK")}$$`,
       ),
       check: t(
         `The level spacing is $\\frac{\\hbar\\bar\\omega}{k} = ${sh((level / K_B) * 1e9)}\\ \\mathrm{nK}$; condensation sets in when $kT$ is about $N^{1/3}$ such spacings. ✓`,
@@ -2424,7 +2424,7 @@ Experiments read this fraction off the sharp central peak of a cloud released fr
 > **Watch out.** The power is $3$ in a harmonic trap, not the $\\frac{3}{2}$ of a box.`,
     `在温度 $T$ 下，激发态最多能容纳 $N\\left(\\frac{T}{T_c}\\right)^{3}$ 个原子，指数 $3$ 来自 $E^{2}$ 的态密度。其余原子在凝聚体中：
 
-$$\\frac{N_0}{N} = 1 - \\left(\\frac{T}{T_c}\\right)^{3}。$$
+$$\\frac{N_0}{N} = 1 - \\left(\\frac{T}{T_c}\\right)^{3}$$
 
 实验中从释放出阱的原子云中央的尖峰读出这一比例。
 
@@ -2455,7 +2455,7 @@ $$\\frac{N_0}{N} = 1 - \\left(\\frac{T}{T_c}\\right)^{3}。$$
       ],
       reason: t(
         `$$\\frac{N_0}{N} = 1 - \\left(\\frac{${temp}}{${tc}}\\right)^{3} = 1 - ${sh((temp / tc) ** 3)} = ${qv(value, "%")}.$$`,
-        `$$\\frac{N_0}{N} = 1 - \\left(\\frac{${temp}}{${tc}}\\right)^{3} = 1 - ${sh((temp / tc) ** 3)} = ${qv(value, "%")}。$$`,
+        `$$\\frac{N_0}{N} = 1 - \\left(\\frac{${temp}}{${tc}}\\right)^{3} = 1 - ${sh((temp / tc) ** 3)} = ${qv(value, "%")}$$`,
       ),
       check: t(
         `The fraction is zero at $T_c$ and one at $T = 0$; here $\\frac{T}{T_c} = ${sh(temp / tc)}$. ✓`,
@@ -2495,7 +2495,7 @@ Since $N$ goes as the cube, halving the temperature you can reach needs only an 
 > **Watch out.** Cube the whole ratio, the $0.94$ included.`,
     `由 $kT_c = 0.94\\,\\hbar\\bar\\omega\\,N^{1/3}$ 解出 $N$：
 
-$$N = \\left(\\frac{kT_c}{0.94\\,\\hbar\\bar\\omega}\\right)^{3}。$$
+$$N = \\left(\\frac{kT_c}{0.94\\,\\hbar\\bar\\omega}\\right)^{3}$$
 
 由于 $N$ 按立方变化，能达到的温度减半时，只需八分之一的原子。
 
@@ -2528,7 +2528,7 @@ $$N = \\left(\\frac{kT_c}{0.94\\,\\hbar\\bar\\omega}\\right)^{3}。$$
 $$N = \\left(\\frac{1.381 \\times 10^{-23} \\times ${tcn} \\times 10^{-9}}{0.94 \\times ${sh(level)}}\\right)^{3} = (${sh(ratio)})^{3} = ${qv(value, "")}.$$`,
         `$\\hbar\\bar\\omega = 1.0546 \\times 10^{-34} \\times 2\\pi \\times ${f} = ${sh(level)}\\ \\mathrm{J}$，所以
 
-$$N = \\left(\\frac{1.381 \\times 10^{-23} \\times ${tcn} \\times 10^{-9}}{0.94 \\times ${sh(level)}}\\right)^{3} = (${sh(ratio)})^{3} = ${qv(value, "")}。$$`,
+$$N = \\left(\\frac{1.381 \\times 10^{-23} \\times ${tcn} \\times 10^{-9}}{0.94 \\times ${sh(level)}}\\right)^{3} = (${sh(ratio)})^{3} = ${qv(value, "")}$$`,
       ),
       check: t(
         `Put back: $0.94 \\times ${sh(level)} \\times ${sh(Math.cbrt(value))} / k = ${sh(((0.94 * level * Math.cbrt(value)) / K_B) * 1e9)}\\ \\mathrm{nK}$. ✓`,
@@ -2579,7 +2579,7 @@ $$J = A_0T^{2}e^{-W/kT},$$
 with $A_0 = \\frac{4\\pi mek^{2}}{h^{3}} = 1.20 \\times 10^{6}\\ \\mathrm{A/(m^2 \\cdot K^2)}$. Because $W \\gg kT$, the exponential makes the current very sensitive to temperature.`,
   `高温金属中电子填充到费米能级，费米–狄拉克分布尾部的少数电子有足够的能量越过势垒即**逸出功** $W$ 而逃逸。数出向外运动到达表面的电子，得到**理查森–杜什曼定律**
 
-$$J = A_0T^{2}e^{-W/kT}，$$
+$$J = A_0T^{2}e^{-W/kT}$$
 
 $A_0 = \\frac{4\\pi mek^{2}}{h^{3}} = 1.20 \\times 10^{6}\\ \\mathrm{A/(m^2 \\cdot K^2)}$。由于 $W \\gg kT$，指数使电流对温度非常敏感。`,
 );
@@ -2641,7 +2641,7 @@ $$J = 1.20 \\times 10^{6} \\times ${temp}^{2} \\times e^{-${sh(x, 4)}} = ${sh(j)
 and $I = JA = ${sh(j)} \\times ${mm2} \\times 10^{-6} = ${qv(value, "mA")}$.`,
         `$\\frac{W}{kT} = \\frac{${w}}{8.617 \\times 10^{-5} \\times ${temp}} = ${sh(x, 4)}$，所以
 
-$$J = 1.20 \\times 10^{6} \\times ${temp}^{2} \\times e^{-${sh(x, 4)}} = ${sh(j)}\\ \\mathrm{A/m^2}，$$
+$$J = 1.20 \\times 10^{6} \\times ${temp}^{2} \\times e^{-${sh(x, 4)}} = ${sh(j)}\\ \\mathrm{A/m^2}$$
 
 $I = JA = ${sh(j)} \\times ${mm2} \\times 10^{-6} = ${qv(value, "mA")}$。`,
       ),
@@ -2683,7 +2683,7 @@ The exponential dominates: a few per cent more temperature can double the curren
 > **Watch out.** Both factors count, but the exponential carries most of the change.`,
     `比较两个温度可消去 $A_0$：
 
-$$\\frac{J_2}{J_1} = \\left(\\frac{T_2}{T_1}\\right)^{2}\\exp\\left[\\frac{W}{k}\\left(\\frac{1}{T_1} - \\frac{1}{T_2}\\right)\\right]。$$
+$$\\frac{J_2}{J_1} = \\left(\\frac{T_2}{T_1}\\right)^{2}\\exp\\left[\\frac{W}{k}\\left(\\frac{1}{T_1} - \\frac{1}{T_2}\\right)\\right]$$
 
 指数起主导作用：温度提高几个百分点就能使电流加倍，所以阴极加热器要严格稳定。
 
@@ -2711,7 +2711,7 @@ $$\\frac{J_2}{J_1} = \\left(\\frac{T_2}{T_1}\\right)^{2}\\exp\\left[\\frac{W}{k}
 $$\\frac{J_2}{J_1} = \\left(\\frac{${t2}}{${t1}}\\right)^{2} \\times e^{${sh(expo, 4)}} = ${sh((t2 / t1) ** 2, 4)} \\times ${sh(Math.exp(expo), 4)} = ${qv(value, "")}.$$`,
         `$\\frac{W}{k}\\left(\\frac{1}{T_1} - \\frac{1}{T_2}\\right) = \\frac{${w}}{8.617 \\times 10^{-5}}\\left(\\frac{1}{${t1}} - \\frac{1}{${t2}}\\right) = ${sh(expo, 4)}$，所以
 
-$$\\frac{J_2}{J_1} = \\left(\\frac{${t2}}{${t1}}\\right)^{2} \\times e^{${sh(expo, 4)}} = ${sh((t2 / t1) ** 2, 4)} \\times ${sh(Math.exp(expo), 4)} = ${qv(value, "")}。$$`,
+$$\\frac{J_2}{J_1} = \\left(\\frac{${t2}}{${t1}}\\right)^{2} \\times e^{${sh(expo, 4)}} = ${sh((t2 / t1) ** 2, 4)} \\times ${sh(Math.exp(expo), 4)} = ${qv(value, "")}$$`,
       ),
       check: t(
         `${t2 > t1 ? "Hotter, so the current grows" : "Cooler, so the current falls"}, and the exponential factor $${sh(Math.exp(expo), 3)}$ outweighs the $T^{2}$ factor $${sh((t2 / t1) ** 2, 3)}$. ✓`,
@@ -2751,7 +2751,7 @@ In practice one plots $\\ln\\frac{J}{T^{2}}$ against $\\frac{1}{T}$ (a **Richard
 > **Watch out.** Include $T^{2}$ inside the logarithm, and use the natural logarithm.`,
     `由理查森–杜什曼定律解出 $W$：
 
-$$W = kT\\ln\\frac{A_0T^{2}}{J}。$$
+$$W = kT\\ln\\frac{A_0T^{2}}{J}$$
 
 实际中画 $\\ln\\frac{J}{T^{2}}$ 对 $\\frac{1}{T}$ 的图（**理查森图**），斜率为 $-\\frac{W}{k}$；用理想的 $A_0$ 做一次测量可以得到估计值。
 
@@ -2779,7 +2779,7 @@ $$W = kT\\ln\\frac{A_0T^{2}}{J}。$$
 $$W = ${sh(kt)} \\times \\ln ${sh((RICHARDSON * temp * temp) / j)} = ${qv(value, "eV")}.$$`,
         `$kT = ${sh(kt)}\\ \\mathrm{eV}$，$\\frac{A_0T^{2}}{J} = \\frac{1.20 \\times 10^{6} \\times ${temp}^{2}}{${sh(j)}} = ${sh((RICHARDSON * temp * temp) / j)}$，所以
 
-$$W = ${sh(kt)} \\times \\ln ${sh((RICHARDSON * temp * temp) / j)} = ${qv(value, "eV")}。$$`,
+$$W = ${sh(kt)} \\times \\ln ${sh((RICHARDSON * temp * temp) / j)} = ${qv(value, "eV")}$$`,
       ),
       check: t(
         `Put back: $1.20 \\times 10^{6} \\times ${temp}^{2} \\times e^{-${sh(value / kt, 4)}} = ${sh(RICHARDSON * temp * temp * Math.exp(-value / kt))}\\ \\mathrm{A/m^2}$. Work functions of metals lie between about 2 and 6 eV. ✓`,
@@ -2829,11 +2829,11 @@ $$m_0 = \\sqrt{\\frac{a(T_c - T)}{2b}}.$$
 The same picture fits magnets, liquid crystals, superconductors and alloys that order.`,
   `在连续相变附近，朗道把每摩尔的自由能写成**序参量** $m$ 的幂级数，$m$ 在 $T_c$ 以上为零，在其下增大：
 
-$$f(m) = f_0 + a(T - T_c)m^{2} + bm^{4}，$$
+$$f(m) = f_0 + a(T - T_c)m^{2} + bm^{4}$$
 
 $a > 0$，$b > 0$。在 $T_c$ 以上，极小值在 $m = 0$；在其下，$m^{2}$ 项变为负，极小值移到
 
-$$m_0 = \\sqrt{\\frac{a(T_c - T)}{2b}}。$$
+$$m_0 = \\sqrt{\\frac{a(T_c - T)}{2b}}$$
 
 同一图像适用于磁体、液晶、超导体和有序化的合金。`,
 );
@@ -2891,7 +2891,7 @@ const orderKP = quantityKP(
       ],
       reason: t(
         `$$m_0 = \\sqrt{\\frac{a(T_c - T)}{2b}} = \\sqrt{\\frac{${a} \\times ${tc - temp}}{2 \\times ${b}}} = ${qv(value, "")}.$$`,
-        `$$m_0 = \\sqrt{\\frac{a(T_c - T)}{2b}} = \\sqrt{\\frac{${a} \\times ${tc - temp}}{2 \\times ${b}}} = ${qv(value, "")}。$$`,
+        `$$m_0 = \\sqrt{\\frac{a(T_c - T)}{2b}} = \\sqrt{\\frac{${a} \\times ${tc - temp}}{2 \\times ${b}}} = ${qv(value, "")}$$`,
       ),
       check: t(
         `At $m_0$, $\\frac{df}{dm} = 2 \\times ${a} \\times (${temp - tc}) \\times ${sh(value, 4)} + 4 \\times ${b} \\times ${sh(value, 4)}^{3} = ${sh(Math.abs(2 * a * (temp - tc) * value + 4 * b * value ** 3) < 1e-9 ? 0 : 2 * a * (temp - tc) * value + 4 * b * value ** 3)}$. ✓`,
@@ -2915,7 +2915,7 @@ with no latent heat: the transition is of second order.
 > **Watch out.** The jump is at $T_c$: use $T_c$, and square $a$.`,
     `在 $T_c$ 以下代回 $m_0$ 得 $f = f_0 - \\frac{a^{2}(T_c - T)^{2}}{4b}$。于是 $S = -\\frac{\\partial f}{\\partial T}$ 多出 $-\\frac{a^{2}(T_c - T)}{2b}$，$C = T\\frac{\\partial S}{\\partial T}$ 多出 $\\frac{a^{2}T}{2b}$。所以在 $T_c$ 处热容跃变
 
-$$\\Delta C = \\frac{a^{2}T_c}{2b}，$$
+$$\\Delta C = \\frac{a^{2}T_c}{2b}$$
 
 没有潜热：这是二级相变。
 
@@ -2942,7 +2942,7 @@ $$\\Delta C = \\frac{a^{2}T_c}{2b}，$$
       ],
       reason: t(
         `$$\\Delta C = \\frac{a^{2}T_c}{2b} = \\frac{${a}^{2} \\times ${tc}}{2 \\times ${b}} = ${qv(value, "J/(mol·K)")}.$$`,
-        `$$\\Delta C = \\frac{a^{2}T_c}{2b} = \\frac{${a}^{2} \\times ${tc}}{2 \\times ${b}} = ${qv(value, "J/(mol·K)")}。$$`,
+        `$$\\Delta C = \\frac{a^{2}T_c}{2b} = \\frac{${a}^{2} \\times ${tc}}{2 \\times ${b}} = ${qv(value, "J/(mol·K)")}$$`,
       ),
       check: t(
         `The ordered phase has the extra heat capacity, since ordering releases entropy as it cools; mean-field theory predicts a jump, not the divergence real magnets show. ✓`,
@@ -2982,7 +2982,7 @@ The further below $T_c$, the larger the order; a small $a$ or a large $b$ means 
 > **Watch out.** Subtract from $T_c$: order grows on **cooling**.`,
     `把 $m_0^{2} = \\frac{a(T_c - T)}{2b}$ 反过来：
 
-$$T = T_c - \\frac{2bm^{2}}{a}。$$
+$$T = T_c - \\frac{2bm^{2}}{a}$$
 
 越低于 $T_c$，序参量越大；$a$ 小或 $b$ 大意味着序参量增长得慢。
 
@@ -3005,7 +3005,7 @@ $$T = T_c - \\frac{2bm^{2}}{a}。$$
       ],
       reason: t(
         `$$T = T_c - \\frac{2bm^{2}}{a} = ${tc} - \\frac{2 \\times ${b} \\times ${m}^{2}}{${a}} = ${qv(value, "K")}.$$`,
-        `$$T = T_c - \\frac{2bm^{2}}{a} = ${tc} - \\frac{2 \\times ${b} \\times ${m}^{2}}{${a}} = ${qv(value, "K")}。$$`,
+        `$$T = T_c - \\frac{2bm^{2}}{a} = ${tc} - \\frac{2 \\times ${b} \\times ${m}^{2}}{${a}} = ${qv(value, "K")}$$`,
       ),
       check: t(
         `Put back: $\\sqrt{\\frac{${a} \\times ${sh(tc - value)}}{2 \\times ${b}}} = ${sh(Math.sqrt((a * (tc - value)) / (2 * b)))}$. ✓`,
@@ -3051,7 +3051,7 @@ $$\\Delta G(r) = -\\frac{4}{3}\\pi r^{3}\\Delta g + 4\\pi r^{2}\\sigma.$$
 This rises to a maximum at the **critical radius** $r^* = \\frac{2\\sigma}{\\Delta g}$, where $\\Delta G^* = \\frac{16\\pi\\sigma^{3}}{3\\Delta g^{2}}$. Smaller nuclei melt again; larger ones grow.`,
   `液体冷却到熔点 $T_m$ 以下 $\\Delta T$ 时，凝固使单位体积的自由能降低 $\\Delta g = \\frac{L\\,\\Delta T}{T_m}$，$L$ 是单位体积的潜热。但小的固体晶核还会产生单位面积能量为 $\\sigma$ 的界面。所以半径为 $r$ 的球使自由能改变
 
-$$\\Delta G(r) = -\\frac{4}{3}\\pi r^{3}\\Delta g + 4\\pi r^{2}\\sigma。$$
+$$\\Delta G(r) = -\\frac{4}{3}\\pi r^{3}\\Delta g + 4\\pi r^{2}\\sigma$$
 
 它在**临界半径** $r^* = \\frac{2\\sigma}{\\Delta g}$ 处达到最大值 $\\Delta G^* = \\frac{16\\pi\\sigma^{3}}{3\\Delta g^{2}}$。更小的晶核会重新熔化；更大的会长大。`,
 );
@@ -3118,7 +3118,7 @@ const radiusKP = quantityKP(
 $$r^* = \\frac{2\\sigma}{\\Delta g} = \\frac{2 \\times ${sigma}}{${sh(dg)}} = ${sh(rStar)}\\ \\mathrm{m} = ${qv(value, "nm")}.$$`,
         `$\\Delta g = \\frac{L\\,\\Delta T}{T_m} = \\frac{${sh(latent)} \\times ${dt}}{${tm}} = ${sh(dg)}\\ \\mathrm{J/m^3}$，所以
 
-$$r^* = \\frac{2\\sigma}{\\Delta g} = \\frac{2 \\times ${sigma}}{${sh(dg)}} = ${sh(rStar)}\\ \\mathrm{m} = ${qv(value, "nm")}。$$`,
+$$r^* = \\frac{2\\sigma}{\\Delta g} = \\frac{2 \\times ${sigma}}{${sh(dg)}} = ${sh(rStar)}\\ \\mathrm{m} = ${qv(value, "nm")}$$`,
       ),
       check: t(
         `A nanometre or so, a few atoms across: nuclei this small form only by chance, which is why pure liquids can stay supercooled. ✓`,
@@ -3142,7 +3142,7 @@ The rate of nucleation goes as $e^{-\\Delta G^*/kT}$, and nuclei appear quickly 
 > **Watch out.** $\\sigma$ is cubed and $\\Delta g$ squared; turn joules into eV with $1\\ \\mathrm{eV} = 1.602 \\times 10^{-19}\\ \\mathrm{J}$.`,
     `代回 $r^*$，
 
-$$\\Delta G^* = \\frac{16\\pi\\sigma^{3}}{3\\Delta g^{2}} = \\frac{16\\pi\\sigma^{3}T_m^{2}}{3L^{2}\\Delta T^{2}}。$$
+$$\\Delta G^* = \\frac{16\\pi\\sigma^{3}}{3\\Delta g^{2}} = \\frac{16\\pi\\sigma^{3}T_m^{2}}{3L^{2}\\Delta T^{2}}$$
 
 成核速率正比于 $e^{-\\Delta G^*/kT}$，当 $\\Delta G^*$ 降到约 $60$–$80\\,kT$ 时晶核会迅速出现；由于 $\\Delta G^* \\propto \\frac{1}{\\Delta T^{2}}$，液体冷却时这会相当突然地发生。
 
@@ -3174,7 +3174,7 @@ $$\\Delta G^* = \\frac{16\\pi\\sigma^{3}}{3\\Delta g^{2}} = \\frac{16\\pi\\sigma
 $$\\Delta G^* = \\frac{16\\pi \\times ${sigma}^{3}}{3 \\times (${sh(dg)})^{2}} = ${sh(barrier)}\\ \\mathrm{J} = ${qv(value, "eV")}.$$`,
         `$\\Delta g = \\frac{${sh(latent)} \\times ${dt}}{${tm}} = ${sh(dg)}\\ \\mathrm{J/m^3}$，所以
 
-$$\\Delta G^* = \\frac{16\\pi \\times ${sigma}^{3}}{3 \\times (${sh(dg)})^{2}} = ${sh(barrier)}\\ \\mathrm{J} = ${qv(value, "eV")}。$$`,
+$$\\Delta G^* = \\frac{16\\pi \\times ${sigma}^{3}}{3 \\times (${sh(dg)})^{2}} = ${sh(barrier)}\\ \\mathrm{J} = ${qv(value, "eV")}$$`,
       ),
       check: t(
         `It is a third of the surface energy of the critical nucleus, $\\frac{1}{3} \\times 4\\pi r^{*2}\\sigma$; at $${tm - dt}\\ \\mathrm{K}$, $kT = ${sh(K_EV * (tm - dt))}\\ \\mathrm{eV}$, so the barrier is $${sh(value / (K_EV * (tm - dt)))}\\,kT$. ✓`,
@@ -3201,7 +3201,7 @@ It comes to a few hundred: small enough to form by chance in a supercooled liqui
 > **Watch out.** Turn the molar volume from cm³/mol into m³/mol ($10^{-6}$), and cube the radius.`,
     `临界晶核中的原子（或分子）数等于它的体积除以一个原子的体积 $v = \\frac{V_m}{N_A}$：
 
-$$n^* = \\frac{\\frac{4}{3}\\pi r^{*3}}{V_m/N_A}。$$
+$$n^* = \\frac{\\frac{4}{3}\\pi r^{*3}}{V_m/N_A}$$
 
 结果约几百个：小到能在过冷液体中偶然形成，又大到在熔点附近无法形成。
 
@@ -3234,7 +3234,7 @@ $$n^* = \\frac{\\frac{4}{3}\\pi r^{*3}}{V_m/N_A}。$$
 $$n^* = \\frac{\\frac{4}{3}\\pi(${sh(rStar)})^{3}}{${sh(per)}} = ${qv(value, "")}.$$`,
         `$r^* = \\frac{2\\sigma T_m}{L\\,\\Delta T} = ${sh(rStar)}\\ \\mathrm{m}$，$v = \\frac{${vm} \\times 10^{-6}}{6.022 \\times 10^{23}} = ${sh(per)}\\ \\mathrm{m^3}$，所以
 
-$$n^* = \\frac{\\frac{4}{3}\\pi(${sh(rStar)})^{3}}{${sh(per)}} = ${qv(value, "")}。$$`,
+$$n^* = \\frac{\\frac{4}{3}\\pi(${sh(rStar)})^{3}}{${sh(per)}} = ${qv(value, "")}$$`,
       ),
       check: t(
         `Each ${en === "water" ? "molecule" : "atom"} is about $${sh(Math.cbrt(per) * 1e9)}\\ \\mathrm{nm}$ across, so the nucleus is about $${sh((2 * rStar) / Math.cbrt(per))}$ of them in diameter. ✓`,
@@ -3285,11 +3285,11 @@ because fluctuations, which mean-field theory ignores, disorder the spins sooner
 $$M = \\left[1 - \\sinh^{-4}\\left(\\frac{2J}{kT}\\right)\\right]^{1/8}.$$`,
   `在自旋 $s = \\pm 1$ 的正方晶格上，相邻对的能量为 $-J\\sum s_is_j$，平均场理论预言 $kT_c = zJ = 4J$。1944 年拉斯·昂萨格严格求解了这个模型，得到更低的温度
 
-$$kT_c = \\frac{2J}{\\ln(1 + \\sqrt 2)} = 2.269\\,J，$$
+$$kT_c = \\frac{2J}{\\ln(1 + \\sqrt 2)} = 2.269\\,J$$
 
 因为平均场理论忽略的涨落会更早地使自旋无序。在 $T_c$ 以下，每个自旋的自发磁化强度为（后由杨振宁证明）
 
-$$M = \\left[1 - \\sinh^{-4}\\left(\\frac{2J}{kT}\\right)\\right]^{1/8}。$$`,
+$$M = \\left[1 - \\sinh^{-4}\\left(\\frac{2J}{kT}\\right)\\right]^{1/8}$$`,
 );
 
 /** couplingCases are a coupling energy in meV. */
@@ -3332,7 +3332,7 @@ const onsagerTcKP = quantityKP(
       ],
       reason: t(
         `$$T_c = \\frac{2J}{k\\ln(1 + \\sqrt 2)} = \\frac{2.269 \\times ${j} \\times 10^{-3}}{8.617 \\times 10^{-5}} = ${qv(value, "K")}.$$`,
-        `$$T_c = \\frac{2J}{k\\ln(1 + \\sqrt 2)} = \\frac{2.269 \\times ${j} \\times 10^{-3}}{8.617 \\times 10^{-5}} = ${qv(value, "K")}。$$`,
+        `$$T_c = \\frac{2J}{k\\ln(1 + \\sqrt 2)} = \\frac{2.269 \\times ${j} \\times 10^{-3}}{8.617 \\times 10^{-5}} = ${qv(value, "K")}$$`,
       ),
       check: t(
         `Mean-field theory would give $\\frac{4J}{k} = ${sh((4 * j) / 1000 / K_EV)}\\ \\mathrm{K}$, $1.76$ times higher. ✓`,
@@ -3399,7 +3399,7 @@ const magnetizationKP = quantityKP(
 $$M = \\left[1 - ${sh(Math.sinh(x), 4)}^{-4}\\right]^{1/8} = ${sh(inner, 4)}^{1/8} = ${qv(value, "%")}.$$`,
         `$\\frac{2J}{kT} = \\frac{2 \\times ${j} \\times 10^{-3}}{8.617 \\times 10^{-5} \\times ${temp}} = ${sh(x, 4)}$，$\\sinh ${sh(x, 4)} = ${sh(Math.sinh(x), 4)}$，所以
 
-$$M = \\left[1 - ${sh(Math.sinh(x), 4)}^{-4}\\right]^{1/8} = ${sh(inner, 4)}^{1/8} = ${qv(value, "%")}。$$`,
+$$M = \\left[1 - ${sh(Math.sinh(x), 4)}^{-4}\\right]^{1/8} = ${sh(inner, 4)}^{1/8} = ${qv(value, "%")}$$`,
       ),
       check: t(
         `$T_c = ${sh(tc)}\\ \\mathrm{K}$, so $\\frac{T}{T_c} = ${sh(temp / tc)}$; even this close the magnetization is large, the mark of the small exponent $\\frac{1}{8}$. ✓`,
@@ -3426,7 +3426,7 @@ Fitting with mean-field theory instead, $J = \\frac{kT_c}{4}$, underestimates th
 > **Watch out.** Use the exact relation for a two-dimensional magnet; $\\frac{kT_c}{4}$ belongs to mean-field theory.`,
     `把昂萨格的结果反过来：
 
-$$J = \\frac{kT_c\\ln(1 + \\sqrt 2)}{2} = 0.4407\\,kT_c。$$
+$$J = \\frac{kT_c\\ln(1 + \\sqrt 2)}{2} = 0.4407\\,kT_c$$
 
 若改用平均场理论拟合，$J = \\frac{kT_c}{4}$，会把耦合低估 $1.76$ 倍。
 
@@ -3457,7 +3457,7 @@ $$J = \\frac{kT_c\\ln(1 + \\sqrt 2)}{2} = 0.4407\\,kT_c。$$
 $$J = 0.4407 \\times ${sh(K_EV * tc)} = ${sh(value / 1000)}\\ \\mathrm{eV} = ${qv(value, "meV")}.$$`,
         `$kT_c = 8.617 \\times 10^{-5} \\times ${tc} = ${sh(K_EV * tc)}\\ \\mathrm{eV}$，所以
 
-$$J = 0.4407 \\times ${sh(K_EV * tc)} = ${sh(value / 1000)}\\ \\mathrm{eV} = ${qv(value, "meV")}。$$`,
+$$J = 0.4407 \\times ${sh(K_EV * tc)} = ${sh(value / 1000)}\\ \\mathrm{eV} = ${qv(value, "meV")}$$`,
       ),
       check: t(
         `Put back: $\\frac{2.269 \\times ${sh(value, 4)} \\times 10^{-3}}{8.617 \\times 10^{-5}} = ${sh(value / 1000 / ONSAGER / K_EV)}\\ \\mathrm{K}$. ✓`,

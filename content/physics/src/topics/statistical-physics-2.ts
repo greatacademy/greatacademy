@@ -706,7 +706,7 @@ $$x = \\frac{H_{\\text{in}} - H_l}{H_g - H_l}.$$
 > **Watch out.** Throttling is not adiabatic expansion against a piston: no work is extracted, so $H$, not $S$, stays fixed. The fraction $x$ is of vapour; the liquid is $1 - x$.`,
     `制冷机让它的工质，即**制冷剂**，从高压经过狭窄的阀门或多孔塞流向低压，使它变冷。这就是**节流**。没有热量流动，也没有轴做功，所以按照与汽轮机相同的能量账，
 
-$$H_{\\text{进}} = H_{\\text{出}}：$$
+$$H_{\\text{进}} = H_{\\text{出}}$$
 
 节流保持焓不变。高压下接近沸点的液体在低压下流出时，变成冷的液体与蒸气的混合物：一部分沸腾，拆开它所需的能量来自其余部分，后者因而变冷。设混合物中蒸气占比例 $x$，低压下饱和液体和饱和蒸气的焓分别为 $H_l$ 和 $H_g$，则 $H_{\\text{进}} = (1 - x)H_l + xH_g$，所以
 
@@ -4248,12 +4248,12 @@ $$\\eta = \\frac13\\,\\frac NV\\,m\\,\\bar v\\,\\lambda = \\frac{m\\bar v}{3\\sq
 
 $$\\eta = \\frac{m\\bar v}{3\\sqrt2\\,\\pi d^2} = \\frac{${s(m)} \\times ${s(v)}}{3\\sqrt2\\,\\pi \\times (${s(d)})^2} \\approx ${sq(eta, "Pa·s")} = ${sq(eta * 1e6, "µPa·s")}.$$
 
-**Check.** Gases have viscosities of order $10\\ \\mathrm{µPa \\cdot s}$, about a hundredth of water's; this estimate is of that order, a little below measured values. ✓`,
+**Check.** Gases have viscosities of order $10\\ \\mathrm{\\mu Pa \\cdot s}$, about a hundredth of water's; this estimate is of that order, a little below measured values. ✓`,
         `分子质量 $m = ${s(m)}\\ \\mathrm{kg}$，平均速率 $\\bar v = \\sqrt{\\frac{8kT}{\\pi m}} \\approx ${sq(v, "m/s")}$。密度消掉后剩下
 
 $$\\eta = \\frac{m\\bar v}{3\\sqrt2\\,\\pi d^2} = \\frac{${s(m)} \\times ${s(v)}}{3\\sqrt2\\,\\pi \\times (${s(d)})^2} \\approx ${sq(eta, "Pa·s")} = ${sq(eta * 1e6, "µPa·s")}.$$
 
-**检验。** 气体的黏度在 $10\\ \\mathrm{µPa \\cdot s}$ 量级，约为水的百分之一；这个估计正是这个量级，略低于实测值。✓`,
+**检验。** 气体的黏度在 $10\\ \\mathrm{\\mu Pa \\cdot s}$ 量级，约为水的百分之一；这个估计正是这个量级，略低于实测值。✓`,
       ),
     );
   },
@@ -4380,8 +4380,8 @@ $$\\frac{\\eta_2}{\\eta_1} = \\sqrt{\\frac{T_2}{T_1}},$$
     const eta2 = eta1 * Math.sqrt(T2 / T1);
     return ask(
       t(
-        `The viscosity of ${en} is $${eta1}\\ \\mathrm{µPa \\cdot s}$ at $${T1}\\ \\mathrm{K}$ and $${P1}\\ \\mathrm{kPa}$. Using the kinetic-theory scaling, estimate it at $${T2}\\ \\mathrm{K}$ and $${P2}\\ \\mathrm{kPa}$, in µPa·s.`,
-        `${zh}在 $${T1}\\ \\mathrm{K}$、$${P1}\\ \\mathrm{kPa}$ 时的黏度为 $${eta1}\\ \\mathrm{µPa \\cdot s}$。用分子动理论的变化规律，估算它在 $${T2}\\ \\mathrm{K}$、$${P2}\\ \\mathrm{kPa}$ 时的黏度（µPa·s）。`,
+        `The viscosity of ${en} is $${eta1}\\ \\mathrm{\\mu Pa \\cdot s}$ at $${T1}\\ \\mathrm{K}$ and $${P1}\\ \\mathrm{kPa}$. Using the kinetic-theory scaling, estimate it at $${T2}\\ \\mathrm{K}$ and $${P2}\\ \\mathrm{kPa}$, in µPa·s.`,
+        `${zh}在 $${T1}\\ \\mathrm{K}$、$${P1}\\ \\mathrm{kPa}$ 时的黏度为 $${eta1}\\ \\mathrm{\\mu Pa \\cdot s}$。用分子动理论的变化规律，估算它在 $${T2}\\ \\mathrm{K}$、$${P2}\\ \\mathrm{kPa}$ 时的黏度（µPa·s）。`,
       ),
       eta2,
       "µPa·s",

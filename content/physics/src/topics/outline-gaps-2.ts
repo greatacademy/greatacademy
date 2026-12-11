@@ -1045,12 +1045,12 @@ const gaugeNumbers: KnowledgePointDef = {
   title: t("Reading the U-tube pressure gauge", "压强计的高度差与液体压强"),
   explanation: t(
     `If the film's own stiffness is neglected, the pressure at the probe equals the pressure the U-tube's height difference holds up:
-$$\\rho_{液} g h = \\rho_{水} g \\Delta h,\\qquad \\Delta h = \\dfrac{\\rho_{液}}{\\rho_{水}} h.$$
+$$\\rho_{\\text{liquid}} g h = \\rho_{\\text{water}} g \\Delta h,\\qquad \\Delta h = \\dfrac{\\rho_{\\text{liquid}}}{\\rho_{\\text{water}}} h.$$
 A probe $10\\ \\mathrm{cm}$ deep in salt water of $1.2 \\times 10^{3}\\ \\mathrm{kg/m^3}$ gives $\\Delta h = 1.2 \\times 10 = 12\\ \\mathrm{cm}$ of water. The same relation finds an unknown density from $\\Delta h$ and $h$.
 
 > **Watch out.** $h$ is the probe's depth below the surface of the liquid in the beaker; $\\Delta h$ is the difference between the two water levels in the U-tube.`,
     `不计橡皮膜本身的影响时，探头处液体的压强等于 U 形管中高度差产生的压强：
-$$\\rho_{液} g h = \\rho_{水} g \\Delta h,\\qquad \\Delta h = \\dfrac{\\rho_{液}}{\\rho_{水}} h$$
+$$\\rho_{\\text{液}} g h = \\rho_{\\text{水}} g \\Delta h,\\qquad \\Delta h = \\dfrac{\\rho_{\\text{液}}}{\\rho_{\\text{水}}} h$$
 探头在密度为 $1.2 \\times 10^{3}\\ \\mathrm{kg/m^3}$ 的盐水中深 $10\\ \\mathrm{cm}$，则 $\\Delta h = 1.2 \\times 10 = 12\\ \\mathrm{cm}$（水柱）。同样的关系也可以由 $\\Delta h$ 和 $h$ 求出未知液体的密度。
 
 > **注意。** $h$ 是探头到烧杯中液面的深度，$\\Delta h$ 是 U 形管中两侧水面的高度差。`,
@@ -1116,8 +1116,8 @@ $$\\rho_{液} g h = \\rho_{水} g \\Delta h,\\qquad \\Delta h = \\dfrac{\\rho_{�
         mistakes,
         solution: withCheck(
           t(
-            `The two pressures are equal: $\\rho g h = \\rho_{水} g \\Delta h$, so $\\rho h = 1000\\ \\mathrm{kg/m^3} \\times \\Delta h$. With $h = ${c.h}\\ \\mathrm{cm}$, $\\rho = ${c.rho}\\ \\mathrm{kg/m^3}$ and $\\Delta h = ${show(DH)}\\ \\mathrm{cm}$, the answer is $${qty(answer, unit)}$.`,
-            `两处压强相等：$\\rho g h = \\rho_{水} g \\Delta h$，即 $\\rho h = 1000\\ \\mathrm{kg/m^3} \\times \\Delta h$。由 $h = ${c.h}\\ \\mathrm{cm}$、$\\rho = ${c.rho}\\ \\mathrm{kg/m^3}$、$\\Delta h = ${show(DH)}\\ \\mathrm{cm}$，答案为 $${qty(answer, unit)}$。`,
+            `The two pressures are equal: $\\rho g h = \\rho_{\\text{water}} g \\Delta h$, so $\\rho h = 1000\\ \\mathrm{kg/m^3} \\times \\Delta h$. With $h = ${c.h}\\ \\mathrm{cm}$, $\\rho = ${c.rho}\\ \\mathrm{kg/m^3}$ and $\\Delta h = ${show(DH)}\\ \\mathrm{cm}$, the answer is $${qty(answer, unit)}$.`,
+            `两处压强相等：$\\rho g h = \\rho_{\\text{水}} g \\Delta h$，即 $\\rho h = 1000\\ \\mathrm{kg/m^3} \\times \\Delta h$。由 $h = ${c.h}\\ \\mathrm{cm}$、$\\rho = ${c.rho}\\ \\mathrm{kg/m^3}$、$\\Delta h = ${show(DH)}\\ \\mathrm{cm}$，答案为 $${qty(answer, unit)}$。`,
           ),
           t(
             `$${c.rho} \\times ${c.h} = ${show(rho.mul(H))}$ and $1000 \\times ${show(DH)} = ${show(DH.mul(n(1000)))}$: equal. ✓`,
@@ -2849,7 +2849,7 @@ so $b = -\\tfrac12$, $a = \\tfrac12$ and $T = C\\sqrt{L/g}$. The number $C$ stay
 
 > **Watch out.** The power can be negative or a fraction: making $g$ four times as large **halves** the period.`,
     `如果一个量只与另外几个量有关，量纲往往能定出公式，只差一个常数。对单摆，设 $T = C L^{a} g^{b}$：
-$$[\\mathsf{T}] = [\\mathsf{L}]^{a}[\\mathsf{L}\\mathsf{T}^{-2}]^{b} \\Rightarrow a + b = 0,\\ -2b = 1，$$
+$$[\\mathsf{T}] = [\\mathsf{L}]^{a}[\\mathsf{L}\\mathsf{T}^{-2}]^{b} \\Rightarrow a + b = 0,\\ -2b = 1$$
 得 $b = -\\tfrac12$、$a = \\tfrac12$，$T = C\\sqrt{L/g}$。常数 $C$ 求不出，但求**比值**不需要它：摆长变为 4 倍，周期变为 2 倍。
 
 > **注意。** 指数可以是负数或分数：$g$ 变为 4 倍，周期变为原来的**一半**。`,
@@ -2965,7 +2965,7 @@ with $\\theta$ measured from east toward north.
 
 > **Watch out.** Add the momenta as vectors; adding $m_1v_1 + m_2v_2$ as numbers would treat the two motions as if they were along one line.`,
     `动量是矢量，在**每个方向上**分别守恒。物体 1 向东、物体 2 向北，相碰后粘在一起，则
-$$p_x = m_1 v_1,\\quad p_y = m_2 v_2,\\quad v = \\frac{\\sqrt{p_x^2 + p_y^2}}{m_1 + m_2},\\quad \\tan\\theta = \\frac{p_y}{p_x}，$$
+$$p_x = m_1 v_1,\\quad p_y = m_2 v_2,\\quad v = \\frac{\\sqrt{p_x^2 + p_y^2}}{m_1 + m_2},\\quad \\tan\\theta = \\frac{p_y}{p_x}$$
 $\\theta$ 从正东向北量起。
 
 > **注意。** 动量要按矢量相加；把 $m_1v_1 + m_2v_2$ 直接相加，等于把两个运动当成在同一直线上。`,
@@ -3177,7 +3177,7 @@ so the three velocities form a right triangle: the two balls move off **at right
 
 > **Watch out.** The right angle needs both equal masses and an elastic collision; otherwise use components.`,
     `一个小球与**等质量**的静止小球发生**弹性**碰撞时，由动量守恒和动能守恒，
-$$\\vec v_0 = \\vec v_1 + \\vec v_2,\\qquad v_0^2 = v_1^2 + v_2^2，$$
+$$\\vec v_0 = \\vec v_1 + \\vec v_2,\\qquad v_0^2 = v_1^2 + v_2^2$$
 三个速度组成直角三角形：两球碰后沿**互相垂直**的方向运动，$v_2 = \\sqrt{v_0^2 - v_1^2}$。台球中常能看到这一现象。
 
 > **注意。** 成直角需要质量相等且碰撞是弹性的；否则要用分量计算。`,
@@ -3277,7 +3277,7 @@ where $\\eta$ is the fluid's **viscosity**, in $\\mathrm{Pa \\cdot s}$. Water ha
 
 > **Watch out.** The thickness $d$ is usually given in millimetres: turn it into metres before dividing.`,
     `面积为 $A$ 的平板以速度 $v$ 在厚 $d$ 的液层上滑动，液层下是固定的平板。液体各层彼此滑动，所需的力为
-$$F = \\eta\\,\\frac{A v}{d}，$$
+$$F = \\eta\\,\\frac{A v}{d}$$
 $\\eta$ 是液体的**黏度**，单位 $\\mathrm{Pa \\cdot s}$。水的 $\\eta \\approx 1.0 \\times 10^{-3}\\ \\mathrm{Pa \\cdot s}$，蜂蜜要大几千倍。液体温度升高时黏度迅速减小。
 
 > **注意。** 厚度 $d$ 常以毫米给出，相除前要化成米。`,
@@ -3610,8 +3610,8 @@ with the **latent heat** $L$ in $\\mathrm{J/kg}$. For water, $L_{\\text{fusion}}
 
 > **Watch out.** Boiling water takes almost seven times the heat that melting the same ice does: use the right $L$.`,
     `物质熔化或沸腾时温度不变，却持续吸热。质量为 $m$ 的物质所需的热量为
-$$Q = m L，$$
-**潜热** $L$ 的单位是 $\\mathrm{J/kg}$。水的熔化热 $L_{熔} = 3.36 \\times 10^{5}\\ \\mathrm{J/kg}$，汽化热 $L_{汽} = 2.26 \\times 10^{6}\\ \\mathrm{J/kg}$。凝固和液化时**放出**同样多的热量。
+$$Q = m L$$
+**潜热** $L$ 的单位是 $\\mathrm{J/kg}$。水的熔化热 $L_{\\text{熔}} = 3.36 \\times 10^{5}\\ \\mathrm{J/kg}$，汽化热 $L_{\\text{汽}} = 2.26 \\times 10^{6}\\ \\mathrm{J/kg}$。凝固和液化时**放出**同样多的热量。
 
 > **注意。** 使水汽化所需的热量差不多是使同样多的冰熔化的七倍，要用对 $L$。`,
   ),
@@ -3633,7 +3633,7 @@ $$Q = m L，$$
       return quantityProblem({
         prompt: t(
           `How much heat is ${gives ? "given out" : "taken in"} by $${c.m}\\ \\mathrm{kg}$ of ${what.en}? Take $L_{\\text{fusion}} = 3.36 \\times 10^{5}\\ \\mathrm{J/kg}$ and $L_{\\text{vaporization}} = 2.26 \\times 10^{6}\\ \\mathrm{J/kg}$.`,
-          `$${c.m}\\ \\mathrm{kg}$ 的${what["zh-CN"]}，${gives ? "放出" : "吸收"}多少热量？取 $L_{熔} = 3.36 \\times 10^{5}\\ \\mathrm{J/kg}$，$L_{汽} = 2.26 \\times 10^{6}\\ \\mathrm{J/kg}$。`,
+          `$${c.m}\\ \\mathrm{kg}$ 的${what["zh-CN"]}，${gives ? "放出" : "吸收"}多少热量？取 $L_{\\text{熔}} = 3.36 \\times 10^{5}\\ \\mathrm{J/kg}$，$L_{\\text{汽}} = 2.26 \\times 10^{6}\\ \\mathrm{J/kg}$。`,
         ),
         answer: Qh,
         unit: "J",
@@ -3662,7 +3662,7 @@ $$Q = m L，$$
     return quantityProblem({
       prompt: t(
         `In ${what.en}, $${show(Qh)}\\ \\mathrm{J}$ of heat is ${gives ? "given out" : "taken in"}. What mass changed state? Take $L_{\\text{fusion}} = 3.36 \\times 10^{5}\\ \\mathrm{J/kg}$ and $L_{\\text{vaporization}} = 2.26 \\times 10^{6}\\ \\mathrm{J/kg}$.`,
-        `${what["zh-CN"]}的过程中${gives ? "放出" : "吸收"}了 $${show(Qh)}\\ \\mathrm{J}$ 的热量。发生物态变化的质量是多少？取 $L_{熔} = 3.36 \\times 10^{5}\\ \\mathrm{J/kg}$，$L_{汽} = 2.26 \\times 10^{6}\\ \\mathrm{J/kg}$。`,
+        `${what["zh-CN"]}的过程中${gives ? "放出" : "吸收"}了 $${show(Qh)}\\ \\mathrm{J}$ 的热量。发生物态变化的质量是多少？取 $L_{\\text{熔}} = 3.36 \\times 10^{5}\\ \\mathrm{J/kg}$，$L_{\\text{汽}} = 2.26 \\times 10^{6}\\ \\mathrm{J/kg}$。`,
       ),
       answer: m,
       unit: "kg",
@@ -3710,7 +3710,7 @@ For $0.5\\ \\mathrm{kg}$ of ice at $-10\\ ^{\\circ}\\mathrm{C}$ to water at $20\
 
 > **Watch out.** Ice and water have different specific heats, and the flat part of the curve (the change of state) usually needs the most heat.`,
     `把 $0\\ ^{\\circ}\\mathrm{C}$ 以下的冰变成温水，或把水变成水蒸气，要把各阶段的热量相加：
-- 升温：$Q = mc\\,\\Delta t$，$c_{冰} = 2.1 \\times 10^{3}$，$c_{水} = 4.2 \\times 10^{3}\\ \\mathrm{J/(kg \\cdot ^{\\circ}C)}$；
+- 升温：$Q = mc\\,\\Delta t$，$c_{\\text{冰}} = 2.1 \\times 10^{3}$，$c_{\\text{水}} = 4.2 \\times 10^{3}\\ \\mathrm{J/(kg \\cdot ^{\\circ}C)}$；
 - 温度不变的物态变化：$Q = mL$。
 
 $0.5\\ \\mathrm{kg}$、$-10\\ ^{\\circ}\\mathrm{C}$ 的冰变成 $20\\ ^{\\circ}\\mathrm{C}$ 的水：$0.5(2100 \\times 10 + 3.36 \\times 10^{5} + 4200 \\times 20) = 2.205 \\times 10^{5}\\ \\mathrm{J}$。
@@ -3743,7 +3743,7 @@ $0.5\\ \\mathrm{kg}$、$-10\\ ^{\\circ}\\mathrm{C}$ 的冰变成 $20\\ ^{\\circ}
     return quantityProblem({
       prompt: t(
         `How much heat turns $${c.m}\\ \\mathrm{kg}$ of ${startEn} into ${endEn}? Take $c_{\\text{ice}} = 2.1 \\times 10^{3}$, $c_{\\text{water}} = 4.2 \\times 10^{3}\\ \\mathrm{J/(kg \\cdot ^{\\circ}C)}$, $L_{\\text{fusion}} = 3.36 \\times 10^{5}$ and $L_{\\text{vaporization}} = 2.26 \\times 10^{6}\\ \\mathrm{J/kg}$.`,
-        `把 $${c.m}\\ \\mathrm{kg}$ ${startZh}变成${endZh}，需要多少热量？取 $c_{冰} = 2.1 \\times 10^{3}$，$c_{水} = 4.2 \\times 10^{3}\\ \\mathrm{J/(kg \\cdot ^{\\circ}C)}$，$L_{熔} = 3.36 \\times 10^{5}$，$L_{汽} = 2.26 \\times 10^{6}\\ \\mathrm{J/kg}$。`,
+        `把 $${c.m}\\ \\mathrm{kg}$ ${startZh}变成${endZh}，需要多少热量？取 $c_{\\text{冰}} = 2.1 \\times 10^{3}$，$c_{\\text{水}} = 4.2 \\times 10^{3}\\ \\mathrm{J/(kg \\cdot ^{\\circ}C)}$，$L_{\\text{熔}} = 3.36 \\times 10^{5}$，$L_{\\text{汽}} = 2.26 \\times 10^{6}\\ \\mathrm{J/kg}$。`,
       ),
       answer: total,
       unit: "J",
@@ -3818,7 +3818,7 @@ $$t = \\frac{m_w t_w - 80\\, m_i}{m_w + m_i}$$
     );
     const consts = t(
       "Take $c_{\\text{water}} = 4.2 \\times 10^{3}\\ \\mathrm{J/(kg \\cdot ^{\\circ}C)}$ and $L_{\\text{fusion}} = 3.36 \\times 10^{5}\\ \\mathrm{J/kg}$; the cup takes no heat.",
-      "取 $c_{水} = 4.2 \\times 10^{3}\\ \\mathrm{J/(kg \\cdot ^{\\circ}C)}$，$L_{熔} = 3.36 \\times 10^{5}\\ \\mathrm{J/kg}$，杯子不吸热。",
+      "取 $c_{\\text{水}} = 4.2 \\times 10^{3}\\ \\mathrm{J/(kg \\cdot ^{\\circ}C)}$，$L_{\\text{熔}} = 3.36 \\times 10^{5}\\ \\mathrm{J/kg}$，杯子不吸热。",
     );
     if (c.ask === "mi") {
       const need = mw.mul(tw).div(n(80));
@@ -4230,7 +4230,7 @@ with $T$ the **absolute** temperature in kelvin, $A$ the area, $e$ the emissivit
 
 > **Watch out.** Turn degrees Celsius into kelvin first: from $27\\ ^{\\circ}\\mathrm{C}$ to $327\\ ^{\\circ}\\mathrm{C}$ is from $300\\ \\mathrm{K}$ to $600\\ \\mathrm{K}$, a factor of $16$, not $(327/27)^4$.`,
     `一切物体都向外辐射。由**斯特藩–玻尔兹曼定律**，辐射功率
-$$P = e\\sigma A T^{4}，$$
+$$P = e\\sigma A T^{4}$$
 $T$ 是以开尔文为单位的**热力学温度**，$A$ 是表面积，$e$ 是发射率（理想黑体为 $1$），$\\sigma = 5.67 \\times 10^{-8}\\ \\mathrm{W/(m^2 \\cdot K^4)}$。比较两种情况，$\\dfrac{P_2}{P_1} = \\dfrac{A_2}{A_1}\\left(\\dfrac{T_2}{T_1}\\right)^{4}$：温度加倍，功率变为 $16$ 倍。
 
 > **注意。** 先把摄氏温度化成开尔文：$27\\ ^{\\circ}\\mathrm{C}$ 到 $327\\ ^{\\circ}\\mathrm{C}$ 是 $300\\ \\mathrm{K}$ 到 $600\\ \\mathrm{K}$，功率变为 $16$ 倍，而不是 $(327/27)^4$ 倍。`,
@@ -4540,7 +4540,7 @@ At the moment of starting, $\\varepsilon = 0$ and $I_{\\text{start}} = V/R$. A $
 > **Watch out.** Ohm's law $I = V/R$ for the whole supply voltage applies only while the motor is **not** turning.`,
     `线圈电阻为 $R$ 的电动机接在电压 $V$ 上，转动时反电动势为 $\\varepsilon$，电流为
 $$I = \\frac{V - \\varepsilon}{R}$$
-启动瞬间 $\\varepsilon = 0$，$I_{启} = V/R$。$120\\ \\mathrm{V}$、$2\\ \\Omega$ 的电动机，$\\varepsilon = 110\\ \\mathrm{V}$ 时正常运转电流 $5\\ \\mathrm{A}$，启动电流却有 $60\\ \\mathrm{A}$。
+启动瞬间 $\\varepsilon = 0$，$I_{\\text{启}} = V/R$。$120\\ \\mathrm{V}$、$2\\ \\Omega$ 的电动机，$\\varepsilon = 110\\ \\mathrm{V}$ 时正常运转电流 $5\\ \\mathrm{A}$，启动电流却有 $60\\ \\mathrm{A}$。
 
 > **注意。** 只有电动机**不转**时，才能对整个电源电压用欧姆定律 $I = V/R$。`,
   ),
@@ -4705,11 +4705,11 @@ $$\\eta = \\frac{\\varepsilon I}{VI} = \\frac{\\varepsilon}{V}$$
       solution: withCheck(
         t(
           `$P_{\\text{in}} = VI = ${show(Pin)}\\ \\mathrm{W}$, $P_{\\text{heat}} = I^2R = ${show(heat)}\\ \\mathrm{W}$, $P_{\\text{mech}} = ${show(mech)}\\ \\mathrm{W}$${c.ask === "eff" ? `, so $\\eta = ${show(mech)}/${show(Pin)} = ${qty(eff, "%")}$` : ""}.`,
-          `$P_{入} = VI = ${show(Pin)}\\ \\mathrm{W}$，$P_{热} = I^2R = ${show(heat)}\\ \\mathrm{W}$，$P_{机} = ${show(mech)}\\ \\mathrm{W}$${c.ask === "eff" ? `，所以 $\\eta = ${show(mech)}/${show(Pin)} = ${qty(eff, "%")}$` : ""}。`,
+          `$P_{\\text{入}} = VI = ${show(Pin)}\\ \\mathrm{W}$，$P_{\\text{热}} = I^2R = ${show(heat)}\\ \\mathrm{W}$，$P_{\\text{机}} = ${show(mech)}\\ \\mathrm{W}$${c.ask === "eff" ? `，所以 $\\eta = ${show(mech)}/${show(Pin)} = ${qty(eff, "%")}$` : ""}。`,
         ),
         t(
           `The back emf is $V - IR = ${show(V.sub(I.mul(R)))}\\ \\mathrm{V}$, and $\\varepsilon I = ${show(V.sub(I.mul(R)).mul(I))}\\ \\mathrm{W}$ = $P_{\\text{mech}}$. ✓`,
-          `反电动势 $V - IR = ${show(V.sub(I.mul(R)))}\\ \\mathrm{V}$，$\\varepsilon I = ${show(V.sub(I.mul(R)).mul(I))}\\ \\mathrm{W}$，等于 $P_{机}$。✓`,
+          `反电动势 $V - IR = ${show(V.sub(I.mul(R)))}\\ \\mathrm{V}$，$\\varepsilon I = ${show(V.sub(I.mul(R)).mul(I))}\\ \\mathrm{W}$，等于 $P_{\\text{机}}$。✓`,
         ),
       ),
     });

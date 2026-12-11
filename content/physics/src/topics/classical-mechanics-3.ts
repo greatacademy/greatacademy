@@ -208,7 +208,7 @@ with $A$ in radians. A larger swing is slower, because the restoring torque grow
 
 即使没有驱动和阻尼，非线性也会显现：振幅为 $A$ 的单摆周期为
 
-$$T \\approx T_0\\left(1 + \\frac{A^2}{16} + \\frac{11A^4}{3072}\\right), \\qquad T_0 = 2\\pi\\sqrt{\\frac Lg}，$$
+$$T \\approx T_0\\left(1 + \\frac{A^2}{16} + \\frac{11A^4}{3072}\\right), \\qquad T_0 = 2\\pi\\sqrt{\\frac Lg}$$
 
 $A$ 用弧度。摆幅越大越慢，因为回复力矩按 $\\sin\\phi$ 增长，小于 $\\phi$。所以频率依赖于振幅，这对线性振子是不可能的。
 
@@ -522,7 +522,7 @@ $$x^* = 1 - \\frac1r$$
 
 若附近的点越靠越近，它就是稳定的：小偏离 $\\epsilon$ 变为 $f'(x^*)\\epsilon$，所以 $|f'(x^*)| < 1$ 时不动点稳定。这里 $f'(x) = r(1 - 2x)$，所以
 
-$$f'(x^*) = 2 - r，$$
+$$f'(x^*) = 2 - r$$
 
 不动点在 $1 < r < 3$ 时稳定。$r = 3$ 时斜率达到 $-1$，不动点让位给周期二的循环。
 
@@ -1280,7 +1280,7 @@ while the tilt stays small enough for the linear form to hold.
 
 对倒立平衡的单摆，令 $\\phi = \\pi + \\theta$；小 $\\theta$ 时 $\\ddot\\theta = +\\omega_0^2\\theta$，$\\omega_0 = \\sqrt{g/L}$。雅可比矩阵 $\\begin{pmatrix}0 & 1\\\\ \\omega_0^2 & 0\\end{pmatrix}$ 的 $\\mu = \\pm\\omega_0$：这是**鞍点**。从小倾角 $\\theta_0$ 静止释放，
 
-$$\\theta(t) = \\theta_0\\cosh\\omega_0t, \\qquad t = \\frac{1}{\\omega_0}\\operatorname{arcosh}\\frac{\\theta}{\\theta_0}，$$
+$$\\theta(t) = \\theta_0\\cosh\\omega_0t, \\qquad t = \\frac{1}{\\omega_0}\\operatorname{arcosh}\\frac{\\theta}{\\theta_0}$$
 
 只要倾角仍小到线性形式成立。
 
@@ -1589,7 +1589,7 @@ provided $v < 2\\sqrt{gL}$. At $v = 2\\sqrt{gL}$ the orbit is the separatrix; fa
 
 以速度 $v$ 经过最低点的轨道，其能量比最低点高 $\\tfrac12mv^2$，所以它在 $mgL(1 - \\cos A) = \\tfrac12mv^2$ 处返回：
 
-$$\\cos A = 1 - \\frac{v^2}{2gL}，$$
+$$\\cos A = 1 - \\frac{v^2}{2gL}$$
 
 前提是 $v < 2\\sqrt{gL}$。$v = 2\\sqrt{gL}$ 时轨道就是分界线；更快时单摆越过顶点。
 
@@ -1895,7 +1895,7 @@ the equation of a single body of the **reduced mass** $\\mu$ moving about a fixe
 $$\\mathbf r_1 = \\frac{m_2}{M}\\mathbf r, \\qquad \\mathbf r_2 = -\\frac{m_1}{M}\\mathbf r, \\qquad M = m_1 + m_2.$$`,
   zh: `只彼此相互作用、力沿两者连线的两个物体，可以化为一个。它们的质心 $\\mathbf R = (m_1\\mathbf r_1 + m_2\\mathbf r_2)/M$ 匀速运动，相对位置 $\\mathbf r = \\mathbf r_1 - \\mathbf r_2$ 满足
 
-$$\\mu\\ddot{\\mathbf r} = \\mathbf F(\\mathbf r), \\qquad \\mu = \\frac{m_1m_2}{m_1 + m_2}，$$
+$$\\mu\\ddot{\\mathbf r} = \\mathbf F(\\mathbf r), \\qquad \\mu = \\frac{m_1m_2}{m_1 + m_2}$$
 
 这正是质量为**约化质量** $\\mu$ 的单个物体绕固定中心运动的方程。在质心系中，每个物体都在相对轨道按比例缩小的复本上运动：
 
@@ -1991,7 +1991,7 @@ with $a$ the semimajor axis of the relative orbit, the whole separation for a ci
 
 对引力，$F = Gm_1m_2/r^2 = G M\\mu/r^2$，所以相对轨道是绕质量为 $M = m_1 + m_2$ 的中心的开普勒轨道。开普勒第三定律变为
 
-$$T^2 = \\frac{4\\pi^2a^3}{G(m_1 + m_2)}，$$
+$$T^2 = \\frac{4\\pi^2a^3}{G(m_1 + m_2)}$$
 
 $a$ 是相对轨道的半长轴，对圆轨道就是两星的整个距离。以年、天文单位和太阳质量为单位，这就是 $T^2 = a^3/(m_1 + m_2)$，因为地球给出 $1 = 1/1$。
 
@@ -2382,7 +2382,7 @@ $$f = n\\sigma t,$$
 and a particle travels on average a **mean free path** $\\ell = 1/(n\\sigma)$ between collisions. The **differential cross section** $d\\sigma/d\\Omega$ tells how that area divides among scattering directions, per unit solid angle.`,
   zh: `穿过靶的粒子束用**截面** $\\sigma$ 描述：每个靶粒子都好像向粒子束展现一块面积 $\\sigma$，射向这块面积的粒子都会被散射。对单位体积内有 $n$ 个靶粒子、厚度为 $t$ 的薄靶，被散射的粒子束比例为
 
-$$f = n\\sigma t，$$
+$$f = n\\sigma t$$
 
 粒子在两次碰撞之间平均走过一段**平均自由程** $\\ell = 1/(n\\sigma)$。**微分截面** $d\\sigma/d\\Omega$ 说明这块面积如何按散射方向分配，以单位立体角计。`,
 };
@@ -3147,7 +3147,7 @@ a fluid moon, which deforms and helps the planet pull it apart, breaks up farthe
 
 半径为 $s$、密度为 $\\rho_s$ 的小卫星靠自身引力 $Gm/s^2$ 维系。当半径为 $R$、密度为 $\\rho_p$ 的行星的潮汐加速度超过它时，即在**洛希极限**以内，卫星被撕碎。对只靠引力维系的刚性卫星，
 
-$$d = R\\left(\\frac{2\\rho_p}{\\rho_s}\\right)^{1/3}；$$
+$$d = R\\left(\\frac{2\\rho_p}{\\rho_s}\\right)^{1/3}$$
 
 流体卫星会变形，帮助行星把它拉开，在更远处约 $2.44R(\\rho_p/\\rho_s)^{1/3}$ 就会瓦解。土星环位于它的洛希极限以内。
 
@@ -3759,7 +3759,7 @@ $$\\mu\\ddot y = Ty'', \\qquad v = \\sqrt{T/\\mu}$$
 
 两端固定在 $x = 0$ 与 $x = L$ 时，每个运动都是**简正模**之和：
 
-$$y(x, t) = \\sum_{n} b_n\\sin\\frac{n\\pi x}{L}\\cos\\omega_nt, \\qquad \\omega_n = \\frac{n\\pi v}{L}，$$
+$$y(x, t) = \\sum_{n} b_n\\sin\\frac{n\\pi x}{L}\\cos\\omega_nt, \\qquad \\omega_n = \\frac{n\\pi v}{L}$$
 
 每个模都是一个独立的振子，系数 $b_n$ 由初始形状决定。`,
 };
@@ -3828,7 +3828,7 @@ The $1/n^2$ makes the higher harmonics weak; plucking near the end, where $\\sin
 
 在 $x = a$ 处拉开距离 $h$ 后释放的弦，初始形状是三角形。它的傅里叶系数为
 
-$$b_n = \\frac{2hL^2}{\\pi^2n^2a(L - a)}\\sin\\frac{n\\pi a}{L}，$$
+$$b_n = \\frac{2hL^2}{\\pi^2n^2a(L - a)}\\sin\\frac{n\\pi a}{L}$$
 
 所以相对于基频，
 
@@ -4207,7 +4207,7 @@ the radius of **Mohr's circle**. Ductile metals yield by sliding along these pla
 
 在与主轴成 $45^\\circ$ 的平面上切应力最大：
 
-$$\\tau_{\\max} = \\frac{\\sigma_1 - \\sigma_2}2 = \\sqrt{\\left(\\frac{\\sigma_{xx} - \\sigma_{yy}}2\\right)^2 + \\tau^2}，$$
+$$\\tau_{\\max} = \\frac{\\sigma_1 - \\sigma_2}2 = \\sqrt{\\left(\\frac{\\sigma_{xx} - \\sigma_{yy}}2\\right)^2 + \\tau^2}$$
 
 即**莫尔圆**的半径。韧性金属沿这些面滑移而屈服，所以**特雷斯卡准则**把 $\\tau_{\\max}$ 与单向拉伸屈服应力的一半比较。
 

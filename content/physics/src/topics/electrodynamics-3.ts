@@ -185,12 +185,12 @@ const sphereEnergyKP: KnowledgePointDef = {
 
 $$W = ${kind === "shell" ? "\\frac{1}{2}" : "\\frac{3}{5}"} \\times \\frac{8.99 \\times 10^{9} \\times (${Qn} \\times 10^{-9})^2}{${R}} \\approx ${sq(W, "µJ")}.$$
 
-**Check.** The ball and the shell differ by the field inside, $\\frac{kQ^2}{10R} = ${s(((k * Q2) / (10 * R)) * 1e6)}\\ \\mathrm{µJ}$. ✓`,
+**Check.** The ball and the shell differ by the field inside, $\\frac{kQ^2}{10R} = ${s(((k * Q2) / (10 * R)) * 1e6)}\\ \\mathrm{\\mu J}$. ✓`,
         `${kind === "shell" ? "球壳的 $W = \\frac{kQ^2}{2R}$" : "均匀球体的 $W = \\frac{3kQ^2}{5R}$"}：
 
 $$W = ${kind === "shell" ? "\\frac{1}{2}" : "\\frac{3}{5}"} \\times \\frac{8.99 \\times 10^{9} \\times (${Qn} \\times 10^{-9})^2}{${R}} \\approx ${sq(W, "µJ")}.$$
 
-**检验。** 球体与球壳之差是内部场的能量 $\\frac{kQ^2}{10R} = ${s(((k * Q2) / (10 * R)) * 1e6)}\\ \\mathrm{µJ}$。✓`,
+**检验。** 球体与球壳之差是内部场的能量 $\\frac{kQ^2}{10R} = ${s(((k * Q2) / (10 * R)) * 1e6)}\\ \\mathrm{\\mu J}$。✓`,
       ),
     );
   },
@@ -1225,8 +1225,8 @@ $$m = I\\pi R^2 = \\frac{Q\\omega R^2}{2}.$$
     }[kind];
     return ask(
       t(
-        `A charge of $${Qu}\\ \\mathrm{µC}$ is spread over ${body.en} of radius $${Rcm}\\ \\mathrm{cm}$, which spins at $${w}\\ \\mathrm{rad/s}$ about its axis. What is its magnetic moment, in units of $10^{-6}\\ \\mathrm{A \\cdot m^2}$?`,
-        `$${Qu}\\ \\mathrm{µC}$ 的电荷分布在半径为 $${Rcm}\\ \\mathrm{cm}$ 的${body["zh-CN"]}上，它绕自身的轴以 $${w}\\ \\mathrm{rad/s}$ 转动。它的磁矩是多少？（以 $10^{-6}\\ \\mathrm{A \\cdot m^2}$ 为单位）`,
+        `A charge of $${Qu}\\ \\mathrm{\\mu C}$ is spread over ${body.en} of radius $${Rcm}\\ \\mathrm{cm}$, which spins at $${w}\\ \\mathrm{rad/s}$ about its axis. What is its magnetic moment, in units of $10^{-6}\\ \\mathrm{A \\cdot m^2}$?`,
+        `$${Qu}\\ \\mathrm{\\mu C}$ 的电荷分布在半径为 $${Rcm}\\ \\mathrm{cm}$ 的${body["zh-CN"]}上，它绕自身的轴以 $${w}\\ \\mathrm{rad/s}$ 转动。它的磁矩是多少？（以 $10^{-6}\\ \\mathrm{A \\cdot m^2}$ 为单位）`,
       ),
       m,
       "",
@@ -1305,8 +1305,8 @@ $$\\frac{m}{L} = \\frac{Q}{2M}.$$
     const ratio = ((Qu * 1e-6) / (2 * Mg * 1e-3)) * 1000;
     return ask(
       t(
-        `A ring of mass $${Mg}\\ \\mathrm{g}$ carries $${Qu}\\ \\mathrm{µC}$ spread evenly round it and spins about its axis. What is the ratio $\\frac{m}{L}$ of its magnetic moment to its angular momentum, in units of $10^{-3}\\ \\mathrm{C/kg}$?`,
-        `质量为 $${Mg}\\ \\mathrm{g}$ 的圆环上均匀分布着 $${Qu}\\ \\mathrm{µC}$ 的电荷，绕自身的轴转动。它的磁矩与角动量之比 $\\frac{m}{L}$ 是多少？（以 $10^{-3}\\ \\mathrm{C/kg}$ 为单位）`,
+        `A ring of mass $${Mg}\\ \\mathrm{g}$ carries $${Qu}\\ \\mathrm{\\mu C}$ spread evenly round it and spins about its axis. What is the ratio $\\frac{m}{L}$ of its magnetic moment to its angular momentum, in units of $10^{-3}\\ \\mathrm{C/kg}$?`,
+        `质量为 $${Mg}\\ \\mathrm{g}$ 的圆环上均匀分布着 $${Qu}\\ \\mathrm{\\mu C}$ 的电荷，绕自身的轴转动。它的磁矩与角动量之比 $\\frac{m}{L}$ 是多少？（以 $10^{-3}\\ \\mathrm{C/kg}$ 为单位）`,
       ),
       ratio,
       "",
@@ -1370,8 +1370,8 @@ $$I = \\frac{Q}{T} = \\frac{Q\\omega}{2\\pi}.$$
     const I = (Qu * w) / (2 * Math.PI);
     return ask(
       t(
-        `A ring carrying $${Qu}\\ \\mathrm{µC}$ spins about its axis at $${w}\\ \\mathrm{rad/s}$. What current does the spinning charge make, in µA?`,
-        `带电 $${Qu}\\ \\mathrm{µC}$ 的圆环绕自身的轴以 $${w}\\ \\mathrm{rad/s}$ 转动。转动的电荷形成多大的电流（µA）？`,
+        `A ring carrying $${Qu}\\ \\mathrm{\\mu C}$ spins about its axis at $${w}\\ \\mathrm{rad/s}$. What current does the spinning charge make, in µA?`,
+        `带电 $${Qu}\\ \\mathrm{\\mu C}$ 的圆环绕自身的轴以 $${w}\\ \\mathrm{rad/s}$ 转动。转动的电荷形成多大的电流（µA）？`,
       ),
       I,
       "µA",
@@ -1385,12 +1385,12 @@ $$I = \\frac{Q}{T} = \\frac{Q\\omega}{2\\pi}.$$
         ),
       ],
       t(
-        `$$I = \\frac{Q\\omega}{2\\pi} = \\frac{${Qu} \\times ${w}}{2\\pi}\\ \\mathrm{µA} \\approx ${sq(I, "µA")}.$$
+        `$$I = \\frac{Q\\omega}{2\\pi} = \\frac{${Qu} \\times ${w}}{2\\pi}\\ \\mathrm{\\mu A} \\approx ${sq(I, "µA")}.$$
 
-**Check.** The period is $\\frac{2\\pi}{${w}} = ${s((2 * Math.PI) / w)}\\ \\mathrm{s}$, and $\\frac{${Qu}\\ \\mathrm{µC}}{${s((2 * Math.PI) / w)}\\ \\mathrm{s}}$ is the same current. ✓`,
-        `$$I = \\frac{Q\\omega}{2\\pi} = \\frac{${Qu} \\times ${w}}{2\\pi}\\ \\mathrm{µA} \\approx ${sq(I, "µA")}.$$
+**Check.** The period is $\\frac{2\\pi}{${w}} = ${s((2 * Math.PI) / w)}\\ \\mathrm{s}$, and $\\frac{${Qu}\\ \\mathrm{\\mu C}}{${s((2 * Math.PI) / w)}\\ \\mathrm{s}}$ is the same current. ✓`,
+        `$$I = \\frac{Q\\omega}{2\\pi} = \\frac{${Qu} \\times ${w}}{2\\pi}\\ \\mathrm{\\mu A} \\approx ${sq(I, "µA")}.$$
 
-**检验。** 周期为 $\\frac{2\\pi}{${w}} = ${s((2 * Math.PI) / w)}\\ \\mathrm{s}$，$\\frac{${Qu}\\ \\mathrm{µC}}{${s((2 * Math.PI) / w)}\\ \\mathrm{s}}$ 是同样的电流。✓`,
+**检验。** 周期为 $\\frac{2\\pi}{${w}} = ${s((2 * Math.PI) / w)}\\ \\mathrm{s}$，$\\frac{${Qu}\\ \\mathrm{\\mu C}}{${s((2 * Math.PI) / w)}\\ \\mathrm{s}}$ 是同样的电流。✓`,
       ),
     );
   },

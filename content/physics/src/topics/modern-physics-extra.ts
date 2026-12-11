@@ -471,7 +471,7 @@ This is how G. P. Thomson showed electron waves in 1927, and how a teaching tube
 > **Watch out.** The beam is turned through $2\\theta$, twice the Bragg angle. Find $\\lambda$ from the accelerating voltage first, in nm.`,
     `石墨或金的薄箔中含有朝向各异的微小晶体。其中间距为 $d$ 的晶面与电子束成布拉格角时，
 
-$$2d\\sin\\theta = \\lambda，$$
+$$2d\\sin\\theta = \\lambda$$
 
 电子被偏转 $2\\theta$，所以距离为 $L$ 的屏上出现半径为
 

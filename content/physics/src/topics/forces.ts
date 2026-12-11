@@ -1545,7 +1545,7 @@ $$F = ma = ${show(m)} \\times ${show(a)} ${approx(f)} ${qty(f, "N")}${braking ? 
 **Check.** $\\frac{F}{m} \\times t = \\frac{${show(f)}}{${show(m)}} \\times ${show(time)} ${approx(v)} ${show(v)}\\ \\mathrm{m/s}$, the change of velocity. ✓`,
         `先求加速度：速度在 $${show(time)}\\ \\mathrm{s}$ 内变化了 $${show(v)}\\ \\mathrm{m/s}$，所以加速度大小 $a = \\frac{${show(v)}}{${show(time)}} ${approx(a)} ${qty(a, "m/s^2")}$${braking ? "（减速）" : ""}。再由牛顿第二定律，
 
-$$F = ma = ${show(m)} \\times ${show(a)} ${approx(f)} ${qty(f, "N")}，$$
+$$F = ma = ${show(m)} \\times ${show(a)} ${approx(f)} ${qty(f, "N")}$$
 
 方向${braking ? "向后" : "向前"}。
 

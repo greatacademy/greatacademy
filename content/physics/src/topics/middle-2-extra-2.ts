@@ -317,14 +317,14 @@ const measuredHeatValue: KnowledgePointDef = {
   title: t("A heat value from the experiment", "由实验数据求燃料的热值"),
   explanation: t(
     `If all the heat of the fuel went into the water, the water's heat would equal the fuel's:
-$$c_{水} m_{水} \\Delta t = m_{燃} q,\\qquad q = \\dfrac{c_{水} m_{水} \\Delta t}{m_{燃}}.$$
+$$c_{\\text{water}} m_{\\text{water}} \\Delta t = m_{\\text{fuel}} q,\\qquad q = \\dfrac{c_{\\text{water}} m_{\\text{water}} \\Delta t}{m_{\\text{fuel}}}.$$
 Burning $2\\ \\mathrm{g}$ of fuel warms $0.2\\ \\mathrm{kg}$ of water by $50\\ ^{\\circ}\\mathrm{C}$: $Q = 4.2 \\times 10^{3} \\times 0.2 \\times 50 = 4.2 \\times 10^{4}\\ \\mathrm{J}$, so $q = \\dfrac{4.2 \\times 10^{4}}{0.002} = 2.1 \\times 10^{7}\\ \\mathrm{J/kg}$.
 
 Heat is lost and the burning is incomplete, so this is **smaller** than the true heat value.
 
 > **Watch out.** Turn the fuel's grams into kilograms, and use the **rise** $\\Delta t$, not the final temperature.`,
     `如果燃料放出的热量全部被水吸收，水吸收的热量就等于燃料放出的热量：
-$$c_{水} m_{水} \\Delta t = m_{燃} q,\\qquad q = \\dfrac{c_{水} m_{水} \\Delta t}{m_{燃}}$$
+$$c_{\\text{水}} m_{\\text{水}} \\Delta t = m_{\\text{燃}} q,\\qquad q = \\dfrac{c_{\\text{水}} m_{\\text{水}} \\Delta t}{m_{\\text{燃}}}$$
 燃烧 $2\\ \\mathrm{g}$ 燃料使 $0.2\\ \\mathrm{kg}$ 水升温 $50\\ ^{\\circ}\\mathrm{C}$：$Q = 4.2 \\times 10^{3} \\times 0.2 \\times 50 = 4.2 \\times 10^{4}\\ \\mathrm{J}$，所以 $q = \\dfrac{4.2 \\times 10^{4}}{0.002} = 2.1 \\times 10^{7}\\ \\mathrm{J/kg}$。
 
 由于有热量损失，燃料也没有完全燃烧，这样测得的热值比真实值**偏小**。
@@ -1246,12 +1246,12 @@ const twoVoltmeters: KnowledgePointDef = {
   title: t("Two voltmeters with the same deflection", "两个电压表指针偏转角度相同"),
   explanation: t(
     `In the figure V₂ measures the voltage across both resistors, so it reads **more** than V₁. If the two needles still point to the same place, V₁ must be on the $3\\ \\mathrm{V}$ range and V₂ on the $15\\ \\mathrm{V}$ range, and
-$$U_{总} = 5U_1,\\qquad U_2 = U_{总} - U_1 = 4U_1.$$
+$$U_{\\text{total}} = 5U_1,\\qquad U_2 = U_{\\text{total}} - U_1 = 4U_1.$$
 In series the voltages go as the resistances, so $R_2 = 4R_1$.
 
 > **Watch out.** "The same deflection" means the same needle position, not the same reading: the large range reads five times the small one.`,
     `图中 V₂ 测两个电阻两端的总电压，示数**大于** V₁。若两表指针偏转角度相同，则 V₁ 用 $3\\ \\mathrm{V}$ 量程，V₂ 用 $15\\ \\mathrm{V}$ 量程，
-$$U_{总} = 5U_1,\\qquad U_2 = U_{总} - U_1 = 4U_1$$
+$$U_{\\text{总}} = 5U_1,\\qquad U_2 = U_{\\text{总}} - U_1 = 4U_1$$
 串联电路中电压之比等于电阻之比，所以 $R_2 = 4R_1$。
 
 > **注意。** “偏转角度相同”指指针位置相同，不是示数相同：大量程的示数是小量程的 5 倍。`,
@@ -2524,7 +2524,7 @@ Solve for $R_1$, then $U$.
 
 > **Watch out.** Write one equation for each state with the **same** $U$ and $R_1$; do not take the source voltage as known.`,
     `没有电压表时，两个电流和变阻器的阻值也够用。滑片在**中点**时变阻器接入 $\\dfrac{R_2}{2}$，在**端点**时接入全部 $R_2$，电源电压不变：
-$$I_{中}\\left(R_1 + \\dfrac{R_2}{2}\\right) = I_{端}(R_1 + R_2)$$
+$$I_{\\text{中}}\\left(R_1 + \\dfrac{R_2}{2}\\right) = I_{\\text{端}}(R_1 + R_2)$$
 解出 $R_1$，再求 $U$。
 
 > **注意。** 每个状态各列一个方程，其中 $U$ 和 $R_1$ **相同**；不要把电源电压当成已知。`,
@@ -3340,13 +3340,13 @@ const seriesWaste: KnowledgePointDef = {
   title: t("The power wasted in a series resistor", "串联电阻消耗的功率"),
   explanation: t(
     `The series resistor carries the lamp's current and turns its share of the energy into heat. With the lamp glowing normally at $I = \\dfrac{P_e}{U_e}$:
-$$P_R = (U - U_e) I,\\qquad P_{总} = UI,\\qquad \\eta = \\dfrac{P_e}{P_{总}} = \\dfrac{U_e}{U}.$$
-A $6\\ \\mathrm{V}$, $3\\ \\mathrm{W}$ lamp on $8\\ \\mathrm{V}$: $P_R = 2 \\times 0.5 = 1\\ \\mathrm{W}$, $P_{总} = 4\\ \\mathrm{W}$, and only $\\dfrac{6}{8} = 75\\%$ of the power lights the lamp.
+$$P_R = (U - U_e) I,\\qquad P_{\\text{total}} = UI,\\qquad \\eta = \\dfrac{P_e}{P_{\\text{total}}} = \\dfrac{U_e}{U}.$$
+A $6\\ \\mathrm{V}$, $3\\ \\mathrm{W}$ lamp on $8\\ \\mathrm{V}$: $P_R = 2 \\times 0.5 = 1\\ \\mathrm{W}$, $P_{\\text{total}} = 4\\ \\mathrm{W}$, and only $\\dfrac{6}{8} = 75\\%$ of the power lights the lamp.
 
 > **Watch out.** In series the powers divide as the **voltages**: the resistor takes $\\dfrac{U - U_e}{U}$ of the total.`,
     `串联电阻与灯泡电流相同，把它分得的电能转化为内能。灯泡正常发光、$I = \\dfrac{P_e}{U_e}$ 时：
-$$P_R = (U - U_e) I,\\qquad P_{总} = UI,\\qquad \\eta = \\dfrac{P_e}{P_{总}} = \\dfrac{U_e}{U}$$
-“6 V 3 W”的灯泡接在 $8\\ \\mathrm{V}$ 上：$P_R = 2 \\times 0.5 = 1\\ \\mathrm{W}$，$P_{总} = 4\\ \\mathrm{W}$，只有 $\\dfrac{6}{8} = 75\\%$ 的功率用来照明。
+$$P_R = (U - U_e) I,\\qquad P_{\\text{总}} = UI,\\qquad \\eta = \\dfrac{P_e}{P_{\\text{总}}} = \\dfrac{U_e}{U}$$
+“6 V 3 W”的灯泡接在 $8\\ \\mathrm{V}$ 上：$P_R = 2 \\times 0.5 = 1\\ \\mathrm{W}$，$P_{\\text{总}} = 4\\ \\mathrm{W}$，只有 $\\dfrac{6}{8} = 75\\%$ 的功率用来照明。
 
 > **注意。** 串联时功率按**电压**分配：电阻消耗总功率的 $\\dfrac{U - U_e}{U}$。`,
   ),
@@ -3891,12 +3891,12 @@ const bodyCurrent: KnowledgePointDef = {
   id: "current-through-the-body",
   title: t("The current through the body", "通过人体的电流"),
   explanation: t(
-    `What harms a person is the **current** through the body, $I = \\dfrac{U}{R_{人}}$. Dry skin may give a body resistance of a few thousand ohms; wet skin far less.
+    `What harms a person is the **current** through the body, $I = \\dfrac{U}{R_{\\text{body}}}$. Dry skin may give a body resistance of a few thousand ohms; wet skin far less.
 - About $1\\ \\mathrm{mA}$ can be felt; above about $10\\ \\mathrm{mA}$ the hand may not let go; around $30\\ \\mathrm{mA}$ and more is dangerous.
 - On $220\\ \\mathrm{V}$ with $2\\ \\mathrm{k\\Omega}$: $I = \\dfrac{220}{2000} = 0.11\\ \\mathrm{A} = 110\\ \\mathrm{mA}$, deadly. That is why only voltages **not above 36 V** count as safe.
 
 > **Watch out.** Turn kilohms into ohms, or keep volts over kilohms to get milliamps: $\\dfrac{\\mathrm{V}}{\\mathrm{k\\Omega}} = \\mathrm{mA}$.`,
-    `对人造成伤害的是通过人体的**电流** $I = \\dfrac{U}{R_{人}}$。皮肤干燥时人体电阻约几千欧，潮湿时小得多。
+    `对人造成伤害的是通过人体的**电流** $I = \\dfrac{U}{R_{\\text{人}}}$。皮肤干燥时人体电阻约几千欧，潮湿时小得多。
 - 约 $1\\ \\mathrm{mA}$ 就有感觉；超过约 $10\\ \\mathrm{mA}$ 手可能摆脱不了；约 $30\\ \\mathrm{mA}$ 以上就有危险。
 - $220\\ \\mathrm{V}$、$2\\ \\mathrm{k\\Omega}$ 时：$I = \\dfrac{220}{2000} = 0.11\\ \\mathrm{A} = 110\\ \\mathrm{mA}$，足以致命。所以只有**不高于 36 V** 的电压才算安全电压。
 
@@ -3976,12 +3976,12 @@ const testPen: KnowledgePointDef = {
   title: t("The test pen's large resistor", "试电笔中的高值电阻"),
   explanation: t(
     `A test pen touched to the live wire sends a current through the pen, the hand and the body to the ground. The pen holds a resistor of about a **megohm**, in series with the body, so the current is tiny:
-$$I = \\dfrac{U}{R_{笔} + R_{人}} = \\dfrac{220\\ \\mathrm{V}}{1.1 \\times 10^{6}\\ \\Omega} = 2 \\times 10^{-4}\\ \\mathrm{A} = 0.2\\ \\mathrm{mA}.$$
+$$I = \\dfrac{U}{R_{\\text{pen}} + R_{\\text{body}}} = \\dfrac{220\\ \\mathrm{V}}{1.1 \\times 10^{6}\\ \\Omega} = 2 \\times 10^{-4}\\ \\mathrm{A} = 0.2\\ \\mathrm{mA}.$$
 Almost all the $220\\ \\mathrm{V}$ falls across the pen's resistor; the body has only a small share.
 
 > **Watch out.** $1\\ \\mathrm{M\\Omega} = 10^{6}\\ \\Omega$ and $1\\ \\mathrm{mA} = 10^{-3}\\ \\mathrm{A}$; keep the powers of ten straight.`,
     `用试电笔接触火线时，电流经笔、手、人体流入大地。笔内有一个约**兆欧**级的电阻与人体串联，所以电流很小：
-$$I = \\dfrac{U}{R_{笔} + R_{人}} = \\dfrac{220\\ \\mathrm{V}}{1.1 \\times 10^{6}\\ \\Omega} = 2 \\times 10^{-4}\\ \\mathrm{A} = 0.2\\ \\mathrm{mA}$$
+$$I = \\dfrac{U}{R_{\\text{笔}} + R_{\\text{人}}} = \\dfrac{220\\ \\mathrm{V}}{1.1 \\times 10^{6}\\ \\Omega} = 2 \\times 10^{-4}\\ \\mathrm{A} = 0.2\\ \\mathrm{mA}$$
 $220\\ \\mathrm{V}$ 几乎全部加在笔内电阻上，人体分得的电压很小。
 
 > **注意。** $1\\ \\mathrm{M\\Omega} = 10^{6}\\ \\Omega$，$1\\ \\mathrm{mA} = 10^{-3}\\ \\mathrm{A}$，换算时幂次不要弄错。`,
@@ -4072,12 +4072,12 @@ const leakage: KnowledgePointDef = {
   title: t("Leakage current and the leakage protector", "漏电电流与漏电保护器"),
   explanation: t(
     `Normally the current in the live wire returns through the neutral wire, so the two are equal. If a person touches the live wire, some current leaks through the body to the ground, and
-$$I_{漏} = I_{火} - I_{零} = \\dfrac{U}{R_{人}}.$$
+$$I_{\\text{leak}} = I_{\\text{live}} - I_{\\text{neutral}} = \\dfrac{U}{R_{\\text{body}}}.$$
 A leakage protector compares the two currents and cuts the circuit when the difference reaches about $30\\ \\mathrm{mA}$.
 
 > **Watch out.** An air switch or fuse reacts to a **large** current; a leakage protector reacts to a **difference** between live and neutral, however small the total.`,
     `正常时火线中的电流经零线流回，两者相等。人接触火线时，有一部分电流经人体流入大地，
-$$I_{漏} = I_{火} - I_{零} = \\dfrac{U}{R_{人}}$$
+$$I_{\\text{漏}} = I_{\\text{火}} - I_{\\text{零}} = \\dfrac{U}{R_{\\text{人}}}$$
 漏电保护器比较两线中的电流，差值达到约 $30\\ \\mathrm{mA}$ 时切断电路。
 
 > **注意。** 空气开关、保险丝对**过大**的电流起作用；漏电保护器对火线与零线电流的**差值**起作用，总电流再小也会动作。`,
@@ -5201,7 +5201,7 @@ A $48\\ \\mathrm{V}$, $20\\ \\mathrm{A \\cdot h}$ battery: $W = 48 \\times 20 = 
 
 > **Watch out.** Volts times ampere-hours gives **watt-hours**; divide by 1000 for kW·h, multiply by 3600 for joules.`,
     `标有电压 $U$ 和容量（单位**安时**，A·h）的蓄电池储存的电能为
-$$W = UIt = U \\times （容量，\\mathrm{A \\cdot h}）\\times 3600\\ \\mathrm{s/h}$$
+$$W = UIt = U \\times (\\text{容量},\\ \\mathrm{A \\cdot h}) \\times 3600\\ \\mathrm{s/h}$$
 $48\\ \\mathrm{V}$、$20\\ \\mathrm{A \\cdot h}$ 的电池：$W = 48 \\times 20 = 960\\ \\mathrm{W \\cdot h} = 0.96\\ \\mathrm{kW \\cdot h} = 3.456 \\times 10^{6}\\ \\mathrm{J}$。以功率 $P$ 充电（全部储存）时，充满需要 $t = \\dfrac{W}{P}$。
 
 > **注意。** 伏特乘安时得到的是**瓦时**；除以 1000 得千瓦时，乘以 3600 得焦耳。`,
@@ -5363,12 +5363,12 @@ const motorCurrent: KnowledgePointDef = {
   id: "current-drawn-by-a-vehicles-motor",
   title: t("The current drawn by the motor", "电动机工作时的电流"),
   explanation: t(
-    `At a steady speed $v$ against a resisting force $F$, the useful power is $P_{有} = Fv$. The motor draws $P_{电} = UI$ from the battery, of which the share $\\eta$ is useful:
+    `At a steady speed $v$ against a resisting force $F$, the useful power is $P_{\\text{useful}} = Fv$. The motor draws $P_{\\text{elec}} = UI$ from the battery, of which the share $\\eta$ is useful:
 $$\\eta UI = Fv,\\qquad I = \\dfrac{Fv}{\\eta U}.$$
 An e-bike at $5\\ \\mathrm{m/s}$ against $30\\ \\mathrm{N}$, $75\\%$ efficient on $48\\ \\mathrm{V}$: $I = \\dfrac{150}{0.75 \\times 48} \\approx 4.17\\ \\mathrm{A}$.
 
 > **Watch out.** $Fv$ is the **output**; the electrical input $UI$ is larger, so divide by $\\eta$.`,
-    `以速度 $v$ 匀速行驶、阻力为 $F$ 时，有用功率 $P_{有} = Fv$。电动机从电池获得的电功率为 $P_{电} = UI$，其中比例 $\\eta$ 是有用的：
+    `以速度 $v$ 匀速行驶、阻力为 $F$ 时，有用功率 $P_{\\text{有}} = Fv$。电动机从电池获得的电功率为 $P_{\\text{电}} = UI$，其中比例 $\\eta$ 是有用的：
 $$\\eta UI = Fv,\\qquad I = \\dfrac{Fv}{\\eta U}$$
 电动自行车以 $5\\ \\mathrm{m/s}$ 行驶、阻力 $30\\ \\mathrm{N}$、效率 $75\\%$、电压 $48\\ \\mathrm{V}$：$I = \\dfrac{150}{0.75 \\times 48} \\approx 4.17\\ \\mathrm{A}$。
 

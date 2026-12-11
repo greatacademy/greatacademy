@@ -89,7 +89,7 @@ $$y = c\\cosh\\frac{x}{c}, \\qquad c = \\frac{T_0}{\\lambda g},$$
 measured from its lowest point, where $T_0$ is the tension there, which is horizontal, and $\\lambda$ the mass per unit length. The horizontal part of the tension is $T_0$ everywhere along the chain.`,
   `均匀的链条或缆索挂在两个支点之间，会停在**长度固定时**势能最小的形状上。这是带约束的变分问题：使 $\\int \\lambda g y\\,ds$ 取驻值，同时 $\\int ds$ 保持不变。引入拉格朗日乘子并解欧拉–拉格朗日方程，得到**悬链线**
 
-$$y = c\\cosh\\frac{x}{c}, \\qquad c = \\frac{T_0}{\\lambda g}，$$
+$$y = c\\cosh\\frac{x}{c}, \\qquad c = \\frac{T_0}{\\lambda g}$$
 
 $x$ 从最低点量起，$T_0$ 是最低点的张力（沿水平方向），$\\lambda$ 是单位长度的质量。沿整条链，张力的水平分量处处等于 $T_0$。`,
 );
@@ -237,7 +237,7 @@ where $s$ is the sag. Its horizontal part is $T_0$ and its vertical part holds h
 > **Watch out.** The support pulls along the chain, not straight up: half the weight is only the vertical part of the tension.`,
     `沿链条的张力为 $T = T_0\\cosh\\frac{x}{c} = \\lambda g y$，随高度增大。在支点处
 
-$$T = T_0\\cosh\\frac{a}{c} = T_0 + \\lambda g s，$$
+$$T = T_0\\cosh\\frac{a}{c} = T_0 + \\lambda g s$$
 
 $s$ 是垂度。它的水平分量是 $T_0$，竖直分量承担半条链的重量。
 
@@ -313,7 +313,7 @@ $$y = c\\cosh\\frac{x}{c}, \\qquad R = c\\cosh\\frac{d}{2c},$$
 with $x$ measured from the midplane and $c$ the radius of the film's narrowest **neck**. The second equation fixes $c$.`,
   `张在两个半径为 $R$、相距 $d$ 的同轴圆环之间的肥皂膜，取**面积**最小的形状，因为它的能量等于表面张力乘面积。在所有旋转曲面 $y(x)$ 中，使面积 $2\\pi\\int y\\sqrt{1 + y'^{2}}\\,dx$ 取驻值的是**悬链面**
 
-$$y = c\\cosh\\frac{x}{c}, \\qquad R = c\\cosh\\frac{d}{2c}，$$
+$$y = c\\cosh\\frac{x}{c}, \\qquad R = c\\cosh\\frac{d}{2c}$$
 
 $x$ 从中间平面量起，$c$ 是膜最细的**颈部**的半径。第二个方程确定 $c$。`,
 );
@@ -627,7 +627,7 @@ twice what the same rope encloses as a closed loop. Reflect the figure in the wa
 > **Watch out.** The best rectangle, twice as long as it is deep, gives only $\\frac{L^{2}}{8}$.`,
     `靠一面直墙时 $\\alpha = \\pi$：绳子围成以墙上一点为圆心、半径 $\\frac{L}{\\pi}$ 的**半圆**，
 
-$$A = \\frac{L^{2}}{2\\pi} \\approx 0.159\\,L^{2}，$$
+$$A = \\frac{L^{2}}{2\\pi} \\approx 0.159\\,L^{2}$$
 
 是同一根绳子围成闭合环时的两倍。把图形对墙作镜像就明白了：它是长 $2L$ 的最优闭合环的一半。
 
@@ -937,7 +937,7 @@ $$V = m\\sqrt{\\frac{2gL(1 - \\cos\\theta_0)}{M(M + m)}}.$$
 > **Watch out.** The energy is **shared**: the bob does not reach $\\sqrt{2gL(1 - \\cos\\theta_0)}$, because the cart takes some.`,
     `摆球经过最低点时沿水平方向运动，以 $v$ 向一边，小车以 $V$ 向另一边。两个守恒量确定二者：
 
-$$mv = MV, \\qquad mgL(1 - \\cos\\theta_0) = \\frac{1}{2}mv^{2} + \\frac{1}{2}MV^{2}，$$
+$$mv = MV, \\qquad mgL(1 - \\cos\\theta_0) = \\frac{1}{2}mv^{2} + \\frac{1}{2}MV^{2}$$
 
 解得
 
@@ -1032,7 +1032,7 @@ with $\\theta$ measured from the downward vertical. $\\varphi$ is cyclic, so $p_
 $$\\ddot\\theta = \\sin\\theta\\cos\\theta\\,\\dot\\varphi^{2} - \\frac{g}{L}\\sin\\theta.$$`,
   `摆长为 $L$、可向任何方向摆动的摆球，用球面角表示为
 
-$$\\mathcal L = \\frac{1}{2}mL^{2}\\left(\\dot\\theta^{2} + \\sin^{2}\\theta\\,\\dot\\varphi^{2}\\right) + mgL\\cos\\theta，$$
+$$\\mathcal L = \\frac{1}{2}mL^{2}\\left(\\dot\\theta^{2} + \\sin^{2}\\theta\\,\\dot\\varphi^{2}\\right) + mgL\\cos\\theta$$
 
 $\\theta$ 从竖直向下方向量起。$\\varphi$ 是循环坐标，所以绕竖直轴的角动量 $p_\\varphi = mL^{2}\\sin^{2}\\theta\\,\\dot\\varphi$ 守恒。$\\theta$ 的方程为
 
@@ -2073,7 +2073,7 @@ $$J_P = J\\left(\\frac{Mdx}{I_P} - 1\\right).$$
 The pivot feels nothing when $x = \\frac{I_P}{Md}$: the **centre of percussion**, the batter's "sweet spot". It is the same length as the equivalent simple pendulum of the body swinging about that pivot.`,
   `绕支点自由转动的物体，在距支点 $x$ 处受到垂直于支点连线的冲量 $J$。设质心距支点 $d$，绕支点的转动惯量为 $I_P$。对支点的角冲量使它转动，线冲量使它的质心运动：
 
-$$I_P\\,\\omega = Jx, \\qquad J + J_P = Md\\,\\omega，$$
+$$I_P\\,\\omega = Jx, \\qquad J + J_P = Md\\,\\omega$$
 
 $J_P$ 是支点提供的冲量。所以
 
@@ -2297,7 +2297,7 @@ $$J_P = J\\left(\\frac{3x}{2L} - 1\\right)$$
         `$$J_P = J\\left(\\frac{3x}{2L} - 1\\right) = ${j}\\left(\\frac{3 \\times ${x}}{2 \\times ${len}} - 1\\right) = ${sh(signed)}\\ \\mathrm{N \\cdot s},$$
 
 so the pivot exerts $${qv(value, "N·s")}$, ${signed < 0 ? "against the blow" : "along the blow"}.`,
-        `$$J_P = J\\left(\\frac{3x}{2L} - 1\\right) = ${j}\\left(\\frac{3 \\times ${x}}{2 \\times ${len}} - 1\\right) = ${sh(signed)}\\ \\mathrm{N \\cdot s}，$$
+        `$$J_P = J\\left(\\frac{3x}{2L} - 1\\right) = ${j}\\left(\\frac{3 \\times ${x}}{2 \\times ${len}} - 1\\right) = ${sh(signed)}\\ \\mathrm{N \\cdot s}$$
 
 所以支点施加 $${qv(value, "N·s")}$，方向${signed < 0 ? "与打击相反" : "与打击相同"}。`,
       ),
@@ -2349,7 +2349,7 @@ $$p = \\frac{\\partial S}{\\partial q}, \\qquad p_0 = -\\frac{\\partial S}{\\par
 $S$ is the generating function of the canonical transformation that carries the state at $t$ back to the constant initial data. Knowing $S$ solves the motion.`,
   `哈密顿**主函数** $S(q, t)$ 是沿真实路径从固定起点 $(q_0, t_0)$ 到点 $(q, t)$ 的作用量 $\\int_{t_0}^{t}\\mathcal L\\,dt'$。它满足**哈密顿–雅可比方程**
 
-$$\\frac{\\partial S}{\\partial t} + H\\left(q, \\frac{\\partial S}{\\partial q}, t\\right) = 0，$$
+$$\\frac{\\partial S}{\\partial t} + H\\left(q, \\frac{\\partial S}{\\partial q}, t\\right) = 0$$
 
 它的导数给出两端的动量：
 
@@ -2813,7 +2813,7 @@ $$J = \\oint p\\,dq = nh$$
 
 对宽为 $L$ 的盒中粒子，$J = 2Lp$，所以 $p = \\frac{nh}{2L}$，
 
-$$E_n = \\frac{p^{2}}{2m} = \\frac{n^{2}h^{2}}{8mL^{2}}，$$
+$$E_n = \\frac{p^{2}}{2m} = \\frac{n^{2}h^{2}}{8mL^{2}}$$
 
 这正好与薛定谔方程对此情形给出的结果相同。
 
@@ -2939,7 +2939,7 @@ longer than a single pendulum of length $L$ but shorter than one of length $2L$.
 > **Watch out.** It is $\\sqrt{\\mu}$, the square root of the lower mass's share, and $\\mu$ uses the **total** mass.`,
     `在慢模式中两根杆向**同一**方向摆，下面的摆得更远。它的周期为
 
-$$T_{\\mathrm{slow}} = 2\\pi\\sqrt{\\frac{L(1 + \\sqrt{\\mu})}{g}}，$$
+$$T_{\\mathrm{slow}} = 2\\pi\\sqrt{\\frac{L(1 + \\sqrt{\\mu})}{g}}$$
 
 比长为 $L$ 的单摆长，但比长为 $2L$ 的单摆短。
 
@@ -3007,7 +3007,7 @@ shorter than a single pendulum's. A light lower bob, small $\\mu$, brings both m
 > **Watch out.** The minus sign belongs to the fast mode: it makes the period shorter.`,
     `在快模式中两根杆向**相反**方向摆，关节向一边时下面的摆球向另一边。它的周期为
 
-$$T_{\\mathrm{fast}} = 2\\pi\\sqrt{\\frac{L(1 - \\sqrt{\\mu})}{g}}，$$
+$$T_{\\mathrm{fast}} = 2\\pi\\sqrt{\\frac{L(1 - \\sqrt{\\mu})}{g}}$$
 
 比单摆短。下面的摆球很轻即 $\\mu$ 很小时，两个模式都趋于 $2\\pi\\sqrt{\\frac{L}{g}}$。
 
@@ -3148,7 +3148,7 @@ $$v_p^{2} = v_\\infty^{2} + \\frac{2GM}{r_p}$$
 
 轨道的偏心率为
 
-$$e = 1 + \\frac{r_pv_\\infty^{2}}{GM} > 1，$$
+$$e = 1 + \\frac{r_pv_\\infty^{2}}{GM} > 1$$
 
 行星使航天器的路径转过角 $\\delta$，$\\sin\\frac{\\delta}{2} = \\frac{1}{e}$。在行星参考系中速率不变；在太阳参考系中，这一转弯增加或减少速度：这就是**引力弹弓**。`,
 );
@@ -3428,7 +3428,7 @@ half a **pendulum day**. Ocean currents show these oscillations after storms.
 > **Watch out.** The Coriolis parameter is $2\\Omega\\sin\\lambda$: the period is half that of a Foucault pendulum, $\\frac{2\\pi}{\\Omega\\sin\\lambda}$.`,
     `被推动后不再受压强梯度和摩擦的水，只被科里奥利力稳定地转向。它以角速度 $f$ 绕**惯性圆**运动，所以周期为
 
-$$T = \\frac{2\\pi}{f} = \\frac{\\pi}{\\Omega\\sin\\lambda}，$$
+$$T = \\frac{2\\pi}{f} = \\frac{\\pi}{\\Omega\\sin\\lambda}$$
 
 是**摆日**的一半。风暴过后，洋流中会出现这种振荡。
 
@@ -3548,7 +3548,7 @@ with $\\rho \\approx 1.2\\ \\mathrm{kg/m^3}$ for air. That is why weather maps' 
 > **Watch out.** $1\\ \\mathrm{hPa} = 100\\ \\mathrm{Pa}$, and the distance in metres.`,
     `离开地面后，大尺度的风会在压强梯度力与科里奥利力之间达到平衡。风于是**沿着**等压线而不是横穿等压线吹，速度为**地转**风速
 
-$$v = \\frac{1}{\\rho f}\\frac{\\Delta p}{\\Delta x}，$$
+$$v = \\frac{1}{\\rho f}\\frac{\\Delta p}{\\Delta x}$$
 
 空气的 $\\rho \\approx 1.2\\ \\mathrm{kg/m^3}$。所以天气图上的风绕着低压和高压打转。
 

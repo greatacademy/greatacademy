@@ -60,14 +60,14 @@ const mixingWater: KnowledgePointDef = {
   title: t("The temperature of mixed water", "冷热水混合后的温度"),
   explanation: t(
     `When hot water and cold water are mixed, heat passes from the hot to the cold until both reach the same **final temperature** $t$. If no heat is lost to the surroundings, the heat the hot water **gives out** equals the heat the cold water **takes in**:
-$$Q_放 = Q_吸,\\qquad c\\,m_1(t_1 - t) = c\\,m_2(t - t_2).$$
+$$Q_{\\text{lost}} = Q_{\\text{gained}},\\qquad c\\,m_1(t_1 - t) = c\\,m_2(t - t_2).$$
 For water mixed with water, $c$ cancels and
 $$t = \\dfrac{m_1 t_1 + m_2 t_2}{m_1 + m_2}.$$
 Mixing $1\\ \\mathrm{kg}$ at $80\\ \\mathrm{°C}$ with $3\\ \\mathrm{kg}$ at $20\\ \\mathrm{°C}$: $t = \\dfrac{80 + 60}{4} = 35\\ \\mathrm{°C}$, nearer the temperature of the larger mass.
 
 > **Watch out.** The final temperature is the plain average of the two only when the masses are equal; otherwise it lies nearer the temperature of the larger mass.`,
     `冷水和热水混合时，热量从热水传给冷水，直到两者达到相同的**末温** $t$。若不计热量损失，热水**放出**的热量等于冷水**吸收**的热量：
-$$Q_放 = Q_吸,\\qquad c\\,m_1(t_1 - t) = c\\,m_2(t - t_2)$$
+$$Q_{\\text{放}} = Q_{\\text{吸}},\\qquad c\\,m_1(t_1 - t) = c\\,m_2(t - t_2)$$
 水和水混合时 $c$ 可以约去，
 $$t = \\dfrac{m_1 t_1 + m_2 t_2}{m_1 + m_2}$$
 把 $1\\ \\mathrm{kg}$、$80\\ \\mathrm{°C}$ 的水与 $3\\ \\mathrm{kg}$、$20\\ \\mathrm{°C}$ 的水混合：$t = \\dfrac{80 + 60}{4} = 35\\ \\mathrm{°C}$，更接近质量大的那份水的温度。
@@ -138,16 +138,16 @@ const specificHeatByMixing: KnowledgePointDef = {
   id: "specific-heat-by-mixing",
   title: t("Specific heat capacity by mixing", "用混合法测比热容"),
   explanation: t(
-    `To find the specific heat capacity of a metal, heat a block of it in boiling water to a known temperature $t_金$, drop it into cold water at $t_水$, and read the final temperature $t$. With no heat lost, the heat the block gives out equals the heat the water takes in:
-$$c_金 m_金 (t_金 - t) = c_水 m_水 (t - t_水),\\qquad c_金 = \\dfrac{c_水 m_水 (t - t_水)}{m_金 (t_金 - t)},$$
-with $c_水 = 4.2 \\times 10^3\\ \\mathrm{J/(kg \\cdot °C)}$.
+    `To find the specific heat capacity of a metal, heat a block of it in boiling water to a known temperature $t_{\\text{metal}}$, drop it into cold water at $t_{\\text{water}}$, and read the final temperature $t$. With no heat lost, the heat the block gives out equals the heat the water takes in:
+$$c_{\\text{metal}} m_{\\text{metal}} (t_{\\text{metal}} - t) = c_{\\text{water}} m_{\\text{water}} (t - t_{\\text{water}}),\\qquad c_{\\text{metal}} = \\dfrac{c_{\\text{water}} m_{\\text{water}} (t - t_{\\text{water}})}{m_{\\text{metal}} (t_{\\text{metal}} - t)},$$
+with $c_{\\text{water}} = 4.2 \\times 10^3\\ \\mathrm{J/(kg \\cdot °C)}$.
 
-> **Watch out.** Each temperature change is a **difference**: the block falls from $t_金$ **to** $t$, the water rises from $t_水$ **to** $t$. Do not use $t_金$ or $t$ alone.`,
-    `测金属的比热容时，可以把金属块放在沸水中加热到已知温度 $t_金$，再迅速放入温度为 $t_水$ 的冷水中，读出混合后的温度 $t$。不计热量损失时，金属块放出的热量等于水吸收的热量：
-$$c_金 m_金 (t_金 - t) = c_水 m_水 (t - t_水),\\qquad c_金 = \\dfrac{c_水 m_水 (t - t_水)}{m_金 (t_金 - t)},$$
-其中 $c_水 = 4.2 \\times 10^3\\ \\mathrm{J/(kg \\cdot °C)}$。
+> **Watch out.** Each temperature change is a **difference**: the block falls from $t_{\\text{metal}}$ **to** $t$, the water rises from $t_{\\text{water}}$ **to** $t$. Do not use $t_{\\text{metal}}$ or $t$ alone.`,
+    `测金属的比热容时，可以把金属块放在沸水中加热到已知温度 $t_{\\text{金}}$，再迅速放入温度为 $t_{\\text{水}}$ 的冷水中，读出混合后的温度 $t$。不计热量损失时，金属块放出的热量等于水吸收的热量：
+$$c_{\\text{金}} m_{\\text{金}} (t_{\\text{金}} - t) = c_{\\text{水}} m_{\\text{水}} (t - t_{\\text{水}}),\\qquad c_{\\text{金}} = \\dfrac{c_{\\text{水}} m_{\\text{水}} (t - t_{\\text{水}})}{m_{\\text{金}} (t_{\\text{金}} - t)},$$
+其中 $c_{\\text{水}} = 4.2 \\times 10^3\\ \\mathrm{J/(kg \\cdot °C)}$。
 
-> **注意。** 两个温度变化都是**差值**：金属块从 $t_金$ 降**到** $t$，水从 $t_水$ 升**到** $t$。不能只用 $t_金$ 或 $t$ 本身。`,
+> **注意。** 两个温度变化都是**差值**：金属块从 $t_{\\text{金}}$ 降**到** $t$，水从 $t_{\\text{水}}$ 升**到** $t$。不能只用 $t_{\\text{金}}$ 或 $t$ 本身。`,
   ),
   generate(rng) {
     const c = rng.cycle(blockCases);
@@ -157,8 +157,8 @@ $$c_金 m_金 (t_金 - t) = c_水 m_水 (t - t_水),\\qquad c_金 = \\dfrac{c_�
     const cm = Qw.div(n(c.mb).mul(n(c.tb - c.t)));
     return quantityProblem({
       prompt: t(
-        `A $${show(c.mb)}\\ \\mathrm{kg}$ metal block at $${c.tb}\\ \\mathrm{°C}$ is put into $${show(c.mw)}\\ \\mathrm{kg}$ of water at $${c.tw}\\ \\mathrm{°C}$. Both end at $${c.t}\\ \\mathrm{°C}$. Ignoring heat losses, what is the specific heat capacity of the metal? ($c_水 = 4.2 \\times 10^3\\ \\mathrm{J/(kg \\cdot °C)}$)`,
-        `把质量为 $${show(c.mb)}\\ \\mathrm{kg}$、温度为 $${c.tb}\\ \\mathrm{°C}$ 的金属块放入 $${show(c.mw)}\\ \\mathrm{kg}$、$${c.tw}\\ \\mathrm{°C}$ 的水中，最后两者温度都是 $${c.t}\\ \\mathrm{°C}$。不计热量损失，金属的比热容是多少？（$c_水 = 4.2 \\times 10^3\\ \\mathrm{J/(kg \\cdot °C)}$）`,
+        `A $${show(c.mb)}\\ \\mathrm{kg}$ metal block at $${c.tb}\\ \\mathrm{°C}$ is put into $${show(c.mw)}\\ \\mathrm{kg}$ of water at $${c.tw}\\ \\mathrm{°C}$. Both end at $${c.t}\\ \\mathrm{°C}$. Ignoring heat losses, what is the specific heat capacity of the metal? ($c_{\\text{water}} = 4.2 \\times 10^3\\ \\mathrm{J/(kg \\cdot °C)}$)`,
+        `把质量为 $${show(c.mb)}\\ \\mathrm{kg}$、温度为 $${c.tb}\\ \\mathrm{°C}$ 的金属块放入 $${show(c.mw)}\\ \\mathrm{kg}$、$${c.tw}\\ \\mathrm{°C}$ 的水中，最后两者温度都是 $${c.t}\\ \\mathrm{°C}$。不计热量损失，金属的比热容是多少？（$c_{\\text{水}} = 4.2 \\times 10^3\\ \\mathrm{J/(kg \\cdot °C)}$）`,
       ),
       answer: cm,
       unit: "J/(kg·°C)",
@@ -187,10 +187,10 @@ $$c_金 m_金 (t_金 - t) = c_水 m_水 (t - t_水),\\qquad c_金 = \\dfrac{c_�
       ],
       solution: withCheck(
         t(
-          `Heat taken in by the water: $Q_吸 = 4.2 \\times 10^3 \\times ${show(c.mw)} \\times (${c.t} - ${c.tw}) = ${qty(Qw, "J")}$. The block gives out the same heat while cooling by $${c.tb} - ${c.t} = ${c.tb - c.t}\\ \\mathrm{°C}$:
-$$c_金 = \\dfrac{${show(Qw)}}{${show(c.mb)} \\times ${c.tb - c.t}} = ${qty(cm, "J/(kg·°C)")}.$$`,
-          `水吸收的热量：$Q_吸 = 4.2 \\times 10^3 \\times ${show(c.mw)} \\times (${c.t} - ${c.tw}) = ${qty(Qw, "J")}$。金属块降温 $${c.tb} - ${c.t} = ${c.tb - c.t}\\ \\mathrm{°C}$，放出同样多的热量：
-$$c_金 = \\dfrac{${show(Qw)}}{${show(c.mb)} \\times ${c.tb - c.t}} = ${qty(cm, "J/(kg·°C)")}$$`,
+          `Heat taken in by the water: $Q_{\\text{gained}} = 4.2 \\times 10^3 \\times ${show(c.mw)} \\times (${c.t} - ${c.tw}) = ${qty(Qw, "J")}$. The block gives out the same heat while cooling by $${c.tb} - ${c.t} = ${c.tb - c.t}\\ \\mathrm{°C}$:
+$$c_{\\text{metal}} = \\dfrac{${show(Qw)}}{${show(c.mb)} \\times ${c.tb - c.t}} = ${qty(cm, "J/(kg·°C)")}.$$`,
+          `水吸收的热量：$Q_{\\text{吸}} = 4.2 \\times 10^3 \\times ${show(c.mw)} \\times (${c.t} - ${c.tw}) = ${qty(Qw, "J")}$。金属块降温 $${c.tb} - ${c.t} = ${c.tb - c.t}\\ \\mathrm{°C}$，放出同样多的热量：
+$$c_{\\text{金}} = \\dfrac{${show(Qw)}}{${show(c.mb)} \\times ${c.tb - c.t}} = ${qty(cm, "J/(kg·°C)")}$$`,
         ),
         t(
           `Heat given out by the block: $${show(cm)} \\times ${show(c.mb)} \\times ${c.tb - c.t} = ${show(Qw)}\\ \\mathrm{J}$, equal to the water's. The value is far below water's, as for every metal. ✓`,
@@ -284,12 +284,12 @@ export const heatExchangeMiddle: TopicDef = {
   intro: t(
     `Pour hot water into cold and the mixture settles somewhere in between. Where it settles is not a guess: the hot water gives out exactly the heat the cold water takes in, if none escapes.
 
-That one balance, $Q_放 = Q_吸$, finds the temperature of a bath you mix, and turned around it measures the specific heat capacity of a metal: heat it, drop it into water, and see how far the water warms.
+That one balance, $Q_{\\text{lost}} = Q_{\\text{gained}}$, finds the temperature of a bath you mix, and turned around it measures the specific heat capacity of a metal: heat it, drop it into water, and see how far the water warms.
 
 The same formula $Q = cm\\Delta t$ in the form of ratios tells which of two bodies warms more, and by how many times, without any numbers for the heat at all.`,
     `把热水倒进冷水里，混合后的温度介于两者之间。具体是多少并不靠猜：若热量没有散失，热水放出的热量恰好等于冷水吸收的热量。
 
-这一个等式 $Q_放 = Q_吸$ 就能算出兑好的洗澡水的温度；反过来，它还能测出金属的比热容：把金属加热后放进水里，看水升温多少。
+这一个等式 $Q_{\\text{放}} = Q_{\\text{吸}}$ 就能算出兑好的洗澡水的温度；反过来，它还能测出金属的比热容：把金属加热后放进水里，看水升温多少。
 
 同一个公式 $Q = cm\\Delta t$ 写成比的形式，不需要知道热量的具体数值，就能判断两个物体哪个升温多、是几倍。`,
   ),
@@ -606,16 +606,16 @@ const heatingTimes: KnowledgePointDef = {
   id: "specific-heat-from-heating-times",
   title: t("Specific heat from the experiment's data", "由实验数据求比热容"),
   explanation: t(
-    `With equal masses on identical heaters, heat is proportional to heating time, and water is the yardstick, $c_水 = 4.2 \\times 10^3\\ \\mathrm{J/(kg \\cdot °C)}$.
-- **Same time**, so same heat: $c\\,\\Delta t$ is the same for both, so $c_液 = c_水 \\dfrac{\\Delta t_水}{\\Delta t_液}$.
-- **Same rise**: heat is proportional to time, so $c_液 = c_水 \\dfrac{t_液}{t_水}$.
-If oil rises $20\\ \\mathrm{°C}$ while water rises $10\\ \\mathrm{°C}$ in the same time: $c_油 = 4.2 \\times 10^3 \\times \\dfrac{10}{20} = 2.1 \\times 10^3\\ \\mathrm{J/(kg \\cdot °C)}$.
+    `With equal masses on identical heaters, heat is proportional to heating time, and water is the yardstick, $c_{\\text{water}} = 4.2 \\times 10^3\\ \\mathrm{J/(kg \\cdot °C)}$.
+- **Same time**, so same heat: $c\\,\\Delta t$ is the same for both, so $c_{\\text{liquid}} = c_{\\text{water}} \\dfrac{\\Delta t_{\\text{water}}}{\\Delta t_{\\text{liquid}}}$.
+- **Same rise**: heat is proportional to time, so $c_{\\text{liquid}} = c_{\\text{water}} \\dfrac{t_{\\text{liquid}}}{t_{\\text{water}}}$.
+If oil rises $20\\ \\mathrm{°C}$ while water rises $10\\ \\mathrm{°C}$ in the same time: $c_{\\text{oil}} = 4.2 \\times 10^3 \\times \\dfrac{10}{20} = 2.1 \\times 10^3\\ \\mathrm{J/(kg \\cdot °C)}$.
 
 > **Watch out.** For the same heat, the liquid that rises **more** has the **smaller** specific heat: the rises go in upside down.`,
-    `质量相等、加热器相同时，吸收的热量与加热时间成正比，用水作标准，$c_水 = 4.2 \\times 10^3\\ \\mathrm{J/(kg \\cdot °C)}$。
-- **加热时间相同**，吸热相同：$c\\,\\Delta t$ 相等，所以 $c_液 = c_水 \\dfrac{\\Delta t_水}{\\Delta t_液}$。
-- **升高温度相同**：吸热与时间成正比，所以 $c_液 = c_水 \\dfrac{t_液}{t_水}$。
-若相同时间内油升高 $20\\ \\mathrm{°C}$、水升高 $10\\ \\mathrm{°C}$：$c_油 = 4.2 \\times 10^3 \\times \\dfrac{10}{20} = 2.1 \\times 10^3\\ \\mathrm{J/(kg \\cdot °C)}$。
+    `质量相等、加热器相同时，吸收的热量与加热时间成正比，用水作标准，$c_{\\text{水}} = 4.2 \\times 10^3\\ \\mathrm{J/(kg \\cdot °C)}$。
+- **加热时间相同**，吸热相同：$c\\,\\Delta t$ 相等，所以 $c_{\\text{液}} = c_{\\text{水}} \\dfrac{\\Delta t_{\\text{水}}}{\\Delta t_{\\text{液}}}$。
+- **升高温度相同**：吸热与时间成正比，所以 $c_{\\text{液}} = c_{\\text{水}} \\dfrac{t_{\\text{液}}}{t_{\\text{水}}}$。
+若相同时间内油升高 $20\\ \\mathrm{°C}$、水升高 $10\\ \\mathrm{°C}$：$c_{\\text{油}} = 4.2 \\times 10^3 \\times \\dfrac{10}{20} = 2.1 \\times 10^3\\ \\mathrm{J/(kg \\cdot °C)}$。
 
 > **注意。** 吸热相同时，升温**多**的比热容**小**：温度变化要倒过来比。`,
   ),
@@ -630,12 +630,12 @@ If oil rises $20\\ \\mathrm{°C}$ while water rises $10\\ \\mathrm{°C}$ in the 
     return quantityProblem({
       prompt: rise
         ? t(
-            `Equal masses of water and ${L.en} are heated by identical heaters for the same time. Water rises $${c.a}\\ \\mathrm{°C}$ and ${L.en} rises $${c.b}\\ \\mathrm{°C}$. What is the specific heat capacity of ${L.en}? ($c_水 = 4.2 \\times 10^3\\ \\mathrm{J/(kg \\cdot °C)}$)`,
-            `用相同的加热器给质量相等的水和${L["zh-CN"]}加热相同时间，水升高 $${c.a}\\ \\mathrm{°C}$，${L["zh-CN"]}升高 $${c.b}\\ \\mathrm{°C}$。${L["zh-CN"]}的比热容是多少？（$c_水 = 4.2 \\times 10^3\\ \\mathrm{J/(kg \\cdot °C)}$）`,
+            `Equal masses of water and ${L.en} are heated by identical heaters for the same time. Water rises $${c.a}\\ \\mathrm{°C}$ and ${L.en} rises $${c.b}\\ \\mathrm{°C}$. What is the specific heat capacity of ${L.en}? ($c_{\\text{water}} = 4.2 \\times 10^3\\ \\mathrm{J/(kg \\cdot °C)}$)`,
+            `用相同的加热器给质量相等的水和${L["zh-CN"]}加热相同时间，水升高 $${c.a}\\ \\mathrm{°C}$，${L["zh-CN"]}升高 $${c.b}\\ \\mathrm{°C}$。${L["zh-CN"]}的比热容是多少？（$c_{\\text{水}} = 4.2 \\times 10^3\\ \\mathrm{J/(kg \\cdot °C)}$）`,
           )
         : t(
-            `Equal masses of water and ${L.en} are heated by identical heaters through the same rise in temperature. Water takes $${c.a}\\ \\mathrm{min}$ and ${L.en} takes $${c.b}\\ \\mathrm{min}$. What is the specific heat capacity of ${L.en}? ($c_水 = 4.2 \\times 10^3\\ \\mathrm{J/(kg \\cdot °C)}$)`,
-            `用相同的加热器给质量相等的水和${L["zh-CN"]}加热，使它们升高相同的温度，水用了 $${c.a}\\ \\mathrm{min}$，${L["zh-CN"]}用了 $${c.b}\\ \\mathrm{min}$。${L["zh-CN"]}的比热容是多少？（$c_水 = 4.2 \\times 10^3\\ \\mathrm{J/(kg \\cdot °C)}$）`,
+            `Equal masses of water and ${L.en} are heated by identical heaters through the same rise in temperature. Water takes $${c.a}\\ \\mathrm{min}$ and ${L.en} takes $${c.b}\\ \\mathrm{min}$. What is the specific heat capacity of ${L.en}? ($c_{\\text{water}} = 4.2 \\times 10^3\\ \\mathrm{J/(kg \\cdot °C)}$)`,
+            `用相同的加热器给质量相等的水和${L["zh-CN"]}加热，使它们升高相同的温度，水用了 $${c.a}\\ \\mathrm{min}$，${L["zh-CN"]}用了 $${c.b}\\ \\mathrm{min}$。${L["zh-CN"]}的比热容是多少？（$c_{\\text{水}} = 4.2 \\times 10^3\\ \\mathrm{J/(kg \\cdot °C)}$）`,
           ),
       answer: ans,
       unit: "J/(kg·°C)",
@@ -660,16 +660,16 @@ If oil rises $20\\ \\mathrm{°C}$ while water rises $10\\ \\mathrm{°C}$ in the 
       solution: withCheck(
         rise
           ? t(
-              `Same time on identical heaters means the same heat: $c_水 m \\times ${c.a} = c_液 m \\times ${c.b}$. So
-$$c_液 = 4.2 \\times 10^3 \\times \\dfrac{${c.a}}{${c.b}} = ${qty(ans, "J/(kg·°C)")}.$$`,
-              `加热器相同、时间相同，吸热相同：$c_水 m \\times ${c.a} = c_液 m \\times ${c.b}$。所以
-$$c_液 = 4.2 \\times 10^3 \\times \\dfrac{${c.a}}{${c.b}} = ${qty(ans, "J/(kg·°C)")}$$`,
+              `Same time on identical heaters means the same heat: $c_{\\text{water}} m \\times ${c.a} = c_{\\text{liquid}} m \\times ${c.b}$. So
+$$c_{\\text{liquid}} = 4.2 \\times 10^3 \\times \\dfrac{${c.a}}{${c.b}} = ${qty(ans, "J/(kg·°C)")}.$$`,
+              `加热器相同、时间相同，吸热相同：$c_{\\text{水}} m \\times ${c.a} = c_{\\text{液}} m \\times ${c.b}$。所以
+$$c_{\\text{液}} = 4.2 \\times 10^3 \\times \\dfrac{${c.a}}{${c.b}} = ${qty(ans, "J/(kg·°C)")}$$`,
             )
           : t(
               `Same mass and same rise, so the heats are as the specific heats; on identical heaters the heats are as the times. So
-$$c_液 = 4.2 \\times 10^3 \\times \\dfrac{${c.b}}{${c.a}} = ${qty(ans, "J/(kg·°C)")}.$$`,
+$$c_{\\text{liquid}} = 4.2 \\times 10^3 \\times \\dfrac{${c.b}}{${c.a}} = ${qty(ans, "J/(kg·°C)")}.$$`,
               `质量和升高的温度都相同，吸收的热量之比等于比热容之比；加热器相同时，吸热之比又等于加热时间之比。所以
-$$c_液 = 4.2 \\times 10^3 \\times \\dfrac{${c.b}}{${c.a}} = ${qty(ans, "J/(kg·°C)")}$$`,
+$$c_{\\text{液}} = 4.2 \\times 10^3 \\times \\dfrac{${c.b}}{${c.a}} = ${qty(ans, "J/(kg·°C)")}$$`,
             ),
         rise
           ? t(
@@ -980,7 +980,7 @@ $$m = \\dfrac{Q}{q} = \\dfrac{Fs}{\\eta\\,q}$$
 $$Q = \\dfrac{W}{\\eta} = \\dfrac{${show(W)}}{${show(eta)}} = ${qty(Qf, "J")},$$
 so $m = \\dfrac{Q}{q} = \\dfrac{${show(Qf)}}{4.6 \\times 10^7} = ${qty(m, "kg")}$.`,
           `有用功：$W = Fs = ${c.F} \\times ${show(s)} = ${qty(W, "J")}$。汽油放出的热量
-$$Q = \\dfrac{W}{\\eta} = \\dfrac{${show(W)}}{${show(eta)}} = ${qty(Qf, "J")}，$$
+$$Q = \\dfrac{W}{\\eta} = \\dfrac{${show(W)}}{${show(eta)}} = ${qty(Qf, "J")}$$
 所以 $m = \\dfrac{Q}{q} = \\dfrac{${show(Qf)}}{4.6 \\times 10^7} = ${qty(m, "kg")}$。`,
         ),
         t(
@@ -3165,13 +3165,13 @@ const leastResistance: KnowledgePointDef = {
   title: t("The least resistance the rheostat may take", "滑动变阻器接入的最小阻值"),
   explanation: t(
     `Turning a rheostat down raises the current. The current must not exceed the **smallest** of the limits: the ammeter's range, and what the resistor and the rheostat may carry. At that largest current $I_{\\max}$,
-$$R_{总} = \\dfrac{U}{I_{\\max}},\\qquad R_{2\\min} = \\dfrac{U}{I_{\\max}} - R_1.$$
-With $U = 6\\ \\mathrm{V}$, $R_1 = 5\\ \\Omega$ and an ammeter of range $0.6\\ \\mathrm{A}$: $R_{总} = 10\\ \\Omega$, so the rheostat must keep at least $5\\ \\Omega$.
+$$R_{\\text{total}} = \\dfrac{U}{I_{\\max}},\\qquad R_{2\\min} = \\dfrac{U}{I_{\\max}} - R_1.$$
+With $U = 6\\ \\mathrm{V}$, $R_1 = 5\\ \\Omega$ and an ammeter of range $0.6\\ \\mathrm{A}$: $R_{\\text{total}} = 10\\ \\Omega$, so the rheostat must keep at least $5\\ \\Omega$.
 
 > **Watch out.** $\\dfrac{U}{I_{\\max}}$ is the **total** resistance; subtract $R_1$ to get the rheostat's share.`,
     `滑动变阻器接入的电阻越小，电流越大。电流不能超过各个限制中**最小**的那个：电流表的量程、定值电阻和变阻器允许通过的最大电流。电流最大为 $I_{\\max}$ 时，
-$$R_{总} = \\dfrac{U}{I_{\\max}},\\qquad R_{2\\min} = \\dfrac{U}{I_{\\max}} - R_1$$
-$U = 6\\ \\mathrm{V}$、$R_1 = 5\\ \\Omega$、电流表量程 $0.6\\ \\mathrm{A}$：$R_{总} = 10\\ \\Omega$，变阻器至少要接入 $5\\ \\Omega$。
+$$R_{\\text{总}} = \\dfrac{U}{I_{\\max}},\\qquad R_{2\\min} = \\dfrac{U}{I_{\\max}} - R_1$$
+$U = 6\\ \\mathrm{V}$、$R_1 = 5\\ \\Omega$、电流表量程 $0.6\\ \\mathrm{A}$：$R_{\\text{总}} = 10\\ \\Omega$，变阻器至少要接入 $5\\ \\Omega$。
 
 > **注意。** $\\dfrac{U}{I_{\\max}}$ 是**总**电阻，减去 $R_1$ 才是变阻器接入的电阻。`,
   ),
@@ -3195,8 +3195,8 @@ $U = 6\\ \\mathrm{V}$、$R_1 = 5\\ \\Omega$、电流表量程 $0.6\\ \\mathrm{A}
         ],
         solution: withCheck(
           t(
-            `The current may be at most $${show(c.I)}\\ \\mathrm{A}$, so the total resistance must be at least $R_{总} = \\dfrac{${show(c.U)}}{${show(c.I)}} = ${qty(total, "Ω")}$. The rheostat supplies the rest: $R_2 = ${show(total)} - ${c.R1} = ${qty(ans, "Ω")}$.`,
-            `电流最大为 $${show(c.I)}\\ \\mathrm{A}$，总电阻至少为 $R_{总} = \\dfrac{${show(c.U)}}{${show(c.I)}} = ${qty(total, "Ω")}$。其余由变阻器提供：$R_2 = ${show(total)} - ${c.R1} = ${qty(ans, "Ω")}$。`,
+            `The current may be at most $${show(c.I)}\\ \\mathrm{A}$, so the total resistance must be at least $R_{\\text{total}} = \\dfrac{${show(c.U)}}{${show(c.I)}} = ${qty(total, "Ω")}$. The rheostat supplies the rest: $R_2 = ${show(total)} - ${c.R1} = ${qty(ans, "Ω")}$.`,
+            `电流最大为 $${show(c.I)}\\ \\mathrm{A}$，总电阻至少为 $R_{\\text{总}} = \\dfrac{${show(c.U)}}{${show(c.I)}} = ${qty(total, "Ω")}$。其余由变阻器提供：$R_2 = ${show(total)} - ${c.R1} = ${qty(ans, "Ω")}$。`,
           ),
           t(
             `At $R_2 = ${show(ans)}\\ \\Omega$: $I = \\dfrac{${show(c.U)}}{${c.R1} + ${show(ans)}} = ${show(c.I)}\\ \\mathrm{A}$, just at the limit; any less and it would be exceeded. ✓`,
@@ -3502,17 +3502,17 @@ const resistanceFromSettings: KnowledgePointDef = {
   title: t("Resistances from a heater's two powers", "由两挡功率求电热丝的电阻"),
   explanation: t(
     `In a series-type heater, $R_1$ and $R_2$ are in series and switch $S_1$ is across $R_2$. On 220 V:
-- $S_1$ **closed** shorts out $R_2$: only $R_1$ heats, the resistance is smallest and the power **largest**: $P_{高} = \\dfrac{U^2}{R_1}$;
-- $S_1$ **open**: both heat in series, $P_{低} = \\dfrac{U^2}{R_1 + R_2}$.
-So $R_1 = \\dfrac{U^2}{P_{高}}$, $R_1 + R_2 = \\dfrac{U^2}{P_{低}}$, and $R_2$ is the difference. With $U^2 = 48400\\ \\mathrm{V^2}$: $1100\\ \\mathrm{W}$ and $440\\ \\mathrm{W}$ give $44\\ \\Omega$ and $110\\ \\Omega$, so $R_2 = 66\\ \\Omega$.
+- $S_1$ **closed** shorts out $R_2$: only $R_1$ heats, the resistance is smallest and the power **largest**: $P_{\\text{high}} = \\dfrac{U^2}{R_1}$;
+- $S_1$ **open**: both heat in series, $P_{\\text{low}} = \\dfrac{U^2}{R_1 + R_2}$.
+So $R_1 = \\dfrac{U^2}{P_{\\text{high}}}$, $R_1 + R_2 = \\dfrac{U^2}{P_{\\text{low}}}$, and $R_2$ is the difference. With $U^2 = 48400\\ \\mathrm{V^2}$: $1100\\ \\mathrm{W}$ and $440\\ \\mathrm{W}$ give $44\\ \\Omega$ and $110\\ \\Omega$, so $R_2 = 66\\ \\Omega$.
 
-> **Watch out.** $\\dfrac{U^2}{P_{低}}$ is the resistance of **both** wires together; take $R_1$ away to get $R_2$.`,
+> **Watch out.** $\\dfrac{U^2}{P_{\\text{low}}}$ is the resistance of **both** wires together; take $R_1$ away to get $R_2$.`,
     `串联式电热器中，$R_1$ 与 $R_2$ 串联，开关 $S_1$ 并联在 $R_2$ 两端。接在 220 V 电路中：
-- $S_1$ **闭合**时 $R_2$ 被短路，只有 $R_1$ 发热，电阻最小，功率**最大**：$P_{高} = \\dfrac{U^2}{R_1}$；
-- $S_1$ **断开**时两电阻串联发热：$P_{低} = \\dfrac{U^2}{R_1 + R_2}$。
-所以 $R_1 = \\dfrac{U^2}{P_{高}}$，$R_1 + R_2 = \\dfrac{U^2}{P_{低}}$，两者之差就是 $R_2$。$U^2 = 48400\\ \\mathrm{V^2}$，$1100\\ \\mathrm{W}$ 和 $440\\ \\mathrm{W}$ 对应 $44\\ \\Omega$ 和 $110\\ \\Omega$，所以 $R_2 = 66\\ \\Omega$。
+- $S_1$ **闭合**时 $R_2$ 被短路，只有 $R_1$ 发热，电阻最小，功率**最大**：$P_{\\text{高}} = \\dfrac{U^2}{R_1}$；
+- $S_1$ **断开**时两电阻串联发热：$P_{\\text{低}} = \\dfrac{U^2}{R_1 + R_2}$。
+所以 $R_1 = \\dfrac{U^2}{P_{\\text{高}}}$，$R_1 + R_2 = \\dfrac{U^2}{P_{\\text{低}}}$，两者之差就是 $R_2$。$U^2 = 48400\\ \\mathrm{V^2}$，$1100\\ \\mathrm{W}$ 和 $440\\ \\mathrm{W}$ 对应 $44\\ \\Omega$ 和 $110\\ \\Omega$，所以 $R_2 = 66\\ \\Omega$。
 
-> **注意。** $\\dfrac{U^2}{P_{低}}$ 是**两根**电热丝串联的总电阻，减去 $R_1$ 才是 $R_2$。`,
+> **注意。** $\\dfrac{U^2}{P_{\\text{低}}}$ 是**两根**电热丝串联的总电阻，减去 $R_1$ 才是 $R_2$。`,
   ),
   generate(rng) {
     const c = rng.cycle(settingCases);
@@ -3541,12 +3541,12 @@ So $R_1 = \\dfrac{U^2}{P_{高}}$, $R_1 + R_2 = \\dfrac{U^2}{P_{低}}$, and $R_2$
               ],
         solution: withCheck(
           t(
-            `With S₁ closed, R₂ is shorted and the power is largest: $R_1 = \\dfrac{U^2}{P_{高}} = \\dfrac{48400}{${c.high}} = ${qty(R1, "Ω")}$.${
+            `With S₁ closed, R₂ is shorted and the power is largest: $R_1 = \\dfrac{U^2}{P_{\\text{high}}} = \\dfrac{48400}{${c.high}} = ${qty(R1, "Ω")}$.${
               c.ask === "R2"
                 ? ` With S₁ open the two are in series: $R_1 + R_2 = \\dfrac{48400}{${c.low}} = ${show(total)}\\ \\Omega$, so $R_2 = ${show(total)} - ${show(R1)} = ${qty(R2, "Ω")}$.`
                 : ""
             }`,
-            `S₁ 闭合时 R₂ 被短路，功率最大：$R_1 = \\dfrac{U^2}{P_{高}} = \\dfrac{48400}{${c.high}} = ${qty(R1, "Ω")}$。${
+            `S₁ 闭合时 R₂ 被短路，功率最大：$R_1 = \\dfrac{U^2}{P_{\\text{高}}} = \\dfrac{48400}{${c.high}} = ${qty(R1, "Ω")}$。${
               c.ask === "R2"
                 ? `S₁ 断开时两者串联：$R_1 + R_2 = \\dfrac{48400}{${c.low}} = ${show(total)}\\ \\Omega$，所以 $R_2 = ${show(total)} - ${show(R1)} = ${qty(R2, "Ω")}$。`
                 : ""
@@ -3586,15 +3586,15 @@ const parallelHeater: KnowledgePointDef = {
   title: t("The settings of a parallel heater", "并联式电热器的挡位"),
   explanation: t(
     `In a parallel-type heater, $R_1$ is always on when $S_1$ is closed, and $S_2$ adds $R_2$ in parallel:
-- $S_2$ **open**: only $R_1$ heats, $P_{低} = \\dfrac{U^2}{R_1}$;
-- $S_2$ **closed**: both heat, each with the full $220\\ \\mathrm{V}$, so the powers **add**: $P_{高} = \\dfrac{U^2}{R_1} + \\dfrac{U^2}{R_2}$.
-$R_2$'s power is therefore $P_{高} - P_{低}$, and $R_2 = \\dfrac{U^2}{P_{高} - P_{低}}$.
+- $S_2$ **open**: only $R_1$ heats, $P_{\\text{low}} = \\dfrac{U^2}{R_1}$;
+- $S_2$ **closed**: both heat, each with the full $220\\ \\mathrm{V}$, so the powers **add**: $P_{\\text{high}} = \\dfrac{U^2}{R_1} + \\dfrac{U^2}{R_2}$.
+$R_2$'s power is therefore $P_{\\text{high}} - P_{\\text{low}}$, and $R_2 = \\dfrac{U^2}{P_{\\text{high}} - P_{\\text{low}}}$.
 
 > **Watch out.** In parallel, adding a wire **raises** the power; in series, adding a wire lowers it. Check which way the heater is built.`,
     `并联式电热器中，闭合 $S_1$ 后 $R_1$ 始终工作，$S_2$ 控制 $R_2$ 是否并联接入：
-- $S_2$ **断开**：只有 $R_1$ 发热，$P_{低} = \\dfrac{U^2}{R_1}$；
-- $S_2$ **闭合**：两者都发热，各自两端都是 $220\\ \\mathrm{V}$，功率**相加**：$P_{高} = \\dfrac{U^2}{R_1} + \\dfrac{U^2}{R_2}$。
-所以 $R_2$ 的功率为 $P_{高} - P_{低}$，$R_2 = \\dfrac{U^2}{P_{高} - P_{低}}$。
+- $S_2$ **断开**：只有 $R_1$ 发热，$P_{\\text{低}} = \\dfrac{U^2}{R_1}$；
+- $S_2$ **闭合**：两者都发热，各自两端都是 $220\\ \\mathrm{V}$，功率**相加**：$P_{\\text{高}} = \\dfrac{U^2}{R_1} + \\dfrac{U^2}{R_2}$。
+所以 $R_2$ 的功率为 $P_{\\text{高}} - P_{\\text{低}}$，$R_2 = \\dfrac{U^2}{P_{\\text{高}} - P_{\\text{低}}}$。
 
 > **注意。** 并联时多接入一根电热丝功率**变大**；串联时多接入一根功率变小。先看清电热器的连接方式。`,
   ),
@@ -3697,11 +3697,11 @@ const energyOnTwoSettings: KnowledgePointDef = {
   id: "energy-used-on-two-settings",
   title: t("Energy used on two settings", "两个挡位工作消耗的电能"),
   explanation: t(
-    `When an appliance runs on one setting and then another, add the energy of each stretch: $W = P_{高}t_{高} + P_{低}t_{低}$. In kilowatt-hours, write each power in **kW** and each time in **h**:
+    `When an appliance runs on one setting and then another, add the energy of each stretch: $W = P_{\\text{high}}t_{\\text{high}} + P_{\\text{low}}t_{\\text{low}}$. In kilowatt-hours, write each power in **kW** and each time in **h**:
 $$1000\\ \\mathrm{W}\\ \\text{for}\\ 30\\ \\mathrm{min} \\;\\to\\; 1\\ \\mathrm{kW} \\times 0.5\\ \\mathrm{h} = 0.5\\ \\mathrm{kW \\cdot h}.$$
 
 > **Watch out.** Minutes must become hours ($30\\ \\mathrm{min} = 0.5\\ \\mathrm{h}$) and watts kilowatts before multiplying, or the answer is off by a factor of 60 or 1000.`,
-    `用电器先在一个挡位、再在另一个挡位工作时，把每段的电能相加：$W = P_{高}t_{高} + P_{低}t_{低}$。以千瓦时为单位时，功率用 **kW**、时间用 **h**：
+    `用电器先在一个挡位、再在另一个挡位工作时，把每段的电能相加：$W = P_{\\text{高}}t_{\\text{高}} + P_{\\text{低}}t_{\\text{低}}$。以千瓦时为单位时，功率用 **kW**、时间用 **h**：
 $$1000\\ \\mathrm{W}\\ \\text{工作}\\ 30\\ \\mathrm{min} \\;\\to\\; 1\\ \\mathrm{kW} \\times 0.5\\ \\mathrm{h} = 0.5\\ \\mathrm{kW \\cdot h}$$
 
 > **注意。** 相乘之前要把分钟化成小时（$30\\ \\mathrm{min} = 0.5\\ \\mathrm{h}$）、瓦化成千瓦，否则结果会差 60 倍或 1000 倍。`,
@@ -4376,7 +4376,7 @@ A few watts look like nothing, but over a year and many homes they add up: switc
 
 > **Watch out.** $5\\ \\mathrm{W}$ is $0.005\\ \\mathrm{kW}$: move the decimal point three places.`,
     `用电器待机时仍然消耗一个很小的功率，日复一日。电能仍是 $W = Pt$：
-$$5\\ \\mathrm{W} \\times 20\\ \\mathrm{h/天} \\times 30\\ \\mathrm{天} = 0.005\\ \\mathrm{kW} \\times 600\\ \\mathrm{h} = 3\\ \\mathrm{kW \\cdot h}$$
+$$5\\ \\mathrm{W} \\times 20\\ \\mathrm{h}/\\text{天} \\times 30\\ \\text{天} = 0.005\\ \\mathrm{kW} \\times 600\\ \\mathrm{h} = 3\\ \\mathrm{kW \\cdot h}$$
 几瓦的功率看似微不足道，但一年下来、千家万户加起来就很可观：用完拔掉插头就能全部节省。
 
 > **注意。** $5\\ \\mathrm{W}$ 是 $0.005\\ \\mathrm{kW}$：小数点要移三位。`,
@@ -4431,12 +4431,12 @@ const ledSaving: KnowledgePointDef = {
   title: t("Energy saved by an LED lamp", "换用 LED 灯节约的电能"),
   explanation: t(
     `An LED lamp gives the same light as a filament lamp for a fraction of the power, because a filament lamp turns most of its energy into heat. Over the same time, the energy saved is the **difference** of the powers times the time:
-$$\\Delta W = (P_{旧} - P_{LED})\\,t.$$
+$$\\Delta W = (P_{\\text{old}} - P_{LED})\\,t.$$
 Replacing a $60\\ \\mathrm{W}$ lamp by an $8\\ \\mathrm{W}$ LED, used $5\\ \\mathrm{h}$ a day for $30$ days: $0.052\\ \\mathrm{kW} \\times 150\\ \\mathrm{h} = 7.8\\ \\mathrm{kW \\cdot h}$.
 
 > **Watch out.** The saving is not the LED's energy: it is what the old lamp used **minus** what the LED uses.`,
     `LED 灯与白炽灯亮度相同时功率小得多，因为白炽灯把大部分电能转化成了内能。相同时间内节约的电能等于两者功率之**差**乘时间：
-$$\\Delta W = (P_{旧} - P_{LED})\\,t$$
+$$\\Delta W = (P_{\\text{旧}} - P_{LED})\\,t$$
 用 $8\\ \\mathrm{W}$ 的 LED 灯换下 $60\\ \\mathrm{W}$ 的白炽灯，每天用 $5\\ \\mathrm{h}$、用 $30$ 天：$0.052\\ \\mathrm{kW} \\times 150\\ \\mathrm{h} = 7.8\\ \\mathrm{kW \\cdot h}$。
 
 > **注意。** 节约的电能不是 LED 灯消耗的电能，而是白炽灯消耗的**减去** LED 灯消耗的。`,
@@ -5664,14 +5664,14 @@ const thermistorSwitching: KnowledgePointDef = {
   id: "switching-resistance-of-a-thermistor",
   title: t("The thermistor's resistance at the switching point", "衔铁被吸下时热敏电阻的阻值"),
   explanation: t(
-    `In a temperature alarm, the control circuit is a cell $U$, a resistor $R_0$, the coil (resistance $R_{线圈}$) and a thermistor $R_t$, all in series. The armature is pulled down when the current reaches $I_0$. At that moment
-$$R_{总} = \\dfrac{U}{I_0},\\qquad R_t = \\dfrac{U}{I_0} - R_0 - R_{线圈}.$$
-With $U = 6\\ \\mathrm{V}$, $I_0 = 20\\ \\mathrm{mA}$, $R_0 = 150\\ \\Omega$ and $R_{线圈} = 50\\ \\Omega$: $R_{总} = 300\\ \\Omega$, so $R_t = 100\\ \\Omega$.
+    `In a temperature alarm, the control circuit is a cell $U$, a resistor $R_0$, the coil (resistance $R_{\\text{coil}}$) and a thermistor $R_t$, all in series. The armature is pulled down when the current reaches $I_0$. At that moment
+$$R_{\\text{total}} = \\dfrac{U}{I_0},\\qquad R_t = \\dfrac{U}{I_0} - R_0 - R_{\\text{coil}}.$$
+With $U = 6\\ \\mathrm{V}$, $I_0 = 20\\ \\mathrm{mA}$, $R_0 = 150\\ \\Omega$ and $R_{\\text{coil}} = 50\\ \\Omega$: $R_{\\text{total}} = 300\\ \\Omega$, so $R_t = 100\\ \\Omega$.
 
 > **Watch out.** Write $I_0$ in amperes: $20\\ \\mathrm{mA} = 0.02\\ \\mathrm{A}$. And the coil's own resistance is part of the series total.`,
-    `温度报警器的控制电路由电源 $U$、定值电阻 $R_0$、线圈（电阻 $R_{线圈}$）和热敏电阻 $R_t$ 串联组成。电流达到 $I_0$ 时衔铁被吸下。这时
-$$R_{总} = \\dfrac{U}{I_0},\\qquad R_t = \\dfrac{U}{I_0} - R_0 - R_{线圈}$$
-$U = 6\\ \\mathrm{V}$、$I_0 = 20\\ \\mathrm{mA}$、$R_0 = 150\\ \\Omega$、$R_{线圈} = 50\\ \\Omega$：$R_{总} = 300\\ \\Omega$，所以 $R_t = 100\\ \\Omega$。
+    `温度报警器的控制电路由电源 $U$、定值电阻 $R_0$、线圈（电阻 $R_{\\text{线圈}}$）和热敏电阻 $R_t$ 串联组成。电流达到 $I_0$ 时衔铁被吸下。这时
+$$R_{\\text{总}} = \\dfrac{U}{I_0},\\qquad R_t = \\dfrac{U}{I_0} - R_0 - R_{\\text{线圈}}$$
+$U = 6\\ \\mathrm{V}$、$I_0 = 20\\ \\mathrm{mA}$、$R_0 = 150\\ \\Omega$、$R_{\\text{线圈}} = 50\\ \\Omega$：$R_{\\text{总}} = 300\\ \\Omega$，所以 $R_t = 100\\ \\Omega$。
 
 > **注意。** $I_0$ 要化成安培：$20\\ \\mathrm{mA} = 0.02\\ \\mathrm{A}$。线圈自身的电阻也要算进串联总电阻。`,
   ),
@@ -5696,8 +5696,8 @@ $U = 6\\ \\mathrm{V}$、$I_0 = 20\\ \\mathrm{mA}$、$R_0 = 150\\ \\Omega$、$R_{
       ],
       solution: withCheck(
         t(
-          `$I_0 = ${c.I}\\ \\mathrm{mA} = ${show(I)}\\ \\mathrm{A}$, so $R_{总} = \\dfrac{${show(c.U)}}{${show(I)}} = ${qty(total, "Ω")}$.\n\nThen $R_t = ${show(total)} - ${c.R0} - ${c.Rc} = ${qty(ans, "Ω")}$.`,
-          `$I_0 = ${c.I}\\ \\mathrm{mA} = ${show(I)}\\ \\mathrm{A}$，$R_{总} = \\dfrac{${show(c.U)}}{${show(I)}} = ${qty(total, "Ω")}$。\n\n所以 $R_t = ${show(total)} - ${c.R0} - ${c.Rc} = ${qty(ans, "Ω")}$。`,
+          `$I_0 = ${c.I}\\ \\mathrm{mA} = ${show(I)}\\ \\mathrm{A}$, so $R_{\\text{total}} = \\dfrac{${show(c.U)}}{${show(I)}} = ${qty(total, "Ω")}$.\n\nThen $R_t = ${show(total)} - ${c.R0} - ${c.Rc} = ${qty(ans, "Ω")}$.`,
+          `$I_0 = ${c.I}\\ \\mathrm{mA} = ${show(I)}\\ \\mathrm{A}$，$R_{\\text{总}} = \\dfrac{${show(c.U)}}{${show(I)}} = ${qty(total, "Ω")}$。\n\n所以 $R_t = ${show(total)} - ${c.R0} - ${c.Rc} = ${qty(ans, "Ω")}$。`,
         ),
         t(
           `$\\dfrac{${show(c.U)}}{${c.R0} + ${c.Rc} + ${show(ans)}} = ${show(I)}\\ \\mathrm{A} = ${c.I}\\ \\mathrm{mA}$. ✓`,
@@ -5823,13 +5823,13 @@ const movingTheSwitchingPoint = sortKP(
   "moving-the-switching-point",
   t("Moving the temperature at which a relay switches", "改变报警温度"),
   t(
-    `A thermistor whose resistance **falls** as it warms sits in series with $R_0$ and a relay coil. The relay switches when the current reaches $I_0$, that is when $R_t$ has fallen to $\\dfrac{U}{I_0} - R_0 - R_{线圈}$:
+    `A thermistor whose resistance **falls** as it warms sits in series with $R_0$ and a relay coil. The relay switches when the current reaches $I_0$, that is when $R_t$ has fallen to $\\dfrac{U}{I_0} - R_0 - R_{\\text{coil}}$:
 - anything that makes this value **smaller** (a larger $R_0$, a smaller $U$, a larger $I_0$ from a stiffer spring or fewer turns) means $R_t$ must fall further: it switches at a **higher** temperature;
 - anything that makes it **larger** switches at a **lower** temperature;
 - changes in the working circuit, or reversing the control current, change **nothing**.
 
 > **Watch out.** A larger $R_0$ lowers the current: the thermistor must get **hotter** to make up for it.`,
-    `阻值随温度升高而**减小**的热敏电阻与 $R_0$、继电器线圈串联。电流达到 $I_0$ 时继电器动作，这时 $R_t$ 已减小到 $\\dfrac{U}{I_0} - R_0 - R_{线圈}$：
+    `阻值随温度升高而**减小**的热敏电阻与 $R_0$、继电器线圈串联。电流达到 $I_0$ 时继电器动作，这时 $R_t$ 已减小到 $\\dfrac{U}{I_0} - R_0 - R_{\\text{线圈}}$：
 - 使这个值**变小**的变化（$R_0$ 变大、$U$ 变小，弹簧变硬或匝数变少使 $I_0$ 变大），要求 $R_t$ 降得更低：在**更高**的温度动作；
 - 使它**变大**的变化，在**更低**的温度动作；
 - 工作电路的变化、控制电流反向，都**不影响**动作温度。
@@ -5839,8 +5839,8 @@ const movingTheSwitchingPoint = sortKP(
   shiftCategories,
   shiftCases,
   t(
-    "Find what the change does to $\\dfrac{U}{I_0} - R_0 - R_{线圈}$: smaller means hotter.",
-    "看这个变化使 $\\dfrac{U}{I_0} - R_0 - R_{线圈}$ 怎样变化：变小就要更热。",
+    "Find what the change does to $\\dfrac{U}{I_0} - R_0 - R_{\\text{coil}}$: smaller means hotter.",
+    "看这个变化使 $\\dfrac{U}{I_0} - R_0 - R_{\\text{线圈}}$ 怎样变化：变小就要更热。",
   ),
 );
 
@@ -6056,12 +6056,12 @@ const lightAndSound: KnowledgePointDef = {
   title: t("Lightning and thunder", "闪电和雷声"),
   explanation: t(
     `Lightning and its thunder start together. The light arrives almost at once, since a few kilometres take light only about $10^{-5}\\ \\mathrm{s}$; the sound travels at about $340\\ \\mathrm{m/s}$. So the gap between seeing and hearing is the sound's travel time:
-$$d = v_{声}\\,\\Delta t = 340\\ \\mathrm{m/s} \\times \\Delta t.$$
+$$d = v_{\\text{sound}}\\,\\Delta t = 340\\ \\mathrm{m/s} \\times \\Delta t.$$
 Thunder $3\\ \\mathrm{s}$ after the flash: the storm is $1020\\ \\mathrm{m}$ away.
 
 > **Watch out.** Light is so fast that its travel time can be left out: the whole gap belongs to the sound.`,
     `闪电和雷声同时产生。光几乎立刻到达，传播几千米只需约 $10^{-5}\\ \\mathrm{s}$；声音的速度约为 $340\\ \\mathrm{m/s}$。所以看到闪电到听到雷声的时间差，就是声音传播的时间：
-$$d = v_{声}\\,\\Delta t = 340\\ \\mathrm{m/s} \\times \\Delta t$$
+$$d = v_{\\text{声}}\\,\\Delta t = 340\\ \\mathrm{m/s} \\times \\Delta t$$
 看到闪电 $3\\ \\mathrm{s}$ 后听到雷声：雷电发生在 $1020\\ \\mathrm{m}$ 外。
 
 > **注意。** 光速很大，光传播的时间可以忽略不计：时间差全部是声音传播的时间。`,
@@ -6185,8 +6185,8 @@ $E = 2.1 \\times 10^{7}\\ \\mathrm{J}$，效率 $40\\%$，加热 $50\\ \\mathrm{
     const ans = Q.div(n(4200).mul(n(c.m)));
     return quantityProblem({
       prompt: t(
-        `In a day, $${show(c.E)}\\ \\mathrm{J}$ of sunlight falls on a solar water heater, which passes $${show(c.eta * 100)}\\%$ of it to the $${c.m}\\ \\mathrm{kg}$ of water inside. By how much does the water's temperature rise? ($c_{水} = 4.2 \\times 10^{3}\\ \\mathrm{J/(kg \\cdot ^{\\circ}C)}$)`,
-        `一天内照射到太阳能热水器上的太阳能为 $${show(c.E)}\\ \\mathrm{J}$，其中 $${show(c.eta * 100)}\\%$ 被热水器中 $${c.m}\\ \\mathrm{kg}$ 的水吸收。水的温度升高多少？（$c_{水} = 4.2 \\times 10^{3}\\ \\mathrm{J/(kg \\cdot ^{\\circ}C)}$）`,
+        `In a day, $${show(c.E)}\\ \\mathrm{J}$ of sunlight falls on a solar water heater, which passes $${show(c.eta * 100)}\\%$ of it to the $${c.m}\\ \\mathrm{kg}$ of water inside. By how much does the water's temperature rise? ($c_{\\text{water}} = 4.2 \\times 10^{3}\\ \\mathrm{J/(kg \\cdot ^{\\circ}C)}$)`,
+        `一天内照射到太阳能热水器上的太阳能为 $${show(c.E)}\\ \\mathrm{J}$，其中 $${show(c.eta * 100)}\\%$ 被热水器中 $${c.m}\\ \\mathrm{kg}$ 的水吸收。水的温度升高多少？（$c_{\\text{水}} = 4.2 \\times 10^{3}\\ \\mathrm{J/(kg \\cdot ^{\\circ}C)}$）`,
       ),
       answer: ans,
       unit: "°C",
@@ -6230,12 +6230,12 @@ const panelOutput: KnowledgePointDef = {
   title: t("The output of a solar panel", "太阳能电池板的输出功率"),
   explanation: t(
     `A solar panel turns sunlight straight into electricity. Sunlight brings a power per square metre; the panel catches it over its area and turns a fraction $\\eta$ into electrical power:
-$$P_{电} = \\eta \\times P_{每平方米} \\times S.$$
+$$P_{\\text{elec}} = \\eta \\times P_{1\\,\\mathrm{m^2}} \\times S.$$
 In sunlight of $1000\\ \\mathrm{W/m^2}$, a $2\\ \\mathrm{m^2}$ panel at $20\\%$ gives $0.2 \\times 1000 \\times 2 = 400\\ \\mathrm{W}$.
 
 > **Watch out.** Multiply by the **area** first: the sunlight's figure is for **one** square metre.`,
     `太阳能电池板把太阳能直接转化为电能。太阳光每平方米提供一定的功率，电池板在它的面积上接收，并把其中 $\\eta$ 转化为电功率：
-$$P_{电} = \\eta \\times P_{每平方米} \\times S$$
+$$P_{\\text{电}} = \\eta \\times P_{1\\,\\mathrm{m^2}} \\times S$$
 在 $1000\\ \\mathrm{W/m^2}$ 的阳光下，面积 $2\\ \\mathrm{m^2}$、效率 $20\\%$ 的电池板输出 $0.2 \\times 1000 \\times 2 = 400\\ \\mathrm{W}$。
 
 > **注意。** 要乘**面积**：阳光的功率数据是指**每**平方米的。`,
@@ -6295,12 +6295,12 @@ const coalSaved: KnowledgePointDef = {
   title: t("Fuel saved by solar heating", "太阳能热水器节约的燃料"),
   explanation: t(
     `Every joule the Sun puts into the water is a joule that need not come from burning fuel. The heat the water gains is $Q = cm\\Delta t$; burning fuel of heat value $q$ gives that much heat from a mass
-$$m_{燃料} = \\dfrac{Q}{q}.$$
+$$m_{\\text{fuel}} = \\dfrac{Q}{q}.$$
 $100\\ \\mathrm{kg}$ of water warmed by $50\\ ^{\\circ}\\mathrm{C}$ gains $2.1 \\times 10^{7}\\ \\mathrm{J}$; with coal of $q = 3.0 \\times 10^{7}\\ \\mathrm{J/kg}$ fully burned, that is $0.7\\ \\mathrm{kg}$ of coal.
 
 > **Watch out.** There are two masses: the water's goes into $Q = cm\\Delta t$; the coal's is the answer.`,
     `太阳每给水提供一焦耳热量，就可以少烧一焦耳的燃料。水吸收的热量 $Q = cm\\Delta t$；热值为 $q$ 的燃料完全燃烧放出这么多热量需要的质量为
-$$m_{燃料} = \\dfrac{Q}{q}$$
+$$m_{\\text{燃料}} = \\dfrac{Q}{q}$$
 $100\\ \\mathrm{kg}$ 水升高 $50\\ ^{\\circ}\\mathrm{C}$ 吸收 $2.1 \\times 10^{7}\\ \\mathrm{J}$；用热值 $q = 3.0 \\times 10^{7}\\ \\mathrm{J/kg}$ 的煤完全燃烧来提供，需要 $0.7\\ \\mathrm{kg}$ 煤。
 
 > **注意。** 题中有两个质量：水的质量用于 $Q = cm\\Delta t$，煤的质量才是答案。`,
@@ -6311,8 +6311,8 @@ $100\\ \\mathrm{kg}$ 水升高 $50\\ ^{\\circ}\\mathrm{C}$ 吸收 $2.1 \\times 1
     const ans = Q.div(n(3e7));
     return quantityProblem({
       prompt: t(
-        `A solar water heater warms $${c.m}\\ \\mathrm{kg}$ of water by $${c.dt}\\ ^{\\circ}\\mathrm{C}$. How much coal ($q = 3.0 \\times 10^{7}\\ \\mathrm{J/kg}$), burned completely, would give the same heat? ($c_{水} = 4.2 \\times 10^{3}\\ \\mathrm{J/(kg \\cdot ^{\\circ}C)}$)`,
-        `太阳能热水器把 $${c.m}\\ \\mathrm{kg}$ 的水加热，温度升高了 $${c.dt}\\ ^{\\circ}\\mathrm{C}$。这些热量相当于完全燃烧多少千克煤（$q = 3.0 \\times 10^{7}\\ \\mathrm{J/kg}$）放出的热量？（$c_{水} = 4.2 \\times 10^{3}\\ \\mathrm{J/(kg \\cdot ^{\\circ}C)}$）`,
+        `A solar water heater warms $${c.m}\\ \\mathrm{kg}$ of water by $${c.dt}\\ ^{\\circ}\\mathrm{C}$. How much coal ($q = 3.0 \\times 10^{7}\\ \\mathrm{J/kg}$), burned completely, would give the same heat? ($c_{\\text{water}} = 4.2 \\times 10^{3}\\ \\mathrm{J/(kg \\cdot ^{\\circ}C)}$)`,
+        `太阳能热水器把 $${c.m}\\ \\mathrm{kg}$ 的水加热，温度升高了 $${c.dt}\\ ^{\\circ}\\mathrm{C}$。这些热量相当于完全燃烧多少千克煤（$q = 3.0 \\times 10^{7}\\ \\mathrm{J/kg}$）放出的热量？（$c_{\\text{水}} = 4.2 \\times 10^{3}\\ \\mathrm{J/(kg \\cdot ^{\\circ}C)}$）`,
       ),
       answer: ans,
       unit: "kg",
@@ -6328,8 +6328,8 @@ $100\\ \\mathrm{kg}$ 水升高 $50\\ ^{\\circ}\\mathrm{C}$ 吸收 $2.1 \\times 1
       ],
       solution: withCheck(
         t(
-          `The water gains $Q = cm\\Delta t = 4.2 \\times 10^{3} \\times ${c.m} \\times ${c.dt} = ${qty(Q, "J")}$.\n\n$m_{煤} = \\dfrac{Q}{q} = \\dfrac{${show(Q)}}{3.0 \\times 10^{7}} = ${qty(ans, "kg")}$.`,
-          `水吸收的热量 $Q = cm\\Delta t = 4.2 \\times 10^{3} \\times ${c.m} \\times ${c.dt} = ${qty(Q, "J")}$。\n\n$m_{煤} = \\dfrac{Q}{q} = \\dfrac{${show(Q)}}{3.0 \\times 10^{7}} = ${qty(ans, "kg")}$。`,
+          `The water gains $Q = cm\\Delta t = 4.2 \\times 10^{3} \\times ${c.m} \\times ${c.dt} = ${qty(Q, "J")}$.\n\n$m_{\\text{coal}} = \\dfrac{Q}{q} = \\dfrac{${show(Q)}}{3.0 \\times 10^{7}} = ${qty(ans, "kg")}$.`,
+          `水吸收的热量 $Q = cm\\Delta t = 4.2 \\times 10^{3} \\times ${c.m} \\times ${c.dt} = ${qty(Q, "J")}$。\n\n$m_{\\text{煤}} = \\dfrac{Q}{q} = \\dfrac{${show(Q)}}{3.0 \\times 10^{7}} = ${qty(ans, "kg")}$。`,
         ),
         t(
           `$${show(ans)}\\ \\mathrm{kg} \\times 3.0 \\times 10^{7}\\ \\mathrm{J/kg} = ${show(Q)}\\ \\mathrm{J}$, the heat the water gained. ✓`,

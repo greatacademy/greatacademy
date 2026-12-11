@@ -73,16 +73,16 @@ const capKp: KnowledgePointDef = {
             },
           ],
           solution: t(
-            `The capacitance falls to $\\frac{${C}}{${f}}\\ \\mathrm{µF}$, and the battery keeps $U = ${U}\\ \\mathrm{V}$ across it:
+            `The capacitance falls to $\\frac{${C}}{${f}}\\ \\mathrm{\\mu F}$, and the battery keeps $U = ${U}\\ \\mathrm{V}$ across it:
 
 $$Q' = C'U = \\frac{${C}}{${f}}\\times${U} ${approx(Q2)} ${qty(Q2, "µC")}.$$
 
-**Check.** The charge was $${C * U}\\ \\mathrm{µC}$; the difference flowed back into the battery. ✓`,
-            `电容减小为 $\\frac{${C}}{${f}}\\ \\mathrm{µF}$，电源使两板间电压保持 $U = ${U}\\ \\mathrm{V}$：
+**Check.** The charge was $${C * U}\\ \\mathrm{\\mu C}$; the difference flowed back into the battery. ✓`,
+            `电容减小为 $\\frac{${C}}{${f}}\\ \\mathrm{\\mu F}$，电源使两板间电压保持 $U = ${U}\\ \\mathrm{V}$：
 
 $$Q' = C'U = \\frac{${C}}{${f}}\\times${U} ${approx(Q2)} ${qty(Q2, "µC")}.$$
 
-**检验。** 原来带电 $${C * U}\\ \\mathrm{µC}$；减少的电荷流回了电源。✓`,
+**检验。** 原来带电 $${C * U}\\ \\mathrm{\\mu C}$；减少的电荷流回了电源。✓`,
           ),
         }),
       ),
@@ -133,12 +133,12 @@ const capHarderKp: KnowledgePointDef = {
             { value: n(U), why: t("Without the battery the charge is fixed, not the voltage.", "断开电源后不变的是电荷量而不是电压。") },
           ],
           solution: t(
-            `Disconnected, the plates keep their charge $Q = CU = ${C * U}\\ \\mathrm{µC}$, while the capacitance falls to $\\frac{${C}}{${f}}\\ \\mathrm{µF}$:
+            `Disconnected, the plates keep their charge $Q = CU = ${C * U}\\ \\mathrm{\\mu C}$, while the capacitance falls to $\\frac{${C}}{${f}}\\ \\mathrm{\\mu F}$:
 
 $$U' = \\frac{Q}{C'} = \\frac{${C * U}}{${C}/${f}} ${approx(U2)} ${qty(U2, "V")}.$$
 
 **Check.** Pulling the plates apart against their attraction does work, which raises the stored energy $\\tfrac{1}{2}QU$: $U$ must rise. ✓`,
-            `断开电源后，两板电荷量 $Q = CU = ${C * U}\\ \\mathrm{µC}$ 不变，电容减小为 $\\frac{${C}}{${f}}\\ \\mathrm{µF}$：
+            `断开电源后，两板电荷量 $Q = CU = ${C * U}\\ \\mathrm{\\mu C}$ 不变，电容减小为 $\\frac{${C}}{${f}}\\ \\mathrm{\\mu F}$：
 
 $$U' = \\frac{Q}{C'} = \\frac{${C * U}}{${C}/${f}} ${approx(U2)} ${qty(U2, "V")}.$$
 
@@ -944,12 +944,12 @@ $$v = \\frac{q}{m}Br = ${qm}\\times${B}\\times${show(sci(r))} ${approx(v)} ${qty
               },
             ],
             solution: t(
-              `The period is $T = \\frac{2\\pi}{(q/m)B} = ${show(sci(((2 * Math.PI) / (Number(qm) * Number(B))) * 1e6))}\\ \\mathrm{µs}$, and the particle turns through $${deg}^\\circ$:
+              `The period is $T = \\frac{2\\pi}{(q/m)B} = ${show(sci(((2 * Math.PI) / (Number(qm) * Number(B))) * 1e6))}\\ \\mathrm{\\mu s}$, and the particle turns through $${deg}^\\circ$:
 
 $$t = \\frac{${deg}}{360}T ${approx(time)} ${qty(time, "µs")}.$$
 
 **Check.** The time depends on the angle turned, not on the speed. ✓`,
-              `周期 $T = \\frac{2\\pi}{(q/m)B} = ${show(sci(((2 * Math.PI) / (Number(qm) * Number(B))) * 1e6))}\\ \\mathrm{µs}$，粒子转过 $${deg}^\\circ$：
+              `周期 $T = \\frac{2\\pi}{(q/m)B} = ${show(sci(((2 * Math.PI) / (Number(qm) * Number(B))) * 1e6))}\\ \\mathrm{\\mu s}$，粒子转过 $${deg}^\\circ$：
 
 $$t = \\frac{${deg}}{360}T ${approx(time)} ${qty(time, "µs")}.$$
 

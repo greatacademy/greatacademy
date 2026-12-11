@@ -2032,7 +2032,7 @@ $$Q = \\left(m_{\\text{初}} - \\textstyle\\sum m_{\\text{末}}\\right)c^{2}.$$
     return ask(
       t(
         `In the decay $${eq}$ at rest, the rest energies are: parent $${M}\\ \\mathrm{MeV}$; products $${ms.map((m) => `${m}\\ \\mathrm{MeV}`).join(", ")}$. How much kinetic energy do the products share?`,
-        `静止粒子发生衰变 $${eq}$，各静能为：母粒子 $${M}\\ \\mathrm{MeV}$；产物 $${ms.map((m) => `${m}\\ \\mathrm{MeV}`).join("、")}$。产物共分得多少动能？`,
+        `静止粒子发生衰变 $${eq}$，各静能为：母粒子 $${M}\\ \\mathrm{MeV}$；产物 $${ms.map((m) => `${m}\\ \\mathrm{MeV}`).join("$、$")}$。产物共分得多少动能？`,
       ),
       Q,
       "MeV",
@@ -4826,7 +4826,7 @@ Only these $2l + 1$ angles are allowed: **space quantization**.
 > **Watch out.** The size is $\\sqrt{l(l + 1)}\\,\\hbar$, not $l\\hbar$: for $l = 1$ it is $1.41\\hbar$.`,
     `**计数。** 支壳层 $l$ 有 $2l + 1$ 个 $m_l$ 值，每个有两种自旋：共 $2(2l + 1)$ 个状态。对 $l = 0$ 到 $n - 1$ 求和，壳层 $n$ 有 $n^{2}$ 个轨道和
 
-$$2n^{2}\\ \\text{个状态}：\\quad 2, 8, 18, 32, \\dots$$
+$$2n^{2}\\ \\text{个状态：}\\quad 2, 8, 18, 32, \\dots$$
 
 **角动量。** 它的大小为 $L = \\sqrt{l(l + 1)}\\,\\hbar$，$z$ 分量为 $L_z = m_l\\hbar$，所以矢量与 $z$ 轴的夹角满足
 

@@ -411,8 +411,8 @@ $$W = Q_{\\text{in}} - Q_{\\text{out}},\\qquad e = \\frac{W}{Q_{\\text{in}}}.$$
 A loop enclosing $600\\ \\mathrm{J}$ with $2400\\ \\mathrm{J}$ taken in has $e = 600 / 2400 = 25\\%$, and gives out $1800\\ \\mathrm{J}$.
 
 > **Watch out.** Divide by the heat **taken in**, not by the heat given out, and use the **net** work, the area of the loop, not the work of one stage.`,
-    `热机让工作气体一次又一次地完成循环。每个循环中气体吸收热量 $Q_{吸}$，对外做净功 $W$（顺时针循环图线所围的面积），其余作为热量 $Q_{放}$ 放出。一个循环中 $\\Delta U = 0$，所以
-$$W = Q_{吸} - Q_{放},\\qquad \\eta = \\frac{W}{Q_{吸}}$$
+    `热机让工作气体一次又一次地完成循环。每个循环中气体吸收热量 $Q_{\\text{吸}}$，对外做净功 $W$（顺时针循环图线所围的面积），其余作为热量 $Q_{\\text{放}}$ 放出。一个循环中 $\\Delta U = 0$，所以
+$$W = Q_{\\text{吸}} - Q_{\\text{放}},\\qquad \\eta = \\frac{W}{Q_{\\text{吸}}}$$
 图线所围面积为 $600\\ \\mathrm{J}$、吸热 $2400\\ \\mathrm{J}$ 的循环，$\\eta = 600 / 2400 = 25\\%$，放出 $1800\\ \\mathrm{J}$。
 
 > **注意。** 要除以**吸收**的热量，不是放出的热量；要用**净功**，即图线所围面积，而不是某一段过程的功。`,
@@ -452,7 +452,7 @@ $$W = Q_{吸} - Q_{放},\\qquad \\eta = \\frac{W}{Q_{吸}}$$
         solution: withCheck(
           t(
             `The net work is the area of the loop: $W = ${c.p2 - c.p1}\\ \\mathrm{kPa} \\times ${c.V2 - c.V1}\\ \\mathrm{L} = ${show(W)}\\ \\mathrm{J}$.\n\n$e = \\dfrac{W}{Q_{\\text{in}}} = \\dfrac{${show(W)}}{${c.Qin}} = ${show(e)}\\%$.`,
-            `净功等于图线所围面积：$W = ${c.p2 - c.p1}\\ \\mathrm{kPa} \\times ${c.V2 - c.V1}\\ \\mathrm{L} = ${show(W)}\\ \\mathrm{J}$。\n\n$\\eta = \\dfrac{W}{Q_{吸}} = \\dfrac{${show(W)}}{${c.Qin}} = ${show(e)}\\%$。`,
+            `净功等于图线所围面积：$W = ${c.p2 - c.p1}\\ \\mathrm{kPa} \\times ${c.V2 - c.V1}\\ \\mathrm{L} = ${show(W)}\\ \\mathrm{J}$。\n\n$\\eta = \\dfrac{W}{Q_{\\text{吸}}} = \\dfrac{${show(W)}}{${c.Qin}} = ${show(e)}\\%$。`,
           ),
           t(
             `The gas gives out $${c.Qin} - ${show(W)} = ${show(out)}\\ \\mathrm{J}$, and $1 - \\dfrac{${show(out)}}{${c.Qin}} = ${show(e.div(n(100)))}$ as well. ✓`,
@@ -1482,11 +1482,11 @@ $6\\ \\mathrm{\\mu F}$ in series with $2 \\parallel 4\\ \\mathrm{\\mu F}$ on $12
 
 > **Watch out.** A capacitor in a network rarely has the whole battery voltage across it: find its own voltage first.`,
     `求电池上电容器组中某个电容器的电荷量：
-1. 求等效电容和从电池流出的总电荷量 $Q = C_{等效}U$。
+1. 求等效电容和从电池流出的总电荷量 $Q = C_{\\text{等效}}U$。
 2. **串联**的电容器电荷量都等于这个 $Q$；它们按 $U_i = Q/C_i$ 分担电压，电容**小**的分得的电压**大**。
 3. **并联**的电容器电压相同，各自的电荷量为 $Q_i = C_iU_i$。
 
-$6\\ \\mathrm{\\mu F}$ 与 $2 \\parallel 4\\ \\mathrm{\\mu F}$ 串联接在 $12\\ \\mathrm{V}$ 上：$C_{等效} = 3\\ \\mathrm{\\mu F}$，$Q = 36\\ \\mathrm{\\mu C}$。并联部分的电压为 $36/6 = 6\\ \\mathrm{V}$，所以 $4\\ \\mathrm{\\mu F}$ 的电容器带电 $24\\ \\mathrm{\\mu C}$。
+$6\\ \\mathrm{\\mu F}$ 与 $2 \\parallel 4\\ \\mathrm{\\mu F}$ 串联接在 $12\\ \\mathrm{V}$ 上：$C_{\\text{等效}} = 3\\ \\mathrm{\\mu F}$，$Q = 36\\ \\mathrm{\\mu C}$。并联部分的电压为 $36/6 = 6\\ \\mathrm{V}$，所以 $4\\ \\mathrm{\\mu F}$ 的电容器带电 $24\\ \\mathrm{\\mu C}$。
 
 > **注意。** 电容器组中的某个电容器两端很少是整个电池的电压：先求出它自己的电压。`,
   ),
@@ -1558,7 +1558,7 @@ $3\\ \\mathrm{\\mu F}$ in effect on $12\\ \\mathrm{V}$: $\\tfrac12 \\times 3 \\t
 > **Watch out.** Keep the ½: the battery does work $QU$, but only half of it is stored; the rest is turned to heat in the wires while charging.`,
     `充电后的电容器储存的能量为
 $$E = \\tfrac12 CU^2 = \\tfrac12 QU $$
-接在电池上的整个电容器组储存的能量等于其等效电容器的能量 $\\tfrac12 C_{等效}U^2$，也等于各电容器能量之和。
+接在电池上的整个电容器组储存的能量等于其等效电容器的能量 $\\tfrac12 C_{\\text{等效}}U^2$，也等于各电容器能量之和。
 
 等效为 $3\\ \\mathrm{\\mu F}$、接在 $12\\ \\mathrm{V}$ 上：$\\tfrac12 \\times 3 \\times 144 = 216\\ \\mathrm{\\mu J}$，$C$ 用微法时能量的单位为微焦。
 
@@ -1599,7 +1599,7 @@ $$E = \\tfrac12 CU^2 = \\tfrac12 QU $$
         solution: withCheck(
           t(
             `The equivalent capacitance is $${qty(Ceq, "µF")}$.\n\n$E = \\tfrac12 C_{\\text{eq}}U^2 = \\tfrac12 \\times ${show(Ceq)} \\times ${c.U}^2 = ${qty(E, "µJ")}$.`,
-            `等效电容为 $${qty(Ceq, "µF")}$。\n\n$E = \\tfrac12 C_{等效}U^2 = \\tfrac12 \\times ${show(Ceq)} \\times ${c.U}^2 = ${qty(E, "µJ")}$。`,
+            `等效电容为 $${qty(Ceq, "µF")}$。\n\n$E = \\tfrac12 C_{\\text{等效}}U^2 = \\tfrac12 \\times ${show(Ceq)} \\times ${c.U}^2 = ${qty(E, "µJ")}$。`,
           ),
           t(
             `Capacitor by capacitor, $\\tfrac{Q^2}{2C}$ gives ${parts.map((p) => `$${show(p)}$`).join(" + ")} $= ${show(total)}\\ \\mathrm{\\mu J}$. ✓`,
@@ -1957,7 +1957,7 @@ If you do not know which way a current flows, guess a direction and use the rule
 
 > **Watch out.** Do not add all the currents together: currents flowing in and currents flowing out sit on opposite sides of the rule.`,
     `电荷守恒，也不会在导线中堆积，所以在电路的每个节点处
-$$\\sum I_{入} = \\sum I_{出} $$
+$$\\sum I_{\\text{入}} = \\sum I_{\\text{出}} $$
 这就是**基尔霍夫节点电流定律**。如果流入 $3\\ \\mathrm{A}$ 和 $2\\ \\mathrm{A}$，一根导线流出 $1.5\\ \\mathrm{A}$，那么最后一根导线必定**流出** $3.5\\ \\mathrm{A}$。
 
 不知道某个电流的方向时，可以先假设一个方向再用这个定律：得到负值就说明电流实际沿相反方向。
@@ -2647,11 +2647,11 @@ Bulb A then B ∥ C, with $E = 6\\ \\mathrm{V}$ and $R = 4\\ \\Omega$: $R_{\\tex
 
 > **Watch out.** Use the bulb's own current or voltage: $E^2/R$ is its power only when it sits alone across the battery.`,
     `在由电阻为 $R$ 的相同灯泡组成的电路中求某个灯泡的功率：
-1. 求总电阻和电池输出的电流 $I = E/R_{总}$。
+1. 求总电阻和电池输出的电流 $I = E/R_{\\text{总}}$。
 2. 顺着电流找到这个灯泡，在节点处把电流分开。
 3. $P = I^2R$，或用灯泡自己两端的电压 $P = U^2/R$。
 
-灯泡 A 后接 B ∥ C，$E = 6\\ \\mathrm{V}$，$R = 4\\ \\Omega$：$R_{总} = 4 + 2 = 6\\ \\Omega$，A 中 $I = 1\\ \\mathrm{A}$，$P_A = 1^2 \\times 4 = 4\\ \\mathrm{W}$；B、C 各 $0.5\\ \\mathrm{A}$，各 $1\\ \\mathrm{W}$。
+灯泡 A 后接 B ∥ C，$E = 6\\ \\mathrm{V}$，$R = 4\\ \\Omega$：$R_{\\text{总}} = 4 + 2 = 6\\ \\Omega$，A 中 $I = 1\\ \\mathrm{A}$，$P_A = 1^2 \\times 4 = 4\\ \\mathrm{W}$；B、C 各 $0.5\\ \\mathrm{A}$，各 $1\\ \\mathrm{W}$。
 
 > **注意。** 要用这个灯泡自己的电流或电压：只有它单独接在电池两端时，功率才是 $E^2/R$。`,
   ),
@@ -3254,7 +3254,7 @@ Flux rising from $0$ to $6\\ \\mathrm{mWb}$ in $2\\ \\mathrm{s}$ through $100$ t
 
 > **Watch out.** Read the slope, not the value of $\\Phi$, and multiply by the number of turns.`,
     `法拉第电磁感应定律：$N$ 匝线圈的电动势为
-$$\\mathcal{E} = N\\left|\\frac{\\Delta \\Phi}{\\Delta t}\\right| ，$$
+$$\\mathcal{E} = N\\left|\\frac{\\Delta \\Phi}{\\Delta t}\\right| $$
 $\\Phi$ 是穿过一匝的磁通量。在 $\\Phi$–$t$ 图像上，$\\Delta\\Phi/\\Delta t$ 就是**斜率**。所以每段直线上电动势等于 $N$ 乘斜率的大小；图线水平处电动势为零，无论磁通量多大。
 
 $100$ 匝线圈的磁通量在 $2\\ \\mathrm{s}$ 内由 $0$ 增至 $6\\ \\mathrm{mWb}$：$100 \\times 3\\ \\mathrm{mWb/s} = 300\\ \\mathrm{mV}$。磁通量减小时电动势方向相反。
@@ -5921,7 +5921,7 @@ A slope of $500\\ \\mathrm{m/kg}$ (that is, $\\mathrm{m^2\\,s^{-2}}$ per newton)
 
 > **Watch out.** Plot $v^2$, not $v$, to get a straight line, and remember the reciprocal comes out in $\\mathrm{kg/m}$.`,
     `弦上波速 $v = \\sqrt{F/\\mu}$。两边平方，
-$$v^2 = \\frac{1}{\\mu}\\,F ，$$
+$$v^2 = \\frac{1}{\\mu}\\,F $$
 所以 $v^2$ 随张力 $F$ 变化的图像是过原点的直线，**斜率为 $1/\\mu$**。线密度（单位长度的质量）是斜率的倒数。
 
 斜率为 $500\\ \\mathrm{m/kg}$（即每牛顿 $\\mathrm{m^2\\,s^{-2}}$）：$\\mu = 1/500\\ \\mathrm{kg/m} = 2\\ \\mathrm{g/m}$。

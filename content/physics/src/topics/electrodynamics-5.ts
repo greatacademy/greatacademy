@@ -493,7 +493,7 @@ $$E_{\\text{下}}^{\\perp} = E_{\\text{上}}^{\\perp} - \\frac{\\sigma}{\\vareps
       mistakes: [
         miss(up + jump, "Going down through the sheet the normal field falls by σ/ε₀.", "向下穿过这张面，法向场减小 σ/ε₀。"),
         miss(up - jump / 2, "The jump across the sheet is σ/ε₀, not σ/(2ε₀).", "穿过面的跃变是 σ/ε₀，不是 σ/(2ε₀)。"),
-        miss(jump - up, "Keep the order: E_below = E_above − σ/ε₀.", "保持次序：E_下 = E_上 − σ/ε₀。"),
+        miss(jump - up, "Keep the order: E_below = E_above − σ/ε₀.", "保持次序：E_{\\text{下}} = E_{\\text{上}} − σ/ε₀。"),
         miss(
           -up,
           "Other charges add the same field on both sides; only σ/ε₀ changes it.",
@@ -958,7 +958,7 @@ a pull toward $Q$ of size $\\frac{2kQp}{r^{3}}$ when $\\vec p$ points along the 
 > **Watch out.** Differentiating $\\frac{1}{r^{2}}$ brings down the factor $2$. The force on one end, $\\frac{kQq}{r^{2}}$, is far larger than the net force.`,
     `在从点电荷 $Q$ 出发的直线上，场沿径向，$E = \\frac{kQ}{r^{2}}$。沿这条线放置的偶极子受力
 
-$$F = p\\,\\frac{dE}{dr} = -\\frac{2kQp}{r^{3}}，$$
+$$F = p\\,\\frac{dE}{dr} = -\\frac{2kQp}{r^{3}}$$
 
 $\\vec p$ 沿场方向时，它被拉向 $Q$，大小为 $\\frac{2kQp}{r^{3}}$。它按 $\\frac{1}{r^{3}}$ 减小，比单个电荷所受的 $\\frac{1}{r^{2}}$ 力减得快，因为它是两个几乎相等的力之**差**。
 
@@ -1003,7 +1003,7 @@ $$F = \\frac{2kQp}{r^{3}} = \\frac{2 \\times 8.99 \\times 10^{9} \\times ${sh(qB
 a pull toward the charge.`,
         `$p = ${sh(q * 1e-9)} \\times ${sh(dMm * 1e-3)} = ${sh(p)}\\ \\mathrm{C \\cdot m}$，所以
 
-$$F = \\frac{2kQp}{r^{3}} = \\frac{2 \\times 8.99 \\times 10^{9} \\times ${sh(qBig * 1e-9)} \\times ${sh(p)}}{(${sh(r)})^{3}} = ${qv(value, "µN")}，$$
+$$F = \\frac{2kQp}{r^{3}} = \\frac{2 \\times 8.99 \\times 10^{9} \\times ${sh(qBig * 1e-9)} \\times ${sh(p)}}{(${sh(r)})^{3}} = ${qv(value, "µN")}$$
 
 方向指向点电荷。`,
       ),
@@ -1045,7 +1045,7 @@ where $\\alpha$ is the angle between $\\vec p$ and $\\vec E$. It is lowest, and 
 > **Watch out.** The energy goes as $\\frac{1}{r^{2}}$, like the field, not as $\\frac{1}{r}$ like the potential of a single charge. At $\\alpha = 90^{\\circ}$ it is zero.`,
     `小偶极子在点电荷场中的能量，用偶极子中心处的场：
 
-$$U = -pE\\cos\\alpha = -\\frac{kQp\\cos\\alpha}{r^{2}}，$$
+$$U = -pE\\cos\\alpha = -\\frac{kQp\\cos\\alpha}{r^{2}}$$
 
 其中 $\\alpha$ 是 $\\vec p$ 与 $\\vec E$ 的夹角。偶极子沿场方向时能量最低且为负，逆着场时最高。
 
@@ -1168,7 +1168,7 @@ $$F = ${coef} \\times ${sh(base * 1e6)} = ${qv(value, "µN")},$$
 ${how === "end" ? "an attraction" : "a repulsion"}.`,
         `$\\frac{kp_1p_2}{r^{4}} = \\frac{8.99 \\times 10^{9} \\times ${sh(p1 * 1e-12)} \\times ${sh(p2 * 1e-12)}}{(${sh(r)})^{4}} = ${sh(base * 1e6)}\\ \\mathrm{\\mu N}$，${how === "end" ? "首尾相接" : "并排"}时系数为 $${coef}$：
 
-$$F = ${coef} \\times ${sh(base * 1e6)} = ${qv(value, "µN")}，$$
+$$F = ${coef} \\times ${sh(base * 1e6)} = ${qv(value, "µN")}$$
 
 ${how === "end" ? "为吸引力" : "为排斥力"}。`,
       ),
@@ -1294,7 +1294,7 @@ $$F = \\frac{kq^{2}Rd}{(d^{2} - R^{2})^{2}} = ${qv(value, "µN")},$$
 an attraction toward the sphere.`,
         `像电荷 $q' = -\\frac{${rCm}}{${dCm}}q = ${sh((-q * rCm) / dCm)}\\ \\mathrm{nC}$，位于距球心 $\\frac{R^{2}}{d} = ${sh((rCm * rCm) / dCm)}\\ \\mathrm{cm}$ 处，与 $q$ 相距 $${sh(dCm - (rCm * rCm) / dCm)}\\ \\mathrm{cm}$：
 
-$$F = \\frac{kq^{2}Rd}{(d^{2} - R^{2})^{2}} = ${qv(value, "µN")}，$$
+$$F = \\frac{kq^{2}Rd}{(d^{2} - R^{2})^{2}} = ${qv(value, "µN")}$$
 
 为指向球的吸引力。`,
       ),
@@ -1320,7 +1320,7 @@ still an attraction, but weaker than for a grounded sphere.
 > **Watch out.** Without the charge at the centre the sphere would carry $-\\frac{R}{d}q$, which an isolated neutral sphere cannot.`,
     `不带净电荷的孤立球，电势不为零。保留位于 $\\frac{R^{2}}{d}$ 处的像 $-\\frac{R}{d}q$（它使球面成为等势面），再在**球心**加上 $+\\frac{R}{d}q$，使总电荷为零；球心处的电荷不破坏球面的等势性。$q$ 所受的力为
 
-$$F = kq^{2}\\frac{R}{d}\\left[\\frac{1}{(d - R^{2}/d)^{2}} - \\frac{1}{d^{2}}\\right]，$$
+$$F = kq^{2}\\frac{R}{d}\\left[\\frac{1}{(d - R^{2}/d)^{2}} - \\frac{1}{d^{2}}\\right]$$
 
 仍是吸引力，但比接地球的弱。
 
@@ -1362,7 +1362,7 @@ $$F = ${sh(pull * 1e6)} - ${sh(push * 1e6)} = ${qv(value, "µN")},$$
 an attraction.`,
         `位于 $\\frac{R^{2}}{d}$ 处的像 $-\\frac{R}{d}q$ 以 $${sh(pull * 1e6)}\\ \\mathrm{\\mu N}$ 吸引；球心处的 $+\\frac{R}{d}q = ${sh((q * rCm) / dCm)}\\ \\mathrm{nC}$ 以 $\\frac{kq^{2}R/d}{d^{2}} = ${sh(push * 1e6)}\\ \\mathrm{\\mu N}$ 排斥：
 
-$$F = ${sh(pull * 1e6)} - ${sh(push * 1e6)} = ${qv(value, "µN")}，$$
+$$F = ${sh(pull * 1e6)} - ${sh(push * 1e6)} = ${qv(value, "µN")}$$
 
 为吸引力。`,
       ),
@@ -1404,7 +1404,7 @@ and $F = \\sqrt{F_x^{2} + F_y^{2}}$.
 > **Watch out.** The third image, $+q$ in the far corner, pushes $q$ away and partly offsets the two pulls. Leave it out and the plates are not at zero potential.`,
     `把墙角放在原点，电荷放在 $(a, b)$。像电荷为位于 $(-a, b)$ 和 $(a, -b)$ 的 $-q$，以及位于 $(-a, -b)$ 的 $+q$。每对相对的像使一块板保持零电势。$q$ 所受力的分量为
 
-$$F_x = -\\frac{kq^{2}}{(2a)^{2}} + \\frac{kq^{2}\\,2a}{\\left[(2a)^{2} + (2b)^{2}\\right]^{3/2}}, \\qquad F_y = -\\frac{kq^{2}}{(2b)^{2}} + \\frac{kq^{2}\\,2b}{\\left[(2a)^{2} + (2b)^{2}\\right]^{3/2}}，$$
+$$F_x = -\\frac{kq^{2}}{(2a)^{2}} + \\frac{kq^{2}\\,2a}{\\left[(2a)^{2} + (2b)^{2}\\right]^{3/2}}, \\qquad F_y = -\\frac{kq^{2}}{(2b)^{2}} + \\frac{kq^{2}\\,2b}{\\left[(2a)^{2} + (2b)^{2}\\right]^{3/2}}$$
 
 $F = \\sqrt{F_x^{2} + F_y^{2}}$。
 
@@ -1498,7 +1498,7 @@ $$V_{\\text{quad}} = \\frac{k}{r^{3}}\\sum_i q_i r_i^{2}\\,P_2(\\cos\\theta_i'),
 where $\\theta_i'$ is the angle between the charge's position and the direction to the field point. The simplest is the **linear quadrupole**: $+q$ at $z = \\pm d$ and $-2q$ at the origin, two dipoles back to back.`,
   `当一个电荷分布的总电荷和偶极矩都为零时，多极展开中剩下的第一项是**四极**项，它按 $\\frac{1}{r^{3}}$ 减小：
 
-$$V_{\\text{四极}} = \\frac{k}{r^{3}}\\sum_i q_i r_i^{2}\\,P_2(\\cos\\theta_i'), \\qquad P_2(x) = \\frac{1}{2}(3x^{2} - 1)，$$
+$$V_{\\text{四极}} = \\frac{k}{r^{3}}\\sum_i q_i r_i^{2}\\,P_2(\\cos\\theta_i'), \\qquad P_2(x) = \\frac{1}{2}(3x^{2} - 1)$$
 
 其中 $\\theta_i'$ 是电荷位置与场点方向之间的夹角。最简单的是**线形四极子**：$+q$ 位于 $z = \\pm d$，$-2q$ 位于原点，相当于两个背对背的偶极子。`,
 );
@@ -1901,11 +1901,11 @@ weakened, down to zero at the surface, where a conductor's field must be normal.
 > **Watch out.** The correction goes as $\\frac{R^{2}}{s^{2}}$ for a cylinder, not $\\frac{R^{3}}{r^{3}}$ as for a sphere.`,
     `由 $\\vec E = -\\nabla V$：在过轴且**沿**场方向的直线上（$\\phi = 0$），场沿径向，
 
-$$E = E_0\\left(1 + \\frac{R^{2}}{s^{2}}\\right)，$$
+$$E = E_0\\left(1 + \\frac{R^{2}}{s^{2}}\\right)$$
 
 被感应电荷加强，在表面达到 $2E_0$。在**横**过场的直线上（$\\phi = 90^{\\circ}$），场沿切向，
 
-$$E = E_0\\left(1 - \\frac{R^{2}}{s^{2}}\\right)，$$
+$$E = E_0\\left(1 - \\frac{R^{2}}{s^{2}}\\right)$$
 
 被削弱，在表面降为零，因为导体表面的场必须垂直于表面。
 
@@ -2299,7 +2299,7 @@ $$B_1^{\\perp} = B_2^{\\perp}, \\qquad H_1^{\\parallel} = H_2^{\\parallel},$$
 so field lines obey $\\frac{\\tan\\theta_2}{\\tan\\theta_1} = \\frac{\\mu_{r2}}{\\mu_{r1}}$. Iron, with $\\mu_r$ in the thousands, therefore guides the flux like a wire guides current, and the lines leave its surface almost along the normal.`,
   `在线性磁介质中 $\\vec B = \\mu_0\\mu_r\\vec H$，$\\vec H$ 的安培环路定理只计入自由电流：$\\oint \\vec H \\cdot d\\vec l = NI$。两种材料交界处
 
-$$B_1^{\\perp} = B_2^{\\perp}, \\qquad H_1^{\\parallel} = H_2^{\\parallel}，$$
+$$B_1^{\\perp} = B_2^{\\perp}, \\qquad H_1^{\\parallel} = H_2^{\\parallel}$$
 
 所以磁感线满足 $\\frac{\\tan\\theta_2}{\\tan\\theta_1} = \\frac{\\mu_{r2}}{\\mu_{r1}}$。$\\mu_r$ 达到数千的铁因而像导线引导电流那样引导磁通，磁感线几乎沿法线离开它的表面。`,
 );
@@ -2570,7 +2570,7 @@ $$\\vec g = \\varepsilon_0\\,\\vec E \\times \\vec B = \\frac{\\vec S}{c^{2}},$$
 and an angular momentum density $\\vec r \\times \\vec g$. Even static fields can hold momentum. When the fields are switched off, that momentum is handed to the charges and currents, so the total momentum of matter and field is conserved.`,
   `电磁场不仅携带能量，也携带动量。只要 $\\vec E$ 与 $\\vec B$ 相交，就有动量密度
 
-$$\\vec g = \\varepsilon_0\\,\\vec E \\times \\vec B = \\frac{\\vec S}{c^{2}}，$$
+$$\\vec g = \\varepsilon_0\\,\\vec E \\times \\vec B = \\frac{\\vec S}{c^{2}}$$
 
 以及角动量密度 $\\vec r \\times \\vec g$。即使静态的场也可以含有动量。场被关掉时，这些动量交给电荷和电流，所以物质与场的总动量守恒。`,
 );
@@ -2605,7 +2605,7 @@ pointing along $\\vec E \\times \\vec B$. The amounts are tiny: a strong laborat
 > **Watch out.** It is a cross product, so it takes $\\sin\\alpha$ and vanishes when the fields are parallel. There is no $\\frac{1}{2}$, unlike the energy density.`,
     `在体积为 $V$、均匀的 $\\vec E$ 与 $\\vec B$ 成 $\\alpha$ 角的区域中，
 
-$$p = \\varepsilon_0EB\\sin\\alpha\\,V，$$
+$$p = \\varepsilon_0EB\\sin\\alpha\\,V$$
 
 方向沿 $\\vec E \\times \\vec B$。数量极小：实验室中的强场每升大约只有一纳牛·秒。
 
@@ -3360,7 +3360,7 @@ $$r = \\frac{p}{|q|B},$$
 but $p$ must be found relativistically, from $(pc)^{2} = K^{2} + 2Kmc^{2}$, where $K$ is the kinetic energy. The angular frequency of the circling, $\\omega = \\frac{|q|B}{\\gamma m}$, falls as the energy rises.`,
   `磁力 $q\\vec v \\times \\vec B$ 不做功，只改变粒子动量的方向，不改变速率和能量。用相对论动量 $p = \\gamma mv$，圆周半径仍为
 
-$$r = \\frac{p}{|q|B}，$$
+$$r = \\frac{p}{|q|B}$$
 
 但 $p$ 要按相对论求，由 $(pc)^{2} = K^{2} + 2Kmc^{2}$ 得出，$K$ 是动能。绕圈的角频率 $\\omega = \\frac{|q|B}{\\gamma m}$ 随能量升高而降低。`,
 );
@@ -3437,7 +3437,7 @@ $$r = \\frac{p}{eB} = \\frac{pc}{ecB}, \\qquad r\\,[\\mathrm{m}] = \\frac{pc\\,[
         `$$pc = \\sqrt{K^{2} + 2Kmc^{2}} = \\sqrt{${k}^{2} + 2 \\times ${k} \\times ${m}} = ${sh(pc)}\\ \\mathrm{MeV},$$
 
 $$r = \\frac{${sh(pc)} \\times 10^{6}}{3 \\times 10^{8} \\times ${b}} = ${sh(value / 100)}\\ \\mathrm{m} = ${qv(value, "cm")}.$$`,
-        `$$pc = \\sqrt{K^{2} + 2Kmc^{2}} = \\sqrt{${k}^{2} + 2 \\times ${k} \\times ${m}} = ${sh(pc)}\\ \\mathrm{MeV}，$$
+        `$$pc = \\sqrt{K^{2} + 2Kmc^{2}} = \\sqrt{${k}^{2} + 2 \\times ${k} \\times ${m}} = ${sh(pc)}\\ \\mathrm{MeV}$$
 
 $$r = \\frac{${sh(pc)} \\times 10^{6}}{3 \\times 10^{8} \\times ${b}} = ${sh(value / 100)}\\ \\mathrm{m} = ${qv(value, "cm")}$$`,
       ),
@@ -3609,7 +3609,7 @@ $$v_d = \\frac{E}{B}, \\qquad \\vec v_d = \\frac{\\vec E \\times \\vec B}{B^{2}}
 whatever its charge or mass. In the frame moving at $\\vec v_d$ the electric field vanishes, and the particle simply circles in the remaining magnetic field; seen from the lab its path is a cycloid. Such a frame exists only when $E < cB$.`,
   `在正交场中，即 $\\vec E$ 垂直于 $\\vec B$，带电粒子不会沿 $\\vec E$ 跑掉，而是沿垂直于二者的方向侧向漂移，速度为
 
-$$v_d = \\frac{E}{B}, \\qquad \\vec v_d = \\frac{\\vec E \\times \\vec B}{B^{2}}，$$
+$$v_d = \\frac{E}{B}, \\qquad \\vec v_d = \\frac{\\vec E \\times \\vec B}{B^{2}}$$
 
 与电荷和质量都无关。在以 $\\vec v_d$ 运动的参考系中电场消失，粒子只在剩下的磁场中绕圈；从实验室看，它的轨迹是摆线。只有 $E < cB$ 时才存在这样的参考系。`,
 );

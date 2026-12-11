@@ -2061,7 +2061,7 @@ $$f = \\frac{R}{2} = \\frac{${show(R)}}{2} = ${cmQ(f)}${concave ? ", in front of
 **Check.** $2f = ${show(R)}\\ \\mathrm{cm} = R$. ✓`,
           `球面镜的焦点在镜面与球心的正中间：
 
-$$f = \\frac{R}{2} = \\frac{${show(R)}}{2} = ${cmQ(f)}${concave ? "，在镜前" : "，在镜后（虚焦点）"}.$$
+$$f = \\frac{R}{2} = \\frac{${show(R)}}{2} = ${cmQ(f)}${concave ? "\\text{，在镜前}" : "\\text{，在镜后（虚焦点）}"}.$$
 
 **检验。** $2f = ${show(R)}\\ \\mathrm{cm} = R$。✓`,
         ),

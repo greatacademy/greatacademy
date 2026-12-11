@@ -102,7 +102,7 @@ where $\\theta$ is the angle between $\\vec{p}$ and $\\vec{E}$. The torque turns
 
 > **Watch out.** It is $\\sin\\theta$, with $\\theta$ measured from the field: a dipole lined up with the field feels no torque, one at right angles feels the most.`,
     `相距 $d$ 的两个电荷 $\\pm q$ 组成**电偶极子**，电偶极矩 $p = qd$，方向从 $-q$ 指向 $+q$。在匀强电场中两个力 $\\pm qE$ 大小相等、方向相反，合力为零，但会使偶极子转动。每个力作用在距中心 $\\frac{d}{2}$ 处，所以
-$$\\tau = 2 \\cdot qE\\frac{d}{2}\\sin\\theta = pE\\sin\\theta，\\qquad \\vec{\\tau} = \\vec{p} \\times \\vec{E}，$$
+$$\\tau = 2 \\cdot qE\\frac{d}{2}\\sin\\theta = pE\\sin\\theta,\\qquad \\vec{\\tau} = \\vec{p} \\times \\vec{E}$$
 其中 $\\theta$ 是 $\\vec{p}$ 与 $\\vec{E}$ 的夹角。力矩使 $\\vec{p}$ 转向 $\\vec{E}$；两者平行或反平行时力矩为零。
 
 > **注意。** 是 $\\sin\\theta$，$\\theta$ 从电场方向量起：与电场方向一致的偶极子不受力矩，与电场垂直时力矩最大。`,
@@ -273,7 +273,7 @@ For two small balls of mass $m$ on a light rod of length $d$, turning about its 
 
 > **Watch out.** Each ball is $\\frac{d}{2}$ from the axis, not $d$; and it is the torque constant $pE$ over $I$ under the root, like $\\frac{k}{m}$ for a spring.`,
     `偶极子稍微偏离电场方向时，受到回复力矩 $\\tau = -pE\\sin\\theta \\approx -pE\\theta$。设转动惯量为 $I$，则 $I\\ddot{\\theta} = -pE\\theta$：这是简谐运动，
-$$\\omega = \\sqrt{\\frac{pE}{I}}，\\qquad T = 2\\pi\\sqrt{\\frac{I}{pE}}$$
+$$\\omega = \\sqrt{\\frac{pE}{I}},\\qquad T = 2\\pi\\sqrt{\\frac{I}{pE}}$$
 对于长 $d$ 的轻杆两端各有一个质量 $m$ 的小球、绕中心转动的情形，$I = 2m\\left(\\frac{d}{2}\\right)^2 = \\frac{md^2}{2}$。
 
 > **注意。** 每个小球到转轴的距离是 $\\frac{d}{2}$，不是 $d$；根号下是力矩常量 $pE$ 与 $I$ 之比，就像弹簧的 $\\frac{k}{m}$。`,
@@ -365,7 +365,7 @@ The current **leads** the voltage by $90^\\circ$: it is greatest when the voltag
 
 > **Watch out.** Use $\\omega = 2\\pi f$, not $f$; and rms voltage gives rms current, not the peak.`,
     `电容器接在交变电压 $v = V_0\\sin\\omega t$ 上时，每个周期都在充电和放电，所以有电流 $i = C\\frac{dv}{dt} = \\omega CV_0\\cos\\omega t$。它的峰值（以及有效值）等于电压除以**容抗**
-$$X_C = \\frac{1}{\\omega C} = \\frac{1}{2\\pi fC}，\\qquad I_{\\text{有效}} = \\frac{V_{\\text{有效}}}{X_C}$$
+$$X_C = \\frac{1}{\\omega C} = \\frac{1}{2\\pi fC},\\qquad I_{\\text{有效}} = \\frac{V_{\\text{有效}}}{X_C}$$
 电流比电压**超前** $90^\\circ$：电压变化最快时电流最大。频率越高，$X_C$ 越小，电流越大。
 
 > **注意。** 要用 $\\omega = 2\\pi f$，而不是 $f$；有效值电压得到的是有效值电流，不是峰值。`,
@@ -433,7 +433,7 @@ The current **lags** the voltage by $90^\\circ$. The higher the frequency, the l
 
 > **Watch out.** $X_L$ grows with frequency while $X_C$ shrinks; and $X_L = 2\\pi fL$ needs $L$ in henries.`,
     `理想电感器接在交变电压上时必须满足 $v = L\\frac{di}{dt}$，所以电流是电压的积分：$i = -\\frac{V_0}{\\omega L}\\cos\\omega t$。电流大小由**感抗**决定
-$$X_L = \\omega L = 2\\pi fL，\\qquad I_{\\text{有效}} = \\frac{V_{\\text{有效}}}{X_L}$$
+$$X_L = \\omega L = 2\\pi fL,\\qquad I_{\\text{有效}} = \\frac{V_{\\text{有效}}}{X_L}$$
 电流比电压**滞后** $90^\\circ$。频率越高，$X_L$ 越大，电流越小，与电容器相反。
 
 > **注意。** $X_L$ 随频率增大，$X_C$ 随频率减小；$X_L = 2\\pi fL$ 中 $L$ 要用亨。`,
@@ -610,7 +610,7 @@ $\\varphi$ is the angle by which the voltage leads the current: positive when $X
 - $V_C = IX_C$ **滞后**电流四分之一周。
 
 $V_L$ 与 $V_C$ 方向相反，电源电压是它们的矢量和：
-$$V = IZ，\\qquad Z = \\sqrt{R^2 + (X_L - X_C)^2}，\\qquad \\tan\\varphi = \\frac{X_L - X_C}{R}$$
+$$V = IZ,\\qquad Z = \\sqrt{R^2 + (X_L - X_C)^2},\\qquad \\tan\\varphi = \\frac{X_L - X_C}{R}$$
 $\\varphi$ 是电压超前电流的角度：$X_L > X_C$ 时为正（电路呈感性），$X_C > X_L$ 时为负，谐振时为零。
 
 > **注意。** 是差 $X_L - X_C$ 除以 $R$，而且符号有意义：容性电路中电压滞后于电流。`,
@@ -690,7 +690,7 @@ Near resonance $V_L$ and $V_C$ can each be **larger than the supply voltage**: t
 
 > **Watch out.** Do not share out the supply voltage in proportion to $R$, $X_L$ and $X_C$ as for resistors in series: the voltages add as phasors, not as numbers.`,
     `求 RLC 串联电路中某个元件两端的电压，先由阻抗求出共同的电流，再乘以该元件的电阻或电抗：
-$$I = \\frac{V}{Z} = \\frac{V}{\\sqrt{R^2 + (X_L - X_C)^2}}，\\qquad V_R = IR，\\quad V_L = IX_L，\\quad V_C = IX_C$$
+$$I = \\frac{V}{Z} = \\frac{V}{\\sqrt{R^2 + (X_L - X_C)^2}},\\qquad V_R = IR,\\quad V_L = IX_L,\\quad V_C = IX_C$$
 在谐振附近，$V_L$ 和 $V_C$ 各自都可能**大于电源电压**：它们步调相反，大部分互相抵消。
 
 > **注意。** 不能像串联电阻那样按 $R$、$X_L$、$X_C$ 的比例分配电源电压：各电压按相量相加，而不是按数值相加。`,
@@ -858,7 +858,7 @@ It is $1$ for a pure resistance or at resonance, and $0$ for a pure reactance. P
 
 > **Watch out.** $\\cos\\varphi$ is $R$ over $Z$, not over the sum $R + X_L + X_C$; and it is never more than $1$.`,
     `交流电路中只有电阻真正消耗能量；电感器和电容器每个周期储存能量再放回。平均功率为
-$$P = V_{\\text{有效}}I_{\\text{有效}}\\cos\\varphi，$$
+$$P = V_{\\text{有效}}I_{\\text{有效}}\\cos\\varphi$$
 因子 $\\cos\\varphi$ 称为**功率因数**。由阻抗三角形
 $$\\cos\\varphi = \\frac{R}{Z} = \\frac{R}{\\sqrt{R^2 + (X_L - X_C)^2}}$$
 纯电阻或谐振时它为 $1$，纯电抗时为 $0$。电力公司希望它接近 $1$，这样电流以及输电线上的发热都不会超过需要。
@@ -1003,7 +1003,7 @@ and the **quality factor** $Q = \\frac{\\omega_0}{\\Delta\\omega} = \\frac{\\ome
 
 > **Watch out.** $\\frac{R}{L}$ is the width in **angular** frequency (rad/s); divide by $2\\pi$ for hertz. The capacitance sets $f_0$ but not the width.`,
     `RLC 串联电路的平均功率在谐振频率 $f_0 = \\frac{1}{2\\pi\\sqrt{LC}}$ 处达到峰值。在 $|X_L - X_C| = R$ 处，功率降为峰值的一半。这两个半功率频率之间的宽度为
-$$\\Delta\\omega = \\frac{R}{L}，\\qquad \\Delta f = \\frac{R}{2\\pi L}，$$
+$$\\Delta\\omega = \\frac{R}{L},\\qquad \\Delta f = \\frac{R}{2\\pi L}$$
 **品质因数** $Q = \\frac{\\omega_0}{\\Delta\\omega} = \\frac{\\omega_0L}{R} = \\frac{f_0}{\\Delta f}$ 衡量峰的尖锐程度。收音机的调谐电路需要很高的 $Q$ 才能选出一个电台。
 
 > **注意。** $\\frac{R}{L}$ 是**角**频率的宽度（rad/s）；求赫兹要除以 $2\\pi$。电容决定 $f_0$，但不影响宽度。`,
@@ -1206,7 +1206,7 @@ where $R_1$ is the radius of the face the light meets first and $R_2$ of the sec
 
 > **Watch out.** Keep the signs of the radii: for a biconvex lens $\\frac{1}{R_1} - \\frac{1}{R_2}$ is a sum of two positive terms, for a meniscus it is a difference.`,
     `对折射率为 $n$、置于空气中的薄透镜的两个面分别应用球面折射公式，得到**透镜制造者公式**
-$$\\frac{1}{f} = (n - 1)\\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right)，$$
+$$\\frac{1}{f} = (n - 1)\\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right)$$
 其中 $R_1$ 是光先到达的那个面的半径，$R_2$ 是第二个面的半径。曲率中心在光射出的一侧时半径为正；平面的 $R = \\infty$。所以双凸透镜 $R_1 > 0$、$R_2 < 0$，两项相加。$f$ 为正是会聚透镜，为负是发散透镜。
 
 > **注意。** 要保留半径的符号：双凸透镜的 $\\frac{1}{R_1} - \\frac{1}{R_2}$ 是两个正项之和，弯月形透镜则是两项之差。`,
@@ -1371,7 +1371,7 @@ where the **power** $P = \\frac{1}{f}$ is measured in dioptres when $f$ is in me
 
 > **Watch out.** Add the reciprocals, keeping the sign of a diverging lens's negative focal length: $f_1 + f_2$ is not the focal length of the pair.`,
     `两个紧贴的薄透镜相当于一个透镜。第一个透镜的像就是第二个透镜的物，位置相同，把两个透镜公式相加得
-$$\\frac{1}{f} = \\frac{1}{f_1} + \\frac{1}{f_2}，\\qquad P = P_1 + P_2，$$
+$$\\frac{1}{f} = \\frac{1}{f_1} + \\frac{1}{f_2},\\qquad P = P_1 + P_2$$
 其中**光焦度** $P = \\frac{1}{f}$，$f$ 以米为单位时光焦度的单位是屈光度。光焦度相加，焦距不相加。消色差双合透镜就是这样把一个会聚透镜和一个发散透镜组合起来的。
 
 > **注意。** 要把倒数相加，并保留发散透镜焦距的负号：$f_1 + f_2$ 不是组合的焦距。`,
@@ -1559,7 +1559,7 @@ A negative $m$ means the final image is inverted relative to the object; $|m| > 
 
 > **Watch out.** Multiply the magnifications, do not add them, and keep their signs: each sign records an inversion.`,
     `每个透镜都把前一个透镜所成的像放大，所以放大率**相乘**：
-$$m = m_1 m_2，\\qquad m_1 = -\\frac{s_1'}{s_1}，\\quad m_2 = -\\frac{s_2'}{s_2}$$
+$$m = m_1 m_2,\\qquad m_1 = -\\frac{s_1'}{s_1},\\quad m_2 = -\\frac{s_2'}{s_2}$$
 $m$ 为负表示最终的像相对物体是倒立的；$|m| > 1$ 表示像比物大。两次倒立得到正立的像。
 
 > **注意。** 放大率要相乘而不是相加，并保留符号：每个符号记录了一次倒立。`,
@@ -1818,7 +1818,7 @@ The specimen sits **just outside** the focal point, by $\\frac{f_o^2}{L}$. That 
 
 > **Watch out.** The image distance is $f_o + L$, counted from the lens, not $L$; and the specimen is outside the focal point, not on it.`,
     `物镜必须在镜筒远端成像，即在它后方 $f_o + L$ 处。由透镜公式可定出标本的位置：
-$$\\frac{1}{s} = \\frac{1}{f_o} - \\frac{1}{f_o + L}，\\qquad s = \\frac{f_o(f_o + L)}{L} = f_o + \\frac{f_o^2}{L}$$
+$$\\frac{1}{s} = \\frac{1}{f_o} - \\frac{1}{f_o + L},\\qquad s = \\frac{f_o(f_o + L)}{L} = f_o + \\frac{f_o^2}{L}$$
 标本位于焦点**稍外侧**，超出 $\\frac{f_o^2}{L}$。所以调焦时显微镜只需移动很小的距离，不到一毫米。
 
 > **注意。** 像距是从透镜量起的 $f_o + L$，不是 $L$；标本在焦点外侧，而不是在焦点上。`,
@@ -1988,7 +1988,7 @@ $$f_e = \\frac{L}{M + 1}, \\qquad f_o = \\frac{ML}{M + 1}.$$
     `对无穷远调焦的望远镜，物镜所成的像同时位于两个透镜的焦点上，所以两个透镜相距
 $$L = f_o + f_e$$
 又有 $M = \\frac{f_o}{f_e}$，于是 $f_o = Mf_e$，$L = (M + 1)f_e$，所以
-$$f_e = \\frac{L}{M + 1}，\\qquad f_o = \\frac{ML}{M + 1}$$
+$$f_e = \\frac{L}{M + 1},\\qquad f_o = \\frac{ML}{M + 1}$$
 
 > **注意。** 镜身长度是两个焦距的**和**：只用 $L$ 除以 $M$ 会得到偏大的目镜焦距。`,
   ),
@@ -2051,7 +2051,7 @@ with $\\theta$ in **radians**. This is the image a camera sensor records at the 
 
 > **Watch out.** Convert the angle to radians first: $1^\\circ = \\frac{\\pi}{180}\\ \\mathrm{rad} \\approx 0.01745\\ \\mathrm{rad}$.`,
     `来自远处物体顶部和底部的光到达时方向相差 $\\theta$，即物体的视角。通过物镜中心的光线方向不变，所以在焦平面上像高为
-$$h = f_o\\,\\theta，$$
+$$h = f_o\\,\\theta$$
 其中 $\\theta$ 以**弧度**为单位。这就是放在望远镜焦点处的相机传感器记录的像；焦距越长，像越大。
 
 > **注意。** 先把角度化为弧度：$1^\\circ = \\frac{\\pi}{180}\\ \\mathrm{rad} \\approx 0.01745\\ \\mathrm{rad}$。`,
@@ -2263,7 +2263,7 @@ A larger index or a larger apex angle bends light more. For a thin prism, with s
 
 > **Watch out.** After the arcsine and doubling, subtract $A$: $2\\arcsin(\\ldots)$ is $A + D$, not $D$.`,
     `反过来，同一关系给出棱镜产生的偏向角：
-$$\\sin\\frac{A + D}{2} = n\\sin\\frac{A}{2}，\\qquad D = 2\\arcsin\\left(n\\sin\\frac{A}{2}\\right) - A$$
+$$\\sin\\frac{A + D}{2} = n\\sin\\frac{A}{2},\\qquad D = 2\\arcsin\\left(n\\sin\\frac{A}{2}\\right) - A$$
 折射率越大或顶角越大，光偏折越多。对于薄棱镜，各角都很小，此式化为 $D \\approx (n - 1)A$。
 
 > **注意。** 取反正弦并加倍之后要减去 $A$：$2\\arcsin(\\ldots)$ 是 $A + D$，不是 $D$。`,
@@ -2616,7 +2616,7 @@ Gases have indices very close to $1$, such as $n - 1 \\approx 2.9 \\times 10^{-4
 
 > **Watch out.** The path difference comes from $n - 1$, not $n$; and the light crosses the cell twice.`,
     `在一条光路中放一个长 $L$ 的真空气室，再让气体流入。光两次穿过气室，光程增加 $2(n - 1)L$，数出 $N$ 条条纹，有
-$$2(n - 1)L = N\\lambda，\\qquad n - 1 = \\frac{N\\lambda}{2L}$$
+$$2(n - 1)L = N\\lambda,\\qquad n - 1 = \\frac{N\\lambda}{2L}$$
 气体的折射率非常接近 $1$，例如空气的 $n - 1 \\approx 2.9 \\times 10^{-4}$；只有干涉仪能直接测出这么小的差别。
 
 > **注意。** 光程差来自 $n - 1$，而不是 $n$；光要两次穿过气室。`,
@@ -2734,7 +2734,7 @@ The centre, $m = 0$, is dark, and the rings crowd together outwards because $r$ 
 
 > **Watch out.** Dark rings in reflection are at $\\sqrt{m\\lambda R}$; bright ones are between them, at $\\sqrt{(m + \\frac{1}{2})\\lambda R}$.`,
     `把曲率半径为 $R$ 的凸透镜放在平板上，二者之间形成一层由中心向外逐渐变厚的空气。在距接触点 $r$ 处，空气层厚 $t \\approx \\frac{r^2}{2R}$。从反射方向看，平板反射的光多了半个波长的相位突变，所以在 $2t = m\\lambda$ 处出现暗环：
-$$r_m = \\sqrt{m\\lambda R}，\\qquad m = 0, 1, 2, \\ldots$$
+$$r_m = \\sqrt{m\\lambda R},\\qquad m = 0, 1, 2, \\ldots$$
 中心 $m = 0$ 是暗的；因为 $r$ 与 $\\sqrt{m}$ 成正比，越往外环越密。
 
 > **注意。** 反射光中暗环在 $\\sqrt{m\\lambda R}$ 处；亮环在它们之间，位于 $\\sqrt{(m + \\frac{1}{2})\\lambda R}$ 处。`,
@@ -2883,7 +2883,7 @@ Every ring shrinks by the factor $\\sqrt{n}$, which is one way to measure the in
 
 > **Watch out.** The radius goes as $\\frac{1}{\\sqrt{n}}$, not $\\frac{1}{n}$: it is $r^2$ that is inversely proportional to $n$.`,
     `在空隙中充满折射率为 $n$（小于玻璃）的液体，空隙中的波长变为 $\\frac{\\lambda}{n}$。反射时的相位突变不变，所以暗环在 $2nt = m\\lambda$ 处：
-$$r_m = \\sqrt{\\frac{m\\lambda R}{n}}，\\qquad r_{\\text{液}} = \\frac{r_{\\text{空气}}}{\\sqrt{n}}$$
+$$r_m = \\sqrt{\\frac{m\\lambda R}{n}},\\qquad r_{\\text{液}} = \\frac{r_{\\text{空气}}}{\\sqrt{n}}$$
 每个环都缩小为原来的 $\\frac{1}{\\sqrt{n}}$；这是测量几滴液体折射率的一种方法。
 
 > **注意。** 半径与 $\\frac{1}{\\sqrt{n}}$ 成正比，而不是 $\\frac{1}{n}$：与 $n$ 成反比的是 $r^2$。`,
@@ -2975,7 +2975,7 @@ A narrower slit spreads the light more.
 
 > **Watch out.** This is the condition for **dark** fringes, and $m = 0$ is not one: the centre is bright. It looks like the double-slit bright-fringe rule, but $a$ is the width of one slit.`,
     `光通过宽 $a$ 的单缝后，展开为一条很宽的中央亮纹和较弱的两侧条纹。把单缝分成上下两半：在某个角度上，每半顶部的光比底部落后半个波长，两半的光逐对抵消。暗纹位于
-$$a\\sin\\theta = m\\lambda，\\qquad m = \\pm 1, \\pm 2, \\ldots$$
+$$a\\sin\\theta = m\\lambda,\\qquad m = \\pm 1, \\pm 2, \\ldots$$
 缝越窄，光展开得越宽。
 
 > **注意。** 这是**暗**纹的条件，$m = 0$ 不在其中：中心是亮的。它看起来像双缝的亮纹公式，但这里的 $a$ 是单缝的宽度。`,
@@ -3058,7 +3058,7 @@ twice the width of each side fringe. Halving the slit doubles the width of the c
 
 > **Watch out.** The central maximum runs from the first minimum on one side to the first on the other: $2\\frac{L\\lambda}{a}$, not $\\frac{L\\lambda}{a}$.`,
     `在距离为 $L$ 的屏上，两侧第一条暗纹位于 $y = \\pm L\\tan\\theta \\approx \\pm\\frac{L\\lambda}{a}$（小角度）。中央亮纹占据两者之间，宽度为
-$$w = \\frac{2L\\lambda}{a}，$$
+$$w = \\frac{2L\\lambda}{a}$$
 是每条侧亮纹宽度的两倍。缝宽减半，中央亮纹宽度加倍。
 
 > **注意。** 中央亮纹从一侧的第一条暗纹延伸到另一侧的第一条暗纹：宽度是 $2\\frac{L\\lambda}{a}$，不是 $\\frac{L\\lambda}{a}$。`,
@@ -3332,7 +3332,7 @@ where $I_1$ is the intensity one slit alone gives there. The energy is not creat
     `${slitsExplain["zh-CN"]}
 
 在主极大处 $N$ 列波同相到达，所以**振幅**相加：$NE_1$。强度与振幅的平方成正比，所以
-$$I_{\\max} = N^2 I_1，$$
+$$I_{\\max} = N^2 I_1$$
 其中 $I_1$ 是单缝单独在该处产生的强度。能量并非凭空产生：它是从其间的暗区转移来的。
 
 > **注意。** 先把振幅相加再平方：$N$ 条同相的缝产生单缝强度的 $N^2$ 倍，而不是 $N$ 倍。`,

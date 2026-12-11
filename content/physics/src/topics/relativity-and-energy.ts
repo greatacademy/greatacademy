@@ -1547,7 +1547,7 @@ $$P_{\\text{out}} = UI - I^{2}r, \\qquad \\eta = \\frac{P_{\\text{out}}}{P_{\\te
 > **Watch out.** For a turning motor $U \\ne Ir$: the current is not $U/r$, and $I^{2}r$ is only the heating.`,
     `电动机两端电压为 $U$、电流为 $I$ 时，输入功率 $P_{\\text{入}} = UI$。电阻为 $r$ 的线圈把 $P_{\\text{热}} = I^{2}r$ 转化为内能，其余转化为机械功率：
 
-$$P_{\\text{出}} = UI - I^{2}r，\\qquad \\eta = \\frac{P_{\\text{出}}}{P_{\\text{入}}} = \\frac{UI - I^{2}r}{UI}$$
+$$P_{\\text{出}} = UI - I^{2}r,\\qquad \\eta = \\frac{P_{\\text{出}}}{P_{\\text{入}}} = \\frac{UI - I^{2}r}{UI}$$
 
 > **注意。** 转动的电动机 $U \\ne Ir$：电流不等于 $U/r$，$I^{2}r$ 只是发热功率。`,
   ),
@@ -2081,7 +2081,7 @@ A lamp of 5% efficiency is really a heater that also gives a little light.
 > **Watch out.** Use $1 - \\eta$ for the wasted share, and seconds for the time if the answer is in joules.`,
     `由能量守恒，没有成为有用输出的能量都耗散了，主要成为内能：
 
-$$E_{\\text{浪费}} = (1 - \\eta)E_{\\text{入}}，\\qquad E_{\\text{入}} = Pt$$
+$$E_{\\text{浪费}} = (1 - \\eta)E_{\\text{入}},\\qquad E_{\\text{入}} = Pt$$
 
 效率只有 5% 的灯实际上是一个顺便发一点光的加热器。
 
@@ -2262,7 +2262,7 @@ The power goes as the **cube** of the wind speed: twice the wind gives eight tim
 > **Watch out.** Use the area $\\pi r^2$ swept by the blades, with the radius, the length of one blade.`,
     `在时间 $t$ 内，穿过半径为 $r$ 的风轮的空气构成体积为 $\\pi r^{2}vt$ 的圆柱，质量为 $\\rho\\pi r^{2}vt$，动能为 $\\tfrac12\\rho\\pi r^{2}v^{3}t$。风力发电机把其中 $\\eta$ 的比例转化为电能：
 
-$$P = \\tfrac12\\eta\\rho\\pi r^{2}v^{3}，\\qquad \\rho \\approx 1.3\\ \\mathrm{kg/m^3}$$
+$$P = \\tfrac12\\eta\\rho\\pi r^{2}v^{3},\\qquad \\rho \\approx 1.3\\ \\mathrm{kg/m^3}$$
 
 功率与风速的**三次方**成正比：风速加倍，功率变为 8 倍。
 
@@ -2328,7 +2328,7 @@ Energy for a day uses the number of hours of full sunshine it is equal to; divid
 > **Watch out.** Sunshine varies through the day and the year, and stops at night: solar power needs storage.`,
     `阳光照射到单位面积上的功率叫**辐照强度** $I$，在地面最大约为 $1000\\ \\mathrm{W/m^2}$。面积为 $A$、效率为 $\\eta$ 的电池板输出
 
-$$P = \\eta IA，\\qquad E = Pt$$
+$$P = \\eta IA,\\qquad E = Pt$$
 
 一天的电能按相当于满日照的小时数计算；瓦时除以 1000 得千瓦时。
 

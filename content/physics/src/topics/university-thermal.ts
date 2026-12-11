@@ -89,7 +89,7 @@ where $\\alpha$ is the **coefficient of linear expansion**, in $\\mathrm{K^{-1}}
 > **Watch out.** Use the change of temperature, not the final temperature, and remember that $\\alpha$ is tiny: a 25 m steel rail grows by millimetres, not metres.`,
     `受热时，固体中的原子振动幅度增大、彼此距离变大，固体就膨胀了。温度变化不大时，各个长度的增量与原长和温度的升高成正比：
 
-$$\\Delta L = \\alpha L_0\\,\\Delta T，$$
+$$\\Delta L = \\alpha L_0\\,\\Delta T$$
 
 其中 $\\alpha$ 是**线膨胀系数**，单位 $\\mathrm{K^{-1}}$：钢和混凝土约为 $1.2 \\times 10^{-5}$，铝为 $2.3 \\times 10^{-5}$。温度升高 1 K 就是升高 1 °C。
 
@@ -150,7 +150,7 @@ A hollow body expands as if it were solid: the hole inside grows with it.
 > **Watch out.** For a volume use $\\beta = 3\\alpha$, not $\\alpha$. Convert the volume: $1\\ \\mathrm{cm^3} = 10^{-6}\\ \\mathrm{m^3}$.`,
     `固体在各个方向上都膨胀。边长为 $L$ 的立方体每条边变为 $L(1 + \\alpha\\Delta T)$，体积变为 $L^3(1 + \\alpha\\Delta T)^3 \\approx L^3(1 + 3\\alpha\\Delta T)$：
 
-$$\\Delta V = \\beta V_0\\,\\Delta T，\\qquad \\beta = 3\\alpha$$
+$$\\Delta V = \\beta V_0\\,\\Delta T,\\qquad \\beta = 3\\alpha$$
 
 空心物体像实心的一样膨胀：内部的空腔也随之变大。
 
@@ -321,7 +321,7 @@ larger for a bigger area $A$ and a bigger temperature difference $\\Delta T$, sm
 > **Watch out.** Put the thickness in metres: 4 mm is 0.004 m. A thin slab conducts more, so a thickness in millimetres left as it is makes the answer a thousand times too small.`,
     `热量从平板的热面流向冷面，速率为
 
-$$P = \\frac{Q}{t} = \\frac{kA\\,\\Delta T}{L}，$$
+$$P = \\frac{Q}{t} = \\frac{kA\\,\\Delta T}{L}$$
 
 面积 $A$ 越大、温差 $\\Delta T$ 越大，传热越快；板越厚（$L$ 越大），传热越慢。**导热系数** $k$ 的单位是 $\\mathrm{W/(m \\cdot K)}$，铜约为 400，玻璃为 0.8，泡沫为 0.035。
 
@@ -529,7 +529,7 @@ where $M$ is the molar mass **in kg/mol** and $T$ the absolute temperature. Ligh
 > **Watch out.** Put the molar mass in kg/mol (nitrogen is 0.028, not 28) and the temperature in kelvins.`,
     `分子动理论把气体的压强与分子的运动联系起来：$pV = \\tfrac13 Nm\\overline{v^2}$。结合 $pV = nRT$，**方均根速率**为
 
-$$v_{\\text{rms}} = \\sqrt{\\overline{v^2}} = \\sqrt{\\frac{3RT}{M}} = \\sqrt{\\frac{3kT}{m}}，$$
+$$v_{\\text{rms}} = \\sqrt{\\overline{v^2}} = \\sqrt{\\frac{3RT}{M}} = \\sqrt{\\frac{3kT}{m}}$$
 
 其中 $M$ 是摩尔质量，**单位 kg/mol**，$T$ 是热力学温度。同一温度下，分子越轻运动越快。
 
@@ -593,7 +593,7 @@ where $k = 1.38 \\times 10^{-23}\\ \\mathrm{J/K}$ is Boltzmann's constant. It de
 > **Watch out.** Use $T$ in kelvins. At room temperature the energy is about $6 \\times 10^{-21}\\ \\mathrm{J}$, a tiny number; check the power of ten.`,
     `把 $pV = \\tfrac13 Nm\\overline{v^2}$ 与 $pV = NkT$ 联立，得到分子的平均**平动**动能：
 
-$$\\overline{E_k} = \\tfrac12 m\\overline{v^2} = \\tfrac32 kT，$$
+$$\\overline{E_k} = \\tfrac12 m\\overline{v^2} = \\tfrac32 kT$$
 
 其中 $k = 1.38 \\times 10^{-23}\\ \\mathrm{J/K}$ 是玻耳兹曼常量。它只取决于热力学温度，与气体种类无关：这正是温度所量度的。
 
@@ -794,7 +794,7 @@ with $\\gamma = \\tfrac53$ for a monatomic gas and $\\tfrac75 = 1.4$ for a diato
 
 对理想气体可得
 
-$$pV^{\\gamma} = \\text{常量}，\\qquad TV^{\\gamma - 1} = \\text{常量}，$$
+$$pV^{\\gamma} = \\text{常量},\\qquad TV^{\\gamma - 1} = \\text{常量}$$
 
 单原子气体 $\\gamma = \\tfrac53$，空气等双原子气体 $\\gamma = \\tfrac75 = 1.4$。在 $p$-$V$ 图上，过同一点的绝热线比等温线更陡。
 

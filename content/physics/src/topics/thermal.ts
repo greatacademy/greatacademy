@@ -2783,7 +2783,7 @@ An **ideal gas** obeys the gas laws exactly: its molecules have no size and exer
 > **Watch out.** $1\\ \\mathrm{L} = 10^{-3}\\ \\mathrm{m^3}$; using litres with $R = 8.31$ gives an answer a thousand times wrong.`,
     `$n$ 摩尔**理想气体**满足
 
-$$pV = nRT，\\qquad R = 8.31\\ \\mathrm{J/(mol \\cdot K)}$$
+$$pV = nRT,\\qquad R = 8.31\\ \\mathrm{J/(mol \\cdot K)}$$
 
 要用**国际单位**：$p$ 用 Pa，$V$ 用 m³，$T$ 用 K，这样 $pV$ 的单位是 J。
 
@@ -2936,7 +2936,7 @@ where $k$ is **Boltzmann's constant**. So $N = \\dfrac{pV}{kT}$.
 > **Watch out.** Use SI units throughout: $V$ in $\\mathrm{m^3}$, $T$ in K.`,
     `把 $n = N/N_\\mathrm{A}$ 代入 $pV = nRT$，得到用**分子数** $N$ 表示的形式：
 
-$$pV = NkT，\\qquad k = \\frac{R}{N_\\mathrm{A}} = 1.38 \\times 10^{-23}\\ \\mathrm{J/K}，$$
+$$pV = NkT,\\qquad k = \\frac{R}{N_\\mathrm{A}} = 1.38 \\times 10^{-23}\\ \\mathrm{J/K}$$
 
 $k$ 叫**玻尔兹曼常量**。所以 $N = \\dfrac{pV}{kT}$。
 
@@ -4844,7 +4844,7 @@ $$\\eta = \\frac{W}{Q_\\mathrm{h}} = 1 - \\frac{Q_\\mathrm{c}}{Q_\\mathrm{h}}$$
 
 工作在温度 $T_\\mathrm{h}$ 和 $T_\\mathrm{c}$ 之间的热机，效率不可能超过理想的**卡诺**热机：
 
-$$\\eta_\\mathrm{max} = 1 - \\frac{T_\\mathrm{c}}{T_\\mathrm{h}}，\\quad T \\text{ 用热力学温度}$$
+$$\\eta_\\mathrm{max} = 1 - \\frac{T_\\mathrm{c}}{T_\\mathrm{h}},\\quad T \\text{ 用热力学温度}$$
 
 > **注意。** $Q_\\mathrm{c}$ 不可能为零：没有热机能把吸收的热量全部变成功。`,
   ),

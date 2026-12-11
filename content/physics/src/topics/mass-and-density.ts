@@ -199,7 +199,7 @@ If by mistake the object is put in the right pan and the weights in the left, th
 
 > **Watch out.** Find the value of one small division of the rider's scale before reading it, and never forget to add the rider.`,
     `天平是把**左盘**中的物体与**右盘**中已知质量的**砝码**相比较。较小的差别用**游码**来补：游码向右移动，相当于在右盘中加了小砝码。横梁平衡时，
-$$m_{\\text{物}} = m_{\\text{砝码}} + m_{\\text{游码}}，$$
+$$m_{\\text{物}} = m_{\\text{砝码}} + m_{\\text{游码}}$$
 游码读数以它的**左边缘**所对的刻度为准。
 
 如果误把物体放在右盘、砝码放在左盘，游码就加在了物体一侧，$m_{\\text{物}} = m_{\\text{砝码}} - m_{\\text{游码}}$。
@@ -1432,7 +1432,7 @@ The same comparison can be made with densities ($\\frac{m}{V} < \\rho_{\\text{me
 
 > **Watch out.** $\\frac{m}{\\rho}$ is the volume of the metal, not of the hollow; subtract it from the outer volume.`,
     `一个质量为 $m$、外部体积为 $V$ 的金属球，内部可能是空心的。金属本身所占的体积只有
-$$V_{\\text{金属}} = \\frac{m}{\\rho_{\\text{金属}}}，$$
+$$V_{\\text{金属}} = \\frac{m}{\\rho_{\\text{金属}}}$$
 若 $V_{\\text{金属}} < V$，球是空心的，空心部分的体积为
 $$V_{\\text{空}} = V - \\frac{m}{\\rho_{\\text{金属}}}$$
 

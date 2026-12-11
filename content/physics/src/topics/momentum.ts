@@ -1400,7 +1400,7 @@ $$m_2v_2 = Mu - m_1v_1 = ${show(M.mul(U))} - ${show(M1)} \\times ${show(V1)}, \\
 **Check.** $${show(M1)} \\times ${show(V1)} + ${show(M2)} \\times ${paren(v2)} = ${show(M1.mul(V1).add(M2.mul(v2)))}\\ \\mathrm{kg \\cdot m/s}$, the momentum before. ✓`,
         `爆炸过程中水平方向没有外力，总动量等于爆炸前礼花弹的动量 $Mu = ${show(M)} \\times ${show(U)} = ${qty(M.mul(U), p)}$：
 
-$$m_2v_2 = Mu - m_1v_1 = ${show(M.mul(U))} - ${show(M1)} \\times ${show(V1)}, \\qquad v_2 = \\frac{${show(M.mul(U).sub(M1.mul(V1)))}}{${show(M2)}} ${approx(v2)} ${qty(v2, "m/s")}${v2.sign() < 0 ? "，即向后" : v2.isZero() ? "：它停住" : "，向前"}.$$
+$$m_2v_2 = Mu - m_1v_1 = ${show(M.mul(U))} - ${show(M1)} \\times ${show(V1)}, \\qquad v_2 = \\frac{${show(M.mul(U).sub(M1.mul(V1)))}}{${show(M2)}} ${approx(v2)} ${qty(v2, "m/s")}${v2.sign() < 0 ? "\\text{，即向后}" : v2.isZero() ? "\\text{：它停住}" : "\\text{，向前}"}.$$
 
 **检验。** $${show(M1)} \\times ${show(V1)} + ${show(M2)} \\times ${paren(v2)} = ${show(M1.mul(V1).add(M2.mul(v2)))}\\ \\mathrm{kg \\cdot m/s}$，正是爆炸前的动量。✓`,
       ),

@@ -153,7 +153,7 @@ $$i\\hbar\\frac{\\partial\\Psi}{\\partial t} = -\\frac{\\hbar^2}{2m}\\frac{\\par
 
 当 $V$ 与时间无关时，分离变量得到**定态**
 
-$$\\Psi(x, t) = \\psi(x)\\,e^{-iEt/\\hbar}，$$
+$$\\Psi(x, t) = \\psi(x)\\,e^{-iEt/\\hbar}$$
 
 其中 $\\psi$ 满足定态方程 $H\\psi = E\\psi$。全部时间依赖只是一个相位，它转一圈用时
 
@@ -227,7 +227,7 @@ $$\\Psi = c_1\\psi_1e^{-iE_1t/\\hbar} + c_2\\psi_2e^{-iE_2t/\\hbar}$$
 
 的概率密度为
 
-$$|\\Psi|^2 = |c_1|^2\\psi_1^2 + |c_2|^2\\psi_2^2 + 2|c_1c_2|\\psi_1\\psi_2\\cos\\!\\left(\\frac{(E_2 - E_1)t}{\\hbar} + \\phi\\right)，$$
+$$|\\Psi|^2 = |c_1|^2\\psi_1^2 + |c_2|^2\\psi_2^2 + 2|c_1c_2|\\psi_1\\psi_2\\cos\\!\\left(\\frac{(E_2 - E_1)t}{\\hbar} + \\phi\\right)$$
 
 它以周期
 
@@ -919,7 +919,7 @@ $$\\langle T\\rangle = \\frac{\\langle p^2\\rangle}{2m} = \\frac{\\hbar^2}{2m}\\
 
 对高斯波包 $\\psi = Ae^{-x^2/4\\sigma^2}e^{ik_0x}$，它的 $|\\psi|^2$ 的标准差为 $\\sigma$，
 
-$$\\langle p\\rangle = \\hbar k_0, \\qquad \\langle p^2\\rangle = \\hbar^2\\left(k_0^2 + \\frac{1}{4\\sigma^2}\\right)，$$
+$$\\langle p\\rangle = \\hbar k_0, \\qquad \\langle p^2\\rangle = \\hbar^2\\left(k_0^2 + \\frac{1}{4\\sigma^2}\\right)$$
 
 所以 $\\sigma_p = \\hbar/2\\sigma$，$\\sigma_x\\sigma_p = \\hbar/2$，是不确定性原理允许的最小值。动能为
 
@@ -1511,7 +1511,7 @@ where $|E_b| = m\\alpha^2/2\\hbar^2$ is the binding energy of the bound state. F
 > **Watch out.** A well reflects as well as a barrier: $R$ is not zero just because the potential goes down. The formula is the same for a delta barrier, $+\\alpha\\delta(x)$.`,
     `能量 $E > 0$ 的粒子射向 δ 函数势阱 $V = -\\alpha\\delta(x)$ 时会部分反射，尽管经典粒子会直接越过。在 $x = 0$ 处衔接波函数得
 
-$$T = \\frac{1}{1 + \\dfrac{m\\alpha^2}{2\\hbar^2E}} = \\frac{1}{1 + |E_b|/E}, \\qquad R = 1 - T，$$
+$$T = \\frac{1}{1 + \\dfrac{m\\alpha^2}{2\\hbar^2E}} = \\frac{1}{1 + |E_b|/E}, \\qquad R = 1 - T$$
 
 其中 $|E_b| = m\\alpha^2/2\\hbar^2$ 是束缚态的结合能。快粒子几乎自由通过；慢粒子大多弹回。
 
@@ -2133,7 +2133,7 @@ For an electron, $\\dfrac{\\hbar}{m\\omega} = \\dfrac{\\hbar^2}{m\\,\\hbar\\omeg
 > **Watch out.** The ground state still has a spread: $n + \\tfrac12$, not $n$. And $\\sigma_x$ is the square root of $\\langle x^2\\rangle$.`,
     `升降算符把积分变成代数。由于 $x = \\sqrt{\\hbar/2m\\omega}\\,(a_+ + a_-)$，
 
-$$x^2 = \\frac{\\hbar}{2m\\omega}\\left(a_+^2 + a_+a_- + a_-a_+ + a_-^2\\right)，$$
+$$x^2 = \\frac{\\hbar}{2m\\omega}\\left(a_+^2 + a_+a_- + a_-a_+ + a_-^2\\right)$$
 
 只有中间两项使 $\\psi_n$ 保持不变：$a_+a_- \\to n$，$a_-a_+ \\to n + 1$。所以 $\\langle x\\rangle = 0$，且
 
@@ -2606,7 +2606,7 @@ where the denominator normalizes both vectors. With components, $\\langle\\alpha
 > **Watch out.** Conjugate the components of the bra. Without the conjugate, two vectors can look orthogonal when they are not, or the reverse.`,
     `若系统处于态 $|\\beta\\rangle$，测量发现它处于态 $|\\alpha\\rangle$ 的概率为
 
-$$P = \\frac{|\\langle\\alpha|\\beta\\rangle|^2}{\\langle\\alpha|\\alpha\\rangle\\langle\\beta|\\beta\\rangle}，$$
+$$P = \\frac{|\\langle\\alpha|\\beta\\rangle|^2}{\\langle\\alpha|\\alpha\\rangle\\langle\\beta|\\beta\\rangle}$$
 
 分母把两个矢量归一化。用分量表示，$\\langle\\alpha|\\beta\\rangle = \\sum a_n^*b_n$，$\\langle\\alpha|\\alpha\\rangle = \\sum|a_n|^2$；对复数 $|z|^2 = (\\mathrm{Re}\\,z)^2 + (\\mathrm{Im}\\,z)^2$。
 
@@ -2718,7 +2718,7 @@ up to a phase. After that, $|A c_n|^2$ is the probability of finding the system 
 > **Watch out.** Use the squared **moduli**: $|1 + i|^2 = 2$, not $(1 + i)^2 = 2i$, and not $|1 + i| = \\sqrt2$.`,
     `正交归一基中的态 $|\\psi\\rangle = A\\sum c_n|e_n\\rangle$ 有 $\\langle\\psi|\\psi\\rangle = |A|^2\\sum|c_n|^2$，所以归一化要求
 
-$$A = \\frac{1}{\\sqrt{\\sum|c_n|^2}}，$$
+$$A = \\frac{1}{\\sqrt{\\sum|c_n|^2}}$$
 
 至多差一个相位。此后 $|A c_n|^2$ 是发现系统处于 $|e_n\\rangle$ 的概率，这些概率之和为一。
 
@@ -2755,7 +2755,7 @@ $$A = \\frac{1}{\\sqrt{\\sum|c_n|^2}}，$$
       ),
       check: t(
         `The probabilities $${v.map((z) => frac(abs2(z), s)).join(", ")}$ add to $1$. ✓`,
-        `概率 $${v.map((z) => frac(abs2(z), s)).join("、")}$ 之和为 $1$。✓`,
+        `概率 $${v.map((z) => frac(abs2(z), s)).join("$、$")}$ 之和为 $1$。✓`,
       ),
     };
   },
@@ -2854,7 +2854,7 @@ For energy in an infinite well, the eigenvalues are $E_n = n^2E_1$. If $\\Psi = 
       ),
       check: t(
         `The three probabilities $${co.map((c) => frac(c * c, s)).join(", ")}$ add to $1$. ✓`,
-        `三个概率 $${co.map((c) => frac(c * c, s)).join("、")}$ 之和为 $1$。✓`,
+        `三个概率 $${co.map((c) => frac(c * c, s)).join("$、$")}$ 之和为 $1$。✓`,
       ),
     };
   },
@@ -4517,7 +4517,7 @@ it points along $-x$, and a measurement of $S_x$ is certain to give $-\\hbar/2$.
 > **Watch out.** Half a turn of $\\langle\\mathbf S\\rangle$ takes half a period, $1/2f$, not a full period $1/f$, and not the time $2\\pi/\\omega$ for the spinor's phase to return.`,
     `沿 $x$ 向上的自旋在沿 $z$ 的磁场中以拉莫尔频率 $f$ 进动。转过半圈后，
 
-$$t = \\frac{\\pi}{\\omega} = \\frac{1}{2f}，$$
+$$t = \\frac{\\pi}{\\omega} = \\frac{1}{2f}$$
 
 它指向 $-x$，测量 $S_x$ 必定得到 $-\\hbar/2$。共振实验中，磁场正是这样翻转电子或原子核的自旋。
 

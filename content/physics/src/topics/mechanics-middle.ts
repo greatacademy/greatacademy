@@ -2633,7 +2633,7 @@ meaning a mass of $1\\ \\mathrm{kg}$ weighs $9.8\\ \\mathrm{N}$. The mass must b
 
 > **Watch out.** Mass in kilograms and weight in newtons are different quantities: $G = mg$, not $G = m$.`,
     `由于地球的吸引而使物体受到的力叫做**重力**，用 $G$ 表示。物体所受的重力与它的质量成正比：
-$$G = mg, \\qquad g = 9.8\\ \\mathrm{N/kg} \\approx 10\\ \\mathrm{N/kg}，$$
+$$G = mg, \\qquad g = 9.8\\ \\mathrm{N/kg} \\approx 10\\ \\mathrm{N/kg}$$
 表示质量为 $1\\ \\mathrm{kg}$ 的物体受到的重力为 $9.8\\ \\mathrm{N}$。质量要用千克作单位：$200\\ \\mathrm{g} = 0.2\\ \\mathrm{kg}$，重 $0.2 \\times 10 = 2\\ \\mathrm{N}$。
 
 > **注意。** 质量（千克）和重力（牛）是不同的物理量：$G = mg$，而不是 $G = m$。`,
@@ -4705,7 +4705,7 @@ with $\\rho$ in $\\mathrm{kg/m^3}$ and $h$ in metres, measured **down from the f
 
 > **Watch out.** Depth is measured from the surface, not from the bottom; and it must be in metres.`,
     `液体内部深度为 $h$ 处的压强为
-$$p = \\rho g h，$$
+$$p = \\rho g h$$
 $\\rho$ 以 $\\mathrm{kg/m^3}$ 为单位，$h$ 以米为单位，是从**自由液面向下**到该点的竖直距离。水深 $30\\ \\mathrm{cm}$，距容器底 $10\\ \\mathrm{cm}$ 的点，深度 $h = 20\\ \\mathrm{cm} = 0.2\\ \\mathrm{m}$：$p = 1000 \\times 10 \\times 0.2 = 2000\\ \\mathrm{Pa}$。
 
 > **注意。** 深度从液面量起，不是从容器底量起；而且要用米作单位。`,
@@ -5558,7 +5558,7 @@ The same pressure holds up a column of liquid of height $h = \\frac{p_0}{\\rho g
 
 > **Watch out.** Turn cm² into m²: $1\\ \\mathrm{cm^2} = 10^{-4}\\ \\mathrm{m^2}$.`,
     `大气压约为 $1.0 \\times 10^{5}\\ \\mathrm{Pa}$：每平方米受到 $10^{5}\\ \\mathrm{N}$ 的压力，相当于约十吨物体的重力。作用在某一面积上的压力为
-$$F = p_0 S，$$
+$$F = p_0 S$$
 $S$ 以平方米为单位：$10\\ \\mathrm{cm^2}$ 的吸盘受到 $F = 10^{5} \\times 10^{-3} = 100\\ \\mathrm{N}$。
 
 同样的大气压能支持高 $h = \\frac{p_0}{\\rho g}$ 的液柱：约 $10\\ \\mathrm{m}$ 高的水柱。

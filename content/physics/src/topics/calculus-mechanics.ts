@@ -94,7 +94,7 @@ the slope of the $x$–$t$ graph. Differentiate term by term with $\\dfrac{d}{dt
 > **Watch out.** Differentiate first and then put in the time: $x(t)/t$ is an average velocity, not $v$ at that instant.`,
     `**瞬时速度**是位置对时间的导数：
 
-$$v = \\frac{dx}{dt}，$$
+$$v = \\frac{dx}{dt}$$
 
 即 $x$–$t$ 图像的斜率。用 $\\dfrac{d}{dt}t^{n} = nt^{n-1}$ 逐项求导：若 $x = 2t^{3} - 4t + 1$，则 $v = 6t^{2} - 4$。
 
@@ -217,7 +217,7 @@ the area under the $v$–$t$ graph. Integrate term by term with $\\int t^{n}\\,d
 > **Watch out.** Multiplying the final velocity by the time works only for a constant velocity; averaging the first and last velocities works only for a constant acceleration.`,
     `由速度求位置要**积分**：从 $t_1$ 到 $t_2$ 的位移为
 
-$$\\Delta x = \\int_{t_1}^{t_2} v\\,dt，$$
+$$\\Delta x = \\int_{t_1}^{t_2} v\\,dt$$
 
 即 $v$–$t$ 图像下的面积。用 $\\int t^{n}\\,dt = \\dfrac{t^{n+1}}{n+1}$ 逐项积分：若 $v = 3t^{2} + 2$，从 0 到 2 s，$\\Delta x = [t^{3} + 2t]_0^2 = 12\\ \\mathrm{m}$。
 
@@ -589,7 +589,7 @@ $$v = v_t\\left(1 - e^{-t/\\tau}\\right), \\qquad \\tau = \\frac{m}{b}.$$
 > **Watch out.** Doubling $b$ halves both $v_t$ and $\\tau$; doubling $m$ doubles both.`,
         `从静止开始解 $m\\dfrac{dv}{dt} = mg - bv$，得到
 
-$$v = v_t\\left(1 - e^{-t/\\tau}\\right)，\\qquad \\tau = \\frac{m}{b}$$
+$$v = v_t\\left(1 - e^{-t/\\tau}\\right),\\qquad \\tau = \\frac{m}{b}$$
 
 - $t = 0$ 时斜率为 $g$：还没有阻力。
 - 经过一个**时间常数** $\\tau$，速度达到 $v_t$ 的 $1 - 1/e \\approx 63\\%$。
@@ -639,7 +639,7 @@ If the spring is let back from $x_1$ to a smaller $x_2$, the answer is negative:
 > **Watch out.** $\\tfrac12 k(x_2 - x_1)^2$ is wrong: square each extension first, then subtract.`,
     `力沿路径变化时，功是一个**积分**：
 
-$$W = \\int_{x_1}^{x_2} F\\,dx，$$
+$$W = \\int_{x_1}^{x_2} F\\,dx$$
 
 即 $F$–$x$ 图像下的面积。拉伸弹簧所用的力为 $F = kx$，所以伸长量从 $x_1$ 到 $x_2$ 做的功为
 
@@ -1453,7 +1453,7 @@ and $x_{\\mathrm{cm}}$ is the second divided by the first. With $b = 0$ it gives
 > **Watch out.** Integrate $x\\lambda$, not $\\lambda$, in the numerator.`,
     `线密度均匀增大的杆，$\\lambda = a + bx$：
 
-$$M = \\int_0^L (a + bx)\\,dx = aL + \\tfrac12 bL^{2}，\\qquad \\int_0^L x(a + bx)\\,dx = \\tfrac12 aL^{2} + \\tfrac13 bL^{3}，$$
+$$M = \\int_0^L (a + bx)\\,dx = aL + \\tfrac12 bL^{2},\\qquad \\int_0^L x(a + bx)\\,dx = \\tfrac12 aL^{2} + \\tfrac13 bL^{3}$$
 
 $x_{\\mathrm{cm}}$ 等于后者除以前者。$b = 0$ 时得到 $L/2$，与均匀杆一致。
 
@@ -2179,7 +2179,7 @@ the area under the $F$–$t$ graph. For $F = at + bt^{2}$ from 0 to $T$: $J = \\
 > **Watch out.** Multiplying the final force by the time is right only for a constant force.`,
     `碰撞过程中力在变化时，它的**冲量**是积分
 
-$$J = \\int_{t_1}^{t_2} F\\,dt，$$
+$$J = \\int_{t_1}^{t_2} F\\,dt$$
 
 即 $F$–$t$ 图像下的面积。若 $F = at + bt^{2}$，从 0 到 $T$：$J = \\tfrac12 aT^{2} + \\tfrac13 bT^{3}$。
 

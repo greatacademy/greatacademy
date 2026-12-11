@@ -182,9 +182,9 @@ The body never quite stops in time, yet it covers only a finite distance $\\frac
     `发动机熄火后滑行的小船，或在稠油中滑动的木块，按 $a = -kv$ 减速。用两种方式分离变量，可回答两类问题。
 
 **对时间：**由 $\\frac{dv}{dt} = -kv$ 得 $\\int_{v_0}^{v}\\frac{dv}{v} = -kt$，所以
-$$v = v_0e^{-kt}，\\qquad t = \\frac{1}{k}\\ln\\frac{v_0}{v}$$
+$$v = v_0e^{-kt},\\qquad t = \\frac{1}{k}\\ln\\frac{v_0}{v}$$
 **对位移：**由 $v\\frac{dv}{dx} = -kv$ 得 $\\frac{dv}{dx} = -k$，所以速率*随位移线性减小*：
-$$v = v_0 - kx，\\qquad x = \\frac{v_0 - v}{k}$$
+$$v = v_0 - kx,\\qquad x = \\frac{v_0 - v}{k}$$
 物体在有限时间内永远不会完全停下，却只走过有限的距离 $\\frac{v_0}{k}$。
 
 > **注意。** 减速度不是恒量，所以 $v^2 = v_0^2 - 2ax$ 和 $x = \\frac{v_0 + v}{2}t$ 都不成立。`,
@@ -350,9 +350,9 @@ Here $c$ has units of $\\mathrm{m^{-1}}$; $\\frac{1}{c}$ is the distance in whic
 
 > **Watch out.** Divide $v\\frac{dv}{dx} = -cv^2$ by $v$ first: it is $\\frac{dv}{v}$ that integrates to a logarithm. And $cx$ in the exponent has no units, so $c$ is per metre, not per second.`,
     `在流体中快速运动的物体（例如水中的子弹）受到与 $v^2$ 成正比的阻力，减速度 $a = -cv^2$。对位移写出：
-$$v\\frac{dv}{dx} = -cv^2 \\quad\\Rightarrow\\quad \\int_{v_0}^{v}\\frac{dv}{v} = -c\\int_0^x dx，$$
+$$v\\frac{dv}{dx} = -cv^2 \\quad\\Rightarrow\\quad \\int_{v_0}^{v}\\frac{dv}{v} = -c\\int_0^x dx$$
 所以速率*随位移按指数规律减小*：
-$$v = v_0e^{-cx}，\\qquad x = \\frac{1}{c}\\ln\\frac{v_0}{v}$$
+$$v = v_0e^{-cx},\\qquad x = \\frac{1}{c}\\ln\\frac{v_0}{v}$$
 这里 $c$ 的单位是 $\\mathrm{m^{-1}}$；$\\frac{1}{c}$ 是速率减小到原来 $\\frac{1}{e}$ 所经过的距离。
 
 > **注意。** 先把 $v\\frac{dv}{dx} = -cv^2$ 两边除以 $v$：积分成对数的是 $\\frac{dv}{v}$。指数中的 $cx$ 没有单位，所以 $c$ 的单位是每米，而不是每秒。`,
@@ -590,7 +590,7 @@ Differentiate each component, evaluate at the instant asked, and only then combi
 
 > **Watch out.** The speed at an instant is not $\\frac{|\\vec{r}|}{t}$, which is at best an average; and do not add $v_x + v_y$: the components are at right angles.`,
     `在平面内，位置是矢量 $\\vec{r}(t) = x(t)\\,\\hat{\\imath} + y(t)\\,\\hat{\\jmath}$。速度是它的导数，可以逐个分量求导，因为 $\\hat{\\imath}$ 和 $\\hat{\\jmath}$ 不变：
-$$\\vec{v} = \\frac{d\\vec{r}}{dt} = \\frac{dx}{dt}\\,\\hat{\\imath} + \\frac{dy}{dt}\\,\\hat{\\jmath}，\\qquad v = \\sqrt{v_x^2 + v_y^2}$$
+$$\\vec{v} = \\frac{d\\vec{r}}{dt} = \\frac{dx}{dt}\\,\\hat{\\imath} + \\frac{dy}{dt}\\,\\hat{\\jmath},\\qquad v = \\sqrt{v_x^2 + v_y^2}$$
 先对每个分量求导，代入所求时刻，最后才合成速率。
 
 > **注意。** 某一时刻的速率不是 $\\frac{|\\vec{r}|}{t}$，那最多是一种平均值；也不要把 $v_x + v_y$ 相加：两个分量互相垂直。`,
@@ -747,7 +747,7 @@ Terms of first degree in $t$ drop out on the second derivative; a term $ct^2$ gi
 
 > **Watch out.** Differentiate twice before substituting the time. The size of the acceleration has nothing to do with the speed: a fast body may have no acceleration at all.`,
     `求两次导数得到加速度矢量：
-$$\\vec{a} = \\frac{d\\vec{v}}{dt} = \\frac{d^2\\vec{r}}{dt^2} = \\frac{d^2x}{dt^2}\\,\\hat{\\imath} + \\frac{d^2y}{dt^2}\\,\\hat{\\jmath}，\\qquad a = \\sqrt{a_x^2 + a_y^2}$$
+$$\\vec{a} = \\frac{d\\vec{v}}{dt} = \\frac{d^2\\vec{r}}{dt^2} = \\frac{d^2x}{dt^2}\\,\\hat{\\imath} + \\frac{d^2y}{dt^2}\\,\\hat{\\jmath},\\qquad a = \\sqrt{a_x^2 + a_y^2}$$
 $t$ 的一次项在第二次求导后消失；$ct^2$ 项给出常量 $2c$，$ct^3$ 项给出随时间增大的 $6ct$。由牛顿第二定律，立刻得到 $\\vec{F} = m\\vec{a}$。
 
 > **注意。** 先求两次导数，再代入时间。加速度的大小与速率无关：运动很快的物体也可能完全没有加速度。`,
@@ -885,7 +885,7 @@ and its size is $\\sqrt{\\Delta x^2 + \\Delta y^2}$. To find the position, add t
 
 > **Watch out.** Do not multiply the final speed by the time: the velocity changes. Integrate each component separately, then combine.`,
     `积分是求导的逆运算，同样逐个分量进行。若 $\\vec{v}(t) = v_x(t)\\,\\hat{\\imath} + v_y(t)\\,\\hat{\\jmath}$，则从 $t = 0$ 到 $t = T$ 的位移为
-$$\\Delta\\vec{r} = \\int_0^T \\vec{v}\\,dt = \\left(\\int_0^T v_x\\,dt\\right)\\hat{\\imath} + \\left(\\int_0^T v_y\\,dt\\right)\\hat{\\jmath}，$$
+$$\\Delta\\vec{r} = \\int_0^T \\vec{v}\\,dt = \\left(\\int_0^T v_x\\,dt\\right)\\hat{\\imath} + \\left(\\int_0^T v_y\\,dt\\right)\\hat{\\jmath}$$
 其大小为 $\\sqrt{\\Delta x^2 + \\Delta y^2}$。要求位置，还要加上初位置 $\\vec{r}_0$。
 
 > **注意。** 不要用末速率乘以时间：速度在变化。先分别对每个分量积分，再合成。`,
@@ -1147,7 +1147,7 @@ and at each instant the centripetal acceleration is $a_c = \\frac{v^2}{r}$. The 
 
 > **Watch out.** Find $v$ at the instant asked before working out $\\frac{v^2}{r}$; and $a_t$ is the second derivative of $s$, not $\\frac{v}{t}$ unless the tangential acceleration is constant from rest.`,
     `若沿半径为 $r$ 的圆周走过的路程为 $s(t)$，则速率和切向加速度是它的导数：
-$$v = \\frac{ds}{dt}，\\qquad a_t = \\frac{dv}{dt} = \\frac{d^2s}{dt^2}，$$
+$$v = \\frac{ds}{dt},\\qquad a_t = \\frac{dv}{dt} = \\frac{d^2s}{dt^2}$$
 每一时刻的向心加速度为 $a_c = \\frac{v^2}{r}$，合加速度 $a = \\sqrt{a_t^2 + a_c^2}$。物体越来越快时，$a_c$ 按 $v^2$ 增大，加速度越来越偏向圆心。
 
 > **注意。** 先求出所求时刻的 $v$，再算 $\\frac{v^2}{r}$；$a_t$ 是 $s$ 的二阶导数，只有从静止开始且切向加速度恒定时才等于 $\\frac{v}{t}$。`,
@@ -1229,7 +1229,7 @@ when the body speeds up; when it slows down, $\\vec{a}$ leans backwards and the 
 
 > **Watch out.** The angle is measured from the velocity, along the path, not from the radius. Braking puts the acceleration more than $90^\\circ$ from the velocity.`,
     `速度总沿轨迹方向。加速度沿轨迹有 $a_t$，垂直于轨迹有 $a_c$，所以物体加速时 $\\vec{a}$ 与 $\\vec{v}$ 的夹角 $\\varphi$ 满足
-$$\\tan\\varphi = \\frac{a_c}{|a_t|} = \\frac{v^2}{r|a_t|}；$$
+$$\\tan\\varphi = \\frac{a_c}{|a_t|} = \\frac{v^2}{r|a_t|}$$
 物体减速时 $\\vec{a}$ 向后倾斜，与 $\\vec{v}$ 的夹角为 $180^\\circ - \\varphi$。夹角为 $90^\\circ$ 时是匀速运动；小于 $90^\\circ$ 时加速；大于 $90^\\circ$ 时减速。
 
 > **注意。** 夹角从速度（沿轨迹）量起，而不是从半径量起。减速时加速度与速度的夹角大于 $90^\\circ$。`,
@@ -1334,7 +1334,7 @@ So the total momentum of a system is as if all its mass $M$ moved with the centr
 
 > **Watch out.** It is a weighted average, not the plain average of the velocities; and a body moving the other way subtracts.`,
     `把 $x_{cm} = \\frac{\\sum m_ix_i}{M}$ 对时间求导，得到质心的速度：
-$$v_{cm} = \\frac{\\sum m_iv_i}{M} = \\frac{p_{总}}{M}$$
+$$v_{cm} = \\frac{\\sum m_iv_i}{M} = \\frac{p_{\\text{总}}}{M}$$
 因此，系统的总动量就如同全部质量 $M$ 以质心速度运动。沿一条直线的速度带有正负号：一个方向为正，另一个方向为负。
 
 > **注意。** 这是加权平均，不是速度的简单平均；反向运动的物体要相减。`,
@@ -1408,7 +1408,7 @@ However the parts of a system pull and push on each other, its centre of mass mo
 
 > **Watch out.** Leave out internal forces, such as the force of a spring joining two blocks: they change how each block moves, but not how the centre of mass moves.`,
     `再求一次导数，$Ma_{cm} = \\sum m_ia_i = \\sum \\vec{F}_i$，即作用在各部分上所有力之和。内力按牛顿第三定律成对出现、相互抵消，只剩下外力：
-$$\\vec{F}_{外} = M\\vec{a}_{cm}$$
+$$\\vec{F}_{\\text{外}} = M\\vec{a}_{cm}$$
 不论系统各部分之间怎样推拉，其质心都像一个质量为 $M$、只受外力作用的质点那样运动。
 
 > **注意。** 不要计入内力，例如连接两个木块的弹簧的力：它们改变每个木块的运动，却不改变质心的运动。`,
@@ -1458,7 +1458,7 @@ $$\\vec{F}_{外} = M\\vec{a}_{cm}$$
       solution: withCheck(
         t(
           `The spring's pulls are internal and cancel. The net external force is $${c.F2 > 0 ? `${c.F1} - ${c.F2} = ${c.F1 - c.F2}` : c.F1}\\ \\mathrm{N}$, so $a_{cm} = \\frac{F_{ext}}{M} = \\frac{${c.F1 - c.F2}}{${M}} = ${qty(fq(a), "m/s^2")}$.`,
-          `弹簧的拉力是内力，相互抵消。合外力为 $${c.F2 > 0 ? `${c.F1} - ${c.F2} = ${c.F1 - c.F2}` : c.F1}\\ \\mathrm{N}$，所以 $a_{cm} = \\frac{F_{外}}{M} = \\frac{${c.F1 - c.F2}}{${M}} = ${qty(fq(a), "m/s^2")}$。`,
+          `弹簧的拉力是内力，相互抵消。合外力为 $${c.F2 > 0 ? `${c.F1} - ${c.F2} = ${c.F1 - c.F2}` : c.F1}\\ \\mathrm{N}$，所以 $a_{cm} = \\frac{F_{\\text{外}}}{M} = \\frac{${c.F1 - c.F2}}{${M}} = ${qty(fq(a), "m/s^2")}$。`,
         ),
         t(
           `Block A accelerates at $\\frac{${c.F1} - ${c.Fs}}{${c.m1}} = ${show(fq((c.F1 - c.Fs) / c.m1))}$ and block B at $\\frac{${c.Fs}${c.F2 > 0 ? ` - ${c.F2}` : ""}}{${c.m2}} = ${show(fq((c.Fs - c.F2) / c.m2))}\\ \\mathrm{m/s^2}$; weighted by mass, $\\frac{${c.m1} \\times ${show(fq((c.F1 - c.Fs) / c.m1))} + ${c.m2} \\times ${show(fq((c.Fs - c.F2) / c.m2))}}{${M}} = ${show(fq(a))}$. ✓`,
@@ -1830,7 +1830,7 @@ If instead sand leaks out through a hole in the floor, each grain leaves with th
 
 > **Watch out.** Losing mass does not speed the wagon up: a leak through the floor pushes on nothing. Only mass thrown backwards relative to the wagon, as by a rocket, speeds it up.`,
     `一节敞口车厢在水平光滑轨道上滑行，粮食从正上方落入车中。粮食没有水平动量，水平方向也不受外力，所以车厢与粮食的水平总动量不变：
-$$m_0v_0 = (m_0 + \\mu t)v \\quad\\Rightarrow\\quad v = \\frac{m_0v_0}{m_0 + \\mu t}，$$
+$$m_0v_0 = (m_0 + \\mu t)v \\quad\\Rightarrow\\quad v = \\frac{m_0v_0}{m_0 + \\mu t}$$
 其中 $\\mu = \\frac{dm}{dt}$。车厢变慢，是因为它要与新加入的质量分享动量。
 
 如果改为沙子从车底的孔漏出，每粒沙子离开时都带着车厢自身的速度和自己的那份动量：车厢的速度不变。
@@ -2025,7 +2025,7 @@ Given the angle turned, $\\theta(t)$ in radians, differentiate it and substitute
 
 > **Watch out.** $\\frac{\\theta}{t}$ is the average angular velocity since $t = 0$, not the value at that instant. The equations of uniform angular acceleration hold only when $\\alpha$ is constant.`,
     `转动与直线运动有相同的微积分关系，只是用 $\\theta$、$\\omega$、$\\alpha$ 代替 $x$、$v$、$a$：
-$$\\omega = \\frac{d\\theta}{dt}，\\qquad \\alpha = \\frac{d\\omega}{dt} = \\frac{d^2\\theta}{dt^2}$$
+$$\\omega = \\frac{d\\theta}{dt},\\qquad \\alpha = \\frac{d\\omega}{dt} = \\frac{d^2\\theta}{dt^2}$$
 已知转过的角度 $\\theta(t)$（以弧度为单位），对它求导并代入时间，就得到该时刻的角速度，单位为 $\\mathrm{rad/s}$。
 
 > **注意。** $\\frac{\\theta}{t}$ 是从 $t = 0$ 起的平均角速度，不是该时刻的值。匀变速转动的公式只在 $\\alpha$ 恒定时成立。`,
@@ -2162,7 +2162,7 @@ along its circle, just as its speed is $v = r\\omega$. Differentiate $\\omega(t)
 
 > **Watch out.** $\\frac{\\omega}{t}$ is an average, and only from rest; differentiate instead. And $r\\alpha$ is only the tangential part: the point also has $r\\omega^2$ towards the axis.`,
     `角加速度是角速度的变化率 $\\alpha = \\frac{d\\omega}{dt}$，单位为 $\\mathrm{rad/s^2}$。距转轴 $r$ 处的点沿其圆周的切向加速度为
-$$a_t = r\\alpha，$$
+$$a_t = r\\alpha$$
 正如它的速率为 $v = r\\omega$。对 $\\omega(t)$ 求导、代入时间；若要求该点沿轨迹的加速度，再乘以 $r$。
 
 > **注意。** $\\frac{\\omega}{t}$ 是平均值，而且只在从静止开始时成立；要求导。$r\\alpha$ 只是切向部分：该点还有指向转轴的 $r\\omega^2$。`,
@@ -2291,7 +2291,7 @@ the area under the $\\omega$–$t$ graph, in radians. One revolution is $2\\pi\\
 
 > **Watch out.** Do not multiply the final angular velocity by the time, and do not use $\\frac{\\omega_0 + \\omega}{2}t$ unless $\\omega$ changes at a steady rate. Divide radians by $2\\pi$, not by $360$, to get turns.`,
     `转过的角度是角速度的积分：
-$$\\Delta\\theta = \\int_0^T \\omega\\,dt，$$
+$$\\Delta\\theta = \\int_0^T \\omega\\,dt$$
 即 $\\omega$–$t$ 图线下的面积，单位为弧度。一圈是 $2\\pi\\ \\mathrm{rad}$，所以圈数为 $N = \\frac{\\Delta\\theta}{2\\pi}$。
 
 > **注意。** 不要用末角速度乘以时间；除非 $\\omega$ 均匀变化，也不要用 $\\frac{\\omega_0 + \\omega}{2}t$。把弧度换成圈数要除以 $2\\pi$，而不是 $360$。`,
@@ -2393,7 +2393,7 @@ with $\\theta$ in radians. By the work–energy theorem for rotation, the work g
 
 > **Watch out.** Turn revolutions into radians, $\\theta = 2\\pi N$, before multiplying by the torque; and remember the $\\frac{1}{2}$ in the kinetic energy.`,
     `作用在半径为 $r$ 的轮缘上的力 $F$，在轮子转过 $\\theta$ 时使作用点移动 $r\\theta$，做功 $Fr\\theta$。由 $\\tau = Fr$，恒定力矩做的功为
-$$W = \\tau\\theta，$$
+$$W = \\tau\\theta$$
 $\\theta$ 以弧度为单位。由转动的动能定理，这些功转化为转动动能：$\\tau\\theta = \\frac{1}{2}I\\omega^2 - \\frac{1}{2}I\\omega_0^2$。
 
 > **注意。** 与力矩相乘之前，先把圈数换成弧度，$\\theta = 2\\pi N$；也别忘了动能中的 $\\frac{1}{2}$。`,
@@ -2514,7 +2514,7 @@ the area under the $\\tau$–$\\theta$ graph. It is the rotational form of $W = 
 
 > **Watch out.** Do not multiply the final torque by the angle: that is right only when the torque is steady. The average of the first and last torques works only when $\\tau$ is linear in $\\theta$.`,
     `当力矩随转动而变化时，把每一小段转动的 $\\tau\\,d\\theta$ 加起来：
-$$W = \\int_{\\theta_1}^{\\theta_2} \\tau(\\theta)\\,d\\theta，$$
+$$W = \\int_{\\theta_1}^{\\theta_2} \\tau(\\theta)\\,d\\theta$$
 即 $\\tau$–$\\theta$ 图线下的面积。它是 $W = \\int F\\,dx$ 的转动形式；没有其他力矩作用时，它等于转动动能的变化。
 
 > **注意。** 不要用末力矩乘以角度：只有力矩恒定时这才正确。只有当 $\\tau$ 是 $\\theta$ 的一次函数时，才能用首末力矩的平均值。`,
@@ -2591,7 +2591,7 @@ the rotational form of $P = Fv$. Engines and motors are rated by their speed in 
 
 > **Watch out.** $\\tau \\times \\mathrm{rpm}$ is not in watts: multiply by $\\frac{2\\pi}{60}$ first.`,
     `把 $dW = \\tau\\,d\\theta$ 对时间求导，得到力矩的功率：
-$$P = \\tau\\omega，$$
+$$P = \\tau\\omega$$
 即 $P = Fv$ 的转动形式。发动机和电动机的转速以每分钟转数标出，所以先把它换成弧度每秒：$\\omega = \\frac{2\\pi N}{60}$。
 
 > **注意。** $\\tau \\times$ 转每分 的单位不是瓦：要先乘以 $\\frac{2\\pi}{60}$。`,
@@ -2767,7 +2767,7 @@ The wheel acts like extra mass $\\frac{I}{r^2}$ to be accelerated: $\\frac{1}{2}
 
 > **Watch out.** The tension is less than $mg$, or the mass would not accelerate; and the wheel's whole mass $M$ counts in full only for a hoop.`,
     `绳子绕在半径为 $r$、转动惯量为 $I$ 的轮上，下端挂着质量为 $m$ 的物体。对每个物体写出牛顿第二定律，绳子拉紧且不打滑，$a = r\\alpha$：
-$$mg - T = ma，\\qquad Tr = I\\alpha = \\frac{Ia}{r}$$
+$$mg - T = ma,\\qquad Tr = I\\alpha = \\frac{Ia}{r}$$
 把 $T = \\frac{Ia}{r^2}$ 代入第一式得
 $$a = \\frac{mg}{m + I/r^2}$$
 轮子就像需要被加速的额外质量 $\\frac{I}{r^2}$：圆盘为 $\\frac{1}{2}M$，圆环为 $M$。
@@ -2877,7 +2877,7 @@ Then $T_1 = m_1(g - a)$ and $T_2 = m_2(g + a)$.
 
 > **Watch out.** With a heavy pulley the two tensions are not equal; a single tension is right only for a light pulley.`,
     `当滑轮有质量时，两侧绳子的张力不同：它们的差提供了使滑轮转起来的力矩。对跨过质量为 $M$、半径为 $r$ 的均匀圆盘的两个物体 $m_1 > m_2$：
-$$m_1g - T_1 = m_1a，\\qquad T_2 - m_2g = m_2a，\\qquad (T_1 - T_2)r = I\\frac{a}{r}$$
+$$m_1g - T_1 = m_1a,\\qquad T_2 - m_2g = m_2a,\\qquad (T_1 - T_2)r = I\\frac{a}{r}$$
 三式相加，并取 $I = \\frac{1}{2}Mr^2$，得
 $$a = \\frac{(m_1 - m_2)g}{m_1 + m_2 + \\frac{1}{2}M}$$
 于是 $T_1 = m_1(g - a)$，$T_2 = m_2(g + a)$。
@@ -3207,7 +3207,7 @@ and, at steady deceleration, covers $d = \\frac{v_0 + v}{2}t$.
 
 > **Watch out.** It does not skid until it stops: it stops skidding as soon as $v = \\omega R$, when friction stops acting.`,
     `不带旋转地射出的物体在滑动时，摩擦力 $\\mu mg$ 使其中心以 $\\mu g$ 减速；当速率降到 $\\frac{v_0}{1 + \\beta}$ 时开始纯滚动。所以滑动持续
-$$t = \\frac{v_0 - v}{\\mu g} = \\frac{\\beta v_0}{(1 + \\beta)\\mu g}，$$
+$$t = \\frac{v_0 - v}{\\mu g} = \\frac{\\beta v_0}{(1 + \\beta)\\mu g}$$
 匀减速期间滑过的距离为 $d = \\frac{v_0 + v}{2}t$。
 
 > **注意。** 它不会一直滑到停下：一旦 $v = \\omega R$ 就不再滑动，摩擦力也随之消失。`,
@@ -3303,7 +3303,7 @@ whatever the coefficient of friction.
 
 > **Watch out.** Count the rotational energy too: the rolling body has $\\frac{1}{2}mv^2 + \\frac{1}{2}I\\omega^2$, not just $\\frac{1}{2}mv^2$.`,
     `不带旋转地以 $v_0$ 射出的物体开始纯滚动后，速率为 $v = \\frac{v_0}{1 + \\beta}$，动能为 $\\frac{1}{2}(1 + \\beta)mv^2 = \\frac{1}{2}\\frac{mv_0^2}{1 + \\beta}$。其余的动能被滑动摩擦转化为内能：
-$$\\Delta E = \\frac{1}{2}mv_0^2 - \\frac{1}{2}\\frac{mv_0^2}{1 + \\beta} = \\frac{\\beta}{1 + \\beta}\\cdot\\frac{1}{2}mv_0^2，$$
+$$\\Delta E = \\frac{1}{2}mv_0^2 - \\frac{1}{2}\\frac{mv_0^2}{1 + \\beta} = \\frac{\\beta}{1 + \\beta}\\cdot\\frac{1}{2}mv_0^2$$
 与摩擦因数无关。
 
 > **注意。** 也要计入转动动能：滚动物体的动能是 $\\frac{1}{2}mv^2 + \\frac{1}{2}I\\omega^2$，而不只是 $\\frac{1}{2}mv^2$。`,
@@ -3584,7 +3584,7 @@ the area under the $\\tau$–$t$ graph. For a body of fixed moment of inertia th
 
 > **Watch out.** Multiplying the final torque by the time is right only for a steady torque; and $\\Delta L$ is angular momentum, so divide by $I$ for the angular velocity.`,
     `当力矩随时间变化时，角冲量是积分
-$$\\Delta L = \\int_0^T \\tau(t)\\,dt，$$
+$$\\Delta L = \\int_0^T \\tau(t)\\,dt$$
 即 $\\tau$–$t$ 图线下的面积。对转动惯量不变、从静止开始的物体，$\\omega = \\frac{\\Delta L}{I}$。
 
 > **注意。** 用末力矩乘以时间只适用于恒定力矩；$\\Delta L$ 是角动量，要除以 $I$ 才得到角速度。`,
@@ -3889,9 +3889,9 @@ First solve $U'(x) = 0$ for the equilibrium, then evaluate the second derivative
 
 > **Watch out.** $k$ is the second derivative at the minimum, not $U$ or $U'$ there, and not its value at some other point; and the period carries the factor $2\\pi$.`,
     `在势能 $U(x)$ 的极小点 $x_0$ 附近作泰勒展开：$U'(x_0) = 0$，所以
-$$U(x) \\approx U(x_0) + \\frac{1}{2}U''(x_0)(x - x_0)^2，\\qquad F = -\\frac{dU}{dx} \\approx -U''(x_0)(x - x_0)$$
+$$U(x) \\approx U(x_0) + \\frac{1}{2}U''(x_0)(x - x_0)^2,\\qquad F = -\\frac{dU}{dx} \\approx -U''(x_0)(x - x_0)$$
 这个力相当于劲度系数 $k = U''(x_0)$ 的弹簧的力，所以小振动是简谐运动，
-$$\\omega = \\sqrt{\\frac{U''(x_0)}{m}}，\\qquad T = \\frac{2\\pi}{\\omega}$$
+$$\\omega = \\sqrt{\\frac{U''(x_0)}{m}},\\qquad T = \\frac{2\\pi}{\\omega}$$
 先解 $U'(x) = 0$ 求平衡位置，再在该处求二阶导数。
 
 > **注意。** $k$ 是极小点处的二阶导数，不是该处的 $U$ 或 $U'$，也不是其他点处的值；周期中还有因子 $2\\pi$。`,
@@ -3984,9 +3984,9 @@ the same period as a satellite skimming the surface. It crosses in half a period
 
 > **Watch out.** Gravity is not constant along the tunnel: it falls to zero at the centre, so $\\sqrt{2gR}$ is wrong. A trip to the far side takes half a period, not a whole one.`,
     `在半径为 $R$ 的均匀行星内部，只有离中心更近的那部分质量产生引力，所以距中心 $r$ 处的重力为 $mg\\frac{r}{R}$，其中 $g$ 是表面的重力加速度。在穿过中心的光滑直隧道中，由静止释放的物体受力
-$$F = -\\frac{mg}{R}x，$$
+$$F = -\\frac{mg}{R}x$$
 相当于劲度系数 $k = \\frac{mg}{R}$ 的弹簧的力。它在隧道两端之间振动，
-$$\\omega = \\sqrt{\\frac{g}{R}}，\\qquad T = 2\\pi\\sqrt{\\frac{R}{g}}，$$
+$$\\omega = \\sqrt{\\frac{g}{R}},\\qquad T = 2\\pi\\sqrt{\\frac{R}{g}}$$
 与贴着表面飞行的卫星周期相同。它用半个周期到达另一端，经过中心时速率为 $v = \\omega R = \\sqrt{gR}$。
 
 > **注意。** 隧道中重力不是恒定的：它在中心减小到零，所以 $\\sqrt{2gR}$ 是错的。到达另一端用半个周期，而不是一个周期。`,
@@ -4122,7 +4122,7 @@ The density and the bore cancel; only the length of the column matters. If you a
 
 > **Watch out.** The restoring column is $2x$ high, not $x$: the surface on the other side falls as this one rises. And all the liquid moves, not only the part above the equilibrium level.`,
     `密度为 $\\rho$ 的液体充满横截面积为 $A$ 的 U 形管中长为 $L$ 的一段。当一侧液面升高 $x$ 时，另一侧下降 $x$，于是高为 $2x$ 的液柱不再平衡，产生回复力 $\\rho gA(2x)$。全部液体（质量 $\\rho AL$）一起运动：
-$$\\rho AL\\,\\ddot{x} = -2\\rho gA\\,x \\quad\\Rightarrow\\quad \\omega = \\sqrt{\\frac{2g}{L}}，\\qquad T = 2\\pi\\sqrt{\\frac{L}{2g}}$$
+$$\\rho AL\\,\\ddot{x} = -2\\rho gA\\,x \\quad\\Rightarrow\\quad \\omega = \\sqrt{\\frac{2g}{L}},\\qquad T = 2\\pi\\sqrt{\\frac{L}{2g}}$$
 密度和管径都被约去，只有液柱的长度有关。若已知体积 $V$，则 $L = \\frac{V}{A}$。
 
 > **注意。** 产生回复力的液柱高 $2x$ 而不是 $x$：这一侧升高时另一侧下降。而且全部液体都在运动，不只是平衡位置以上的部分。`,
@@ -4336,7 +4336,7 @@ with $a = \\frac{r_p + r_a}{2}$. The satellite is fastest at periapsis and slowe
 
 > **Watch out.** $\\sqrt{\\frac{GM}{r}}$ is the speed of a circular orbit at $r$; on an ellipse the speed also depends on $a$. Use distances from the centre, in metres.`,
     `总能量在轨道上每一点都相同，$\\frac{1}{2}mv^2 - \\frac{GMm}{r} = -\\frac{GMm}{2a}$，所以距中心 $r$ 处的速率为
-$$v = \\sqrt{GM\\left(\\frac{2}{r} - \\frac{1}{a}\\right)}，$$
+$$v = \\sqrt{GM\\left(\\frac{2}{r} - \\frac{1}{a}\\right)}$$
 其中 $a = \\frac{r_p + r_a}{2}$。卫星在近点最快，在远点最慢。
 
 > **注意。** $\\sqrt{\\frac{GM}{r}}$ 是半径为 $r$ 的圆轨道的速率；在椭圆轨道上，速率还取决于 $a$。距离要从中心算起，以米为单位。`,
@@ -4421,7 +4421,7 @@ so the boost needed is $\\Delta v = v_p - \\sqrt{\\frac{GM}{r_1}}$.
 
 > **Watch out.** The boost is not the difference between the two circular speeds: the higher circle is slower. The spacecraft must speed up to climb, and it slows as it climbs.`,
     `要从半径为 $r_1$ 的圆轨道转移到更高的半径为 $r_2$ 的圆轨道，航天器先向前点火，进入近点为 $r_1$、远点为 $r_2$ 的椭圆，即转移轨道。在这个椭圆的近点，用 $a = \\frac{r_1 + r_2}{2}$ 代入活力公式得
-$$v_p = \\sqrt{GM\\left(\\frac{2}{r_1} - \\frac{2}{r_1 + r_2}\\right)} = \\sqrt{\\frac{GM}{r_1}}\\sqrt{\\frac{2r_2}{r_1 + r_2}}，$$
+$$v_p = \\sqrt{GM\\left(\\frac{2}{r_1} - \\frac{2}{r_1 + r_2}\\right)} = \\sqrt{\\frac{GM}{r_1}}\\sqrt{\\frac{2r_2}{r_1 + r_2}}$$
 所以所需的速度增量为 $\\Delta v = v_p - \\sqrt{\\frac{GM}{r_1}}$。
 
 > **注意。** 速度增量不是两个圆轨道速率之差：较高的圆轨道速率反而较小。航天器必须加速才能上升，上升时又会变慢。`,

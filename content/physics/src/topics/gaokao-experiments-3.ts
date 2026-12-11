@@ -924,14 +924,14 @@ const dischargeKp: KnowledgePointDef = {
             },
           ],
           solution: t(
-            `Each square stands for $${h}\\ \\mathrm{mA}\\times${w}\\ \\mathrm{s} = ${show(one.mul(n(1000000)))}\\ \\mathrm{µC}$. The area under the curve is ${N} squares:
+            `Each square stands for $${h}\\ \\mathrm{mA}\\times${w}\\ \\mathrm{s} = ${show(one.mul(n(1000000)))}\\ \\mathrm{\\mu C}$. The area under the curve is ${N} squares:
 
-$$Q = ${N}\\times${show(one.mul(n(1000000)))}\\ \\mathrm{µC} ${approx(Q.mul(n(1000000)))} ${qty(Q.mul(n(1000000)), "µC")}.$$
+$$Q = ${N}\\times${show(one.mul(n(1000000)))}\\ \\mathrm{\\mu C} ${approx(Q.mul(n(1000000)))} ${qty(Q.mul(n(1000000)), "µC")}.$$
 
 **Check.** The area under a current–time graph is charge, as distance is the area under a speed–time graph. ✓`,
-            `每格代表 $${h}\\ \\mathrm{mA}\\times${w}\\ \\mathrm{s} = ${show(one.mul(n(1000000)))}\\ \\mathrm{µC}$。图线下的面积为 ${N} 格：
+            `每格代表 $${h}\\ \\mathrm{mA}\\times${w}\\ \\mathrm{s} = ${show(one.mul(n(1000000)))}\\ \\mathrm{\\mu C}$。图线下的面积为 ${N} 格：
 
-$$Q = ${N}\\times${show(one.mul(n(1000000)))}\\ \\mathrm{µC} ${approx(Q.mul(n(1000000)))} ${qty(Q.mul(n(1000000)), "µC")}.$$
+$$Q = ${N}\\times${show(one.mul(n(1000000)))}\\ \\mathrm{\\mu C} ${approx(Q.mul(n(1000000)))} ${qty(Q.mul(n(1000000)), "µC")}.$$
 
 **检验。** $I$–$t$ 图像下的面积是电荷量，就像 $v$–$t$ 图像下的面积是位移。✓`,
           ),
@@ -949,16 +949,16 @@ $$Q = ${N}\\times${show(one.mul(n(1000000)))}\\ \\mathrm{µC} ${approx(Q.mul(n(1
             },
           ],
           solution: t(
-            `The capacitor held $Q = ${show(Q.mul(n(1000000)))}\\ \\mathrm{µC}$ at $${U}\\ \\mathrm{V}$:
+            `The capacitor held $Q = ${show(Q.mul(n(1000000)))}\\ \\mathrm{\\mu C}$ at $${U}\\ \\mathrm{V}$:
 
-$$C = \\frac{Q}{U} = \\frac{${show(Q.mul(n(1000000)))}\\ \\mathrm{µC}}{${U}\\ \\mathrm{V}} ${approx(C)} ${qty(C, "µF")}.$$
+$$C = \\frac{Q}{U} = \\frac{${show(Q.mul(n(1000000)))}\\ \\mathrm{\\mu C}}{${U}\\ \\mathrm{V}} ${approx(C)} ${qty(C, "µF")}.$$
 
-**Check.** $CU = ${show(C)}\\times${U} = ${show(C.mul(n(U)))}\\ \\mathrm{µC}$, the area. ✓`,
-            `电容器在 $${U}\\ \\mathrm{V}$ 时带电 $Q = ${show(Q.mul(n(1000000)))}\\ \\mathrm{µC}$：
+**Check.** $CU = ${show(C)}\\times${U} = ${show(C.mul(n(U)))}\\ \\mathrm{\\mu C}$, the area. ✓`,
+            `电容器在 $${U}\\ \\mathrm{V}$ 时带电 $Q = ${show(Q.mul(n(1000000)))}\\ \\mathrm{\\mu C}$：
 
-$$C = \\frac{Q}{U} = \\frac{${show(Q.mul(n(1000000)))}\\ \\mathrm{µC}}{${U}\\ \\mathrm{V}} ${approx(C)} ${qty(C, "µF")}.$$
+$$C = \\frac{Q}{U} = \\frac{${show(Q.mul(n(1000000)))}\\ \\mathrm{\\mu C}}{${U}\\ \\mathrm{V}} ${approx(C)} ${qty(C, "µF")}.$$
 
-**检验。** $CU = ${show(C)}\\times${U} = ${show(C.mul(n(U)))}\\ \\mathrm{µC}$，正是面积。✓`,
+**检验。** $CU = ${show(C)}\\times${U} = ${show(C.mul(n(U)))}\\ \\mathrm{\\mu C}$，正是面积。✓`,
           ),
         }),
       ),
@@ -1020,12 +1020,12 @@ $$R = \\frac{U}{I_0} = \\frac{${U}}{${show(I0mA.div(n(1000)))}} ${approx(R)} ${q
               },
             ],
             solution: t(
-              `The charge from the area is $Q = ${N}\\times${h}\\ \\mathrm{mA}\\times${w}\\ \\mathrm{s} = ${show(Q.mul(n(1000000)))}\\ \\mathrm{µC}$. The stored energy is
+              `The charge from the area is $Q = ${N}\\times${h}\\ \\mathrm{mA}\\times${w}\\ \\mathrm{s} = ${show(Q.mul(n(1000000)))}\\ \\mathrm{\\mu C}$. The stored energy is
 
 $$E = \\tfrac{1}{2}QU = \\tfrac{1}{2}\\times${show(Q)}\\times${U}\\ \\mathrm{J} ${approx(E)} ${show(E)}\\ \\mathrm{mJ}.$$
 
 **Check.** All of it becomes heat in the resistor during the discharge. ✓`,
-              `由面积得 $Q = ${N}\\times${h}\\ \\mathrm{mA}\\times${w}\\ \\mathrm{s} = ${show(Q.mul(n(1000000)))}\\ \\mathrm{µC}$。储存的能量
+              `由面积得 $Q = ${N}\\times${h}\\ \\mathrm{mA}\\times${w}\\ \\mathrm{s} = ${show(Q.mul(n(1000000)))}\\ \\mathrm{\\mu C}$。储存的能量
 
 $$E = \\tfrac{1}{2}QU = \\tfrac{1}{2}\\times${show(Q)}\\times${U}\\ \\mathrm{J} ${approx(E)} ${show(E)}\\ \\mathrm{mJ}.$$
 

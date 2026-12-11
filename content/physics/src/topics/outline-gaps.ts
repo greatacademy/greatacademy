@@ -2600,9 +2600,9 @@ $$v = \\begin{cases} a\\tau, & 0 \\le \\tau \\le \\frac{T}{2}, \\\\ a(T - \\tau)
         ),
       ],
       reason: t(
-        `The acceleration is $a = \\frac{qU}{md} = ${qv(a, "m/s^2")}$. The time $${sh(time)}\\ \\mathrm{µs}$ is $${sh(c.n)}T$, that is $${sh(tau)}T$ into the current period, in its ${tau <= 0.5 ? "first" : "second"} half. So
+        `The acceleration is $a = \\frac{qU}{md} = ${qv(a, "m/s^2")}$. The time $${sh(time)}\\ \\mathrm{\\mu s}$ is $${sh(c.n)}T$, that is $${sh(tau)}T$ into the current period, in its ${tau <= 0.5 ? "first" : "second"} half. So
 $$v = ${tau <= 0.5 ? "a\\tau" : "a(T - \\tau)"} = ${sh(a)} \\times ${sh((tau <= 0.5 ? tau : 1 - tau) * T)} = ${qv(v, "m/s")} = ${qv(v / 1e3, "km/s")}.$$`,
-        `加速度 $a = \\frac{qU}{md} = ${qv(a, "m/s^2")}$。时间 $${sh(time)}\\ \\mathrm{µs}$ 即 $${sh(c.n)}T$，处在当前周期的 $${sh(tau)}T$ 处，属于${tau <= 0.5 ? "前" : "后"}半个周期。所以
+        `加速度 $a = \\frac{qU}{md} = ${qv(a, "m/s^2")}$。时间 $${sh(time)}\\ \\mathrm{\\mu s}$ 即 $${sh(c.n)}T$，处在当前周期的 $${sh(tau)}T$ 处，属于${tau <= 0.5 ? "前" : "后"}半个周期。所以
 $$v = ${tau <= 0.5 ? "a\\tau" : "a(T - \\tau)"} = ${sh(a)} \\times ${sh((tau <= 0.5 ? tau : 1 - tau) * T)} = ${qv(v, "m/s")} = ${qv(v / 1e3, "km/s")}.$$`,
       ),
       check: t(

@@ -4047,7 +4047,7 @@ $$W = \\dfrac{n}{N}\\ \\mathrm{kW \\cdot h}, \\qquad P = \\dfrac{W}{t}.$$
 
 只让一个用电器工作，数出时间 $t$ 内闪烁的次数 $n$：
 
-$$W = \\dfrac{n}{N}\\ \\mathrm{kW \\cdot h}，\\qquad P = \\dfrac{W}{t}$$
+$$W = \\dfrac{n}{N}\\ \\mathrm{kW \\cdot h},\\qquad P = \\dfrac{W}{t}$$
 
 3200 imp/(kW·h) 的电能表闪烁 160 次，消耗 $0.05\\ \\mathrm{kW \\cdot h}$；用时 5 min（$\\tfrac{1}{12}$ h），$P = 0.6\\ \\mathrm{kW} = 600\\ \\mathrm{W}$。
 

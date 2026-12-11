@@ -1139,8 +1139,8 @@ $$E = \\frac{k(Q_1 + Q_2)}{(L/2)^2} = \\frac{9.0\\times10^9\\times${Q1 + Q2}\\ti
         part(
           quantityProblem({
             prompt: t(
-              "What force acts on a $+2\\ \\mathrm{µC}$ charge placed there?",
-              "在该处放一个 $+2\\ \\mathrm{µC}$ 的点电荷，它受到的电场力是多大？",
+              "What force acts on a $+2\\ \\mathrm{\\mu C}$ charge placed there?",
+              "在该处放一个 $+2\\ \\mathrm{\\mu C}$ 的点电荷，它受到的电场力是多大？",
             ),
             answer: F,
             unit: "N",

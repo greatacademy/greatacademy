@@ -164,7 +164,7 @@ $$-\\frac{\\hbar^2}{2m}\\frac{d^2u}{dr^2} + \\left[-\\frac{e^2}{4\\pi\\varepsilo
 with the centrifugal term pushing states of larger $l$ outwards. Its solutions are a polynomial times $e^{-r/na_0}$, and $P(r) = r^2|R_{nl}|^2$ is the probability density in $r$. For a nucleus of charge $Ze$, replace $a_0$ by $a_0/Z$.`,
   zh: `写 $\\psi = R_{nl}(r)Y_l^m(\\theta, \\phi)$ 并令 $u = rR$，氢原子的**径向方程**是一个一维问题
 
-$$-\\frac{\\hbar^2}{2m}\\frac{d^2u}{dr^2} + \\left[-\\frac{e^2}{4\\pi\\varepsilon_0 r} + \\frac{\\hbar^2}{2m}\\frac{l(l + 1)}{r^2}\\right]u = Eu，$$
+$$-\\frac{\\hbar^2}{2m}\\frac{d^2u}{dr^2} + \\left[-\\frac{e^2}{4\\pi\\varepsilon_0 r} + \\frac{\\hbar^2}{2m}\\frac{l(l + 1)}{r^2}\\right]u = Eu$$
 
 离心项把 $l$ 较大的态推向外侧。它的解是多项式乘以 $e^{-r/na_0}$，$P(r) = r^2|R_{nl}|^2$ 是 $r$ 的概率密度。核电荷为 $Ze$ 时，把 $a_0$ 换成 $a_0/Z$。`,
 };
@@ -288,7 +288,7 @@ so the mean potential energy is $\\langle V\\rangle = -\\dfrac{Ze^2}{4\\pi\\vare
 
 $1/r$ 的平均值比 $r$ 的简单：
 
-$$\\left\\langle \\frac1r\\right\\rangle = \\frac{Z}{n^2a_0}，$$
+$$\\left\\langle \\frac1r\\right\\rangle = \\frac{Z}{n^2a_0}$$
 
 所以平均势能为 $\\langle V\\rangle = -\\dfrac{Ze^2}{4\\pi\\varepsilon_0}\\left\\langle\\dfrac1r\\right\\rangle = -\\dfrac{2Z^2(13.6\\ \\mathrm{eV})}{n^2} = 2E_n$。由于 $E_n = \\langle T\\rangle + \\langle V\\rangle$，动能为 $\\langle T\\rangle = -E_n = +\\dfrac{13.6Z^2}{n^2}\\ \\mathrm{eV}$，这正是 $1/r$ 势的**位力定理**。
 
@@ -592,7 +592,7 @@ where $\\langle x\\rangle_{ab} = \\int\\psi_a^*\\,x\\,\\psi_b\\,dx$ and the last
 
 对称性改变了粒子之间的距离。一个在 $\\psi_a$、一个在 $\\psi_b$ 时，
 
-$$\\langle(x_1 - x_2)^2\\rangle = \\langle x^2\\rangle_a + \\langle x^2\\rangle_b - 2\\langle x\\rangle_a\\langle x\\rangle_b \\mp 2|\\langle x\\rangle_{ab}|^2，$$
+$$\\langle(x_1 - x_2)^2\\rangle = \\langle x^2\\rangle_a + \\langle x^2\\rangle_b - 2\\langle x\\rangle_a\\langle x\\rangle_b \\mp 2|\\langle x\\rangle_{ab}|^2$$
 
 其中 $\\langle x\\rangle_{ab} = \\int\\psi_a^*\\,x\\,\\psi_b\\,dx$；可区分粒子没有最后一项。对称态（取 $-$）彼此靠拢，反对称态（取 $+$）彼此远离，好像有力在起作用：这就是**交换力**。宽 $L$ 的势阱中，$\\langle x\\rangle_n = \\dfrac L2$，$\\langle x^2\\rangle_n = L^2\\left(\\dfrac13 - \\dfrac{1}{2n^2\\pi^2}\\right)$，当 $n + m$ 为奇数时 $\\langle x\\rangle_{nm} = -\\dfrac{8nmL}{\\pi^2(n^2 - m^2)^2}$。
 
@@ -794,7 +794,7 @@ and the highest occupied energy is the **Fermi energy**
 $$E_F = \\frac{\\hbar^2k_F^2}{2m} = \\frac{\\hbar^2}{2m}(3\\pi^2n)^{2/3}.$$`,
   zh: `在**自由电子气**模型中，金属的价电子在体积为 $V$ 的盒中自由运动。它们的态是平面波，波矢落在间距为 $2\\pi/L$ 的格点上，每个格点容纳两个电子（自旋上与下）。$N$ 个电子在 $k$ 空间中填满一个球，半径为**费米波数**
 
-$$k_F = (3\\pi^2 n)^{1/3}, \\qquad n = N/V，$$
+$$k_F = (3\\pi^2 n)^{1/3}, \\qquad n = N/V$$
 
 占据的最高能量是**费米能**
 
@@ -898,7 +898,7 @@ with $mc^2 = 511\\ \\mathrm{keV}$ and $k_B = 8.617 \\times 10^{-5}\\ \\mathrm{eV
 
 同一能量的另外两种量度是**费米速度**与**费米温度**：
 
-$$v_F = \\sqrt{\\frac{2E_F}{m}} = c\\sqrt{\\frac{2E_F}{mc^2}}, \\qquad T_F = \\frac{E_F}{k_B}，$$
+$$v_F = \\sqrt{\\frac{2E_F}{m}} = c\\sqrt{\\frac{2E_F}{mc^2}}, \\qquad T_F = \\frac{E_F}{k_B}$$
 
 其中 $mc^2 = 511\\ \\mathrm{keV}$，$k_B = 8.617 \\times 10^{-5}\\ \\mathrm{eV/K}$。$T_F$ 有几万开，所以室温下电子气几乎完全**简并**：只有 $E_F$ 附近约 $k_BT$ 以内的电子能被激发。
 
@@ -1981,7 +1981,7 @@ the $-\\tfrac34$ cancelling. Spectroscopists quote it as a frequency $\\nu = \\D
 
 同一 $n$ 的两个子能级 $j_1 < j_2$ 之差为
 
-$$\\Delta E = \\frac{(13.6\\ \\mathrm{eV})Z^4\\alpha^2}{n^3}\\left(\\frac{1}{j_1 + \\frac12} - \\frac{1}{j_2 + \\frac12}\\right)，$$
+$$\\Delta E = \\frac{(13.6\\ \\mathrm{eV})Z^4\\alpha^2}{n^3}\\left(\\frac{1}{j_1 + \\frac12} - \\frac{1}{j_2 + \\frac12}\\right)$$
 
 $-\\tfrac34$ 相消。光谱学家用频率 $\\nu = \\Delta E/h$ 表示它，$h = 4.136 \\times 10^{-15}\\ \\mathrm{eV{\\cdot}s}$；氢原子 $n = 2$ 的分裂为 $10.9\\ \\mathrm{GHz}$。
 
@@ -2290,7 +2290,7 @@ with the much smaller fine structure added afterwards as a perturbation.
 
 强场中能级用 $m_l$ 与 $m_s = \\pm\\tfrac12$ 标记，
 
-$$E^1_Z = (m_l + 2m_s)\\mu_BB，$$
+$$E^1_Z = (m_l + 2m_s)\\mu_BB$$
 
 小得多的精细结构之后再作为微扰加上。
 
@@ -2509,7 +2509,7 @@ just $1.3\\%$ above the exact $\\pi^2\\hbar^2/2mL^2$, since a parabola looks ver
 
 在 $0$ 到 $L$ 的无限深势阱中，试取在两壁都为零的 $\\psi = x(L - x)$。则
 
-$$\\langle H\\rangle = \\frac{\\hbar^2}{2m}\\frac{\\int_0^L\\psi'^2\\,dx}{\\int_0^L\\psi^2\\,dx} = \\frac{\\hbar^2}{2m}\\cdot\\frac{L^3/3}{L^5/30} = \\frac{10}{L^2}\\cdot\\frac{\\hbar^2}{2m}，$$
+$$\\langle H\\rangle = \\frac{\\hbar^2}{2m}\\frac{\\int_0^L\\psi'^2\\,dx}{\\int_0^L\\psi^2\\,dx} = \\frac{\\hbar^2}{2m}\\cdot\\frac{L^3/3}{L^5/30} = \\frac{10}{L^2}\\cdot\\frac{\\hbar^2}{2m}$$
 
 只比精确值 $\\pi^2\\hbar^2/2mL^2$ 高 $1.3\\%$，因为抛物线与半个正弦非常相像。
 
@@ -2576,7 +2576,7 @@ The exact energy is $-\\dfrac{m\\alpha^2}{2\\hbar^2}$; the Gaussian gets $\\dfra
 
 对势阱 $V = -\\alpha\\delta(x)$，试取 $\\psi = Ae^{-bx^2}$。则
 
-$$\\langle H\\rangle = \\frac{\\hbar^2b}{2m} - \\alpha\\sqrt{\\frac{2b}{\\pi}}，$$
+$$\\langle H\\rangle = \\frac{\\hbar^2b}{2m} - \\alpha\\sqrt{\\frac{2b}{\\pi}}$$
 
 它在 $b = \\dfrac{2m^2\\alpha^2}{\\pi\\hbar^4}$ 处最小，给出
 
@@ -2857,7 +2857,7 @@ so the ground state of helium would be $-108.8\\ \\mathrm{eV}$, far below the me
 
 忽略排斥时，能量是两个类氢能量之和。一个电子在 $1s$、另一个在能级 $n$ 时，
 
-$$E = -13.6Z^2\\left(1 + \\frac1{n^2}\\right)\\ \\mathrm{eV}，$$
+$$E = -13.6Z^2\\left(1 + \\frac1{n^2}\\right)\\ \\mathrm{eV}$$
 
 所以氦原子基态将是 $-108.8\\ \\mathrm{eV}$，远低于实测的 $-79.0\\ \\mathrm{eV}$。
 
@@ -2909,7 +2909,7 @@ so $E \\approx -27.2Z^2 + 17.0Z\\ \\mathrm{eV}$. For helium this gives $-74.8\\ 
 
 把排斥当作微扰，在未微扰基态 $\\psi_{1s}(\\mathbf r_1)\\psi_{1s}(\\mathbf r_2)$ 上求平均：
 
-$$\\left\\langle\\frac{e^2}{4\\pi\\varepsilon_0|\\mathbf r_1 - \\mathbf r_2|}\\right\\rangle = \\frac{5Z}{8}\\cdot\\frac{e^2}{4\\pi\\varepsilon_0a_0} = \\frac{5Z}{4}(13.6\\ \\mathrm{eV})，$$
+$$\\left\\langle\\frac{e^2}{4\\pi\\varepsilon_0|\\mathbf r_1 - \\mathbf r_2|}\\right\\rangle = \\frac{5Z}{8}\\cdot\\frac{e^2}{4\\pi\\varepsilon_0a_0} = \\frac{5Z}{4}(13.6\\ \\mathrm{eV})$$
 
 所以 $E \\approx -27.2Z^2 + 17.0Z\\ \\mathrm{eV}$。对氦原子这给出 $-74.8\\ \\mathrm{eV}$，此时高于实测值。
 
@@ -3089,7 +3089,7 @@ $$\\psi \\approx \\frac{C}{\\sqrt{p(x)}}e^{\\pm\\frac i\\hbar\\int p\\,dx}, \\qq
 an oscillating wave whose wavelength follows the local momentum. Where $E < V$, $p$ is imaginary and $\\psi$ grows or decays as $e^{\\pm\\int\\kappa\\,dx}$, with $\\kappa = \\sqrt{2m(V - E)}/\\hbar$. The points where $E = V$ are the classical **turning points**.`,
   zh: `在势相对于波长变化缓慢的地方，**WKB 近似**写成
 
-$$\\psi \\approx \\frac{C}{\\sqrt{p(x)}}e^{\\pm\\frac i\\hbar\\int p\\,dx}, \\qquad p(x) = \\sqrt{2m[E - V(x)]}，$$
+$$\\psi \\approx \\frac{C}{\\sqrt{p(x)}}e^{\\pm\\frac i\\hbar\\int p\\,dx}, \\qquad p(x) = \\sqrt{2m[E - V(x)]}$$
 
 这是一列振荡的波，波长随局部动量变化。在 $E < V$ 处，$p$ 为虚数，$\\psi$ 按 $e^{\\pm\\int\\kappa\\,dx}$ 增长或衰减，$\\kappa = \\sqrt{2m(V - E)}/\\hbar$。$E = V$ 的点是经典**转折点**。`,
 };
@@ -3134,7 +3134,7 @@ $$T \\approx e^{-2\\gamma}, \\qquad \\gamma = \\int_{x_1}^{x_2}\\kappa\\,dx$$
 
 强电场 $\\mathcal E$ 把电子从逸出功为 $\\phi$ 的金属中拉出：在金属外 $V - E = \\phi - e\\mathcal Ex$，是宽为 $\\phi/e\\mathcal E$ 的三角形。积分得
 
-$$2\\gamma = \\frac43\\cdot\\frac{\\phi^{3/2}}{e\\mathcal E\\sqrt{\\hbar^2/2m}}，$$
+$$2\\gamma = \\frac43\\cdot\\frac{\\phi^{3/2}}{e\\mathcal E\\sqrt{\\hbar^2/2m}}$$
 
 其中 $\\phi$ 以 eV、$e\\mathcal E$ 以 eV/nm 为单位，$\\sqrt{\\hbar^2/2m} = 0.195\\ \\mathrm{eV^{1/2}{\\cdot}nm}$。这就是场致发射显微镜背后的**福勒–诺德海姆**定律。
 
@@ -3443,7 +3443,7 @@ $$P_b(t) = \\frac{\\Omega^2}{\\Omega'^2}\\sin^2\\frac{\\Omega't}{2}, \\qquad \\O
 where $\\Delta = \\omega - \\omega_0$ is the **detuning**. Writing $f_R = \\Omega/2\\pi$ and $\\delta = \\Delta/2\\pi$ as ordinary frequencies, $P_b = \\dfrac{f_R^2}{f_R^2 + \\delta^2}\\sin^2\\!\\left(\\pi\\sqrt{f_R^2 + \\delta^2}\\,t\\right)$.`,
   zh: `许多系统表现得好像只有两个态 $|a\\rangle$ 与 $|b\\rangle$，能量 $E_a < E_b$，$\\hbar\\omega_0 = E_b - E_a$。用频率 $\\omega$ 接近 $\\omega_0$ 的振荡场驱动它们，就使两态以**拉比频率** $\\Omega$ 所衡量的强度耦合。从 $|a\\rangle$ 出发，处于 $|b\\rangle$ 的概率为
 
-$$P_b(t) = \\frac{\\Omega^2}{\\Omega'^2}\\sin^2\\frac{\\Omega't}{2}, \\qquad \\Omega' = \\sqrt{\\Omega^2 + \\Delta^2}，$$
+$$P_b(t) = \\frac{\\Omega^2}{\\Omega'^2}\\sin^2\\frac{\\Omega't}{2}, \\qquad \\Omega' = \\sqrt{\\Omega^2 + \\Delta^2}$$
 
 其中 $\\Delta = \\omega - \\omega_0$ 是**失谐**。把 $f_R = \\Omega/2\\pi$ 与 $\\delta = \\Delta/2\\pi$ 写成普通频率，$P_b = \\dfrac{f_R^2}{f_R^2 + \\delta^2}\\sin^2\\!\\left(\\pi\\sqrt{f_R^2 + \\delta^2}\\,t\\right)$。`,
 };
@@ -3652,7 +3652,7 @@ so the particle tunnels across and back with period $T = \\dfrac{\\pi\\hbar}{A} 
 
 静态耦合也有同样效果。在对称双势阱中，例如氨分子的氮原子位于氢原子平面之上或之下，设 $|L\\rangle$ 与 $|R\\rangle$ 能量同为 $E_0$，以 $-A$ 耦合。定态为 $(|L\\rangle \\pm |R\\rangle)/\\sqrt2$，能量 $E_0 \\mp A$，分裂为 $2A$。从 $|L\\rangle$ 出发，
 
-$$P_R(t) = \\sin^2\\frac{At}{\\hbar}，$$
+$$P_R(t) = \\sin^2\\frac{At}{\\hbar}$$
 
 所以粒子以周期 $T = \\dfrac{\\pi\\hbar}{A} = \\dfrac{h}{2A}$ 来回隧穿，分裂表现为频率 $\\nu = 2A/h$。氨的 $2A = 0.0984\\ \\mathrm{meV}$，$\\nu = 23.8\\ \\mathrm{GHz}$：这就是第一台微波激射器。
 
@@ -4037,7 +4037,7 @@ $$A = \\frac{4\\alpha\\,\\omega^3|\\langle f|\\mathbf r|i\\rangle|^2}{3c^2}, \\q
 where $\\hbar\\omega = E_i - E_f$ and $\\alpha = 1/137$.`,
   zh: `波长远大于原子的光通过**电偶极**项 $H' = -q\\mathcal E_0\\,z\\cos\\omega t$ 作用于原子。跃迁速率正比于 $|\\langle f|\\mathbf r|i\\rangle|^2$；即使没有光，态也会通过**自发辐射**衰变，速率为
 
-$$A = \\frac{4\\alpha\\,\\omega^3|\\langle f|\\mathbf r|i\\rangle|^2}{3c^2}, \\qquad \\tau = \\frac1A，$$
+$$A = \\frac{4\\alpha\\,\\omega^3|\\langle f|\\mathbf r|i\\rangle|^2}{3c^2}, \\qquad \\tau = \\frac1A$$
 
 其中 $\\hbar\\omega = E_i - E_f$，$\\alpha = 1/137$。`,
 };
@@ -4387,7 +4387,7 @@ where $\\Omega$ is the solid angle the field direction encloses. For an electron
 
 当 $H$ 沿闭合路径缓慢绕行一周回到原样时，态返回时乘上一个相位。除了动力学相位 $-\\frac1\\hbar\\int E\\,dt$，还有一个只取决于路径的**几何相位**，即贝里相位。对于沿磁场方向分量为 $m\\hbar$ 的自旋，若磁场方向沿半顶角为 $\\theta$ 的圆锥绕行一周，
 
-$$\\gamma = -m\\,\\Omega, \\qquad \\Omega = 2\\pi(1 - \\cos\\theta)，$$
+$$\\gamma = -m\\,\\Omega, \\qquad \\Omega = 2\\pi(1 - \\cos\\theta)$$
 
 其中 $\\Omega$ 是磁场方向所围的立体角。对电子自旋，$m = \\tfrac12$。
 
@@ -4641,7 +4641,7 @@ $$\\sigma = \\frac{4\\pi}{k^2}\\sum_l(2l + 1)\\sin^2\\delta_l$$
 
 低能时只有 $l = 0$ 重要。对半径为 $a$ 的硬球，$s$ 波 $\\sin(kr + \\delta_0)$ 必须在 $r = a$ 处为零，所以 $\\delta_0 = -ka$，
 
-$$\\sigma_0 = \\frac{4\\pi\\sin^2 ka}{k^2}，$$
+$$\\sigma_0 = \\frac{4\\pi\\sin^2 ka}{k^2}$$
 
 当 $ka \\to 0$ 时趋于 $4\\pi a^2$：几何截面的四倍。
 
@@ -4711,7 +4711,7 @@ With $\\mu \\to 0$ this becomes Rutherford's formula.
 
 势弱时，**第一玻恩近似**把散射振幅表示为傅里叶变换。对球对称的 $V(r)$，
 
-$$f(\\theta) \\approx -\\frac{2m}{\\hbar^2\\kappa}\\int_0^\\infty rV(r)\\sin(\\kappa r)\\,dr, \\qquad \\kappa = 2k\\sin\\frac\\theta2，$$
+$$f(\\theta) \\approx -\\frac{2m}{\\hbar^2\\kappa}\\int_0^\\infty rV(r)\\sin(\\kappa r)\\,dr, \\qquad \\kappa = 2k\\sin\\frac\\theta2$$
 
 $\\hbar\\kappa$ 是转移的动量。对屏蔽库仑势，即**汤川势** $V = \\beta e^{-\\mu r}/r$，
 
@@ -4853,7 +4853,7 @@ $$E(\\hat a, \\hat b) = \\langle(\\boldsymbol\\sigma_1\\cdot\\hat a)(\\boldsymbo
 where $\\theta$ is the angle between the two directions.`,
   zh: `处于**单态** $\\dfrac{1}{\\sqrt2}(|{\\uparrow\\downarrow}\\rangle - |{\\downarrow\\uparrow}\\rangle)$ 的两个自旋 ½ 粒子是**纠缠**的：两者都没有自己的态，测量结果却相互关联。若一个自旋沿 $\\hat a$、另一个沿 $\\hat b$ 测量，结果为 $\\pm1$，量子力学预言
 
-$$E(\\hat a, \\hat b) = \\langle(\\boldsymbol\\sigma_1\\cdot\\hat a)(\\boldsymbol\\sigma_2\\cdot\\hat b)\\rangle = -\\cos\\theta，$$
+$$E(\\hat a, \\hat b) = \\langle(\\boldsymbol\\sigma_1\\cdot\\hat a)(\\boldsymbol\\sigma_2\\cdot\\hat b)\\rangle = -\\cos\\theta$$
 
 其中 $\\theta$ 是两个方向的夹角。`,
 };
@@ -4890,7 +4890,7 @@ so $E = P_{\\text{same}} - P_{\\text{opposite}} = \\sin^2\\frac\\theta2 - \\cos^
 
 四种结果的概率为
 
-$$P(+,+) = P(-,-) = \\tfrac12\\sin^2\\frac\\theta2, \\qquad P(+,-) = P(-,+) = \\tfrac12\\cos^2\\frac\\theta2，$$
+$$P(+,+) = P(-,-) = \\tfrac12\\sin^2\\frac\\theta2, \\qquad P(+,-) = P(-,+) = \\tfrac12\\cos^2\\frac\\theta2$$
 
 所以 $E = P_{\\text{同}} - P_{\\text{异}} = \\sin^2\\frac\\theta2 - \\cos^2\\frac\\theta2 = -\\cos\\theta$。沿同一轴测量时结果总是相反。
 
