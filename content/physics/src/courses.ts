@@ -3071,7 +3071,9 @@ export const physicsCourses: readonly CourseDef[] = [
             title: t("Free particles, wells and steps", "自由粒子、势阱与势阶"),
             topics: [
               "finite-well-and-tunnelling",
+              "bound-states-of-a-finite-square-well",
               "free-particle-and-wave-packets",
+              "probability-current-and-continuity",
               "delta-function-well",
               "scattering-at-a-step",
               "rectangular-barrier",
@@ -3079,7 +3081,7 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("The algebraic oscillator", "代数方法解谐振子"),
-            topics: ["quantum-harmonic-oscillator", "ladder-operators", "landau-levels", "coherent-states"],
+            topics: ["quantum-harmonic-oscillator", "ladder-operators", "oscillator-wave-functions", "landau-levels", "coherent-states"],
           },
         ],
       },
@@ -3088,7 +3090,14 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Hilbert space and measurement", "希尔伯特空间与测量"),
-            topics: ["dirac-notation-and-hilbert-space", "quantum-measurement-and-generalized-uncertainty"],
+            topics: [
+              "dirac-notation-and-hilbert-space",
+              "quantum-measurement-and-generalized-uncertainty",
+              "operators-as-matrices",
+              "momentum-space-wave-functions",
+              "the-heisenberg-picture",
+              "path-integrals",
+            ],
           },
         ],
       },
@@ -3101,6 +3110,7 @@ export const physicsCourses: readonly CourseDef[] = [
               "schrodinger-hydrogen-atom",
               "schrodinger-equation-in-three-dimensions",
               "orbital-angular-momentum",
+              "spherical-harmonics-and-angular-distributions",
               "hydrogen-radial-wave-functions",
               "positronium-and-exotic-atoms",
               "three-dimensional-oscillator",
@@ -3114,6 +3124,7 @@ export const physicsCourses: readonly CourseDef[] = [
               "spin-precession-in-a-magnetic-field",
               "spin-one-and-higher-spins",
               "addition-of-angular-momenta",
+              "clebsch-gordan-coefficients",
             ],
           },
         ],
@@ -3139,7 +3150,12 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Perturbation theory", "微扰论"),
-            topics: ["nondegenerate-perturbation-theory", "degenerate-perturbation-theory", "quadratic-stark-effect"],
+            topics: [
+              "nondegenerate-perturbation-theory",
+              "hellmann-feynman-and-virial-theorems",
+              "degenerate-perturbation-theory",
+              "quadratic-stark-effect",
+            ],
           },
           {
             title: t("Fine structure and the Zeeman effect", "精细结构与塞曼效应"),
@@ -3152,7 +3168,12 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("The variational principle", "变分原理"),
-            topics: ["variational-principle", "helium-and-two-electron-atoms", "hydrogen-molecule-ion"],
+            topics: [
+              "variational-principle",
+              "variational-estimates-with-simple-trials",
+              "helium-and-two-electron-atoms",
+              "hydrogen-molecule-ion",
+            ],
           },
           {
             title: t("The WKB approximation", "WKB 近似"),
@@ -3176,7 +3197,7 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Slow changes", "缓慢的变化"),
-            topics: ["adiabatic-approximation-and-berrys-phase", "aharonov-bohm-effect"],
+            topics: ["adiabatic-approximation-and-berrys-phase", "sudden-approximation", "aharonov-bohm-effect"],
           },
         ],
       },
@@ -3185,7 +3206,11 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Partial waves and the Born approximation", "分波法与玻恩近似"),
-            topics: ["partial-waves-and-the-born-approximation"],
+            topics: [
+              "partial-waves-and-the-born-approximation",
+              "born-approximation-for-central-potentials",
+              "low-energy-scattering-and-resonances",
+            ],
           },
         ],
       },

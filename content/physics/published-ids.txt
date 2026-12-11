@@ -59,8 +59,10 @@ topic blackbody-radiation-and-energy-quanta blackbody-radiation energy-of-a-quan
 topic blackbody-radiation-from-statistics number-of-photons-in-blackbody-radiation peak-of-the-planck-spectrum stefan-boltzmann-law-derived
 topic bohr-model counting-spectral-lines energy-levels-of-hydrogen photons-from-transitions
 topic boltzmann-factor-and-partition-function boltzmann-factor-with-degeneracy partition-function-and-probabilities rotational-level-populations
+topic born-approximation-for-central-potentials born-cross-section-of-a-square-well falloff-of-gaussian-scattering first-diffraction-minimum-of-a-nucleus
 topic bose-einstein-condensation condensate-fraction condensation-temperature density-for-condensation
 topic bose-gas-below-the-condensation-temperature energy-of-a-bose-gas-below-the-condensation-temperature entropy-of-a-bose-gas heat-capacity-of-a-bose-gas
+topic bound-states-of-a-finite-square-well least-depth-for-bound-states number-of-bound-states-in-a-well strength-of-a-finite-well
 topic boundary-conditions-in-electrodynamics field-across-a-dielectric-boundary surface-charge-from-a-jump-in-e surface-current-from-a-jump-in-b
 topic boyles-law boyles-law-calculations isotherms-on-a-p-v-graph p-against-1-over-v
 topic brightness-of-bulbs comparing-the-brightness-of-bulbs power-of-each-bulb removing-a-bulb
@@ -96,6 +98,7 @@ topic circular-motion-in-a-magnetic-field how-radius-and-period-change period-of
 topic classical-and-quantum-distributions bose-einstein-occupation-of-photon-modes fermi-dirac-occupation when-classical-statistics-apply
 topic clausius-clapeyron-and-phase-diagrams boiling-point-at-another-pressure slope-of-a-phase-boundary vapor-pressure-and-temperature
 topic clausius-mossotti-equation clausius-mossotti-for-a-dense-medium polarizability-from-the-dielectric-constant susceptibility-of-a-dilute-gas
+topic clebsch-gordan-coefficients expectation-of-one-angular-momentum-in-a-coupled-state one-step-below-the-stretched-state probability-of-total-j-in-a-product-state
 topic coaxial-transmission-lines characteristic-impedance-of-a-coaxial-line delay-along-a-coaxial-line power-carried-by-a-coaxial-line
 topic coherence-of-laser-light coherence-length-from-a-linewidth coherence-length-from-a-spectral-width spread-of-a-laser-beam
 topic coherent-states energy-of-a-coherent-state number-distribution-of-a-coherent-state swing-of-a-coherent-state
@@ -429,6 +432,7 @@ topic heating-effect-and-motors joule-heating motor-held-still power-of-a-motor
 topic heavy-symmetric-top precession-period-of-a-gyroscope slow-precession-of-a-heavy-top spin-for-a-sleeping-top
 topic heisenberg-uncertainty-principle confinement-energy-estimate energy-time-uncertainty position-momentum-uncertainty
 topic helium-and-two-electron-atoms first-order-electron-repulsion two-electron-energy-without-repulsion variational-estimate-for-helium
+topic hellmann-feynman-and-virial-theorems energies-from-the-virial-theorem energy-shift-when-a-potential-is-strengthened force-on-the-wall-of-a-box
 topic helmholtz-and-gibbs-free-energies free-energy-from-the-partition-function gibbs-free-energy-of-a-reaction helmholtz-free-energy-and-work
 topic hill-sphere-and-lagrange-points hill-radius stability-of-the-triangular-points the-inner-lagrange-point
 topic hohmann-transfers duration-of-a-hohmann-transfer first-burn-of-a-hohmann-transfer second-burn-of-a-hohmann-transfer
@@ -510,6 +514,7 @@ topic lorentz-force direction-of-the-lorentz-force size-of-the-lorentz-force the
 topic lorentz-force-and-current-density crossed-electric-and-magnetic-fields current-density the-continuity-equation
 topic lorentz-transformations lorentz-factor lorentz-transformation-of-an-event simultaneity-by-lorentz-transformation
 topic loudness-and-amplitude loudness-in-decibels reading-waveforms what-sets-the-loudness
+topic low-energy-scattering-and-resonances breit-wigner-resonance cross-section-from-the-scattering-length the-unitarity-limit
 topic magnetic-dipoles-in-fields energy-of-a-magnetic-dipole force-on-a-dipole-in-a-gradient torque-on-a-current-loop
 topic magnetic-fields-and-field-lines field-of-a-loop-and-a-solenoid field-of-a-straight-wire magnetic-field-lines
 topic magnetic-fields-of-composite-wires field-at-the-bend-of-a-hairpin field-at-the-centre-of-a-polygon-loop field-of-a-loop-of-two-arcs
@@ -559,6 +564,7 @@ topic moment-of-inertia comparing-moments-of-inertia moment-of-inertia-of-point-
 topic moment-of-inertia-by-integration moment-of-inertia-of-a-rod-of-varying-density moments-of-inertia-by-integration parallel-axis-theorem
 topic momentum change-of-momentum-on-rebound comparing-momenta momentum-from-mass-and-velocity
 topic momentum-in-fields-and-radiation-pressure momentum-delivered-by-a-beam pressure-at-oblique-incidence solar-sail
+topic momentum-space-wave-functions chance-of-negative-momentum momentum-of-a-uniform-wave-function momentum-of-the-delta-well-state
 topic monte-carlo-and-the-metropolis-algorithm energy-change-of-a-spin-flip metropolis-acceptance-probability why-sample-instead-of-summing
 topic motion-and-reference-objects moving-or-at-rest relative-rest which-reference-object
 topic motion-in-a-plane-with-calculus acceleration-from-a-position-vector displacement-from-a-velocity-vector velocity-from-a-position-vector
@@ -598,8 +604,10 @@ topic ohms-law-and-charge-relaxation charge-relaxation-time conductor-or-insulat
 topic ohms-law-in-circuits-middle meters-when-the-slider-moves parallel-circuit-calculations series-circuit-calculations
 topic ohms-law-middle meaning-of-ohms-law resistance-from-an-i-u-graph using-ohms-law
 topic operators-and-commutators commutators-of-position-and-momentum hermitian-operators kinetic-energy-of-a-gaussian-packet
+topic operators-as-matrices eigenvalues-of-a-hermitian-matrix expectation-value-from-a-matrix probability-of-a-matrix-eigenvalue
 topic orbital-angular-momentum algebra-of-angular-momentum angle-of-the-angular-momentum-vector spread-of-a-transverse-component
 topic oscillations-from-potential-energy falling-through-a-tunnel-in-a-planet liquid-oscillating-in-a-u-tube period-from-a-potential-energy-function
+topic oscillator-wave-functions classical-turning-points-of-a-level levels-of-a-half-oscillator probability-near-the-centre-of-the-ground-state
 topic otto-and-diesel-cycles diesel-cycle-efficiency otto-cycle-efficiency temperatures-in-an-otto-cycle
 topic pair-production-and-annihilation kinetic-energy-of-a-created-pair photons-from-annihilation-at-rest threshold-for-pair-production
 topic parallel-circuits current-divider parallel-circuit-currents resistors-in-parallel
@@ -611,6 +619,7 @@ topic particles-and-conservation-laws conservation-of-baryon-and-lepton-number f
 topic particles-and-frames-of-reference moments-and-intervals motion-depends-on-the-frame when-a-body-is-a-particle
 topic particles-in-a-bounded-field aimed-at-a-circular-field crossing-a-strip leaving-a-straight-boundary
 topic particles-in-alternating-electric-fields distance-in-whole-periods-of-a-square-wave release-a-quarter-period-late speed-at-a-moment-in-a-square-wave
+topic path-integrals action-of-a-thrown-neutron phase-of-a-free-path width-of-the-tube-of-paths
 topic pauli-principle-and-x-ray-spectra cutoff-wavelength-of-x-rays electron-configurations moseleys-law
 topic pendulums-in-other-conditions pendulum-clock-fast-or-slow pendulum-in-an-accelerating-lift pendulum-on-another-planet
 topic period-doubling-and-bifurcation-diagrams feigenbaums-constant period-of-an-attractor repeat-time-of-a-periodic-attractor
@@ -655,6 +664,7 @@ topic pressure-and-flow-speed flow-speed-and-pressure lift-and-safety where-the-
 topic pressure-experiments-middle effect-of-a-pressing-force-on-a-sponge reading-the-u-tube-pressure-gauge the-u-tube-pressure-gauge-experiment
 topic pressure-in-a-liquid depth-from-pressure pressure-at-a-depth total-pressure-at-a-depth
 topic pressure-of-solids increase-or-reduce-pressure pressure-from-force-and-area-middle pressure-of-a-brick
+topic probability-current-and-continuity current-of-a-plane-wave energy-from-the-speed-of-probability-flow net-current-with-a-reflected-wave
 topic projectiles-onto-a-slope distance-along-a-slope hitting-a-slope-at-right-angles time-to-land-on-a-slope
 topic properties-of-materials-middle conductors-semiconductors-insulators-and-superconductors semiconductors-superconductors-and-nanomaterials which-property-of-a-material-is-used
 topic pulleys-middle fixed-and-movable-pulleys pull-on-a-pulley-block rope-and-load-distance
@@ -764,6 +774,7 @@ topic specular-and-diffuse-reflection seeing-by-reflected-light specular-or-diff
 topic speed-and-uniform-motion comparing-how-fast train-crossing-a-bridge uniform-or-variable
 topic speed-of-light laser-ranging the-light-year time-for-light-to-travel
 topic speed-of-sound-in-gases pitch-of-a-pipe-in-another-gas speed-of-sound-and-temperature speed-of-sound-from-temperature-and-molar-mass
+topic spherical-harmonics-and-angular-distributions angle-of-the-first-nodal-cone mean-cos-squared-in-a-state probability-within-a-cone
 topic spherical-mirrors focal-length-of-a-spherical-mirror the-mirror-equation uses-of-curved-mirrors
 topic spin-and-the-zeeman-effect normal-zeeman-effect spin-and-stern-gerlach spin-flip-energy
 topic spin-one-and-higher-spins spin-one-through-a-tilted-magnet the-raising-operator-for-any-spin transverse-spin-in-a-state-of-definite-m
@@ -782,6 +793,7 @@ topic stopping-voltage-and-photoelectric-graphs kinetic-energy-frequency-graph r
 topic straight-line-propagation light-sources pinhole-image-size straight-reflection-or-refraction
 topic stress-strain-and-youngs-modulus extension-from-youngs-modulus stress-and-strain youngs-modulus-from-a-graph
 topic sublimation-and-deposition sublimation-or-deposition uses-of-sublimation
+topic sudden-approximation box-that-suddenly-grows electron-after-a-sudden-change-of-nuclear-charge oscillator-with-a-suddenly-changed-spring
 topic superconductivity critical-magnetic-field flux-quantization-in-a-ring the-superconducting-energy-gap
 topic superposition-and-interference constructive-or-destructive frequency-for-interference overlapping-pulses
 topic supply-voltage-from-two-states-middle supply-voltage-from-a-u-i-graph supply-voltage-from-the-middle-and-the-end supply-voltage-from-two-slider-positions
@@ -798,6 +810,7 @@ topic the-early-universe-and-nucleosynthesis helium-from-the-big-bang temperatur
 topic the-electromagnetic-spectrum antenna-length-and-frequency how-each-band-is-made-and-absorbed reading-a-plane-electromagnetic-wave
 topic the-eye-and-correcting-sight short-and-long-sight the-eye-as-a-camera
 topic the-field-tensor-and-the-four-current components-of-the-field-tensor magnetism-from-a-moving-frame transforming-the-four-current
+topic the-heisenberg-picture least-spread-at-a-later-time spread-of-an-oscillator-in-the-heisenberg-picture the-quantum-speed-limit
 topic the-hydrometer-middle density-from-the-depth-of-a-hydrometer depth-of-a-home-made-hydrometer where-the-marks-go
 topic the-inertia-tensor kinetic-energy-from-the-inertia-tensor principal-moments-of-a-flat-body product-of-inertia
 topic the-logistic-map fixed-point-of-the-logistic-map iterating-the-logistic-map two-cycle-of-the-logistic-map
@@ -838,6 +851,7 @@ topic universal-gravitation gravitational-force-between-masses inverse-square-la
 topic uses-of-density hollow-ball identify-the-substance mass-or-volume-by-density
 topic uses-of-sound echolocation-of-a-bat information-or-energy sonar-depth
 topic van-der-waals-gas critical-point-of-a-van-der-waals-gas van-der-waals-constants-from-the-critical-point van-der-waals-pressure
+topic variational-estimates-with-simple-trials exponential-trial-for-the-oscillator gaussian-trial-for-a-quartic-well gaussian-trial-for-a-v-shaped-well
 topic variational-principle gaussian-trial-for-a-delta-well polynomial-trial-in-a-box variational-upper-bound
 topic vector-calculus-for-fields curl-of-a-field divergence-and-stokes-theorems divergence-of-a-field
 topic vector-components adding-vectors-by-components components-of-a-vector direction-from-components
