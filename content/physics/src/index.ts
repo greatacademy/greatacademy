@@ -1,9 +1,9 @@
 import type { SubjectDef } from "@ga/content";
 import { compileSubject, t } from "@ga/content";
 import { physicsCheckers } from "@ga/subject-physics";
-
 import { physicsCourses } from "./courses.ts";
 import { PRICES } from "./prices.ts";
+import { physicsReferences } from "./references.ts";
 import {
   amperesLawWithNonuniformCurrent,
   energyInRcCircuits,
@@ -1019,6 +1019,7 @@ import {
 /** physics is the definition of the physics subject (docs/physics-curriculum.md). */
 export const physics: SubjectDef = {
   prices: PRICES,
+  references: physicsReferences,
   id: "physics",
   title: t("Physics", "物理"),
   mark: "Φ",

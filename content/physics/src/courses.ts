@@ -14,6 +14,7 @@ export const physicsCourses: readonly CourseDef[] = [
       "初中物理第一年（八年级）：机械运动、声现象、物态变化、光现象、质量与密度、力、压强、浮力、功和简单机械。",
     ),
     group: middleSchool,
+    references: ["physical-constants", "equations-middle-school"],
     requires: [{ subject: "math", course: "6th-grade-math" }],
     units: [
       {
@@ -228,6 +229,7 @@ export const physicsCourses: readonly CourseDef[] = [
       "初中物理第二年（九年级）：内能与热机、电流和电路、欧姆定律、电功率、电与磁、信息的传递与能源。",
     ),
     group: middleSchool,
+    references: ["physical-constants", "equations-middle-school"],
     requires: [{ subject: "math", course: "7th-grade-math" }],
     units: [
       {
@@ -369,6 +371,7 @@ export const physicsCourses: readonly CourseDef[] = [
       "美国高中一年的物理课，以代数为基础：运动、力、能量、波、电学和近代物理。",
     ),
     group: highSchool,
+    references: ["physical-constants", "equations-high-school"],
     requires: [{ subject: "math", course: "algebra-i" }],
     units: [
       {
@@ -685,6 +688,7 @@ export const physicsCourses: readonly CourseDef[] = [
       "中国普通高中物理的必修模块：运动的描述、牛顿运动定律、曲线运动与万有引力、机械能、相对论时空观、静电场、电路及其应用、磁场初步、能源与可持续发展。",
     ),
     group: highSchool,
+    references: ["physical-constants", "equations-high-school"],
     requires: [
       { subject: "math", course: "8th-grade-math" },
       { subject: "math", course: "precalculus", alongside: true },
@@ -918,6 +922,7 @@ export const physicsCourses: readonly CourseDef[] = [
       "中国普通高中物理的选择性必修模块：动量、机械振动与机械波、光、磁场与电磁感应、交变电流与电磁波、热学、原子与原子核。",
     ),
     group: highSchool,
+    references: ["physical-constants", "equations-high-school"],
     requires: [{ subject: "math", course: "precalculus" }],
     units: [
       {
@@ -1151,6 +1156,7 @@ export const physicsCourses: readonly CourseDef[] = [
       "按普通高中物理课程标准、仿高考试卷风格的考试题：力学、电磁学、热学、光学与近代物理，以及实验。",
     ),
     group: t("Exams", "考试"),
+    references: ["physical-constants"],
     requires: [{ subject: "math", course: "precalculus" }],
     units: [
       {
@@ -1340,6 +1346,7 @@ export const physicsCourses: readonly CourseDef[] = [
       "以代数为基础的 AP 课程，按其课程与考试说明的顺序：运动学、动力学、能量、动量、转动、振动和流体。",
     ),
     group: t("AP", "AP"),
+    references: ["physical-constants", "equations-ap"],
     requires: [
       { subject: "math", course: "geometry" },
       { subject: "math", course: "algebra-ii", alongside: true },
@@ -1505,6 +1512,7 @@ export const physicsCourses: readonly CourseDef[] = [
       "以代数为基础的第二门 AP 课程，按其课程与考试说明的顺序：热力学，电力、电场与电势，电路，磁与电磁学，几何光学，波、声与物理光学，近代物理。",
     ),
     group: t("AP", "AP"),
+    references: ["physical-constants", "equations-ap"],
     requires: [
       { subject: "math", course: "algebra-ii" },
       { subject: "math", course: "precalculus", alongside: true },
@@ -1706,6 +1714,7 @@ export const physicsCourses: readonly CourseDef[] = [
       "以微积分为基础的 AP 力学课程，按其课程与考试说明的顺序：运动学、动力学、能量、动量、转动和振动。",
     ),
     group: t("AP", "AP"),
+    references: ["physical-constants", "equations-ap"],
     requires: [{ subject: "math", course: "ap-calculus-ab", alongside: true }],
     units: [
       {
@@ -1888,6 +1897,7 @@ export const physicsCourses: readonly CourseDef[] = [
       "以微积分为基础的 AP 电磁学课程，按其课程与考试说明的顺序：电荷、电场与高斯定理，电势，导体与电容器，电路，磁场，电磁感应。",
     ),
     group: t("AP", "AP"),
+    references: ["physical-constants", "equations-ap"],
     requires: [
       { subject: "math", course: "ap-calculus-ab" },
       { subject: "math", course: "ap-calculus-bc", alongside: true },
@@ -2032,6 +2042,7 @@ export const physicsCourses: readonly CourseDef[] = [
       "以微积分为基础的第一门大学物理课程：力学、万有引力、流体、振动和波、热学与热力学。",
     ),
     group: t("University", "大学"),
+    references: ["physical-constants", "equations-university"],
     requires: [{ subject: "math", course: "calculus-i" }],
     units: [
       {
@@ -2277,6 +2288,7 @@ export const physicsCourses: readonly CourseDef[] = [
       "以微积分为基础的第二门大学物理课程：电磁学、电路、电磁感应、麦克斯韦方程组与电磁波，以及光学。",
     ),
     group: t("University", "大学"),
+    references: ["physical-constants", "equations-university"],
     requires: [
       { subject: "math", course: "calculus-ii" },
       { subject: "math", course: "multivariable-calculus", alongside: true },
@@ -2481,6 +2493,7 @@ export const physicsCourses: readonly CourseDef[] = [
       "大学的二十世纪物理：狭义相对论、光子与物质波、薛定谔方程、原子、分子与固体、原子核、粒子与宇宙学。",
     ),
     group: t("University", "大学"),
+    references: ["physical-constants", "equations-university"],
     requires: [{ subject: "math", course: "calculus-ii" }],
     units: [
       {
@@ -2655,6 +2668,7 @@ export const physicsCourses: readonly CourseDef[] = [
       "大学高年级的力学课程：阻力与变质量、阻尼与受迫振动、变分法、拉格朗日力学与哈密顿力学、轨道、转动参考系、刚体和简正模式。",
     ),
     group: t("University", "大学"),
+    references: ["physical-constants", "equations-university"],
     requires: [
       { subject: "math", course: "multivariable-calculus" },
       { subject: "math", course: "differential-equations" },
@@ -2856,6 +2870,7 @@ export const physicsCourses: readonly CourseDef[] = [
       "大学高年级的电磁学课程：场的矢量分析、边值问题、物质中的场、麦克斯韦方程组、守恒定律、电磁波、辐射和相对论电动力学。",
     ),
     group: t("University", "大学"),
+    references: ["physical-constants", "equations-university"],
     requires: [
       { subject: "math", course: "multivariable-calculus" },
       { subject: "math", course: "differential-equations" },
@@ -3044,6 +3059,7 @@ export const physicsCourses: readonly CourseDef[] = [
       "大学高年级的量子力学课程：波函数、一维势、希尔伯特空间、角动量、自旋与氢原子、全同粒子、微扰论、变分原理与 WKB 近似、跃迁、散射和纠缠。",
     ),
     group: t("University", "大学"),
+    references: ["physical-constants", "equations-university"],
     requires: [
       { subject: "math", course: "linear-algebra" },
       { subject: "math", course: "differential-equations" },
@@ -3233,6 +3249,7 @@ export const physicsCourses: readonly CourseDef[] = [
       "大学高年级的热学与统计物理课程：热机、由计数微观状态得到的熵与热力学第二定律、玻尔兹曼统计、自由能与相变、化学平衡、量子统计、伊辛模型和输运过程。",
     ),
     group: t("University", "大学"),
+    references: ["physical-constants", "equations-university"],
     requires: [
       { subject: "math", course: "multivariable-calculus" },
       { subject: "math", course: "probability-and-statistics" },
