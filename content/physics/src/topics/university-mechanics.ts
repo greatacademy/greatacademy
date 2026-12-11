@@ -2411,7 +2411,10 @@ $$F_B\\,(b - a) = W\\left(\\tfrac{L}{2} - a\\right) + P\\,(x - a)，$$
       ],
       spans,
       centre: `${W} N`,
-    }).replace("</svg>", `<text x="${Math.round(40 + (a / L) * 300 - 20)}" y="118" stroke="none" fill="currentColor">A</text></svg>`);
+    }).replace(
+      "</svg>",
+      `<text x="${Math.round(40 + (a / L) * 300 - 25)}" y="114" text-anchor="end" stroke="none" fill="currentColor">A</text></svg>`,
+    );
     const answer = ask === "A" ? FA : FB;
     return {
       prompt: t(

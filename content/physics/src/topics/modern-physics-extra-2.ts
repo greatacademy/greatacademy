@@ -244,8 +244,8 @@ $$N_{\\text{去}} = \\frac{D}{\\beta}(1 - \\beta),\\qquad N_{\\text{回}} = \\fr
     const other = out ? (D / b) * (1 + b) : (D / b) * (1 - b);
     return {
       prompt: t(
-        `A twin flies at $${b}c$ to a star $${D}$ light-years away and back. The Earth twin sends a light signal every birthday. How many signals does the traveller receive on the ${out ? "outbound leg" : "return leg"}?`,
-        `一个孪生子以 $${b}c$ 飞向 $${D}$ 光年外的恒星再返回。地球上的孪生子每个生日发出一个光信号。旅行者在${out ? "去程" : "回程"}中收到多少个信号？`,
+        `A twin flies at $${b}c$ to a star $${D}$ light-years away and back. The Earth twin sends a light signal every birthday. On the ${out ? "outbound leg" : "return leg"}, how many of the Earth twin's years does the traveller see pass by these signals (counting fractions of a year)?`,
+        `一个孪生子以 $${b}c$ 飞向 $${D}$ 光年外的恒星再返回。地球上的孪生子每个生日发出一个光信号。在${out ? "去程" : "回程"}中，旅行者由这些信号看到地球上的孪生子度过了多少年（不足一年的部分也计入）？`,
       ),
       answer: N,
       unit: "",

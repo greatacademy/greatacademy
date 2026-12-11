@@ -1374,7 +1374,7 @@ function bands(): string {
       ],
       dashed: true,
     },
-    { kind: "label", at: [4.5, 5], text: "Eg", dir: "e" },
+    { kind: "label", at: [4.5, 5], text: 'E<tspan font-size="9" dy="3">g</tspan>', dir: "e" },
     {
       kind: "line",
       points: [
@@ -1383,15 +1383,15 @@ function bands(): string {
       ],
       dashed: true,
     },
-    { kind: "label", at: [7.5, 3.5], text: "Eg", dir: "e" },
+    { kind: "label", at: [7.5, 3.65], text: 'E<tspan font-size="9" dy="3">g</tspan>', dir: "e" },
   ];
   return graph({ xMax: 10, xStep: 1, yMin: 0, yMax: 9, yStep: 1, xName: "", yName: "E", xLabelEvery: 100, yLabelEvery: 100 }, marks);
 }
 
 const bandsFigure = fig(
   bands(),
-  "Energy bands of three solids side by side, filled states shaded. A: one band only partly filled. B: a full lower band and an empty upper band with a wide gap Eg between them. C: the same but with a narrow gap Eg.",
-  "并排画出三种固体的能带，已填充的状态涂阴影。A：只有一个部分填充的能带。B：满的下能带和空的上能带，两者之间是宽能隙 Eg。C：同样如此，但能隙 Eg 很窄。",
+  "Energy bands of three solids side by side, filled states shaded. A: one band only partly filled. B: a full lower band and an empty upper band with a wide gap E_g between them. C: the same but with a narrow gap E_g.",
+  "并排画出三种固体的能带，已填充的状态涂阴影。A：只有一个部分填充的能带。B：满的下能带和空的上能带，两者之间是宽能隙 E_g。C：同样如此，但能隙 E_g 很窄。",
 );
 
 const bandFacts: readonly Fact[] = [
@@ -3239,7 +3239,7 @@ const curveFigure = fig(
   graph({ xMax: 250, xStep: 25, yMin: 0, yMax: 10, yStep: 1, xName: "A", yName: "B/A (MeV)", xLabelEvery: 2, yLabelEvery: 2 }, [
     { kind: "line", points: Array.from({ length: 48 }, (_, i) => [15 + i * 5, semf(15 + i * 5)] as [number, number]), accent: true },
     { kind: "point", at: [2, 1.11], label: "²H", dir: "e" },
-    { kind: "point", at: [4, 7.07], label: "⁴He", dir: "s" },
+    { kind: "point", at: [4, 7.07], label: "⁴He", dir: "e" },
     { kind: "point", at: [56, 8.79], label: "⁵⁶Fe", dir: "n" },
     { kind: "point", at: [238, 7.57], label: "²³⁸U", dir: "n" },
   ]),

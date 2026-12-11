@@ -2138,16 +2138,20 @@ const prismFigure = (A: number, D: number, spread: boolean) => {
       `<path d="M${r2(xx)} ${y} L${r2(red[0])} ${r2(red[1])}" stroke-width="1.5"/>`,
       `<path d="M${r2(xx)} ${y} L${r2(violet[0])} ${r2(violet[1])}" stroke-width="1.5" stroke-dasharray="4 3"/>`,
       label(red[0] + 4, red[1] - 4, "red", "start"),
-      label(violet[0] + 4, violet[1] + 12, "violet", "start"),
+      violet[0] > 290 ? label(violet[0] - 4, violet[1] + 14, "violet", "end") : label(violet[0] + 4, violet[1] + 12, "violet", "start"),
     );
   } else {
     const o = out(d2);
-    const ext: Point = [ex + 1.9 * L * Math.cos(d2), y - 1.9 * L * Math.sin(d2)];
+    // D is marked where the ray leaves: between the emergent ray and a dashed line along the incident direction.
+    const [c, sn] = [Math.cos(d2), Math.sin(d2)];
+    const ext: Point = [xx + 0.7 * L * c, y - 0.7 * L * sn];
+    const r = 34;
     parts.push(
       `<path d="M${r2(xx)} ${y} L${r2(o[0])} ${r2(o[1])}" stroke-width="1.5"/>`,
-      arrowHead(o[0], o[1], Math.cos(d2), Math.sin(d2)),
-      `<path d="M${r2(ex)} ${y} L${r2(ext[0])} ${r2(ext[1])}" stroke-width="1" stroke-dasharray="4 3"/>`,
-      label(xx + 70, y - 6, "D", "start"),
+      arrowHead(o[0], o[1], c, sn),
+      `<path d="M${r2(xx)} ${y} L${r2(ext[0])} ${r2(ext[1])}" stroke-width="1" stroke-dasharray="4 3"/>`,
+      `<path d="M${r2(xx + r * c)} ${r2(y - r * sn)} A${r} ${r} 0 0 1 ${r2(xx + r * c)} ${r2(y + r * sn)}" stroke-width="1"/>`,
+      label(xx + r + 5, y + 4, "D", "start"),
     );
   }
   return fig(
@@ -3406,7 +3410,7 @@ $$\\Delta\\theta \\approx \\frac{\\lambda}{Nd}。$$
   ),
   generate(rng) {
     const c = rng.cycle(sharpCases);
-    const w = fq((c.lam * 1e-3) / (c.N * c.d) / 1000);
+    const w = fq((c.lam * 1e-3) / (c.N * c.d));
     return quantityProblem({
       prompt: t(
         `Light of wavelength $${c.lam}\\ \\mathrm{nm}$ falls on $${c.N}$ slits with spacing $${c.d}\\ \\mu\\mathrm{m}$. Find the angle from the centre of the central principal maximum to the first minimum beside it, in radians.`,
@@ -3416,14 +3420,14 @@ $$\\Delta\\theta \\approx \\frac{\\lambda}{Nd}。$$
       unit: "rad",
       mistakes: [
         {
-          value: fq((c.lam * 1e-3) / c.d / 1000),
+          value: fq((c.lam * 1e-3) / c.d),
           why: t(
             "$\\frac{\\lambda}{d}$ is the spacing of the principal maxima; their width is $\\frac{\\lambda}{Nd}$.",
             "$\\frac{\\lambda}{d}$ 是主极大的间隔；它们的宽度是 $\\frac{\\lambda}{Nd}$。",
           ),
         },
         {
-          value: fq((2 * c.lam * 1e-3) / (c.N * c.d) / 1000),
+          value: fq((2 * c.lam * 1e-3) / (c.N * c.d)),
           why: t(
             "$\\frac{2\\lambda}{Nd}$ is the full width, from minimum to minimum; the question asks from the centre.",
             "$\\frac{2\\lambda}{Nd}$ 是两个极小之间的全宽度；题目问的是从中心量起。",
@@ -3436,8 +3440,8 @@ $$\\Delta\\theta \\approx \\frac{\\lambda}{Nd}。$$
           `$\\Delta\\theta = \\frac{\\lambda}{Nd} = \\frac{${c.lam} \\times 10^{-9}}{${c.N} \\times ${c.d} \\times 10^{-6}}\\ \\mathrm{rad} \\approx ${qty(w, "rad")}$。`,
         ),
         t(
-          `The next principal maximum is at about $\\frac{\\lambda}{d} = ${show(fq((c.lam * 1e-3) / c.d / 1000))}\\ \\mathrm{rad}$, $${c.N}$ times farther: the ${c.N - 1} minima fit between. ✓`,
-          `下一个主极大约在 $\\frac{\\lambda}{d} = ${show(fq((c.lam * 1e-3) / c.d / 1000))}\\ \\mathrm{rad}$ 处，远 $${c.N}$ 倍：其间正好容纳 ${c.N - 1} 个极小。✓`,
+          `The next principal maximum is at about $\\frac{\\lambda}{d} = ${show(fq((c.lam * 1e-3) / c.d))}\\ \\mathrm{rad}$, $${c.N}$ times farther: the ${c.N - 1} minima fit between. ✓`,
+          `下一个主极大约在 $\\frac{\\lambda}{d} = ${show(fq((c.lam * 1e-3) / c.d))}\\ \\mathrm{rad}$ 处，远 $${c.N}$ 倍：其间正好容纳 ${c.N - 1} 个极小。✓`,
         ),
       ),
     });

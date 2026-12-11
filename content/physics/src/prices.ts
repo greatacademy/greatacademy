@@ -769,7 +769,7 @@ export const PRICES: Readonly<Record<string, number>> = {
   "neutrino-oscillations": 11,
   "quantum-zeno-effect": 14,
   "positronium-and-exotic-atoms": 12,
-  "twin-paradox": 13,
+  "twin-paradox": 14,
   "pair-production-and-annihilation": 11,
   "franck-hertz-experiment": 13,
   "hydrogen-like-ions": 11,

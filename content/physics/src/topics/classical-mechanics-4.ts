@@ -1127,16 +1127,16 @@ $$v_y = ${sh(vy0)} + (${sh(-((q * B) / m) * dx)}) \\approx ${qv(vy, "m/s")}.$$`,
 
 /** kickCases are a particle, a magnetic flux in mWb through a long solenoid, and the particle's distance from its axis in cm. */
 const kickCases: readonly (readonly [Particle, number, number])[] = [
-  ["e", 1, 5],
-  ["e", 0.5, 2],
-  ["e", 2, 10],
+  ["e", 0.002, 5],
+  ["e", 0.001, 2],
+  ["e", 0.004, 10],
   ["p", 10, 3],
   ["p", 5, 1],
   ["a", 20, 4],
-  ["e", 0.1, 1],
+  ["e", 0.0005, 1],
   ["p", 50, 5],
   ["a", 8, 2],
-  ["e", 0.05, 3],
+  ["e", 0.003, 3],
   ["p", 1, 0.5],
   ["a", 30, 10],
 ];

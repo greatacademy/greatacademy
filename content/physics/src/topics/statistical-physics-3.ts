@@ -287,8 +287,8 @@ $$\\left(\\frac{\\partial S}{\\partial P}\\right)_T = -\\left(\\frac{\\partial V
     const Q = T * dS;
     const S = what === "S";
     const given = t(
-      `Its molar volume is $${s(V, 2)}\\ \\mathrm{m^3/mol}$ and its thermal expansion coefficient $${s(beta, 2)}\\ \\mathrm{K^{-1}}$.`,
-      `它的摩尔体积为 $${s(V, 2)}\\ \\mathrm{m^3/mol}$，体膨胀系数为 $${s(beta, 2)}\\ \\mathrm{K^{-1}}$。`,
+      `Its molar volume is $${s(V, 3)}\\ \\mathrm{m^3/mol}$ and its thermal expansion coefficient $${s(beta, 3)}\\ \\mathrm{K^{-1}}$.`,
+      `它的摩尔体积为 $${s(V, 3)}\\ \\mathrm{m^3/mol}$，体膨胀系数为 $${s(beta, 3)}\\ \\mathrm{K^{-1}}$。`,
     );
     return ask(
       t(
@@ -2679,7 +2679,7 @@ const staircaseFigure = fig(
     { kind: "label", at: [0.7, 1.5], text: "3/2", dir: "n" },
     { kind: "label", at: [2.6, 2.5], text: "5/2", dir: "n" },
     { kind: "label", at: [3.9, 3.5], text: "7/2", dir: "n" },
-    { kind: "label", at: [1.95, 2], text: "θᵣ", dir: "w" },
+    { kind: "label", at: [2.05, 1.85], text: "θᵣ", dir: "e" },
     { kind: "label", at: [3.8, 3], text: "θᵥ", dir: "w" },
   ]),
   "A sketch of the molar heat capacity at constant volume of hydrogen gas, in units of R, against the base-ten logarithm of the temperature. It sits at 3/2 at low temperature, climbs to 5/2 around the rotational temperature, near 100 K, stays flat, then climbs towards 7/2 around the vibrational temperature of several thousand kelvin. Dashed lines mark 3/2, 5/2 and 7/2.",

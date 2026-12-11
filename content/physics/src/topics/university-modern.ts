@@ -967,7 +967,7 @@ $$\\tau = ${f.T} \\times \\sqrt{1 - ${f.beta}^{2}} \\approx ${sq(tau, "µs")}.$$
 
 /** spacetime draws a spacetime diagram with x across and ct up, both in the same unit, and the light line from the origin dashed. */
 const spacetime = (marks: Parameters<typeof graph>[1]): string =>
-  graph({ xMax: 4, xStep: 1, yMin: 0, yMax: 4, yStep: 1, xName: "x", yName: "ct" }, [
+  graph({ xMax: 6, xStep: 1, yMin: 0, yMax: 4, yStep: 1, xName: "x", yName: "ct" }, [
     {
       kind: "line",
       points: [
@@ -981,7 +981,7 @@ const spacetime = (marks: Parameters<typeof graph>[1]): string =>
 
 const eventsFigure = fig(
   spacetime([
-    { kind: "point", at: [0, 0], label: "O", dir: "ne" },
+    { kind: "point", at: [0, 0], label: "O", dir: "nw" },
     { kind: "point", at: [1, 3], label: "A", dir: "e" },
     { kind: "point", at: [3, 1], label: "B", dir: "e" },
     { kind: "point", at: [2, 2], label: "C", dir: "se" },

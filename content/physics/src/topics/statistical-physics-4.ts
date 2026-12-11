@@ -299,8 +299,8 @@ In this lesson you find spin temperatures from populations, trace the entropy of
 const radTemps: readonly (readonly [string, string, number])[] = [
   ["a room", "房间", 300],
   ["a furnace", "炉膛", 1500],
-  ["the Sun's surface", "太阳表面", 5778],
-  ["a hot star's surface", "炽热恒星的表面", 30000],
+  ["the Sun's surface layers", "太阳表面层", 5778],
+  ["a hot star's surface layers", "炽热恒星的表面层", 30000],
   ["the solar corona", "日冕", 1e6],
   ["the Sun's core", "太阳核心", 1.57e7],
   ["the centre of a massive star", "大质量恒星的中心", 4e7],

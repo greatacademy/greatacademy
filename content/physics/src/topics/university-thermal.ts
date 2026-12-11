@@ -332,7 +332,7 @@ $$P = \\frac{Q}{t} = \\frac{kA\\,\\Delta T}{L}，$$
     const P = (c.k * A * dT) / (L / 1000);
     return {
       prompt: t(
-        `Heat flows through ${what.en} of ${c.name.en}, with $k = ${c.k}\\ \\mathrm{W/(m \\cdot K)}$, of area $${A}\\ \\mathrm{m^2}$ and thickness $${L}\\ \\mathrm{mm}$. One face is $${dT}\\ \\mathrm{K}$ warmer than the other. At what rate is heat conducted through it?`,
+        `Heat flows through ${what.en} (${c.name.en}), with $k = ${c.k}\\ \\mathrm{W/(m \\cdot K)}$, of area $${A}\\ \\mathrm{m^2}$ and thickness $${L}\\ \\mathrm{mm}$. One face is $${dT}\\ \\mathrm{K}$ warmer than the other. At what rate is heat conducted through it?`,
         `热量通过${what["zh-CN"]}（${c.name["zh-CN"]}），$k = ${c.k}\\ \\mathrm{W/(m \\cdot K)}$，面积为 $${A}\\ \\mathrm{m^2}$，厚 $${L}\\ \\mathrm{mm}$。一面比另一面高 $${dT}\\ \\mathrm{K}$。热传导的速率是多少？`,
       ),
       answer: P,

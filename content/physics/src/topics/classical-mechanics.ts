@@ -3611,7 +3611,7 @@ $$U_{\\text{eff}}(r) = \\frac{L^2}{2mr^2} + U(r), \\qquad \\text{引力时 } U =
 /** ueffCurve is the effective potential 1/r² − 2/r of gravity, scaled so that its minimum is −1 at r = 1. */
 const ueffCurve = (r: number): number => 1 / (r * r) - 2 / r;
 const ueffFigure = fig(
-  graph({ xMax: 5, xStep: 0.5, yMin: -1.5, yMax: 1.5, yStep: 0.5, xName: "r", yName: "U", xLabelEvery: 10, yLabelEvery: 10 }, [
+  graph({ xMax: 5, xStep: 0.5, yMin: -1.5, yMax: 1.5, yStep: 0.5, xName: "r", yName: "U", xLabelEvery: 100, yLabelEvery: 100 }, [
     {
       kind: "line",
       points: Array.from({ length: 301 }, (_, i) => 0.42 + (4.58 * i) / 300).map((r) => [r, ueffCurve(r)] as [number, number]),

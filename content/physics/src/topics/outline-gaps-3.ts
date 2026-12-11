@@ -2120,8 +2120,8 @@ $$\\bar n = \\frac{1}{e^{hf/kT} - 1}.$$
     const lamText = lam >= 1e6 ? qv(lam / 1e6, "mm") : lam >= 1e4 ? qv(lam / 1e3, "µm") : qv(lam, "nm");
     return {
       prompt: t(
-        `Radiation in equilibrium at $${qv(T, "K")}$: what is the mean number of photons in one mode of wavelength $${lamText}$?`,
-        `处在 $${qv(T, "K")}$ 热平衡中的辐射：波长为 $${lamText}$ 的一个模式中平均有多少个光子？`,
+        `Radiation in equilibrium at $${qv(T, "K", 4)}$: what is the mean number of photons in one mode of wavelength $${lamText}$?`,
+        `处在 $${qv(T, "K", 4)}$ 热平衡中的辐射：波长为 $${lamText}$ 的一个模式中平均有多少个光子？`,
       ),
       answer: n,
       unit: "",
@@ -2694,7 +2694,7 @@ export const nuclearShellModelAndNuclearSpin: TopicDef = {
 /** heights are heights in m with what they are, in both languages. */
 const heights = [
   [22.5, "the Harvard tower of Pound and Rebka's experiment", "庞德和雷布卡实验中的哈佛塔楼"],
-  [0.33, "a step of 33 cm, measured with optical clocks in 2010", "2010 年用光钟测量的 33 cm 高度差"],
+  [0.33, "the upper of two optical clocks compared in 2010", "2010 年比较的两台光钟中较高的一台"],
   [74, "a 74 m tower", "74 m 高的塔"],
   [443, "the top of the Empire State Building", "帝国大厦楼顶"],
   [632, "the top of the Shanghai Tower", "上海中心大厦顶部"],
