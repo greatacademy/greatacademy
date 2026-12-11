@@ -87,6 +87,7 @@ topic changes-of-state-in-daily-life absorbs-or-gives-out-heat name-the-change-o
 topic charles-and-gay-lussacs-laws constant-pressure-gas constant-volume-gas v-t-and-p-t-graphs
 topic chasing-and-meeting braking-to-avoid-a-collision greatest-separation-before-catching-up time-to-catch-up
 topic chemical-equilibrium-and-equilibrium-constant degree-of-dissociation equilibrium-constant-from-gibbs-free-energy van-t-hoff-equation
+topic circuit-design-middle circuits-from-requirements devices-that-work-together-or-apart two-switches-for-one-device
 topic circuit-faults-middle faults-of-two-lamps-in-parallel faults-of-two-lamps-in-series finding-a-break-with-a-voltmeter
 topic circular-motion-in-a-magnetic-field how-radius-and-period-change period-of-the-circle radius-of-the-circle
 topic clausius-clapeyron-and-phase-diagrams boiling-point-at-another-pressure slope-of-a-phase-boundary vapor-pressure-and-temperature
@@ -121,6 +122,8 @@ topic coupled-oscillators normal-frequencies-of-coupled-pendulums normal-frequen
 topic critical-exponents mean-field-magnetization-near-the-critical-point order-parameter-from-its-exponent susceptibility-near-the-critical-point
 topic current-and-ammeter-middle current-in-series-and-parallel reading-an-ammeter using-an-ammeter
 topic current-and-magnetism-middle electromagnets-and-relays oersted-experiment poles-of-a-solenoid
+topic current-through-the-body-middle current-through-the-body residual-current-and-the-leakage-protector the-test-pens-resistor
+topic current-voltage-resistance-experiment-middle data-from-the-ohms-law-experiments limits-of-the-ohms-law-experiment rheostat-setting-for-the-preset-voltage
 topic cyclic-coordinates-and-conserved-momenta angular-speed-from-a-conserved-momentum bead-on-a-freely-turning-rod finding-cyclic-coordinates
 topic cyclotron frequency-of-a-cyclotron maximum-energy-from-a-cyclotron turns-in-a-cyclotron
 topic damped-and-driven-oscillations amplitude-decay-with-damping damping-constant-from-a-graph resonance-and-the-q-factor
@@ -182,10 +185,12 @@ topic electric-field-of-continuous-charge-distributions field-of-a-charged-rod f
 topic electric-field-strength field-of-a-point-charge field-strength-from-force superposing-fields
 topic electric-motors-middle force-on-a-current-in-a-field how-a-motor-works power-of-a-motor
 topic electric-potential change-in-potential-energy potential-from-potential-energy work-by-the-field
+topic electric-vehicles-middle current-drawn-by-a-vehicles-motor energy-stored-in-a-vehicle-battery range-of-an-electric-vehicle
 topic electrical-energy-middle electrical-work power-from-meter-flashes reading-an-electricity-meter
 topic electrical-power electrical-power-formulas kilowatt-hours rated-and-actual-power
 topic electrical-power-middle power-from-voltage-and-current rated-and-actual-power-middle which-lamp-is-brighter
 topic electricity-costs-middle cost-of-running-appliances energy-saved-by-led standby-energy
+topic electromagnet-and-spring-middle electromagnets-and-scales friction-on-a-body-near-an-electromagnet spring-above-an-electromagnet
 topic electromagnet-strength-middle more-or-fewer-paper-clips the-paper-clip-experiment which-electromagnet-is-stronger
 topic electromagnetic-induction-middle the-generator when-is-a-current-induced which-electromagnetic-principle
 topic electromagnetic-waves-middle electromagnetic-wave-facts sending-information wavelength-and-frequency
@@ -264,6 +269,7 @@ topic friction acceleration-against-friction sliding-friction static-friction
 topic friction-as-the-pull-grows direction-of-static-friction friction-for-a-given-pull friction-from-spring-scale-readings
 topic friction-middle friction-from-a-steady-pull increase-or-reduce-friction what-sliding-friction-depends-on
 topic fuel-cells-and-batteries efficiency-of-a-fuel-cell voltage-from-gibbs-free-energy voltage-of-a-cell-at-another-temperature
+topic fuel-value-experiment-middle heat-value-by-comparing-two-fuels heat-value-from-the-fuel-experiment setting-up-the-fuel-experiment
 topic fuses-and-overload-middle choosing-a-fuse most-power-a-circuit-takes
 topic fusion-in-the-sun flux-of-solar-neutrinos hydrogen-burned-each-second lifetime-of-a-star-on-hydrogen
 topic gamow-theory-of-alpha-decay lifetimes-of-two-alpha-emitters probability-of-escape-per-collision the-gamow-factor
@@ -421,6 +427,7 @@ topic hydrogen-quantum-numbers allowed-quantum-numbers counting-states-and-angul
 topic hydrogen-radial-wave-functions mean-radius-of-a-hydrogen-state potential-and-kinetic-energy-in-hydrogen radial-nodes-of-hydrogen-states
 topic hydrogen-spectrum-and-the-balmer-series kinds-of-spectra lines-of-other-series the-balmer-formula
 topic hyperfine-structure-and-the-21-cm-line hyperfine-splitting-of-an-s-state populations-of-the-hyperfine-levels velocities-from-the-21-cm-line
+topic i-u-graphs-in-circuits-middle lamp-and-resistor-in-parallel-from-graphs lamp-and-resistor-in-series-at-a-given-current lamp-and-resistor-in-series-on-a-given-source
 topic ideal-gas-law combined-gas-law ideal-gas-equation number-of-molecules-in-a-gas
 topic identical-particles-and-exchange exchange-force-in-a-box identical-particles-in-a-box symmetry-under-exchange
 topic images-by-a-convex-lens focal-length-from-an-equal-image nature-of-the-image where-the-real-image-forms
@@ -429,6 +436,7 @@ topic impulse-by-integration impulse-from-a-force-time-graph impulse-of-a-varyin
 topic inaccurate-thermometers-middle reading-of-a-faulty-thermometer-middle true-temperature-from-a-faulty-thermometer-middle where-a-faulty-thermometer-is-right-middle
 topic inclined-planes-middle force-on-a-smooth-slope-middle friction-on-a-slope-middle uses-of-inclined-planes-middle
 topic inductance-and-rl-circuits current-in-an-rl-circuit energy-in-an-inductor inductance-of-a-solenoid
+topic induction-experiment-middle conclusions-from-the-induction-experiment deflection-direction-in-the-induction-experiment deflection-size-in-the-induction-experiment
 topic induction-graphs direction-of-the-induced-current emf-from-a-flux-time-graph emf-while-a-loop-crosses-a-field
 topic inductors-just-after-switching current-in-an-inductor-long-after-closing currents-just-after-closing-an-rl-circuit emf-of-an-inductor-when-the-switch-opens
 topic inertia-in-daily-life-middle inertia-at-work where-a-dropped-body-lands which-way-it-lurches
@@ -457,6 +465,7 @@ topic ladder-operators ladder-operator-algebra spread-of-an-oscillator-state swi
 topic lagrange-multipliers-and-constraint-forces leaving-a-smooth-hemisphere tension-from-a-multiplier tension-in-an-atwood-machine
 topic lagrangian-equations-of-motion atwood-machine-with-a-heavy-pulley bead-on-a-rotating-hoop equation-of-motion-from-a-lagrangian
 topic lagrangian-of-a-charged-particle canonical-momentum-of-a-charge kick-from-a-collapsing-field velocity-from-the-conserved-canonical-momentum
+topic lamp-with-a-series-resistor-middle lamp-and-resistor-in-parallel power-wasted-in-a-series-resistor series-resistor-for-a-lamp
 topic landau-levels energy-of-a-landau-level filling-factor-of-landau-levels spacing-of-landau-levels
 topic laplaces-equation-in-spherical-coordinates legendre-polynomials potential-inside-a-sphere-from-its-surface potential-outside-a-sphere-from-its-surface
 topic lasers-and-stimulated-emission laser-photons-and-power populations-in-thermal-equilibrium stimulated-emission-and-population-inversion
@@ -513,6 +522,7 @@ topic mechanical-energy-middle energy-change-in-motion pendulums-and-roller-coas
 topic meeting-and-catching-up-middle time-to-catch-up time-to-meet where-they-meet
 topic melting-and-solidifying crystal-or-amorphous melting-absorbs-solidifying-releases reading-a-melting-curve
 topic melting-experiment-middle ice-and-water-together-middle melting-experiment-setup-middle state-at-a-given-temperature-middle
+topic meter-ranges-middle choosing-a-meter-range two-ammeters-with-the-same-deflection two-voltmeters-with-the-same-deflection
 topic method-of-images a-charge-near-a-grounded-plane charge-induced-on-a-grounded-plane image-in-a-grounded-sphere
 topic michelson-interferometer index-of-a-gas-from-fringes mirror-displacement-from-fringes wavelength-from-counted-fringes
 topic microscopes-and-telescopes-middle magnification-of-a-microscope-middle objective-and-eyepiece-middle telescope-focal-lengths-middle
@@ -605,6 +615,7 @@ topic power power-force-and-speed power-from-work-and-time power-of-lifting
 topic power-in-ac-circuits average-power-in-a-series-rlc-circuit bandwidth-of-a-resonance power-factor-of-a-series-rlc-circuit
 topic power-middle power-from-force-and-speed power-from-work-and-time what-power-means
 topic power-of-people-and-machines-middle estimating-power-middle power-climbing-floors-middle pump-time-from-power-middle
+topic power-range-of-a-circuit-middle fixed-resistors-power-range power-range-within-meter-limits the-rheostats-power-in-series
 topic power-transmission power-lost-in-transmission-lines raising-the-transmission-voltage step-up-and-step-down
 topic poynting-theorem-and-energy-flow energy-flow-into-a-charging-capacitor energy-flow-into-a-resistor the-poynting-vector
 topic pressure force-from-pressure pressure-from-force-and-area pressure-under-a-weight
@@ -705,6 +716,8 @@ topic snells-law angle-of-refraction refractive-index-from-angles towards-or-awa
 topic solar-energy-middle fuel-saved-by-solar-heating output-of-a-solar-panel solar-water-heater
 topic solids-and-liquids crystals-and-amorphous-solids surface-tension wetting-capillarity-and-liquid-crystals
 topic spacetime-interval-and-proper-time proper-time-from-the-interval spacetime-diagrams spacetime-interval
+topic special-lamp-power-measurements-middle lamp-power-with-ammeters-and-a-known-resistor lamp-power-with-the-voltmeter-across-the-rheostat lamp-power-with-voltmeters-and-a-known-resistor
+topic special-resistance-measurements-middle resistance-with-a-voltmeter-and-a-known-resistor resistance-with-an-ammeter-and-a-known-resistor resistance-with-an-ammeter-and-a-shorting-switch
 topic specific-heat-experiment-middle setting-up-the-heating-experiment specific-heat-from-a-heater specific-heat-from-heating-times
 topic specific-heat-middle comparing-heating-curves heat-from-specific-heat uses-of-specific-heat
 topic specular-and-diffuse-reflection seeing-by-reflected-light specular-or-diffuse
@@ -728,6 +741,7 @@ topic straight-line-propagation light-sources pinhole-image-size straight-reflec
 topic stress-strain-and-youngs-modulus extension-from-youngs-modulus stress-and-strain youngs-modulus-from-a-graph
 topic sublimation-and-deposition sublimation-or-deposition uses-of-sublimation
 topic superposition-and-interference constructive-or-destructive frequency-for-interference overlapping-pulses
+topic supply-voltage-from-two-states-middle supply-voltage-from-a-u-i-graph supply-voltage-from-the-middle-and-the-end supply-voltage-from-two-slider-positions
 topic switches-in-circuits-middle adding-a-parallel-branch meters-when-a-switch-closes shorting-a-resistor-with-a-switch
 topic systems-with-mass-flow cart-gaining-or-losing-mass force-to-keep-a-conveyor-moving power-to-load-a-conveyor
 topic tangential-and-centripetal-acceleration acceleration-when-speeding-up-round-a-circle angle-between-acceleration-and-velocity total-acceleration-on-a-curve
