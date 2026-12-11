@@ -1,6 +1,6 @@
 import type { CompiledCourse, CompiledSubject, Graph, GraphPassage, GraphTopic, WeightedEdge } from "./compile.ts";
 import type { Text } from "./text.ts";
-import type { ConversationDef, CourseDef, CriterionSpec, ItemDef, SequenceDef } from "./types.ts";
+import type { ConversationDef, CourseDef, CourseRequirement, CriterionSpec, ItemDef, ReferenceDef, SequenceDef } from "./types.ts";
 
 /** ManifestTopic is what serving a subject needs of a topic without its generators. */
 export interface ManifestTopic extends GraphTopic {
@@ -44,6 +44,8 @@ export interface SubjectManifest {
   readonly sequences?: readonly SequenceDef[];
   /** items are the subject's items kept by heart, whole: they are plain data. */
   readonly items?: readonly ItemDef[];
+  /** references are the pages its courses may offer beside a problem, whole. */
+  readonly references?: readonly ReferenceDef[];
 }
 
 /** CourseListing is what a list of courses shows of a course. */
@@ -56,6 +58,8 @@ export interface CourseListing {
   readonly buildsOn: readonly string[];
   /** retired marks a course no longer offered to new learners. */
   readonly retired?: boolean;
+  /** requires lists the courses of other subjects the course assumes. */
+  readonly requires: readonly CourseRequirement[];
   readonly topicCount: number;
   readonly xp: number;
 }
@@ -91,6 +95,8 @@ export interface SubjectCatalog {
   readonly sequences: readonly SequenceDef[];
   /** items are the subject's items kept by heart, by id in the order declared. */
   readonly items: ReadonlyMap<string, ItemDef>;
+  /** references are the pages its courses may offer beside a problem, by id. */
+  readonly references: ReadonlyMap<string, ReferenceDef>;
 }
 
 /** subjectManifest writes a compiled subject as a manifest. */
@@ -122,6 +128,7 @@ export function subjectManifest(subject: CompiledSubject): SubjectManifest {
     ...(subject.def.conversations?.length && { conversations: subject.def.conversations }),
     ...(subject.def.sequences?.length && { sequences: subject.def.sequences }),
     ...(subject.items.size > 0 && { items: [...subject.items.values()] }),
+    ...(subject.def.references?.length && { references: subject.def.references }),
   };
 }
 
@@ -143,6 +150,7 @@ export function subjectListing(manifest: SubjectManifest): SubjectListing {
       ...(c.def.group && { group: c.def.group }),
       buildsOn: c.def.buildsOn ?? [],
       ...(c.def.retired && { retired: true }),
+      requires: c.def.requires ?? [],
       topicCount: c.topics.length,
       xp: c.topics.reduce((sum, id) => sum + xp.get(id)!, 0),
     })),
@@ -184,5 +192,6 @@ export function readManifest(manifest: SubjectManifest): SubjectCatalog {
     conversations: new Map((manifest.conversations ?? []).map((c) => [c.id, c])),
     sequences: manifest.sequences ?? [],
     items: new Map((manifest.items ?? []).map((i) => [i.id, i])),
+    references: new Map((manifest.references ?? []).map((r) => [r.id, r])),
   };
 }

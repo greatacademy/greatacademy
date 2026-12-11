@@ -597,6 +597,20 @@ describe("judged topics", () => {
     expect(listing.criteria).toEqual([criterion]);
   });
 
+  it("carries a course's requirements into its listing and the references into the manifest", () => {
+    const ref = { id: "r", title: same("R"), body: same("$g$") };
+    const requires = [{ subject: "math", course: "m", alongside: true }];
+    const manifest = subjectManifest(
+      compileSubject({ ...subject([topic("a")], [course(["a"], { requires, references: ["r"] })]), references: [ref] }),
+    );
+    expect(subjectListing(manifest).courses[0]?.requires).toEqual(requires);
+    expect(readManifest(manifest).references.get("r")).toEqual(ref);
+    expect(readManifest(manifest).courses.get("c")?.def.references).toEqual(["r"]);
+    const bare = subjectManifest(compileSubject(subject([topic("a")], [course(["a"])])));
+    expect(bare.references).toBeUndefined();
+    expect(subjectListing(bare).courses[0]?.requires).toEqual([]);
+  });
+
   it("checks criteria, and that a criterion shared by topics is the same", () => {
     const bad = { ...criterion, id: "Bad", question: "State the point." };
     expect(errors(subject([topic("a", { criteria: [bad, bad] })]))).toEqual([

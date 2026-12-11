@@ -9,6 +9,7 @@ import { useI18n } from "../lib/i18n.tsx";
 import { learning, timeZone } from "../lib/rpc.ts";
 import { useCatalog } from "../lib/subject.tsx";
 import { field } from "./AuthForm.tsx";
+import { CourseRequirements } from "./CourseRequirements.tsx";
 import { Markdown } from "./Markdown.tsx";
 import { Bar, Button, ErrorNote, Spinner } from "./ui.tsx";
 
@@ -108,6 +109,7 @@ export function CourseCatalog({
                     <div className="text-xs text-muted">
                       {c.topicCount} {m.topics} · {c.xp} XP
                     </div>
+                    <CourseRequirements requires={c.requires} compact />
                     <div className="mt-auto flex flex-wrap items-center gap-3 pt-2">
                       {c.id === current ? (
                         <span className="text-sm font-medium text-accent">{m.currentCourse}</span>
@@ -135,6 +137,7 @@ export function CourseCatalog({
                     <ArrowRight size={18} className="mt-0.5 shrink-0 text-muted transition group-hover:text-accent" />
                   </div>
                   <Markdown source={tx(c.description)} className="line-clamp-2 text-sm text-muted" />
+                  <CourseRequirements requires={c.requires} compact plain />
                   {stats ? (
                     <div className="mt-auto space-y-1.5 pt-1">
                       <Bar value={stats.total ? stats.learned / stats.total : 0} />

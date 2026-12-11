@@ -11,6 +11,9 @@ service CatalogService {
   rpc ListCourses(ListCoursesRequest) returns (ListCoursesResponse);
   // GetCourse returns one course with its outline.
   rpc GetCourse(GetCourseRequest) returns (GetCourseResponse);
+  // ListReferences returns the references a course offers beside its problems,
+  // such as a table of constants or an equation sheet, in order.
+  rpc ListReferences(ListReferencesRequest) returns (ListReferencesResponse);
 }
 
 message ListCoursesRequest {}
@@ -65,6 +68,36 @@ message Course {
   // retired marks a course no longer offered to new learners: its learners
   // keep it, catalogs leave it out for everyone else, and ChooseCourse refuses it.
   bool retired = 11;
+  // requires lists the courses of other subjects the course assumes, such as
+  // the mathematics a physics course uses. Enrolling is never refused for them.
+  repeated CourseRequirement requires = 12;
+}
+
+// CourseRequirement is a course of another subject that a course assumes.
+// Only courses of subjects on offer are listed.
+message CourseRequirement {
+  string subject_id = 1;
+  ga.common.v1.Text subject_title = 2;
+  string course_id = 3;
+  ga.common.v1.Text course_title = 4;
+  // alongside marks a course that may be taken at the same time rather than before.
+  bool alongside = 5;
+}
+
+message ListReferencesRequest {
+  string course_id = 1;
+}
+
+message ListReferencesResponse {
+  repeated Reference references = 1;
+}
+
+// Reference is a page a learner may open beside a problem: a title, and a body
+// in Markdown with TeX.
+message Reference {
+  string id = 1;
+  ga.common.v1.Text title = 2;
+  ga.common.v1.Text body = 3;
 }
 
 message Unit {

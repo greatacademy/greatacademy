@@ -441,6 +441,18 @@ ruby rt {
   }
 }
 
+/* A panel beside a task, such as its references, keeps the task clear of it: to its left on a wide screen, and able to
+   scroll above it on a phone, where it covers the lower part of the screen. */
+html[data-aside] main {
+  padding-bottom: 60dvh;
+}
+@media (width >= 64rem) {
+  html[data-aside] main {
+    margin-right: 29rem;
+    padding-bottom: 6rem;
+  }
+}
+
 /* paper is the page's own ground, dots and all, for a band that stays put while the page scrolls under it. */
 @utility paper {
   background-color: var(--color-page);

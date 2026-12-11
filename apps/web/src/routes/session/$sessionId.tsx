@@ -35,7 +35,7 @@ import {
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { createFileRoute, Link, useRouter } from "@tanstack/react-router";
 import { useWindowVirtualizer } from "@tanstack/react-virtual";
-import { type ReactNode, useEffect, useLayoutEffect, useRef, useState } from "react";
+import { createContext, type ReactNode, useCallback, useContext, useEffect, useLayoutEffect, useRef, useState } from "react";
 
 import { AnswerInput, checkedByKey } from "../../components/AnswerInput.tsx";
 import { RecallMissed, RecallNext, RecallReviews } from "../../components/ByHeartItems.tsx";
@@ -46,6 +46,7 @@ import { LoadError } from "../../components/LoadError.tsx";
 import { Markdown } from "../../components/Markdown.tsx";
 import { PassageCard } from "../../components/PassageCard.tsx";
 import { AnswerText, ProblemPrompt } from "../../components/Problem.tsx";
+import { ReferencesButton, ReferencesPanel, useReferences } from "../../components/ReferencesPanel.tsx";
 import { type ReportPlace, ReportProblem } from "../../components/ReportProblem.tsx";
 import { ReadAloud, Sounds } from "../../components/Sounds.tsx";
 import { SpeechFlow } from "../../components/SpeechFlow.tsx";
@@ -162,6 +163,11 @@ function Player() {
   }, [loaded.data, session]);
   const subject = useSubjectOfCourse(session?.courseId);
   useShowSubject(subject?.id);
+  // The references the course offers open beside a question; the bar's button opens them.
+  const references = useReferences(session?.courseId).data ?? [];
+  const [referring, setReferring] = useState(false);
+  const toggleReferences = useCallback(() => setReferring((r) => !r), []);
+  const closeReferences = useCallback(() => setReferring(false), []);
   // A finished task's result, or an essay handed in, opens at its top, its headline in view.
   const ending = session?.step.case === "result" || session?.step.case === "submitted";
   useEffect(() => {
@@ -186,45 +192,52 @@ function Player() {
   const question = session.step.case === "question" ? session.step.value : undefined;
   const key = question ? `${session.id}:${question.index}:${question.problem?.part ?? 0}` : session.id;
   const header = <PlayerHeader session={session} subject={subject} />;
+  const asides = question && references.length > 0 ? { open: referring, toggle: toggleReferences } : null;
   return (
     <div data-subject={subject.id} className="mx-auto max-w-3xl">
-      {session.step.case === "result" ? (
-        <div className="space-y-6">
-          <SessionBar subject={subject} learner={learner} />
-          {header}
-          <ResultView session={session} result={session.step.value} learner={learner} fresh={fresh} />
-        </div>
-      ) : session.step.case === "submitted" ? (
-        <div className="space-y-6">
-          <SessionBar subject={subject} />
-          {header}
-          <SubmittedView session={session} submitted={session.step.value} onJudged={moveTo} />
-        </div>
-      ) : question?.sheet ? (
-        <QuizFlow key={key} session={session} subject={subject} header={header} question={question} onSession={moveTo} />
-      ) : question ? (
-        <StepsFlow
-          key={session.id}
-          session={session}
-          subject={subject}
-          header={header}
-          question={question}
-          pending={pending}
-          onAnswered={(feedback, next, response, item) => {
-            keep(next);
-            if (feedback) setPending({ feedback, next, response, ...(item && { item }) });
-            else moveTo(next);
-          }}
-          onContinue={() => {
-            if (!pending) return;
-            moveTo(pending.next);
-            setPending(undefined);
-          }}
-        />
-      ) : null}
+      <AsideContext.Provider value={asides}>
+        {session.step.case === "result" ? (
+          <div className="space-y-6">
+            <SessionBar subject={subject} learner={learner} />
+            {header}
+            <ResultView session={session} result={session.step.value} learner={learner} fresh={fresh} />
+          </div>
+        ) : session.step.case === "submitted" ? (
+          <div className="space-y-6">
+            <SessionBar subject={subject} />
+            {header}
+            <SubmittedView session={session} submitted={session.step.value} onJudged={moveTo} />
+          </div>
+        ) : question?.sheet ? (
+          <QuizFlow key={key} session={session} subject={subject} header={header} question={question} onSession={moveTo} />
+        ) : question ? (
+          <StepsFlow
+            key={session.id}
+            session={session}
+            subject={subject}
+            header={header}
+            question={question}
+            pending={pending}
+            onAnswered={(feedback, next, response, item) => {
+              keep(next);
+              if (feedback) setPending({ feedback, next, response, ...(item && { item }) });
+              else moveTo(next);
+            }}
+            onContinue={() => {
+              if (!pending) return;
+              moveTo(pending.next);
+              setPending(undefined);
+            }}
+          />
+        ) : null}
+      </AsideContext.Provider>
+      {asides?.open && <ReferencesPanel references={references} onClose={closeReferences} />}
     </div>
   );
 }
+
+/** AsideContext lets a session's bar open the panels beside a question, such as the course's references; null when there are none. */
+const AsideContext = createContext<{ open: boolean; toggle(): void } | null>(null);
 
 function taskTitle(
   session: Session,
@@ -293,6 +306,7 @@ function BackLink({
 function SessionBar({ subject, learner, children }: { subject: Subject; learner?: string; children?: ReactNode }) {
   const { m, tx } = useI18n();
   const leave = m.leaveTask(tx(subject.title));
+  const asides = useContext(AsideContext);
   const look = "flex size-9 shrink-0 items-center justify-center rounded-full text-muted transition hover:bg-line/60 hover:text-ink";
   return (
     <div className="sticky top-0 z-20 -mx-4 flex min-h-14 items-center gap-2 border-b border-line/70 bg-page/90 px-4 py-2 backdrop-blur sm:gap-3">
@@ -306,6 +320,7 @@ function SessionBar({ subject, learner, children }: { subject: Subject; learner?
         </BackLink>
       )}
       <div className="min-w-0 flex-1">{children}</div>
+      {asides && <ReferencesButton open={asides.open} onToggle={asides.toggle} />}
     </div>
   );
 }

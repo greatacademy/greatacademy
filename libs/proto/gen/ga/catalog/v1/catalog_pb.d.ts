@@ -207,6 +207,14 @@ export declare type Course = Message<"ga.catalog.v1.Course"> & {
    * @generated from field: bool retired = 11;
    */
   retired: boolean;
+
+  /**
+   * requires lists the courses of other subjects the course assumes, such as
+   * the mathematics a physics course uses. Enrolling is never refused for them.
+   *
+   * @generated from field: repeated ga.catalog.v1.CourseRequirement requires = 12;
+   */
+  requires: CourseRequirement[];
 };
 
 /**
@@ -214,6 +222,108 @@ export declare type Course = Message<"ga.catalog.v1.Course"> & {
  * Use `create(CourseSchema)` to create a new message.
  */
 export declare const CourseSchema: GenMessage<Course>;
+
+/**
+ * CourseRequirement is a course of another subject that a course assumes.
+ * Only courses of subjects on offer are listed.
+ *
+ * @generated from message ga.catalog.v1.CourseRequirement
+ */
+export declare type CourseRequirement = Message<"ga.catalog.v1.CourseRequirement"> & {
+  /**
+   * @generated from field: string subject_id = 1;
+   */
+  subjectId: string;
+
+  /**
+   * @generated from field: ga.common.v1.Text subject_title = 2;
+   */
+  subjectTitle?: Text | undefined;
+
+  /**
+   * @generated from field: string course_id = 3;
+   */
+  courseId: string;
+
+  /**
+   * @generated from field: ga.common.v1.Text course_title = 4;
+   */
+  courseTitle?: Text | undefined;
+
+  /**
+   * alongside marks a course that may be taken at the same time rather than before.
+   *
+   * @generated from field: bool alongside = 5;
+   */
+  alongside: boolean;
+};
+
+/**
+ * Describes the message ga.catalog.v1.CourseRequirement.
+ * Use `create(CourseRequirementSchema)` to create a new message.
+ */
+export declare const CourseRequirementSchema: GenMessage<CourseRequirement>;
+
+/**
+ * @generated from message ga.catalog.v1.ListReferencesRequest
+ */
+export declare type ListReferencesRequest = Message<"ga.catalog.v1.ListReferencesRequest"> & {
+  /**
+   * @generated from field: string course_id = 1;
+   */
+  courseId: string;
+};
+
+/**
+ * Describes the message ga.catalog.v1.ListReferencesRequest.
+ * Use `create(ListReferencesRequestSchema)` to create a new message.
+ */
+export declare const ListReferencesRequestSchema: GenMessage<ListReferencesRequest>;
+
+/**
+ * @generated from message ga.catalog.v1.ListReferencesResponse
+ */
+export declare type ListReferencesResponse = Message<"ga.catalog.v1.ListReferencesResponse"> & {
+  /**
+   * @generated from field: repeated ga.catalog.v1.Reference references = 1;
+   */
+  references: Reference[];
+};
+
+/**
+ * Describes the message ga.catalog.v1.ListReferencesResponse.
+ * Use `create(ListReferencesResponseSchema)` to create a new message.
+ */
+export declare const ListReferencesResponseSchema: GenMessage<ListReferencesResponse>;
+
+/**
+ * Reference is a page a learner may open beside a problem: a title, and a body
+ * in Markdown with TeX.
+ *
+ * @generated from message ga.catalog.v1.Reference
+ */
+export declare type Reference = Message<"ga.catalog.v1.Reference"> & {
+  /**
+   * @generated from field: string id = 1;
+   */
+  id: string;
+
+  /**
+   * @generated from field: ga.common.v1.Text title = 2;
+   */
+  title?: Text | undefined;
+
+  /**
+   * @generated from field: ga.common.v1.Text body = 3;
+   */
+  body?: Text | undefined;
+};
+
+/**
+ * Describes the message ga.catalog.v1.Reference.
+ * Use `create(ReferenceSchema)` to create a new message.
+ */
+export declare const ReferenceSchema: GenMessage<Reference>;
 
 /**
  * @generated from message ga.catalog.v1.Unit
@@ -327,6 +437,17 @@ export declare const CatalogService: GenService<{
     methodKind: "unary";
     input: typeof GetCourseRequestSchema;
     output: typeof GetCourseResponseSchema;
+  },
+  /**
+   * ListReferences returns the references a course offers beside its problems,
+   * such as a table of constants or an equation sheet, in order.
+   *
+   * @generated from rpc ga.catalog.v1.CatalogService.ListReferences
+   */
+  listReferences: {
+    methodKind: "unary";
+    input: typeof ListReferencesRequestSchema;
+    output: typeof ListReferencesResponseSchema;
   },
 }>;
 

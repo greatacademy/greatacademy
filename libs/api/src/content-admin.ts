@@ -65,7 +65,7 @@ export function contentMethods(registry: Registry | undefined, admin: (ctx: Hand
       const c = await course(ctx, req.courseId);
       const listing = registry!.listings.find((s) => s.id === c.subject.def.id)!;
       return {
-        course: courseMessage(listing, listing.courses.find((l) => l.id === c.id)!, courseUnits(c)),
+        course: courseMessage(listing, listing.courses.find((l) => l.id === c.id)!, registry!.listings, courseUnits(c)),
         foundations: c.course.foundations.map((id) => {
           const t = topicOf(c, id);
           return { id, title: text(t.title), summary: text(t.summary), xp: t.xp, knowledgePoints: t.knowledgePoints.length };

@@ -181,6 +181,81 @@ describe("CatalogService", () => {
   });
 });
 
+describe("courses of other subjects and references", () => {
+  // A second subject with one course, made from a course of mathematics, which requires two courses of mathematics,
+  // one of them alongside, and one of a subject not served, and offers two references; a third is not offered.
+  const sheet = (id: string, en: string, zh: string) => ({
+    id,
+    title: { en, "zh-CN": zh },
+    body: { en: `$g = 9.8\\ \\mathrm{m/s^2}$ (${en})`, "zh-CN": `$g = 9.8\\ \\mathrm{m/s^2}$（${zh}）` },
+  });
+  const base = compiled.courses.get(COURSE)!;
+  const other = {
+    ...compiled,
+    def: {
+      ...compiled.def,
+      id: "toy",
+      references: [sheet("constants", "Constants", "常量"), sheet("unused", "Unused", "未用"), sheet("equations", "Equations", "公式")],
+    },
+    courses: new Map([
+      [
+        "toy-course",
+        {
+          ...base,
+          def: {
+            ...base.def,
+            id: "toy-course",
+            buildsOn: [],
+            requires: [
+              { subject: "math", course: "prealgebra" },
+              { subject: "math", course: COURSE, alongside: true },
+              { subject: "chemistry", course: "chemistry" },
+            ],
+            references: ["equations", "constants"],
+          },
+        },
+      ],
+    ]),
+  };
+  const both = async () => {
+    const reg = await Registry.open([localGateway(compiled), localGateway(other)]);
+    return createClient(
+      CatalogService,
+      createRouterTransport((router) => router.service(CatalogService, catalogService(reg))),
+    );
+  };
+
+  it("names a course's requirements in other subjects, with their titles, in the list and the course", async () => {
+    const client = await both();
+    const expected = [
+      {
+        subjectId: "math",
+        subjectTitle: { values: { en: "Mathematics", "zh-CN": "数学" } },
+        courseId: "prealgebra",
+        alongside: false,
+      },
+      { subjectId: "math", courseId: COURSE, courseTitle: { values: { "zh-CN": "代数基础" } }, alongside: true },
+    ];
+    const listed = (await client.listCourses({})).courses.find((c) => c.id === "toy-course");
+    expect(listed?.requires).toMatchObject(expected);
+    expect(listed?.requires[0]?.courseTitle?.values.en).toBe("Prealgebra");
+    const { course } = await client.getCourse({ courseId: "toy-course" });
+    expect(course?.requires).toMatchObject(expected);
+    // A course without requirements lists none.
+    expect((await client.getCourse({ courseId: COURSE })).course?.requires).toEqual([]);
+  });
+
+  it("returns the references a course offers, in its order and in both locales", async () => {
+    const client = await both();
+    const { references } = await client.listReferences({ courseId: "toy-course" });
+    expect(references.map((r) => r.id)).toEqual(["equations", "constants"]);
+    expect(references[0]?.title?.values).toMatchObject({ en: "Equations", "zh-CN": "公式" });
+    expect(references[1]?.body?.values["zh-CN"]).toBe("$g = 9.8\\ \\mathrm{m/s^2}$（常量）");
+    expect((await client.listReferences({ courseId: COURSE })).references).toEqual([]);
+    await expectCode(client.listReferences({ courseId: "nope" }), Code.NotFound);
+  });
+});
+
 describe("LearningService", () => {
   it("requires a signed-in learner in their current course", async () => {
     await expectCode(anonymous.getProfile({}), Code.Unauthenticated);

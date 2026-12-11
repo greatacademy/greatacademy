@@ -4,6 +4,7 @@ import { ArrowRight } from "@phosphor-icons/react";
 import { useQuery } from "@tanstack/react-query";
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 
+import { CourseRequirements } from "../../components/CourseRequirements.tsx";
 import { LoadError, NotFoundNote } from "../../components/LoadError.tsx";
 import { Markdown } from "../../components/Markdown.tsx";
 import { buttonClass, Card, Spinner } from "../../components/ui.tsx";
@@ -98,6 +99,7 @@ function CoursePage() {
         <div className="text-sm text-muted">
           {c.topicCount} {m.topics} · {c.xp} XP
         </div>
+        <CourseRequirements requires={c.requires} />
         <div className="pt-2">
           {!session ? (
             <div className="flex items-center gap-3">
