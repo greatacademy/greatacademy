@@ -180,6 +180,7 @@ topic doped-semiconductors-and-the-p-n-junction diode-current n-type-and-p-type 
 topic doppler-effect doppler-facts frequency-from-a-moving-source frequency-heard-by-a-moving-listener
 topic dot-and-cross-products angle-between-vectors cross-product-and-torque dot-product-and-work
 topic double-slit-interference bright-or-dark-fringe changing-the-fringes fringe-spacing
+topic drift-in-crossed-electric-and-magnetic-fields drift-speed-in-crossed-fields how-far-a-particle-strays-in-crossed-fields magnetic-field-in-the-drift-frame
 topic driven-damped-pendulum drive-strength-of-a-pendulum linear-or-nonlinear period-of-a-large-swing
 topic driven-oscillations amplitude-of-a-driven-oscillator phase-lag-of-a-driven-oscillator width-of-a-resonance
 topic dynamic-circuit-analysis maximum-output-power meters-when-a-rheostat-changes rules-of-changing-circuits
@@ -198,6 +199,7 @@ topic electric-charge-middle conductor-or-insulator how-an-electroscope-works li
 topic electric-circuits-middle open-short-or-closed parts-of-a-circuit series-or-parallel
 topic electric-current current-from-charge-and-time electrons-through-a-wire the-picture-of-a-current
 topic electric-dipole-radiation dipole-radiation-pattern larmor-formula power-of-an-oscillating-dipole
+topic electric-dipoles-in-nonuniform-fields energy-of-a-dipole-near-a-point-charge force-between-two-dipoles force-on-a-dipole-near-a-point-charge
 topic electric-dipoles-in-uniform-fields oscillation-of-an-electric-dipole torque-on-an-electric-dipole work-to-turn-an-electric-dipole
 topic electric-field-lines field-line-facts force-on-a-charge-in-a-field reading-field-lines
 topic electric-field-of-continuous-charge-distributions field-of-a-charged-rod field-on-the-axis-of-a-disk field-on-the-axis-of-a-ring
@@ -236,6 +238,7 @@ topic energy-of-connected-bodies block-on-a-table-pulled-by-a-hanging-mass chain
 topic energy-of-elliptical-orbits energy-of-an-elliptical-orbit speed-anywhere-on-an-elliptical-orbit speed-boost-to-raise-an-orbit
 topic energy-sources-and-sustainability energy-and-the-environment pumped-storage solar-panel-output wind-turbine-power
 topic energy-sources-middle nuclear-and-solar-energy primary-or-secondary-source renewable-or-not
+topic energy-stored-in-a-region-of-field energy-in-a-cylindrical-region energy-in-a-shell-around-a-charge energy-inside-and-outside-a-charged-ball
 topic engine-efficiency-middle efficiency-of-an-engine efficiency-of-heating-water raising-engine-efficiency
 topic engine-power-middle fuel-used-on-a-trip power-from-the-flywheel-speed work-in-a-power-stroke
 topic entanglement-and-bells-inequality correlations-of-the-singlet entangled-or-product the-chsh-inequality
@@ -259,6 +262,8 @@ topic faradays-law-in-differential-form induced-electric-field-of-a-changing-fie
 topic faradays-law-with-calculus emf-from-a-changing-flux-by-calculus emf-of-a-rotating-coil-by-calculus induced-electric-fields
 topic ferromagnetism-and-hysteresis energy-lost-to-hysteresis saturation-magnetization the-curie-weiss-law
 topic field-and-potential-graphs field-from-a-potential-graph kinetic-energy-along-a-potential-graph potential-difference-from-a-field-graph
+topic field-lines-at-a-dielectric-boundary angle-of-the-field-across-a-dielectric-boundary bound-charge-on-a-dielectric-boundary field-strength-across-a-dielectric-boundary
+topic field-of-a-uniformly-moving-charge field-ahead-of-a-moving-charge field-at-an-angle-from-a-moving-charge field-beside-a-moving-charge
 topic field-of-long-straight-wires current-from-a-b-against-1-over-r-graph field-between-two-wires field-of-a-long-wire
 topic fields-of-arcs-and-nonuniform-rods field-at-the-centre-of-a-charged-arc field-of-a-rod-with-varying-density field-on-the-bisector-of-a-rod
 topic fine-structure-of-hydrogen fine-structure-shift fine-structure-splitting levels-that-stay-degenerate
@@ -283,6 +288,7 @@ topic foucault-pendulum-and-falling-bodies deflection-of-a-horizontal-projectile
 topic four-vectors-and-invariant-mass energy-in-the-centre-of-mass-frame invariant-mass-of-a-system invariant-mass-of-two-photons
 topic fourier-series-and-periodic-driving fourier-coefficients-of-a-periodic-force resonance-with-a-harmonic response-to-each-harmonic
 topic franck-hertz-experiment energy-left-after-inelastic-collisions excitation-energy-from-current-dips light-from-the-excited-atoms
+topic free-body-diagrams free-body-diagram-of-a-hanging-body free-body-diagram-on-a-level-surface free-body-diagram-on-a-slope
 topic free-electron-gas-and-fermi-energy energy-and-pressure-of-an-electron-gas fermi-energy-of-a-metal fermi-velocity-and-fermi-temperature
 topic free-fall distance-fallen-in-a-time speed-after-falling-for-a-time time-to-fall-a-height
 topic free-particle-and-wave-packets phase-and-group-velocity spreading-of-a-gaussian-packet time-for-a-packet-to-double
@@ -460,6 +466,7 @@ topic hyperfine-structure-and-the-21-cm-line hyperfine-splitting-of-an-s-state p
 topic i-u-graphs-in-circuits-middle lamp-and-resistor-in-parallel-from-graphs lamp-and-resistor-in-series-at-a-given-current lamp-and-resistor-in-series-on-a-given-source
 topic ideal-gas-law combined-gas-law ideal-gas-equation number-of-molecules-in-a-gas
 topic identical-particles-and-exchange exchange-force-in-a-box identical-particles-in-a-box symmetry-under-exchange
+topic image-charges-near-spheres-and-corners charge-in-a-grounded-corner force-near-a-grounded-sphere force-near-a-neutral-isolated-sphere
 topic images-by-a-convex-lens focal-length-from-an-equal-image nature-of-the-image where-the-real-image-forms
 topic impulse average-force-from-change-of-momentum impulse-from-a-force-time-graph impulse-from-force-and-time
 topic impulse-by-integration impulse-from-a-force-time-graph impulse-of-a-varying-force speed-from-a-varying-force
@@ -510,6 +517,7 @@ topic lenzs-law direction-from-lenzs-law induced-currents-oppose-motion loop-bes
 topic lever-experiment-middle setting-up-the-lever-experiment spring-balance-on-a-lever which-way-the-lever-tips
 topic levers-middle kinds-of-levers lever-balance-condition moment-arm-of-a-force
 topic limits-of-newtonian-mechanics range-of-newtonian-mechanics tiny-relativistic-effects which-theory-applies
+topic line-integrals-and-the-curl-of-e constant-that-makes-a-field-curl-free curl-of-a-trial-field potential-difference-along-any-path
 topic linear-and-quadratic-drag drag-on-a-projectile speed-at-a-time-with-linear-drag terminal-speed-with-quadratic-drag
 topic liquefying-gases-middle cooling-or-compressing-middle how-a-refrigerator-works-middle separating-liquid-air-middle
 topic liquid-pressure-in-containers-middle force-of-a-liquid-on-the-base pressure-on-the-table turning-a-closed-container-over
@@ -519,6 +527,7 @@ topic lorentz-force-and-current-density crossed-electric-and-magnetic-fields cur
 topic lorentz-transformations lorentz-factor lorentz-transformation-of-an-event simultaneity-by-lorentz-transformation
 topic loudness-and-amplitude loudness-in-decibels reading-waveforms what-sets-the-loudness
 topic low-energy-scattering-and-resonances breit-wigner-resonance cross-section-from-the-scattering-length the-unitarity-limit
+topic magnetic-circuits-and-iron-boundaries current-for-a-field-in-a-gap field-in-the-gap-of-an-electromagnet field-lines-leaving-iron
 topic magnetic-dipoles-in-fields energy-of-a-magnetic-dipole force-on-a-dipole-in-a-gradient torque-on-a-current-loop
 topic magnetic-fields-and-field-lines field-of-a-loop-and-a-solenoid field-of-a-straight-wire magnetic-field-lines
 topic magnetic-fields-of-composite-wires field-at-the-bend-of-a-hairpin field-at-the-centre-of-a-polygon-loop field-of-a-loop-of-two-arcs
@@ -568,6 +577,7 @@ topic moment-of-inertia comparing-moments-of-inertia moment-of-inertia-of-point-
 topic moment-of-inertia-by-integration moment-of-inertia-of-a-rod-of-varying-density moments-of-inertia-by-integration parallel-axis-theorem
 topic moments-of-the-hydrogen-radius mean-centrifugal-energy-in-hydrogen orbital-magnetic-field-at-the-nucleus spread-in-the-radius-of-a-hydrogen-state
 topic momentum change-of-momentum-on-rebound comparing-momenta momentum-from-mass-and-velocity
+topic momentum-and-angular-momentum-in-fields angular-momentum-from-switching-off-a-solenoid impulse-from-discharging-a-capacitor-in-a-field momentum-stored-in-crossed-fields
 topic momentum-in-fields-and-radiation-pressure momentum-delivered-by-a-beam pressure-at-oblique-incidence solar-sail
 topic momentum-space-wave-functions chance-of-negative-momentum momentum-of-a-uniform-wave-function momentum-of-the-delta-well-state
 topic monte-carlo-and-the-metropolis-algorithm energy-change-of-a-spin-flip metropolis-acceptance-probability why-sample-instead-of-summing
@@ -675,6 +685,7 @@ topic properties-of-materials-middle conductors-semiconductors-insulators-and-su
 topic pulleys-middle fixed-and-movable-pulleys pull-on-a-pulley-block rope-and-load-distance
 topic pulleys-with-mass atwood-machine-with-a-wheel-of-mass mass-hanging-from-a-wheel speed-of-a-mass-unwinding-a-wheel
 topic quadratic-stark-effect dipole-induced-in-an-atom stark-shift-of-a-hydrogen-like-ion stark-shift-of-hydrogens-ground-state
+topic quadrupoles potential-of-a-linear-quadrupole-off-the-axis potential-of-a-square-quadrupole potential-on-the-axis-of-a-linear-quadrupole
 topic quantum-defects-of-alkali-atoms energy-from-a-quantum-defect quantum-defect-from-an-ionization-energy wavelength-of-an-alkali-line
 topic quantum-harmonic-oscillator oscillator-energy-levels oscillator-from-its-spectrum photons-from-an-oscillator
 topic quantum-measurement-and-generalized-uncertainty ehrenfests-theorem generalized-uncertainty-bound probability-of-an-energy-measurement
@@ -711,6 +722,7 @@ topic relativistic-collisions-and-decays invariant-mass-of-two-photons threshold
 topic relativistic-doppler-effect doppler-shifted-wavelength speed-from-a-doppler-shift transverse-and-low-speed-doppler
 topic relativistic-force-and-hyperbolic-motion acceleration-along-and-across-the-motion distance-in-hyperbolic-motion speed-under-a-constant-force
 topic relativistic-momentum-and-energy energy-momentum-relation relativistic-momentum total-and-kinetic-energy
+topic relativistic-particles-in-magnetic-fields cyclotron-frequency-of-a-relativistic-particle magnetic-rigidity-of-a-beam radius-of-a-relativistic-particle
 topic relativistic-transformation-of-fields electric-field-seen-from-a-moving-frame invariants-of-the-electromagnetic-field magnetic-field-seen-from-a-moving-frame
 topic relativistic-velocity-addition adding-relativistic-velocities relative-velocity-of-two-spacecraft velocity-in-the-moving-frame
 topic relay-circuits-middle moving-the-switching-point switching-resistance-of-a-thermistor which-device-works
@@ -747,6 +759,7 @@ topic saturated-vapour-and-humidity humidity-when-the-air-cools relative-humidit
 topic scalars-and-vectors adding-perpendicular-vectors adding-vectors-along-a-line scalar-or-vector
 topic scattering-at-a-step reflection-at-a-step-up transmission-at-a-step-down when-a-step-reflects-everything
 topic scattering-cross-sections fraction-of-a-beam-scattered hard-sphere-cross-section mean-free-path-from-a-cross-section
+topic scattering-of-radiation-by-charges mean-free-path-for-thomson-scattering rayleigh-scattering-between-two-wavelengths thomson-cross-section-of-other-particles
 topic schrodinger-equation-in-three-dimensions degeneracy-in-a-cubical-box energy-in-a-rectangular-box energy-in-a-spherical-well
 topic schrodinger-hydrogen-atom most-probable-radius probability-beyond-a-radius radial-probability-density
 topic second-law-and-heat-engines entropy-and-irreversibility heat-engine-efficiency second-law-statements
@@ -756,6 +769,7 @@ topic sensitivity-and-lyapunov-exponents growth-of-a-small-separation lyapunov-e
 topic sensor-circuits-middle meter-reading-with-a-sensor sensor-resistance-from-a-meter
 topic sensors a-sensor-in-a-potential-divider sensing-elements sensors-in-circuits
 topic separation-of-variables fourier-series-for-the-boundary how-far-a-mode-reaches separable-solutions-in-a-slot
+topic separation-of-variables-in-cylindrical-coordinates charge-on-a-cylinder-in-a-uniform-field field-beside-a-cylinder-in-a-uniform-field field-inside-a-dielectric-cylinder
 topic sequential-stern-gerlach-experiments a-spin-sent-through-a-tilted-magnet an-unpolarized-beam-through-two-magnets three-magnets-in-a-row
 topic series-circuits resistors-in-series series-circuit-from-a-reading voltage-divider
 topic shadows-and-eclipses-middle how-a-shadow-changes-middle shadow-length-from-a-lamp-middle solar-or-lunar-eclipse-middle
@@ -808,6 +822,7 @@ topic sudden-approximation box-that-suddenly-grows electron-after-a-sudden-chang
 topic superconductivity critical-magnetic-field flux-quantization-in-a-ring the-superconducting-energy-gap
 topic superposition-and-interference constructive-or-destructive frequency-for-interference overlapping-pulses
 topic supply-voltage-from-two-states-middle supply-voltage-from-a-u-i-graph supply-voltage-from-the-middle-and-the-end supply-voltage-from-two-slider-positions
+topic surface-charge-and-the-field-jump bending-of-the-field-at-a-sheet normal-field-below-a-charged-sheet surface-charge-from-the-field-jump
 topic switches-in-circuits-middle adding-a-parallel-branch meters-when-a-switch-closes shorting-a-resistor-with-a-switch
 topic symmetries-and-conservation-laws-in-quantum-mechanics bloch-phase-from-the-translation-operator conserved-quantities-and-symmetries parity-selection-rules
 topic systems-with-mass-flow cart-gaining-or-losing-mass force-to-keep-a-conveyor-moving power-to-load-a-conveyor

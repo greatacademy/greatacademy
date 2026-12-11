@@ -427,7 +427,7 @@ export const physicsCourses: readonly CourseDef[] = [
           { title: t("Friction and equilibrium", "摩擦力与共点力平衡"), topics: ["friction", "equilibrium-of-forces"] },
           {
             title: t("Applying Newton's laws", "牛顿运动定律的应用"),
-            topics: ["forces-on-a-slope", "slopes-with-friction", "connected-bodies"],
+            topics: ["forces-on-a-slope", "slopes-with-friction", "free-body-diagrams", "connected-bodies"],
           },
         ],
       },
@@ -767,6 +767,7 @@ export const physicsCourses: readonly CourseDef[] = [
               "forces-on-a-slope",
               "apparent-weight",
               "slopes-with-friction",
+              "free-body-diagrams",
               "connected-bodies",
               "dynamic-equilibrium",
               "instantaneous-acceleration",
@@ -1407,6 +1408,7 @@ export const physicsCourses: readonly CourseDef[] = [
               "equilibrium-of-forces",
               "forces-on-a-slope",
               "slopes-with-friction",
+              "free-body-diagrams",
               "connected-bodies",
             ],
           },
@@ -1755,6 +1757,7 @@ export const physicsCourses: readonly CourseDef[] = [
               "equilibrium-of-forces",
               "forces-on-a-slope",
               "slopes-with-friction",
+              "free-body-diagrams",
               "connected-bodies",
               "apparent-weight",
             ],
@@ -2071,7 +2074,15 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Kinds of force", "各种力"),
-            topics: ["hookes-law", "friction", "equilibrium-of-forces", "forces-on-a-slope", "slopes-with-friction", "connected-bodies"],
+            topics: [
+              "hookes-law",
+              "friction",
+              "equilibrium-of-forces",
+              "forces-on-a-slope",
+              "slopes-with-friction",
+              "free-body-diagrams",
+              "connected-bodies",
+            ],
           },
           {
             title: t("Resistive forces", "阻力"),
@@ -2892,7 +2903,12 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Divergence and curl", "散度与旋度"),
-            topics: ["vector-calculus-for-fields", "divergence-and-curl-in-curvilinear-coordinates", "the-dirac-delta-function"],
+            topics: [
+              "vector-calculus-for-fields",
+              "line-integrals-and-the-curl-of-e",
+              "divergence-and-curl-in-curvilinear-coordinates",
+              "the-dirac-delta-function",
+            ],
           },
         ],
       },
@@ -2901,7 +2917,13 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Gauss's law in differential form", "微分形式的高斯定理"),
-            topics: ["gausss-law-in-differential-form", "electrostatic-energy-of-charges", "forces-on-conductor-surfaces"],
+            topics: [
+              "gausss-law-in-differential-form",
+              "surface-charge-and-the-field-jump",
+              "electrostatic-energy-of-charges",
+              "energy-stored-in-a-region-of-field",
+              "forces-on-conductor-surfaces",
+            ],
           },
         ],
       },
@@ -2913,10 +2935,14 @@ export const physicsCourses: readonly CourseDef[] = [
             topics: [
               "poissons-and-laplaces-equations",
               "method-of-images",
+              "image-charges-near-spheres-and-corners",
               "separation-of-variables",
               "laplaces-equation-in-spherical-coordinates",
               "multipole-expansion",
+              "quadrupoles",
+              "electric-dipoles-in-nonuniform-fields",
               "conducting-sphere-in-a-uniform-field",
+              "separation-of-variables-in-cylindrical-coordinates",
             ],
           },
         ],
@@ -2929,6 +2955,7 @@ export const physicsCourses: readonly CourseDef[] = [
             topics: [
               "polarization-and-bound-charges",
               "displacement-field-and-linear-dielectrics",
+              "field-lines-at-a-dielectric-boundary",
               "dielectric-sphere-in-a-uniform-field",
               "clausius-mossotti-equation",
               "energy-and-forces-in-dielectrics",
@@ -2943,6 +2970,7 @@ export const physicsCourses: readonly CourseDef[] = [
             title: t("Currents and their fields", "电流及其磁场"),
             topics: [
               "lorentz-force",
+              "relativistic-particles-in-magnetic-fields",
               "biot-savart-law",
               "amperes-law",
               "forces-between-parallel-currents",
@@ -2963,6 +2991,7 @@ export const physicsCourses: readonly CourseDef[] = [
             topics: [
               "magnetization-and-bound-currents",
               "h-field-and-linear-magnetic-materials",
+              "magnetic-circuits-and-iron-boundaries",
               "uniformly-magnetized-sphere",
               "ferromagnetism-and-hysteresis",
             ],
@@ -2995,6 +3024,7 @@ export const physicsCourses: readonly CourseDef[] = [
               "energy-in-electromagnetic-fields",
               "poynting-theorem-and-energy-flow",
               "momentum-in-fields-and-radiation-pressure",
+              "momentum-and-angular-momentum-in-fields",
               "maxwell-stress-tensor",
             ],
           },
@@ -3033,6 +3063,7 @@ export const physicsCourses: readonly CourseDef[] = [
               "potentials-and-gauges",
               "retarded-potentials",
               "electric-dipole-radiation",
+              "scattering-of-radiation-by-charges",
               "radiation-from-relativistic-charges",
               "antennas-and-magnetic-dipole-radiation",
               "radiation-reaction",
@@ -3045,7 +3076,12 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Transforming the fields", "场的变换"),
-            topics: ["relativistic-transformation-of-fields", "the-field-tensor-and-the-four-current"],
+            topics: [
+              "relativistic-transformation-of-fields",
+              "drift-in-crossed-electric-and-magnetic-fields",
+              "field-of-a-uniformly-moving-charge",
+              "the-field-tensor-and-the-four-current",
+            ],
           },
         ],
       },

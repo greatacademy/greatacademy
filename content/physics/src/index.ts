@@ -249,6 +249,22 @@ import {
   uniformlyMagnetizedSphere,
 } from "./topics/electrodynamics-4.ts";
 import {
+  driftInCrossedElectricAndMagneticFields,
+  electricDipolesInNonuniformFields,
+  energyStoredInARegionOfField,
+  fieldLinesAtADielectricBoundary,
+  fieldOfAUniformlyMovingCharge,
+  imageChargesNearSpheresAndCorners,
+  lineIntegralsAndTheCurlOfE,
+  magneticCircuitsAndIronBoundaries,
+  momentumAndAngularMomentumInFields,
+  quadrupoles,
+  relativisticParticlesInMagneticFields,
+  scatteringOfRadiationByCharges,
+  separationOfVariablesInCylindricalCoordinates,
+  surfaceChargeAndTheFieldJump,
+} from "./topics/electrodynamics-5.ts";
+import {
   capacitors,
   coulombsLaw,
   electricCharge,
@@ -291,6 +307,7 @@ import {
   slopesWithFriction,
 } from "./topics/forces-2.ts";
 import { compositionOfForces } from "./topics/forces-3.ts";
+import { freeBodyDiagrams } from "./topics/free-body-diagrams.ts";
 import {
   gaokaoAccelerateThenDeflect,
   gaokaoParticlesInMagneticFields,
@@ -1930,6 +1947,21 @@ export const physics: SubjectDef = {
     chargedParticleInAMagneticField,
     rigidRotorsAndParticlesOnARing,
     rotationsOfAngularMomentumStates,
+    lineIntegralsAndTheCurlOfE,
+    surfaceChargeAndTheFieldJump,
+    energyStoredInARegionOfField,
+    electricDipolesInNonuniformFields,
+    imageChargesNearSpheresAndCorners,
+    quadrupoles,
+    separationOfVariablesInCylindricalCoordinates,
+    fieldLinesAtADielectricBoundary,
+    magneticCircuitsAndIronBoundaries,
+    momentumAndAngularMomentumInFields,
+    scatteringOfRadiationByCharges,
+    fieldOfAUniformlyMovingCharge,
+    relativisticParticlesInMagneticFields,
+    driftInCrossedElectricAndMagneticFields,
+    freeBodyDiagrams,
   ],
   courses: physicsCourses,
   checkers: physicsCheckers,
