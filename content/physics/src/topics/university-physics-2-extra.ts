@@ -1442,29 +1442,30 @@ const trace = (c: (typeof pairCases)[number]) => {
 const twoLensFigure = (c: (typeof pairCases)[number]) => {
   const span = c.s1 + c.d;
   const k = 250 / span;
-  const [x0, cy] = [30, 85];
+  const [x0, cy] = [30, 102];
   const [x1, x2] = [x0 + c.s1 * k, x0 + span * k];
-  const lens = (x: number, f: number, name: string) => {
+  const close = x2 - x1 < 90;
+  const lens = (x: number, f: number, name: string, high: boolean) => {
     const conv = f > 0;
     return [
       `<path d="M${r2(x)} ${cy - 55} V${cy + 55}" stroke-width="2"/>`,
       conv ? arrowHead(x, cy - 57, 0, -1) + arrowHead(x, cy + 57, 0, 1) : arrowHead(x, cy - 47, 0, 1) + arrowHead(x, cy + 47, 0, -1),
-      label(x, cy - 66, `${name} = ${f} cm`),
+      label(x, high ? cy - 86 : cy - 66, `${name} = ${String(f).replace("-", "−")} cm`),
     ].join("");
   };
   const body = [
     `<path d="M10 ${cy} H${r2(x2 + 30)}" stroke-width="1" stroke-dasharray="5 4"/>`,
     `<path d="M${x0} ${cy} V${cy - 30}" stroke-width="2"/>`,
     arrowHead(x0, cy - 32, 0, -1),
-    lens(x1, c.f1, "f₁"),
-    lens(x2, c.f2, "f₂"),
+    lens(x1, c.f1, "f₁", false),
+    lens(x2, c.f2, "f₂", close),
     `<path d="M${x0} ${cy + 72} H${r2(x1)} M${r2(x1)} ${cy + 72} H${r2(x2)}" stroke-width="1"/>`,
     `<path d="M${x0} ${cy + 66} V${cy + 78} M${r2(x1)} ${cy + 66} V${cy + 78} M${r2(x2)} ${cy + 66} V${cy + 78}" stroke-width="1"/>`,
     label((x0 + x1) / 2, cy + 90, `${c.s1} cm`),
     label((x1 + x2) / 2, cy + 90, `${c.d} cm`),
   ].join("");
   return fig(
-    svg(r2(x2 + 45), 190, body),
+    svg(r2(x2 + 45), 207, body),
     `An object ${c.s1} cm in front of a lens of focal length ${c.f1} cm, with a second lens of focal length ${c.f2} cm ${c.d} cm beyond it.`,
     `物体位于焦距 ${c.f1} cm 的透镜前 ${c.s1} cm，其后 ${c.d} cm 处是焦距 ${c.f2} cm 的第二个透镜。`,
   );
