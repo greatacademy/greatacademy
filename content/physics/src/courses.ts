@@ -87,6 +87,7 @@ export const physicsCourses: readonly CourseDef[] = [
               "law-of-reflection",
               "specular-and-diffuse-reflection",
               "plane-mirror-images",
+              "reflection-and-mirror-experiments-middle",
               "shadows-and-eclipses-middle",
               "plane-mirror-problems-middle",
               "steering-light-with-mirrors-middle",
@@ -163,6 +164,7 @@ export const physicsCourses: readonly CourseDef[] = [
             topics: [
               "pressure-of-solids",
               "liquid-pressure-middle",
+              "pressure-experiments-middle",
               "liquid-pressure-in-containers-middle",
               "ship-locks-and-connected-vessels-middle",
             ],
@@ -206,6 +208,7 @@ export const physicsCourses: readonly CourseDef[] = [
             title: t("Simple machines", "简单机械"),
             topics: [
               "levers-middle",
+              "lever-experiment-middle",
               "pulleys-middle",
               "mechanical-efficiency-middle",
               "inclined-planes-middle",
@@ -258,7 +261,7 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Charge and circuits", "电荷与电路"),
-            topics: ["electric-charge-middle", "electric-circuits-middle", "circuit-design-middle"],
+            topics: ["electric-charge-middle", "atoms-and-the-universe-middle", "electric-circuits-middle", "circuit-design-middle"],
           },
           {
             title: t("Current and voltage", "电流与电压"),
@@ -266,6 +269,7 @@ export const physicsCourses: readonly CourseDef[] = [
               "current-and-ammeter-middle",
               "voltage-middle",
               "resistance-middle",
+              "properties-of-materials-middle",
               "reading-circuit-diagrams-middle",
               "circuit-faults-middle",
               "resistance-experiment-middle",
@@ -1517,6 +1521,7 @@ export const physicsCourses: readonly CourseDef[] = [
               "charles-and-gay-lussacs-laws",
               "ideal-gas-law",
               "heat-conduction",
+              "convection-and-radiation",
               "specific-heat-middle",
               "heat-exchange-middle",
             ],
@@ -1931,7 +1936,7 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Conductors", "静电平衡的导体"),
-            topics: ["conductors-in-electrostatic-equilibrium", "electrostatic-induction-and-shielding"],
+            topics: ["conductors-in-electrostatic-equilibrium", "connected-conducting-spheres", "electrostatic-induction-and-shielding"],
           },
           {
             title: t("Capacitors", "电容器"),
@@ -1955,6 +1960,8 @@ export const physicsCourses: readonly CourseDef[] = [
             topics: [
               "electrical-power",
               "emf-and-internal-resistance",
+              "kirchhoffs-rules",
+              "combinations-of-capacitors",
               "rc-circuits",
               "measuring-emf-and-internal-resistance",
               "dynamic-circuit-analysis",
@@ -2045,7 +2052,7 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Newton's laws", "牛顿运动定律"),
-            topics: ["newtons-first-law", "newtons-second-law", "newtons-third-law"],
+            topics: ["newtons-first-law", "newtons-second-law", "dimensional-analysis", "newtons-third-law"],
           },
           {
             title: t("Kinds of force", "各种力"),
@@ -2089,11 +2096,16 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Momentum and impulse", "动量与冲量"),
-            topics: ["momentum", "impulse", "impulse-by-integration"],
+            topics: ["momentum", "impulse", "impulse-by-integration", "rockets-and-variable-mass"],
           },
           {
             title: t("Conservation of momentum", "动量守恒"),
-            topics: ["conservation-of-momentum", "elastic-and-inelastic-collisions", "explosions-and-recoil"],
+            topics: [
+              "conservation-of-momentum",
+              "elastic-and-inelastic-collisions",
+              "collisions-in-two-dimensions",
+              "explosions-and-recoil",
+            ],
           },
         ],
       },
@@ -2153,7 +2165,7 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Fluid dynamics", "流体动力学"),
-            topics: ["continuity-equation", "bernoullis-equation"],
+            topics: ["continuity-equation", "viscosity-and-poiseuilles-law", "bernoullis-equation"],
           },
         ],
       },
@@ -2193,6 +2205,7 @@ export const physicsCourses: readonly CourseDef[] = [
             topics: [
               "superposition-and-interference",
               "standing-waves",
+              "beats",
               "standing-waves-in-pipes",
               "doppler-effect",
               "intensity-of-a-wave",
@@ -2211,6 +2224,8 @@ export const physicsCourses: readonly CourseDef[] = [
               "temperature-and-internal-energy",
               "thermal-expansion",
               "heat-conduction",
+              "latent-heat-and-calorimetry",
+              "convection-and-radiation",
             ],
           },
           {
@@ -2283,7 +2298,7 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Potential with calculus", "用微积分求电势"),
-            topics: ["potential-by-integration", "motion-of-charged-particles"],
+            topics: ["potential-by-integration", "connected-conducting-spheres", "motion-of-charged-particles"],
           },
         ],
       },
@@ -2358,7 +2373,7 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Alternating current", "交变电流"),
-            topics: ["generating-alternating-current", "describing-alternating-current"],
+            topics: ["generating-alternating-current", "generators-and-back-emf", "describing-alternating-current"],
           },
         ],
       },

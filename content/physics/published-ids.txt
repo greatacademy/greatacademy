@@ -41,6 +41,7 @@ topic apparent-weight acceleration-from-a-scale-reading overweight-and-weightles
 topic applying-the-momentum-theorem average-force-on-landing cushioning-and-impact-time force-of-a-stream
 topic archimedes-principle-middle buoyancy-in-two-liquids buoyant-force-from-displaced-volume displaced-water-and-buoyancy
 topic atmospheric-pressure-middle air-pressure-around-us force-of-the-air torricelli-experiment
+topic atoms-and-the-universe-middle comparing-sizes-in-powers-of-ten from-the-microscopic-to-the-cosmic the-nuclear-model-of-the-atom-middle
 topic attenuation-of-gamma-rays gamma-rays-through-a-shield half-value-thickness-from-counts thickness-of-a-shield
 topic average-energy-and-equipartition average-energy-of-a-quantum-oscillator average-energy-of-a-two-level-system heat-capacity-of-an-einstein-solid
 topic average-speed average-speed-over-two-legs distance-or-time-from-speed speed-from-distance-and-time
@@ -97,6 +98,7 @@ topic coaxial-transmission-lines characteristic-impedance-of-a-coaxial-line dela
 topic coherence-of-laser-light coherence-length-from-a-linewidth coherence-length-from-a-spectral-width spread-of-a-laser-beam
 topic coherent-states energy-of-a-coherent-state number-distribution-of-a-coherent-state swing-of-a-coherent-state
 topic collisions-in-the-centre-of-mass-frame energy-available-in-a-collision from-cm-to-lab-angles largest-deflection-of-a-heavy-projectile
+topic collisions-in-two-dimensions bodies-that-stick-after-a-glancing-collision elastic-glancing-collision-of-equal-masses momentum-components-in-a-glancing-collision
 topic colour-and-refractive-index angle-between-red-and-violet-rays critical-angle-and-speed-of-each-colour red-or-violet
 topic combinations-of-capacitors charge-on-a-capacitor-in-a-network energy-stored-in-a-network equivalent-capacitance
 topic combinations-of-resistors current-in-a-combination resistance-of-a-combination voltage-in-a-combination
@@ -111,10 +113,12 @@ topic conducting-sphere-in-a-uniform-field dipole-moment-of-a-sphere-in-a-field 
 topic conductors-in-electrostatic-equilibrium charges-on-conducting-shells field-around-a-conducting-shell properties-of-conductors
 topic conical-pendulum period-of-a-conical-pendulum speed-of-a-conical-pendulum tension-in-a-conical-pendulum
 topic connected-bodies acceleration-of-a-pulley-system force-between-connected-bodies tension-in-a-pulley-string
+topic connected-conducting-spheres charge-shared-by-joined-spheres common-potential-of-joined-spheres field-at-the-surface-of-joined-spheres
 topic conservation-of-energy-middle conservation-of-energy energy-conversions transfer-or-conversion
 topic conservation-of-mechanical-energy height-reached-from-a-speed speed-after-a-fall-in-height speed-at-another-height
 topic conservation-of-momentum bodies-that-join head-on-collision-of-moving-bodies velocity-after-a-collision
 topic continuity-equation speed-in-a-narrower-pipe time-to-fill-a-tank volume-flow-rate
+topic convection-and-radiation conduction-convection-or-radiation convection-and-radiation-in-everyday-life radiated-power-and-temperature
 topic converting-speed-units comparing-speeds-in-different-units kilometres-per-hour-to-metres-per-second metres-per-second-to-kilometres-per-hour
 topic convex-and-concave-lenses converging-or-diverging focal-length-from-the-sun three-special-rays
 topic cosmic-microwave-background cooling-of-the-universe evidence-for-the-big-bang wiens-displacement-law
@@ -151,6 +155,7 @@ topic diffraction-gratings angle-of-a-bright-line highest-order-seen wavelength-
 topic diffraction-of-light interference-or-diffraction-pattern single-slit-diffraction-pattern when-light-diffracts
 topic diffusion-and-random-walks diffusion-coefficient-of-a-gas ficks-law random-walk-spreading
 topic dilute-solutions-and-osmotic-pressure boiling-and-freezing-point-shifts osmotic-pressure vapor-pressure-of-a-solution
+topic dimensional-analysis checking-an-equation-by-its-dimensions dimensions-of-mechanical-quantities scaling-from-dimensional-analysis
 topic dirac-notation-and-hilbert-space normalizing-a-state-vector probability-from-an-inner-product rules-of-dirac-notation
 topic dispersion-and-colour colour-of-an-object-in-coloured-light dispersion-and-primary-colours
 topic dispersion-and-the-plasma-frequency electron-density-from-reflection phase-and-group-velocity-in-a-plasma plasma-frequency
@@ -391,6 +396,7 @@ topic gausss-law-in-differential-form charge-density-from-a-field field-inside-a
 topic gausss-law-with-nonuniform-density charge-in-a-ball-of-varying-density field-inside-a-ball-of-varying-density field-of-a-cylinder-of-varying-density
 topic generalized-coordinates choosing-generalized-coordinates counting-degrees-of-freedom holonomic-and-nonholonomic-constraints
 topic generating-alternating-current instantaneous-emf peak-emf-of-a-rotating-coil the-neutral-plane
+topic generators-and-back-emf current-in-a-motor-with-back-emf generators-motors-and-back-emf power-and-efficiency-of-a-motor
 topic gibbs-factor-and-adsorption competing-molecules-at-a-site langmuir-adsorption-isotherm occupancy-from-gibbs-factors
 topic graphs-of-uniform-motion distance-from-a-v-t-graph faster-on-an-s-t-graph speed-from-an-s-t-graph
 topic gravitation-with-calculus energy-of-an-orbit escape-speed field-inside-a-uniform-sphere
@@ -474,6 +480,7 @@ topic lamp-with-a-series-resistor-middle lamp-and-resistor-in-parallel power-was
 topic landau-levels energy-of-a-landau-level filling-factor-of-landau-levels spacing-of-landau-levels
 topic laplaces-equation-in-spherical-coordinates legendre-polynomials potential-inside-a-sphere-from-its-surface potential-outside-a-sphere-from-its-surface
 topic lasers-and-stimulated-emission laser-photons-and-power populations-in-thermal-equilibrium stimulated-emission-and-population-inversion
+topic latent-heat-and-calorimetry heat-along-a-heating-curve heat-for-a-change-of-state melting-ice-in-warm-water
 topic law-of-reflection angle-between-the-rays angle-of-reflection
 topic lc-and-rlc-circuits angular-frequency-of-an-lc-circuit energy-in-an-lc-circuit resonance-of-an-rlc-circuit
 topic lc-oscillation-and-electromagnetic-waves lc-oscillation-and-em-waves period-of-an-lc-circuit wavelength-of-electromagnetic-waves
@@ -481,6 +488,7 @@ topic legendre-transform-and-the-hamiltonian hamiltonian-of-a-system momentum-co
 topic length-contraction length-contraction-calculations relativistic-space-and-time which-lengths-contract
 topic lens-data-and-graphs designing-the-lens-experiment focal-length-from-a-magnification-graph focal-length-from-a-reciprocal-graph
 topic lenzs-law direction-from-lenzs-law induced-currents-oppose-motion loop-beside-a-straight-wire
+topic lever-experiment-middle setting-up-the-lever-experiment spring-balance-on-a-lever which-way-the-lever-tips
 topic levers-middle kinds-of-levers lever-balance-condition moment-arm-of-a-force
 topic limits-of-newtonian-mechanics range-of-newtonian-mechanics tiny-relativistic-effects which-theory-applies
 topic linear-and-quadratic-drag drag-on-a-projectile speed-at-a-time-with-linear-drag terminal-speed-with-quadratic-drag
@@ -627,9 +635,11 @@ topic poynting-theorem-and-energy-flow energy-flow-into-a-charging-capacitor ene
 topic pressure force-from-pressure pressure-from-force-and-area pressure-under-a-weight
 topic pressure-and-chemical-potential chemical-potential pressure-from-entropy thermodynamic-identity
 topic pressure-and-flow-speed flow-speed-and-pressure lift-and-safety where-the-pressure-is-lower
+topic pressure-experiments-middle effect-of-a-pressing-force-on-a-sponge reading-the-u-tube-pressure-gauge the-u-tube-pressure-gauge-experiment
 topic pressure-in-a-liquid depth-from-pressure pressure-at-a-depth total-pressure-at-a-depth
 topic pressure-of-solids increase-or-reduce-pressure pressure-from-force-and-area-middle pressure-of-a-brick
 topic projectiles-onto-a-slope distance-along-a-slope hitting-a-slope-at-right-angles time-to-land-on-a-slope
+topic properties-of-materials-middle conductors-semiconductors-insulators-and-superconductors semiconductors-superconductors-and-nanomaterials which-property-of-a-material-is-used
 topic pulleys-middle fixed-and-movable-pulleys pull-on-a-pulley-block rope-and-load-distance
 topic pulleys-with-mass atwood-machine-with-a-wheel-of-mass mass-hanging-from-a-wheel speed-of-a-mass-unwinding-a-wheel
 topic quadratic-stark-effect dipole-induced-in-an-atom stark-shift-of-a-hydrogen-like-ion stark-shift-of-hydrogens-ground-state
@@ -652,6 +662,7 @@ topic reactance-of-capacitors-and-inductors current-through-a-capacitor-in-an-ac
 topic reading-circuit-diagrams-middle switches-for-series-or-parallel what-a-voltmeter-measures what-an-ammeter-measures
 topic rectangular-barrier resonant-transmission-over-a-barrier transmission-through-a-rectangular-barrier tunnelling-through-a-thick-barrier
 topic rectangular-waveguides cutoff-frequency-of-a-waveguide-mode group-velocity-and-guide-wavelength single-mode-operation-of-a-waveguide
+topic reflection-and-mirror-experiments-middle distances-in-the-plane-mirror-experiment the-plane-mirror-experiment-with-glass the-reflection-experiment-with-a-card
 topic reflection-refraction-and-diffraction-of-waves diffraction-through-a-gap wavelength-after-refraction what-changes-at-a-boundary
 topic refraction things-raised-by-refraction which-way-light-bends
 topic refraction-at-spherical-surfaces a-lens-in-a-liquid image-formed-by-a-refracting-surface lensmakers-equation
@@ -806,6 +817,7 @@ topic vernier-callipers-and-micrometers choosing-an-instrument-for-a-length read
 topic vertical-circles over-a-hump slowest-speed-at-the-top tension-at-the-bottom
 topic vertical-spring-oscillator block-on-an-oscillating-platform is-it-simple-harmonic spring-force-at-the-ends
 topic virial-theorem losing-energy-and-speeding-up mass-of-a-cluster-from-the-virial-theorem virial-theorem-for-a-power-law
+topic viscosity-and-poiseuilles-law poiseuilles-law-scaling reynolds-number-and-turbulence viscous-force-between-plates
 topic viscosity-and-thermal-conductivity thermal-conductivity-of-a-gas viscosity-at-another-temperature viscosity-of-a-gas
 topic voltage-middle reading-a-voltmeter using-a-voltmeter voltage-in-series-and-parallel
 topic voltages-in-induction-circuits voltage-across-a-moving-rod voltage-across-a-side-of-a-loop which-end-of-a-moving-conductor-is-higher
