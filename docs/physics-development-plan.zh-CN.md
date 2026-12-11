@@ -43,7 +43,7 @@ P0 核心 ─► PG0 ─► P1 力学 ─► PG1 ─┬─► P2 初中
 | P0.3 | `libs/subject-physics`，包含物理的判定器和物理量题、选择题的工具；`content/physics`，包含 `compilePhysics()`、价格、已发布 id 和测试；审计的 `ids` 和 `prices` 覆盖它（已完成） | M | `pnpm nx run-many -t typecheck test lint -p subject-physics content-physics audit` 通过 |
 | P0.4 | 课程页和课程选择器列出课程的要求，并链接到对应学科；网页已完成，App 待做 | S | 有要求的课程在网页和应用中显示这些要求 |
 | P0.5 | 在网页和应用中，参考资料可在题目旁打开；网页已完成，物理有五页（常量表和各学段的公式表），App 待做 | M | 提供参考资料的课程，在练习中打开它不必离开题目 |
-| P0.6 | `SubjectDef.calculator`，题目旁的科学计算器 | M | 物理练习中能打开计算器，数学中按其规则禁止时不打开 |
+| P0.6 | `SubjectDef.calculator`，题目旁的科学计算器；网页已完成，App 待做 | M | 物理练习中能打开计算器，数学中按其规则禁止时不打开 |
 | P0.7 | 数学输入框的单位键盘：带词头的单位，可键入 `m/s^2`，也可从键盘面板选择；网页已完成，App 待做 | M | 在网页和手机上输入的单位能被 `quantity` 读出 |
 | P0.8 | `arrows` 输入和 `forces` 判定器 | M | 受力图可在网页和手机上画出，并作为一组带名称的力评判 |
 

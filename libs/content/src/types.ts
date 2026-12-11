@@ -371,6 +371,11 @@ export interface CourseDef {
   readonly requires?: readonly CourseRequirement[];
   /** references lists the ids of the subject's references the course offers beside its problems, in order. */
   readonly references?: readonly string[];
+  /**
+   * calculator is the calculator the course offers beside its problems, when it differs from its subject's: false for
+   * none, as in a course whose examinations allow none.
+   */
+  readonly calculator?: CalculatorKind | false;
 }
 
 /** CourseRequirement is a course of another subject that a course assumes. */
@@ -380,6 +385,15 @@ export interface CourseRequirement {
   /** alongside marks a course that may be taken at the same time rather than before. */
   readonly alongside?: boolean;
 }
+
+/** CALCULATOR_KINDS are the calculators a course may offer beside its problems. */
+export const CALCULATOR_KINDS = ["scientific"] as const;
+
+/**
+ * CalculatorKind is a calculator a course may offer beside its problems: "scientific", with powers, roots, logarithms and
+ * trigonometry in degrees or radians.
+ */
+export type CalculatorKind = (typeof CALCULATOR_KINDS)[number];
 
 /** ReferenceDef is a page a learner may open beside a problem, such as a table of constants or an equation sheet. */
 export interface ReferenceDef {
@@ -648,6 +662,12 @@ export interface SubjectDef {
   readonly sequences?: readonly SequenceDef[];
   /** references are the pages its courses may offer beside a problem (ReferenceDef). */
   readonly references?: readonly ReferenceDef[];
+  /**
+   * calculator is the calculator its courses offer beside their problems unless a course says otherwise
+   * (CourseDef.calculator); without it they offer none, as mathematics, whose courses keep their own rules for when a
+   * calculator is allowed.
+   */
+  readonly calculator?: CalculatorKind;
 }
 
 /**

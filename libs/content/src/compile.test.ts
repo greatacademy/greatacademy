@@ -611,6 +611,19 @@ describe("judged topics", () => {
     expect(subjectListing(bare).courses[0]?.requires).toEqual([]);
   });
 
+  it("gives each course its own calculator or its subject's, and none when it withholds it", () => {
+    const courses = [course(["a"]), { ...course(["a"]), id: "d", calculator: false as const }];
+    const listing = subjectListing(subjectManifest(compileSubject({ ...subject([topic("a")], courses), calculator: "scientific" })));
+    expect(listing.courses.map((c) => c.calculator)).toEqual(["scientific", undefined]);
+    const own = subjectListing(subjectManifest(compileSubject(subject([topic("a")], [course(["a"], { calculator: "scientific" })]))));
+    expect(own.courses[0]?.calculator).toBe("scientific");
+    expect(subjectListing(subjectManifest(compileSubject(subject([topic("a")], [course(["a"])])))).courses[0]).not.toHaveProperty(
+      "calculator",
+    );
+    const unknown = { ...subject([topic("a")], [course(["a"], { calculator: "graphing" as "scientific" })]) };
+    expect(errors(unknown)).toEqual(["course c: unknown calculator graphing"]);
+  });
+
   it("checks criteria, and that a criterion shared by topics is the same", () => {
     const bad = { ...criterion, id: "Bad", question: "State the point." };
     expect(errors(subject([topic("a", { criteria: [bad, bad] })]))).toEqual([

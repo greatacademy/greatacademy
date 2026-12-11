@@ -215,6 +215,14 @@ export declare type Course = Message<"ga.catalog.v1.Course"> & {
    * @generated from field: repeated ga.catalog.v1.CourseRequirement requires = 12;
    */
   requires: CourseRequirement[];
+
+  /**
+   * calculator is the calculator the course offers beside its problems, such
+   * as "scientific"; empty for none. A client that does not know it offers none.
+   *
+   * @generated from field: string calculator = 13;
+   */
+  calculator: string;
 };
 
 /**

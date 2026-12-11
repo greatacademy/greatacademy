@@ -39,6 +39,7 @@ import { createContext, type ReactNode, useCallback, useContext, useEffect, useL
 
 import { AnswerInput, checkedByKey } from "../../components/AnswerInput.tsx";
 import { RecallMissed, RecallNext, RecallReviews } from "../../components/ByHeartItems.tsx";
+import { CalculatorButton, CalculatorPanel, useCalculatorState } from "../../components/CalculatorPanel.tsx";
 import { CaptionedFigure, Explanation, FigureView } from "../../components/Figure.tsx";
 import { ItemCard } from "../../components/ItemCard.tsx";
 import { TopicIntro } from "../../components/LessonStep.tsx";
@@ -58,7 +59,7 @@ import { stepsBack } from "../../lib/back.ts";
 import { useRequireSession } from "../../lib/hooks.ts";
 import { useI18n } from "../../lib/i18n.tsx";
 import { checkKey, checkKeyLabel, skipKey, skipKeyLabel } from "../../lib/keys.ts";
-import { isMovedOn, learning } from "../../lib/rpc.ts";
+import { catalog, isMovedOn, learning } from "../../lib/rpc.ts";
 import { SubjectMark, useShowSubject, useSubjectOfCourse } from "../../lib/subject.tsx";
 
 /** SessionSearch names, for a guardian, the learner whose finished task is opened. */
@@ -163,11 +164,18 @@ function Player() {
   }, [loaded.data, session]);
   const subject = useSubjectOfCourse(session?.courseId);
   useShowSubject(subject?.id);
-  // The references the course offers open beside a question; the bar's button opens them.
+  // The references and the calculator the course offers open beside a question, one at a time, from the bar's buttons.
   const references = useReferences(session?.courseId).data ?? [];
-  const [referring, setReferring] = useState(false);
-  const toggleReferences = useCallback(() => setReferring((r) => !r), []);
-  const closeReferences = useCallback(() => setReferring(false), []);
+  const calculator = useQuery({
+    queryKey: ["course", session?.courseId],
+    queryFn: () => catalog.getCourse({ courseId: session?.courseId ?? "" }),
+    enabled: !!session?.courseId,
+    select: (r) => r.course?.calculator ?? "",
+  }).data;
+  const [calculating, setCalculating] = useCalculatorState();
+  const [aside, setAside] = useState<Aside>();
+  const toggleAside = useCallback((which: Aside) => setAside((a) => (a === which ? undefined : which)), []);
+  const closeAside = useCallback(() => setAside(undefined), []);
   // A finished task's result, or an essay handed in, opens at its top, its headline in view.
   const ending = session?.step.case === "result" || session?.step.case === "submitted";
   useEffect(() => {
@@ -192,7 +200,10 @@ function Player() {
   const question = session.step.case === "question" ? session.step.value : undefined;
   const key = question ? `${session.id}:${question.index}:${question.problem?.part ?? 0}` : session.id;
   const header = <PlayerHeader session={session} subject={subject} />;
-  const asides = question && references.length > 0 ? { open: referring, toggle: toggleReferences } : null;
+  const offered: Aside[] = question
+    ? [...(references.length > 0 ? ["references" as const] : []), ...(calculator ? ["calculator" as const] : [])]
+    : [];
+  const asides = offered.length > 0 ? { offered, open: aside, toggle: toggleAside } : null;
   return (
     <div data-subject={subject.id} className="mx-auto max-w-3xl">
       <AsideContext.Provider value={asides}>
@@ -231,13 +242,21 @@ function Player() {
           />
         ) : null}
       </AsideContext.Provider>
-      {asides?.open && <ReferencesPanel references={references} onClose={closeReferences} />}
+      {asides?.open === "references" && asides.offered.includes("references") && (
+        <ReferencesPanel references={references} onClose={closeAside} />
+      )}
+      {asides?.open === "calculator" && asides.offered.includes("calculator") && (
+        <CalculatorPanel state={calculating} setState={setCalculating} onClose={closeAside} />
+      )}
     </div>
   );
 }
 
-/** AsideContext lets a session's bar open the panels beside a question, such as the course's references; null when there are none. */
-const AsideContext = createContext<{ open: boolean; toggle(): void } | null>(null);
+/** Aside is a panel a session opens beside a question: the course's references or its calculator. */
+type Aside = "references" | "calculator";
+
+/** AsideContext lets a session's bar open the panels the course offers beside a question; null when it offers none. */
+const AsideContext = createContext<{ offered: readonly Aside[]; open: Aside | undefined; toggle(which: Aside): void } | null>(null);
 
 function taskTitle(
   session: Session,
@@ -320,7 +339,12 @@ function SessionBar({ subject, learner, children }: { subject: Subject; learner?
         </BackLink>
       )}
       <div className="min-w-0 flex-1">{children}</div>
-      {asides && <ReferencesButton open={asides.open} onToggle={asides.toggle} />}
+      {asides?.offered.includes("references") && (
+        <ReferencesButton open={asides.open === "references"} onToggle={() => asides.toggle("references")} />
+      )}
+      {asides?.offered.includes("calculator") && (
+        <CalculatorButton open={asides.open === "calculator"} onToggle={() => asides.toggle("calculator")} />
+      )}
     </div>
   );
 }

@@ -5,6 +5,7 @@ import { passageXp, pricingCourses, pricingOptions, standardXp } from "./pricing
 import type { Text } from "./text.ts";
 import { isText, locales, sayIssue } from "./text.ts";
 import {
+  CALCULATOR_KINDS,
   type CourseDef,
   type CriterionSpec,
   FACES,
@@ -164,6 +165,9 @@ export function compileSubject(def: SubjectDef): CompiledSubject {
   } catch (e) {
     error(`subject ${def.id}`, (e as Error).message);
   }
+
+  if (def.calculator && !(CALCULATOR_KINDS as readonly string[]).includes(def.calculator))
+    error(`subject ${def.id}`, `unknown calculator ${def.calculator}`);
 
   // References.
   const referenceIds = new Set<string>();
@@ -523,6 +527,8 @@ export function compileSubject(def: SubjectDef): CompiledSubject {
       error(path, "requires a course twice");
     for (const ref of course.references ?? []) if (!referenceIds.has(ref)) error(path, `unknown reference ${ref}`);
     if (new Set(course.references ?? []).size !== (course.references ?? []).length) error(path, "lists a reference twice");
+    if (course.calculator && !(CALCULATOR_KINDS as readonly string[]).includes(course.calculator))
+      error(path, `unknown calculator ${course.calculator}`);
     for (const before of course.buildsOn ?? []) {
       if (before === course.id) error(path, "a course cannot build on itself");
       else if (!def.courses.some((c) => c.id === before)) error(path, `builds on unknown course ${before}`);

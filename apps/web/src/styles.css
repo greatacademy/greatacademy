@@ -444,7 +444,7 @@ ruby rt {
 /* A panel beside a task, such as its references, keeps the task clear of it: to its left on a wide screen, and able to
    scroll above it on a phone, where it covers the lower part of the screen. */
 html[data-aside] main {
-  padding-bottom: 60dvh;
+  padding-bottom: 68dvh;
 }
 @media (width >= 64rem) {
   html[data-aside] main {

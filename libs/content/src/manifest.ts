@@ -1,6 +1,15 @@
 import type { CompiledCourse, CompiledSubject, Graph, GraphPassage, GraphTopic, WeightedEdge } from "./compile.ts";
 import type { Text } from "./text.ts";
-import type { ConversationDef, CourseDef, CourseRequirement, CriterionSpec, ItemDef, ReferenceDef, SequenceDef } from "./types.ts";
+import type {
+  CalculatorKind,
+  ConversationDef,
+  CourseDef,
+  CourseRequirement,
+  CriterionSpec,
+  ItemDef,
+  ReferenceDef,
+  SequenceDef,
+} from "./types.ts";
 
 /** ManifestTopic is what serving a subject needs of a topic without its generators. */
 export interface ManifestTopic extends GraphTopic {
@@ -46,6 +55,8 @@ export interface SubjectManifest {
   readonly items?: readonly ItemDef[];
   /** references are the pages its courses may offer beside a problem, whole. */
   readonly references?: readonly ReferenceDef[];
+  /** calculator is the calculator its courses offer unless a course says otherwise. */
+  readonly calculator?: CalculatorKind;
 }
 
 /** CourseListing is what a list of courses shows of a course. */
@@ -60,6 +71,8 @@ export interface CourseListing {
   readonly retired?: boolean;
   /** requires lists the courses of other subjects the course assumes. */
   readonly requires: readonly CourseRequirement[];
+  /** calculator is the calculator the course offers beside its problems, its own or its subject's; none when unset. */
+  readonly calculator?: CalculatorKind;
   readonly topicCount: number;
   readonly xp: number;
 }
@@ -129,8 +142,12 @@ export function subjectManifest(subject: CompiledSubject): SubjectManifest {
     ...(subject.def.sequences?.length && { sequences: subject.def.sequences }),
     ...(subject.items.size > 0 && { items: [...subject.items.values()] }),
     ...(subject.def.references?.length && { references: subject.def.references }),
+    ...(subject.def.calculator && { calculator: subject.def.calculator }),
   };
 }
+
+// withCalculator is the calculator field of a course listing: none when the course offers none.
+const withCalculator = (calculator: CalculatorKind | undefined) => (calculator ? { calculator } : {});
 
 /** subjectListing takes the listing out of a manifest. */
 export function subjectListing(manifest: SubjectManifest): SubjectListing {
@@ -151,6 +168,7 @@ export function subjectListing(manifest: SubjectManifest): SubjectListing {
       buildsOn: c.def.buildsOn ?? [],
       ...(c.def.retired && { retired: true }),
       requires: c.def.requires ?? [],
+      ...withCalculator(c.def.calculator === false ? undefined : (c.def.calculator ?? manifest.calculator)),
       topicCount: c.topics.length,
       xp: c.topics.reduce((sum, id) => sum + xp.get(id)!, 0),
     })),

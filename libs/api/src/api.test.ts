@@ -181,9 +181,10 @@ describe("CatalogService", () => {
   });
 });
 
-describe("courses of other subjects and references", () => {
+describe("courses of other subjects, references and the calculator", () => {
   // A second subject with one course, made from a course of mathematics, which requires two courses of mathematics,
-  // one of them alongside, and one of a subject not served, and offers two references; a third is not offered.
+  // one of them alongside, and one of a subject not served, and offers two references; a third is not offered. The
+  // subject offers a scientific calculator, which mathematics does not.
   const sheet = (id: string, en: string, zh: string) => ({
     id,
     title: { en, "zh-CN": zh },
@@ -195,6 +196,7 @@ describe("courses of other subjects and references", () => {
     def: {
       ...compiled.def,
       id: "toy",
+      calculator: "scientific" as const,
       references: [sheet("constants", "Constants", "常量"), sheet("unused", "Unused", "未用"), sheet("equations", "Equations", "公式")],
     },
     courses: new Map([
@@ -253,6 +255,13 @@ describe("courses of other subjects and references", () => {
     expect(references[1]?.body?.values["zh-CN"]).toBe("$g = 9.8\\ \\mathrm{m/s^2}$（常量）");
     expect((await client.listReferences({ courseId: COURSE })).references).toEqual([]);
     await expectCode(client.listReferences({ courseId: "nope" }), Code.NotFound);
+  });
+
+  it("says which calculator a course offers, and none for one whose subject offers none", async () => {
+    const client = await both();
+    expect((await client.listCourses({})).courses.find((c) => c.id === "toy-course")?.calculator).toBe("scientific");
+    expect((await client.getCourse({ courseId: "toy-course" })).course?.calculator).toBe("scientific");
+    expect((await client.getCourse({ courseId: COURSE })).course?.calculator).toBe("");
   });
 });
 

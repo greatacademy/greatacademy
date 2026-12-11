@@ -43,7 +43,7 @@ P0 core ─► PG0 ─► P1 mechanics ─► PG1 ─┬─► P2 middle school
 | P0.3 | `libs/subject-physics` with the checkers of physics and the kit for quantity and choice problems; `content/physics` with `compilePhysics()`, its prices, its published ids and its tests; the audit's `ids` and `prices` cover it (done) | M | `pnpm nx run-many -t typecheck test lint -p subject-physics content-physics audit` passes |
 | P0.4 | The course page and the course picker list a course's requirements, linked to their subject; done on the web, the apps to follow | S | A course with requirements shows them on the web and in the apps |
 | P0.5 | References open beside a problem, on the web and in the apps; done on the web with five pages of physics (constants and an equation sheet for each stage), the apps to follow | M | A session of a course that offers a reference opens it without leaving the problem |
-| P0.6 | `SubjectDef.calculator`, a scientific calculator beside a problem | M | The calculator opens from a physics session and stays closed in mathematics where its rules forbid it |
+| P0.6 | `SubjectDef.calculator`, a scientific calculator beside a problem; done on the web, the apps to follow | M | The calculator opens from a physics session and stays closed in mathematics where its rules forbid it |
 | P0.7 | The unit keyboard of the math field: units with prefixes typed as `m/s^2` or chosen from a pad; done on the web, the apps to follow | M | A unit typed on the web and on a phone is read by `quantity` |
 | P0.8 | The `arrows` input and the `forces` checker | M | A free-body diagram is drawn on the web and on a phone, and judged as a set of named forces |
 

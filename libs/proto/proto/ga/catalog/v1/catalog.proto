@@ -71,6 +71,9 @@ message Course {
   // requires lists the courses of other subjects the course assumes, such as
   // the mathematics a physics course uses. Enrolling is never refused for them.
   repeated CourseRequirement requires = 12;
+  // calculator is the calculator the course offers beside its problems, such
+  // as "scientific"; empty for none. A client that does not know it offers none.
+  string calculator = 13;
 }
 
 // CourseRequirement is a course of another subject that a course assumes.

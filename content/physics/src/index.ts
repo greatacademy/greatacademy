@@ -1020,6 +1020,8 @@ import {
 export const physics: SubjectDef = {
   prices: PRICES,
   references: physicsReferences,
+  // A scientific calculator beside the problems of every course that does not withhold it (CourseDef.calculator).
+  calculator: "scientific",
   id: "physics",
   title: t("Physics", "物理"),
   mark: "Φ",

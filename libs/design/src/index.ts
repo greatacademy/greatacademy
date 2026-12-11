@@ -1,4 +1,5 @@
 export * from "./appearance.ts";
+export * from "./calculator.ts";
 export * from "./logo.ts";
 export * from "./markdown.ts";
 export * from "./math-keyboard.ts";

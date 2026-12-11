@@ -39,6 +39,7 @@ export function courseMessage(
         },
       ];
     }),
+    calculator: c.calculator ?? "",
     topicCount: c.topicCount,
     xp: c.xp,
     ...(outline && { units: outline }),
