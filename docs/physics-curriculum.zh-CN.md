@@ -9,7 +9,7 @@
 - 它新增的输入和判定器；
 - 每门课程有多少主题、知识点和题目。
 
-它沿用 [Math Academy 方法](the-math-academy-way.zh-CN.md)，运行在[内容](content.zh-CN.md)和[学习引擎](learning-engine.zh-CN.md)所描述的核心库上。目前还没有任何部分建成，工作顺序见 §14。化学是另一个独立学科（[化学课程体系](chemistry-curriculum.zh-CN.md)），和物理共用 §11 的核心改动。
+它沿用 [Math Academy 方法](the-math-academy-way.zh-CN.md)，运行在[内容](content.zh-CN.md)和[学习引擎](learning-engine.zh-CN.md)所描述的核心库上。它的内容已部分写成，十七门课程共约 860 个主题，尚未向学习者开放；工作顺序见 §14，进度见[物理开发计划](physics-development-plan.zh-CN.md)。化学是另一个独立学科（[化学课程体系](chemistry-curriculum.zh-CN.md)），和物理共用 §11 的核心改动。
 
 ---
 

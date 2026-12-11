@@ -55,7 +55,7 @@ P0 core ─► PG0 ─► P1 mechanics ─► PG1 ─┬─► P2 middle school
 
 The mechanics that Physics, Senior Required Physics and AP Physics 1 share, about 150 topics, so that three courses open at once and `quantity`, `vector`, `forces`, multistep problems and the figure kits are tested on the largest part of the subject.
 
-### P1.1 Units and Motion in One Dimension (M, begun)
+### P1.1 Units and Motion in One Dimension (M, done)
 
 | Work | Files |
 | :--- | :--- |
@@ -73,7 +73,7 @@ The mechanics that Physics, Senior Required Physics and AP Physics 1 share, abou
 
 Vector addition and components, relative velocity, projectiles; the `vector` checker.
 
-### P1.3 Forces and Newton's Laws (L, begun)
+### P1.3 Forces and Newton's Laws (L, done but for P0.8)
 
 Kinds of force, free-body diagrams with the `arrows` input, Newton's three laws, friction, slopes, connected bodies, pulleys and springs, with the figure kits of bodies on slopes, pulleys and springs.
 
@@ -83,11 +83,11 @@ Kinds of force, free-body diagrams with the `arrows` input, Newton's three laws,
 | Composition and resolution of forces: the range of a resultant, two forces at any angle, two ropes holding a load (done) | `forces-3.ts` |
 | Free-body diagrams drawn with the `arrows` input | waits for P0.8 |
 
-### P1.4 Circular Motion and Gravitation (M, begun)
+### P1.4 Circular Motion and Gravitation (M, done)
 
 Uniform circular motion, centripetal force, universal gravitation, orbits. Period, frequency and angular velocity, centripetal acceleration and force, vertical circles, the law of gravitation and satellite orbits are done (`circular.ts`); so are banked curves, the conical pendulum, gravity at a height, weighing planets, comparing orbits, cosmic velocities and geostationary satellites, and Kepler's laws (`circular-2.ts`).
 
-### P1.5 Work, Energy and Power; Momentum (L, begun)
+### P1.5 Work, Energy and Power; Momentum (L, done)
 
 Work, kinetic and potential energy, conservation of mechanical energy, power, efficiency; impulse, momentum and its conservation, collisions: the first of them are done (`energy.ts`, `momentum.ts`), with the impulse read as the area under a force–time graph.
 

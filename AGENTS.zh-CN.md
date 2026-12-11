@@ -20,7 +20,7 @@
 | [docs/chinese-curriculum.zh-CN.md](docs/chinese-curriculum.zh-CN.md) | 中文学科的设计：依据、母语华裔和外语课程、汉字与背诵、按主题知识点和题目计的规模；第一切片母语三至六年级已建成 |
 | [docs/chinese-development-plan.zh-CN.md](docs/chinese-development-plan.zh-CN.md) | 构建中文的里程碑、文件、验收标准和闸门 |
 | [docs/chinese-illustrations.zh-CN.md](docs/chinese-illustrations.zh-CN.md) | 给绘制语文插图的智能体的说明：HSK 5 每个故事的四幅图，以及每篇背诵诗文、每个具体词和每个阅读单元的插图；风格、提示词、审核与文件 |
-| [docs/physics-curriculum.zh-CN.md](docs/physics-curriculum.zh-CN.md) | 物理学科的设计：依据，从初中、AP、高考到大学的十七门课程，各课程默认的数学，实验，物理量及其判定器，规模；首批力学已开始 |
+| [docs/physics-curriculum.zh-CN.md](docs/physics-curriculum.zh-CN.md) | 物理学科的设计：依据，从初中、AP、高考到大学的十七门课程，各课程默认的数学，实验，物理量及其判定器，规模；十七门课程都已部分写成，约 860 个主题，尚未向学习者开放 |
 | [docs/physics-development-plan.zh-CN.md](docs/physics-development-plan.zh-CN.md) | 构建物理的里程碑、文件、验收标准和闸门 |
 | [docs/chemistry-curriculum.zh-CN.md](docs/chemistry-curriculum.zh-CN.md) | 化学学科的设计：依据，从初中、AP、高考到大学的十五门课程，化学式、方程式、名称和结构及其判定器，安全的实验，规模；尚未建成 |
 | [docs/minors-data.zh-CN.md](docs/minors-data.zh-CN.md) | 如何处理未成年人的文本和录音：首批市场、年龄段、同意、保存期限、供应商；等待法律审阅 |
