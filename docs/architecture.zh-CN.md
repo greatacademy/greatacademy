@@ -82,7 +82,7 @@ libs/design/          颜色 token、配色和外观模型（§8），以及为 
 content/math/         编写的数学内容：知识点、课程
 content/english/      编写的英语内容：知识点、课程
 content/chinese/      编写的语文内容：知识点、课程
-content/physics/      编写的物理内容：知识点、课程，尚未面向学习者
+content/physics/      编写的物理内容：知识点、课程；App 具备它的输入方式之前，只列给网页端
 tools/simulate/       模拟学生，用于调参和检验引擎
 tools/audit/          内容审计：大纲覆盖和启发式质量检查
 tools/pilot/          试点报告：根据作答和事件日志，找出真实学习者卡住的地方

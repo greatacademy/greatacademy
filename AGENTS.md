@@ -20,7 +20,7 @@ This is the working guide for AI coding agents and contributors. It summarizes t
 | [docs/chinese-curriculum.md](docs/chinese-curriculum.md) | Design of the Chinese subject: sources, native, heritage and foreign-language courses, characters and recitation, sizes in topics, knowledge points and problems; the first slice, native grades 3 to 6, is built |
 | [docs/chinese-development-plan.md](docs/chinese-development-plan.md) | Milestones, files, acceptance criteria and gates for building Chinese |
 | [docs/chinese-illustrations.md](docs/chinese-illustrations.md) | Instructions for the agent that draws the pictures of Chinese: the four of each HSK 5 story, and one for each recited text, concrete word and reading unit; the style, the prompts, the review and the files |
-| [docs/physics-curriculum.md](docs/physics-curriculum.md) | Design of the physics subject: sources, seventeen courses from middle school through AP, the Gaokao and university, mathematics assumed by course, experiments, quantities and their checkers, sizes; all seventeen courses are written in part, about 860 topics, not yet served to learners |
+| [docs/physics-curriculum.md](docs/physics-curriculum.md) | Design of the physics subject: sources, seventeen courses from middle school through AP, the Gaokao and university, mathematics assumed by course, experiments, quantities and their checkers, sizes; all seventeen courses are written in part, about 940 topics, served on the web and not yet in the apps |
 | [docs/physics-development-plan.md](docs/physics-development-plan.md) | Milestones, files, acceptance criteria and gates for building physics |
 | [docs/chemistry-curriculum.md](docs/chemistry-curriculum.md) | Design of the chemistry subject: sources, fifteen courses from middle school through AP, the Gaokao and university, formulas, equations, names and structures and their checkers, safe experiments, sizes; not yet built |
 | [docs/minors-data.md](docs/minors-data.md) | How minors' text and recordings are handled: first markets, age bands, consent, retention, vendors; awaiting legal review |
@@ -60,7 +60,7 @@ libs/design/         Color tokens, palettes, the appearance model, the layout of
 content/math/        Mathematics content
 content/english/     English content
 content/chinese/     Chinese content
-content/physics/     Physics content, not yet served to learners
+content/physics/     Physics content, served on the web, not yet in the apps
 tools/simulate/      Simulated students
 tools/audit/         Content audit
 tools/pilot/         Pilot report from real answers

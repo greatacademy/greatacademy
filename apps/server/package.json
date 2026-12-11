@@ -30,6 +30,7 @@
     "@ga/content-chinese": "workspace:*",
     "@ga/content-english": "workspace:*",
     "@ga/content-math": "workspace:*",
+    "@ga/content-physics": "workspace:*",
     "@ga/db": "workspace:*",
     "@ga/proto": "workspace:*",
     "aws4fetch": "1.0.20",

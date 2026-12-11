@@ -9,8 +9,16 @@ import { LearningService } from "@ga/proto/learning/v1/learning_pb";
 import { PrivacyService } from "@ga/proto/privacy/v1/privacy_pb";
 
 // Calls go to the site's own /api with the session cookie. They are made from the browser only: pages fetch their data
-// after hydration.
-const transport = createConnectTransport({ baseUrl: "/api/rpc" });
+// after hydration. They name the web app, to which the API lists subjects the native apps cannot show yet.
+const transport = createConnectTransport({
+  baseUrl: "/api/rpc",
+  interceptors: [
+    (next) => (request) => {
+      request.header.set("x-ga-client", "web");
+      return next(request);
+    },
+  ],
+});
 
 export const account = createClient(AccountService, transport);
 export const catalog = createClient(CatalogService, transport);

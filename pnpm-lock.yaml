@@ -269,6 +269,9 @@ importers:
       '@ga/content-math':
         specifier: workspace:*
         version: link:../../content/math
+      '@ga/content-physics':
+        specifier: workspace:*
+        version: link:../../content/physics
       '@ga/db':
         specifier: workspace:*
         version: link:../../libs/db

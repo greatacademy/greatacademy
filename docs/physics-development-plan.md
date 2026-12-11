@@ -29,7 +29,7 @@ P0 core ─► PG0 ─► P1 mechanics ─► PG1 ─┬─► P2 middle school
 - The core stays subject-agnostic. What only physics needs lives in `libs/subject-physics` and `content/physics`; what chemistry will share, such as `quantity`, lives in `libs/subject-math`.
 - Content is written for the subject. Textbooks are read for order and coverage only, and nothing of OpenStax, released AP questions or Gaokao papers is taken ([design §12](physics-curriculum.md#12-sources-of-content-and-rights)).
 - Every topic meets the teaching standard of mathematics: an introduction, a callout in each explanation, solutions in steps that check their answer. `content/physics/src/content.test.ts` holds it.
-- **Learners see physics only when the first slice can teach.** Until Gate PG1 the subject is compiled and tested but not registered in the API server or in the site's list of subjects (`apps/web/src/lib/catalog-figures.ts`), so no learner meets a near-empty subject.
+- **Learners see physics only where it can teach.** The subject was registered in the API server and in the site's list of subjects (`apps/web/src/lib/catalog-figures.ts`) once every course could teach on the web; the API lists it to the web app alone until the native apps have its inputs, so no learner meets problems they cannot answer.
 - **Work that needs people does not hold up work that does not.** Reviews and pilots follow when people are available; nothing reaches learners before the review its stage requires.
 - Work is sized rather than dated: **S** is a few commits in one package, **M** spans several packages, and **L** is a large body of content or a new input.
 - Each milestone updates the documents it changes, in both languages. A finished stage updates [Roadmap](roadmap.md).
@@ -109,7 +109,7 @@ The three courses are written with the mechanics done so far: `physics-hs-requir
 | :--- | :--- |
 | Simulated students run over the three courses (`tools/simulate`) | Every topic is reached, and no task repeats a knowledge point too often |
 | A reviewer who teaches physics in a Chinese school and one who teaches AP Physics read the slice | Their findings are fixed or recorded |
-| Physics is registered in the API server and in `catalog-figures.ts` (`pnpm nx run audit:figures`) | A test account completes a lesson of each course |
+| Physics is registered in the API server and in `catalog-figures.ts` (`pnpm nx run audit:figures`) | A test account completes a lesson of each course. Done on the web: the API lists physics only to a client that names itself the web app (`WEB_ONLY_SUBJECTS` in `apps/server/src/handler.ts`, the `x-ga-client` header), until the native apps have the unit keyboard, references, calculator and arrows |
 | A pilot | The tolerance of `quantity` is set from how often right methods were rejected ([design §15](physics-curriculum.md#15-risks-and-questions)) |
 
 **Gate PG1.** The three courses teach their mechanics, the slice is registered, and the pilot's rejection of right methods is under 2%.

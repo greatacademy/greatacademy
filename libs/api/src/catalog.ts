@@ -94,13 +94,28 @@ export function courseUnits(c: CourseEntry): MessageInitShape<typeof CourseSchem
   }));
 }
 
+/** CLIENT_HEADER is the request header by which a client names itself; the web app sends "web". */
+export const CLIENT_HEADER = "x-ga-client";
+
+/** CatalogOptions are how the catalog is listed. */
+export interface CatalogOptions {
+  /**
+   * webOnly are the subjects listed to the web app only: their problems use inputs the native apps do not have yet. A
+   * client that does not name itself "web" is not shown them.
+   */
+  readonly webOnly?: readonly string[];
+}
+
 /** catalogService implements CatalogService from the registry. */
-export function catalogService(registry: Registry): ServiceImpl<typeof CatalogService> {
+export function catalogService(registry: Registry, options: CatalogOptions = {}): ServiceImpl<typeof CatalogService> {
+  const webOnly = new Set(options.webOnly ?? []);
   return {
-    listCourses() {
+    listCourses(_req, ctx) {
+      const web = ctx.requestHeader.get(CLIENT_HEADER) === "web";
+      const listed = web ? registry.listings : registry.listings.filter((s) => !webOnly.has(s.id));
       return {
-        courses: registry.listings.flatMap((s) => s.courses.map((c) => courseMessage(s, c, registry.listings))),
-        subjects: registry.listings.map((s) => ({
+        courses: listed.flatMap((s) => s.courses.map((c) => courseMessage(s, c, registry.listings))),
+        subjects: listed.map((s) => ({
           id: s.id,
           title: text(s.title),
           mark: s.mark,

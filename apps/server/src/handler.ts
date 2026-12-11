@@ -116,6 +116,12 @@ export async function openServices(config: Config, db: Db, subjects: readonly Co
   };
 }
 
+/**
+ * WEB_ONLY_SUBJECTS are listed to the web app alone: physics asks for arrows, units and a calculator the native apps do
+ * not have yet (docs/physics-development-plan.md P0).
+ */
+export const WEB_ONLY_SUBJECTS: readonly string[] = ["physics"];
+
 /** Api answers a request to the API. */
 export type Api = (request: Request) => Promise<Response>;
 
@@ -128,7 +134,7 @@ export function createApi(services: Services): Api {
   const billing = payments !== undefined;
   const judging = config.aiKeysSecret ? { judging: { aiKeysSecret: config.aiKeysSecret } } : {};
   const router = createConnectRouter({ interceptors: [logUnexpected] });
-  router.service(CatalogService, catalogService(registry));
+  router.service(CatalogService, catalogService(registry, { webOnly: WEB_ONLY_SUBJECTS }));
   router.service(AccountService, accountService({ registry, now: Date.now, billing }));
   router.service(
     LearningService,

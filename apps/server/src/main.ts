@@ -70,12 +70,13 @@ function serve(api: Api, origin: string) {
  * so that `migrate` starts in little memory: building the subjects' topics takes most of a pod's.
  */
 async function compileSubjects() {
-  const [math, english, chinese] = await Promise.all([
+  const [math, english, chinese, physics] = await Promise.all([
     import("@ga/content-math"),
     import("@ga/content-english"),
     import("@ga/content-chinese"),
+    import("@ga/content-physics"),
   ]);
-  const subjects = [math.compileMath(), english.compileEnglish(), chinese.compileChinese()];
+  const subjects = [math.compileMath(), english.compileEnglish(), chinese.compileChinese(), physics.compilePhysics()];
   const { CompileError, requirementIssues } = await import("@ga/content");
   const issues = requirementIssues(subjects);
   if (issues.length > 0) throw new CompileError(issues);

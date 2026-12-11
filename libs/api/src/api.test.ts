@@ -11,7 +11,7 @@ import { eq } from "drizzle-orm";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 
 import { accountService } from "./account.ts";
-import { catalogService } from "./catalog.ts";
+import { CLIENT_HEADER, catalogService } from "./catalog.ts";
 import { dbKey, userIdKey } from "./context.ts";
 import { sessionMessage } from "./convert.ts";
 import { learningService } from "./learning.ts";
@@ -245,6 +245,31 @@ describe("courses of other subjects, references and the calculator", () => {
     expect(course?.requires).toMatchObject(expected);
     // A course without requirements lists none.
     expect((await client.getCourse({ courseId: COURSE })).course?.requires).toEqual([]);
+  });
+
+  it("lists a web-only subject to the web app alone", async () => {
+    const reg = await Registry.open([localGateway(compiled), localGateway(other)]);
+    const otherId = reg.listings[1]!.id;
+    const client = (header?: string) =>
+      createClient(
+        CatalogService,
+        createRouterTransport((router) => router.service(CatalogService, catalogService(reg, { webOnly: [otherId] })), {
+          transport: {
+            interceptors: [
+              (next) => (req) => {
+                if (header) req.header.set(CLIENT_HEADER, header);
+                return next(req);
+              },
+            ],
+          },
+        }),
+      );
+    const app = await client().listCourses({});
+    expect(app.subjects.map((s) => s.id)).not.toContain(otherId);
+    expect(app.courses.some((c) => c.subjectId === otherId)).toBe(false);
+    const web = await client("web").listCourses({});
+    expect(web.subjects.map((s) => s.id)).toContain(otherId);
+    expect(web.courses.some((c) => c.subjectId === otherId)).toBe(true);
   });
 
   it("returns the references a course offers, in its order and in both locales", async () => {

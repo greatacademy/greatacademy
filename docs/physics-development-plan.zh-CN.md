@@ -29,7 +29,7 @@ P0 核心 ─► PG0 ─► P1 力学 ─► PG1 ─┬─► P2 初中
 - 核心保持与学科无关。只有物理需要的放在 `libs/subject-physics` 和 `content/physics`；化学也会用到的，如 `quantity`，放在 `libs/subject-math`。
 - 内容为本学科编写。教材只用来参考顺序和覆盖范围，不取 OpenStax、已公开的 AP 题和高考真题的任何内容（[设计 §12](physics-curriculum.zh-CN.md#12-内容来源与权利)）。
 - 每个 topic 都达到数学的教学标准：有导入，每段讲解有提示框，解答分步并检验答案。`content/physics/src/content.test.ts` 检查这一点。
-- **首批能够教学之后，学习者才看到物理。** 在闸门 PG1 之前，本学科只编译和测试，不在 API 服务器和网站的学科列表（`apps/web/src/lib/catalog-figures.ts`）中注册，学习者不会遇到一个几乎为空的学科。
+- **只在能够教学的地方让学习者看到物理。** 各门课程都能在网页端教学之后，本学科才在 API 服务器和网站的学科列表（`apps/web/src/lib/catalog-figures.ts`）中注册；原生 App 具备它的输入方式之前，API 只把它列给网页端，学习者不会遇到无法作答的题目。
 - **需要人的工作不阻塞不需要人的工作。** 审阅和试点在有人时进行；任何内容在达到其阶段要求的审阅之前都不面向学习者。
 - 工作按规模而非日期估计：**S** 是一个包里的几次提交，**M** 跨越几个包，**L** 是大量内容或一种新的输入。
 - 每个里程碑都用两种语言更新它改动的文档。阶段完成时更新[路线图](roadmap.zh-CN.md)。
@@ -109,7 +109,7 @@ AP 物理 1 的流体也已完成：密度、压强、液体内部的压强、�
 | :--- | :--- |
 | 在三门课程上运行模拟学生（`tools/simulate`） | 每个 topic 都能到达，没有任务过于频繁地重复同一知识点 |
 | 一位在中国学校教物理的教师和一位教 AP Physics 的教师审阅首批内容 | 他们的意见已修正或记录 |
-| 在 API 服务器和 `catalog-figures.ts` 中注册物理（`pnpm nx run audit:figures`） | 测试账号完成每门课程的一节课 |
+| 在 API 服务器和 `catalog-figures.ts` 中注册物理（`pnpm nx run audit:figures`） | 测试账号完成每门课程的一节课。网页端已完成：API 只把物理列给自称网页端的客户端（`apps/server/src/handler.ts` 中的 `WEB_ONLY_SUBJECTS`，`x-ga-client` 请求头），直到原生 App 有了单位键盘、参考资料、计算器和箭头输入 |
 | 试点 | 依据正确方法被拒的频率设定 `quantity` 的容差（[设计 §15](physics-curriculum.zh-CN.md#15-风险与问题)） |
 
 **闸门 PG1。** 三门课程能教授其力学，首批已注册，试点中正确方法被拒的比例低于 2%。

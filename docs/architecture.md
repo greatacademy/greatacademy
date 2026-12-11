@@ -82,7 +82,7 @@ libs/design/          Color tokens, palettes and the appearance model (§8), wit
 content/math/         Authored mathematics content: topics, courses
 content/english/      Authored English content: topics, courses
 content/chinese/      Authored Chinese content: topics, courses
-content/physics/      Authored physics content: topics, courses, not yet served to learners
+content/physics/      Authored physics content: topics, courses; listed to the web app alone until the apps have its inputs
 tools/simulate/       Simulated students for tuning and checking the engine
 tools/audit/          Content audit: outline coverage and heuristic quality checks
 tools/pilot/          Pilot report: where real learners fail, from the answer and event logs

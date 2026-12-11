@@ -13,6 +13,13 @@ const serverTransport = createConnectTransport({
   baseUrl: `${import.meta.env.PROD ? API_UPSTREAM : (globalThis.process?.env?.API_URL ?? API_DEV)}/api/rpc`,
   // Workers refuse the "error" redirect mode Connect asks for; the catalog and the plans never redirect.
   fetch: (input, init) => fetch(input, { ...init, redirect: "manual" }),
+  // The pages are the web app's, which is shown the subjects listed to it alone.
+  interceptors: [
+    (next) => (request) => {
+      request.header.set("x-ga-client", "web");
+      return next(request);
+    },
+  ],
 });
 const serverCatalog = createClient(CatalogService, serverTransport);
 const serverBilling = createClient(BillingService, serverTransport);

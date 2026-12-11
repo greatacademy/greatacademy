@@ -363,6 +363,31 @@ const en = {
           "The gap must mean *to tell apart*: 分辨. 辨, with a dot and a stroke in the middle, means just that: 这对双胞胎长得太像了，我分辨不出谁是哥哥。",
       },
     },
+    physics: {
+      tagline: "Motion, forces, energy and fields, from grade 8 to university",
+      body: "Middle-school physics, senior high school physics and Gaokao physics, AP Physics 1, 2 and C, and university courses from introductory physics to classical mechanics, electromagnetism, quantum mechanics and statistical physics.",
+      standards: "China's physics curriculum standards, the College Board's AP course descriptions, and university syllabi",
+      points: [
+        "Answers with their units, typed on a keyboard of units",
+        "Force diagrams drawn with arrows and checked",
+        "Experiments read from instruments and their data processed",
+      ],
+      title: "Physics, from middle school to university",
+      description:
+        "Adaptive physics from middle school to university: senior high school and Gaokao physics, AP Physics 1, 2 and C, and university mechanics, electromagnetism, quantum and statistical physics.",
+      question: {
+        prompt: "A car starts from rest and reaches $20\\ \\mathrm{m/s}$ in $4\\ \\mathrm{s}$. What is its average acceleration?",
+        options: ["$5\\ \\mathrm{m/s^2}$", "$80\\ \\mathrm{m/s^2}$", "$0.2\\ \\mathrm{m/s^2}$", "$20\\ \\mathrm{m/s^2}$"],
+        correct: 0,
+        why: [
+          "Acceleration is the change in velocity over the time: $20 / 4 = 5$ metres per second, each second.",
+          "This multiplies the speed by the time, but acceleration divides the change in velocity by the time.",
+          "This divides the time by the speed; it is the other way round: the change in velocity over the time.",
+          "This is the final speed, not how fast it changed: the change of $20\\ \\mathrm{m/s}$ took $4\\ \\mathrm{s}$.",
+        ],
+        solution: "$a = \\dfrac{\\Delta v}{\\Delta t} = \\dfrac{20\\ \\mathrm{m/s} - 0}{4\\ \\mathrm{s}} = 5\\ \\mathrm{m/s^2}$.",
+      },
+    },
   } satisfies Record<string, SubjectPitch>,
 };
 
@@ -672,6 +697,26 @@ const zh: LandingText = {
           "“瓣”中间是瓜，意思是花或果实的一片，放进句子里讲不通，这里要的是“分辨”。",
         ],
         solution: "空里要的是“分清楚”的意思，也就是“分辨”。“辨”中间是点撇，意思是分清楚：这对双胞胎长得太像了，我分辨不出谁是哥哥。",
+      },
+    },
+    physics: {
+      tagline: "运动、力、能量和场，从初二到大学",
+      body: "初中物理、高中物理和高考物理，AP 物理 1、2 和 C，以及从大学物理到理论力学、电动力学、量子力学和统计物理的大学课程。",
+      standards: "教育部物理课程标准、美国大学理事会 AP 课程说明和大学教学大纲",
+      points: ["答案连同单位一起作答，有专门的单位键盘", "用箭头画受力图并自动判分", "读仪器示数、处理实验数据"],
+      title: "物理，从初中到大学",
+      description: "从初中到大学的自适应物理：高中和高考物理，AP 物理 1、2 和 C，以及大学的力学、电磁学、量子力学和统计物理。",
+      question: {
+        prompt: "一辆汽车从静止出发，$4\\ \\mathrm{s}$ 后速度达到 $20\\ \\mathrm{m/s}$。它的平均加速度是多少？",
+        options: ["$5\\ \\mathrm{m/s^2}$", "$80\\ \\mathrm{m/s^2}$", "$0.2\\ \\mathrm{m/s^2}$", "$20\\ \\mathrm{m/s^2}$"],
+        correct: 0,
+        why: [
+          "加速度是速度的变化量除以所用时间：$20 / 4 = 5$，即每秒速度增加 $5\\ \\mathrm{m/s}$。",
+          "这是把速度乘以时间，而加速度要用速度的变化量除以时间。",
+          "这是用时间除以速度，除反了：应当用速度的变化量除以时间。",
+          "这是末速度，不是速度变化的快慢：速度改变 $20\\ \\mathrm{m/s}$ 用了 $4\\ \\mathrm{s}$。",
+        ],
+        solution: "$a = \\dfrac{\\Delta v}{\\Delta t} = \\dfrac{20\\ \\mathrm{m/s} - 0}{4\\ \\mathrm{s}} = 5\\ \\mathrm{m/s^2}$。",
       },
     },
   },

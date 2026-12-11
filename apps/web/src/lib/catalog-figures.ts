@@ -3,11 +3,11 @@
 
 /** catalogFigures are the figures of the catalog the landing page shows, fixed so that the page shows them at once. */
 export const catalogFigures = {
-  subjects: 3,
-  courses: 114,
-  topics: 10306,
-  knowledgePoints: 29796,
+  subjects: 4,
+  courses: 131,
+  topics: 11250,
+  knowledgePoints: 32511,
 } as const;
 
 /** subjectIds are the ids of the subjects served: a path of a subject with any other id is not found. */
-export const subjectIds: readonly string[] = ["math", "english", "chinese"];
+export const subjectIds: readonly string[] = ["math", "english", "chinese", "physics"];
