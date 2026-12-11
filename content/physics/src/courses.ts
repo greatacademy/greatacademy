@@ -2475,9 +2475,11 @@ export const physicsCourses: readonly CourseDef[] = [
               "shm-from-the-differential-equation",
               "physical-and-torsion-pendulums",
               "damped-and-driven-oscillations",
+              "two-dimensional-oscillators",
               "regimes-of-damping",
               "energy-decay-and-the-q-factor",
               "driven-oscillations",
+              "fourier-series-and-periodic-driving",
             ],
           },
         ],
@@ -2505,7 +2507,7 @@ export const physicsCourses: readonly CourseDef[] = [
           },
           {
             title: t("Symmetry and conservation", "对称性与守恒量"),
-            topics: ["cyclic-coordinates-and-conserved-momenta"],
+            topics: ["cyclic-coordinates-and-conserved-momenta", "noethers-theorem", "lagrangian-of-a-charged-particle"],
           },
         ],
       },
@@ -2519,6 +2521,7 @@ export const physicsCourses: readonly CourseDef[] = [
               "effective-potential",
               "stability-of-circular-orbits",
               "kepler-orbits",
+              "virial-theorem",
               "hohmann-transfers",
             ],
           },
@@ -2529,7 +2532,11 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Rotating frames", "转动参考系"),
-            topics: ["centrifugal-and-coriolis-forces", "foucault-pendulum-and-falling-bodies"],
+            topics: [
+              "centrifugal-and-coriolis-forces",
+              "rotating-fluids-and-the-shape-of-the-earth",
+              "foucault-pendulum-and-falling-bodies",
+            ],
           },
         ],
       },
@@ -2550,6 +2557,7 @@ export const physicsCourses: readonly CourseDef[] = [
             topics: [
               "coupled-oscillators",
               "normal-modes-and-beats",
+              "normal-modes-of-a-linear-triatomic-molecule",
               "small-oscillations-about-equilibrium",
               "chain-of-masses",
               "normal-modes-of-a-plucked-string",
@@ -2566,7 +2574,9 @@ export const physicsCourses: readonly CourseDef[] = [
               "legendre-transform-and-the-hamiltonian",
               "hamiltons-equations",
               "poisson-brackets",
+              "canonical-transformations",
               "phase-space-and-liouvilles-theorem",
+              "adiabatic-invariants",
             ],
           },
         ],
@@ -2576,7 +2586,12 @@ export const physicsCourses: readonly CourseDef[] = [
         modules: [
           {
             title: t("Two bodies and collisions", "二体问题与碰撞"),
-            topics: ["two-body-problem-and-reduced-mass", "tidal-forces", "collisions-in-the-centre-of-mass-frame"],
+            topics: [
+              "two-body-problem-and-reduced-mass",
+              "tidal-forces",
+              "hill-sphere-and-lagrange-points",
+              "collisions-in-the-centre-of-mass-frame",
+            ],
           },
           {
             title: t("Scattering", "散射"),
